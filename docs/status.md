@@ -2,12 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool: not started. No build yet.
+- **Phase:** 3. Identity build: not started. No build yet.
+- **Phase 2 passed (2026-12-26):** `tools/debug/regen.py` (38 checks: 37 scenes and a stress save), warp and string
+  viewer `tools/debug/warp.lua`, save editor `tools/debug/save.py`: `docs/re/debug.md`. A full run takes about an
+  hour on a loaded machine; `--resume` reuses proven states.
 - **Phase 0, 1 passed (2026-12-26):** tool chain in `tools/`; recon in `docs/re/` (archives and obfuscation, script
   bytecode, encoding, fonts, graphics and movie survey).
-- **Next:** phase 2 (warp by script name, string viewer, save editor). Script loader paths: `out/scr/dat/%s`
-  (ELF 0x1DACC0, used at 0x13C880 and 0x1358D8); first story script `s0101.dat`. The prequel's
-  `tools/debug/` and `docs/re/debug.md` are the model; addresses differ.
+- **Next:** phase 3: unpack and repack the disc with no edits, byte-identical, as a test (`tools/build.py`,
+  `tools/arc.py`; archives in `docs/re/archive.md`).
 - **Tools:** `tools/arc.py` (extract to `work/arc`), `tools/scr.py` (parse scripts), `tools/tim2.py` (graphics sheets).
 - **Facts for later phases:**
   - Single-byte ASCII has half-width glyphs already (`docs/re/font.md`; unproven in game).

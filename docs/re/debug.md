@@ -1,0 +1,57 @@
+# Debug tool: `tools/debug/` (verified by `tools/debug/regen.py` on `tools/debug/scenes.tsv`)
+
+## Warp: `warp.lua`
+
+Cold boot, New Game with a fresh card, then the first script (`s0101.dat`) is swapped for another in the path buffer.
+
+| Scene form | What it does |
+|---|---|
+| `title`, `titlemenu` | menus before New Game |
+| `sc_<script>` | runs `out/scr/dat/<script>.dat` |
+| `str_<script>_<hex>` | string viewer: the script runs to its first message (so box and background are set up), then jumps to file offset `<hex>`. Offsets are as `tools/scr.py` prints them; start at the command that shows the text |
+| `config`, `shop_buy`, `battle` | a scene plus button presses (`NAMED` in warp.lua) |
+
+```
+python -X utf8 tools/skill.py emu.py "rom/<dump>" --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='str_s0101_d8a'" --frames 5000 --sheet --timeout 1500
+python -X utf8 tools/debug/regen.py [ISO]     # every scene plus the stress save; states and proof shots in work/states
+```
+
+`--var "AFTER='600 circle*3/150'"` adds presses once the scene is loaded.
+
+The game's own leftovers help: `jump_story.dat` is a developer scene-select menu (chapter, then scene), `script_test*`,
+`h_adv_*` / `h_slg_*` (help pages, reached through `sc_help`; alone they end black).
+
+## Script commands that open a mode (see `text.md` for the format)
+
+| Command | Example | Mode |
+|---|---|---|
+| `18 "bNNNN"` | `str_s0104_28c1` | battle |
+| `6b` | `str_s0102_a50` | name entry (family, given, nickname) |
+| `6901 n "sNNNNx.dat" ...` | `s0113.dat` 0x526 | registers a map location; the map screen itself: `sc_map_test` |
+| `80 "x.pss"` | `str_s1809_202a` | movie (staff roll) |
+| `62 "x.dat"`, `1e "x.dat"` | | load another script |
+| `78 1 "終了"`, `84 0 n` | `s0119.dat` 0xaca | chapter end card |
+
+`eye_01.dat` opens the chapter-end save menu (セーブ / ロード / 続き / 終了); `shop_s01.dat` the shop.
+
+## RAM and code
+
+| Address | What |
+|---|---|
+| 0x1CCFE8 | path of the script about to load (32 bytes), filled by 0x133088(path) |
+| 0x1330E8 | the loader reads that path |
+| 0x133848 | script dispatcher loop: s2 = context, s1 = byte index in the opcode; `[context] + 0x20` = read pointer, `+0x2c` = end |
+| 0x13EBB0 | read one script byte |
+| 0x140378 | read a command's arguments (format string) |
+| 0x1EC1858 | money (u32) in a loaded game |
+
+## Save data
+
+`tools/debug/save.py IN.ps2 OUT.ps2 [--money N] [--family/--given/--nick NAME]` (slot 1);
+`tools/debug/mc.py CARD [DIR]` lists or extracts card files. File `BISLPM-66566/BISLPM-66566`, 130284 bytes, **no
+checksum** (an edited save loads). Slot list: names at 0x11, money at 0x40. Slot 1 block at 0xC00: title +0, family
++0x18, given +0x20, nickname +0x28, money +0x6C0, resume script path +0x6C8.
+
+Boot with a card that holds game data plays the opening movie (circle skips it) and preselects 続きから.
+
+`name_input.dat` and its siblings are developer stubs that fall back to the title; use the `6b` command.

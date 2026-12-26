@@ -16,6 +16,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `text.md` | encoding, script bytecode, pointers, where each kind of text lives |
 | `font.md` | the `.gf` fonts |
 | `graphics.md` | Japanese drawn as graphics or burned into video |
+| `debug.md` | warp, string viewer, save format, script dispatcher addresses |
 
 ## Disc (verified: `iso9660.py list`, `tests/test_rom.py`)
 
