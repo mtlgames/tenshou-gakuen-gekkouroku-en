@@ -10,6 +10,18 @@ proven, so a later session doesn't build on a guess:
 
 Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
-| File | Covers | State |
+## Disc (verified: `iso9660.py list`, `tests/test_rom.py`)
+
+DVD, 2048-byte sectors, SLPM-66906 (`SYSTEM.CNF`: `BOOT2 = cdrom0:\SLPM_669.06;1`, VER 1.01), mastered 2007-09-19
+(budget reprint; the title screen says (c) 2006).
+
+| LBA | Bytes | File |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| 292 | 57 | `SYSTEM.CNF` |
+| 429 | 950100 | `SLPM_669.06` (ELF, plain) |
+| 1090 | 642332672 | `OUT.BIN` |
+| 314729 | 1908258816 | `VOICE.BIN` |
+| 1246496 | 855046144 | `MOVIE.BIN` |
+
+The rest is `IOPRP310.IMG` and the sound, pad and card modules in `MOD/`. The prequel keeps its data in `IMAGE.BIN`
+(`../tenshou-gakuen-gensouroku-en/docs/re/archive.md`); whether `OUT.BIN` has the same format is not checked yet.

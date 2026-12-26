@@ -1,13 +1,16 @@
-# Glossary - <Game title>
+# Glossary - Tenshou Gakuen Gekkouroku
 
 Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
 
+Sequel to Tenshou Gakuen Gensouroku: a name or term that its glossary (`../tenshou-gakuen-gensouroku-en/glossary.md`)
+has is spelled the same here. That glossary was still empty on 2026-12-26; compare again before translating.
+
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: <kept, hyphenated (Johannes-san) | dropped>. Name order: <JP | Western>.
-- Romanisation source: <official art / anime / Hepburn>.
-- Credits: <stay kanji | English>.
+- Honorifics: kept, hyphenated (-san). Name order: Western (given name first).
+- Romanisation source: official English names, else an earlier fan patch, else Hepburn without macrons.
+- Credits: English.
 - Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: <default: full names and terms everywhere, prefer engine changes over shortening>.
+- Abbreviations: none; full names and terms everywhere, prefer engine changes over shortening.
 
 ## Style rules
 - Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
