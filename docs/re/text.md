@@ -43,5 +43,30 @@ Not text: Shift-JIS-looking bytes in `btl/direc/*.bin`, `*.spk`, `*.pck` are pix
 ## Pointers
 
 Nothing points into a script from outside: jumps are relative and archive entries carry offset and size, so a
-rebuilt script moves freely (s16 limit: `archive.md`). Executable strings are addressed by `lui`/`addiu` pairs and
-tables: relocate by patching those (phase 4).
+rebuilt script moves freely (s16 limit: `archive.md`). Inside one, every `l` argument is relative to the byte after
+it, and the u32 size at offset 4 follows the length.
+
+## Extraction (`tools/extract.py`, `tests/test_extract.py`; verified: roundtrip and coverage)
+
+`script/<group>/*.json`: 44287 strings (22019 unique, ~495k characters). Entry: id = file offset in hex, kind,
+speaker (voice file code, `0805m0160bog` -> `bog`), jp, en.
+
+- Scripts: one entry per message window: consecutive `01` text with `6a N reading` (`[r:N:..]`) and `60`/`61`
+  name inserts (`[c:hex]`, guess from context: which name each number prints is unread) between them. `[+]` marks two
+  adjacent `01` commands. A jump target splits a window.
+- `btl/map/*.btl`: every Japanese string is u32 length + string + NUL. No other length or offset field seen
+  (unverified: grow one and boot the battle in phase 5).
+- `btl/prm/sys*.dat`: `records x size` bytes, then string pools. sysitm: 300 x 30, u16 name-pool size, names, descs;
+  sysskl: 1000 x 24, same; syschr: 100 x 88, names only. Record +0 is the name's u16 offset in its pool, +2 the
+  desc's. `sysunt.dat`, `seityou.bin`: no text.
+- CSV (`scr/gekkou`, `gg.bin`, `option.bin`, `embed.bin`): row 0 is column names (left alone), quoted fields hold
+  bare LF. `embed.bin` column 0 is the surname used as a key (guess), left alone. Longer quoted or newly quoted
+  fields are unproven in game.
+- Executable: NUL strings in 0xD6000-0xE7E50, rebuilt in place only; longer English must be moved and the
+  pointers/`lui`+`addiu` pairs repointed (phase 7).
+
+Not extracted on purpose:
+- Name-entry character grid, executable ~0xC9000-0xD6000: needs an English name-entry screen (engine work).
+- `btl/skl/*.skl`, `btl/eff/*.ee|skl`: effect-editor track names (guess: never drawn; skill names come from sysskl).
+- Developer files: the 8 old-layout scripts, `test.dat`, `btl/prm/init.btl`; printf lines ending in LF that
+  nothing points at.

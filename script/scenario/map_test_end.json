@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/map_test_end.dat",
+ "entries": [
+  {
+   "id": "000008",
+   "kind": "dlg",
+   "jp": "マップテスト終了[n]",
+   "en": ""
+  }
+ ]
+}

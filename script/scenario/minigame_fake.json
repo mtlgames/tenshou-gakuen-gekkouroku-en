@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/minigame_fake.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "jp": "ミニゲーム画面表示中[n]",
+   "en": ""
+  }
+ ]
+}

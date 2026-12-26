@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/baiten.dat",
+ "entries": [
+  {
+   "id": "000013",
+   "kind": "dlg",
+   "jp": "売店へ来た[n]",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/nickname_input.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "jp": "あだな入力画面表示中[n]",
+   "en": ""
+  }
+ ]
+}

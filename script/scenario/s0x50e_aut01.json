@@ -1,0 +1,58 @@
+{
+ "file": "scr/dat/s0x50e_aut01.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "mkd",
+   "jp": "あっ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000038",
+   "kind": "dlg",
+   "speaker": "mkd",
+   "jp": "今日は下に降りるの？[n]",
+   "en": ""
+  },
+  {
+   "id": "000064",
+   "kind": "dlg",
+   "speaker": "mkd",
+   "jp": "がんばるわね。[n]じゃあ、何階に行くの？[n]",
+   "en": ""
+  },
+  {
+   "id": "0000a1",
+   "kind": "dlg",
+   "speaker": "mkd",
+   "jp": "そう……残念ね。[n]あなたには期待してるんだけどな。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000ea",
+   "kind": "dlg",
+   "speaker": "mkd",
+   "jp": "じゃあ、またね。[n]",
+   "en": ""
+  },
+  {
+   "id": "00015b",
+   "kind": "place",
+   "jp": "赤坂神社",
+   "en": ""
+  },
+  {
+   "id": "0001c0",
+   "kind": "choice",
+   "jp": "はい",
+   "en": ""
+  },
+  {
+   "id": "0001ca",
+   "kind": "choice",
+   "jp": "いいえ",
+   "en": ""
+  }
+ ]
+}

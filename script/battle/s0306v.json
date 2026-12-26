@@ -1,0 +1,68 @@
+{
+ "file": "btl/scr/s0306v.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "haz",
+   "jp": "なんだ？[n]",
+   "en": ""
+  },
+  {
+   "id": "00003a",
+   "kind": "dlg",
+   "speaker": "ten",
+   "jp": "タ・・・・タス・・・・タスケテ・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "000076",
+   "kind": "dlg",
+   "speaker": "hik",
+   "jp": "しゃべった！！[n]",
+   "en": ""
+  },
+  {
+   "id": "00009c",
+   "kind": "dlg",
+   "speaker": "haz",
+   "jp": "そんなばかな！[n]",
+   "en": ""
+  },
+  {
+   "id": "0000c2",
+   "kind": "dlg",
+   "speaker": "haz",
+   "jp": "この前の天魔みたいに、人間の声を[n]マネているだけじゃないのか？[n]",
+   "en": ""
+  },
+  {
+   "id": "000117",
+   "kind": "dlg",
+   "speaker": "haz",
+   "jp": "[c:610200]、トドメを！[n]",
+   "en": ""
+  },
+  {
+   "id": "00013e",
+   "kind": "dlg",
+   "speaker": "ten",
+   "jp": "タスケ・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "000164",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "ふん、逃がしたか。[n]",
+   "en": ""
+  },
+  {
+   "id": "00018e",
+   "kind": "dlg",
+   "speaker": "haz",
+   "jp": "昴生！[n]",
+   "en": ""
+  }
+ ]
+}

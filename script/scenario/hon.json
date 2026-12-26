@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/hon.dat",
+ "entries": [
+  {
+   "id": "000013",
+   "kind": "dlg",
+   "jp": "図書館へ来た[n]",
+   "en": ""
+  }
+ ]
+}

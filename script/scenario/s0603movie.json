@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/s0603movie.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "jp": "撮影シーン表示中[n]",
+   "en": ""
+  }
+ ]
+}

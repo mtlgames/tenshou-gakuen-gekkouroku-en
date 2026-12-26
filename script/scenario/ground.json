@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/ground.dat",
+ "entries": [
+  {
+   "id": "000013",
+   "kind": "dlg",
+   "jp": "グラウンドへ来た[n]",
+   "en": ""
+  }
+ ]
+}

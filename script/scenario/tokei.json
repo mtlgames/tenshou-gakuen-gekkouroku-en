@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/tokei.dat",
+ "entries": [
+  {
+   "id": "000013",
+   "kind": "dlg",
+   "jp": "時計台へ来た[n]",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/birthday_input.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "jp": "誕生日血液型画面表示中[n]",
+   "en": ""
+  }
+ ]
+}

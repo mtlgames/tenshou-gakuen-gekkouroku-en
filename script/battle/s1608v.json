@@ -1,0 +1,68 @@
+{
+ "file": "btl/scr/s1608v.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "ふん。ウジャウジャいやがる。[n]",
+   "en": ""
+  },
+  {
+   "id": "00004e",
+   "kind": "dlg",
+   "speaker": "rio",
+   "jp": "ここは・・絶対通さない。[n]",
+   "en": ""
+  },
+  {
+   "id": "00007e",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "もちろんだ。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000a2",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "[c:610400]、理緒。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000c5",
+   "kind": "dlg",
+   "speaker": "rio",
+   "jp": "何よ？[n]",
+   "en": ""
+  },
+  {
+   "id": "0000e3",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "背中を預けることになる。[n]頼むぞ。[n]",
+   "en": ""
+  },
+  {
+   "id": "00011c",
+   "kind": "dlg",
+   "speaker": "rio",
+   "jp": "もちろんよ。[n]ここは絶対守る。[n]",
+   "en": ""
+  },
+  {
+   "id": "000151",
+   "kind": "dlg",
+   "speaker": "rio",
+   "jp": "そして、三人とも無事で戻る。[n]",
+   "en": ""
+  },
+  {
+   "id": "000185",
+   "kind": "dlg",
+   "speaker": "rio",
+   "jp": "絶対によ！[n][c:610300]、昴生！[n]",
+   "en": ""
+  }
+ ]
+}

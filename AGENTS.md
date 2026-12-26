@@ -6,6 +6,7 @@ Sequel to Tenshou Gakuen Gensouroku. Its repo `../tenshou-gakuen-gensouroku-en/`
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/gekkouroku_en.iso (checks the dump against `rom.sha1` first; no English goes in yet)
+- Extract:  `python -X utf8 tools/extract.py`  -> script/**.json (keeps English; formats and tokens: `docs/re/text.md`)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/gekkouroku_en.iso`  (no argument: the original disc)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)

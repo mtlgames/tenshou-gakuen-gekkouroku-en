@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/title.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "jp": "話タイトル表示中[n]",
+   "en": ""
+  }
+ ]
+}

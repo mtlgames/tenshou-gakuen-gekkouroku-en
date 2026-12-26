@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/blood_input.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "jp": "血液型入力画面表示中[n]",
+   "en": ""
+  }
+ ]
+}

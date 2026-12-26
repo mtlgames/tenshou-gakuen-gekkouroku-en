@@ -1,0 +1,54 @@
+{
+ "file": "btl/scr/s1519v.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "mis",
+   "jp": "さぁ、覚悟は良い？[n]",
+   "en": ""
+  },
+  {
+   "id": "000044",
+   "kind": "dlg",
+   "speaker": "kyk",
+   "jp": "手加減なしでいくわよ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000072",
+   "kind": "dlg",
+   "speaker": "rio",
+   "jp": "行くわよ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000094",
+   "kind": "dlg",
+   "speaker": "haz",
+   "jp": "お、おぉ！[n]",
+   "en": ""
+  },
+  {
+   "id": "0000b6",
+   "kind": "dlg",
+   "speaker": "nis",
+   "jp": "は、はい！[n]",
+   "en": ""
+  },
+  {
+   "id": "0000d8",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・・・・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "000106",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "（紅組の方が気合い勝ちだなぁ）[n]",
+   "en": ""
+  }
+ ]
+}

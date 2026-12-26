@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/eyecatch.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "jp": "アイキャッチ表示中[n]",
+   "en": ""
+  }
+ ]
+}

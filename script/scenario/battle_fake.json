@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/battle_fake.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "jp": "バトル画面表示中[n]",
+   "en": ""
+  }
+ ]
+}

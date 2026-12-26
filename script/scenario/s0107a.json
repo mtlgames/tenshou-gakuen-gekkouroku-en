@@ -1,0 +1,46 @@
+{
+ "file": "scr/dat/s0107a.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "ここが中庭。[n]",
+   "en": ""
+  },
+  {
+   "id": "00003e",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "授業ブチって[n]ここでひなたぼっこすると[n]",
+   "en": ""
+  },
+  {
+   "id": "00007b",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "幸せな気分になれる。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000a7",
+   "kind": "dlg",
+   "speaker": "haz",
+   "jp": "きみはそうかもしれないけど・・[n]",
+   "en": ""
+  },
+  {
+   "id": "0000dd",
+   "kind": "dlg",
+   "speaker": "haz",
+   "jp": "[c:610200]は[n]真似しなくていいから。[n]",
+   "en": ""
+  },
+  {
+   "id": "000133",
+   "kind": "place",
+   "jp": "中庭",
+   "en": ""
+  }
+ ]
+}

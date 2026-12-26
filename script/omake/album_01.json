@@ -1,0 +1,35 @@
+{
+ "file": "scr/gekkou/album_01.bin",
+ "entries": [
+  {
+   "id": "000016",
+   "kind": "table",
+   "jp": "夜桜",
+   "en": ""
+  },
+  {
+   "id": "000020",
+   "kind": "table",
+   "jp": "急襲",
+   "en": ""
+  },
+  {
+   "id": "00002a",
+   "kind": "table",
+   "jp": "平手",
+   "en": ""
+  },
+  {
+   "id": "000034",
+   "kind": "table",
+   "jp": "平手",
+   "en": ""
+  },
+  {
+   "id": "00003e",
+   "kind": "table",
+   "jp": "平手",
+   "en": ""
+  }
+ ]
+}

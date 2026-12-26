@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/shop_s01.dat",
+ "entries": [
+  {
+   "id": "00004a",
+   "kind": "place",
+   "jp": "売店　地下",
+   "en": ""
+  }
+ ]
+}

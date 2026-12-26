@@ -1,0 +1,19 @@
+{
+ "file": "scr/dat/s0505.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "rag",
+   "jp": "こんなところか。[n]",
+   "en": ""
+  },
+  {
+   "id": "000042",
+   "kind": "dlg",
+   "speaker": "mik",
+   "jp": "ほな、気ぃつけてな。[n]",
+   "en": ""
+  }
+ ]
+}

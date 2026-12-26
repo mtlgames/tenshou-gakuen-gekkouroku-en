@@ -1,0 +1,95 @@
+{
+ "file": "scr/dat/s0302c.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・お前か。[n]",
+   "en": ""
+  },
+  {
+   "id": "000044",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・なんの用だ。[n]",
+   "en": ""
+  },
+  {
+   "id": "00006e",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "000092",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・馴れ合う気はない。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000c4",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "0000ea",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・なにか用か、と聞いている。[n]",
+   "en": ""
+  },
+  {
+   "id": "000122",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "答えになっていない。[n]",
+   "en": ""
+  },
+  {
+   "id": "00014e",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・感情的なヤツだ。[n]",
+   "en": ""
+  },
+  {
+   "id": "00017c",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "お前のようなのが[n]真っ先に命を落とす。[n]",
+   "en": ""
+  },
+  {
+   "id": "0001b9",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・・ふん。[n]",
+   "en": ""
+  },
+  {
+   "id": "0001e3",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・女々しい奴だ。[n]",
+   "en": ""
+  },
+  {
+   "id": "00020f",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・はっきりと喋れ。[n]",
+   "en": ""
+  },
+  {
+   "id": "00026f",
+   "kind": "place",
+   "jp": "赤坂神社",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "file": "scr/dat/s0706b.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・またお前か。[n]",
+   "en": ""
+  },
+  {
+   "id": "000044",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "000068",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・何の用だ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000090",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "0000b6",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・必要ない。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000e2",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・用件を聞いている。[n]",
+   "en": ""
+  },
+  {
+   "id": "000112",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "000134",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・ふん。[n]",
+   "en": ""
+  },
+  {
+   "id": "00015a",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "00017a",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・女々しい。[n]",
+   "en": ""
+  },
+  {
+   "id": "0001a4",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・用事はないのか？[n]",
+   "en": ""
+  },
+  {
+   "id": "0001d2",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・もうすぐ出番だ。[n]準備くらいしておけ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000215",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "00023b",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・お前か。[n]",
+   "en": ""
+  },
+  {
+   "id": "000261",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・・・ふん。[n]",
+   "en": ""
+  },
+  {
+   "id": "0002b5",
+   "kind": "place",
+   "jp": "旧校舎",
+   "en": ""
+  }
+ ]
+}

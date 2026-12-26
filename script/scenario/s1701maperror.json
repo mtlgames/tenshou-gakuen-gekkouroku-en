@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/s1701maperror.dat",
+ "entries": [
+  {
+   "id": "00000d",
+   "kind": "dlg",
+   "jp": "そこはすでに行っている[n]",
+   "en": ""
+  }
+ ]
+}

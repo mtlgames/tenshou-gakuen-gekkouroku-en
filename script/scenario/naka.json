@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/naka.dat",
+ "entries": [
+  {
+   "id": "000013",
+   "kind": "dlg",
+   "jp": "中庭へ来た[n]",
+   "en": ""
+  }
+ ]
+}

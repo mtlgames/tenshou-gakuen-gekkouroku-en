@@ -1,0 +1,25 @@
+{
+ "file": "scr/dat/s0408d.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "・・・・誰もいないな。[n]",
+   "en": ""
+  },
+  {
+   "id": "000048",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "・・・・しょうがねーな。[n]戻るか。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000b9",
+   "kind": "place",
+   "jp": "湖畔",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "file": "scr/dat/s1106b.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "00003c",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・一人にしてくれ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000068",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "なんの用だ。[n]",
+   "en": ""
+  },
+  {
+   "id": "00008c",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "言っておくが、おれは[n]馴れ合う気はない。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000cb",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・お前の力は知っている。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000ff",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "それを認めてもいる。[n]",
+   "en": ""
+  },
+  {
+   "id": "00012b",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・それで充分だろうが。[n]",
+   "en": ""
+  },
+  {
+   "id": "00015b",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・一人にしてくれ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000187",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・ん？[n]・・なんだそれは？[n]",
+   "en": ""
+  },
+  {
+   "id": "0001bc",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "その写真を捨てろっ！！！[n]",
+   "en": ""
+  },
+  {
+   "id": "0001ec",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "お前・・・なんてヤツだ。[n]最低だぞ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000227",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "人の弱みにつけ込むような・・・[n]",
+   "en": ""
+  },
+  {
+   "id": "00025d",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・・・その写真をおれに寄こせ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000295",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "焼き捨ててやる。[n]",
+   "en": ""
+  },
+  {
+   "id": "0002bd",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "おい、こら、どこへ行く・・・！？[n]",
+   "en": ""
+  },
+  {
+   "id": "0002f5",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "待てぇぇぇーーーーーーっっ！！[n]",
+   "en": ""
+  },
+  {
+   "id": "00032b",
+   "kind": "dlg",
+   "speaker": "kos",
+   "jp": "・・一人にしてくれ。[n]",
+   "en": ""
+  },
+  {
+   "id": "00037f",
+   "kind": "place",
+   "jp": "旧校舎",
+   "en": ""
+  },
+  {
+   "id": "0004ff",
+   "kind": "choice",
+   "jp": "コアラの写真を出す。",
+   "en": ""
+  },
+  {
+   "id": "000519",
+   "kind": "choice",
+   "jp": "なにもしない。",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "file": "btl/scr/s1304v03.dat",
+ "entries": [
+  {
+   "id": "00001a",
+   "kind": "dlg",
+   "speaker": "rag",
+   "jp": "いいか、ここで足止めされるわけには[n]いかない。[n]",
+   "en": ""
+  },
+  {
+   "id": "00005f",
+   "kind": "dlg",
+   "speaker": "rag",
+   "jp": "ヘリを攻撃されないようにするんだ。[n]",
+   "en": ""
+  },
+  {
+   "id": "000099",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "壊したら、高そうだしな。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000c9",
+   "kind": "dlg",
+   "speaker": "yu2",
+   "jp": "来ます。[n]",
+   "en": ""
+  },
+  {
+   "id": "0000e9",
+   "kind": "dlg",
+   "speaker": "hik",
+   "jp": "あぁ、ダメーーー[n]",
+   "en": ""
+  },
+  {
+   "id": "000111",
+   "kind": "dlg",
+   "speaker": "rag",
+   "jp": "しまった。[n]",
+   "en": ""
+  },
+  {
+   "id": "000133",
+   "kind": "dlg",
+   "speaker": "rio",
+   "jp": "これで全部？[n]",
+   "en": ""
+  },
+  {
+   "id": "000157",
+   "kind": "dlg",
+   "speaker": "mis",
+   "jp": "みたいね。[n]",
+   "en": ""
+  },
+  {
+   "id": "000179",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "それで、またコレに乗っていくの？[n]",
+   "en": ""
+  },
+  {
+   "id": "0001b1",
+   "kind": "dlg",
+   "speaker": "rag",
+   "jp": "それしかあるまい。[n]それとも歩くか？[n]",
+   "en": ""
+  },
+  {
+   "id": "0001ec",
+   "kind": "dlg",
+   "speaker": "yuz",
+   "jp": "いえ、遠慮させてもらいます。[n]",
+   "en": ""
+  }
+ ]
+}

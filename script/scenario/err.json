@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/err.dat",
+ "entries": [
+  {
+   "id": "00000d",
+   "kind": "dlg",
+   "jp": "そこはすでに行っている[n]",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "file": "scr/dat/bushitu.dat",
+ "entries": [
+  {
+   "id": "000013",
+   "kind": "dlg",
+   "jp": "部室へ来た[n]",
+   "en": ""
+  }
+ ]
+}
