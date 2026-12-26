@@ -49,6 +49,18 @@ NICKNAME    equ 0x12
     j       inline_advance
     nop
 
+; ---- two-byte characters of 0x10D520, 0x10D960 and 0x10E190: a condensed letter is narrower than its cell ----------
+.org 0x10D7A8
+    j       draw_wide
+    move    v0, s4
+    nop
+.org 0x10DD30
+    j       inline_wide
+    move    v0, s4
+    nop
+.org 0x10E290
+    jal     window_wide
+
 ; ---- 0x10E190: adds a string to a text window. s0 = text object, s1 = next character ------------------------------
 .org 0x10E218
     j       window_char
@@ -321,8 +333,9 @@ NICKNAME    equ 0x12
 ; ==== the new segment ===============================================================================================
 .create SEGMENT, SEG
 
-widths:                         ; 128 bytes: pixels of each ASCII character (tools/font.py)
+widths:                         ; 128 bytes: pixels of each ASCII character (tools/font.py), 128 of its condensed form
     .incbin WIDTH_FILE
+narrow      equ (widths + 128)
 proportional:                   ; 0 while the string being drawn has no Latin letter: number columns keep the
     .word   0                   ; original half-cell advance, spaces included
 
@@ -377,13 +390,53 @@ line_width:
 @@two:
     lbu     t1, 1(a0)
     beqz    t1, @@done
-    addiu   v0, v0, 24
-    nop
+    move    t0, v0
+    jal     narrow_advance
+    addiu   v0, zero, 24
+    addu    v0, v0, t0
     b       @@next
     addiu   a0, a0, 2
 @@done:
     jr      t9
     nop
+
+; a0 = two-byte character, v0 = its cell -> v0 = pixels: condensed letters (0x85xx) have a width. Changes t1, t2.
+narrow_advance:
+    lbu     t1, 0(a0)
+    addiu   t2, zero, 0x85
+    bne     t1, t2, @@done
+    lbu     t1, 1(a0)
+    sltiu   t2, t1, 0x80
+    xori    t2, t2, 1
+    subu    t1, t1, t2          ; 0x7F is no second byte
+    la      t2, narrow - 0x20
+    addu    t1, t1, t2
+    lbu     v0, 0(t1)
+@@done:
+    jr      ra
+    nop
+
+draw_wide:
+    jal     narrow_advance
+    move    a0, s3
+    addu    s6, s6, v0
+    j       0x10D650
+    addiu   s3, s3, 2
+
+inline_wide:
+    jal     narrow_advance
+    move    a0, s3
+    addu    s6, s6, v0
+    j       0x10DA94
+    addiu   s3, s3, 2
+
+window_wide:                    ; a0 = kind; s1 is behind the character
+    move    t9, ra
+    jal     0x10DD40
+    nop
+    move    ra, t9
+    j       narrow_advance
+    addiu   a0, s1, -2
 
 half_cells:                     ; a0 = string -> v0 = its width in half cells of 12 pixels, rounded up
     move    t8, ra

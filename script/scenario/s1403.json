@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "ten",
    "jp": "ＧＲＲＲＲＲＲＲＲＲＲＲＲＲ！！！！[n]",
-   "en": ""
+   "en": "GRRRRRRRRRRRRR!!!![n]"
   },
   {
    "id": "000056",
@@ -271,19 +271,19 @@
    "id": "000a01",
    "kind": "place",
    "jp": "興和苑",
-   "en": ""
+   "en": "Kouwaen Garden"
   },
   {
    "id": "000cce",
    "kind": "place",
    "jp": "洞窟内",
-   "en": ""
+   "en": "Inside the Cave"
   },
   {
    "id": "00113a",
    "kind": "caption",
    "jp": "洞窟内",
-   "en": ""
+   "en": "Inside the Cave"
   }
  ]
 }

@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "？[n]",
-   "en": ""
+   "en": "?[n]"
   },
   {
    "id": "0010ca",
@@ -888,7 +888,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "？[n]",
-   "en": ""
+   "en": "?[n]"
   },
   {
    "id": "001c85",
@@ -1825,55 +1825,55 @@
    "id": "003c16",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "003d6a",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0043e2",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "004515",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "004bf6",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "004da9",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0055ac",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "00577c",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "005df0",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   }
  ]
 }

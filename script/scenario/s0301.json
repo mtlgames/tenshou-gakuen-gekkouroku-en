@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・・・・・・[n]",
-   "en": ""
+   "en": "......[n]"
   },
   {
    "id": "000401",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・？[n]",
-   "en": ""
+   "en": "...?[n]"
   },
   {
    "id": "000799",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・・・[n]",
-   "en": ""
+   "en": "......[n]"
   },
   {
    "id": "000b81",
@@ -361,37 +361,37 @@
    "id": "000ede",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000f07",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000f5e",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000f7f",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0010db",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "001155",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "001162",

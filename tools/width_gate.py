@@ -53,6 +53,17 @@ def wrapped(text, width):
     return lines
 
 
+CONDENSED = {"speaker name", "character name", "item name", "skill name", "dictionary name"}
+
+
+def fitted(stem, e):
+    """The English as the build stores it: a name too wide for its box goes into the condensed letters."""
+    box, en = boxes_px.box(stem, e), e["en"]
+    if box and box.group in CONDENSED and en.isascii() and "[" not in en and "%" not in en and font.measure(en) > box.width:
+        return font.condensed(en)
+    return en
+
+
 @cache
 def fixed_strings():
     """{id: bytes} of the executable's strings that can't move (tools/exe.py)."""
@@ -75,6 +86,7 @@ def problems(stem, e):
     codes = [sorted(set(re.findall(r"\[c:[^\]]*\]", t))) for t in (en, jp)]
     if not set(codes[0]) <= set(codes[1]):
         yield f"{where}: [c:..] codes not in the Japanese: {codes[0]}"
+    en = fitted(stem, e)
     size = len(extract.encode(en, e["kind"] == "dlg"))
     if size > (most := min(box.chars, fixed_strings().get(e["id"], 999) if stem == "exe" else 999)):
         yield f"{where}: {size} bytes, room for {most}"

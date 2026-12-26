@@ -185,13 +185,13 @@
    "id": "000a45",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "000a51",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   }
  ]
 }

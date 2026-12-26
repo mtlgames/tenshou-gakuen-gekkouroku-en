@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "00012a",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "0001fb",
@@ -89,7 +89,7 @@
    "id": "0002e1",
    "kind": "place",
    "jp": "校庭",
-   "en": ""
+   "en": "Schoolyard"
   }
  ]
 }

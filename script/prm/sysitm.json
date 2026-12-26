@@ -491,13 +491,13 @@
    "id": "002670",
    "kind": "item",
    "jp": "体練石",
-   "en": ""
+   "en": "Vigor Stone"
   },
   {
    "id": "002677",
    "kind": "item",
    "jp": "体練聖石",
-   "en": ""
+   "en": "Holy Vigor Stone"
   },
   {
    "id": "002680",
@@ -515,13 +515,13 @@
    "id": "002692",
    "kind": "item",
    "jp": "霊翔石",
-   "en": ""
+   "en": "Gen Stone"
   },
   {
    "id": "002699",
    "kind": "item",
    "jp": "霊翔聖石",
-   "en": ""
+   "en": "Holy Gen Stone"
   },
   {
    "id": "0026a2",
@@ -659,13 +659,13 @@
    "id": "0027a8",
    "kind": "item",
    "jp": "雄鈴　紅葉",
-   "en": ""
+   "en": "Maple Bell (M)"
   },
   {
    "id": "0027b3",
    "kind": "item",
    "jp": "雌鈴　桜花",
-   "en": ""
+   "en": "Sakura Bell (F)"
   },
   {
    "id": "0027be",
@@ -677,7 +677,7 @@
    "id": "0027c9",
    "kind": "item",
    "jp": "雌鈴　紫陽花",
-   "en": ""
+   "en": "Ajisai Bell (F)"
   },
   {
    "id": "0027d6",
@@ -1031,13 +1031,13 @@
    "id": "002acc",
    "kind": "item",
    "jp": "体復仙丹",
-   "en": ""
+   "en": "Healing Elixir"
   },
   {
    "id": "002ad5",
    "kind": "item",
    "jp": "体復超仙丹",
-   "en": ""
+   "en": "Full Elixir"
   },
   {
    "id": "002ae0",
@@ -1049,13 +1049,13 @@
    "id": "002ae9",
    "kind": "item",
    "jp": "体復仙水",
-   "en": ""
+   "en": "Healing Water"
   },
   {
    "id": "002af2",
    "kind": "item",
    "jp": "体復超仙水",
-   "en": ""
+   "en": "Full Heal Water"
   },
   {
    "id": "002afd",
@@ -1067,7 +1067,7 @@
    "id": "002b06",
    "kind": "item",
    "jp": "霊昇湯",
-   "en": ""
+   "en": "Gen Tonic"
   },
   {
    "id": "002b0d",
@@ -1079,7 +1079,7 @@
    "id": "002b16",
    "kind": "item",
    "jp": "万能湯",
-   "en": ""
+   "en": "Cure-All Tonic"
   },
   {
    "id": "002b1d",
@@ -1091,7 +1091,7 @@
    "id": "002b26",
    "kind": "item",
    "jp": "攻昇香",
-   "en": ""
+   "en": "Attack Incense"
   },
   {
    "id": "002b2d",
@@ -1103,7 +1103,7 @@
    "id": "002b36",
    "kind": "item",
    "jp": "感昇香",
-   "en": ""
+   "en": "Sense Incense"
   },
   {
    "id": "002b3d",
@@ -1115,7 +1115,7 @@
    "id": "002b46",
    "kind": "item",
    "jp": "防昇香",
-   "en": ""
+   "en": "Defense Incense"
   },
   {
    "id": "002b4d",
@@ -1127,7 +1127,7 @@
    "id": "002b56",
    "kind": "item",
    "jp": "瞬昇香",
-   "en": ""
+   "en": "Speed Incense"
   },
   {
    "id": "002b5d",
@@ -1139,7 +1139,7 @@
    "id": "002b66",
    "kind": "item",
    "jp": "全昇超香",
-   "en": ""
+   "en": "Grand Incense"
   },
   {
    "id": "002b6f",
@@ -1151,7 +1151,7 @@
    "id": "002b7a",
    "kind": "item",
    "jp": "攻退香",
-   "en": ""
+   "en": "Attack Bane"
   },
   {
    "id": "002b81",
@@ -1175,7 +1175,7 @@
    "id": "002b9a",
    "kind": "item",
    "jp": "防退香",
-   "en": ""
+   "en": "Defense Bane"
   },
   {
    "id": "002ba1",
@@ -1187,7 +1187,7 @@
    "id": "002baa",
    "kind": "item",
    "jp": "瞬退香",
-   "en": ""
+   "en": "Speed Bane"
   },
   {
    "id": "002bb1",
@@ -1199,7 +1199,7 @@
    "id": "002bba",
    "kind": "item",
    "jp": "全退超香",
-   "en": ""
+   "en": "Grand Bane"
   },
   {
    "id": "002bc3",
@@ -1211,7 +1211,7 @@
    "id": "002bce",
    "kind": "item",
    "jp": "風魔封煙",
-   "en": ""
+   "en": "Wind Smoke"
   },
   {
    "id": "002bd7",
@@ -1223,7 +1223,7 @@
    "id": "002be0",
    "kind": "item",
    "jp": "風神激砂",
-   "en": ""
+   "en": "Wind God Sand"
   },
   {
    "id": "002be9",
@@ -1235,7 +1235,7 @@
    "id": "002bf2",
    "kind": "item",
    "jp": "火魔封煙",
-   "en": ""
+   "en": "Fire Smoke"
   },
   {
    "id": "002bfb",
@@ -1247,7 +1247,7 @@
    "id": "002c04",
    "kind": "item",
    "jp": "火神激砂",
-   "en": ""
+   "en": "Fire God Sand"
   },
   {
    "id": "002c0d",
@@ -1259,7 +1259,7 @@
    "id": "002c16",
    "kind": "item",
    "jp": "土魔封煙",
-   "en": ""
+   "en": "Earth Smoke"
   },
   {
    "id": "002c1f",
@@ -1271,7 +1271,7 @@
    "id": "002c28",
    "kind": "item",
    "jp": "土神激砂",
-   "en": ""
+   "en": "Earth God Sand"
   },
   {
    "id": "002c31",
@@ -1283,7 +1283,7 @@
    "id": "002c3a",
    "kind": "item",
    "jp": "雷魔封煙",
-   "en": ""
+   "en": "Bolt Smoke"
   },
   {
    "id": "002c43",
@@ -1295,7 +1295,7 @@
    "id": "002c4c",
    "kind": "item",
    "jp": "雷神激砂",
-   "en": ""
+   "en": "Bolt God Sand"
   },
   {
    "id": "002c55",
@@ -1307,7 +1307,7 @@
    "id": "002c5e",
    "kind": "item",
    "jp": "水魔封煙",
-   "en": ""
+   "en": "Water Smoke"
   },
   {
    "id": "002c67",
@@ -1319,7 +1319,7 @@
    "id": "002c70",
    "kind": "item",
    "jp": "水神激砂",
-   "en": ""
+   "en": "Water God Sand"
   },
   {
    "id": "002c79",
@@ -1343,7 +1343,7 @@
    "id": "002c94",
    "kind": "item",
    "jp": "痺身粉末",
-   "en": ""
+   "en": "Numbing Powder"
   },
   {
    "id": "002c9d",
@@ -1355,7 +1355,7 @@
    "id": "002ca6",
    "kind": "item",
    "jp": "乱心粉末",
-   "en": ""
+   "en": "Madness Powder"
   },
   {
    "id": "002caf",
@@ -1367,7 +1367,7 @@
    "id": "002cb8",
    "kind": "item",
    "jp": "清眠粉末",
-   "en": ""
+   "en": "Sleep Powder"
   },
   {
    "id": "002cc1",
@@ -1967,7 +1967,7 @@
    "id": "00394d",
    "kind": "desc",
    "jp": "装備者の体力を上昇させる聖石",
-   "en": ""
+   "en": "Holy stone that raises the[n]wearer's HP."
   },
   {
    "id": "00396a",

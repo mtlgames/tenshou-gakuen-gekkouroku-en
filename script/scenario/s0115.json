@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]ーーー[n]",
-   "en": ""
+   "en": "[c:611700]---[n]"
   },
   {
    "id": "0004cb",
@@ -1117,31 +1117,31 @@
    "id": "002c81",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002cc7",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002d7b",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002e17",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "003644",
    "kind": "place",
    "jp": "ＢＩＴルーム",
-   "en": ""
+   "en": "BIT Room"
   },
   {
    "id": "003741",
@@ -1165,13 +1165,13 @@
    "id": "003d24",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "003e7d",
    "kind": "place",
    "jp": "校門",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "00401e",

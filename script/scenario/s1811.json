@@ -239,13 +239,13 @@
    "id": "000ee6",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "000ef0",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "000f05",

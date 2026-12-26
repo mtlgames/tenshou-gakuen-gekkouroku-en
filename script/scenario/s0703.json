@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "！？[n]",
-   "en": ""
+   "en": "!?[n]"
   },
   {
    "id": "00061d",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "？？？？？？[n]",
-   "en": ""
+   "en": "??????[n]"
   },
   {
    "id": "000769",
@@ -320,13 +320,13 @@
    "id": "000c73",
    "kind": "place",
    "jp": "ＢＩＴルーム",
-   "en": ""
+   "en": "BIT Room"
   },
   {
    "id": "0010d6",
    "kind": "place",
    "jp": "校門",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "0011cb",

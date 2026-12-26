@@ -390,13 +390,13 @@
    "id": "000dfc",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "001064",
    "kind": "place",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "0015c0",
@@ -408,13 +408,13 @@
    "id": "0015d8",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "0015e2",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "0015f7",

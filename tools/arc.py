@@ -94,7 +94,8 @@ def pack(src, dst, perm, replace=None):
 
 def main(argv):
     with open(ISO, "rb") as f:
-        which = argv[1] if argv[0] == "list" and len(argv) > 1 else "out"
+        named = argv[1:2] if argv[0] == "list" else argv[3:4]
+        which = named[0] if named else "out"
         lba = ARCHIVES[which]
         perm = permutation(f)
         found = entries(header(f, lba, perm))

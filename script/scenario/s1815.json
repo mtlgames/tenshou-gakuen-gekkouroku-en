@@ -278,7 +278,7 @@
    "id": "0009ab",
    "kind": "place",
    "jp": "校門",
-   "en": ""
+   "en": "School Gate"
   },
   {
    "id": "000c0e",
@@ -296,13 +296,13 @@
    "id": "000fed",
    "kind": "choice",
    "jp": "はい",
-   "en": ""
+   "en": "Yes"
   },
   {
    "id": "000ff7",
    "kind": "choice",
    "jp": "いいえ",
-   "en": ""
+   "en": "No"
   },
   {
    "id": "00100c",

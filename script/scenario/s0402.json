@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "！[n]",
-   "en": ""
+   "en": "![n]"
   },
   {
    "id": "000bdf",
@@ -404,103 +404,103 @@
    "id": "000e11",
    "kind": "place",
    "jp": "執行部室",
-   "en": ""
+   "en": "Committee Room"
   },
   {
    "id": "000e53",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000ec8",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000ef2",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000f87",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000fda",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000fee",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "00103b",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "00105a",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "00107b",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0010d2",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0010e6",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "001139",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "00115f",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0011ca",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0013d0",
    "kind": "place",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   },
   {
    "id": "0016c2",
    "kind": "caption",
    "jp": "藍碧台",
-   "en": ""
+   "en": "Ranpeki Heights"
   }
  ]
 }

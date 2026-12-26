@@ -4,7 +4,6 @@ usage: python -X utf8 tools/build.py      # -> build/gekkouroku_en.iso
 
 build() with nothing to replace gives the original byte for byte (tests/test_build.py). Run as a program it puts in the
 English of script/, the English font (tools/font.py) and the engine patch (tools/exe.py)."""
-import json
 import os
 import shutil
 import subprocess
@@ -12,10 +11,12 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import arc
+import boxes_px
 import check_rom
 import exe
 import extract
 import font
+import width_gate
 
 ROOT = Path(__file__).resolve().parents[1]
 MKPS2ISO = ROOT / "tools/mkps2iso/mkps2iso-1.1.1-win64"
@@ -66,10 +67,9 @@ def english(texts, work):
 def script_texts():
     """{script/ stem: {id: English}} of everything translated so far."""
     out = {}
-    for path in extract.SCRIPT.rglob("*.json"):
-        found = {e["id"]: e["en"] for e in json.loads(path.read_text(encoding="utf-8"))["entries"] if e["en"]}
-        if found:
-            out[path.relative_to(extract.SCRIPT).with_suffix("").as_posix()] = found
+    for stem, e in boxes_px.entries():
+        if e["en"]:
+            out.setdefault(stem, {})[e["id"]] = width_gate.fitted(stem, e)
     return out
 
 

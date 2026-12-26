@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・[c:610400]？[n]",
-   "en": ""
+   "en": "...[c:610400]?[n]"
   },
   {
    "id": "00004e",
@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "00009e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "0000be",
@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "000128",
@@ -62,14 +62,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "000170",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "000190",
@@ -376,25 +376,25 @@
    "id": "000b69",
    "kind": "name",
    "jp": "男",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000bf4",
    "kind": "name",
    "jp": "男",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000c19",
    "kind": "name",
    "jp": "男",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000c3c",
    "kind": "name",
    "jp": "男",
-   "en": ""
+   "en": "Man"
   }
  ]
 }

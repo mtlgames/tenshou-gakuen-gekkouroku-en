@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import NamedTuple
 
 import arc
+import font
 import scr
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -69,7 +70,8 @@ def encode(text, commands=False):
     def literal(part):
         if "[" in part or "]" in part:
             raise ValueError(f"unknown token in {text!r}")
-        run.extend(part.encode("cp932"))
+        for c in part:
+            run.extend(font.condensed_code(c) if "\ue020" <= c <= "\ue07e" else c.encode("cp932"))
 
     for m in TOKEN.finditer(text):
         literal(text[at : m.start()])

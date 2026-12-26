@@ -389,7 +389,7 @@
    "id": "00605a",
    "kind": "item",
    "jp": "ＣＳＳ",
-   "en": ""
+   "en": "CSS"
   },
   {
    "id": "006061",
@@ -1157,7 +1157,7 @@
    "id": "0065f7",
    "kind": "item",
    "jp": "５コンビＳ",
-   "en": ""
+   "en": "5 Combo S"
   },
   {
    "id": "006602",
@@ -1193,49 +1193,49 @@
    "id": "006645",
    "kind": "item",
    "jp": "インドラの矢",
-   "en": ""
+   "en": "Indra's Arrow"
   },
   {
    "id": "006652",
    "kind": "item",
    "jp": "インドラの炎",
-   "en": ""
+   "en": "Indra's Flame"
   },
   {
    "id": "00665f",
    "kind": "item",
    "jp": "インドラの炎Ⅱ",
-   "en": ""
+   "en": "Indra's Flame II"
   },
   {
    "id": "00666e",
    "kind": "item",
    "jp": "デヴァ",
-   "en": ""
+   "en": "Deva"
   },
   {
    "id": "006675",
    "kind": "item",
    "jp": "デヴァⅡ",
-   "en": ""
+   "en": "Deva II"
   },
   {
    "id": "00667e",
    "kind": "item",
    "jp": "デヴァヤーナ",
-   "en": ""
+   "en": "Devayana"
   },
   {
    "id": "00668b",
    "kind": "item",
    "jp": "インドラ",
-   "en": ""
+   "en": "Indra"
   },
   {
    "id": "006694",
    "kind": "item",
    "jp": "アシュビン",
-   "en": ""
+   "en": "Ashvin"
   },
   {
    "id": "0066a9",
@@ -1577,19 +1577,19 @@
    "id": "006883",
    "kind": "item",
    "jp": "搦手印",
-   "en": ""
+   "en": "Rear Gate Seal"
   },
   {
    "id": "00688a",
    "kind": "item",
    "jp": "必殺搦手印",
-   "en": ""
+   "en": "Killer Gate Seal"
   },
   {
    "id": "006895",
    "kind": "item",
    "jp": "全開搦手印",
-   "en": ""
+   "en": "Full Gate Seal"
   },
   {
    "id": "0068a0",
@@ -1787,7 +1787,7 @@
    "id": "0069d9",
    "kind": "item",
    "jp": "虎尾　裂",
-   "en": ""
+   "en": "Tiger Tail Rend"
   },
   {
    "id": "0069e2",
@@ -1805,13 +1805,13 @@
    "id": "0069fa",
    "kind": "item",
    "jp": "無明　弐",
-   "en": ""
+   "en": "Mumyou II"
   },
   {
    "id": "006a03",
    "kind": "item",
    "jp": "無明　真",
-   "en": ""
+   "en": "True Mumyou"
   },
   {
    "id": "006a0c",
@@ -1823,31 +1823,31 @@
    "id": "006a15",
    "kind": "item",
    "jp": "韋駄天",
-   "en": ""
+   "en": "Idaten"
   },
   {
    "id": "006a1c",
    "kind": "item",
    "jp": "韋駄天　撃",
-   "en": ""
+   "en": "Idaten: Strike"
   },
   {
    "id": "006a27",
    "kind": "item",
    "jp": "韋駄天　撃　弐",
-   "en": ""
+   "en": "Idaten: Strike II"
   },
   {
    "id": "006a36",
    "kind": "item",
    "jp": "毒瓶割",
-   "en": ""
+   "en": "Venom Splitter"
   },
   {
    "id": "006a3d",
    "kind": "item",
    "jp": "毒瓶割　弐",
-   "en": ""
+   "en": "Venom Splitter II"
   },
   {
    "id": "006a48",
@@ -1859,13 +1859,13 @@
    "id": "006a53",
    "kind": "item",
    "jp": "晴眼",
-   "en": ""
+   "en": "Clear Eyes"
   },
   {
    "id": "006a58",
    "kind": "item",
    "jp": "晴眼　恵",
-   "en": ""
+   "en": "Clear Eye Grace"
   },
   {
    "id": "006a61",
@@ -1883,7 +1883,7 @@
    "id": "006a79",
    "kind": "item",
    "jp": "魔狼の一瞥",
-   "en": ""
+   "en": "Wolf's Glare"
   },
   {
    "id": "006a88",
@@ -2003,67 +2003,67 @@
    "id": "006b49",
    "kind": "item",
    "jp": "鱗返",
-   "en": ""
+   "en": "Scale Turn"
   },
   {
    "id": "006b4e",
    "kind": "item",
    "jp": "鱗返　弐",
-   "en": ""
+   "en": "Scale Turn II"
   },
   {
    "id": "006b57",
    "kind": "item",
    "jp": "鱗返　参",
-   "en": ""
+   "en": "Scale Turn III"
   },
   {
    "id": "006b60",
    "kind": "item",
    "jp": "龍痺　抜",
-   "en": ""
+   "en": "Wyrm Draw"
   },
   {
    "id": "006b69",
    "kind": "item",
    "jp": "龍痺　薙",
-   "en": ""
+   "en": "Wyrm Reap"
   },
   {
    "id": "006b72",
    "kind": "item",
    "jp": "龍痺　落",
-   "en": ""
+   "en": "Wyrm Drop"
   },
   {
    "id": "006b7b",
    "kind": "item",
    "jp": "刃風",
-   "en": ""
+   "en": "Blade Wind"
   },
   {
    "id": "006b80",
    "kind": "item",
    "jp": "太刀風",
-   "en": ""
+   "en": "Sword Wind"
   },
   {
    "id": "006b87",
    "kind": "item",
    "jp": "太刀風　弐",
-   "en": ""
+   "en": "Sword Wind II"
   },
   {
    "id": "006b92",
    "kind": "item",
    "jp": "心眼印　閉",
-   "en": ""
+   "en": "Mind's Eye: Shut"
   },
   {
    "id": "006b9d",
    "kind": "item",
    "jp": "心眼印　寂",
-   "en": ""
+   "en": "Mind's Eye: Still"
   },
   {
    "id": "006ba8",
@@ -2099,7 +2099,7 @@
    "id": "006bdb",
    "kind": "item",
    "jp": "風牙",
-   "en": ""
+   "en": "Wind Fang"
   },
   {
    "id": "006be4",
@@ -2249,7 +2249,7 @@
    "id": "006c84",
    "kind": "item",
    "jp": "牙斬",
-   "en": ""
+   "en": "Fang Slash"
   },
   {
    "id": "006c89",
@@ -2273,7 +2273,7 @@
    "id": "006ca0",
    "kind": "item",
    "jp": "牙斬",
-   "en": ""
+   "en": "Fang Slash"
   },
   {
    "id": "006ca5",
@@ -2321,7 +2321,7 @@
    "id": "006cdc",
    "kind": "item",
    "jp": "魂撃",
-   "en": ""
+   "en": "Soul Strike"
   },
   {
    "id": "006ce1",
@@ -2333,7 +2333,7 @@
    "id": "006ce6",
    "kind": "item",
    "jp": "魂撃",
-   "en": ""
+   "en": "Soul Strike"
   },
   {
    "id": "006ceb",
@@ -2345,7 +2345,7 @@
    "id": "006cf0",
    "kind": "item",
    "jp": "魂撃",
-   "en": ""
+   "en": "Soul Strike"
   },
   {
    "id": "006cf5",
@@ -2729,7 +2729,7 @@
    "id": "006eee",
    "kind": "item",
    "jp": "ＢＣＳ",
-   "en": ""
+   "en": "BCS"
   },
   {
    "id": "006ef5",
@@ -2819,13 +2819,13 @@
    "id": "006fe9",
    "kind": "item",
    "jp": "体復仙丹",
-   "en": ""
+   "en": "Healing Elixir"
   },
   {
    "id": "006ff2",
    "kind": "item",
    "jp": "体復超仙丹",
-   "en": ""
+   "en": "Full Elixir"
   },
   {
    "id": "006ffd",
@@ -2837,13 +2837,13 @@
    "id": "007006",
    "kind": "item",
    "jp": "体復仙水",
-   "en": ""
+   "en": "Healing Water"
   },
   {
    "id": "00700f",
    "kind": "item",
    "jp": "体復超仙水",
-   "en": ""
+   "en": "Full Heal Water"
   },
   {
    "id": "00701a",
@@ -2855,7 +2855,7 @@
    "id": "007023",
    "kind": "item",
    "jp": "霊昇湯",
-   "en": ""
+   "en": "Gen Tonic"
   },
   {
    "id": "00702a",
@@ -2867,7 +2867,7 @@
    "id": "007033",
    "kind": "item",
    "jp": "万能湯",
-   "en": ""
+   "en": "Cure-All Tonic"
   },
   {
    "id": "00703a",
@@ -2879,7 +2879,7 @@
    "id": "007043",
    "kind": "item",
    "jp": "攻昇香",
-   "en": ""
+   "en": "Attack Incense"
   },
   {
    "id": "00704a",
@@ -2891,7 +2891,7 @@
    "id": "007053",
    "kind": "item",
    "jp": "感昇香",
-   "en": ""
+   "en": "Sense Incense"
   },
   {
    "id": "00705a",
@@ -2903,7 +2903,7 @@
    "id": "007063",
    "kind": "item",
    "jp": "防昇香",
-   "en": ""
+   "en": "Defense Incense"
   },
   {
    "id": "00706a",
@@ -2915,7 +2915,7 @@
    "id": "007073",
    "kind": "item",
    "jp": "瞬昇香",
-   "en": ""
+   "en": "Speed Incense"
   },
   {
    "id": "00707a",
@@ -2927,7 +2927,7 @@
    "id": "007083",
    "kind": "item",
    "jp": "全昇超香",
-   "en": ""
+   "en": "Grand Incense"
   },
   {
    "id": "00708c",
@@ -2939,7 +2939,7 @@
    "id": "007097",
    "kind": "item",
    "jp": "攻退香",
-   "en": ""
+   "en": "Attack Bane"
   },
   {
    "id": "00709e",
@@ -2963,7 +2963,7 @@
    "id": "0070b7",
    "kind": "item",
    "jp": "防退香",
-   "en": ""
+   "en": "Defense Bane"
   },
   {
    "id": "0070be",
@@ -2975,7 +2975,7 @@
    "id": "0070c7",
    "kind": "item",
    "jp": "瞬退香",
-   "en": ""
+   "en": "Speed Bane"
   },
   {
    "id": "0070ce",
@@ -2987,7 +2987,7 @@
    "id": "0070d7",
    "kind": "item",
    "jp": "全退超香",
-   "en": ""
+   "en": "Grand Bane"
   },
   {
    "id": "0070e0",
@@ -2999,7 +2999,7 @@
    "id": "0070eb",
    "kind": "item",
    "jp": "風魔封煙",
-   "en": ""
+   "en": "Wind Smoke"
   },
   {
    "id": "0070f4",
@@ -3011,7 +3011,7 @@
    "id": "0070fd",
    "kind": "item",
    "jp": "風神激砂",
-   "en": ""
+   "en": "Wind God Sand"
   },
   {
    "id": "007106",
@@ -3023,7 +3023,7 @@
    "id": "00710f",
    "kind": "item",
    "jp": "火魔封煙",
-   "en": ""
+   "en": "Fire Smoke"
   },
   {
    "id": "007118",
@@ -3035,7 +3035,7 @@
    "id": "007121",
    "kind": "item",
    "jp": "火神激砂",
-   "en": ""
+   "en": "Fire God Sand"
   },
   {
    "id": "00712a",
@@ -3047,7 +3047,7 @@
    "id": "007133",
    "kind": "item",
    "jp": "土魔封煙",
-   "en": ""
+   "en": "Earth Smoke"
   },
   {
    "id": "00713c",
@@ -3059,7 +3059,7 @@
    "id": "007145",
    "kind": "item",
    "jp": "土神激砂",
-   "en": ""
+   "en": "Earth God Sand"
   },
   {
    "id": "00714e",
@@ -3071,7 +3071,7 @@
    "id": "007157",
    "kind": "item",
    "jp": "雷魔封煙",
-   "en": ""
+   "en": "Bolt Smoke"
   },
   {
    "id": "007160",
@@ -3083,7 +3083,7 @@
    "id": "007169",
    "kind": "item",
    "jp": "雷神激砂",
-   "en": ""
+   "en": "Bolt God Sand"
   },
   {
    "id": "007172",
@@ -3095,7 +3095,7 @@
    "id": "00717b",
    "kind": "item",
    "jp": "水魔封煙",
-   "en": ""
+   "en": "Water Smoke"
   },
   {
    "id": "007184",
@@ -3107,7 +3107,7 @@
    "id": "00718d",
    "kind": "item",
    "jp": "水神激砂",
-   "en": ""
+   "en": "Water God Sand"
   },
   {
    "id": "007196",
@@ -3131,7 +3131,7 @@
    "id": "0071b1",
    "kind": "item",
    "jp": "痺身粉末",
-   "en": ""
+   "en": "Numbing Powder"
   },
   {
    "id": "0071ba",
@@ -3143,7 +3143,7 @@
    "id": "0071c3",
    "kind": "item",
    "jp": "乱心粉末",
-   "en": ""
+   "en": "Madness Powder"
   },
   {
    "id": "0071cc",
@@ -3155,7 +3155,7 @@
    "id": "0071d5",
    "kind": "item",
    "jp": "清眠粉末",
-   "en": ""
+   "en": "Sleep Powder"
   },
   {
    "id": "0071de",
@@ -3503,37 +3503,37 @@
    "id": "0074ed",
    "kind": "item",
    "jp": "インドラ",
-   "en": ""
+   "en": "Indra"
   },
   {
    "id": "0074f6",
    "kind": "item",
    "jp": "インドラ",
-   "en": ""
+   "en": "Indra"
   },
   {
    "id": "0074ff",
    "kind": "item",
    "jp": "インドラ",
-   "en": ""
+   "en": "Indra"
   },
   {
    "id": "007508",
    "kind": "item",
    "jp": "－－－－－",
-   "en": ""
+   "en": "-----"
   },
   {
    "id": "007513",
    "kind": "item",
    "jp": "－－－－－",
-   "en": ""
+   "en": "-----"
   },
   {
    "id": "00751e",
    "kind": "item",
    "jp": "－－－－－",
-   "en": ""
+   "en": "-----"
   },
   {
    "id": "007529",
@@ -3773,7 +3773,7 @@
    "id": "00771d",
    "kind": "item",
    "jp": "救援",
-   "en": ""
+   "en": "Rescue"
   },
   {
    "id": "007722",
@@ -3785,19 +3785,19 @@
    "id": "007729",
    "kind": "item",
    "jp": "かわす",
-   "en": ""
+   "en": "Dodge"
   },
   {
    "id": "007730",
    "kind": "item",
    "jp": "回復",
-   "en": ""
+   "en": "Healing"
   },
   {
    "id": "007735",
    "kind": "item",
    "jp": "応援",
-   "en": ""
+   "en": "Cheering"
   },
   {
    "id": "00773b",

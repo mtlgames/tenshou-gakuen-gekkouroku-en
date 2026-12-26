@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "001342",
@@ -650,7 +650,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・・・・・・・[n]",
-   "en": ""
+   "en": "......[n]"
   },
   {
    "id": "0014ce",
@@ -712,13 +712,13 @@
    "id": "0016c9",
    "kind": "place",
    "jp": "宝蔵院道場",
-   "en": ""
+   "en": "Houzouin Dojo"
   },
   {
    "id": "00174e",
    "kind": "place",
    "jp": "宝蔵院道場",
-   "en": ""
+   "en": "Houzouin Dojo"
   },
   {
    "id": "001793",

@@ -31,5 +31,13 @@ def test_lint(en, wrong):
     assert any(wrong in f for f in found) if wrong else not found
 
 
+def test_a_wide_name_is_stored_condensed():
+    e = {"id": "000001", "kind": "name", "jp": "若林", "en": "Yuuzaki Ryou"}
+    name = width_gate.fitted("scenario/s0101", e)
+    assert width_gate.font.measure(e["en"]) > 120 >= width_gate.font.measure(name)
+    assert width_gate.extract.encode(name)[:4] == b"\x85\x79\x85\x96"  # Y, u: 0x40 + code - 0x20, one more from 0x7F on
+    assert width_gate.fitted("scenario/s0101", {**e, "en": "Ryou"}) == "Ryou"
+
+
 def test_wraps_like_the_engine():
     assert width_gate.wrapped("one two three", 80) == ["one two", "three"]

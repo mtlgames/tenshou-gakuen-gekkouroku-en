@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "sel",
    "jp": "・・・・・・・・[n]",
-   "en": ""
+   "en": "...[n]"
   },
   {
    "id": "0006b1",
@@ -970,73 +970,73 @@
    "id": "002174",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0021a4",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002230",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002256",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002365",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0024a3",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002553",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0025e3",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002604",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0026a1",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "002751",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "0027e4",
    "kind": "name",
    "jp": "生徒",
-   "en": ""
+   "en": "Student"
   }
  ]
 }

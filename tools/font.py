@@ -1,7 +1,7 @@
 """The English font: proportional Latin glyphs in the half-width cells of sce24i24.gf (docs/re/font.md).
 
-glyphs() -> ({code: 288 glyph bytes}, 128 widths in pixels). The engine patch (asm/text.asm) moves by those widths.
-"""
+Names too wide for their box use a second set, condensed, in the empty row 9 of the kanji grid (codes 85 40 ..).
+The engine patch (asm/text.asm) moves by the widths."""
 import functools
 from pathlib import Path
 
@@ -17,6 +17,9 @@ DIGIT = CELL // 2   # digits keep the original half-cell advance, so number colu
 SPACE = 6
 HEADER = 16
 FIRST_GLYPH = 94 * 94 - 0x21  # glyph index = this + ASCII code
+FIRST_CONDENSED = 8 * 94 - 0x20  # the same for the condensed letters: row 9 of the kanji grid is empty
+NARROW = 0.74
+PRIVATE = 0xE000
 
 # Palette 0 of tensho.ct as (grey, alpha of 128).
 CLUT = [(0, 0), (2, 32), (5, 56), (9, 94), (16, 124), (40, 128), (67, 128), (87, 128), (118, 128), (138, 128),
@@ -43,32 +46,57 @@ def draw(font, char):
     return [index(a, b) for a, b in zip(ink.tobytes(), halo.tobytes())], advance
 
 
+def draw_condensed(font, char):
+    """The same at NARROW of the width; font is four times the size."""
+    ink = Image.new("L", (8 * CELL, 4 * CELL))
+    ImageDraw.Draw(ink).text((4 * LEFT, 4 * BASELINE), char, 255, font, anchor="ls")
+    ink = ink.resize((round(2 * CELL * NARROW), CELL), Image.LANCZOS).crop((0, 0, CELL, CELL))
+    halo = ink.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(0.7))
+    return [index(a, b) for a, b in zip(ink.tobytes(), halo.tobytes())], round(font.getlength(char) / 4 * NARROW + 0.4)
+
+
 @functools.cache
 def glyphs():
-    font = ImageFont.truetype(str(FONT), SIZE)
-    out, widths = {}, [DIGIT] * 128
+    """{glyph index: bytes}, the widths of the ASCII characters and those of their condensed forms."""
+    font, big = (ImageFont.truetype(str(FONT), size) for size in (SIZE, 4 * SIZE))
+    out, widths, narrow = {}, [DIGIT] * 128, [DIGIT] * 128
     for code in range(0x21, 0x7F):
         px, widths[code] = draw(font, chr(code))
-        out[code] = bytes(px[i] | px[i + 1] << 4 for i in range(0, len(px), 2))
-    widths[0x20] = SPACE
-    return out, tuple(widths)
+        out[FIRST_GLYPH + code] = bytes(px[i] | px[i + 1] << 4 for i in range(0, len(px), 2))
+        px, narrow[code] = draw_condensed(big, chr(code))
+        out[FIRST_CONDENSED + code] = bytes(px[i] | px[i + 1] << 4 for i in range(0, len(px), 2))
+    widths[0x20], narrow[0x20] = SPACE, round(SPACE * NARROW)
+    return out, tuple(widths), tuple(narrow)
 
 
 def patch(data):
     """sce24i24.gf with the English glyphs."""
     out = bytearray(data)
-    for code, raw in glyphs()[0].items():
-        at = HEADER + (FIRST_GLYPH + code) * len(raw)
+    for number, raw in glyphs()[0].items():
+        at = HEADER + number * len(raw)
         out[at:at + len(raw)] = raw
     return bytes(out)
 
 
 def widths():
-    return glyphs()[1]
+    """Pixels of each ASCII character, then of its condensed form at 128 + code."""
+    return glyphs()[1] + glyphs()[2]
+
+
+def condensed(text):
+    """The text in the condensed letters, written as private characters (extract.encode stores them)."""
+    return "".join(chr(PRIVATE + ord(c)) for c in text)
+
+
+def condensed_code(char):
+    """The two bytes of a condensed letter: 85 40 + (ASCII - 0x20), without 85 7F."""
+    trail = ord(char) - PRIVATE + 0x20
+    return bytes((0x85, trail + (trail > 0x7E)))
 
 
 @functools.lru_cache(100000)
 def measure(text):
     """Width in pixels of one line as asm/text.asm draws it: a line with no Latin letter keeps half cells."""
     latin = any(c.isascii() and c.isalpha() for c in text)
-    return sum((widths()[ord(c)] if latin else CELL // 2) if c < "\x80" else CELL for c in text)
+    return sum((widths()[ord(c)] if latin else CELL // 2) if c < "\x80" else
+               widths()[128 + ord(c) - PRIVATE] if PRIVATE < ord(c) < PRIVATE + 0x80 else CELL for c in text)

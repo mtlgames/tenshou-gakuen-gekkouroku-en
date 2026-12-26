@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ＺＺＺＺ・・・・・・・[n]",
-   "en": ""
+   "en": "ZZZZ...[n]"
   },
   {
    "id": "000699",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "？[n]",
-   "en": ""
+   "en": "?[n]"
   },
   {
    "id": "000a18",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、[n]",
-   "en": ""
+   "en": "[c:610100],[n]"
   },
   {
    "id": "0010c9",
@@ -618,19 +618,19 @@
    "id": "001695",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "00174d",
    "kind": "place",
    "jp": "ＢＩＴルーム",
-   "en": ""
+   "en": "BIT Room"
   },
   {
    "id": "001961",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "0019f1",
@@ -642,7 +642,7 @@
    "id": "001b6b",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "001c23",
@@ -654,7 +654,7 @@
    "id": "001f21",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "001fd5",
@@ -666,7 +666,7 @@
    "id": "0022af",
    "kind": "place",
    "jp": "廊下",
-   "en": ""
+   "en": "Hallway"
   },
   {
    "id": "00234f",
