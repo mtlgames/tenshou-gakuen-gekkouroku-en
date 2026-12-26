@@ -10,6 +10,13 @@ proven, so a later session doesn't build on a guess:
 
 Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
+| File | Covers |
+|---|---|
+| `archive.md` | `OUT.BIN`/`VOICE.BIN`/`MOVIE.BIN` format and obfuscation, executable, free space |
+| `text.md` | encoding, script bytecode, pointers, where each kind of text lives |
+| `font.md` | the `.gf` fonts |
+| `graphics.md` | Japanese drawn as graphics or burned into video |
+
 ## Disc (verified: `iso9660.py list`, `tests/test_rom.py`)
 
 DVD, 2048-byte sectors, SLPM-66906 (`SYSTEM.CNF`: `BOOT2 = cdrom0:\SLPM_669.06;1`, VER 1.01), mastered 2007-09-19
@@ -23,5 +30,4 @@ DVD, 2048-byte sectors, SLPM-66906 (`SYSTEM.CNF`: `BOOT2 = cdrom0:\SLPM_669.06;1
 | 314729 | 1908258816 | `VOICE.BIN` |
 | 1246496 | 855046144 | `MOVIE.BIN` |
 
-The rest is `IOPRP310.IMG` and the sound, pad and card modules in `MOD/`. The prequel keeps its data in `IMAGE.BIN`
-(`../tenshou-gakuen-gensouroku-en/docs/re/archive.md`); whether `OUT.BIN` has the same format is not checked yet.
+The rest is `IOPRP310.IMG` and the sound, pad and card modules in `MOD/`.
