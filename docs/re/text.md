@@ -52,18 +52,22 @@ it, and the u32 size at offset 4 follows the length.
 speaker (voice file code, `0805m0160bog` -> `bog`), jp, en.
 
 - Scripts: one entry per message window: consecutive `01` text with `6a N reading` (`[r:N:..]`) and `60`/`61`
-  name inserts (`[c:hex]`, guess from context: which name each number prints is unread) between them. `[+]` marks two
-  adjacent `01` commands. A jump target splits a window.
-- `btl/map/*.btl`: every Japanese string is u32 length + string + NUL. No other length or offset field seen
-  (unverified: grow one and boot the battle in phase 5).
+  name inserts (`[c:hex]`) between them. `[+]` marks two adjacent `01` commands. A jump target splits a window.
+  - `[c:60NN00]` (verified in game: 04, 05): hero's family name 00, given name 01, nickname 02 (guess), coins won 03,
+    prize 04, chosen map place 05.
+  - `[c:61NN00]`: what character NN calls the hero: one of his names + a fixed ending (くん, 先輩), both from
+    `embed.bin` by how much NN likes him (verified: a name with its ending prints). NN = the characters in the
+    file's order, from 1 (guess). So the line must read well with a family name, a given name or a nickname there.
+- `btl/map/*.btl`: every Japanese string is u32 length + string + NUL, no other length or offset field (verified: the
+  marker build's longer titles and conditions show).
 - `btl/prm/sys*.dat`: `records x size` bytes, then string pools. sysitm: 300 x 30, u16 name-pool size, names, descs;
   sysskl: 1000 x 24, same; syschr: 100 x 88, names only. Record +0 is the name's u16 offset in its pool, +2 the
   desc's. `sysunt.dat`, `seityou.bin`: no text.
 - CSV (`scr/gekkou`, `gg.bin`, `option.bin`, `embed.bin`): row 0 is column names (left alone), quoted fields hold
-  bare LF. `embed.bin` column 0 is the surname used as a key (guess), left alone. Longer quoted or newly quoted
-  fields are unproven in game.
-- Executable: NUL strings in 0xD6000-0xE7E50, rebuilt in place only; longer English must be moved and the
-  pointers/`lui`+`addiu` pairs repointed (phase 7).
+  bare LF. `embed.bin` column 0 is the surname used as a key (guess), left alone. Longer and newly quoted fields work
+  (verified: marker build).
+- Executable: NUL strings in 0xD6000-0xE7E50. `tools/exe.py` moves longer English to a new segment and repoints its
+  uses; run it to list the few strings that can't move.
 
 Not extracted on purpose:
 - Name-entry character grid, executable ~0xC9000-0xD6000: needs an English name-entry screen (engine work).

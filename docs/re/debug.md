@@ -16,7 +16,28 @@ python -X utf8 tools/skill.py emu.py "rom/<dump>" --out work/qa/warp --script to
 python -X utf8 tools/debug/regen.py [ISO]     # every scene plus the stress save; states and proof shots in work/states
 ```
 
-`--var "AFTER='600 circle*3/150'"` adds presses once the scene is loaded.
+`--var "AFTER='600 circle*3/150'"` adds presses once the scene is loaded. Offsets move in a rebuilt script:
+`tools/debug/offset.py [--marker] s0505_168` gives the scene for the current text (a wrong start is a black screen or a line with its beginning missing). `--var FROM_MENU=1 --state-in S`
+starts from a `titlemenu` state of the same ISO, with no boot.
+
+`extras` opens 月光録モード (title menu, hidden until the game is cleared) with everything unlocked. With nothing
+unlocked the game itself divides by zero at 0x149EA8 (scrollbar of an empty list) and stays black; seen-flags at
+0x1ED0DC8, chapters +0x78. Battle results and message banners: `tools/debug/battle.lua` on a battle savestate.
+
+### Where each kind of text shows (marker build; scenes from a `titlemenu` state)
+
+`bash tools/debug/boxes.sh` plays all of these and leaves the shots `docs/boxes.tsv` names in `work/qa/boxes/`.
+
+| Scene, presses after it | Shows |
+|---|---|
+| `str_` of s0505 0x170, `600 circle*16/100` | briefing of b0502, battle title and conditions, battle; then `battle.lua` with `MODE=11`: results, `MODE=12`: game over |
+| `str_` of s0104, `300 circle*16/100 ...` | tutorial battle: menus, items, skills; then `battle.lua`: banners |
+| `sc_freebattle`, `200 circle 200 circle 200` | chapter caption, floor choice, squad screens (menu: circle; info, gear, skills) |
+| `sc_eye_01`, `600 circle 200 circle 200 up circle 300` | chapter-end menu, save and load |
+| name entry `6b`, `300 circle 100` | name entry; square types, start confirms |
+| `sc_mini_gg`, `sc_shop_s01` | prize draw, shop |
+| `str_` of mini_gg 0x117 with `boxes.lua` `KIND=5`; `str_` of s0101a 0x17e | chosen map place, name with form of address in dialogue |
+| `extras` | album, people, terms, music, sound, puzzle and prize lists |
 
 The game's own leftovers help: `jump_story.dat` is a developer scene-select menu (chapter, then scene), `script_test*`,
 `h_adv_*` / `h_slg_*` (help pages, reached through `sc_help`; alone they end black).

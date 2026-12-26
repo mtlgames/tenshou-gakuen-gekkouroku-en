@@ -17,3 +17,5 @@ D1-D9 are the owner's standing answers, given in the harness prompt on 2026-12-2
 | D7 | 2026-12-26 | Existing saves or savestates | - | None: build the debug tool |
 | D8 | 2026-12-26 | Review agent | agent[:model[:effort]] | `codex`, run with the skill's `review_agent.py` / `vqa.py` |
 | D9 | 2026-12-26 | Shared material | - | Sequel to Tenshou Gakuen Gensouroku: share that project's glossary and context (`../tenshou-gakuen-gensouroku-en/`). A name or term in both games gets one spelling |
+| D10 | 2026-12-27 | Font and message window (default taken by the agent, unattended run) | the game's own 12 px half-width letters, proportional font | Proportional: PT Serif Bold 20 px with the game's outline, digits 12 px so number columns stay aligned. Three lines of dialogue of 456 px instead of two (the room was for readings). Proved in game (`docs/re/font.md`) |
+| D11 | 2026-12-27 | Hero's default name and name entry (default taken by the agent) | - | Family Kusanagi, given Yakumo, nickname Yakumon (the intro card already says "Yakumo Kusanagi"). Entry is Latin only: 8, 8 and 12 letters |

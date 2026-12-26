@@ -9,13 +9,13 @@
   },
   {
    "id": "0001ab",
-   "kind": "title",
+   "kind": "goal",
    "jp": "剣持の制止",
    "en": ""
   },
   {
    "id": "0001be",
-   "kind": "title",
+   "kind": "goal",
    "jp": "%s、夕、剣持の戦闘不能",
    "en": ""
   }

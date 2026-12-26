@@ -5,9 +5,10 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 Sequel to Tenshou Gakuen Gensouroku. Its repo `../tenshou-gakuen-gensouroku-en/` (read-only from here) has the same developer's formats solved: read its `docs/re/`, `tools/`, `asm/` and `glossary.md` before reversing or naming anything, and copy what fits into this repo.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/gekkouroku_en.iso (checks the dump against `rom.sha1` first; no English goes in yet)
+- Build:    `python -X utf8 tools/build.py`  -> build/gekkouroku_en.iso (checks the dump against `rom.sha1` first; puts in the English of `script/`, the font and `asm/text.asm`)
 - Extract:  `python -X utf8 tools/extract.py`  -> script/**.json (keeps English; formats and tokens: `docs/re/text.md`)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
+- Widths:   `python -X utf8 tools/width_gate.py`  (every English line fits its box: `tools/boxes_px.py`, `docs/boxes.tsv`; `--marker` also builds and boots build/marker.iso, where every string shows its id)
 - Smoke:    `python -X utf8 tools/smoke.py build/gekkouroku_en.iso`  (no argument: the original disc)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Debug:    `python -X utf8 tools/debug/regen.py --resume` (every scene from a cold boot; warp and save editor: `docs/re/debug.md`)

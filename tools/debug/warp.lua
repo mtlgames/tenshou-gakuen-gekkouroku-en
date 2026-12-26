@@ -5,9 +5,10 @@
 --   sc_<script>              run out/scr/dat/<script>.dat
 --   str_<script>_<hex off>   string viewer: run <script> up to its first message, then jump to that file offset (the
 --                            offset of the command that shows it, as tools/scr.py lists it)
---   a name in NAMED          config, shop_buy, battle
+--   a name in NAMED          config, shop_buy, battle, extras
 -- --var "AFTER='300 circle down*3/60'": presses after the scene is loaded. A number waits, a button presses,
 --   button*N/GAP presses it N times.
+-- --var FROM_MENU=1 with --state-in <state saved by SCENE='titlemenu' on the same ISO>: skips the boot.
 -- SCENE_FLAG/SCENE_VAL (scene_states.py): logs SCENE_OK/SCENE_FAIL; OK also needs the warp to have happened.
 
 local PLAY = 0x1330e8    -- the loader is about to read the script named in PATH
@@ -36,11 +37,19 @@ local NAMED = {
   config = { "titlemenu", "200 down down circle 200" },
   shop_buy = { "sc_shop_s01", "600 down circle 200" },
   battle = { "str_s0104_28c1", "600 circle*20/150" },
+  extras = { "titlemenu", "200 down down circle 300" },
 }
 
 local spec = tostring(SCENE or "")
 local after = AFTER
-if NAMED[spec] then spec, after = NAMED[spec][1], NAMED[spec][2] end
+if spec == "extras" then  -- the title menu hides the entries whose bits are set in s3: 8 is Extras, there once the game is cleared
+  L.on_exec(0x182478, function() pcsx2.set_reg("s3", 4) end)
+  L.on_exec(0x186408, function()  -- everything in them seen; with nothing unlocked the game divides by zero (0x149ea8)
+    for a = 0x1ed0dc8, 0x1ed0e57 do pcsx2.write8(a, 0xff) end
+    pcsx2.write8(0x1ed0e40, 18)  -- chapters
+  end)
+end
+if NAMED[spec] then spec, after = NAMED[spec][1], NAMED[spec][2] .. " " .. (AFTER or "") end
 local script, offset = spec:match("^str_(.+)_(%x+)$")
 script = script or spec:match("^sc_(.+)$")
 if spec ~= "" and spec ~= "title" and spec ~= "titlemenu" and not script then error("warp.lua: no scene " .. spec) end
@@ -94,8 +103,10 @@ if spec == "title" then
 elseif spec ~= "" then
   -- title, then no formatted card: slot 1, don't format, start without saving
   -- --var CARD=1 with --sav <formatted card without game data>: create it instead
-  press(seq(CARD and "1600 start 260 circle 200 circle 160 up 20 circle 900 circle 360"
-    or "1600 start 260 circle 160 circle 160 circle 160 up 20 circle 360"))
+  if not FROM_MENU then
+    press(seq(CARD and "1600 start 260 circle 200 circle 160 up 20 circle 900 circle 360"
+      or "1600 start 260 circle 160 circle 160 circle 160 up 20 circle 360"))
+  end
   if script then press(seq("circle 700")) end
   press(seq(tostring(after or "")))
 end

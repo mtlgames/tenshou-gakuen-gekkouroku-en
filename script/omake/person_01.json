@@ -3,13 +3,13 @@
  "entries": [
   {
    "id": "000054",
-   "kind": "table",
+   "kind": "name",
    "jp": "姫宮　伊織",
    "en": ""
   },
   {
    "id": "000060",
-   "kind": "table",
+   "kind": "profile",
    "jp": "月詠学院　学院長[n][n][n][n][n]５月３１日生[n]双子座／ＡＢ型",
    "en": ""
   },
@@ -33,13 +33,13 @@
   },
   {
    "id": "0002ea",
-   "kind": "table",
+   "kind": "name",
    "jp": "若林　誠",
    "en": ""
   },
   {
    "id": "0002f4",
-   "kind": "table",
+   "kind": "profile",
    "jp": "天照館高等学校[n]執行部顧問[n]二年弐組担任[n][n][n]５月３０日生[n]双子座／ＡＢ型",
    "en": ""
   },
@@ -63,13 +63,13 @@
   },
   {
    "id": "00045b",
-   "kind": "table",
+   "kind": "name",
    "jp": "木ノ下　陽子",
    "en": ""
   },
   {
    "id": "000469",
-   "kind": "table",
+   "kind": "profile",
    "jp": "月詠学院[n]購買部勤務[n][n][n][n]８月２８日生[n]乙女座／Ａ型",
    "en": ""
   },
@@ -87,13 +87,13 @@
   },
   {
    "id": "000604",
-   "kind": "table",
+   "kind": "name",
    "jp": "水守　香奈",
    "en": ""
   },
   {
    "id": "000610",
-   "kind": "table",
+   "kind": "profile",
    "jp": "月詠学院　普通科[n]２年Ｂ組　担任[n][n][n][n]１１月２５日生[n]射手座／Ｏ型",
    "en": ""
   },
@@ -117,13 +117,13 @@
   },
   {
    "id": "0007c4",
-   "kind": "table",
+   "kind": "name",
    "jp": "京羅樹　崇志",
    "en": ""
   },
   {
    "id": "0007d2",
-   "kind": "table",
+   "kind": "profile",
    "jp": "月詠学院[n]ＳＧコース[n]専任教官[n][n][n]６月１４日生[n]双子座／Ｏ型",
    "en": ""
   },
@@ -147,13 +147,13 @@
   },
   {
    "id": "00094e",
-   "kind": "table",
+   "kind": "name",
    "jp": "鳳翔　凛",
    "en": ""
   },
   {
    "id": "000958",
-   "kind": "table",
+   "kind": "profile",
    "jp": "神祇庁[n]専任審議官[n][n][n][n]９月１２日生[n]乙女座／Ａ型",
    "en": ""
   },
@@ -171,13 +171,13 @@
   },
   {
    "id": "000b86",
-   "kind": "table",
+   "kind": "name",
    "jp": "帝　梨訶",
    "en": ""
   },
   {
    "id": "000b90",
-   "kind": "table",
+   "kind": "profile",
    "jp": "赤坂神宮　巫女[n][n][n][n][n]１２月３１日生[n]山羊座／Ｂ型",
    "en": ""
   },
@@ -195,13 +195,13 @@
   },
   {
    "id": "000c12",
-   "kind": "table",
+   "kind": "name",
    "jp": "伊地知　幹夫",
    "en": ""
   },
   {
    "id": "000c20",
-   "kind": "table",
+   "kind": "profile",
    "jp": "月詠学院　普通科[n]２年Ｂ組[n][n][n][n]１０月２２日生[n]天秤座／ＡＢ型",
    "en": ""
   },
@@ -213,13 +213,13 @@
   },
   {
    "id": "000cfe",
-   "kind": "table",
+   "kind": "name",
    "jp": "御神　晃",
    "en": ""
   },
   {
    "id": "000d08",
-   "kind": "table",
+   "kind": "profile",
    "jp": "月詠学院　普通科[n]１年Ｂ組　副担任[n]ＳＧコース[n]教師兼任[n][n]７月４日生[n]蟹座／Ｏ型",
    "en": ""
   },
@@ -243,13 +243,13 @@
   },
   {
    "id": "000eef",
-   "kind": "table",
+   "kind": "name",
    "jp": "紫上　結奈",
    "en": ""
   },
   {
    "id": "000efb",
-   "kind": "table",
+   "kind": "profile",
    "jp": "紫上家別邸にて、[n](rubi@ちっきょちゅう@3)蟄居中[n][n][n][n]２月１９日生[n]魚座／Ａ型",
    "en": ""
   },
@@ -273,13 +273,13 @@
   },
   {
    "id": "0010eb",
-   "kind": "table",
+   "kind": "name",
    "jp": "一之瀬　伽月",
    "en": ""
   },
   {
    "id": "0010f9",
-   "kind": "table",
+   "kind": "profile",
    "jp": "菊宮堂代理店長[n][n][n][n][n]７月２２日生[n]獅子座／Ｂ型",
    "en": ""
   },
@@ -291,13 +291,13 @@
   },
   {
    "id": "001204",
-   "kind": "table",
+   "kind": "name",
    "jp": "那須乃　美沙紀",
    "en": ""
   },
   {
    "id": "001214",
-   "kind": "table",
+   "kind": "profile",
    "jp": "天照館高等学校[n]教官[n](rubi@ごう@1)郷(rubi@じ@1)司(rubi@そばやく@2)側役[n][n][n]８月２２日生[n]獅子座／ＡＢ型",
    "en": ""
   },
@@ -315,13 +315,13 @@
   },
   {
    "id": "001435",
-   "kind": "table",
+   "kind": "name",
    "jp": "宝蔵院　鼎",
    "en": ""
   },
   {
    "id": "001441",
-   "kind": "table",
+   "kind": "profile",
    "jp": "宝蔵院道場師範[n][n][n][n][n]４月１８日生[n]牡羊座／Ａ型",
    "en": ""
   },
@@ -345,13 +345,13 @@
   },
   {
    "id": "0015e7",
-   "kind": "table",
+   "kind": "name",
    "jp": "真田　琴音",
    "en": ""
   },
   {
    "id": "0015f3",
-   "kind": "table",
+   "kind": "profile",
    "jp": "大学生[n][n][n][n][n]１２月１１日生[n]射手座／Ｏ型",
    "en": ""
   },
@@ -369,13 +369,13 @@
   },
   {
    "id": "001730",
-   "kind": "table",
+   "kind": "name",
    "jp": "石見　隼人",
    "en": ""
   },
   {
    "id": "00173c",
-   "kind": "table",
+   "kind": "profile",
    "jp": "天照館高等学校[n]教官[n]学年主任[n]（第二学年）[n][n]１１月６日生[n]蠍座／Ｏ型",
    "en": ""
   },
@@ -387,13 +387,13 @@
   },
   {
    "id": "001828",
-   "kind": "table",
+   "kind": "name",
    "jp": "山吹　夏子",
    "en": ""
   },
   {
    "id": "001834",
-   "kind": "table",
+   "kind": "profile",
    "jp": "天照館高等学校[n]教官[n]学年主任[n]（第三学年）[n][n]３月２４日生[n]牡羊座／Ｂ型",
    "en": ""
   },
@@ -405,13 +405,13 @@
   },
   {
    "id": "0018ee",
-   "kind": "table",
+   "kind": "name",
    "jp": "大津　勝彦",
    "en": ""
   },
   {
    "id": "0018fa",
-   "kind": "table",
+   "kind": "profile",
    "jp": "天照郷　郷司[n][n][n][n][n][n]",
    "en": ""
   },
@@ -423,13 +423,13 @@
   },
   {
    "id": "001a3e",
-   "kind": "table",
+   "kind": "name",
    "jp": "鷹取　祥悟",
    "en": ""
   },
   {
    "id": "001a4a",
-   "kind": "table",
+   "kind": "profile",
    "jp": "鎮守人[n][n][n][n][n]３月１日生[n]魚座／Ｂ型",
    "en": ""
   },
@@ -453,13 +453,13 @@
   },
   {
    "id": "001c3f",
-   "kind": "table",
+   "kind": "name",
    "jp": "飛河　薙",
    "en": ""
   },
   {
    "id": "001c49",
-   "kind": "table",
+   "kind": "profile",
    "jp": "[n][n][n][n][n]３月３日生[n]魚座／Ｂ型",
    "en": ""
   },
@@ -471,13 +471,13 @@
   },
   {
    "id": "001d0e",
-   "kind": "table",
+   "kind": "name",
    "jp": "伊波　飛鳥",
    "en": ""
   },
   {
    "id": "001d19",
-   "kind": "table",
+   "kind": "profile",
    "jp": "不明",
    "en": ""
   },
@@ -495,13 +495,13 @@
   },
   {
    "id": "001e7f",
-   "kind": "table",
+   "kind": "name",
    "jp": "九条　綾人",
    "en": ""
   },
   {
    "id": "001e8b",
-   "kind": "table",
+   "kind": "profile",
    "jp": "不明[n][n][n][n][n]５月３日生[n]牡牛座／Ｏ型",
    "en": ""
   },

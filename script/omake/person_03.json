@@ -3,13 +3,13 @@
  "entries": [
   {
    "id": "000054",
-   "kind": "table",
+   "kind": "name",
    "jp": "白面",
    "en": ""
   },
   {
    "id": "000059",
-   "kind": "table",
+   "kind": "profile",
    "jp": "鬼王",
    "en": ""
   },
@@ -27,13 +27,13 @@
   },
   {
    "id": "0002c8",
-   "kind": "table",
+   "kind": "name",
    "jp": "呉羽",
    "en": ""
   },
   {
    "id": "0002cd",
-   "kind": "table",
+   "kind": "profile",
    "jp": "上級天魔",
    "en": ""
   },
@@ -57,13 +57,13 @@
   },
   {
    "id": "0003ef",
-   "kind": "table",
+   "kind": "name",
    "jp": "羅生",
    "en": ""
   },
   {
    "id": "0003f4",
-   "kind": "table",
+   "kind": "profile",
    "jp": "鬼王",
    "en": ""
   },
@@ -81,13 +81,13 @@
   },
   {
    "id": "000602",
-   "kind": "table",
+   "kind": "name",
    "jp": "大嶽丸",
    "en": ""
   },
   {
    "id": "000609",
-   "kind": "table",
+   "kind": "profile",
    "jp": "鬼王",
    "en": ""
   },

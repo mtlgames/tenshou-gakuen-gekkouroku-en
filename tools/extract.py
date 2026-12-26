@@ -187,7 +187,8 @@ def battle_map(data):
         n = struct.unpack_from("<I", data, at)[0]
         raw = data[at + 4 : at + 3 + n]
         if 2 < n <= 256 and at + 4 + n <= len(data) and data[at + 3 + n] == 0 and 0 not in raw and japanese(raw):
-            spans.append(Span(at, at + 4 + n, chars(raw), "title", "len32"))
+            # name of the battle, how to win, how to lose
+            spans.append(Span(at, at + 4 + n, chars(raw), "goal" if spans else "title", "len32"))
             at += 4 + n
         else:
             at += 1
@@ -232,16 +233,17 @@ def table(data, records, size, fields, sized):
 CSV_FIELD = re.compile(rb'("(?:[^"]|"")*"|[^,\r\n]*)(,|\r\n|\n|$)')
 
 
-def csv(data, keys=()):
-    """keys: columns the game looks up rather than draws."""
+def csv(data, keys=(), header=1, kinds=None):
+    """keys: columns the game looks up rather than draws; header: rows of column names; kinds: {column: kind}."""
     spans, row, column = [], 0, 0
     for m in CSV_FIELD.finditer(data):
         start, end = m.span(1)
         quoted = m[1].startswith(b'"')
         if quoted:
             start, end = start + 1, end - 1
-        if row and column not in keys and japanese(data[start:end]):
-            spans.append(Span(start, end, chars(data[start:end]), "table", "csv" if quoted else "bare"))
+        if row >= header and column not in keys and japanese(data[start:end]):
+            kind = (kinds or {}).get(column, "table")
+            spans.append(Span(start, end, chars(data[start:end]), kind, "csv" if quoted else "bare"))
         row, column = (row, column + 1) if m[2] == b"," else (row + 1, 0)
     return spans, lambda out, moved: None
 
@@ -251,6 +253,7 @@ def csv(data, keys=()):
 EXE_BASE = 0xFF000  # address = file offset + this
 # Menus, system and save messages. Below 0xD6000 is the name-entry character grid (engine work, docs/re/text.md).
 EXE_TEXT = (0xD6000, 0xE7E50)
+EXE_DRAWN = {0xDF990, 0xDF9A0, 0xE66F0, 0xE7778, 0xE79A8, 0xE79B8}  # look like the printf lines, but are on screen
 NUL_TEXT = re.compile(rb"(?:[\x81-\x9f\xe0-\xfc][\x40-\x7e\x80-\xfc]|[\x20-\x7e\x0a\x0d])+(?=\x00)")
 KANA = re.compile(r"[぀-ヿ]")
 
@@ -277,7 +280,7 @@ def executable(data):
         if not JAPANESE.search(text.strip()) or re.search("[-]", text):
             continue
         # a printf line of the developers; a lone character nothing points at is data that happens to decode
-        if start not in pointed and (text.endswith("\n") or sum(ord(c) > 0x7F for c in text) < 2):
+        if start not in pointed and start not in EXE_DRAWN and (text.endswith("\n") or sum(ord(c) > 0x7F for c in text) < 2):
             continue
         spans.append(Span(start, end, chars(data[start:end]), "menu", "fixed"))
     return spans, lambda out, moved: None
@@ -347,7 +350,15 @@ def classify(name):
         return (lambda data: table(data, *TABLES[stem])), f"prm/{stem}"
     if name == "scr/img/embed.bin":
         return (lambda data: csv(data, keys=(0,))), "omake/embed"
-    if folder in ("scr/gekkou", "scr/mini/gg", "scr/opt") and ext == "bin":
+    if name == "scr/opt/option.bin":  # the names of the options are drawn from a picture
+        return (lambda data: csv(data, keys=(0,), header=0)), "omake/option"
+    if name == "scr/mini/gg/gg.bin":
+        return (lambda data: csv(data, kinds={1: "name"})), "omake/gg"
+    if folder == "scr/gekkou" and stem.startswith("person"):
+        return (lambda data: csv(data, kinds={2: "name", 3: "profile"})), f"omake/{stem}"
+    if folder == "scr/gekkou" and stem.startswith("term"):
+        return (lambda data: csv(data, kinds={2: "name"})), f"omake/{stem}"
+    if folder == "scr/gekkou" and ext == "bin":
         return csv, f"omake/{stem}"
     return None
 

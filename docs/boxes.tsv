@@ -1,0 +1,54 @@
+# Every box text is drawn in, measured in the marker build (tools/marker.py). Columns: group, wrap, line_max, shot, note.
+# tools/width_gate.py owns the widths (px; budgets in tools/boxes_px.py, repeated in the notes).
+# Shots are gitignored: bash tools/debug/boxes.sh makes them again.
+dialogue	px		work/qa/boxes/battle/f001800.png	450 px, 3 lines; three lines; the arrow for the next page is at 455 px
+choice	px		work/qa/boxes/battle/f002640.png	456 px
+place name	px		work/qa/boxes/name/f000360.png	216 px; plate that slides in
+speaker name	px		work/qa/boxes/address/f001140.png	120 px
+chapter place	px		work/qa/boxes/sv3/f002400.png	216 px; in a save slot; 18 bytes in the save
+battle title	px		work/qa/boxes/battle/f000960.png	560 px
+battle condition	px		work/qa/boxes/battle/f000960.png	330 px
+character name	px		work/qa/boxes/win/f001440.png	96 px
+item name	px		work/qa/boxes/shop/f001920.png	168 px
+skill name	px		work/qa/boxes/sq4/f000330.png	168 px
+description	px		work/qa/boxes/shop/f001920.png	264 px, 2 lines
+album title	px		work/qa/boxes/album/f000240.png	480 px
+music title	px		work/qa/boxes/bgm/f000400.png	300 px
+extras text	px		work/qa/boxes/term/f000480.png	456 px; pages of two lines under the list, wrapped as in the Japanese
+extras name	px		work/qa/boxes/term/f000320.png	360 px; list of terms
+dictionary name	px		work/qa/boxes/person/f000320.png	170 px; list of people
+profile	px		work/qa/boxes/person/f000320.png	200 px, 10 lines; ten lines beside the list
+form of address	px		work/qa/boxes/address/f001140.png	76 px; after the hero's name in a line of dialogue
+phrase	px		work/qa/boxes/prizes/f000840.png	456 px
+prize name	px		work/qa/boxes/prizes/f000840.png	144 px; overhangs its white plate by 8 px a side at 144, as the Japanese may
+config help	px		work/qa/boxes/config/f000420.png	456 px
+config test	px		work/qa/boxes/config/f000420.png	300 px
+battle menu	px		work/qa/boxes/turn/f000120.png	120 px
+battle question	px		work/qa/boxes/turn/f000450.png	400 px
+battle message	px		work/qa/boxes/msg/f000030.png	456 px
+stat message	px		work/qa/boxes/msg/f000090.png	200 px; unit's name, stat, change: three strings on one line
+stat name	px		work/qa/boxes/msg/f000090.png	100 px
+result menu	px		work/qa/boxes/lose/f000400.png	120 px; game over
+result label	px		work/qa/boxes/win/f001710.png	96 px
+result number	px		work/qa/boxes/win/f001650.png	220 px
+menu help	px		work/qa/boxes/extras/f003540.png	560 px
+equipment slot	px		work/qa/boxes/sq3/f000330.png	168 px
+map place	px		work/qa/boxes/place/f000300.png	192 px; name forced into a line made for a prize, so that line runs over
+question	px		work/qa/boxes/sq1/f000570.png	456 px
+name prompt	px		work/qa/boxes/nm/f000570.png	560 px
+name label	px		work/qa/boxes/nm/f000570.png	110 px
+name menu	px		work/qa/boxes/name/f000840.png	48 px
+condition	px		work/qa/boxes/sq2/f000240.png	120 px; the label only; the condition after it is battle condition
+yes or no	px		work/qa/boxes/turn/f000450.png	72 px
+squad menu	px		work/qa/boxes/sq1/f000060.png	96 px
+squad text	px		work/qa/boxes/likes/f000030.png	240 px; panel forced (boxes.lua)
+squad info	px		work/qa/boxes/sq2/f000240.png	165 px
+shop message	px		work/qa/boxes/shop/f001380.png	456 px
+card message	px		work/qa/boxes/eye/f001500.png	560 px
+save slot	px		work/qa/boxes/eye/f001500.png	130 px; inside card messages
+save chapter	px		work/qa/boxes/sv3/f002400.png	110 px
+save level	px		work/qa/boxes/sv3/f002400.png	130 px
+extras menu	px		work/qa/boxes/extras/f003540.png	120 px
+chapter name	px		work/qa/boxes/extras/f003540.png	120 px
+extras locked	px		work/qa/boxes/lock1/f000840.png	240 px
+floor label	px		work/qa/boxes/free/f001120.png	72 px

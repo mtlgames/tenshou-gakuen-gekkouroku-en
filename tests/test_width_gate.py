@@ -1,0 +1,35 @@
+"""Every string has a box, the marker build's text fills it without tripping the lint, and the lint sees what is wrong."""
+import sys
+from pathlib import Path
+
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.append(str(ROOT / "tools"))
+import arc  # noqa: E402
+import boxes_px  # noqa: E402
+import marker  # noqa: E402
+import width_gate  # noqa: E402
+
+pytestmark = pytest.mark.skipif(not Path(arc.ISO).exists(), reason="no dump in rom/")
+
+
+def test_marker_text_fits_its_boxes():
+    bad = []
+    for stem, e in boxes_px.entries():
+        if boxes_px.box(stem, e):
+            bad += width_gate.problems(stem, {**e, "en": marker.marker(stem, e)})
+    assert not bad, "\n".join(bad[:20])
+
+
+@pytest.mark.parametrize("en, wrong", [
+    ("Fine.[n]", ""), ("Fine.", "[n] at the end"), ("a[n]b[n]c[n]d[n]", "4 lines"),
+    ("Far too wide for a single line of the message window of this game[n]", "pixels wide"), ("%s[n]", "%-codes"),
+    ("[c:6001]Hi[n]", "not in the Japanese"), ("\n".join("i" * 64 for _ in range(3)).replace("\n", "[n]") + "[n]", "bytes")])
+def test_lint(en, wrong):
+    found = list(width_gate.problems("scenario/s0101", {"id": "000001", "kind": "dlg", "jp": "あ[n]", "en": en}))
+    assert any(wrong in f for f in found) if wrong else not found
+
+
+def test_wraps_like_the_engine():
+    assert width_gate.wrapped("one two three", 80) == ["one two", "three"]

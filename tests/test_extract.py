@@ -72,9 +72,10 @@ def test_no_japanese_outside_the_spans(sources):
                              and not any(s.start <= at < s.end or s.start <= start < s.end for s in spans)]
             else:
                 table = by_name[name][1].startswith(("omake/",))
+                table &= name != "scr/opt/option.bin"  # no column names; column 0 is not drawn
                 first = data.index(b"\r\n") if table else 0  # a CSV's first row is the column names
                 left += [(name, *run) for run in outside(data, spans, first)
-                         if name != "scr/img/embed.bin"  # column 0 is the surname, used as a key
+                         if name not in ("scr/img/embed.bin", "scr/opt/option.bin")  # column 0 is a key
                          or data[data.rfind(b"\n", 0, int(run[0], 16)) + 1 : int(run[0], 16)].count(b",")]
         else:
             left += [(name, at, run) for at, run in outside(data, [])

@@ -3,7 +3,7 @@
  "entries": [
   {
    "id": "000021",
-   "kind": "table",
+   "kind": "name",
    "jp": "精霊信仰",
    "en": ""
   },
@@ -15,7 +15,7 @@
   },
   {
    "id": "0000ef",
-   "kind": "table",
+   "kind": "name",
    "jp": "伊達の余興",
    "en": ""
   },

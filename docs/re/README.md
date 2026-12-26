@@ -14,7 +14,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 |---|---|
 | `archive.md` | `OUT.BIN`/`VOICE.BIN`/`MOVIE.BIN` format and obfuscation, executable, free space |
 | `text.md` | encoding, script bytecode, pointers, where each kind of text lives |
-| `font.md` | the `.gf` fonts |
+| `font.md` | the `.gf` fonts, drawing routines, text windows, backlog, hero's names |
 | `graphics.md` | Japanese drawn as graphics or burned into video |
 | `debug.md` | warp, string viewer, save format, script dispatcher addresses |
 
