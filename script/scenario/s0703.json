@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "その途中で、天魔の巣の存在が[n]明らかになった。[n]",
-   "en": "And along the way, they turned up a tenma[n]nest.[n]"
+   "en": "And along the way, they turned up a[n]tenma nest.[n]"
   },
   {
    "id": "0001d0",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あぁ、鎮守人の一人が中を偵察したけど[n]中は奴らで満員御礼や。[n]",
-   "en": "Yep. One of the shizumori scouted the inside,[n]and those critters have got themselves a full[n]house.[n]"
+   "en": "Yep. One of the shizumori scouted the[n]inside, and those critters have got[n]themselves a full house.[n]"
   },
   {
    "id": "0003fe",
@@ -104,21 +104,21 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "今回は、鎮守人の方と共同での[n]ミッションですか？[n]",
-   "en": "Will this be a joint mission with the[n]shizumori?[n]"
+   "en": "Will this be a joint mission with[n]the shizumori?[n]"
   },
   {
    "id": "0004a2",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "いや、本命の現場が別にみつかってな。[n]そっちに鎮守人連中は集まっとる。[n]",
-   "en": "Nah, they found the real hot spot someplace[n]else. That's where the shizumori folks are[n]gatherin'.[n]"
+   "en": "Nah, they found the real hot spot[n]someplace else. That's where the shizumori[n]folks are gatherin'.[n]"
   },
   {
    "id": "0004ff",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ただ、こっちも放置しておくわけには[n]いかんからなぁ。[n]",
-   "en": "Only thing is, we can't just leave this one be,[n]either.[n]"
+   "en": "Only thing is, we can't just leave this one[n]be, either.[n]"
   },
   {
    "id": "00054a",

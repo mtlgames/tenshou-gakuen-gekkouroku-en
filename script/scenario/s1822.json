@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それが良いですよ[c:610a00]。[n]ね、教官もそう思いますよね。[n]",
-   "en": "You should do that, [c:610a00]![n]Right? You think so too, don't you,[n]Instructor?[n]"
+   "en": "You should do that,[n][c:610a00]! Right? You think[n]so too, don't you, Instructor?[n]"
   },
   {
    "id": "0001de",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それは矛盾なのではないかと[n]考えてしまいます。[n]",
-   "en": "I can't help wondering whether that isn't a[n]contradiction.[n]"
+   "en": "I can't help wondering whether that isn't[n]a contradiction.[n]"
   },
   {
    "id": "000690",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。[n]",
-   "en": "Yes, let's see...[n]"
+   "en": "Yes, well...[n]"
   },
   {
    "id": "00079c",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "僕にもっと力があればと[n]今でも思っていますよ。[n]",
-   "en": "Even now, I think to myself, if only I had been[n]stronger.[n]"
+   "en": "Even now, I think to myself, if only I had[n]been stronger.[n]"
   },
   {
    "id": "000986",

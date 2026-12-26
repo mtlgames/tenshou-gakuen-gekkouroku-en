@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あぁーーーこんなところに[n]やっといましたぁ・・・[n]",
-   "en": "Aaaaah! There you aaare, I finally found[n]you...[n]"
+   "en": "Aaaaah! There you aaare, I finally[n]found you...[n]"
   },
   {
    "id": "000061",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あっちこっち、[n]さがしまわっちゃいましたよー[n]",
-   "en": "so I went looking here, there and[n]everywheeere![n]"
+   "en": "so I went looking here, there[n]and everywheeere![n]"
   },
   {
    "id": "000103",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え・・・えぇーー？？？[n]な、な、なんですかぁ？？？？[n]",
-   "en": "Huh...? Whaaaat??? Wh-Wh-What are you[n]saaaying????[n]"
+   "en": "Huh...? Whaaaat??? Wh-Wh-What are[n]you saaaying????[n]"
   },
   {
    "id": "000292",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生とー生徒なんだからぁーー[n]",
-   "en": "I mean, I'm your teacherrr, and you're my[n]studeeent...[n]"
+   "en": "I mean, I'm your teacherrr, and you're[n]my studeeent...[n]"
   },
   {
    "id": "000574",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ずいぶんとニヤけてるなぁ、[n][c:610100]。[n]",
-   "en": "That's some goofy grin you've got there,[n][c:610100].[n]"
+   "en": "That's some goofy grin you've got[n]there, [c:610100].[n]"
   },
   {
    "id": "000677",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]は、そんな子じゃないと[n]先生知ってましたー[n]",
-   "en": "Teacher kneeew you weren't that kind of boy,[n][c:611700]![n]"
+   "en": "Teacher kneeew you weren't that kind of[n]boy, [c:611700]![n]"
   },
   {
    "id": "0007bb",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ふぅ、亮、おまえの幼なじみらしいよ。[n]",
-   "en": "Haah... Ryou, he is your childhood friend, all[n]right.[n]"
+   "en": "Haah... Ryou, he is your childhood friend,[n]all right.[n]"
   },
   {
    "id": "0008ff",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "きゃっ！ご、ごめんなさい・・・[n]何か悪いことしましたぁ？[n]",
-   "en": "Eek! I-I'm sorry... Did I do something[n]wrooong?[n]"
+   "en": "Eek! I-I'm sorry... Did I do[n]something wrooong?[n]"
   },
   {
    "id": "000a74",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え・・・ごめんなさい、[n]なにか気にさわった？[n]",
-   "en": "Oh... I'm sorry, did I say something to upset[n]you?[n]"
+   "en": "Oh... I'm sorry, did I say something to[n]upset you?[n]"
   },
   {
    "id": "000b6d",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え？え？え？えぇぇーーーー[n]どうしたんですかぁーー？[n]",
-   "en": "Huh? Huh? Huh? Whaaaaat!? What's the[n]matterrr?[n]"
+   "en": "Huh? Huh? Huh? Whaaaaat!? What's[n]the matterrr?[n]"
   },
   {
    "id": "000c3d",
@@ -370,21 +370,21 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おまえの幼なじみって、[n]ちょっと変わってるな。[n]",
-   "en": "This childhood friend of yours is a little[n]peculiar.[n]"
+   "en": "This childhood friend of yours is a[n]little peculiar.[n]"
   },
   {
    "id": "000d0f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーん、おれも時々わかんなくなる[n]ことがある。[n]",
-   "en": "Yeahhh, sometimes even I can't figure him[n]out.[n]"
+   "en": "Yeahhh, sometimes even I can't figure[n]him out.[n]"
   },
   {
    "id": "000d54",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え？え？え？えぇぇーーーー[n]どうしたんですかぁーー？[n]",
-   "en": "Huh? Huh? Huh? Whaaaaat!? What's the[n]matterrr?[n]"
+   "en": "Huh? Huh? Huh? Whaaaaat!? What's[n]the matterrr?[n]"
   },
   {
    "id": "000d9f",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "とりあえず、よろしくねー[c:611700]。[n]",
-   "en": "Well, anywaaay, it's nice to meet you,[n][c:611700].[n]"
+   "en": "Well, anywaaay, it's nice to meet[n]you, [c:611700].[n]"
   },
   {
    "id": "000fa3",

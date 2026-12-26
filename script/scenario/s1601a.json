@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やあ、七瀬さん。[n]寄り道？[n]",
-   "en": "Hello, Nanase-san. Taking the long way[n]home?[n]"
+   "en": "Hello, Nanase-san. Taking the long[n]way home?[n]"
   },
   {
    "id": "000088",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道文もそんなようなこと[n]言ってたな。[n]",
-   "en": "Michifumi was saying something like that[n]too.[n]"
+   "en": "Michifumi was saying something like[n]that too.[n]"
   },
   {
    "id": "000171",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうなんだ。[n]わたしはわりと信じる方だけど・・[n]",
-   "en": "Oh, okay. I'm kind of the type who believes in[n]it...[n]"
+   "en": "Oh, okay. I'm kind of the type who believes[n]in it...[n]"
   },
   {
    "id": "000398",
@@ -118,28 +118,28 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いい予感が当たってほしいよ、うん。[n]",
-   "en": "It's the good feelings I want to turn out right.[n]Yeah.[n]"
+   "en": "It's the good feelings I want to turn out[n]right. Yeah.[n]"
   },
   {
    "id": "000413",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そういえば、クリスマスの前にも[n][c:610f00]とここで話したね。[n]",
-   "en": "Come to think of it, we talked here before[n]Christmas too, didn't we,[n][c:610f00]?[n]"
+   "en": "Come to think of it, we talked[n]here before Christmas too, didn't[n]we, [c:610f00]?[n]"
   },
   {
    "id": "000462",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よく会うね、わたし達。[n]",
-   "en": "We sure run into each other a lot, you and[n]me.[n]"
+   "en": "We sure run into each other a lot, you[n]and me.[n]"
   },
   {
    "id": "000490",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、なんだそりゃ。[n]聞いてないぞ。[n]",
-   "en": "Whoa, what's this? Nobody told me about[n]that.[n]"
+   "en": "Whoa, what's this? Nobody told me[n]about that.[n]"
   },
   {
    "id": "0004c9",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれの見ていないところで[n]由紀ちゃんになにをした！[n]",
-   "en": "What did you do to Yuki-chan while I wasn't[n]looking!?[n]"
+   "en": "What did you do to Yuki-chan while I[n]wasn't looking!?[n]"
   },
   {
    "id": "000723",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、[n]こういう冗談やめてよ！[n]",
-   "en": "[c:610f00], don't make jokes like[n]that![n]"
+   "en": "[c:610f00], don't make jokes[n]like that![n]"
   },
   {
    "id": "0007ec",

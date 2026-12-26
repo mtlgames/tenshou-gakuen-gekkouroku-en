@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "き・・気が付いた、気が付いたんだね！[n][c:610f00]！！[n]",
-   "en": "Y-You're awake... You're really awake![n][c:610f00]!![n]"
+   "en": "Y-You're awake... You're really[n]awake! [c:610f00]!![n]"
   },
   {
    "id": "000106",
@@ -90,14 +90,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "目を覚ませって言ってるだろう！[n][c:610100]！[n]",
-   "en": "I'm telling you to wake up, dammit![n][c:610100]![n]"
+   "en": "I'm telling you to wake up,[n]dammit! [c:610100]![n]"
   },
   {
    "id": "00033a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]・・・おまえ・・・[n]目、覚ましたのか・・？[n]",
-   "en": "Hey, [c:610100]... Dude... are you[n]awake...?[n]"
+   "en": "Hey, [c:610100]... Dude... are[n]you awake...?[n]"
   },
   {
    "id": "000387",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "冗談はやめろよ・・・[n]目をあけろよ、[c:610200]。[n]",
-   "en": "This isn't funny... Open your eyes,[n][c:610200].[n]"
+   "en": "This isn't funny... Open your[n]eyes, [c:610200].[n]"
   },
   {
    "id": "0004a7",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "もう・・・[n]心配させるんじゃないわよ・・[n]",
-   "en": "Honestly... Don't you make me worry like[n]that...[n]"
+   "en": "Honestly... Don't you make me worry[n]like that...[n]"
   },
   {
    "id": "000707",
@@ -237,14 +237,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ダメダメダメ！！そんなのダメだよ！[n][c:610600]！！！[n]",
-   "en": "No, no, NO!! You can't, you just can't![n][c:610600]!!![n]"
+   "en": "No, no, NO!! You can't, you just[n]can't! [c:610600]!!![n]"
   },
   {
    "id": "0007f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・・え？[c:610600]・・・・？[n]ホントに？[c:610600]！！[n]",
-   "en": "...Huh? [c:610600]...? For real?[n][c:610600]!![n]"
+   "en": "...Huh? [c:610600]...? For[n]real? [c:610600]!![n]"
   },
   {
    "id": "00083a",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よかったぁ、目を覚ましてくれたよ！！[n]",
-   "en": "I'm so glaaad! You woke up! You really woke[n]up!![n]"
+   "en": "I'm so glaaad! You woke up! You really[n]woke up!![n]"
   },
   {
    "id": "0008a8",
@@ -293,14 +293,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]・・・[n]戻ってきてくれたんですね。[n]",
-   "en": "[c:610800]... You came back to[n]me.[n]"
+   "en": "[c:610800]... You came back[n]to me.[n]"
   },
   {
    "id": "0009bb",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "うれしいです・・・[n]ちゃんと戻ってきてくれたんですね、[n]",
-   "en": "I am so happy... You really did come back to[n]me.[n]"
+   "en": "I am so happy... You really did come back[n]to me.[n]"
   },
   {
    "id": "000a08",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "でも良かったわ。[n]おかえり、[c:610900]。[n]",
-   "en": "But I am glad. Welcome back,[n][c:610900].[n]"
+   "en": "But I am glad. Welcome[n]back, [c:610900].[n]"
   },
   {
    "id": "000b75",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "もう一度笑ってください・・[n][c:610b00]。[n]",
-   "en": "Please, smile for me once more...[n][c:610b00].[n]"
+   "en": "Please, smile for me once[n]more... [c:610b00].[n]"
   },
   {
    "id": "000dff",
@@ -461,14 +461,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "やっと目を覚ましたのかよ。[n]ずいぶん、待たされたぜ。[n]",
-   "en": "So you're finally up, huh? You sure kept us[n]waiting.[n]"
+   "en": "So you're finally up, huh? You sure kept[n]us waiting.[n]"
   },
   {
    "id": "000f75",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "よおし、みんな。[n]これで、全[r:2:ミッション]作戦終了だ。[n]",
-   "en": "Okay, everybody. That's all missions[n]complete.[n]"
+   "en": "Okay, everybody. That's all[n]missions complete.[n]"
   },
   {
    "id": "000fc5",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "目覚めのキスでもいるって言うんじゃ[n]ないだろうな？[n]",
-   "en": "Don't tell me you require a kiss to awaken[n]you![n]"
+   "en": "Don't tell me you require a kiss to[n]awaken you![n]"
   },
   {
    "id": "001224",
@@ -608,7 +608,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ほな、これでやっと一件落着やな。[n]",
-   "en": "Guess that finally wraps the whole thing up,[n]then.[n]"
+   "en": "Guess that finally wraps the whole thing[n]up, then.[n]"
   },
   {
    "id": "00142f",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "まったく、手間をかけさせるんじゃ[n]ないわよ、[c:611400]。[n]",
-   "en": "Honestly, don't put me to so much trouble,[n][c:611400].[n]"
+   "en": "Honestly, don't put me to so much[n]trouble, [c:611400].[n]"
   },
   {
    "id": "00155d",
@@ -664,7 +664,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "はいはい。[n]とりあえずは、全員無事。[n]",
-   "en": "Yeah, yeah. Anyway, for now, everybody's[n]safe.[n]"
+   "en": "Yeah, yeah. Anyway, for now,[n]everybody's safe.[n]"
   },
   {
    "id": "00160b",
@@ -762,7 +762,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "だ、大丈夫？[n]先生がわかる？[n]",
-   "en": "A-Are you okay? Do you know who Teacher[n]is?[n]"
+   "en": "A-Are you okay? Do you know who[n]Teacher is?[n]"
   },
   {
    "id": "001904",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "non",
    "jp": "・・・さぁ、目を覚ますんだ・・・・・[n][c:610e00]・・・・[n]",
-   "en": "...Come, it is time to wake up...[n][c:610e00]...[n]"
+   "en": "...Come, it is time to wake[n]up... [c:610e00]...[n]"
   },
   {
    "id": "001c8d",
@@ -888,7 +888,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "き……気が付いた、気が付いたんだね！[n][c:610f00]！！[n]",
-   "en": "Y-You're awake... You're awake, aren't you![n][c:610f00]!![n]"
+   "en": "Y-You're awake... You're awake, aren't[n]you! [c:610f00]!![n]"
   },
   {
    "id": "001d15",
@@ -1000,7 +1000,7 @@
    "kind": "dlg",
    "speaker": "non",
    "jp": "・・・・・[n]・・[c:611600]・・[n]",
-   "en": "...[n]...[c:611600]...[n]"
+   "en": "... ...[c:611600]...[n]"
   },
   {
    "id": "0020c4",

@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、今日もがんばろうね。[n]それじゃ、またあとで。[n]",
-   "en": "Yup, let's do our best today too! Okay, see you[n]later![n]"
+   "en": "Yup, let's do our best today too! Okay, see[n]you later![n]"
   },
   {
    "id": "000141",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのね、光、昨日、[n][c:610600]にあげようと思って、[n]",
-   "en": "So, um, [c:610600], there's[n]something Hikaru wanted to give you, so[n]yesterday...[n]"
+   "en": "So, um, [c:610600], there's[n]something Hikaru wanted to give you,[n]so yesterday...[n]"
   },
   {
    "id": "000439",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "夜遅くまでそれ作ってたから、[n]眠くて・・[n]",
-   "en": "I was up till really late making that, so I'm[n]sleepy...[n]"
+   "en": "I was up till really late making that, so[n]I'm sleepy...[n]"
   },
   {
    "id": "0005b5",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんかつい安心しちゃって、[n]ぐーぐー寝ちゃったぁ。[n]",
-   "en": "I guess I just felt so safe, I went and fell fast[n]asleeeep.[n]"
+   "en": "I guess I just felt so safe, I went and fell[n]fast asleeeep.[n]"
   },
   {
    "id": "000705",
@@ -347,7 +347,7 @@
    "id": "001156",
    "kind": "dlg",
    "jp": "『バインドリング』を装備した。[n]",
-   "en": "Equipped the Bind Ring.[n]"
+   "en": "Equipped the Binding Ring.[n]"
   },
   {
    "id": "0011bb",

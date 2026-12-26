@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "先輩後輩とはいえ、それはちょっと[n]気安いかな。[n]",
-   "en": "I may be your senpai, but isn't that a touch[n]familiar?[n]"
+   "en": "I may be your senpai, but isn't that a[n]touch familiar?[n]"
   },
   {
    "id": "0003bb",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それとも、この[r:4:ぼうごけっかい]防護結界を張ったのは[n]君かい？[n]",
-   "en": "Or was it you who put up this protective[n]barrier?[n]"
+   "en": "Or was it you who put up this[n]protective barrier?[n]"
   },
   {
    "id": "00051f",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "人の身の鎮守人たちが取り残された。[n]",
-   "en": "and the shizumori, being human, were left[n]trapped.[n]"
+   "en": "and the shizumori, being human, were[n]left trapped.[n]"
   },
   {
    "id": "000c9e",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "人の身の鎮守人たちが取り残された。[n]",
-   "en": "and the shizumori, being human, were left[n]trapped.[n]"
+   "en": "and the shizumori, being human, were[n]left trapped.[n]"
   },
   {
    "id": "000e6c",

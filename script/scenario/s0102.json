@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、おまえの幼なじみって[n]言ってたやつか？[n]",
-   "en": "Ah. The one you said was your childhood[n]friend?[n]"
+   "en": "Ah. The one you said was your[n]childhood friend?[n]"
   },
   {
    "id": "0000eb",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[r:3:てんしょうかん]天照館高等学校執行部顧問、[n][r:3:わかばやしまこと]若林誠です。[n]",
-   "en": "I'm Makoto Wakabayashi, adviser to the[n]Executive Committee of Tenshoukan High[n]School.[n]"
+   "en": "I'm Makoto Wakabayashi, adviser to the[n]Executive Committee of Tenshoukan[n]High School.[n]"
   },
   {
    "id": "0002b3",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "登記やら、引き継ぎやら、[n]お金の問題やら…[n]",
-   "en": "The registration, the handover, the money[n]problems...[n]"
+   "en": "The registration, the handover, the[n]money problems...[n]"
   },
   {
    "id": "00044f",

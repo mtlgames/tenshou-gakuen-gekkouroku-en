@@ -55,14 +55,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お偉方にたてついたせいで、[n]ここで謹慎中のはずなんだが・・[n]",
-   "en": "She stood up to the bigwigs, so she's supposed[n]to be under house arrest here...[n]"
+   "en": "She stood up to the bigwigs, so she's supposed[n]to be confined here...[n]"
   },
   {
    "id": "0001d6",
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "なんだ、君たちは。[n]ここになにか用かね。[n]",
-   "en": "Who are you people? Have you some business[n]here?[n]"
+   "en": "Who are you people? Have you some[n]business here?[n]"
   },
   {
    "id": "000215",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、すみません、[n]あの、なにか問題でも？[n]",
-   "en": "Oh, excuse us. Um, is there some sort of[n]problem?[n]"
+   "en": "Oh, excuse us. Um, is there some sort[n]of problem?[n]"
   },
   {
    "id": "000274",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "外出は出来ぬし、[n]面会も許されておらん。[n]",
-   "en": "She may not go out, nor is she permitted any[n]visitors.[n]"
+   "en": "She may not go out, nor is she permitted[n]any visitors.[n]"
   },
   {
    "id": "0003d0",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（騒ぎを起こすと面倒になる・・[n]ここは引くのが賢明だ。）[n]",
-   "en": "(If we cause a scene, it will only make[n]trouble... The wise thing to do here is[n]withdraw.)[n]"
+   "en": "(If we cause a scene, it will only[n]make trouble... The wise thing to do[n]here is withdraw.)[n]"
   },
   {
    "id": "00050d",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "人に会いに来た。[n]通させてもらうぞ。[n]",
-   "en": "I came to see someone. You will let me[n]through.[n]"
+   "en": "I came to see someone. You will let[n]me through.[n]"
   },
   {
    "id": "000ce7",
@@ -531,21 +531,21 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "あ、あの・・総代。[n]少し、誤解があります。[n]",
-   "en": "Um... President. There seems to be a slight[n]misunderstanding.[n]"
+   "en": "Um... President. There seems to be a[n]slight misunderstanding.[n]"
   },
   {
    "id": "0010e1",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "あ、もう総代ではありませんね。[n]",
-   "en": "Oh, you are not the President anymore, are[n]you?[n]"
+   "en": "Oh, you are not the President anymore,[n]are you?[n]"
   },
   {
    "id": "001117",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "でも・・・[n]やっぱり総代でいいですか？[n]",
-   "en": "But... may I go on calling you President after[n]all?[n]"
+   "en": "But... may I go on calling you President[n]after all?[n]"
   },
   {
    "id": "001154",
@@ -699,7 +699,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "総代は後ろに倒れるくらい[n]ふんぞり返ってるのが似合います。[n]",
-   "en": "What suits you, President, is throwing out[n]your chest until you nearly topple over[n]backward.[n]"
+   "en": "What suits you, President, is throwing[n]out your chest until you nearly topple[n]over backward.[n]"
   },
   {
    "id": "001617",
@@ -713,14 +713,14 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "わたしのことなら[n]お気遣いなく。[n]",
-   "en": "Please, do not trouble yourself on my[n]account.[n]"
+   "en": "Please, do not trouble yourself on[n]my account.[n]"
   },
   {
    "id": "00166e",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "わたしはここで、[n]楽しく過ごしていました。[n]",
-   "en": "I have been spending my time here quite[n]happily.[n]"
+   "en": "I have been spending my time here[n]quite happily.[n]"
   },
   {
    "id": "0016af",
@@ -769,7 +769,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "いままでも、これからも、[n]総代はそういう方であるはずです。[n]",
-   "en": "That is the kind of person you have always[n]been, President, and the kind you always will[n]be.[n]"
+   "en": "That is the kind of person you have always[n]been, President, and the kind you always[n]will be.[n]"
   },
   {
    "id": "00188e",

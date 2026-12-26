@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "理緒が戻ってくるんで、[n]迎えにいったらしい。[n]",
-   "en": "Rio is coming back, so he went to pick her up,[n]apparently.[n]"
+   "en": "Rio is coming back, so he went to pick her[n]up, apparently.[n]"
   },
   {
    "id": "00027c",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒と昴生と光、それから操さんだ。[n]",
-   "en": "Rio, Kousei, Hikaru, and then there's[n]Misao-san.[n]"
+   "en": "Rio, Kousei, Hikaru, and then[n]there's Misao-san.[n]"
   },
   {
    "id": "0003f2",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "神祇庁の要請で[r:3:ごふうせき]御封石っていうのを[n]調査に行ってるらしい。[n]",
-   "en": "The Divine Affairs Agency asked them to[n]investigate something called a Seal Stone, it[n]seems.[n]"
+   "en": "The Divine Affairs Agency asked them to[n]investigate something called a Seal Stone,[n]it seems.[n]"
   },
   {
    "id": "00049b",
@@ -160,14 +160,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "操さんや昴生はまだわかるが、なんで[n]光まで遠征組で僕が居残り組なんだ。[n]",
-   "en": "Misao-san and Kousei I can understand, but[n]why does even Hikaru get to go while I'm kept[n]behind?[n]"
+   "en": "Misao-san and Kousei I can understand, but[n]why does even Hikaru get to go while I'm[n]kept behind?[n]"
   },
   {
    "id": "000530",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは、居残り組同士仲良くやろうや。[n]",
-   "en": "Ha ha ha! C'mon, us leftovers gotta stick[n]together.[n]"
+   "en": "Ha ha ha! C'mon, us leftovers gotta[n]stick together.[n]"
   },
   {
    "id": "00056c",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなこと言ってる場合じゃねぇよ。[n]行こうぜ！なぁ[c:610100]。[n]",
-   "en": "Dude, this is no time for that! Let's go! C'mon,[n][c:610100]![n]"
+   "en": "Dude, this is no time for that! Let's go![n]C'mon, [c:610100]![n]"
   },
   {
    "id": "000927",

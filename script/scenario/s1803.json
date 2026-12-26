@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "人柱、生け贄、多くの名で同族の命を[n]差し出す。[n]",
-   "en": "you offer up the lives of your own kind, and[n]many are the names you give it: human pillar,[n]sacrifice...[n]"
+   "en": "you offer up the lives of your own kind, and[n]many are the names you give it: human[n]pillar, sacrifice...[n]"
   },
   {
    "id": "00010c",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "貴様の力は、人間のものではなく[n]我らのものに近い。[n]",
-   "en": "Your power is no human's. It is nearer to our[n]own.[n]"
+   "en": "Your power is no human's. It is nearer to[n]our own.[n]"
   },
   {
    "id": "0001d3",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "誰が、[c:610100]を生け贄にするって[n]言ったんだよ。[n]",
-   "en": "Who the hell said we were gonna sacrifice[n][c:610100]!?[n]"
+   "en": "Who the hell said we were gonna[n]sacrifice [c:610100]!?[n]"
   },
   {
    "id": "0002a5",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "右に同じく。[n]",
-   "en": "I echo the one on my right.[n]"
+   "en": "Likewise.[n]"
   },
   {
    "id": "000427",

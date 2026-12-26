@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あのね、僕はそういう冗談は[n]あまり得意ではなくて・・[n]",
-   "en": "Look, I'm not terribly good with jokes of that[n]sort...[n]"
+   "en": "Look, I'm not terribly good with declarations[n]of love, even in jest...[n]"
   },
   {
    "id": "00018c",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、いや、手伝ってくれるのは[n]うれしいけど・・・[n]",
-   "en": "Yes, well, I'm glad that you're willing to help,[n]but...[n]"
+   "en": "Yes, well, I'm glad that you're willing to[n]help, but...[n]"
   },
   {
    "id": "000207",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この図書館、ＳＧコースの学生用に[n]その手の資料が充実してるんだ。[n]",
-   "en": "This library has a fine collection of such[n]material, for the benefit of the SG course[n]students.[n]"
+   "en": "This library has a fine collection of such[n]material, for the benefit of the SG[n]course students.[n]"
   },
   {
    "id": "0004b6",

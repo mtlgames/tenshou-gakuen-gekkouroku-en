@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "待ってたよーー交代でしょ？[n]もう、お腹へって、へって・・・[n]",
-   "en": "I've been waiting for youuu! It's time to[n]switch, right? I'm so hungry, I'm sooo[n]hungry...[n]"
+   "en": "I've been waiting for youuu! It's time[n]to switch, right? I'm so hungry, I'm[n]sooo hungry...[n]"
   },
   {
    "id": "0002be",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、がんばってね[n][c:610600]、桔梗ちゃん。[n]",
-   "en": "Okay, good luck, [c:610600],[n]Kikyou-chan![n]"
+   "en": "Okay, good luck,[n][c:610600], Kikyou-chan![n]"
   },
   {
    "id": "000398",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "難敵だな。[n]いえ、[r:2:とも]強敵と言うべきかもしれない。[n]",
-   "en": "A formidable foe. No... perhaps I ought to say,[n]a foe worthy of the name of friend.[n]"
+   "en": "A formidable foe. Nay... perhaps I ought to[n]say, a worthy friend.[n]"
   },
   {
    "id": "000478",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "えぇ、[c:610b00]も[n]覚えていてくれたか。[n]",
-   "en": "Yes. So you remember it too,[n][c:610b00].[n]"
+   "en": "Yes. So you remember it[n]too, [c:610b00].[n]"
   },
   {
    "id": "000679",
@@ -195,14 +195,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:610b00]のツッコミはややキツイ。[n]",
-   "en": "Your retorts are a trifle harsh,[n][c:610b00].[n]"
+   "en": "Your retorts are a trifle[n]harsh, [c:610b00].[n]"
   },
   {
    "id": "000730",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "さて、冗談はここまでにして[n]本題に入ります。[n]",
-   "en": "Now then. Enough jesting. I shall come to the[n]point.[n]"
+   "en": "Now then. Enough jesting. I shall come to[n]the point.[n]"
   },
   {
    "id": "000773",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "何かの力を感じることも多く[n]それは殺気やその[r:1:たぐい]類と思っていた。[n]",
-   "en": "...I would often sense some kind of power. I[n]took it for bloodlust, or something of that[n]sort.[n]"
+   "en": "...I would often sense some kind of power.[n]I took it for bloodlust, or something of[n]that sort.[n]"
   },
   {
    "id": "000851",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "それを期待され集められた苗子とは言え[n][c:610b00]は突然に験力に目覚め[n]",
-   "en": "Naeko are gathered in the hope of just that.[n]Even so, your gen power awoke all at once,[n][c:610b00]...[n]"
+   "en": "Naeko are gathered in the hope of just[n]that. Even so, your gen power awoke all at[n]once, [c:610b00]...[n]"
   },
   {
    "id": "0008f3",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "逃げてしまっても良いと思っている。[n]",
-   "en": "I believe it would be all right for you to run[n]away.[n]"
+   "en": "I believe it would be all right for you to[n]run away.[n]"
   },
   {
    "id": "000a23",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "そのような言葉は、おいそれと[n]口にするようなものではなく[n]",
-   "en": "Words such as those are not to be uttered[n]lightly...[n]"
+   "en": "Words such as those are not to be[n]uttered lightly...[n]"
   },
   {
    "id": "000ac9",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "我が身には不足なものも、[n]余分なものもなし。[n]",
-   "en": "Nothing in me is lacking. Nothing in me is in[n]excess.[n]"
+   "en": "Nothing in me is lacking. Nothing in me is[n]in excess.[n]"
   },
   {
    "id": "000d8d",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "全て晴らしてもらえるかと思って[n]いたが。[n]",
-   "en": "...along with the one that hangs over my[n]heart.[n]"
+   "en": "...along with the one that hangs over[n]my heart.[n]"
   },
   {
    "id": "000f83",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたしは、わたしの気持ちも想いも[n]全てを込めて・・・[n]",
-   "en": "With all my feelings, with all that is in my[n]heart...[n]"
+   "en": "With all my feelings, with all that is in[n]my heart...[n]"
   },
   {
    "id": "00102c",

@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "でも、どうして天照館の人たちが？[n]",
-   "en": "But why are the people from Tenshoukan[n]here?[n]"
+   "en": "But why are the people from[n]Tenshoukan here?[n]"
   },
   {
    "id": "0000a8",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代、南宮京香です。[n]",
-   "en": "I am Kyouka Nanguu, President of the[n]Executive Committee of Tenshoukan High[n]School.[n]"
+   "en": "I am Kyouka Nanguu, President of the[n]Executive Committee of Tenshoukan[n]High School.[n]"
   },
   {
    "id": "000125",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ただ、長老衆の賛同は得られなかった[n]ため今回は独断での行動です。[n]",
-   "en": "Um, the Elders wouldn't give their approval,[n]though, so this time we acted on our own[n]authority.[n]"
+   "en": "Um, the Elders wouldn't give their[n]approval, though, so this time we acted on[n]our own authority.[n]"
   },
   {
    "id": "000322",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんだか、むずかしくて[n]よくわかんないなぁ。[n]",
-   "en": "That's all sooo complicated. I don't really get[n]it.[n]"
+   "en": "That's all sooo complicated. I don't really[n]get it.[n]"
   },
   {
    "id": "000486",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "別働隊がいたようですね。[n]あの鬼王を倒すので精一杯でしたが・・[n]",
-   "en": "It seems there was a second group. We had[n]our hands full just defeating that Demon[n]King...[n]"
+   "en": "It seems there was a second group. We[n]had our hands full just defeating that[n]Demon King...[n]"
   },
   {
    "id": "0006c6",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "あぁ、大嶽丸という名の鬼王。[n]",
-   "en": "Ah. A Demon King by the name of[n]Ootakemaru.[n]"
+   "en": "Ah. A Demon King by the name[n]of Ootakemaru.[n]"
   },
   {
    "id": "0007bf",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "退魔班が倒した鬼王らとは、比べものに[n]ならないほど強い力を持った鬼。[n]",
-   "en": "A demon of such power that the Demon Kings[n]the squad defeated do not even begin to[n]compare.[n]"
+   "en": "A demon of such power that the Demon[n]Kings the squad defeated do not even begin[n]to compare.[n]"
   },
   {
    "id": "00081a",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "秘密が漏れれば天魔に利することになる。[n]神祇庁の中でも[r:5:トップシークレット]最重要機密だった。[n]",
-   "en": "Had the secret leaked, the tenma would have[n]profited. Even within the Agency, it was top[n]secret.[n]"
+   "en": "Had the secret leaked, the tenma would[n]have profited. Even within the Agency, it[n]was top secret.[n]"
   },
   {
    "id": "00090f",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "えっと、みなさん二年なんですか？[n]あ、僕は今一年です。[n]",
-   "en": "Um, are you all second-years? Oh, I'm a[n]first-year![n]"
+   "en": "Um, are you all second-years? Oh, I'm[n]a first-year![n]"
   },
   {
    "id": "000cc9",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あのチョコレート売ってるお店よ。[n]",
-   "en": "To that shop! The one that sells chocolate![n]"
+   "en": "To the shop! The one that sells[n]that chocolate![n]"
   },
   {
    "id": "00106a",

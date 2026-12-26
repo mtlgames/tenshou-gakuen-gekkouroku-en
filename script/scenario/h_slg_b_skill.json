@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－技[n]①技カテゴリーアイコン[n]",
-   "en": "Briefing Screen (Skill)[n]1. Skill Category Icons[n]"
+   "en": "Briefing Screen (Skill) 1. Skill Category Icons[n]"
   },
   {
    "id": "000047",
    "kind": "dlg",
    "jp": "【操作】Ｌ１ボタン⇔Ｒ１ボタン[n]キャラ選択[n]",
-   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
+   "en": "Controls: L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "00007e",
@@ -29,7 +29,7 @@
    "id": "0000e9",
    "kind": "dlg",
    "jp": "技の種別は５種類で、[n]画面左から[n]",
-   "en": "There are five kinds. From left to right, they[n]are[n]"
+   "en": "There are five kinds. From left to right,[n]they are[n]"
   },
   {
    "id": "000116",
@@ -41,13 +41,13 @@
    "id": "00015a",
    "kind": "dlg",
    "jp": "ブリーフィング－技[n]②技番号／総数[n]",
-   "en": "Briefing Screen (Skill)[n]2. Skill Number / Total[n]"
+   "en": "Briefing Screen (Skill) 2. Skill Number / Total[n]"
   },
   {
    "id": "000189",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "0001a4",
@@ -59,13 +59,13 @@
    "id": "0001ec",
    "kind": "dlg",
    "jp": "ブリーフィング－技[n]③技リスト[n]",
-   "en": "Briefing Screen (Skill)[n]3. Skill List[n]"
+   "en": "Briefing Screen (Skill) 3. Skill List[n]"
   },
   {
    "id": "000217",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]技選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select skill[n]"
+   "en": "Controls: Up / Down buttons: Select skill[n]"
   },
   {
    "id": "00024c",
@@ -89,19 +89,19 @@
    "id": "000305",
    "kind": "dlg",
    "jp": "ブリーフィング－技[n]④技詳細[n]",
-   "en": "Briefing Screen (Skill)[n]4. Skill Details[n]"
+   "en": "Briefing Screen (Skill) 4. Skill Details[n]"
   },
   {
    "id": "00032e",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]技選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select skill[n]"
+   "en": "Controls: Up / Down buttons: Select skill[n]"
   },
   {
    "id": "000363",
    "kind": "dlg",
    "jp": "選択している技の詳細を表しています[n]効：効力／攻撃、回復等　験：消費験力[n]",
-   "en": "Shows the details of the selected skill.[n]Pow: power (attack, healing, etc.)[n]Gen: gen power used[n]"
+   "en": "Shows the details of the selected skill. Pow:[n]power (attack, healing, etc.) Gen: gen[n]power used[n]"
   },
   {
    "id": "0003b8",

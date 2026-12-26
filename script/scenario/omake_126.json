@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "もう危険な場面へ自ら足を[n]踏み入れる必要もありませんし、[n]",
-   "en": "You no longer have to step into danger[n]yourself,[n]"
+   "en": "You no longer have to step into[n]danger yourself,[n]"
   },
   {
    "id": "000492",
@@ -174,14 +174,14 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "からかわないでください。[n]",
-   "en": "Please do not tease me so.[n]"
+   "en": "Please do not tease me by saying that you[n]love me.[n]"
   },
   {
    "id": "000638",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わ、わたしはただ、[n][c:611600]の身を案じて・・[n]",
-   "en": "I-I was merely concerned for your well-being,[n][c:611600]...[n]"
+   "en": "I-I was merely concerned for your[n]well-being, [c:611600]...[n]"
   },
   {
    "id": "000679",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
+   "en": "I hope to go on being of service to[n]you, [c:611600].[n]"
   },
   {
    "id": "00079e",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "どうか今後とも[n]よろしくお願いいたします・・[n]",
-   "en": "I humbly ask for your continued patronage...[n]"
+   "en": "I humbly ask that you continue to think[n]kindly of me...[n]"
   },
   {
    "id": "0007e1",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
+   "en": "I hope to go on being of service to[n]you, [c:611600].[n]"
   },
   {
    "id": "0008bc",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
+   "en": "I hope to go on being of service to[n]you, [c:611600].[n]"
   },
   {
    "id": "000954",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
+   "en": "I hope to go on being of service to[n]you, [c:611600].[n]"
   },
   {
    "id": "000a30",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
+   "en": "I hope to go on being of service to[n]you, [c:611600].[n]"
   },
   {
    "id": "000aea",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
+   "en": "I hope to go on being of service to[n]you, [c:611600].[n]"
   },
   {
    "id": "000bef",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
+   "en": "I hope to go on being of service to[n]you, [c:611600].[n]"
   },
   {
    "id": "000d5d",

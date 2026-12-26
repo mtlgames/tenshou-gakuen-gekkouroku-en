@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これかあ。六人乗りだから、[n]みんなで乗れるね。[n]",
-   "en": "So this is it. It seats six, so we can all ride[n]together.[n]"
+   "en": "So this is it. It seats six, so we can all[n]ride together.[n]"
   },
   {
    "id": "000a9c",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあ、[c:610f00]、[n]その役目お願いね。[n]",
-   "en": "Okay, [c:610f00], that's your job,[n]then.[n]"
+   "en": "Okay, [c:610f00], that's your[n]job, then.[n]"
   },
   {
    "id": "000bac",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、わたしももう一回！[n]って言いたいところだけど[n]",
-   "en": "Hmm, me too! I'd love to go one more time,[n]but[n]"
+   "en": "Hmm, me too! I'd love to go one more[n]time, but[n]"
   },
   {
    "id": "000f23",

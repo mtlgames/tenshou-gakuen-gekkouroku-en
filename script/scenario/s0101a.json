@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、[n]図書館は好きかい？[n]",
-   "en": "[c:610200], are you fond of[n]libraries?[n]"
+   "en": "[c:610200], are you fond[n]of libraries?[n]"
   },
   {
    "id": "0001ae",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は亮とちがって、[n]そういう冗談は苦手なんだよ。[n]",
-   "en": "Unlike Ryou, I am no good at taking jokes of[n]that sort.[n]"
+   "en": "Unlike Ryou, I don't know how to handle a[n]joking declaration of love.[n]"
   },
   {
    "id": "000253",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすがおれの親友。[n]気が合うねえ。[n]",
-   "en": "That's my best friend for ya! We're so in sync,[n]dude.[n]"
+   "en": "That's my best friend for ya! We're so in[n]sync, dude.[n]"
   },
   {
    "id": "000449",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ごめん、僕、[n]ちょっと気分が悪くなってきた・・[n]",
-   "en": "I'm sorry, I... I seem to be feeling a little[n]unwell...[n]"
+   "en": "I'm sorry, I... I seem to be feeling a[n]little unwell...[n]"
   },
   {
    "id": "000689",

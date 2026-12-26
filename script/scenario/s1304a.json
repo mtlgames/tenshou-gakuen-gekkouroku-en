@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんでおれの顔を[n]見ながら言うんだ？[n]",
-   "en": "Why are you looking at ME when you say[n]that?[n]"
+   "en": "Why are you looking at ME when you[n]say that?[n]"
   },
   {
    "id": "0003e1",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いい先生だなあ、と思って・・[n]",
-   "en": "I was just thinking what good teachers they[n]are...[n]"
+   "en": "I was just thinking what good teachers[n]they are...[n]"
   },
   {
    "id": "0005bb",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "これこれ・・[n]滅多なことを言わない。[n]",
-   "en": "Now, now... You mustn't say such things so[n]lightly.[n]"
+   "en": "Now, now... You mustn't say such things[n]so lightly.[n]"
   },
   {
    "id": "000694",

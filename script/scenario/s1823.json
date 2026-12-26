@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "ん？どうした？[n]",
-   "en": "Hm? What's the matter?[n]"
+   "en": "Hm? What's eatin' you, boy?[n]"
   },
   {
    "id": "000322",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "あぁ、そうかお前にはまだ[n]言ってなかったからな。[n]",
-   "en": "Ahh, that's right. I never did tell you, did I?[n]"
+   "en": "Ahh, that's right. Never did let you in on my[n]little secret, did I?[n]"
   },
   {
    "id": "000369",
@@ -104,14 +104,14 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "ははは、驚いたか。[n]",
-   "en": "Ha ha ha, didn't see that comin', did ya?[n]"
+   "en": "Ha ha ha! Quite a shocker, eh, baby?[n]"
   },
   {
    "id": "0003de",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "オーストラリアで会ったのも[n]おれなんだぜ。[n]",
-   "en": "That was me you met in Australia, too.[n]"
+   "en": "That was me you met in Australia too, boy.[n]"
   },
   {
    "id": "00041f",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "一回りって何って？[n]大丈夫、大丈夫。[n]",
-   "en": "A spin around what, you ask? No problem, no[n]problem.[n]"
+   "en": "A spin around what, you ask? No problem,[n]no problem.[n]"
   },
   {
    "id": "0005c9",

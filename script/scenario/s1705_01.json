@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "聞け人間よ。[n]貴様らに生き延びる道を与えてやろう。[n]",
-   "en": "Hear me, humans. I shall grant you a path to[n]survival.[n]"
+   "en": "Hear me, humans. I shall grant you a path[n]to survival.[n]"
   },
   {
    "id": "0000dc",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "貴様らヒトのちっぽけな命が生み出した[n]神々の魂の切れ端の様な魂神とは違い、[n]",
-   "en": "Your tamagami are as mere scraps of the souls[n]of gods, brought forth by your paltry human[n]lives.[n]"
+   "en": "Your tamagami are as mere scraps of the[n]souls of gods, brought forth by your paltry[n]human lives.[n]"
   },
   {
    "id": "0002ea",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "そして、その力を受け入れる力こそが[n]“神の器”の力だ。[n]",
-   "en": "And the power to receive such might within[n]oneself: that is the power of the \"vessel of the[n]gods.\"[n]"
+   "en": "And the power to receive such might within[n]oneself: that is the power of the \"vessel of[n]the gods.\"[n]"
   },
   {
    "id": "000376",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "我は長い長い時の間、貴様らヒトを[n]よく見てきている。[n]",
-   "en": "Through long, long ages have I watched your[n]kind.[n]"
+   "en": "Through long, long ages have I watched[n]your kind.[n]"
   },
   {
    "id": "000583",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "そして、貴様らがいつも[n]どんな選択をするか、もな。[n]",
-   "en": "And well do I know which choice you always[n]make.[n]"
+   "en": "And well do I know which choice you[n]always make.[n]"
   },
   {
    "id": "0005cc",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "あれは、貴様らヒトに解ける結界では[n]ないぞ。[n]",
-   "en": "That is no barrier that human hands can[n]undo.[n]"
+   "en": "That is no barrier that human hands[n]can undo.[n]"
   },
   {
    "id": "000631",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "神の器ぁ？？？[n]何よ、それ？[n]",
-   "en": "Vessel of the gooods??? What the heck is[n]that?[n]"
+   "en": "A vessel of the gods??? What the heck is that[n]supposed to be?[n]"
   },
   {
    "id": "0006be",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "以前の戦いで、鬼王羅生を倒したことに[n]よって[c:610c00]の力に気が付いた。[n]",
-   "en": "When the Demon King Rashou was defeated[n]in that earlier battle, he became aware of[n][c:610c00]'s power.[n]"
+   "en": "When the Demon King Rashou fell in that[n]earlier battle, Ootakemaru became aware of[n]the power [c:610c00] has.[n]"
   },
   {
    "id": "0007b9",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "どちらにしろ、今は外からの結界の[n][r:2:かいじゅつ]解術を待って、耐えるしかありません。[n]",
-   "en": "Either way, all we can do now is hold out and[n]wait for the barrier to be undone from[n]outside.[n]"
+   "en": "Either way, all we can do now is hold out[n]and wait for the barrier to be undone[n]from outside.[n]"
   },
   {
    "id": "000a22",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まさか、[c:610100]を引き渡す手も[n]あるって言いたいんじゃないだろうな？[n]",
-   "en": "You're not trying to say handing over[n][c:610100] is on the table, are[n]you?[n]"
+   "en": "You're not trying to say handing over[n][c:610100] is on the table,[n]are you?[n]"
   },
   {
    "id": "000cd7",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "何されちゃうか、わからないんでしょ？[n]",
-   "en": "We don't even know what they'd do to him,[n]right?[n]"
+   "en": "We don't even know what they'd do to[n]him, right?[n]"
   },
   {
    "id": "000d9f",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "学院内には我々だけではなく、[n]他の生徒たちもいるようです。[n]",
-   "en": "We are not the only ones in this academy.[n]There are other students here as well, I[n]gather.[n]"
+   "en": "We are not the only ones in this[n]academy. There are other students here[n]as well, I gather.[n]"
   },
   {
    "id": "000e2c",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "なぜ一度に奴らを血祭りにあげないの[n]ですか？[n]",
-   "en": "Why will you not slaughter them all in one[n]stroke?[n]"
+   "en": "Why will you not slaughter them all in[n]one stroke?[n]"
   },
   {
    "id": "00119e",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "呉羽、お前も人の世になれて、ヒトに[n]似てきたか？[n]",
-   "en": "Kureha. Have you grown so used to the[n]human world that you begin to resemble[n]them?[n]"
+   "en": "Kureha. Have you grown so used to the[n]human world that you begin to[n]resemble them?[n]"
   },
   {
    "id": "0013a3",
@@ -545,14 +545,14 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "難航している。[n]一度、解除を試したが失敗に終わった。[n]",
-   "en": "Slow. We attempted to dispel it once. It[n]failed.[n]"
+   "en": "Slow. We attempted to dispel it once.[n]It failed.[n]"
   },
   {
    "id": "001495",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "どうも、当初考えていたよりも複雑な[n]構造になっているようだ。[n]",
-   "en": "The structure is more complex than we first[n]assumed.[n]"
+   "en": "The structure is more complex than we[n]first assumed.[n]"
   },
   {
    "id": "0014e8",
@@ -580,7 +580,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それで、[n]いつになったら解除できますの？[n]",
-   "en": "And when, pray tell, will you be able to dispel[n]it?[n]"
+   "en": "And when, pray tell, will you be able to[n]dispel it?[n]"
   },
   {
    "id": "0015e5",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "もう一つ、鍵穴自身に負荷をかけて[n]鍵穴を壊してしまう方法だ。[n]",
-   "en": "Two: put the keyhole itself under load until it[n]breaks.[n]"
+   "en": "Two: put the keyhole itself under load until[n]it breaks.[n]"
   },
   {
    "id": "001779",

@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "結崎、[c:610700]、あいつは[n]おまえらの言ってた・・・[n]",
-   "en": "Yuuzaki, [c:610700], is that the[n]one you two told us about...?[n]"
+   "en": "Yuuzaki, [c:610700], that guy... Is[n]he like the one you two told us about...?[n]"
   },
   {
    "id": "0000ab",
@@ -48,21 +48,21 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "応援を呼ぶなら一人でも・・・[n]",
-   "en": "If we're calling for backup, one of us is[n]enough...[n]"
+   "en": "If we're calling for backup, one of us[n]is enough...[n]"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "応援じゃない。[n]すぐに離れろって伝えるんだ。[n]",
-   "en": "Not backup. You tell them to clear out, right[n]now.[n]"
+   "en": "Not backup. You tell them to clear out,[n]right now.[n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "こいつは、ただの敵じゃない。[n]ヤバすぎる。[n]",
-   "en": "This one's no ordinary enemy. He's way too[n]dangerous.[n]"
+   "en": "This one's no ordinary enemy. He's way[n]too dangerous.[n]"
   },
   {
    "id": "00022b",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ですが、教官一人を置いてはいけません。[n]",
-   "en": "But we can't leave you here on your own,[n]Instructor.[n]"
+   "en": "But we can't leave you here on your[n]own, Instructor.[n]"
   },
   {
    "id": "00034f",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "御武運を・・・京羅樹教官。[n]",
-   "en": "Good luck in battle... Instructor Kyouragi.[n]"
+   "en": "Godspeed... Instructor Kyouragi.[n]"
   },
   {
    "id": "0003dc",

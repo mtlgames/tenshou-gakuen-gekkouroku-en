@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、きみは種目決めたの？[n]",
-   "en": "[c:610300], have you picked your[n]event?[n]"
+   "en": "[c:610300], have you picked[n]your event?[n]"
   },
   {
    "id": "0000b8",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういう、決断力のないヤツは[n]好きじゃない。[n]",
-   "en": "I don't like guys who can't make up their[n]minds.[n]"
+   "en": "I don't like guys who can't make up[n]their minds.[n]"
   },
   {
    "id": "0002f7",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "すごいんだよー[n]理緒ちゃんね、すっごい足速いの。[n]",
-   "en": "and it was amaaazing! Rio-chan's suuuper[n]fast![n]"
+   "en": "and it was amaaazing! Rio-chan's[n]suuuper fast![n]"
   },
   {
    "id": "0004f2",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ペアになったら、よろしくね。[n]",
-   "en": "If we end up as a pair, I'm counting on you,[n]okay?[n]"
+   "en": "If we end up as a pair, I'm counting on[n]you, okay?[n]"
   },
   {
    "id": "0006e3",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みなさんの種目を決めますねーー[n]",
-   "en": "put them together, and decide who does[n]whaaat.[n]"
+   "en": "put them together, and decide who[n]does whaaat.[n]"
   },
   {
    "id": "000a0e",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "無事に各種目に出る人が決まりましたー[n]",
-   "en": "we've finally got somebody for every single[n]eveeent![n]"
+   "en": "we've finally got somebody for every[n]single eveeent![n]"
   },
   {
    "id": "000b5d",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よかったぁ、[n][c:610f00]も選ばれたんだね。[n]",
-   "en": "Oh, good! You got picked too,[n][c:610f00].[n]"
+   "en": "Oh, good! You got picked[n]too, [c:610f00].[n]"
   },
   {
    "id": "000d27",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "これには、結崎くんとー剣持くんが[n]出ることになってまーす。[n]",
-   "en": "For this one, we'll have Yuuzaki-kun and[n]Kenmochi-kunnn.[n]"
+   "en": "For this one, we'll have Yuuzaki-kun[n]and Kenmochi-kunnn.[n]"
   },
   {
    "id": "000dc8",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うちのクラスからはー、[n]天草さんが出ることになりましたー[n]",
-   "en": "From our class, it's going to be[n]Amakusa-sannn![n]"
+   "en": "From our class, it's going to[n]be Amakusa-sannn![n]"
   },
   {
    "id": "00106b",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "は、はい。[n]",
-   "en": "Y-Yes, ma'am.[n]"
+   "en": "Y-Yes![n]"
   },
   {
    "id": "0010bb",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "体育の時間での合同トレーニングも[n]ありますけどー[n]",
-   "en": "We'll be training together in P.E. class too,[n]but...[n]"
+   "en": "We'll be training together in P.E. class[n]too, but...[n]"
   },
   {
    "id": "001149",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁぁ・・・マジでおれ、[n]パン食い競争なの？[n]",
-   "en": "Haaah... I'm seriously in the bread-eating[n]race?[n]"
+   "en": "Haaah... I'm seriously in the[n]bread-eating race?[n]"
   },
   {
    "id": "001271",
@@ -629,7 +629,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "誰がそんなことやりたいって・・・[n]",
-   "en": "Who said I wanted to do something like[n]that...?[n]"
+   "en": "Who said I wanted to do something[n]like that...?[n]"
   },
   {
    "id": "001503",
@@ -678,7 +678,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "これには、結崎くんとー[c:611700]が[n]出ることになってまーす。[n]",
-   "en": "For this one, we'll have Yuuzaki-kun and[n][c:611700].[n]"
+   "en": "For this one, we'll have Yuuzaki-kun[n]and [c:611700].[n]"
   },
   {
    "id": "001673",
@@ -713,7 +713,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うちのクラスからはー、[n]天草さんが出ることになりましたー[n]",
-   "en": "From our class, it's going to be[n]Amakusa-sannn![n]"
+   "en": "From our class, it's going to[n]be Amakusa-sannn![n]"
   },
   {
    "id": "001802",
@@ -727,7 +727,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "は、はい。[n]",
-   "en": "Y-Yes, ma'am.[n]"
+   "en": "Y-Yes![n]"
   },
   {
    "id": "001852",
@@ -741,7 +741,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "体育の時間での合同トレーニングも[n]ありますけどー[n]",
-   "en": "We'll be training together in P.E. class too,[n]but...[n]"
+   "en": "We'll be training together in P.E. class[n]too, but...[n]"
   },
   {
    "id": "0018e0",
@@ -769,7 +769,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁぁ・・・マジでおれ、[n]パン食い競争なの？[n]",
-   "en": "Haaah... I'm seriously in the bread-eating[n]race?[n]"
+   "en": "Haaah... I'm seriously in the[n]bread-eating race?[n]"
   },
   {
    "id": "001a08",
@@ -853,7 +853,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "誰がそんなことやりたいって・・・[n]",
-   "en": "Who said I wanted to do something like[n]that...?[n]"
+   "en": "Who said I wanted to do something[n]like that...?[n]"
   },
   {
    "id": "001c67",
@@ -916,7 +916,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぇっ・・・仕方ない、がんばるか。[n]",
-   "en": "Tch... Oh well. Guess I'd better give it my[n]best.[n]"
+   "en": "Tch... Oh well. Guess I'd better give it[n]my best.[n]"
   },
   {
    "id": "001e8d",
@@ -944,7 +944,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "は、はい。[n]",
-   "en": "Y-Yes, ma'am.[n]"
+   "en": "Y-Yes![n]"
   },
   {
    "id": "001f8d",
@@ -958,7 +958,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "体育の時間での合同トレーニングも[n]ありますけどー[n]",
-   "en": "We'll be training together in P.E. class too,[n]but...[n]"
+   "en": "We'll be training together in P.E. class[n]too, but...[n]"
   },
   {
    "id": "00201b",
@@ -986,7 +986,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁぁ・・・マジでおれ、[n]パン食い競争なの？[n]",
-   "en": "Haaah... I'm seriously in the bread-eating[n]race?[n]"
+   "en": "Haaah... I'm seriously in the[n]bread-eating race?[n]"
   },
   {
    "id": "002143",

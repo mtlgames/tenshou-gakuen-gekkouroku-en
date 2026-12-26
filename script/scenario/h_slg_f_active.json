@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]②基本ステータス[n]",
-   "en": "Field Screen (Attack / Skill / Item)[n]2. Basic Stats[n]"
+   "en": "Field Screen (Attack / Skill / Item) 2.[n]Basic Stats[n]"
   },
   {
    "id": "000049",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000064",
@@ -29,13 +29,13 @@
    "id": "0000da",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]③攻撃／攻撃可能範囲[n]",
-   "en": "Field Screen (Attack / Skill / Item)[n]3. Attack / Attack Range[n]"
+   "en": "Field Screen (Attack / Skill / Item) 3. Attack /[n]Attack Range[n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー：攻撃対象選択[n]",
-   "en": "Controls:[n]Directional buttons: Select target[n]"
+   "en": "Controls: Directional buttons: Select target[n]"
   },
   {
    "id": "000144",
@@ -59,13 +59,13 @@
    "id": "000206",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]⑤対象ＨＰ[n]",
-   "en": "Field Screen (Attack / Skill / Item)[n]5. Target's HP[n]"
+   "en": "Field Screen (Attack / Skill / Item) 5.[n]Target's HP[n]"
   },
   {
    "id": "000239",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000254",
@@ -101,13 +101,13 @@
    "id": "00038c",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]④対象基本ステータス[n]",
-   "en": "Field Screen (Attack / Skill / Item)[n]4. Target's Basic Stats[n]"
+   "en": "Field Screen (Attack / Skill / Item) 4. Target's[n]Basic Stats[n]"
   },
   {
    "id": "0003c9",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "0003e4",
@@ -125,7 +125,7 @@
    "id": "00045a",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]①メインコマンド[n]",
-   "en": "Field Screen (Attack / Skill / Item)[n]1. Main Commands[n]"
+   "en": "Field Screen (Attack / Skill / Item) 1.[n]Main Commands[n]"
   },
   {
    "id": "000493",

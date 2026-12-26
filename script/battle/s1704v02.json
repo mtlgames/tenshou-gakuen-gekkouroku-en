@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "数だけじゃなくて、強さも・・・[n]験力の大きさが違います。[n]",
-   "en": "It is not only how many there are. They are[n]stronger too... Their gen power is on another[n]level.[n]"
+   "en": "It is not only how many there are. They are[n]stronger too... Their gen power is on[n]another level.[n]"
   },
   {
    "id": "00009f",
@@ -27,14 +27,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "つべこべ言っていても仕方ないだろ。[n]この月詠学院を守れるのは[n]",
-   "en": "C'mon, no use whining about it. The only[n]ones who can protect Tsukuyomi Academy[n]"
+   "en": "C'mon, whining won't get us anywhere![n]We're the only ones who can protect[n]Tsukuyomi Academy,[n]"
   },
   {
    "id": "000149",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれたちだけなんだぜ、[n]やるしかねぇよ。[n]",
-   "en": "are us, y'know? So we've just gotta do it![n]"
+   "en": "so we've just gotta do it![n]"
   },
   {
    "id": "000188",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "あぁ、うまいことに敵のど真ん中に出現[n]したようだ。[n]",
-   "en": "Yes. And we appear to have come out, rather[n]conveniently, right in the middle of the[n]enemy.[n]"
+   "en": "Yes. And we appear to have come out,[n]rather conveniently, right in the middle of[n]the enemy.[n]"
   },
   {
    "id": "000322",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そうか。[n]それまでは、防衛戦が続くってわけか。[n]",
-   "en": "I see. So till then, we just keep on defending,[n]huh?[n]"
+   "en": "I see. So till then, we just keep on[n]defending, huh?[n]"
   },
   {
    "id": "00059d",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ほう、あれが。さすがに貫禄だな。[n]験力の量が桁違いだ。[n]",
-   "en": "Hoh, so that is him. He certainly has[n]presence. His gen power is on another scale[n]entirely.[n]"
+   "en": "My, my. So that is him. He certainly has[n]presence. His gen power is on another[n]scale entirely.[n]"
   },
   {
    "id": "00067f",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "力の出し惜しみはなしか。[n]景気の良いことだ。[n]",
-   "en": "Not holding anything back, huh? Generous of[n]you.[n]"
+   "en": "Not holding anything back, huh? Generous[n]of you.[n]"
   },
   {
    "id": "000870",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時みたいに、デカいのを一発[n]食らわせてやれ！！[n]",
-   "en": "Hit him with a big one, just like that other[n]time!![n]"
+   "en": "Hit him with a big one, just like that[n]other time!![n]"
   },
   {
    "id": "0008df",

@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お、[c:610600]は[n]光と一緒だね。[n]",
-   "en": "Ooh, [c:610600], you're with[n]Hikaru![n]"
+   "en": "Ooh, [c:610600], you're[n]with Hikaru![n]"
   },
   {
    "id": "000084",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、[c:610600]。[n]気持ち良いねぇー[n]",
-   "en": "Mmmm, [c:610600]! Doesn't it feel[n]greaaat?[n]"
+   "en": "Mmmm, [c:610600]! Doesn't it[n]feel greaaat?[n]"
   },
   {
    "id": "000321",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、光も[c:610600]のお友達だよね。[n]",
-   "en": "But Hikaru's your friend too, right,[n][c:610600]?[n]"
+   "en": "But Hikaru's your friend too,[n]right, [c:610600]?[n]"
   },
   {
    "id": "0005fc",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]って、[n]故郷のこと好きなんだねぇ。[n]",
-   "en": "You really love your hometown, huh,[n][c:610600]?[n]"
+   "en": "You really love your hometown,[n]huh, [c:610600]?[n]"
   },
   {
    "id": "000664",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、お友達もいるから[n]やっぱり好きかなぁ。[n]",
-   "en": "But I've got friends there, so I guess I do like[n]it![n]"
+   "en": "But I've got friends there, so I guess I do[n]like it![n]"
   },
   {
    "id": "0006ec",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、[c:610600]、なんか怒ってるー[n]",
-   "en": "Ooh, [c:610600], you look kinda[n]maaad.[n]"
+   "en": "Ooh, [c:610600], you look[n]kinda maaad.[n]"
   },
   {
    "id": "0007e2",
@@ -244,21 +244,21 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だめだめ、イヤなヤツのことで[n]怒っちゃだめ。[n]",
-   "en": "No, no, you can't go getting mad over some[n]meanie.[n]"
+   "en": "No, no, you can't go getting mad over[n]some meanie.[n]"
   },
   {
    "id": "000872",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "イヤな気分になる分だけ、損だよ。[n]",
-   "en": "You're just making yourself feel yucky for[n]nothing![n]"
+   "en": "You're just making yourself feel yucky[n]for nothing![n]"
   },
   {
    "id": "0008aa",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あー[c:610600]って秘密主義だなぁ。[n]",
-   "en": "Awww, [c:610600], you're so[n]secretive![n]"
+   "en": "Awww, [c:610600], you're[n]so secretive![n]"
   },
   {
    "id": "0008e0",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、なんか[c:610600]、[n]悲しそうな顔してる。[n]",
-   "en": "Oh, [c:610600], you look kinda[n]sad.[n]"
+   "en": "Oh, [c:610600], you look[n]kinda sad.[n]"
   },
   {
    "id": "000978",
@@ -293,14 +293,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だめだめ、イヤなヤツのことで[n]怒っちゃだめ。[n]",
-   "en": "No, no, you can't go getting mad over some[n]meanie.[n]"
+   "en": "No, no, you can't go getting mad over[n]some meanie.[n]"
   },
   {
    "id": "000a3a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "イヤな気分になる分だけ、損だよ。[n]",
-   "en": "You're just making yourself feel yucky for[n]nothing![n]"
+   "en": "You're just making yourself feel yucky[n]for nothing![n]"
   },
   {
    "id": "000a72",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、光も時々そうやって歩いてて[n]看板とかにぶつかるからなぁ。[n]",
-   "en": "Hmmm, sometimes Hikaru walks around like[n]that too, and ends up bumping into signs and[n]stuff.[n]"
+   "en": "Hmmm, sometimes Hikaru walks around like[n]that too, and ends up bumping into signs[n]and stuff.[n]"
   },
   {
    "id": "000b2f",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あー、やっぱりぃ。[n]由紀ちゃん優しいもんねぇ。[n]",
-   "en": "Ahhh, I knew it! Yuki-chan's so sweet, isn't[n]she?[n]"
+   "en": "Ahhh, I knew it! Yuki-chan's so sweet,[n]isn't she?[n]"
   },
   {
    "id": "000d17",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だーいじょうぶ。秘密にするって。[n]秘密ね。[n]",
-   "en": "It's fiiine. I'll keep it a secret. Our secret,[n]okay?[n]"
+   "en": "It's fiiine. I'll keep it a secret. Our[n]secret, okay?[n]"
   },
   {
    "id": "000ebb",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]が理緒ちゃんとうまくいく[n]ようにね。[n]",
-   "en": "So that things go well with you and Rio-chan,[n][c:610600]![n]"
+   "en": "So that things go well with you and[n]Rio-chan, [c:610600]![n]"
   },
   {
    "id": "000fa1",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃんって、そういう話すると[n]怒るからぁ[n]",
-   "en": "Rio-chan gets mad when you talk about that[n]stuff,[n]"
+   "en": "Rio-chan gets mad when you talk about[n]that stuff,[n]"
   },
   {
    "id": "00100e",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だーいじょうぶ。秘密にするって。[n]秘密ね。[n]",
-   "en": "It's fiiine. I'll keep it a secret. Our secret,[n]okay?[n]"
+   "en": "It's fiiine. I'll keep it a secret. Our[n]secret, okay?[n]"
   },
   {
    "id": "0010b5",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へー[c:610600]って[n]年上が好きなんだぁー[n]",
-   "en": "Ooooh, so you like older women,[n][c:610600]![n]"
+   "en": "Ooooh, so you like older[n]women, [c:610600]![n]"
   },
   {
    "id": "00111c",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、どうかなぁ？[n]先生は、あの調子だからなぁ。[n]",
-   "en": "But I dunnooo. You know what Kana-chan's[n]like.[n]"
+   "en": "But I dunnooo. You know what[n]Kana-chan's like.[n]"
   },
   {
    "id": "00120e",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だーいじょうぶ。秘密にするって。[n]秘密ね。[n]",
-   "en": "It's fiiine. I'll keep it a secret. Our secret,[n]okay?[n]"
+   "en": "It's fiiine. I'll keep it a secret. Our[n]secret, okay?[n]"
   },
   {
    "id": "0012fe",
@@ -580,7 +580,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "またまたまたー[c:610600]ったら。[n]",
-   "en": "Oh, youuu! [c:610600], you[n]kidder![n]"
+   "en": "Oh, youuu! [c:610600],[n]you kidder![n]"
   },
   {
    "id": "001356",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあさ、じゃあさ、[n]売店のお姉さんとか？[n]",
-   "en": "Then, then, how about the lady at the school[n]store?[n]"
+   "en": "Then, then, how about the lady at the[n]school store?[n]"
   },
   {
    "id": "0014b3",
@@ -671,7 +671,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わぁー降ってきちゃったよぉ。[n]伊達先輩の言う通りだったなぁ。[n]",
-   "en": "Waaah, it's started raining! Date-senpai was[n]right.[n]"
+   "en": "Waaah, it's started raining! Date-senpai[n]was right.[n]"
   },
   {
    "id": "00164c",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "良かったぁ。[n]ここなら雨が入ってこないよ。[n]",
-   "en": "Thank gooodness. The rain can't get us in[n]here![n]"
+   "en": "Thank gooodness. The rain can't get us[n]in here![n]"
   },
   {
    "id": "00178a",
@@ -783,7 +783,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "携帯はさっき試したけどダメみたい。[n]谷みたいになってるからかなぁ？[n]",
-   "en": "I tried my cell phone just now, but it's no[n]good. Maybe 'cause we're kinda down in a[n]valley?[n]"
+   "en": "I tried my cell phone just now, but it's no[n]good. Maybe 'cause we're kinda down in[n]a valley?[n]"
   },
   {
    "id": "0019e9",

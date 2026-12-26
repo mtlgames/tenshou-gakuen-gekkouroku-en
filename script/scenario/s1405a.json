@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "どうです、おいしいでしょう？[n]ここのところてん。[n]",
-   "en": "Well? Isn't it delicious? The tokoroten here, I[n]mean![n]"
+   "en": "Well? Isn't it delicious? The tokoroten here,[n]I mean![n]"
   },
   {
    "id": "000061",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ね、[c:610a00]も[n]タヌキ汁、好きですよね？[n]",
-   "en": "You like tanuki stew too, don't you,[n][c:610a00]?[n]"
+   "en": "You like tanuki stew too, don't[n]you, [c:610a00]?[n]"
   },
   {
    "id": "000355",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "深山木先輩と館脇先輩にも[n]食べてほしいなあ。[n]",
-   "en": "I'd love for you to try it too, Miyamagi-senpai,[n]Tatewaki-senpai![n]"
+   "en": "I'd love for you to try it too,[n]Miyamagi-senpai, Tatewaki-senpai![n]"
   },
   {
    "id": "0006df",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はい！[n]",
-   "en": "Yes, ma'am![n]"
+   "en": "Absolutely![n]"
   },
   {
    "id": "00077d",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたし、なんだか[n]食べたくなったよ、タヌキ汁。[n]",
-   "en": "Y'knooow, now I kinda want some. Tanuki[n]stew![n]"
+   "en": "Y'knooow, now I kinda want some.[n]Tanuki stew![n]"
   },
   {
    "id": "0007fa",

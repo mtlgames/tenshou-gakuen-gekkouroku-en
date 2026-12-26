@@ -23,25 +23,25 @@
    "id": "000083",
    "kind": "table",
    "jp": "キャラクターボイスの再生を変更します",
-   "en": "Change playback of character voices."
+   "en": "Adjust character voice playback."
   },
   {
    "id": "0000b3",
    "kind": "table",
    "jp": "コントローラの振動機能を変更します",
-   "en": "Change the controller vibration."
+   "en": "Adjust the controller vibration."
   },
   {
    "id": "0000e3",
    "kind": "table",
    "jp": "戦闘時のセリフ再生を変更します",
-   "en": "Change playback of lines in battle."
+   "en": "Adjust voice playback in battle."
   },
   {
    "id": "00010d",
    "kind": "table",
    "jp": "戦闘時の演出の再生を変更します",
-   "en": "Change playback of battle effects."
+   "en": "Adjust battle effect playback."
   },
   {
    "id": "000133",

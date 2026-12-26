@@ -11,13 +11,13 @@
    "id": "000060",
    "kind": "profile",
    "jp": "使用者：[n]主人公",
-   "en": "User:[n]The Hero"
+   "en": "User: The Hero"
   },
   {
    "id": "000074",
    "kind": "table",
    "jp": "(rubi@しんし　しらとり@5)神使　白鳥[n][n]主人公を依代とする、[n]鳥類タイプの魂神",
-   "en": "Divine Messenger Shiratori[n][n]Bird-type tamagami[n]with the hero as its host."
+   "en": "Divine Messenger Shiratori[n][n]Bird-type tamagami with the hero as its host."
   },
   {
    "id": "0000ca",
@@ -29,13 +29,13 @@
    "id": "0000d6",
    "kind": "profile",
    "jp": "使用者：[n]結崎　亮",
-   "en": "User:[n]Ryou Yuuzaki"
+   "en": "User: Ryou Yuuzaki"
   },
   {
    "id": "0000ec",
    "kind": "table",
    "jp": "(rubi@てんじゅう　えんこ@5)天獣　炎虎[n][n]結崎を依代とする、[n]虎類タイプの魂神",
-   "en": "Heavenly Beast Enko[n][n]Tiger-type tamagami[n]with Yuuzaki as its host."
+   "en": "Heavenly Beast Enko[n][n]Tiger-type tamagami with Yuuzaki as its host."
   },
   {
    "id": "000142",
@@ -47,13 +47,13 @@
    "id": "000150",
    "kind": "profile",
    "jp": "使用者：[n]館脇　道文",
-   "en": "User:[n]Michifumi Tatewaki"
+   "en": "User: Michifumi[n]Tatewaki"
   },
   {
    "id": "000168",
    "kind": "table",
    "jp": "(rubi@しんえんのまじゅつし@6)深淵の魔術師[n][n]館脇を依代とする、[n]魔術師タイプの魂神",
-   "en": "Magician of the Abyss[n][n]Magician-type tamagami[n]with Tatewaki as its host."
+   "en": "Magician of the Abyss[n][n]Magician-type tamagami with Tatewaki as[n]its host."
   },
   {
    "id": "0001c4",
@@ -65,13 +65,13 @@
    "id": "0001d2",
    "kind": "profile",
    "jp": "使用者：[n]天草　理緒",
-   "en": "User:[n]Rio Amakusa"
+   "en": "User: Rio Amakusa"
   },
   {
    "id": "0001ea",
    "kind": "table",
    "jp": "(rubi@きえゆくしと@6)消えゆく使徒[n][n]天草を依代とする、[n]堕天使タイプの魂神",
-   "en": "Vanishing Apostle[n][n]Fallen angel-type tamagami[n]with Amakusa as its host."
+   "en": "Vanishing Apostle[n][n]Fallen angel-type tamagami with Amakusa as[n]its host."
   },
   {
    "id": "00023e",
@@ -83,13 +83,13 @@
    "id": "00024a",
    "kind": "profile",
    "jp": "使用者：[n]剣持　昴生",
-   "en": "User:[n]Kousei Kenmochi"
+   "en": "User: Kousei[n]Kenmochi"
   },
   {
    "id": "000262",
    "kind": "table",
    "jp": "(rubi@まろう　ぎんが@5)魔狼　銀牙[n][n]剣持を依代とする、[n]狼類タイプの魂神",
-   "en": "Demon Wolf Ginga[n][n]Wolf-type tamagami[n]with Kenmochi as its host."
+   "en": "Demon Wolf Ginga[n][n]Wolf-type tamagami with Kenmochi as[n]its host."
   },
   {
    "id": "0002b4",
@@ -101,13 +101,13 @@
    "id": "0002c0",
    "kind": "profile",
    "jp": "使用者：[n]舞坂　操",
-   "en": "User:[n]Misao Maisaka"
+   "en": "User: Misao Maisaka"
   },
   {
    "id": "0002d6",
    "kind": "table",
    "jp": "(rubi@かまいたち　みずかぜ@5)窮奇　水風[n][n]舞坂を依代とする、[n]イタチ類タイプの魂神",
-   "en": "Kamaitachi Mizukaze[n][n]Weasel-type tamagami[n]with Maisaka as its host."
+   "en": "Kamaitachi Mizukaze[n][n]Weasel-type tamagami with Maisaka as[n]its host."
   },
   {
    "id": "000332",
@@ -119,13 +119,13 @@
    "id": "00033e",
    "kind": "profile",
    "jp": "使用者：[n]深山木　光",
-   "en": "User:[n]Hikaru Miyamagi"
+   "en": "User: Hikaru[n]Miyamagi"
   },
   {
    "id": "000356",
    "kind": "table",
    "jp": "(rubi@じゅうしん　ぬえ@5)獣神　ぬえ[n][n]深山木を依代とする、[n]幻獣タイプの魂神",
-   "en": "Beast God Nue[n][n]Mythical beast-type tamagami[n]with Miyamagi as its host."
+   "en": "Beast God Nue[n][n]Mythical beast-type tamagami with Miyamagi[n]as its host."
   },
   {
    "id": "0003ac",
@@ -137,13 +137,13 @@
    "id": "0003b6",
    "kind": "profile",
    "jp": "使用者：[n]京羅樹　崇志",
-   "en": "User:[n]Takashi Kyouragi"
+   "en": "User: Takashi[n]Kyouragi"
   },
   {
    "id": "0003d0",
    "kind": "table",
    "jp": "(rubi@いんどら@4)インドラ[n][n]京羅樹を依代とする、[n]神人タイプの魂神",
-   "en": "Indra[n][n]Divine being-type tamagami[n]with Kyouragi as its host."
+   "en": "Indra[n][n]Tamagami in the form of a divine being, with[n]Kyouragi as its host."
   },
   {
    "id": "00041c",
@@ -155,13 +155,13 @@
    "id": "000428",
    "kind": "profile",
    "jp": "使用者：[n]南宮　京香",
-   "en": "User:[n]Kyouka Nanguu"
+   "en": "User: Kyouka[n]Nanguu"
   },
   {
    "id": "000440",
    "kind": "table",
    "jp": "(rubi@ひちょう　ようき@5)秘蝶　妖姫[n][n]南宮を依代とする、[n]蝶人タイプの魂神",
-   "en": "Secret Butterfly Youki[n][n]Butterfly person-type tamagami[n]with Nanguu as its host."
+   "en": "Secret Butterfly Youki[n][n]Tamagami in the form of a butterfly person,[n]with Nanguu as its host."
   },
   {
    "id": "000494",
@@ -173,13 +173,13 @@
    "id": "0004a0",
    "kind": "profile",
    "jp": "使用者：[n]仁科　麒一",
-   "en": "User:[n]Kiichi Nishina"
+   "en": "User: Kiichi Nishina"
   },
   {
    "id": "0004b8",
    "kind": "table",
    "jp": "(rubi@ふるだぬき　まる@5)古狸　まる[n][n]仁科を依代とする、[n]狸類タイプの魂神",
-   "en": "Old Tanuki Maru[n][n]Tanuki-type tamagami[n]with Nishina as its host."
+   "en": "Old Tanuki Maru[n][n]Tanuki-type tamagami with Nishina as[n]its host."
   },
   {
    "id": "00050d",
@@ -191,13 +191,13 @@
    "id": "000519",
    "kind": "profile",
    "jp": "使用者：[n]水間谷　桔梗",
-   "en": "User:[n]Kikyou Mimatani"
+   "en": "User: Kikyou[n]Mimatani"
   },
   {
    "id": "000533",
    "kind": "table",
    "jp": "(rubi@ようと　なみ@5)妖兎　なみ[n][n]水間谷を依代とする、[n]兎類タイプの魂神",
-   "en": "Spirit Hare Nami[n][n]Hare-type tamagami[n]with Mimatani as its host."
+   "en": "Spirit Hare Nami[n][n]Hare-type tamagami with Mimatani as[n]its host."
   },
   {
    "id": "000586",
@@ -209,13 +209,13 @@
    "id": "000592",
    "kind": "profile",
    "jp": "使用者：[n]若林　誠",
-   "en": "User:[n]Makoto[n]Wakabayashi"
+   "en": "User: Makoto[n]Wakabayashi"
   },
   {
    "id": "0005a8",
    "kind": "table",
    "jp": "(rubi@まろう　やまと@5)魔狼　大和[n][n]若林を依代とする、[n]狼類タイプの魂神",
-   "en": "Demon Wolf Yamato[n][n]Wolf-type tamagami[n]with Wakabayashi as its host."
+   "en": "Demon Wolf Yamato[n][n]Wolf-type tamagami with Wakabayashi as[n]its host."
   },
   {
    "id": "0005fb",
@@ -227,13 +227,13 @@
    "id": "000607",
    "kind": "profile",
    "jp": "使用者：[n]鷹取　祥悟",
-   "en": "User:[n]Shougo Takatori"
+   "en": "User: Shougo[n]Takatori"
   },
   {
    "id": "00061f",
    "kind": "table",
    "jp": "(rubi@けんきょう　いてつち@5)賢梟　凍土[n][n]鷹取を依代とする、[n]鳥類タイプの魂神",
-   "en": "Wise Owl Itetsuchi[n][n]Bird-type tamagami[n]with Takatori as its host."
+   "en": "Wise Owl Itetsuchi[n][n]Bird-type tamagami with Takatori as its host."
   },
   {
    "id": "000678",
@@ -245,13 +245,13 @@
    "id": "000686",
    "kind": "profile",
    "jp": "使用者：[n]九条　綾人",
-   "en": "User:[n]Ayahito Kujou"
+   "en": "User: Ayahito Kujou"
   },
   {
    "id": "00069e",
    "kind": "table",
    "jp": "(rubi@しんけん　ふうてんまる@6)神犬　風天丸[n][n]九条を依代とする、[n]犬類タイプの魂神",
-   "en": "Divine Hound Fuutenmaru[n][n]Dog-type tamagami[n]with Kujou as its host."
+   "en": "Divine Hound Fuutenmaru[n][n]Dog-type tamagami with Kujou as its host."
   }
  ]
 }

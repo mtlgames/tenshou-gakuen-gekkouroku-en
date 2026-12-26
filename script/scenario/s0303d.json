@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "私、部活帰りに[n]けっこー寄ってるよ！[n]",
-   "en": "I drop by here lots on my way home from my[n]club![n]"
+   "en": "I drop by here lots on my way home from[n]my club![n]"
   },
   {
    "id": "0000b3",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今度は前よりうまく感じるはずだぜ。[n]",
-   "en": "It's gonna taste better than last time, you'll[n]see.[n]"
+   "en": "It's gonna taste better than last time,[n]you'll see.[n]"
   },
   {
    "id": "000215",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・[n]・・・・・・・・あ、あれ？[n]",
-   "en": "...[n]...H-Huh?[n]"
+   "en": "... ...H-Huh?[n]"
   },
   {
    "id": "00044e",
@@ -181,14 +181,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、えぇっと・・・[n]なんか困っちゃうな、それ。[n]",
-   "en": "U-Ummm... I don't really know what to say to[n]that.[n]"
+   "en": "U-Ummm... Now you're just making me blush.[n]"
   },
   {
    "id": "0005c9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・[c:610300]って[n]やっぱり結崎の親友だね。[n]",
-   "en": "...You really are Yuuzaki's best friend,[n][c:610300].[n]"
+   "en": "...You even flirt like Yuuzaki. You really are[n]his best friend, [c:610300].[n]"
   },
   {
    "id": "00060c",
@@ -265,14 +265,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "女の子がにんにく食べちゃ[n]ダメってこと？[n]",
-   "en": "Are you saying girls aren't allowed to eat[n]garlic?[n]"
+   "en": "Are you saying girls aren't allowed to[n]eat garlic?[n]"
   },
   {
    "id": "000886",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、私もちょっと複雑な気分。[n]",
-   "en": "Yeah, I've got kind of mixed feelings about it[n]too.[n]"
+   "en": "Yeah, I've got kind of mixed feelings about[n]it too.[n]"
   },
   {
    "id": "0008bc",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "由紀がこんなもん[n]食べて喜ぶなんて・・[n]",
-   "en": "And Yuki's actually happy eating this kind of[n]stuff...[n]"
+   "en": "And Yuki's actually happy eating this kind[n]of stuff...[n]"
   },
   {
    "id": "000a26",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まあまあ、とりあえず[n]目覚めたんだからいいじゃん。[n]",
-   "en": "C'mon, c'mon, she's seen the light, so it's all[n]good.[n]"
+   "en": "C'mon, c'mon, she's seen the light, so it's[n]all good.[n]"
   },
   {
    "id": "000b0b",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "由紀がこんなもん[n]食べて喜ぶなんて・・[n]",
-   "en": "And Yuki's actually happy eating this kind of[n]stuff...[n]"
+   "en": "And Yuki's actually happy eating this kind[n]of stuff...[n]"
   },
   {
    "id": "000c06",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "私、部活の帰りに[n]けっこー寄ってるよ！[n]",
-   "en": "I drop by here lots on my way home from my[n]club![n]"
+   "en": "I drop by here lots on my way home from[n]my club![n]"
   },
   {
    "id": "000d3e",

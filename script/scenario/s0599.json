@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "また、いきなり宴会じゃないですよね。[n]",
-   "en": "You're not springing another party on us, are[n]you?[n]"
+   "en": "You're not springing another party on us,[n]are you?[n]"
   },
   {
    "id": "0000c5",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それはいいや、海ですか？山ですか？[n]",
-   "en": "Now you're talking! So is it the beach? The[n]mountains?[n]"
+   "en": "Now you're talking! So is it the beach?[n]The mountains?[n]"
   },
   {
    "id": "000162",
@@ -62,14 +62,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、ロケーションは決めてある。[n]それにこの合宿は撮影旅行でもある。[n]",
-   "en": "Ah, I have already settled on the location![n]What's more, this camp doubles as a film[n]shoot![n]"
+   "en": "Ah, I have already settled on the[n]location! What's more, this camp doubles[n]as a film shoot![n]"
   },
   {
    "id": "000244",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "学院祭用の作品の撮影をそこでやるから[n]結構いそがしいが、[n]",
-   "en": "We shall be filming our work for the school[n]festival there, so you will be kept rather[n]busy...[n]"
+   "en": "We shall be filming our work for the[n]school festival there, so you will be kept[n]rather busy...[n]"
   },
   {
    "id": "000293",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それじゃあ、役者が足りなくなりそう[n]だからな。[n]",
-   "en": "If that were all, I fear we would run short of[n]actors.[n]"
+   "en": "If that were all, I fear we would run short[n]of actors.[n]"
   },
   {
    "id": "000360",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あの、いつも不機嫌そうなのと、[n]館脇にくっついてるウルサイのも、[n]",
-   "en": "The one who always looks to be in a foul[n]mood, and the noisy one who sticks to[n]Tatewaki...[n]"
+   "en": "The one who always looks to be in a[n]foul mood, and the noisy one who sticks[n]to Tatewaki...[n]"
   },
   {
    "id": "0003db",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "また勝手に決めて。[n]",
-   "en": "There he goes, deciding things on his own[n]again.[n]"
+   "en": "There he goes, deciding things on his[n]own again.[n]"
   },
   {
    "id": "00048f",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あーあとな、結崎。補習になったら[n]合宿には行けないことになってる。[n]",
-   "en": "Ah, one more thing, Yuuzaki. Anyone who[n]lands in summer classes is barred from the[n]camp.[n]"
+   "en": "Ah, one more thing, Yuuzaki. Anyone who[n]lands in summer classes is barred from[n]the camp.[n]"
   },
   {
    "id": "000626",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "この調査結果。間違いはないの？[n]",
-   "en": "These findings. You're sure there's no[n]mistake?[n]"
+   "en": "These findings. You're sure there's[n]no mistake?[n]"
   },
   {
    "id": "000949",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "そ・れ・か・ら、御神先生は[n]期末試験の問題作成を忘れないように。[n]",
-   "en": "And. One. More. Thing. Mikami-sensei,[n]kindly don't forget to write your final exam[n]questions.[n]"
+   "en": "And. One. More. Thing. Mikami-sensei,[n]kindly don't forget to write your final[n]exam questions.[n]"
   },
   {
    "id": "000d1a",

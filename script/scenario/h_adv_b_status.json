@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "情報画面用ステータス[n]①名前[n]",
-   "en": "Briefing Screen (Status)[n]1. Name[n]"
+   "en": "Briefing Screen (Status) 1. Name[n]"
   },
   {
    "id": "000039",
    "kind": "dlg",
    "jp": "【操作】Ｌ１ボタン⇔Ｒ１ボタン[n]キャラ選択[n]",
-   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
+   "en": "Controls: L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "000070",
@@ -23,13 +23,13 @@
    "id": "0000a6",
    "kind": "dlg",
    "jp": "情報画面用ステータス[n]②基本ステータス①[n]",
-   "en": "Briefing Screen (Status)[n]2. Basic Stats 1[n]"
+   "en": "Briefing Screen (Status) 2. Basic Stats 1[n]"
   },
   {
    "id": "0000db",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "0000f6",
@@ -41,13 +41,13 @@
    "id": "00013c",
    "kind": "dlg",
    "jp": "情報画面用ステータス[n]③基本ステータス②[n]",
-   "en": "Briefing Screen (Status)[n]3. Basic Stats 2[n]"
+   "en": "Briefing Screen (Status) 3. Basic Stats 2[n]"
   },
   {
    "id": "000171",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "00018c",
@@ -65,13 +65,13 @@
    "id": "00020f",
    "kind": "dlg",
    "jp": "情報画面用ステータス[n]④ステータス[n]",
-   "en": "Briefing Screen (Status)[n]4. Stats[n]"
+   "en": "Briefing Screen (Status) 4. Stats[n]"
   },
   {
    "id": "00023e",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000259",
@@ -89,7 +89,7 @@
    "id": "0002dd",
    "kind": "dlg",
    "jp": "耐性を表しており、数値が高いほど、[n]状態異常にかかり難くなります[n]",
-   "en": "the resistance to attacks that cause them. The[n]higher the number, the less likely the status[n]ailment.[n]"
+   "en": "the resistance to attacks that cause them.[n]The higher the number, the less likely the[n]status ailment.[n]"
   },
   {
    "id": "00034c",

@@ -58,15 +58,25 @@ def expand(en, jp):
 
 
 def fill(text, width, group):
-    """Text broken at spaces to lines of at most width pixels."""
-    lines = [""]
-    for word in text.split():
-        longer = f"{lines[-1]} {word}".lstrip()
-        if lines[-1] and width_gate.measure(longer, group) > width:
-            lines.append(word)
-        else:
-            lines[-1] = longer
-    return lines
+    """Text broken at spaces to lines of at most width pixels; no word is alone on the last line if that needs no more lines."""
+    def broken(width):
+        lines = [""]
+        for word in text.split():
+            longer = f"{lines[-1]} {word}".lstrip()
+            if lines[-1] and width_gate.measure(longer, group) > width:
+                lines.append(word)
+            else:
+                lines[-1] = longer
+        return lines
+    first = broken(width)
+    if len(first) > 1 and " " not in first[-1]:
+        for narrower in range(width - 6, width // 2, -6):
+            lines = broken(narrower)
+            if len(lines) > len(first):
+                break
+            if " " in lines[-1]:
+                return lines
+    return first
 
 
 def layout(en, stem, e):
@@ -105,6 +115,8 @@ def _selftest():
     done = layout("Oh, {CALL}, this is a rather long line of text that has to wrap. {FAMILY}-san, right?", "scenario/X", e)
     assert not list(width_gate.problems("scenario/X", {**e, "en": done})), done
     assert done.count("[n]") > 1 and layout(readable(done, "dialogue"), "scenario/X", e) == done, done
+    alone = layout("You can move and take your action in either order.", "scenario/X", e)
+    assert " " in alone.removesuffix("[n]").split("[n]")[-1], alone
     assert layout("See, {CALL}?", "battle/X", {**e, "jp": "わかったか、草凪。[n]"}) == "See, [c:610400]?[n]"
     assert plain("・・・！？") == "...!?" and plain("はい") is None and plain("ＯＫ？") == "OK?"
     print("selftest ok")

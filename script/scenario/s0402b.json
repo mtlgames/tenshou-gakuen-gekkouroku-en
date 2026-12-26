@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "結崎くんは面識がないか。[n]",
-   "en": "Ah, you two haven't met, have you,[n]Yuuzaki-kun?[n]"
+   "en": "Ah, you two haven't met, have[n]you, Yuuzaki-kun?[n]"
   },
   {
    "id": "0001fc",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]のことは[n]ご存じですね？[n]",
-   "en": "You know [c:610c00] already, of[n]course?[n]"
+   "en": "You know [c:610c00] already,[n]of course?[n]"
   },
   {
    "id": "000358",

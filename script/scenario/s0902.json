@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "銀の鈴の前にいるって聞いたけど・・・[n]",
-   "en": "I heard she would be in front of the Silver[n]Bell...[n]"
+   "en": "I heard she would be in front of the[n]Silver Bell...[n]"
   },
   {
    "id": "000204",
@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの、おにぎり頬張ってる女か？？[n]",
-   "en": "What, the girl stuffing her face with a rice[n]ball??[n]"
+   "en": "What, the girl stuffing her face with a[n]rice ball??[n]"
   },
   {
    "id": "000280",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの・・・天照館からの？[n]",
-   "en": "Excuse me... Would you be the one from[n]Tenshoukan?[n]"
+   "en": "Excuse me... Would you be the one[n]from Tenshoukan?[n]"
   },
   {
    "id": "0002b0",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ん？その制服は・・・天照館の。[n]つまり・・・・[n]",
-   "en": "Hm? That uniform is... Tenshoukan's. Which[n]means...[n]"
+   "en": "Hm? That uniform is... Tenshoukan's.[n]Which means...[n]"
   },
   {
    "id": "0004ea",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:600000][c:600100]？[n]",
-   "en": "[c:600000][c:600100]?[n]"
+   "en": "[c:600100] [c:600000]?[n]"
   },
   {
    "id": "00071d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おーー思い出した。思い出した。[n][c:600000]な。ふむ、覚えた。[n]",
-   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed to[n]memory.[n]"
+   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed[n]to memory.[n]"
   },
   {
    "id": "00076c",
@@ -293,14 +293,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:600000][c:600100]？[n]",
-   "en": "[c:600000][c:600100]?[n]"
+   "en": "[c:600100] [c:600000]?[n]"
   },
   {
    "id": "000966",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おーー思い出した。思い出した。[n][c:600000]な。ふむ、覚えた。[n]",
-   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed to[n]memory.[n]"
+   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed[n]to memory.[n]"
   },
   {
    "id": "0009b5",
@@ -356,14 +356,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:600000][c:600100]？[n]",
-   "en": "[c:600000][c:600100]?[n]"
+   "en": "[c:600100] [c:600000]?[n]"
   },
   {
    "id": "000b4d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おーー思い出した。思い出した。[n][c:600000]な。ふむ、覚えた。[n]",
-   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed to[n]memory.[n]"
+   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed[n]to memory.[n]"
   },
   {
    "id": "000b9c",
@@ -412,14 +412,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:600000][c:600100]？[n]",
-   "en": "[c:600000][c:600100]?[n]"
+   "en": "[c:600100] [c:600000]?[n]"
   },
   {
    "id": "000d0c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おーー思い出した。思い出した。[n][c:600000]な。ふむ、覚えた。[n]",
-   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed to[n]memory.[n]"
+   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed[n]to memory.[n]"
   },
   {
    "id": "000d5b",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わーー、待った待った待った。[n]夕は事情があるんだ。[n]",
-   "en": "Whoaaa, wait, wait, wait! Yuu's a special case,[n]okay?[n]"
+   "en": "Whoaaa, wait, wait, wait! Yuu's a special[n]case, okay?[n]"
   },
   {
    "id": "000fc4",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "pol",
    "jp": "ちょっと、君たち・・・[n]通報があったんだが。[n]",
-   "en": "Excuse me, you kids... We've had a call about[n]you.[n]"
+   "en": "Excuse me, you kids... We've had a call[n]about you.[n]"
   },
   {
    "id": "0010f4",

@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:610b00]とご一緒ですね。[n]",
-   "en": "I am to accompany [c:610b00], I[n]see.[n]"
+   "en": "I am to accompany [c:610b00],[n]I see.[n]"
   },
   {
    "id": "000045",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "000100",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:610b00]は、観覧車は[n]お好きですか？[n]",
-   "en": "[c:610b00], are you fond of Ferris[n]wheels?[n]"
+   "en": "[c:610b00], are you fond of[n]Ferris wheels?[n]"
   },
   {
    "id": "0004c2",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "これは素晴らしい景色、[n]思った通りでした。[n]",
-   "en": "What a magnificent view. It is just as I[n]thought.[n]"
+   "en": "What a magnificent view. It is just as[n]I thought.[n]"
   },
   {
    "id": "00052b",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "これは素晴らしい景色、[n]思った通りでした。[n]",
-   "en": "What a magnificent view. It is just as I[n]thought.[n]"
+   "en": "What a magnificent view. It is just as[n]I thought.[n]"
   },
   {
    "id": "00063b",

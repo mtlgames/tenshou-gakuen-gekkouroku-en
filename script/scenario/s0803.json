@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だいじょぶ、だいじょぶ。[n]な、[c:610100]も。[n]",
-   "en": "It's cool, it's cool. You're in too, right,[n][c:610100]?[n]"
+   "en": "It's cool, it's cool. You're in too,[n]right, [c:610100]?[n]"
   },
   {
    "id": "00010a",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "よぉ、ボーイたち。[n]それなら、おれと一緒に[n]",
-   "en": "Yo, boys. In that case, how'd you like to join[n]me[n]"
+   "en": "Yo, boys. In that case, how'd you like to[n]join me[n]"
   },
   {
    "id": "000179",
@@ -258,14 +258,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "操さん・・・楽しそうですね・・・[n]",
-   "en": "Misao-san... You seem to be enjoying[n]yourself...[n]"
+   "en": "Misao-san... You seem to be[n]enjoying yourself...[n]"
   },
   {
    "id": "0008cc",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "ホワット？[n]",
-   "en": "What?[n]"
+   "en": "Whaaat? Who's this Misao, handsome?[n]"
   },
   {
    "id": "0008ee",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "見えたの。[n]あそこ！男の子がなにかに追われてる！[n]",
-   "en": "I saw it. Over there! Something is chasing a[n]boy![n]"
+   "en": "I saw it. Over there! Something is chasing[n]a boy![n]"
   },
   {
    "id": "000c79",

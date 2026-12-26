@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "郷司様、[n]わたしの力が足りないばかりに・・・[n]",
-   "en": "Chief-sama, if only my power were not so[n]lacking...[n]"
+   "en": "Chief-sama, if only my power were not[n]so lacking...[n]"
   },
   {
    "id": "000095",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "この女、ただの人間だったわけではない[n]ようだな。[n]",
-   "en": "This woman, it would seem, was no ordinary[n]human.[n]"
+   "en": "This woman, it would seem, was no[n]ordinary human.[n]"
   },
   {
    "id": "00044a",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "いや、どちらとも違うのではなく、[n]どちらにも似ておるのか？[n]",
-   "en": "Nay. Not that she resembles neither... Is it,[n]rather, that she resembles both?[n]"
+   "en": "Nay. It is not that she differs from both. Could[n]it be that she is akin to both?[n]"
   },
   {
    "id": "0004d3",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "いや、この封印。[n]複雑にして繊細なる仕上がり・・・[n]",
-   "en": "Nay. This seal... Intricate is its making, and[n]delicate...[n]"
+   "en": "Nay. This seal... Intricate is its making,[n]and delicate...[n]"
   },
   {
    "id": "000618",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それに、ここで験力を[n]使い果たしてしまっては、[n]",
-   "en": "Moreover, should we exhaust our gen power[n]here,[n]"
+   "en": "Moreover, should we exhaust our gen[n]power here,[n]"
   },
   {
    "id": "0009f4",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "対人間用の結界とはいえ、天魔ならば[n]素通りできるとは限らないわ。[n]",
-   "en": "It may be a barrier meant for humans, but[n]there's no guarantee a tenma can just stroll[n]through.[n]"
+   "en": "It may be a barrier meant for humans, but[n]there's no guarantee a tenma can just[n]stroll through.[n]"
   },
   {
    "id": "000bc4",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "結崎さんたちの役に立てるなら・・・[n]",
-   "en": "If I can be of help to Yuuzaki-san and[n]everyone...[n]"
+   "en": "If I can be of help to Yuuzaki-san[n]and everyone...[n]"
   },
   {
    "id": "000cc7",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え・・・そ、そんなこと[n]こんな時に・・・急に言われても・・・[n]",
-   "en": "Huh...? Y-You cannot just say such a thing...[n]so suddenly... at a time like this...[n]"
+   "en": "Huh...? Y-You feel that way about me...? So[n]suddenly... at a time like this...[n]"
   },
   {
    "id": "000fab",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]にそんな風に言われるの、[n]慣れてなくって・・・[n]",
-   "en": "I am just not used to hearing[n][c:610800] say things like that to[n]me...[n]"
+   "en": "I am just not used to hearing[n][c:610800] say things like that[n]to me...[n]"
   },
   {
    "id": "00107e",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だ・・・大丈夫です・・[n]ちょっと、辛いけど・・・[n]",
-   "en": "I... I am all right... It is just... a little hard...[n]"
+   "en": "I... I am all right... It only hurts... a little...[n]"
   },
   {
    "id": "0014f7",
@@ -650,7 +650,7 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "天魔でありながら、[n]ヒトの手助けをするか？[n]",
-   "en": "You are a tenma, and yet you lend your aid to[n]humans?[n]"
+   "en": "You are a tenma, and yet you lend your aid[n]to humans?[n]"
   },
   {
    "id": "0015d1",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "裏切り者には、死の裁きあるのみ。[n]",
-   "en": "For traitors, there is only the judgment of[n]death.[n]"
+   "en": "For traitors, there is only the judgment[n]of death.[n]"
   },
   {
    "id": "0017d8",
@@ -790,7 +790,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わ、わたしにも、[n]なすべきことが見つかったから・・・[n]",
-   "en": "I... I have found something that I must do,[n]too...[n]"
+   "en": "I... I have found something that I must[n]do, too...[n]"
   },
   {
    "id": "001ad8",
@@ -811,7 +811,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・・ちゃんと、[n]結界壊せたんだ・・・よかった・・・[n]",
-   "en": "I... I really did break the barrier... I am so[n]glad...[n]"
+   "en": "I... I really did break the barrier... I am[n]so glad...[n]"
   },
   {
    "id": "001b86",
@@ -860,7 +860,7 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "鬼王羅生の名にかけて。[n]",
-   "en": "This I swear on the name of Demon King[n]Rashou.[n]"
+   "en": "This I swear on the name of Demon[n]King Rashou.[n]"
   },
   {
    "id": "001d39",
@@ -902,7 +902,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "許せねぇよなぁ、[c:610100]！！[n]",
-   "en": "We can't forgive this, can we,[n][c:610100]!![n]"
+   "en": "We can't forgive this, can[n]we, [c:610100]!![n]"
   },
   {
    "id": "001ea9",
@@ -937,7 +937,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "このクソ野郎が、[n]てめぇはブチ殺すこと決定だ！！[n]",
-   "en": "You rotten bastard, it's settled! You're a dead[n]man!![n]"
+   "en": "You rotten bastard, it's settled! You're a[n]dead man!![n]"
   },
   {
    "id": "002015",
@@ -993,7 +993,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・・ちゃんと、[n]結界壊せたんだ・・・よかった・・・[n]",
-   "en": "I... I really did break the barrier... I am so[n]glad...[n]"
+   "en": "I... I really did break the barrier... I am[n]so glad...[n]"
   },
   {
    "id": "002212",
@@ -1035,7 +1035,7 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "鬼王羅生の名にかけて。[n]",
-   "en": "This I swear on the name of Demon King[n]Rashou.[n]"
+   "en": "This I swear on the name of Demon[n]King Rashou.[n]"
   },
   {
    "id": "00235d",
@@ -1077,7 +1077,7 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "くだらんな。[n]それはヒトの身の[r:2:ごうまん]傲慢だ。[n]",
-   "en": "Worthless. Such is the arrogance of humans.[n]"
+   "en": "Absurd. That is but the arrogance of humans.[n]"
   },
   {
    "id": "0024fb",

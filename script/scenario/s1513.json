@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "0000de",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "きゃーかわいい！[n]ねぇねぇ、この人形かわいいわよね。[n]",
-   "en": "Eeek, how cute! Look, look, isn't this doll just[n]adorable?[n]"
+   "en": "Eeek, how cute! Look, look, isn't this doll[n]just adorable?[n]"
   },
   {
    "id": "00020d",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "でも、ここじゃないと買えないもの[n]ばかりだし・・・[n]",
-   "en": "But they're almost all things one can only buy[n]here...[n]"
+   "en": "But they're almost all things one can only[n]buy here...[n]"
   },
   {
    "id": "0002d6",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "大丈夫よ。[n]荷物は宅配便を頼むわ。[n]",
-   "en": "Don't worry. I shall have it all sent by parcel[n]delivery.[n]"
+   "en": "Don't worry. I shall have it all sent by[n]parcel delivery.[n]"
   },
   {
    "id": "00035e",

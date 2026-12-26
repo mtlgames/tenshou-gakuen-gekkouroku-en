@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "ずいぶん奥まで進んだようね・・[n]",
-   "en": "You seem to have come quite a long way[n]down...[n]"
+   "en": "You seem to have come quite a long[n]way down...[n]"
   },
   {
    "id": "00008f",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "や、やだ。[n]冗談やめて。[n]",
-   "en": "S-Stop that. Don't tease me.[n]"
+   "en": "S-Stop it. Don't say things like that as a joke.[n]"
   },
   {
    "id": "00017e",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "どうか無事に、[n]黄泉の入り口まで辿り着いて。[n]",
-   "en": "Please, reach the gateway to Yomi safe and[n]sound.[n]"
+   "en": "Please, reach the gateway to Yomi safe[n]and sound.[n]"
   },
   {
    "id": "00031c",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "でも、二度とやめて。[n]とても不愉快だから。[n]",
-   "en": "But never do it again. I find it very[n]unpleasant.[n]"
+   "en": "But don't ever do that again. I really didn't[n]like it.[n]"
   },
   {
    "id": "00045d",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "でも、二度とやめて。[n]とても不愉快だから。[n]",
-   "en": "But never do it again. I find it very[n]unpleasant.[n]"
+   "en": "But don't ever do that again. I really didn't[n]like it.[n]"
   },
   {
    "id": "000533",

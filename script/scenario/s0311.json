@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーい、それではこれから説明しまーす。[n]",
-   "en": "Okaaay, Teacher's going to explain everything[n]nowww.[n]"
+   "en": "Okaaay, Teacher's going to explain[n]everything nowww.[n]"
   },
   {
    "id": "000058",
@@ -27,14 +27,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "今日は、どんな種目があるか[n]説明しますので、[n]",
-   "en": "Today Teacher will tell you what events there[n]are,[n]"
+   "en": "Today Teacher will tell you what events[n]there are,[n]"
   },
   {
    "id": "000129",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "明日までに、[n]希望種目を決めておいてくださーい。[n]",
-   "en": "so please pick the one you want by[n]tomorrowww.[n]"
+   "en": "so please pick the one you want[n]by tomorrowww.[n]"
   },
   {
    "id": "000170",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーい。わたしがー職員会議のときに[n]お願いして[n]",
-   "en": "Yeees. Teacher asked for it at the staff[n]meeting,[n]"
+   "en": "Yeees. Teacher asked for it at the[n]staff meeting,[n]"
   },
   {
    "id": "00032c",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんで、僕の種目が決まってるんだよ。[n]",
-   "en": "Why has my event already been decided for[n]me?[n]"
+   "en": "Why has my event already been decided[n]for me?[n]"
   },
   {
    "id": "0004fd",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、由紀ちゃんもいっしょに[n]二人三脚にしよ！[n]",
-   "en": "Then you do the three-legged race with us,[n]Yuki-chan![n]"
+   "en": "Then you do the three-legged race with[n]us, Yuki-chan![n]"
   },
   {
    "id": "00058f",

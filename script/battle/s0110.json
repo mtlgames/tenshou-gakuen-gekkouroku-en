@@ -54,7 +54,7 @@
    "id": "0001f8",
    "kind": "dlg",
    "jp": "道具に応じた効果範囲が[n]赤色もしくは青色で表示されます[n]",
-   "en": "The area the item affects is shown in red or[n]blue.[n]"
+   "en": "The area the item affects is shown in red[n]or blue.[n]"
   },
   {
    "id": "000237",
@@ -72,7 +72,7 @@
    "id": "000292",
    "kind": "dlg",
    "jp": "なお、道具はブリーフィング等の画面で[n]装備しなければ、戦闘で使用できません[n]",
-   "en": "You can only use items in battle if you equip[n]them beforehand, on the briefing screen for[n]example.[n]"
+   "en": "You can only use items in battle if you[n]equip them beforehand, on the briefing[n]screen for example.[n]"
   },
   {
    "id": "0002ec",

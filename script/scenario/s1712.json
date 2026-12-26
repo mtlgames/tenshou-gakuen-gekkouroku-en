@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -62,14 +62,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あの、光さん。[n]見張りの交代に来ました。[n]",
-   "en": "Um, Hikaru-san. I have come to take over the[n]watch.[n]"
+   "en": "Um, Hikaru-san. I have come to take over[n]the watch.[n]"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、夕ちゃん。[n]なんだよー光さんなんてー[n]",
-   "en": "Oh, Yuu-chan! Aww, what's with the[n]\"Hikaru-san\"?[n]"
+   "en": "Oh, Yuu-chan! Aww, what's with[n]the \"Hikaru-san\"?[n]"
   },
   {
    "id": "00029d",
@@ -111,14 +111,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もう、良いんだって。[n]それじゃお先にー[n]",
-   "en": "Aw, I told you, it's fiiine! Okay, I'm off,[n]thennn![n]"
+   "en": "Aw, I told you, it's fiiine! Okay, I'm[n]off, thennn![n]"
   },
   {
    "id": "0003c0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "がんばってねぇー[n][c:610600]、夕ちゃん。[n]",
-   "en": "Good luuuck, [c:610600],[n]Yuu-chan![n]"
+   "en": "Good luuuck,[n][c:610600], Yuu-chan![n]"
   },
   {
    "id": "0003fb",
@@ -174,21 +174,21 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "その・・・心は人と同じだと思って[n]います。[n]",
-   "en": "Um... I believe that my heart is the same as a[n]human's.[n]"
+   "en": "Um... I believe that my heart is the same as[n]a human's.[n]"
   },
   {
    "id": "0005bb",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも、あの鬼王さんたちは、[n]人と同じようには見えませんでした・・[n]",
-   "en": "But those Mister Demon Kings... They did not[n]seem the same as humans to me...[n]"
+   "en": "But that Demon King-san and the[n]others... They did not seem the same as[n]humans to me...[n]"
   },
   {
    "id": "000612",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ヒトと天魔は全くちがうものなのか・・[n]",
-   "en": "Are humans and tenma completely different[n]things...?[n]"
+   "en": "Are humans and tenma completely[n]different things...?[n]"
   },
   {
    "id": "00064e",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ヒトと天魔は同じものじゃないんで[n]しょうね・・[n]",
-   "en": "I suppose humans and tenma are not the same[n]thing...[n]"
+   "en": "I suppose humans and tenma are not the[n]same thing...[n]"
   },
   {
    "id": "000afd",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だって、そばにいたい人がいるから・・[n]",
-   "en": "Because there is someone I want to stay[n]beside...[n]"
+   "en": "Because there is someone I want to[n]stay beside...[n]"
   },
   {
    "id": "000b77",

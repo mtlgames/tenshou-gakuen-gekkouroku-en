@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "お嬢さんの忠告で、準備しておきながら[n]この体たらくとはな。[n]",
-   "en": "The young lady warned me, I made my[n]preparations, and I still end up in this sorry[n]state.[n]"
+   "en": "The young lady warned me, I made my[n]preparations, and I still end up in this[n]sorry state.[n]"
   },
   {
    "id": "0000a7",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "関係あるのか？[n]",
-   "en": "And what does one have to do with the[n]other?[n]"
+   "en": "And what does one have to do with[n]the other?[n]"
   },
   {
    "id": "0002cc",
@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "モテないのは悪霊のせいかよ。[n]",
-   "en": "So it's an evil spirit's fault that you can't get a[n]date?[n]"
+   "en": "So it's an evil spirit's fault that you can't get[n]a date?[n]"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へへ、明日はおれと一緒に回ろうぜ、[n][c:610100]。道文もな。[n]",
-   "en": "Heheh. Let's hit the festival together[n]tomorrow, [c:610100]. You too,[n]Michifumi.[n]"
+   "en": "Heheh. Let's hit the festival together[n]tomorrow, [c:610100]. You[n]too, Michifumi.[n]"
   },
   {
    "id": "000507",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ、[c:610f00]。[n]どうしたの？[n]",
-   "en": "Huh? [c:610f00]? What brings you[n]here?[n]"
+   "en": "Huh? [c:610f00]? What brings[n]you here?[n]"
   },
   {
    "id": "0005fe",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。そこのテーブルに[n]置いておいてくれればいいよ。[n]",
-   "en": "Mm-hmm. You can just leave it on the table[n]there.[n]"
+   "en": "Mm-hmm. You can just leave it on the[n]table there.[n]"
   },
   {
    "id": "00066f",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、明日の月詠祭、[n]誰かと一緒にまわるの？[n]",
-   "en": "[c:610f00], are you going around[n]the Tsukuyomi Festival with anyone[n]tomorrow?[n]"
+   "en": "[c:610f00], are you going[n]around the Tsukuyomi Festival with[n]anyone tomorrow?[n]"
   },
   {
    "id": "0007f1",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、そんなじゃないわよね[c:610f00]。[n]",
-   "en": "What? No, it's nothing like that. Right,[n][c:610f00]?[n]"
+   "en": "What? No, it's nothing like that.[n]Right, [c:610f00]?[n]"
   },
   {
    "id": "000a47",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "伊達先輩ったら、わたしたちにも試写[n]してくれないってちょっとヒドいよね。[n]",
-   "en": "Date-senpai wouldn't even give us a private[n]screening. That's a little mean, don't you[n]think?[n]"
+   "en": "Date-senpai wouldn't even give us a[n]private screening. That's a little mean,[n]don't you think?[n]"
   },
   {
    "id": "000dc4",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]と一緒にいると楽しいし。[n]",
-   "en": "It's always fun being with you,[n][c:610600]![n]"
+   "en": "It's always fun being with[n]you, [c:610600]![n]"
   },
   {
    "id": "001024",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ま、走り回れば見つかるかな。[n]とりあえずは教室に荷物おいてくるよ。[n]",
-   "en": "Oh well, if I run around enough, I'll find him.[n]Anyway, I'm gonna go dump my stuff in the[n]classroom.[n]"
+   "en": "Oh well, if I run around enough, I'll find[n]him. Anyway, I'm gonna go dump my stuff in[n]the classroom.[n]"
   },
   {
    "id": "0011ef",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・いえ、特に用事って[n]わけじゃないんです・・[n]",
-   "en": "Oh... No, it isn't that I need him for[n]anything...[n]"
+   "en": "Oh... No, it isn't that I need him[n]for anything...[n]"
   },
   {
    "id": "00165c",

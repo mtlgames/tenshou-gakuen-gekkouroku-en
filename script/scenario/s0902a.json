@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんた一応寮生でしょ？[n]",
-   "en": "You technically live in the dorm too, don't[n]you?[n]"
+   "en": "You technically live in the dorm too,[n]don't you?[n]"
   },
   {
    "id": "0007ca",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あの、いまのが、愛の告白、[n]というものでしょうか？[n]",
-   "en": "Um, was that what people call a 'confession of[n]love'?[n]"
+   "en": "Um, was that what people call a 'confession[n]of love'?[n]"
   },
   {
    "id": "000911",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いつかお前も[n]やられるかもしれないから、[n]",
-   "en": "Somebody might confess to you like that[n]someday,[n]"
+   "en": "Somebody might confess to you like[n]that someday,[n]"
   },
   {
    "id": "000993",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ううん。あんまりやってないみたい。[n]",
-   "en": "Nope. Doesn't look like he does it much.[n]"
+   "en": "Nope. Hardly ever with me.[n]"
   },
   {
    "id": "000f97",

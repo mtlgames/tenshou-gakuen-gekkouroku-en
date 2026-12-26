@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら。[n]ところてん屋さんが行商してる。[n]",
-   "en": "Oh my. There's a peddler selling tokoroten[n]noodles.[n]"
+   "en": "Oh my. There's a peddler selling[n]tokoroten noodles.[n]"
   },
   {
    "id": "000190",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんかすっかり、[n]観光地巡りの気分だな。[n]",
-   "en": "Feels like we're on a full-on sightseeing tour[n]now.[n]"
+   "en": "Feels like we're on a full-on sightseeing[n]tour now.[n]"
   },
   {
    "id": "000240",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・不安になってきた。[n]",
-   "en": "...Now I'm getting worried.[n]"
+   "en": "...And you answer with a love confession.[n]Now I'm worried.[n]"
   },
   {
    "id": "000325",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、心の準備は出来てます。[n]みなさんのお役に立ちたいです。[n]",
-   "en": "I have prepared myself. I want to be of help to[n]everyone.[n]"
+   "en": "I have prepared myself. I want to be of help[n]to everyone.[n]"
   },
   {
    "id": "000563",

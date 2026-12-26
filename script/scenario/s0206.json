@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみはここで教官たちを待っていてくれ。[n]",
-   "en": "so you wait here for the instructors, if you[n]don't mind.[n]"
+   "en": "so you wait here for the instructor and the[n]others, if you don't mind.[n]"
   },
   {
    "id": "000113",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それから、にやけ顔はあまり[n]ほめられたものじゃないわよ。[n]",
-   "en": "Also, that smirk of yours isn't doing you any[n]favors.[n]"
+   "en": "Also, that smirk of yours isn't doing you[n]any favors.[n]"
   },
   {
    "id": "00052b",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それから、うじうじした男って嫌いなの。[n]",
-   "en": "Also, I hate guys who can't make up their[n]minds.[n]"
+   "en": "Also, I hate guys who can't make up[n]their minds.[n]"
   },
   {
    "id": "00070d",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": "Yes, sir.[n]"
+   "en": "Yes.[n]"
   },
   {
    "id": "000860",

@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "0000db",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ご希望のジェットコースターはある？[n]",
-   "en": "Any particular roller coaster you'd like to go[n]on?[n]"
+   "en": "Any particular roller coaster you'd like to[n]go on?[n]"
   },
   {
    "id": "000259",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ホントは全部制覇！したいけど、[n]さすがに時間ないから絞らないとね。[n]",
-   "en": "I'd really love to conquer them all! But there[n]isn't time, so I guess we'll have to narrow it[n]down.[n]"
+   "en": "I'd really love to conquer them all! But[n]there isn't time, so I guess we'll have to[n]narrow it down.[n]"
   },
   {
    "id": "00033a",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、何言ってるのよ。[n]そんなこと言ってぇ・・・・[n]",
-   "en": "Oh, stop it, what are you saying? When you[n]say things like that...[n]"
+   "en": "Oh, stop it, what are you saying? If you keep[n]telling me you love me like that...[n]"
   },
   {
    "id": "000762",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、そういうのダメ？[n]",
-   "en": "Is that kind of ride a bit much for you,[n][c:610f00]?[n]"
+   "en": "Is that kind of ride a bit much for[n]you, [c:610f00]?[n]"
   },
   {
    "id": "000bfe",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "000d67",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "も、もちろんさ。[n]なぁ[c:610200]もそうだろ。[n]",
-   "en": "O-Of course. You thought so too, didn't you,[n][c:610200]?[n]"
+   "en": "O-Of course. You thought so too, didn't[n]you, [c:610200]?[n]"
   },
   {
    "id": "00104b",
@@ -594,14 +594,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、ね、楽しいよね、[n]ミッチー、[c:610600]。[n]",
-   "en": "Hey, hey, it's fun, right, Mitchy?[n][c:610600]?[n]"
+   "en": "Hey, hey, it's fun, right,[n]Mitchy? [c:610600]?[n]"
   },
   {
    "id": "0012f4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そ・・そうだな。[n]どうだ、[c:610200]？[n]",
-   "en": "Y-Yes... I suppose so. What do you say,[n][c:610200]?[n]"
+   "en": "Y-Yes... I suppose so. What do you[n]say, [c:610200]?[n]"
   },
   {
    "id": "00132d",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、じゃあ、もう一回行こう！[n]ね、もう一回！！！[n]",
-   "en": "Then, then, let's go again! C'mon, one more[n]time!!![n]"
+   "en": "Then, then, let's go again! C'mon, one[n]more time!!![n]"
   },
   {
    "id": "00139a",
@@ -825,7 +825,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]も、ああ言ってるんだから[n]行くよーー[n]",
-   "en": "You heard [c:610600], so here we[n]gooo![n]"
+   "en": "You heard [c:610600], so here[n]we gooo![n]"
   },
   {
    "id": "0019b3",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "こうなったら、ギネスに挑戦かなぁ。[n]ね、ミッチー、[c:610600]。[n]",
-   "en": "At this point, maybe we should go for a[n]Guinness World Record! Right, Mitchy?[n][c:610600]?[n]"
+   "en": "At this point, maybe we should go for a[n]Guinness World Record! Right,[n]Mitchy? [c:610600]?[n]"
   },
   {
    "id": "001b4b",
@@ -944,14 +944,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そうだ、あっちのヘルズマウンテン[n]っていうヤツに・・・[n]",
-   "en": "I know! That one over there, Hell's[n]Mountain...[n]"
+   "en": "I know! That one over there,[n]Hell's Mountain...[n]"
   },
   {
    "id": "001d6a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]・・・逃げよう・・・・・[n]",
-   "en": "[c:610200]... Let us make a run for[n]it...[n]"
+   "en": "[c:610200]... Let us make a run[n]for it...[n]"
   },
   {
    "id": "001d9d",

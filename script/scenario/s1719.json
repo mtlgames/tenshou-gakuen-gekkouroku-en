@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -202,14 +202,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしが心配だとか、理解できるとか、[n]バカみたいだよね・・・[n]",
-   "en": "...and here I was, going on about being[n]worried, or being able to understand. I'm so[n]silly...[n]"
+   "en": "...and here I was, going on about being[n]worried, or being able to understand. I'm[n]so silly...[n]"
   },
   {
    "id": "00076c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、あんな風に戦う[c:610f00]の[n]こと見てて思ったの。[n]",
-   "en": "But watching you fight like that,[n][c:610f00], I couldn't help[n]thinking...[n]"
+   "en": "But watching you fight like that,[n][c:610f00], I couldn't[n]help thinking...[n]"
   },
   {
    "id": "0007b5",
@@ -244,14 +244,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしに出来ることってほんの少しかも[n]しれないけど、[n]",
-   "en": "There may only be a tiny little bit that I can[n]do...[n]"
+   "en": "There may only be a tiny little bit that I[n]can do...[n]"
   },
   {
    "id": "000919",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、そのほんの少しの分だけでも、[n][c:610f00]の力になれたらなって。[n]",
-   "en": "...but even if it's just that tiny little bit, I'd[n]like to be of help to you,[n][c:610f00].[n]"
+   "en": "...but even if it's just that tiny[n]little bit, I'd like to be of help to[n]you, [c:610f00].[n]"
   },
   {
    "id": "000970",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと言われたら、[n]決心にぶっちゃうよ。[n]",
-   "en": "When you say things like that, I start to[n]waver.[n]"
+   "en": "I'd made up my mind to cheer you on with a[n]smile, and now you go and say something[n]like that...[n]"
   },
   {
    "id": "000a2e",
@@ -286,14 +286,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと言って、ダメだよ。[n]",
-   "en": "But you can't say something like that and[n]then...[n]"
+   "en": "But you can't say something like that[n]and then...[n]"
   },
   {
    "id": "000a8a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "変なドラマみたいに帰ってこないの[n]とかって。[n]",
-   "en": "...never come back, like in some weird TV[n]drama.[n]"
+   "en": "...never come back, like in some weird[n]TV drama.[n]"
   },
   {
    "id": "000acd",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の分は１．５倍[n]祈っておくね。[n]",
-   "en": "I'll pray one and a half times as hard for you,[n][c:610f00].[n]"
+   "en": "I'll pray one and a half times as hard for[n]you, [c:610f00].[n]"
   },
   {
    "id": "000cd1",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の分は、１．５倍祈ってる。[n]",
-   "en": "I'll pray one and a half times as hard for you,[n][c:610f00].[n]"
+   "en": "I'll pray one and a half times as hard for[n]you, [c:610f00].[n]"
   },
   {
    "id": "000e5a",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、わたしが決心して、[n]ちゃんとね、[c:610f00]のこと[n]",
-   "en": "Oh, come on. I'd finally made up my mind,[n][c:610f00]...[n]"
+   "en": "Oh, come on. I'd finally made up my[n]mind, [c:610f00]...[n]"
   },
   {
    "id": "000ee8",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そういうの格好良いじゃない。[n]ヒーローだよ。[n]",
-   "en": "Doesn't it sound cool, though? You'd be a[n]hero.[n]"
+   "en": "Doesn't it sound cool, though? You'd be[n]a hero.[n]"
   },
   {
    "id": "00106e",

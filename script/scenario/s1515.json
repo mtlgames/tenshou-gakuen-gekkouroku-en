@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、わたしたちと一緒がいいの？[n][c:610500]は。[n]",
-   "en": "Oh my, you want to be with us,[n][c:610500]?[n]"
+   "en": "Oh my, you want to be with[n]us, [c:610500]?[n]"
   },
   {
    "id": "00005d",
@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "0000e4",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "この時間なら、結構ムードでると[n]思うわよ。[n]",
-   "en": "At this hour, I think it would be quite[n]romantic.[n]"
+   "en": "At this hour, I think it would be[n]quite romantic.[n]"
   },
   {
    "id": "000490",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、待たせたな。[n]ちょっとそこのショーを・・・あれ？[n]",
-   "en": "Ho, I have returned! I stopped to watch the[n]show over there, and... Huh?[n]"
+   "en": "And I'm back! I stopped to watch the show[n]over there, and... Huh?[n]"
   },
   {
    "id": "00050b",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "悪くないわね。[n]街の風景まで見えるわ。[n]",
-   "en": "Not bad at all. You can even see out over the[n]city.[n]"
+   "en": "Not bad at all. You can even see out over[n]the city.[n]"
   },
   {
    "id": "00056c",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あなたがもう少し頼りがいのある男に[n]なったらね。[n]",
-   "en": "Once you've grown into a man I can lean on a[n]little.[n]"
+   "en": "Once you've grown into a man I can lean on[n]a little.[n]"
   },
   {
    "id": "000764",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ダメよ、暴れないの。[n]あぶないでしょう。[n]",
-   "en": "No, no, don't struggle. It's dangerous, you[n]know.[n]"
+   "en": "No, no, don't struggle. It's dangerous,[n]you know.[n]"
   },
   {
    "id": "000820",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あなたがもう少し頼りがいのある男に[n]なったらね。[n]",
-   "en": "Once you've grown into a man I can lean on a[n]little.[n]"
+   "en": "Once you've grown into a man I can lean on[n]a little.[n]"
   },
   {
    "id": "000aa1",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あの街に住む、人たちみんな[n]学校の仲間もその家族も全部あわせて[n]",
-   "en": "Everyone who lives there, our friends at[n]school, their families, every last one of[n]them...[n]"
+   "en": "Everyone who lives there, our friends[n]at school, their families, every last one[n]of them...[n]"
   },
   {
    "id": "000cea",
@@ -419,14 +419,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まさかやっぱりアイツが目当てなの[n]かしら？[n]",
-   "en": "Don't tell me he's the one you were after all[n]along?[n]"
+   "en": "Don't tell me he's the one you were after[n]all along?[n]"
   },
   {
    "id": "000e1f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、待たせたな。[n]悪い悪い。[n]",
-   "en": "Ho, I have returned! Sorry, sorry![n]"
+   "en": "And I'm back! Sorry, sorry![n]"
   },
   {
    "id": "000e54",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、見ろよ操、[c:611000]。[n]",
-   "en": "Ho! Look at that, Misao,[n][c:611000]![n]"
+   "en": "Whoa, look at that, Misao,[n][c:611000]![n]"
   },
   {
    "id": "001073",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そんなところに登ったらバランスが[n]くずれるわよ。[n]",
-   "en": "If you climb up there, you'll throw us off[n]balance.[n]"
+   "en": "If you climb up there, you'll throw us[n]off balance.[n]"
   },
   {
    "id": "0011a0",

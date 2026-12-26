@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へへへ、お腹すかせてると思うから[n]急いでねー[n]",
-   "en": "Heh heh heh, I bet he's super hungry, so[n]hurryyy![n]"
+   "en": "Heh heh heh, I bet he's super hungry,[n]so hurryyy![n]"
   },
   {
    "id": "00009e",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "うんうん、良かったです。[n]おめでとうございます[c:610a00]！[n]",
-   "en": "Mm-hmm, I'm so, so glad! Congratulations,[n][c:610a00]![n]"
+   "en": "Mm-hmm, I'm so, so glad![n]Congratulations, [c:610a00]![n]"
   },
   {
    "id": "000244",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、アンちゃんもブスッとしてないで[n]何か言いな。[n]",
-   "en": "You there, young man! Stop sulking and say[n]something![n]"
+   "en": "You there, young man! Stop sulking and[n]say something![n]"
   },
   {
    "id": "000389",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ふふ。[n]本当に良かったですね、[c:610800]。[n]",
-   "en": "Hee hee. I am truly glad for you,[n][c:610800].[n]"
+   "en": "Hee hee. I am truly glad for[n]you, [c:610800].[n]"
   },
   {
    "id": "000486",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しかし、[n]大変だったんだぜ、[c:610100]。[n]",
-   "en": "Man, though, you really put us through it,[n][c:610100].[n]"
+   "en": "Man, though, you really put us through[n]it, [c:610100].[n]"
   },
   {
    "id": "0004c1",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こっちはすっかり耳にタコが・・・[n]ってイテテ！[n]",
-   "en": "They practically talked my ear off, and-- Ow,[n]ow![n]"
+   "en": "They practically talked my ear off, and--[n]Ow, ow![n]"
   },
   {
    "id": "000596",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だからってお百度参りだなんて[n]今どきないわよ。[n]",
-   "en": "Even so, who makes a hundred visits to a[n]shrine to pray for someone in this day and[n]age?[n]"
+   "en": "Even so, who makes a hundred visits to a[n]shrine to pray for someone in this day[n]and age?[n]"
   },
   {
    "id": "0008df",
@@ -265,14 +265,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ、[n]皆に愛されていますな、[c:610b00]。[n]",
-   "en": "Hm. You are well loved by all,[n][c:610b00].[n]"
+   "en": "Hm. You are well loved by[n]all, [c:610b00].[n]"
   },
   {
    "id": "000958",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それだけのことを[n]してくれたのだからな・・・[n]",
-   "en": "He did enough to earn it...[n]"
+   "en": "After all he did for us, it's only natural...[n]"
   },
   {
    "id": "00099b",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だけど、あれって[n][c:610f00]の感じがしたよ。[n]",
-   "en": "But you know, it felt like you,[n][c:610f00].[n]"
+   "en": "But you know, it felt like[n]you, [c:610f00].[n]"
   },
   {
    "id": "000b98",
@@ -391,14 +391,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、そうだな。[n]よしみんなグラス持ったか？[n]",
-   "en": "Ah, quite so! Now, does everyone have a[n]glass?[n]"
+   "en": "Ah, quite so! Now, does everyone have[n]a glass?[n]"
   },
   {
    "id": "000d95",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "当たり前のように音頭とる気ね。[n]",
-   "en": "And of course he just assumes he's leading the[n]toast.[n]"
+   "en": "And of course he just assumes he's leading[n]the toast.[n]"
   },
   {
    "id": "000dcb",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まずは我らが月詠学院が守られたこと[n]そして、[n]",
-   "en": "first, to our own Tsukuyomi Academy, safe[n]and sound! And next,[n]"
+   "en": "first, to the saving of our own Tsukuyomi[n]Academy! And next,[n]"
   },
   {
    "id": "000e66",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "[c:611300]のやつ、[n]もうすっかりええんか？[n]",
-   "en": "So [c:611300]'s all better now, is[n]he?[n]"
+   "en": "So [c:611300]'s all better now,[n]is he?[n]"
   },
   {
    "id": "000f4f",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ただ、二週間も意識不明だったからな、[n]もう少し様子は見させるつもりだ。[n]",
-   "en": "He was out cold for two weeks, though, so I'm[n]gonna have them keep an eye on him a bit[n]longer.[n]"
+   "en": "He was out cold for two weeks, though, so[n]I'm gonna have them keep an eye on him a[n]bit longer.[n]"
   },
   {
    "id": "000ffb",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それって、あいつにとって[n]幸せなんかどうか。[n]",
-   "en": "Wonder if he's gonna be happier that way, or[n]not.[n]"
+   "en": "Wonder if he's gonna be happier that way,[n]or not.[n]"
   },
   {
    "id": "0010e7",

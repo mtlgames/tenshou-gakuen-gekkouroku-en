@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ウケ狙って[n]変なの買ったりしないでね。[n]",
-   "en": "Don't go buying something weird just to get a[n]laugh.[n]"
+   "en": "Don't go buying something weird just to get[n]a laugh.[n]"
   },
   {
    "id": "00009e",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "最近、部屋のベランダに良く猫が[n]来るようになってね。[n]",
-   "en": "Lately there's a cat that keeps visiting my[n]balcony.[n]"
+   "en": "Lately there's a cat that keeps visiting[n]my balcony.[n]"
   },
   {
    "id": "000249",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "操さんは・・猫じゃらしッスか。[n]",
-   "en": "So for you, Misao-san, it's... a cat teaser. Yes,[n]ma'am.[n]"
+   "en": "So for you, Misao-san, it's... a cat teaser.[n]Yes, ma'am.[n]"
   },
   {
    "id": "0002e1",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "じゃ、それ探してみるか。[n]あいつも喜ぶだろうよ、たぶん。[n]",
-   "en": "Okay, let's go look for some. She'll be happy[n]too. Probably.[n]"
+   "en": "Okay, let's go look for some. Bet she'll like[n]'em. Probably.[n]"
   },
   {
    "id": "00058a",

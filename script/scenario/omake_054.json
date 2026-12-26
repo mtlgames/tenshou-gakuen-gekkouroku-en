@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・あれ？[n][c:610800]、います？[n]",
-   "en": "Oh... Huh? [c:610800], are you[n]there?[n]"
+   "en": "Oh... Huh? [c:610800], are[n]you there?[n]"
   },
   {
    "id": "0002b7",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はい。握っててください。[n]わたし、うれしいです。[n]",
-   "en": "Yes. Please keep holding it. That makes me[n]happy.[n]"
+   "en": "Yes. Please keep holding my hand. That[n]makes me happy.[n]"
   },
   {
    "id": "0003a6",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、あの・・[c:610800]？[n]いないのですか？[n]",
-   "en": "U-Um... [c:610800]? Are you not[n]there?[n]"
+   "en": "U-Um... [c:610800]? Are you[n]not there?[n]"
   },
   {
    "id": "000450",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "もう。びっくりしてしまいますから[n]やめてください。[n]",
-   "en": "Oh, really. Please don't do that. You startled[n]me.[n]"
+   "en": "Oh, really. Please don't do that. You[n]startled me.[n]"
   },
   {
    "id": "00050d",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "おかげで素敵な思い出が[n]出来ました。[n]",
-   "en": "Because of you, I now have a wonderful[n]memory.[n]"
+   "en": "Because of you, I now have a[n]wonderful memory.[n]"
   },
   {
    "id": "00097d",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "他のみなさんも今ごろ、[n]楽しんでいるのでしょうね・・[n]",
-   "en": "I'm sure everyone else is having fun right now[n]too...[n]"
+   "en": "I'm sure everyone else is having fun right[n]now too...[n]"
   }
  ]
 }

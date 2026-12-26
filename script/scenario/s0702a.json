@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんだか今日は[n]体調が良くないのよね。[n]",
-   "en": "I'm not feeling so great today, for some[n]reason.[n]"
+   "en": "I'm not feeling so great today, for[n]some reason.[n]"
   },
   {
    "id": "00013b",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "冗談よ、冗談。[n]さぼれるわけないのに。[n]",
-   "en": "I'm kidding. Just kidding. As if we could ever[n]skip.[n]"
+   "en": "I'm kidding. Just kidding. As if we could[n]ever skip.[n]"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、今日も真面目に[n]お仕事するよ。[n]",
-   "en": "Yeah, I'll buckle down and do my job today,[n]too.[n]"
+   "en": "Yeah, I'll buckle down and do my job[n]today, too.[n]"
   },
   {
    "id": "0004f5",

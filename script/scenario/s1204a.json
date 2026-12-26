@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう。[n]返事くらいしてもいいでしょ？[n]",
-   "en": "Honestly. You could at least answer me, you[n]know.[n]"
+   "en": "Honestly. You could at least answer me,[n]you know.[n]"
   },
   {
    "id": "0005a2",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "こぶ、出来てない？[n]平気？[n]",
-   "en": "You didn't get a bump, did you? Are you all[n]right?[n]"
+   "en": "You didn't get a bump, did you? Are you[n]all right?[n]"
   },
   {
    "id": "0007df",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "由紀、[n]すんげー悲鳴あげてたもんな。[n]",
-   "en": "Yuki, that was one heck of a scream you let[n]out.[n]"
+   "en": "Yuki, that was one heck of a scream you[n]let out.[n]"
   },
   {
    "id": "000914",

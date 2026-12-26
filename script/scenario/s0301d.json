@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "その日は、パーティーになるんだよ[n][c:610600]。[n]",
-   "en": "That's the day we throw a big party,[n][c:610600]![n]"
+   "en": "That's the day we throw a big[n]party, [c:610600]![n]"
   },
   {
    "id": "000216",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "男子寮女子寮合同パーティーになるから[n]楽しみにしててね[c:610f00]。[n]",
-   "en": "The boys' and girls' dorms throw a party[n]together, so look forward to it,[n][c:610f00].[n]"
+   "en": "The boys' and girls' dorms throw a[n]party together, so look forward to[n]it, [c:610f00].[n]"
   },
   {
    "id": "0002a5",

@@ -26,7 +26,7 @@
    "id": "0000cc",
    "kind": "dlg",
    "jp": "；システムメッセージ／アイテム渡した旨。[n]",
-   "en": "System message / says that the item was[n]handed over.[n]"
+   "en": "Obtained an item from Mikado.[n]"
   },
   {
    "id": "000107",
@@ -39,7 +39,7 @@
    "id": "0001b0",
    "kind": "dlg",
    "jp": "システムメッセージ／アイテム渡した旨。[n]",
-   "en": "System message / says that the item was[n]handed over.[n]"
+   "en": "Obtained an item from Mikado.[n]"
   }
  ]
 }

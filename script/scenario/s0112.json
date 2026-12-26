@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あーーー？あんたねぇ、[n]授業はどうしたのよ！授業は！[n]",
-   "en": "Haaah!? Hey, you! What about class!? Your[n]class![n]"
+   "en": "Haaah!? Hey, you! What about class!?[n]Your class![n]"
   },
   {
    "id": "0001fa",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この[r:3:ゆうざきりょう]結崎亮、授業はブッチしました。[n]時に、友情は授業よりも・・・[n]",
-   "en": "I, Ryou Yuuzaki, have ditched class! For there[n]are times when friendship comes before[n]class...[n]"
+   "en": "I, Ryou Yuuzaki, have ditched class! For[n]there are times when friendship comes[n]before class...[n]"
   },
   {
    "id": "0002b3",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "ん？[n]友人って、[c:611400]と知り合い？[n]",
-   "en": "Hm? By \"friend\", you mean you know[n][c:611400]?[n]"
+   "en": "Hm? By \"friend\", you mean you[n]know [c:611400]?[n]"
   },
   {
    "id": "000314",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "っていうか、久しぶりだな[c:610100]。[n]",
-   "en": "I mean, hey, long time no see,[n][c:610100]![n]"
+   "en": "I mean, hey, long time no[n]see, [c:610100]![n]"
   },
   {
    "id": "000414",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]の幼なじみがいたんですね。[n]少しは安心できます。[n]",
-   "en": "So [c:610c00] has a childhood[n]friend here. That puts my mind at ease a[n]little.[n]"
+   "en": "So [c:610c00] has a[n]childhood friend here. That puts my[n]mind at ease a little.[n]"
   },
   {
    "id": "0005e7",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "苦労なさってるわよ。[n]",
-   "en": "It is very hard on me.[n]"
+   "en": "Oh, it's very hard on me, all right.[n]"
   },
   {
    "id": "00082c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はっはっは、わかってるって。[n]おれも嬉しいぜ。[n]",
-   "en": "Ha ha ha, I know, I know! I'm happy too,[n]dude.[n]"
+   "en": "Ha ha ha, I know, I know! I'm happy[n]too, dude.[n]"
   },
   {
    "id": "000871",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "変な遊び教えるんじゃないわよ。[n]",
-   "en": "Don't you go teaching him any funny[n]business.[n]"
+   "en": "Don't you go teaching him any[n]funny business.[n]"
   },
   {
    "id": "000954",
@@ -314,14 +314,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "合コンの仕切りは任せとけよ。[n]",
-   "en": "You can leave setting up the group dates to[n]me.[n]"
+   "en": "You can leave setting up the group dates[n]to me.[n]"
   },
   {
    "id": "000b8a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その代わり、宿題はまた・・・[n]",
-   "en": "And in return, you can do my homework[n]again...[n]"
+   "en": "And in return, you can do my[n]homework again...[n]"
   },
   {
    "id": "000bbe",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "冗談、冗談。[n]さぁ、[c:610100]、中を案内するぜ。[n]",
-   "en": "Kidding, kidding. C'mon,[n][c:610100], I'll show you around[n]inside.[n]"
+   "en": "Kidding, kidding. C'mon,[n][c:610100], I'll show you[n]around inside.[n]"
   },
   {
    "id": "000c1f",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "苦労なさってるわよ。[n]",
-   "en": "It is very hard on me.[n]"
+   "en": "Oh, it's very hard on me, all right.[n]"
   },
   {
    "id": "000d18",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、おどかすなよ[c:610100]。[n]",
-   "en": "Dude, don't scare me like that,[n][c:610100].[n]"
+   "en": "Dude, don't scare me like[n]that, [c:610100].[n]"
   },
   {
    "id": "000d70",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなことないって。[n]まぁ、とりあえず中の案内するよ。[n]",
-   "en": "No way! Well, anyway, I'll show you around[n]inside.[n]"
+   "en": "No way! Well, anyway, I'll show you[n]around inside.[n]"
   },
   {
    "id": "001148",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "彼、験力の[r:2:はつげん]発現は[n]最近のことだったんでしょう？[n]",
-   "en": "His gen power only manifested recently,[n]right?[n]"
+   "en": "His gen power only manifested[n]recently, right?[n]"
   },
   {
    "id": "001249",
@@ -734,7 +734,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "もちろん。[n]丁重に扱いますよ。[n]",
-   "en": "Of course. We'll handle him with the utmost[n]care.[n]"
+   "en": "Of course. We'll handle him with the[n]utmost care.[n]"
   },
   {
    "id": "001a23",

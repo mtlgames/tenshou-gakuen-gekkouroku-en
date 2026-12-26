@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ありゃあ本物だ。[n]",
-   "en": "That lady's the real deal.[n]"
+   "en": "That love was the real deal, man.[n]"
   },
   {
    "id": "0001dd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "久しぶりなんだしよ。[n]甘えてこいよ。[n]",
-   "en": "It's been ages, so go on, let her spoil you a[n]little.[n]"
+   "en": "It's been ages, so go on, let her spoil you[n]a little.[n]"
   },
   {
    "id": "000218",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "わしの記憶にも天照の長い歴史の中でも[n]そのようなことはなかったことじゃ。[n]",
-   "en": "Such a thing has never happened, not in my[n]memory, nor in all the long history of[n]Tenshou.[n]"
+   "en": "Such a thing has never happened, not in[n]my memory, nor in all the long history[n]of Tenshou.[n]"
   },
   {
    "id": "000442",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "言うならば、[r:2:かみか]神借りしている魂の[n][r:2:しょうさ]証左じゃ。[n]",
-   "en": "It is, so to speak, the proof that a soul is[n]god-borrowing.[n]"
+   "en": "It is, so to speak, the proof that a soul[n]is god-borrowing.[n]"
   },
   {
    "id": "000566",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ふむ。[n]まぁ、それはいずれな。[n]",
-   "en": "Hmm. Well, we shall leave that for another[n]day.[n]"
+   "en": "Hmm. Well, we shall leave that for[n]another day.[n]"
   },
   {
    "id": "000641",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "さて、那須乃よ。[n]あの少年の行方はどうなった？[n]",
-   "en": "Now then, Nasuno. What has become of that[n]boy?[n]"
+   "en": "Now then, Nasuno. What has become of[n]that boy?[n]"
   },
   {
    "id": "000686",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ただ、気がかりなことが・・・[n]",
-   "en": "There is one thing that troubles me,[n]however...[n]"
+   "en": "There is one thing that troubles[n]me, however...[n]"
   },
   {
    "id": "000711",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "あの少年の方は、おぬしにまかせるぞ、[n]若林。[n]",
-   "en": "As for the boy, I leave him to you,[n]Wakabayashi.[n]"
+   "en": "As for the boy, I leave him to[n]you, Wakabayashi.[n]"
   },
   {
    "id": "0008c2",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "どーいう意味ですか！郷司様。[n]",
-   "en": "And whaaat is that supposed to mean,[n]Chief-sama!?[n]"
+   "en": "And whaaat is that supposed to[n]mean, Chief-sama!?[n]"
   },
   {
    "id": "000996",
@@ -363,14 +363,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？そうか、おまえも昔のこと[n]思いだしたか？[n]",
-   "en": "Hm? Oh, did the old days come back to you[n]too?[n]"
+   "en": "Hm? Oh, did the old days come back to[n]you too?[n]"
   },
   {
    "id": "000d6f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだなぁ、あの頃は何も考えずに、[n]遊び回ってりゃ良かったからなぁ。[n]",
-   "en": "Yeah, back then we didn't have to think[n]about anything. Just run around and play all[n]day.[n]"
+   "en": "Yeah, back then we didn't have to think[n]about anything. Just run around and play[n]all day.[n]"
   },
   {
    "id": "000dca",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いいじゃないか昔からそういう仲じゃん。[n]",
-   "en": "C'mon, it's cool, right? We've been like this[n]forever.[n]"
+   "en": "C'mon, it's cool, right? We've been like[n]this forever.[n]"
   },
   {
    "id": "001076",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でも、どうも朝はダメだなぁ。[n]",
-   "en": "But mornings and me just don't get along,[n]man.[n]"
+   "en": "But mornings and me just don't get[n]along, man.[n]"
   },
   {
    "id": "001310",
@@ -524,14 +524,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "すまないって。おまえに[n]迷惑かけてんのはわかってるよ。[n]",
-   "en": "I said I'm sorry. I know I'm giving you a hard[n]time.[n]"
+   "en": "I said I'm sorry. I know I'm giving you a[n]hard time.[n]"
   },
   {
    "id": "001411",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でも、どうも朝はダメだなぁ。[n]",
-   "en": "But mornings and me just don't get along,[n]man.[n]"
+   "en": "But mornings and me just don't get[n]along, man.[n]"
   },
   {
    "id": "001445",

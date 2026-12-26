@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "な、なんだお前ら、[n]なんでここに！？[n]",
-   "en": "Wh-What's with you two? What are you doing[n]here!?[n]"
+   "en": "Wh-What's with you two? What are you[n]doing here!?[n]"
   },
   {
    "id": "0000b4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それはこっちのセリフだ。[n]お前がなんでここにいる？[n]",
-   "en": "Dude, that's my line. What are YOU doing[n]here?[n]"
+   "en": "Dude, that's my line. What are YOU[n]doing here?[n]"
   },
   {
    "id": "0000fd",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へたなことしない方がいいぜ。[n]",
-   "en": "You really don't wanna go poking around[n]here.[n]"
+   "en": "You really don't wanna go poking[n]around here.[n]"
   },
   {
    "id": "000234",

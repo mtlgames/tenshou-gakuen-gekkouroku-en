@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それにしても、あの壁、[n]全然、変化ないですね。[n]",
-   "en": "But still, that wall hasn't changed one bit, has[n]it?[n]"
+   "en": "But still, that wall hasn't changed one bit,[n]has it?[n]"
   },
   {
    "id": "000311",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "さっきもちょっと[n]偵察に行ってきたんですけど、[n]",
-   "en": "I just went out to scout around a little, you[n]see.[n]"
+   "en": "I just went out to scout around a little,[n]you see.[n]"
   },
   {
    "id": "000356",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それで、[c:610a00]の名前とかも[n]聞いて[n]",
-   "en": "So your name would come up too,[n][c:610a00]...[n]"
+   "en": "So your name would come up[n]too, [c:610a00]...[n]"
   },
   {
    "id": "000796",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "なんだか、変わらないですね、[n][c:610a00]。[n]",
-   "en": "...but you haven't changed at all,[n][c:610a00]![n]"
+   "en": "...but you haven't changed at[n]all, [c:610a00]![n]"
   },
   {
    "id": "00086b",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あの鬼王の言うように、[n]一人で行っちゃったりしないですよね。[n]",
-   "en": "You wouldn't go off all by yourself, like that[n]Demon King said, would you?[n]"
+   "en": "You wouldn't go off all by yourself, the way[n]that Demon King wants, would you?[n]"
   },
   {
    "id": "0009a6",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はい、僕も先輩のこと愛して・・・[n]",
-   "en": "Yes, sir! Senpai, I lov--[n]"
+   "en": "Yes, sir! I love you too, Sen--[n]"
   },
   {
    "id": "000a83",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、そんな風に笑われると[n]なんだかテレちゃいます。[n]",
-   "en": "Oh, when you smile at me like that, I get all[n]bashful![n]"
+   "en": "Oh, when you smile at me like that, I get[n]all bashful![n]"
   },
   {
    "id": "000bf8",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "でも・・・僕も先輩の信頼に[n]応えられるように、[n]",
-   "en": "But... I want to live up to your trust too,[n]senpai...[n]"
+   "en": "But... I want to live up to your trust[n]too, senpai...[n]"
   },
   {
    "id": "000d2d",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "よかったぁ・・・そう言ってもらえて[n]安心しました。[n]",
-   "en": "Phewww... It's such a relief to hear you say[n]that.[n]"
+   "en": "Phewww... It's such a relief to hear you[n]say that.[n]"
   },
   {
    "id": "000ea6",

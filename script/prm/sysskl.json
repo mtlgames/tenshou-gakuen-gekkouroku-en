@@ -11,7 +11,7 @@
    "id": "005dc7",
    "kind": "item",
    "jp": "霊木刀",
-   "en": "Spirit Wood Sword"
+   "en": "Spiritwood Sword"
   },
   {
    "id": "005dce",
@@ -101,19 +101,19 @@
    "id": "005e34",
    "kind": "item",
    "jp": "草薙ぎ・木",
-   "en": "Grass Reaper: Wood"
+   "en": "Kusanagi Cut: Wood"
   },
   {
    "id": "005e3f",
    "kind": "item",
    "jp": "草薙ぎ・火",
-   "en": "Grass Reaper: Fire"
+   "en": "Kusanagi Cut: Fire"
   },
   {
    "id": "005e4a",
    "kind": "item",
    "jp": "草薙ぎ・水",
-   "en": "Grass Reaper: Water"
+   "en": "Kusanagi Cut: Water"
   },
   {
    "id": "005e55",
@@ -383,7 +383,7 @@
    "id": "00604b",
    "kind": "item",
    "jp": "マスターデッド",
-   "en": "Master Dead"
+   "en": "Master Kill"
   },
   {
    "id": "00605a",
@@ -443,19 +443,19 @@
    "id": "0060af",
    "kind": "item",
    "jp": "テ・デウム第１",
-   "en": "Te Deum No. 1"
+   "en": "Te Deum I"
   },
   {
    "id": "0060be",
    "kind": "item",
    "jp": "テ・デウム第２",
-   "en": "Te Deum No. 2"
+   "en": "Te Deum II"
   },
   {
    "id": "0060cd",
    "kind": "item",
    "jp": "テ・デウム第３",
-   "en": "Te Deum No. 3"
+   "en": "Te Deum III"
   },
   {
    "id": "0060dc",
@@ -659,7 +659,7 @@
    "id": "00627f",
    "kind": "item",
    "jp": "無銘の太刀",
-   "en": "Nameless Tachi"
+   "en": "Unsigned Tachi"
   },
   {
    "id": "00628a",
@@ -719,13 +719,13 @@
    "id": "0062eb",
    "kind": "item",
    "jp": "雲無　残",
-   "en": "Cloudless Remain"
+   "en": "Cloudless Trace"
   },
   {
    "id": "0062f4",
    "kind": "item",
    "jp": "雲無　残改",
-   "en": "Cloudless Remain Kai"
+   "en": "Cloudless Trace II"
   },
   {
    "id": "0062ff",
@@ -791,7 +791,7 @@
    "id": "00635d",
    "kind": "item",
    "jp": "魔狼の噛砕",
-   "en": "Wolf's Crunch"
+   "en": "Demon Wolf's Crunch"
   },
   {
    "id": "006368",
@@ -803,7 +803,7 @@
    "id": "006373",
    "kind": "item",
    "jp": "魔狼の噛砕",
-   "en": "Wolf's Crunch"
+   "en": "Demon Wolf's Crunch"
   },
   {
    "id": "00637e",
@@ -815,7 +815,7 @@
    "id": "006389",
    "kind": "item",
    "jp": "魔狼の噛砕",
-   "en": "Wolf's Crunch"
+   "en": "Demon Wolf's Crunch"
   },
   {
    "id": "006394",
@@ -881,19 +881,19 @@
    "id": "0063ee",
    "kind": "item",
    "jp": "神迎え",
-   "en": "God Greeting"
+   "en": "Welcoming the Gods"
   },
   {
    "id": "0063f5",
    "kind": "item",
    "jp": "神祀り",
-   "en": "God Worship"
+   "en": "Honoring the Gods"
   },
   {
    "id": "0063fc",
    "kind": "item",
    "jp": "神がかり",
-   "en": "God Possession"
+   "en": "Divine Possession"
   },
   {
    "id": "006405",
@@ -1049,7 +1049,7 @@
    "id": "00651e",
    "kind": "item",
    "jp": "パワー×２Ｓ",
-   "en": "Power x2 Shot"
+   "en": "Double Power Shot"
   },
   {
    "id": "00652b",
@@ -1067,13 +1067,13 @@
    "id": "006541",
    "kind": "item",
    "jp": "ハンドＳ　２本",
-   "en": "Hand Shot: Two"
+   "en": "Hand Shot: 2 Arrows"
   },
   {
    "id": "006550",
    "kind": "item",
    "jp": "ハンドＳ　３本",
-   "en": "Hand Shot: Three"
+   "en": "Hand Shot: 3 Arrows"
   },
   {
    "id": "00655f",
@@ -1133,7 +1133,7 @@
    "id": "0065c2",
    "kind": "item",
    "jp": "秘節棍・羅刹改",
-   "en": "Rakshasa Cue Kai"
+   "en": "Refined Rakshasa Cue"
   },
   {
    "id": "0065d6",
@@ -1361,7 +1361,7 @@
    "id": "006727",
    "kind": "item",
    "jp": "常蛇一文字　改",
-   "en": "Serpent Line Kai"
+   "en": "Refined Serpent Line"
   },
   {
    "id": "006736",
@@ -1433,7 +1433,7 @@
    "id": "006797",
    "kind": "item",
    "jp": "凪静",
-   "en": "Still Lull"
+   "en": "Still Air"
   },
   {
    "id": "00679c",
@@ -1493,7 +1493,7 @@
    "id": "0067ef",
    "kind": "item",
    "jp": "緋龍の直刀",
-   "en": "Red Dragon Sword"
+   "en": "Scarlet Dragon Sword"
   },
   {
    "id": "0067fa",
@@ -1541,19 +1541,19 @@
    "id": "006833",
    "kind": "item",
    "jp": "木ノ葉火影",
-   "en": "Leaf Fire Shadow"
+   "en": "Leaf Hokage"
   },
   {
    "id": "00683e",
    "kind": "item",
    "jp": "木ノ葉火影　弐",
-   "en": "Leaf Fire Shadow II"
+   "en": "Leaf Hokage II"
   },
   {
    "id": "00684d",
    "kind": "item",
    "jp": "木ノ葉火影　参",
-   "en": "Leaf Fire Shadow III"
+   "en": "Leaf Hokage III"
   },
   {
    "id": "00685c",
@@ -1631,7 +1631,7 @@
    "id": "0068dc",
    "kind": "item",
    "jp": "無銘の大太刀",
-   "en": "Nameless Oodachi"
+   "en": "Unsigned Oodachi"
   },
   {
    "id": "0068ea",
@@ -1709,19 +1709,19 @@
    "id": "006959",
    "kind": "item",
    "jp": "七陣剣",
-   "en": "Sevenfold Sword"
+   "en": "Seven Formation Sword"
   },
   {
    "id": "006960",
    "kind": "item",
    "jp": "八陣剣",
-   "en": "Eightfold Sword"
+   "en": "Eight Formation Sword"
   },
   {
    "id": "006967",
    "kind": "item",
    "jp": "九陣剣",
-   "en": "Ninefold Sword"
+   "en": "Nine Formation Sword"
   },
   {
    "id": "00696e",
@@ -1913,7 +1913,7 @@
    "id": "006aab",
    "kind": "item",
    "jp": "双撃　仞",
-   "en": "Fathom Twin Strike"
+   "en": "1-Fathom Twin Strike"
   },
   {
    "id": "006ab4",
@@ -1931,7 +1931,7 @@
    "id": "006aca",
    "kind": "item",
    "jp": "双壁　仞",
-   "en": "Fathom Twin Wall"
+   "en": "1-Fathom Twin Wall"
   },
   {
    "id": "006ad3",
@@ -1997,7 +1997,7 @@
    "id": "006b39",
    "kind": "item",
    "jp": "子狐丸・影",
-   "en": "Dark Kogitsunemaru"
+   "en": "Shadow Kogitsunemaru"
   },
   {
    "id": "006b49",
@@ -2495,7 +2495,7 @@
    "id": "006da0",
    "kind": "item",
    "jp": "嫉妬",
-   "en": "Jealousy"
+   "en": "Envy"
   },
   {
    "id": "006da5",
@@ -2555,7 +2555,7 @@
    "id": "006dd8",
    "kind": "item",
    "jp": "大玄翁棍",
-   "en": "Great Sledge Club"
+   "en": "Great Sledgehammer"
   },
   {
    "id": "006de1",
@@ -2567,7 +2567,7 @@
    "id": "006de8",
    "kind": "item",
    "jp": "大玄翁棍",
-   "en": "Great Sledge Club"
+   "en": "Great Sledgehammer"
   },
   {
    "id": "006df1",
@@ -2579,7 +2579,7 @@
    "id": "006dfa",
    "kind": "item",
    "jp": "大玄翁棍",
-   "en": "Great Sledge Club"
+   "en": "Great Sledgehammer"
   },
   {
    "id": "006e03",
@@ -2597,7 +2597,7 @@
    "id": "006e11",
    "kind": "item",
    "jp": "怨火波動",
-   "en": "Grudge Fire Wave"
+   "en": "Vengeful Fire Wave"
   },
   {
    "id": "006e1a",
@@ -2609,7 +2609,7 @@
    "id": "006e1f",
    "kind": "item",
    "jp": "怨寒波動",
-   "en": "Grudge Cold Wave"
+   "en": "Vengeful Frost Wave"
   },
   {
    "id": "006e28",
@@ -2621,7 +2621,7 @@
    "id": "006e2d",
    "kind": "item",
    "jp": "怨土波動",
-   "en": "Grudge Earth Wave"
+   "en": "Vengeful Earth Wave"
   },
   {
    "id": "006e37",
@@ -2693,7 +2693,7 @@
    "id": "006eac",
    "kind": "item",
    "jp": "乱撃炎舞刹",
-   "en": "Wild Flame Dance"
+   "en": "Flame Dance Barrage"
   },
   {
    "id": "006eb7",
@@ -2711,7 +2711,7 @@
    "id": "006ecb",
    "kind": "item",
    "jp": "一閃双撃陣",
-   "en": "Twin Flash Strike"
+   "en": "Flash Twin Strike"
   },
   {
    "id": "006ed6",
@@ -2813,7 +2813,7 @@
    "id": "006f94",
    "kind": "item",
    "jp": "日月地に墜ちず",
-   "en": "Sun & Moon Never Set"
+   "en": "Sun & Moon Never Fall"
   },
   {
    "id": "006fe9",
@@ -2873,7 +2873,7 @@
    "id": "00703a",
    "kind": "item",
    "jp": "万能神湯",
-   "en": "Divine Cure-All"
+   "en": "Divine Cure-All Tonic"
   },
   {
    "id": "007043",
@@ -3287,13 +3287,13 @@
    "id": "0072bc",
    "kind": "item",
    "jp": "五爪の龍笛",
-   "en": "5-Claw Dragon Flute"
+   "en": "Five-Claw Dragon Flute"
   },
   {
    "id": "0072c7",
    "kind": "item",
    "jp": "雷針遊",
-   "en": "Bolt Needle Play"
+   "en": "Dance of Bolt Needles"
   },
   {
    "id": "0072ce",
@@ -3329,19 +3329,19 @@
    "id": "0072fd",
    "kind": "item",
    "jp": "樹禍の宴",
-   "en": "Tree Calamity Feast"
+   "en": "Feast of Blighted Trees"
   },
   {
    "id": "007306",
    "kind": "item",
    "jp": "天地神明",
-   "en": "Heaven & Earth Gods"
+   "en": "Gods of Sky & Earth"
   },
   {
    "id": "00730f",
    "kind": "item",
    "jp": "月下ノ眼火",
-   "en": "Moonlit Eye Fire"
+   "en": "Moonlit Gaze of Fire"
   },
   {
    "id": "00731a",
@@ -3821,7 +3821,7 @@
    "id": "0077a4",
    "kind": "desc",
    "jp": "【武器・近】神霊の依りつかれる杖による攻撃",
-   "en": "Weapon/Near: Staff that[n]divine spirits dwell in"
+   "en": "Weapon/Near: Staff in[n]which divine spirits dwell"
   },
   {
    "id": "0077cf",
@@ -3833,7 +3833,7 @@
    "id": "0077f2",
    "kind": "desc",
    "jp": "【武器・近】材質不明の鋭利な諸刃の御剣",
-   "en": "Weapon/Near: Two-edged,[n]keen, metal unknown"
+   "en": "Weapon/Near: Two-edged,[n]keen, material unknown"
   },
   {
    "id": "007819",
@@ -3971,7 +3971,7 @@
    "id": "007b93",
    "kind": "desc",
    "jp": "【武器・近】ＦＲＰグローブをはめた拳",
-   "en": "Weapon/Near: Fists in FRP[n]gloves"
+   "en": "Weapon/Near: Fists in[n]FRP gloves"
   },
   {
    "id": "007bb8",
@@ -3989,7 +3989,7 @@
    "id": "007c00",
    "kind": "desc",
    "jp": "【武器・近】竜の首に巻かれていた布",
-   "en": "Weapon/Near: Cloth once[n]wound on a dragon's neck"
+   "en": "Weapon/Near: Cloth that[n]wrapped a dragon's neck"
   },
   {
    "id": "007c23",
@@ -4001,55 +4001,55 @@
    "id": "007c46",
    "kind": "desc",
    "jp": "【火・中／複】ダンスの動きで敵を蹴り上げる",
-   "en": "Fire/Mid/Area: Dance[n]move that kicks foes up"
+   "en": "Fire/Mid/Area: Dance kick[n]that launches foes"
   },
   {
    "id": "007c71",
    "kind": "desc",
    "jp": "【火・中／複】ダンスの動きで敵を蹴り上げる",
-   "en": "Fire/Mid/Area: Dance[n]move that kicks foes up"
+   "en": "Fire/Mid/Area: Dance kick[n]that launches foes"
   },
   {
    "id": "007c9c",
    "kind": "desc",
    "jp": "【火・中／複】ダンスの動きで敵を蹴り上げる",
-   "en": "Fire/Mid/Area: Dance[n]move that kicks foes up"
+   "en": "Fire/Mid/Area: Dance kick[n]that launches foes"
   },
   {
    "id": "007cc7",
    "kind": "desc",
    "jp": "【無・近／複】前方の敵の足をすくう物理攻撃",
-   "en": "None/Near/Area: Physical[n]leg sweep ahead"
+   "en": "None/Near/Area: Physical[n]sweep of foes' legs ahead"
   },
   {
    "id": "007cf2",
    "kind": "desc",
    "jp": "【火・近／複】前方の敵の足をすくう物理攻撃",
-   "en": "Fire/Near/Area: Physical[n]leg sweep ahead"
+   "en": "Fire/Near/Area: Physical[n]sweep of foes' legs ahead"
   },
   {
    "id": "007d1d",
    "kind": "desc",
    "jp": "【火・中／複】前方の敵の足をすくう物理攻撃",
-   "en": "Fire/Mid/Area: Physical[n]leg sweep ahead"
+   "en": "Fire/Mid/Area: Physical[n]sweep of foes' legs ahead"
   },
   {
    "id": "007d48",
    "kind": "desc",
    "jp": "【無・中／複】周囲の敵を蹴り飛ばす物理攻撃",
-   "en": "None/Mid/Area: Physical[n]kicks all around"
+   "en": "None/Mid/Area: Physical[n]kicks fling nearby foes"
   },
   {
    "id": "007d73",
    "kind": "desc",
    "jp": "【火・中／複】周囲の敵を蹴り飛ばす物理攻撃",
-   "en": "Fire/Mid/Area: Physical[n]kicks all around"
+   "en": "Fire/Mid/Area: Physical[n]kicks fling nearby foes"
   },
   {
    "id": "007d9e",
    "kind": "desc",
    "jp": "【火・中／複】周囲の敵を蹴り飛ばす物理攻撃",
-   "en": "Fire/Mid/Area: Physical[n]kicks all around"
+   "en": "Fire/Mid/Area: Physical[n]kicks fling nearby foes"
   },
   {
    "id": "007dc9",
@@ -4139,7 +4139,7 @@
    "id": "008009",
    "kind": "desc",
    "jp": "【武器・中】復讐の女神の力が込められた弾丸",
-   "en": "Weapon/Mid: Bullets of a[n]vengeful goddess's power"
+   "en": "Weapon/Mid: Bullets of a[n]vengeance goddess's power"
   },
   {
    "id": "008034",
@@ -4151,13 +4151,13 @@
    "id": "00805d",
    "kind": "desc",
    "jp": "【武器・中】聖なる金属・銀で作られたライフル",
-   "en": "Weapon/Mid: Rifle made[n]of the holy metal, silver"
+   "en": "Weapon/Mid: Rifle made[n]of silver, the holy metal"
   },
   {
    "id": "00808a",
    "kind": "desc",
    "jp": "【武器・中】生死を司る神の力が込められた魔弾",
-   "en": "Weapon/Mid: Magic shot[n]of a god of life and death"
+   "en": "Weapon/Mid: Magic bullet[n]of a god of life and death"
   },
   {
    "id": "0080b7",
@@ -4199,55 +4199,55 @@
    "id": "0081b9",
    "kind": "desc",
    "jp": "【金・遠／複】複数の金の気を発動する攻撃",
-   "en": "Metal/Far/Area: Unleashes[n]several metal energies"
+   "en": "Metal/Far/Area: Unleashes[n]bursts of metal aura"
   },
   {
    "id": "0081e2",
    "kind": "desc",
    "jp": "【金・遠／複】複数の金の気を発動する攻撃",
-   "en": "Metal/Far/Area: Unleashes[n]several metal energies"
+   "en": "Metal/Far/Area: Unleashes[n]bursts of metal aura"
   },
   {
    "id": "00820b",
    "kind": "desc",
    "jp": "【金・遠／複】複数の金の気を発動する攻撃",
-   "en": "Metal/Far/Area: Unleashes[n]several metal energies"
+   "en": "Metal/Far/Area: Unleashes[n]bursts of metal aura"
   },
   {
    "id": "008234",
    "kind": "desc",
    "jp": "【金・中／単】金気のクロスが麻痺へと誘う攻撃",
-   "en": "Metal/Mid/One: Metal[n]aura cross: paralyzes"
+   "en": "Metal/Mid/One: Cross of[n]metal aura paralyzes"
   },
   {
    "id": "008261",
    "kind": "desc",
    "jp": "【水・中／単】水気のクロスが眠りへと誘う攻撃",
-   "en": "Water/Mid/One: Water[n]aura cross: brings sleep"
+   "en": "Water/Mid/One: Cross of[n]water aura brings sleep"
   },
   {
    "id": "00828e",
    "kind": "desc",
    "jp": "【木・中／単】木気のクロスが即死させる攻撃",
-   "en": "Wood/Mid/One: Wood[n]aura cross: kills at once"
+   "en": "Wood/Mid/One: Cross of[n]wood aura kills at once"
   },
   {
    "id": "0082b9",
    "kind": "desc",
    "jp": "【金・中／複】金気の電磁波で味方の瞬発力向上",
-   "en": "Metal/Mid/Area: Metal EM[n]waves raise ally Speed"
+   "en": "Metal/Mid/Area: Magnetic[n]waves raise allies' Speed"
   },
   {
    "id": "0082e6",
    "kind": "desc",
    "jp": "【金・中／複】金気の電磁波で味方の瞬発力向上",
-   "en": "Metal/Mid/Area: Metal EM[n]waves raise ally Speed"
+   "en": "Metal/Mid/Area: Magnetic[n]waves raise allies' Speed"
   },
   {
    "id": "008313",
    "kind": "desc",
    "jp": "【金・中／複】金気の電磁波で味方の瞬発力向上",
-   "en": "Metal/Mid/Area: Metal EM[n]waves raise ally Speed"
+   "en": "Metal/Mid/Area: Magnetic[n]waves raise allies' Speed"
   },
   {
    "id": "008340",
@@ -4295,13 +4295,13 @@
    "id": "008451",
    "kind": "desc",
    "jp": "【武器・中】米国製マジシャン用トランプ",
-   "en": "Weapon/Mid: US playing[n]cards for magicians"
+   "en": "Weapon/Mid: American[n]cards for magicians"
   },
   {
    "id": "008478",
    "kind": "desc",
    "jp": "【武器・中】米国製の滑らかな高級トランプ",
-   "en": "Weapon/Mid: Smooth,[n]high-grade US cards"
+   "en": "Weapon/Mid: Smooth,[n]high-grade American cards"
   },
   {
    "id": "0084a1",
@@ -4319,7 +4319,7 @@
    "id": "0084eb",
    "kind": "desc",
    "jp": "【武器・中】トランプの起源といわれるカード",
-   "en": "Weapon/Mid: Cards said to[n]be the origin of the deck"
+   "en": "Weapon/Mid: Said to be[n]the origin of playing cards"
   },
   {
    "id": "008516",
@@ -4343,37 +4343,37 @@
    "id": "00859d",
    "kind": "desc",
    "jp": "【土・近／単】土の気とカードの力で完全防御",
-   "en": "Earth/Near/One: Full guard[n]by earth aura and cards"
+   "en": "Earth/Near/One: Earth[n]aura and cards guard fully"
   },
   {
    "id": "0085c8",
    "kind": "desc",
    "jp": "【土・近／単】土の気とカードの力で完全防御",
-   "en": "Earth/Near/One: Full guard[n]by earth aura and cards"
+   "en": "Earth/Near/One: Earth[n]aura and cards guard fully"
   },
   {
    "id": "0085f3",
    "kind": "desc",
    "jp": "【土・近／単】土の気とカードの力で完全防御",
-   "en": "Earth/Near/One: Full guard[n]by earth aura and cards"
+   "en": "Earth/Near/One: Earth[n]aura and cards guard fully"
   },
   {
    "id": "00861e",
    "kind": "desc",
    "jp": "【水・中／単】味方の状態異常を回復",
-   "en": "Water/Mid/One: Cures ally[n]status ailments"
+   "en": "Water/Mid/One: Cures an[n]ally's status ailments"
   },
   {
    "id": "008641",
    "kind": "desc",
    "jp": "【水・中／単】味方の状態異常を回復",
-   "en": "Water/Mid/One: Cures ally[n]status ailments"
+   "en": "Water/Mid/One: Cures an[n]ally's status ailments"
   },
   {
    "id": "008664",
    "kind": "desc",
    "jp": "【水・中／単】味方の状態異常を回復",
-   "en": "Water/Mid/One: Cures ally[n]status ailments"
+   "en": "Water/Mid/One: Cures an[n]ally's status ailments"
   },
   {
    "id": "008687",
@@ -4457,7 +4457,7 @@
    "id": "008894",
    "kind": "desc",
    "jp": "【武器・近】大阪正宗と評される二代目国定の刀",
-   "en": "Weapon/Near: 'Osaka[n]Masamune' by Kunisada II"
+   "en": "Weapon/Near: Kunisada II,[n]'Osaka Masamune', made it"
   },
   {
    "id": "0088c1",
@@ -4487,19 +4487,19 @@
    "id": "008969",
    "kind": "desc",
    "jp": "【無・中／複】顎をかち上げて全能力低下させる",
-   "en": "None/Mid/Area: Jaw[n]uppercut lowers all stats"
+   "en": "None/Mid/Area: Uppercut[n]to the jaw lowers all stats"
   },
   {
    "id": "008996",
    "kind": "desc",
    "jp": "【無・中／複】顎をかち上げて全能力低下させる",
-   "en": "None/Mid/Area: Jaw[n]uppercut lowers all stats"
+   "en": "None/Mid/Area: Uppercut[n]to the jaw lowers all stats"
   },
   {
    "id": "0089c3",
    "kind": "desc",
    "jp": "【木・中／複】顎をかち上げて全能力低下させる",
-   "en": "Wood/Mid/Area: Jaw[n]uppercut lowers all stats"
+   "en": "Wood/Mid/Area: Uppercut[n]to the jaw lowers all stats"
   },
   {
    "id": "0089f0",
@@ -4577,25 +4577,25 @@
    "id": "008bdc",
    "kind": "desc",
    "jp": "【魂・コ】荒れ狂う狼の木気の牙が敵を襲う",
-   "en": "Manual: Raging wolf's[n]wood aura fangs rend foes"
+   "en": "Manual: A raging wolf's[n]wood aura fangs rend foes"
   },
   {
    "id": "008c05",
    "kind": "desc",
    "jp": "【魂・自】荒れ狂う狼の木気の牙が敵味方を襲う",
-   "en": "Auto: Raging wolf's wood[n]aura fangs rend both sides"
+   "en": "Auto: A raging wolf's wood[n]aura fangs rend both sides"
   },
   {
    "id": "008c32",
    "kind": "desc",
    "jp": "【魂・コ】魔狼の力により味方の全能力向上",
-   "en": "Manual: Demon wolf's[n]power raises all ally stats"
+   "en": "Manual: Demon Wolf's[n]power raises all ally stats"
   },
   {
    "id": "008c5b",
    "kind": "desc",
    "jp": "【魂・自】魔狼の力により敵味方の全能力向上",
-   "en": "Auto: Demon wolf raises[n]all stats of both sides"
+   "en": "Auto: Demon Wolf raises[n]all stats of both sides"
   },
   {
    "id": "008c86",
@@ -4649,19 +4649,19 @@
    "id": "008d86",
    "kind": "desc",
    "jp": "【水・中／単】水気を帯びた音色が体力を回復",
-   "en": "Water/Mid/One: Tones of[n]water aura restore HP"
+   "en": "Water/Mid/One: Watery[n]tones restore HP"
   },
   {
    "id": "008db1",
    "kind": "desc",
    "jp": "【水・遠／単】水気を帯びた音色が体力を回復",
-   "en": "Water/Far/One: Tones of[n]water aura restore HP"
+   "en": "Water/Far/One: Watery[n]tones restore HP"
   },
   {
    "id": "008ddc",
    "kind": "desc",
    "jp": "【水・遠／単】水気を帯びた音色が体力を回復",
-   "en": "Water/Far/One: Tones of[n]water aura restore HP"
+   "en": "Water/Far/One: Watery[n]tones restore HP"
   },
   {
    "id": "008e07",
@@ -4703,37 +4703,37 @@
    "id": "008f0f",
    "kind": "desc",
    "jp": "【水・中／単】特殊な鈴が眠りへ誘う攻撃",
-   "en": "Water/Mid/One: Special[n]bell that lures to sleep"
+   "en": "Water/Mid/One: Special[n]bell lulls the foe to sleep"
   },
   {
    "id": "008f36",
    "kind": "desc",
    "jp": "【水・中／単】特殊な鈴が眠りへ誘う攻撃",
-   "en": "Water/Mid/One: Special[n]bell that lures to sleep"
+   "en": "Water/Mid/One: Special[n]bell lulls the foe to sleep"
   },
   {
    "id": "008f5d",
    "kind": "desc",
    "jp": "【水・中／単】特殊な鈴が眠りへ誘う攻撃",
-   "en": "Water/Mid/One: Special[n]bell that lures to sleep"
+   "en": "Water/Mid/One: Special[n]bell lulls the foe to sleep"
   },
   {
    "id": "008f84",
    "kind": "desc",
    "jp": "【水・近／単】水の気の音色を叩きつける攻撃",
-   "en": "Water/Near/One: Slams[n]down tones of water aura"
+   "en": "Water/Near/One: Strikes[n]with tones of water aura"
   },
   {
    "id": "008faf",
    "kind": "desc",
    "jp": "【木・近／単】木の気の音色を叩きつける攻撃",
-   "en": "Wood/Near/One: Slams[n]down tones of wood aura"
+   "en": "Wood/Near/One: Strikes[n]with tones of wood aura"
   },
   {
    "id": "008fda",
    "kind": "desc",
    "jp": "【火・近／単】火の気の音色を叩きつける攻撃",
-   "en": "Fire/Near/One: Slams[n]down tones of fire aura"
+   "en": "Fire/Near/One: Strikes[n]with tones of fire aura"
   },
   {
    "id": "009005",
@@ -4745,7 +4745,7 @@
    "id": "00902a",
    "kind": "desc",
    "jp": "【魂・自】周囲の敵味方の験力を回復する",
-   "en": "Auto: Restores the gen of[n]both sides nearby"
+   "en": "Auto: Restores gen to both[n]sides nearby"
   },
   {
    "id": "009051",
@@ -4805,7 +4805,7 @@
    "id": "0091b4",
    "kind": "desc",
    "jp": "【武器・遠／単】持つ者に王位を与えるという弓",
-   "en": "Weapon/Far/One: Bow said[n]to grant a throne"
+   "en": "Weapon/Far/One: Bow said[n]to make its bearer a king"
   },
   {
    "id": "0091e1",
@@ -4829,19 +4829,19 @@
    "id": "00925c",
    "kind": "desc",
    "jp": "【水・遠／複】範囲内に無数の矢を振り落とす",
-   "en": "Water/Far/Area: Rains[n]countless arrows in range"
+   "en": "Water/Far/Area: Rains[n]countless arrows down"
   },
   {
    "id": "009287",
    "kind": "desc",
    "jp": "【水・遠／複】範囲内に無数の矢を振り落とす",
-   "en": "Water/Far/Area: Rains[n]countless arrows in range"
+   "en": "Water/Far/Area: Rains[n]countless arrows down"
   },
   {
    "id": "0092b2",
    "kind": "desc",
    "jp": "【水・遠／複】範囲内に無数の矢を振り落とす",
-   "en": "Water/Far/Area: Rains[n]countless arrows in range"
+   "en": "Water/Far/Area: Rains[n]countless arrows down"
   },
   {
    "id": "0092dd",
@@ -4913,7 +4913,7 @@
    "id": "0094ae",
    "kind": "desc",
    "jp": "【魂・コ】咆哮が味方の感応力を上げる",
-   "en": "Manual: A roar raises ally[n]Sense"
+   "en": "Manual: A roar raises[n]ally Sense"
   },
   {
    "id": "0094d3",
@@ -4937,7 +4937,7 @@
    "id": "009548",
    "kind": "desc",
    "jp": "【武器】幾重にも節がわかれる改良型のキュー",
-   "en": "Weapon: Improved cue,[n]splits into many joints"
+   "en": "Weapon: Refined cue that[n]splits into many sections"
   },
   {
    "id": "009573",
@@ -4991,19 +4991,19 @@
    "id": "009617",
    "kind": "desc",
    "jp": "【無・中／複】放たれた玉が乱れ飛ぶ攻撃",
-   "en": "None/Mid/Area: The balls[n]shot fly about wildly"
+   "en": "None/Mid/Area: Balls fly[n]wildly in every direction"
   },
   {
    "id": "00963e",
    "kind": "desc",
    "jp": "【金・遠／複】放たれた玉が乱れ飛ぶ攻撃",
-   "en": "Metal/Far/Area: The balls[n]shot fly about wildly"
+   "en": "Metal/Far/Area: Balls fly[n]wildly in every direction"
   },
   {
    "id": "009665",
    "kind": "desc",
    "jp": "【金・遠／複】放たれた玉が乱れ飛ぶ攻撃",
-   "en": "Metal/Far/Area: The balls[n]shot fly about wildly"
+   "en": "Metal/Far/Area: Balls fly[n]wildly in every direction"
   },
   {
    "id": "00968c",
@@ -5111,19 +5111,19 @@
    "id": "009889",
    "kind": "desc",
    "jp": "【土・中／単】地面から立ち上る毒の煙で攻撃",
-   "en": "Earth/Mid/One: Poison[n]smoke from the ground"
+   "en": "Earth/Mid/One: Poison[n]smoke rises from the earth"
   },
   {
    "id": "0098b4",
    "kind": "desc",
    "jp": "【土・中／単】地面から立ち上る毒の煙で攻撃",
-   "en": "Earth/Mid/One: Poison[n]smoke from the ground"
+   "en": "Earth/Mid/One: Poison[n]smoke rises from the earth"
   },
   {
    "id": "0098df",
    "kind": "desc",
    "jp": "【土・中／複】地面から立ち上る毒の煙で攻撃",
-   "en": "Earth/Mid/Area: Poison[n]smoke from the ground"
+   "en": "Earth/Mid/Area: Poison[n]smoke rises from the earth"
   },
   {
    "id": "00990a",
@@ -5183,13 +5183,13 @@
    "id": "009a8d",
    "kind": "desc",
    "jp": "【木・中／単】木気で敵を眠りへと誘う",
-   "en": "Wood/Mid/One: Wood[n]aura lures foes to sleep"
+   "en": "Wood/Mid/One: Wood[n]aura lulls the foe to sleep"
   },
   {
    "id": "009ab2",
    "kind": "desc",
    "jp": "【木・中／単】木気で敵を眠りへと誘う",
-   "en": "Wood/Mid/One: Wood[n]aura lures foes to sleep"
+   "en": "Wood/Mid/One: Wood[n]aura lulls the foe to sleep"
   },
   {
    "id": "009ad7",
@@ -5273,13 +5273,13 @@
    "id": "009bda",
    "kind": "desc",
    "jp": "【土・遠／単】土気を操り前方の敵へ攻撃",
-   "en": "Earth/Far/One: Earth aura[n]strikes foes ahead"
+   "en": "Earth/Far/One: Earth aura[n]strikes the foe ahead"
   },
   {
    "id": "009c01",
    "kind": "desc",
    "jp": "【土・遠／単】土気を操り前方の敵へ攻撃",
-   "en": "Earth/Far/One: Earth aura[n]strikes foes ahead"
+   "en": "Earth/Far/One: Earth aura[n]strikes the foe ahead"
   },
   {
    "id": "009c28",
@@ -5291,37 +5291,37 @@
    "id": "009c4f",
    "kind": "desc",
    "jp": "【無・近／複】大地の瘴気を浴びせる毒攻撃",
-   "en": "None/Near/Area: Poison[n]attack of earth's miasma"
+   "en": "None/Near/Area: Earth's[n]miasma poisons foes"
   },
   {
    "id": "009c78",
    "kind": "desc",
    "jp": "【土・中／単】大地の瘴気を浴びせる毒攻撃",
-   "en": "Earth/Mid/One: Poison[n]attack of earth's miasma"
+   "en": "Earth/Mid/One: Earth's[n]miasma poisons the foe"
   },
   {
    "id": "009ca1",
    "kind": "desc",
    "jp": "【土・中／単】大地の瘴気を浴びせる毒攻撃",
-   "en": "Earth/Mid/One: Poison[n]attack of earth's miasma"
+   "en": "Earth/Mid/One: Earth's[n]miasma poisons the foe"
   },
   {
    "id": "009cca",
    "kind": "desc",
    "jp": "【土・中／単】土気が前方の敵を一刀両断する",
-   "en": "Earth/Mid/One: Earth aura[n]halves the foe ahead"
+   "en": "Earth/Mid/One: Earth aura[n]cleaves the foe ahead"
   },
   {
    "id": "009cf5",
    "kind": "desc",
    "jp": "【金・中／単】金気が前方の敵を一刀両断する",
-   "en": "Metal/Mid/One: Metal[n]aura halves the foe ahead"
+   "en": "Metal/Mid/One: Metal[n]aura cleaves the foe ahead"
   },
   {
    "id": "009d20",
    "kind": "desc",
    "jp": "【水・中／単】水気が前方の敵を一刀両断する",
-   "en": "Water/Mid/One: Water[n]aura halves the foe ahead"
+   "en": "Water/Mid/One: Water[n]aura cleaves the foe ahead"
   },
   {
    "id": "009d4b",
@@ -5339,7 +5339,7 @@
    "id": "009da1",
    "kind": "desc",
    "jp": "【土・中／複】薙刀を振り回し放つ衝撃波攻撃",
-   "en": "Earth/Mid/Area: Swung[n]naginata's shock wave"
+   "en": "Earth/Mid/Area: Shock[n]wave of a swung naginata"
   },
   {
    "id": "009dcc",
@@ -5363,13 +5363,13 @@
    "id": "009e53",
    "kind": "desc",
    "jp": "【魂・コ】秘蝶の息吹が味方の体力を回復",
-   "en": "Manual: Butterfly's breath[n]restores ally HP"
+   "en": "Manual: Secret Butterfly's[n]breath restores ally HP"
   },
   {
    "id": "009e7a",
    "kind": "desc",
    "jp": "【魂・自】秘蝶の息吹が敵味方の体力を回復",
-   "en": "Auto: Butterfly's breath[n]restores both sides' HP"
+   "en": "Auto: Secret Butterfly[n]restores both sides' HP"
   },
   {
    "id": "009ea3",
@@ -5387,19 +5387,19 @@
    "id": "009ef3",
    "kind": "desc",
    "jp": "【魂・コ】秘蝶の粉で敵の防御力を低下",
-   "en": "Manual: Butterfly's dust[n]lowers enemy Defense"
+   "en": "Manual: Secret Butterfly's[n]dust lowers enemy Defense"
   },
   {
    "id": "009f18",
    "kind": "desc",
    "jp": "【魂・自】秘蝶の粉で敵味方の防御力を低下",
-   "en": "Auto: Butterfly's dust[n]lowers both sides' Defense"
+   "en": "Auto: Secret Butterfly dust[n]lowers both sides' Defense"
   },
   {
    "id": "009f41",
    "kind": "desc",
    "jp": "【武器・近】刃渡り一尺五寸ほどの無銘の直刀",
-   "en": "Weapon/Near: Nameless[n]18-inch straight sword"
+   "en": "Weapon/Near: Unsigned[n]18-inch straight sword"
   },
   {
    "id": "009f6c",
@@ -5417,7 +5417,7 @@
    "id": "009fc4",
    "kind": "desc",
    "jp": "【武器・近】空気の摩擦熱で発火する手裏剣",
-   "en": "Weapon/Near: Shuriken lit[n]by the friction of air"
+   "en": "Weapon/Near: Shuriken[n]that ignites by air friction"
   },
   {
    "id": "009fed",
@@ -5435,55 +5435,55 @@
    "id": "009ffb",
    "kind": "desc",
    "jp": "【無・中／単】無数の手裏剣を連射する攻撃",
-   "en": "None/Mid/One: Rapid fire[n]of countless shuriken"
+   "en": "None/Mid/One: Rapid-fires[n]countless shuriken"
   },
   {
    "id": "00a024",
    "kind": "desc",
    "jp": "【無・遠／単】無数の手裏剣を連射する攻撃",
-   "en": "None/Far/One: Rapid fire[n]of countless shuriken"
+   "en": "None/Far/One: Rapid-fires[n]countless shuriken"
   },
   {
    "id": "00a04d",
    "kind": "desc",
    "jp": "【火・遠／単】無数の手裏剣を連射する攻撃",
-   "en": "Fire/Far/One: Rapid fire of[n]countless shuriken"
+   "en": "Fire/Far/One: Rapid-fires[n]countless shuriken"
   },
   {
    "id": "00a076",
    "kind": "desc",
    "jp": "【火・中／複】業火を撒きあげる攻撃",
-   "en": "Fire/Mid/Area: Whirls up[n]hellfire"
+   "en": "Fire/Mid/Area: Whirls[n]up hellfire"
   },
   {
    "id": "00a099",
    "kind": "desc",
    "jp": "【火・中／複】業火を撒きあげる攻撃",
-   "en": "Fire/Mid/Area: Whirls up[n]hellfire"
+   "en": "Fire/Mid/Area: Whirls[n]up hellfire"
   },
   {
    "id": "00a0bc",
    "kind": "desc",
    "jp": "【火・中／複】業火を撒きあげる攻撃",
-   "en": "Fire/Mid/Area: Whirls up[n]hellfire"
+   "en": "Fire/Mid/Area: Whirls[n]up hellfire"
   },
   {
    "id": "00a0df",
    "kind": "desc",
    "jp": "【火・近／単】神速で繰り出される分身攻撃",
-   "en": "Fire/Near/One: Godspeed[n]attack by body doubles"
+   "en": "Fire/Near/One: Doubles[n]attack at blinding speed"
   },
   {
    "id": "00a108",
    "kind": "desc",
    "jp": "【火・近／単】神速で繰り出される分身攻撃",
-   "en": "Fire/Near/One: Godspeed[n]attack by body doubles"
+   "en": "Fire/Near/One: Doubles[n]attack at blinding speed"
   },
   {
    "id": "00a131",
    "kind": "desc",
    "jp": "【火・近／中】神速で繰り出される分身攻撃",
-   "en": "Fire/Near/Area: Godspeed[n]attack by body doubles"
+   "en": "Fire/Near/Area: Doubles[n]attack at blinding speed"
   },
   {
    "id": "00a15a",
@@ -5507,55 +5507,55 @@
    "id": "00a1db",
    "kind": "desc",
    "jp": "【土・中／複】土気が防御力を削り取る攻撃",
-   "en": "Earth/Mid/Area: Earth[n]aura scrapes off Defense"
+   "en": "Earth/Mid/Area: Earth[n]aura wears down Defense"
   },
   {
    "id": "00a204",
    "kind": "desc",
    "jp": "【土・中／複】土気が防御力を削り取る攻撃",
-   "en": "Earth/Mid/Area: Earth[n]aura scrapes off Defense"
+   "en": "Earth/Mid/Area: Earth[n]aura wears down Defense"
   },
   {
    "id": "00a22d",
    "kind": "desc",
    "jp": "【土・中／複】土気が防御力を削り取る攻撃",
-   "en": "Earth/Mid/Area: Earth[n]aura scrapes off Defense"
+   "en": "Earth/Mid/Area: Earth[n]aura wears down Defense"
   },
   {
    "id": "00a256",
    "kind": "desc",
    "jp": "【魂・コ】古狸の幻術で敵を混乱へ誘う",
-   "en": "Manual: Old tanuki's[n]illusion confuses foes"
+   "en": "Manual: Old Tanuki's[n]illusion confuses foes"
   },
   {
    "id": "00a27b",
    "kind": "desc",
    "jp": "【魂・自】古狸の幻術で敵味方を混乱へ誘う",
-   "en": "Auto: Old tanuki's illusion[n]confuses both sides"
+   "en": "Auto: Old Tanuki's illusion[n]confuses both sides"
   },
   {
    "id": "00a2a4",
    "kind": "desc",
    "jp": "【魂・コ】古狸の強化術で敵を鬼人化する",
-   "en": "Manual: Old tanuki's art[n]puts foes in Oni Form"
+   "en": "Manual: Old Tanuki's art[n]puts foes in Oni Form"
   },
   {
    "id": "00a2cb",
    "kind": "desc",
    "jp": "【魂・自】古狸の強化術で敵味方を鬼人化する",
-   "en": "Auto: Old tanuki's art puts[n]both sides in Oni Form"
+   "en": "Auto: Old Tanuki's art puts[n]both sides in Oni Form"
   },
   {
    "id": "00a2f6",
    "kind": "desc",
    "jp": "【魂・コ】古狸の幻術で敵を混乱へ誘う",
-   "en": "Manual: Old tanuki's[n]illusion confuses foes"
+   "en": "Manual: Old Tanuki's[n]illusion confuses foes"
   },
   {
    "id": "00a31b",
    "kind": "desc",
    "jp": "【魂・自】古狸の幻術で敵味方を混乱へ誘う",
-   "en": "Auto: Old tanuki's illusion[n]confuses both sides"
+   "en": "Auto: Old Tanuki's illusion[n]confuses both sides"
   },
   {
    "id": "00a344",
@@ -5579,7 +5579,7 @@
    "id": "00a39d",
    "kind": "desc",
    "jp": "【武器・近】上品な刃文を持つ刀身３尺の大太刀",
-   "en": "Weapon/Near: Three-foot[n]oodachi, elegant temper"
+   "en": "Weapon/Near: Three-foot[n]oodachi, fine temper line"
   },
   {
    "id": "00a3ca",
@@ -5669,43 +5669,43 @@
    "id": "00a5e6",
    "kind": "desc",
    "jp": "【金・中／複】巌流突き技による前進攻撃",
-   "en": "Metal/Mid/Area: Ganryuu[n]thrust that advances"
+   "en": "Metal/Mid/Area:[n]Advancing Ganryuu thrust"
   },
   {
    "id": "00a60d",
    "kind": "desc",
    "jp": "【水・中／複】巌流突き技による前進攻撃",
-   "en": "Water/Mid/Area: Ganryuu[n]thrust that advances"
+   "en": "Water/Mid/Area:[n]Advancing Ganryuu thrust"
   },
   {
    "id": "00a634",
    "kind": "desc",
    "jp": "【木・中／複】巌流突き技による前進攻撃",
-   "en": "Wood/Mid/Area: Ganryuu[n]thrust that advances"
+   "en": "Wood/Mid/Area:[n]Advancing Ganryuu thrust"
   },
   {
    "id": "00a65b",
    "kind": "desc",
    "jp": "【魂・コ】妖兎の金術で敵の瞬発力低下",
-   "en": "Manual: Spirit hare metal[n]art lowers enemy Speed"
+   "en": "Manual: Spirit Hare metal[n]art lowers enemy Speed"
   },
   {
    "id": "00a680",
    "kind": "desc",
    "jp": "【魂・自】妖兎の金術で敵味方の瞬発力低下",
-   "en": "Auto: Spirit hare metal art[n]lowers both sides' Speed"
+   "en": "Auto: Spirit Hare metal art[n]lowers both sides' Speed"
   },
   {
    "id": "00a6a9",
    "kind": "desc",
    "jp": "【魂・コ】妖兎の金術で味方の瞬発力強化",
-   "en": "Manual: Spirit hare metal[n]art raises ally Speed"
+   "en": "Manual: Spirit Hare metal[n]art raises ally Speed"
   },
   {
    "id": "00a6d0",
    "kind": "desc",
    "jp": "【魂・自】妖兎の金術で敵味方の瞬発力強化",
-   "en": "Auto: Spirit hare metal art[n]raises both sides' Speed"
+   "en": "Auto: Spirit Hare metal art[n]raises both sides' Speed"
   },
   {
    "id": "00a6f9",
@@ -5849,13 +5849,13 @@
    "id": "00aa1c",
    "kind": "desc",
    "jp": "【魂・コ】魔狼の邪眼が敵を死へと導く",
-   "en": "Manual: Wolf's evil eye[n]leads foes to death"
+   "en": "Manual: Demon Wolf's evil[n]eye leads foes to death"
   },
   {
    "id": "00aa41",
    "kind": "desc",
    "jp": "【魂・自】魔狼の邪眼が敵味方を眠りへと誘う",
-   "en": "Auto: Wolf's evil eye lures[n]both sides to sleep"
+   "en": "Auto: Demon Wolf's evil[n]eye lulls all to sleep"
   },
   {
    "id": "00aa6c",
@@ -6011,13 +6011,13 @@
    "id": "00ad43",
    "kind": "desc",
    "jp": "【魂・コ】賢梟の博識により験力回復",
-   "en": "Manual: Wise owl's[n]learning restores gen"
+   "en": "Manual: Wise Owl's[n]learning restores gen"
   },
   {
    "id": "00ad66",
    "kind": "desc",
    "jp": "【魂・自】賢梟の羽音が敵の技を封印する",
-   "en": "Auto: Wise owl wingbeats[n]seal enemy skills"
+   "en": "Auto: Wise Owl's wingbeat[n]seals enemy skills"
   },
   {
    "id": "00ad8d",
@@ -6083,19 +6083,19 @@
    "id": "00adef",
    "kind": "desc",
    "jp": "【木・中／単】駿足に斬り抜ける速攻攻撃",
-   "en": "Wood/Mid/One: Swift cut[n]that dashes past the foe"
+   "en": "Wood/Mid/One: Swift cut[n]in a dash past the foe"
   },
   {
    "id": "00ae16",
    "kind": "desc",
    "jp": "【木・中／単】駿足に斬り抜ける速攻攻撃",
-   "en": "Wood/Mid/One: Swift cut[n]that dashes past the foe"
+   "en": "Wood/Mid/One: Swift cut[n]in a dash past the foe"
   },
   {
    "id": "00ae3d",
    "kind": "desc",
    "jp": "【木・中／単】駿足に斬り抜ける速攻攻撃",
-   "en": "Wood/Mid/One: Swift cut[n]that dashes past the foe"
+   "en": "Wood/Mid/One: Swift cut[n]in a dash past the foe"
   },
   {
    "id": "00ae64",
@@ -6119,19 +6119,19 @@
    "id": "00aedf",
    "kind": "desc",
    "jp": "【木・近／複】即死につながる疾風を放つ攻撃",
-   "en": "Wood/Near/Area: Looses a[n]gale of instant death"
+   "en": "Wood/Near/Area: Looses a[n]gale that can kill instantly"
   },
   {
    "id": "00af0a",
    "kind": "desc",
    "jp": "【木・近／複】即死につながる疾風を放つ攻撃",
-   "en": "Wood/Near/Area: Looses a[n]gale of instant death"
+   "en": "Wood/Near/Area: Looses a[n]gale that can kill instantly"
   },
   {
    "id": "00af35",
    "kind": "desc",
    "jp": "【木・中／複】即死につながる疾風を放つ攻撃",
-   "en": "Wood/Mid/Area: Looses a[n]gale of instant death"
+   "en": "Wood/Mid/Area: Looses a[n]gale that can kill instantly"
   },
   {
    "id": "00af60",
@@ -6173,13 +6173,13 @@
    "id": "00b068",
    "kind": "desc",
    "jp": "【魂・コ】神犬の雄叫びが全能力を向上させる",
-   "en": "Manual: Divine hound's[n]howl raises all stats"
+   "en": "Manual: Divine Hound's[n]howl raises all stats"
   },
   {
    "id": "00b093",
    "kind": "desc",
    "jp": "【魂・自】神犬の牙が数多の敵を噛み殺す",
-   "en": "Auto: Divine hound's fangs[n]kill foes in great numbers"
+   "en": "Auto: Divine Hound's[n]fangs kill many a foe"
   },
   {
    "id": "00b0ba",
@@ -6233,7 +6233,7 @@
    "id": "00b1d9",
    "kind": "desc",
    "jp": "【木・中／単】敵に木気を浴びせつける攻撃",
-   "en": "Wood/Mid/One: Showers[n]foes with wood aura"
+   "en": "Wood/Mid/One: Showers[n]the foe with wood aura"
   },
   {
    "id": "00b202",
@@ -6245,7 +6245,7 @@
    "id": "00b227",
    "kind": "desc",
    "jp": "【水・中／単】敵に水気を浴びせつける攻撃",
-   "en": "Water/Mid/One: Showers[n]foes with water aura"
+   "en": "Water/Mid/One: Showers[n]the foe with water aura"
   },
   {
    "id": "00b250",
@@ -6257,7 +6257,7 @@
    "id": "00b275",
    "kind": "desc",
    "jp": "【土・中／単】敵に土気を浴びせつける攻撃",
-   "en": "Earth/Mid/One: Showers[n]foes with earth aura"
+   "en": "Earth/Mid/One: Showers[n]the foe with earth aura"
   },
   {
    "id": "00b29e",
@@ -6269,7 +6269,7 @@
    "id": "00b2bf",
    "kind": "desc",
    "jp": "【金・近／複】収束した金気をさく裂させる攻撃",
-   "en": "Metal/Near/Area: Bursts[n]gathered metal aura"
+   "en": "Metal/Near/Area: Explodes[n]gathered metal aura"
   },
   {
    "id": "00b2ec",
@@ -6281,7 +6281,7 @@
    "id": "00b30d",
    "kind": "desc",
    "jp": "【火・近／複】収束した火気をさく裂させる攻撃",
-   "en": "Fire/Near/Area: Bursts[n]gathered fire aura"
+   "en": "Fire/Near/Area: Explodes[n]gathered fire aura"
   },
   {
    "id": "00b33a",
@@ -6293,43 +6293,43 @@
    "id": "00b35b",
    "kind": "desc",
    "jp": "【木・近／複】収束した木気をさく裂させる攻撃",
-   "en": "Wood/Near/Area: Bursts[n]gathered wood aura"
+   "en": "Wood/Near/Area: Explodes[n]gathered wood aura"
   },
   {
    "id": "00b388",
    "kind": "desc",
    "jp": "【水・近／単】鋭い牙と強靭なアゴで砕く攻撃",
-   "en": "Water/Near/One: Crush by[n]sharp fangs, strong jaws"
+   "en": "Water/Near/One: Crushes[n]with fangs and strong jaws"
   },
   {
    "id": "00b3b3",
    "kind": "desc",
    "jp": "【水・中／複】鋭い角を伸ばして貫く麻痺攻撃",
-   "en": "Water/Mid/Area: Sharp[n]horns extend and paralyze"
+   "en": "Water/Mid/Area: Horns[n]grow, pierce and paralyze"
   },
   {
    "id": "00b3de",
    "kind": "desc",
    "jp": "【金・近／単】鋭い牙と強靭なアゴで砕く攻撃",
-   "en": "Metal/Near/One: Crush by[n]sharp fangs, strong jaws"
+   "en": "Metal/Near/One: Crushes[n]with fangs and strong jaws"
   },
   {
    "id": "00b409",
    "kind": "desc",
    "jp": "【金・中／複】鋭い角を伸ばして貫く麻痺攻撃",
-   "en": "Metal/Mid/Area: Sharp[n]horns extend and paralyze"
+   "en": "Metal/Mid/Area: Horns[n]grow, pierce and paralyze"
   },
   {
    "id": "00b434",
    "kind": "desc",
    "jp": "【木・近／単】鋭い牙と強靭なアゴで砕く攻撃",
-   "en": "Wood/Near/One: Crush by[n]sharp fangs, strong jaws"
+   "en": "Wood/Near/One: Crushes[n]with fangs and strong jaws"
   },
   {
    "id": "00b45f",
    "kind": "desc",
    "jp": "【木・中／複】鋭い角を伸ばして貫く麻痺攻撃",
-   "en": "Wood/Mid/Area: Sharp[n]horns extend and paralyze"
+   "en": "Wood/Mid/Area: Horns[n]grow, pierce and paralyze"
   },
   {
    "id": "00b48a",
@@ -6371,37 +6371,37 @@
    "id": "00b580",
    "kind": "desc",
    "jp": "【火・近／単】攻撃を受けた敵は鬼人と化す",
-   "en": "Fire/Near/One: The foe it[n]hits turns into an oni"
+   "en": "Fire/Near/One: Puts the[n]struck foe in Oni Form"
   },
   {
    "id": "00b5a9",
    "kind": "desc",
    "jp": "【火・中／複】音色に火気を乗せて飛ばす攻撃",
-   "en": "Fire/Mid/Area: Sends fire[n]aura riding on tones"
+   "en": "Fire/Mid/Area: Sends[n]tones carrying fire aura"
   },
   {
    "id": "00b5d4",
    "kind": "desc",
    "jp": "【水・近／単】攻撃を受けた敵は鬼人と化す",
-   "en": "Water/Near/One: The foe[n]it hits turns into an oni"
+   "en": "Water/Near/One: Puts the[n]struck foe in Oni Form"
   },
   {
    "id": "00b5fd",
    "kind": "desc",
    "jp": "【水・中／複】音色に水気を乗せて飛ばす攻撃",
-   "en": "Water/Mid/Area: Sends[n]water aura riding on tones"
+   "en": "Water/Mid/Area: Sends[n]tones carrying water aura"
   },
   {
    "id": "00b628",
    "kind": "desc",
    "jp": "【木・近／単】攻撃を受けた敵は鬼人と化す",
-   "en": "Wood/Near/One: The foe it[n]hits turns into an oni"
+   "en": "Wood/Near/One: Puts the[n]struck foe in Oni Form"
   },
   {
    "id": "00b651",
    "kind": "desc",
    "jp": "【木・中／複】音色に木気を乗せて飛ばす攻撃",
-   "en": "Wood/Mid/Area: Sends[n]wood aura riding on tones"
+   "en": "Wood/Mid/Area: Sends[n]tones carrying wood aura"
   },
   {
    "id": "00b67c",
@@ -6533,7 +6533,7 @@
    "id": "00b9d6",
    "kind": "desc",
    "jp": "【金・近／単】幽刀を切り上げて敵の技を封印",
-   "en": "Metal/Near/One: Ghost[n]blade upcut seals foe skills"
+   "en": "Metal/Near/One: Rising[n]ghost blade seals skills"
   },
   {
    "id": "00ba01",
@@ -6545,7 +6545,7 @@
    "id": "00ba2e",
    "kind": "desc",
    "jp": "【木・近／単】幽刀を切り上げて敵の技を封印",
-   "en": "Wood/Near/One: Ghost[n]blade upcut seals foe skills"
+   "en": "Wood/Near/One: Rising[n]ghost blade seals skills"
   },
   {
    "id": "00ba59",
@@ -6557,7 +6557,7 @@
    "id": "00ba86",
    "kind": "desc",
    "jp": "【土・近／単】幽刀を切り上げて敵の技を封印",
-   "en": "Earth/Near/One: Ghost[n]blade upcut seals foe skills"
+   "en": "Earth/Near/One: Rising[n]ghost blade seals skills"
   },
   {
    "id": "00bab1",
@@ -6611,7 +6611,7 @@
    "id": "00bc03",
    "kind": "desc",
    "jp": "【土・中／複】周囲に瘴気を放つ毒攻撃",
-   "en": "Earth/Mid/Area: Miasma[n]poison attack all around"
+   "en": "Earth/Mid/Area: Spreads[n]poison miasma all around"
   },
   {
    "id": "00bc28",
@@ -6623,7 +6623,7 @@
    "id": "00bc51",
    "kind": "desc",
    "jp": "【木・中／複】周囲に瘴気を放つ毒攻撃",
-   "en": "Wood/Mid/Area: Miasma[n]poison attack all around"
+   "en": "Wood/Mid/Area: Spreads[n]poison miasma all around"
   },
   {
    "id": "00bc76",
@@ -6635,7 +6635,7 @@
    "id": "00bc9f",
    "kind": "desc",
    "jp": "【水・中／複】周囲に瘴気を放つ毒攻撃",
-   "en": "Water/Mid/Area: Miasma[n]poison attack all around"
+   "en": "Water/Mid/Area: Spreads[n]poison miasma all around"
   },
   {
    "id": "00bcc4",
@@ -6719,13 +6719,13 @@
    "id": "00beba",
    "kind": "desc",
    "jp": "【木・遠／複】木気の波動が敵の技を封印する",
-   "en": "Wood/Far/Area: Wood[n]aura wave seals foe skills"
+   "en": "Wood/Far/Area: Wave of[n]wood seals enemy skills"
   },
   {
    "id": "00bee7",
    "kind": "desc",
    "jp": "【火・近／複】ダンスアクションの物理系連技",
-   "en": "Fire/Near/Area: Physical[n]combo of dance action"
+   "en": "Fire/Near/Area: Physical[n]combo of dance moves"
   },
   {
    "id": "00bf12",
@@ -6743,7 +6743,7 @@
    "id": "00bf6a",
    "kind": "desc",
    "jp": "【木・近／複】木属性の２人が放つ物理系連技",
-   "en": "Wood/Near/Area: Physical[n]combo of a Wood pair"
+   "en": "Wood/Near/Area: Physical[n]combo by two Wood allies"
   },
   {
    "id": "00bf95",
@@ -6815,7 +6815,7 @@
    "id": "00c16a",
    "kind": "desc",
    "jp": "【火・中／複】２人の友情？燃え上がる術系連技",
-   "en": "Fire/Mid/Area: Art combo:[n]friendship(?) ablaze"
+   "en": "Fire/Mid/Area: Art combo[n]ablaze with friendship(?)"
   },
   {
    "id": "00c197",
@@ -6899,7 +6899,7 @@
    "id": "00c466",
    "kind": "desc",
    "jp": "【金・近／単】濃密度の金気を帯びた笛で攻撃",
-   "en": "Metal/Near/One: Flute[n]blow thick with metal aura"
+   "en": "Metal/Near/One: Strike[n]with a metal-charged flute"
   },
   {
    "id": "00c491",
@@ -6941,13 +6941,13 @@
    "id": "00c58b",
    "kind": "desc",
    "jp": "【木・遠／複】鬼の力で木気を集結させた攻撃",
-   "en": "Wood/Far/Area: Demon[n]power masses wood aura"
+   "en": "Wood/Far/Area: Demonic[n]power gathers wood aura"
   },
   {
    "id": "00c5b6",
    "kind": "desc",
    "jp": "【土・中／複】鬼の力で土気を集結させた攻撃",
-   "en": "Earth/Mid/Area: Demon[n]power masses earth aura"
+   "en": "Earth/Mid/Area: Demonic[n]power gathers earth aura"
   },
   {
    "id": "00c5e1",
@@ -6965,13 +6965,13 @@
    "id": "00c637",
    "kind": "desc",
    "jp": "【金・遠／複】心を暴圧する声が人を麻痺させる",
-   "en": "Metal/Far/Area: Voice that[n]crushes hearts, paralyzes"
+   "en": "Metal/Far/Area: Voice[n]crushes minds, paralyzes"
   },
   {
    "id": "00c664",
    "kind": "desc",
    "jp": "【武器・近】趣味で持っている炎をまとった鞭",
-   "en": "Weapon/Near: Flame-clad[n]whip, kept as a hobby"
+   "en": "Weapon/Near: Flaming[n]whip, kept just for fun"
   },
   {
    "id": "00c68f",
@@ -6989,37 +6989,37 @@
    "id": "00c79e",
    "kind": "desc",
    "jp": "【通常】主人公を依代とする鳥類タイプの魂神",
-   "en": "Normal: The hero's bird[n]tamagami"
+   "en": "Normal: The hero's[n]bird tamagami"
   },
   {
    "id": "00c7c9",
    "kind": "desc",
    "jp": "【防衛】主人公を依代とする鳥類タイプの魂神",
-   "en": "Defense: The hero's bird[n]tamagami"
+   "en": "Defense: The hero's[n]bird tamagami"
   },
   {
    "id": "00c7f4",
    "kind": "desc",
    "jp": "【攻撃】主人公を依代とする鳥類タイプの魂神",
-   "en": "Attack: The hero's bird[n]tamagami"
+   "en": "Attack: The hero's[n]bird tamagami"
   },
   {
    "id": "00c81f",
    "kind": "desc",
    "jp": "【通常】結崎を依代とする虎類タイプの魂神",
-   "en": "Normal: Yuuzaki's tiger[n]tamagami"
+   "en": "Normal: Yuuzaki's[n]tiger tamagami"
   },
   {
    "id": "00c848",
    "kind": "desc",
    "jp": "【防衛】結崎を依代とする虎類タイプの魂神",
-   "en": "Defense: Yuuzaki's tiger[n]tamagami"
+   "en": "Defense: Yuuzaki's[n]tiger tamagami"
   },
   {
    "id": "00c871",
    "kind": "desc",
    "jp": "【攻撃】結崎を依代とする虎類タイプの魂神",
-   "en": "Attack: Yuuzaki's tiger[n]tamagami"
+   "en": "Attack: Yuuzaki's[n]tiger tamagami"
   },
   {
    "id": "00c89a",
@@ -7061,37 +7061,37 @@
    "id": "00c99c",
    "kind": "desc",
    "jp": "【通常】剣持を依代とする狼類タイプの魂神",
-   "en": "Normal: Kenmochi's wolf[n]tamagami"
+   "en": "Normal: Kenmochi's[n]wolf tamagami"
   },
   {
    "id": "00c9c5",
    "kind": "desc",
    "jp": "【防衛】剣持を依代とする狼類タイプの魂神",
-   "en": "Defense: Kenmochi's wolf[n]tamagami"
+   "en": "Defense: Kenmochi's[n]wolf tamagami"
   },
   {
    "id": "00c9ee",
    "kind": "desc",
    "jp": "【攻撃】剣持を依代とする狼類タイプの魂神",
-   "en": "Attack: Kenmochi's wolf[n]tamagami"
+   "en": "Attack: Kenmochi's[n]wolf tamagami"
   },
   {
    "id": "00ca17",
    "kind": "desc",
    "jp": "【通常】舞坂を依代とするイタチ類タイプの魂神",
-   "en": "Normal: Maisaka's weasel[n]tamagami"
+   "en": "Normal: Maisaka's[n]weasel tamagami"
   },
   {
    "id": "00ca44",
    "kind": "desc",
    "jp": "【防衛】舞坂を依代とするイタチ類タイプの魂神",
-   "en": "Defense: Maisaka's weasel[n]tamagami"
+   "en": "Defense: Maisaka's[n]weasel tamagami"
   },
   {
    "id": "00ca71",
    "kind": "desc",
    "jp": "【攻撃】舞坂を依代とするイタチ類タイプの魂神",
-   "en": "Attack: Maisaka's weasel[n]tamagami"
+   "en": "Attack: Maisaka's[n]weasel tamagami"
   },
   {
    "id": "00ca9e",
@@ -7169,37 +7169,37 @@
    "id": "00cc4e",
    "kind": "desc",
    "jp": "【通常】仁科を依代とする狸類タイプの魂神",
-   "en": "Normal: Nishina's tanuki[n]tamagami"
+   "en": "Normal: Nishina's[n]tanuki tamagami"
   },
   {
    "id": "00cc77",
    "kind": "desc",
    "jp": "【防衛】仁科を依代とする狸類タイプの魂神",
-   "en": "Defense: Nishina's tanuki[n]tamagami"
+   "en": "Defense: Nishina's[n]tanuki tamagami"
   },
   {
    "id": "00cca0",
    "kind": "desc",
    "jp": "【攻撃】仁科を依代とする狸類タイプの魂神",
-   "en": "Attack: Nishina's tanuki[n]tamagami"
+   "en": "Attack: Nishina's[n]tanuki tamagami"
   },
   {
    "id": "00ccc9",
    "kind": "desc",
    "jp": "【通常】水間谷を依代とする兎類タイプの魂神",
-   "en": "Normal: Mimatani's hare[n]tamagami"
+   "en": "Normal: Mimatani's[n]hare tamagami"
   },
   {
    "id": "00ccf4",
    "kind": "desc",
    "jp": "【防衛】水間谷を依代とする兎類タイプの魂神",
-   "en": "Defense: Mimatani's hare[n]tamagami"
+   "en": "Defense: Mimatani's[n]hare tamagami"
   },
   {
    "id": "00cd1f",
    "kind": "desc",
    "jp": "【攻撃】水間谷を依代とする兎類タイプの魂神",
-   "en": "Attack: Mimatani's hare[n]tamagami"
+   "en": "Attack: Mimatani's[n]hare tamagami"
   },
   {
    "id": "00cd4a",
@@ -7223,37 +7223,37 @@
    "id": "00cdc5",
    "kind": "desc",
    "jp": "【通常】鷹取を依代とする鳥類タイプの魂神",
-   "en": "Normal: Takatori's bird[n]tamagami"
+   "en": "Normal: Takatori's[n]bird tamagami"
   },
   {
    "id": "00cdee",
    "kind": "desc",
    "jp": "【通常】鷹取を依代とする鳥類タイプの魂神",
-   "en": "Normal: Takatori's bird[n]tamagami"
+   "en": "Normal: Takatori's[n]bird tamagami"
   },
   {
    "id": "00ce17",
    "kind": "desc",
    "jp": "【通常】鷹取を依代とする鳥類タイプの魂神",
-   "en": "Normal: Takatori's bird[n]tamagami"
+   "en": "Normal: Takatori's[n]bird tamagami"
   },
   {
    "id": "00ce40",
    "kind": "desc",
    "jp": "【通常】九条を依代とする犬類タイプの魂神",
-   "en": "Normal: Kujou's dog[n]tamagami"
+   "en": "Normal: Kujou's[n]dog tamagami"
   },
   {
    "id": "00ce69",
    "kind": "desc",
    "jp": "【通常】九条を依代とする犬類タイプの魂神",
-   "en": "Normal: Kujou's dog[n]tamagami"
+   "en": "Normal: Kujou's[n]dog tamagami"
   },
   {
    "id": "00ce92",
    "kind": "desc",
    "jp": "【通常】九条を依代とする犬類タイプの魂神",
-   "en": "Normal: Kujou's dog[n]tamagami"
+   "en": "Normal: Kujou's[n]dog tamagami"
   },
   {
    "id": "00cec0",
@@ -7277,7 +7277,7 @@
    "id": "00cf3b",
    "kind": "desc",
    "jp": "【天草】自動技の「かわす」が発動する",
-   "en": "Amakusa: The auto skill[n]'Dodge' takes effect"
+   "en": "Amakusa: Automatic skill[n]Dodge takes effect"
   },
   {
    "id": "00cf60",
@@ -7295,13 +7295,13 @@
    "id": "00cfaa",
    "kind": "desc",
    "jp": "【深山木】自動技「追い討ち」が発動する",
-   "en": "Miyamagi: The auto skill[n]'Follow-Up' takes effect"
+   "en": "Miyamagi: Automatic skill[n]Follow-Up takes effect"
   },
   {
    "id": "00cfd1",
    "kind": "desc",
    "jp": "【京羅樹】自動技「かばう」が発動する",
-   "en": "Kyouragi: The auto skill[n]'Cover' takes effect"
+   "en": "Kyouragi: Automatic skill[n]Cover takes effect"
   },
   {
    "id": "00cff6",
@@ -7325,7 +7325,7 @@
    "id": "00d05b",
    "kind": "desc",
    "jp": "【水間谷】クリティカル率５０％アップとなる",
-   "en": "Mimatani: Raises the[n]critical rate by 50％"
+   "en": "Mimatani: Raises the[n]critical hit rate by 50％"
   },
   {
    "id": "00d086",
@@ -7343,67 +7343,67 @@
    "id": "00d0dc",
    "kind": "desc",
    "jp": "【九条】全ステータスに１００を加える",
-   "en": "Kujou: Adds 100 to all[n]stats"
+   "en": "Kujou: Adds 100 to[n]all stats"
   },
   {
    "id": "00d11a",
    "kind": "desc",
    "jp": "【自動】敵に攻撃されたあと、反撃する能力",
-   "en": "Auto Skill: Counters after[n]an enemy attack"
+   "en": "Automatic: Counters after[n]an enemy attack"
   },
   {
    "id": "00d143",
    "kind": "desc",
    "jp": "【自動】敵に攻撃されたあと、強反撃する能力",
-   "en": "Auto Skill: Counters hard[n]after an enemy attack"
+   "en": "Automatic: Strikes back[n]hard after an enemy attack"
   },
   {
    "id": "00d16e",
    "kind": "desc",
    "jp": "【自動】攻撃された味方の身代わりになる能力",
-   "en": "Auto Skill: Takes the blow[n]for an attacked ally"
+   "en": "Automatic: Takes a blow[n]meant for an ally"
   },
   {
    "id": "00d199",
    "kind": "desc",
    "jp": "【自動】攻撃された味方の身代わりになる能力",
-   "en": "Auto Skill: Takes the blow[n]for an attacked ally"
+   "en": "Automatic: Takes a blow[n]meant for an ally"
   },
   {
    "id": "00d1c4",
    "kind": "desc",
    "jp": "【自動】攻撃した敵に追い討ちをかける能力",
-   "en": "Auto Skill: Follows up on a[n]foe just attacked"
+   "en": "Automatic: Follows up on[n]a foe just attacked"
   },
   {
    "id": "00d1ed",
    "kind": "desc",
    "jp": "【自動】敵に対して先制攻撃をしかける能力",
-   "en": "Auto Skill: Strikes foes[n]before they can"
+   "en": "Automatic: Strikes foes[n]before they can act"
   },
   {
    "id": "00d216",
    "kind": "desc",
    "jp": "【自動】敵の注目を集めて、おとりになる能力",
-   "en": "Auto Skill: Acts as a decoy[n]to draw the foes' eyes"
+   "en": "Automatic: Draws enemy[n]attention as a decoy"
   },
   {
    "id": "00d241",
    "kind": "desc",
    "jp": "【自動】敵の攻撃を見切り、かわす能力",
-   "en": "Auto Skill: Reads and[n]dodges enemy attacks"
+   "en": "Automatic: Reads and[n]dodges enemy attacks"
   },
   {
    "id": "00d266",
    "kind": "desc",
    "jp": "【自動】攻撃された味方を回復する能力",
-   "en": "Auto Skill: Heals an[n]attacked ally"
+   "en": "Automatic: Heals an ally[n]who was attacked"
   },
   {
    "id": "00d28b",
    "kind": "desc",
    "jp": "【自動】味方のすべてのパラメータを上げる能力",
-   "en": "Auto Skill: Raises all[n]parameters of allies"
+   "en": "Automatic: Raises all stats[n]of allies"
   }
  ]
 }

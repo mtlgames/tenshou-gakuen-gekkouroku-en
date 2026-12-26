@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よう、[c:600000]。[n]偶然だな。[n]",
-   "en": "Hey, [c:600000]. Fancy running into you,[n]pal.[n]"
+   "en": "Hey, [c:600000]. Fancy running into[n]you, pal.[n]"
   },
   {
    "id": "00004b",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あ、[c:611600]。[n]偶然ですね。[n]",
-   "en": "Oh, [c:611600]. What a[n]coincidence.[n]"
+   "en": "Oh, [c:611600]. What[n]a coincidence.[n]"
   },
   {
    "id": "000267",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "えぇ、わたしは例によって、[n]寄り道です。[n]",
-   "en": "Yes, I am taking a little detour, as I so often[n]do.[n]"
+   "en": "Yes, I am taking a little detour, as I so[n]often do.[n]"
   },
   {
    "id": "0002cc",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "[c:611600]には[n]日頃よくしていただいていますから、[n]",
-   "en": "You are always so very kind to me,[n][c:611600]...[n]"
+   "en": "You are always so very kind to[n]me, [c:611600]...[n]"
   },
   {
    "id": "0005ad",
@@ -230,14 +230,14 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "よかった。[n]それでは行きましょう。[n]",
-   "en": "Oh, I am so glad. Shall we be on our way,[n]then?[n]"
+   "en": "Oh, I am so glad. Shall we be on our[n]way, then?[n]"
   },
   {
    "id": "00077d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "学校が終わったあと、[n]よくここで食事するんです。[n]",
-   "en": "I often take my meals here once school is[n]over.[n]"
+   "en": "I often take my meals here once school[n]is over.[n]"
   },
   {
    "id": "0007c4",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "こういう話題、好きなのですか。[n]良かった。[n]",
-   "en": "Do you enjoy topics of this sort? I am very[n]glad.[n]"
+   "en": "Do you enjoy topics of this sort? I am[n]very glad.[n]"
   },
   {
    "id": "000975",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですよね。[n]幻滅しますよね。[n]",
-   "en": "Yes, of course. Of course I have disillusioned[n]you.[n]"
+   "en": "Yes, of course. Of course I have[n]disillusioned you.[n]"
   },
   {
    "id": "0009da",
@@ -321,14 +321,14 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですよね。[n]幻滅しますよね。[n]",
-   "en": "Yes, of course. Of course I have disillusioned[n]you.[n]"
+   "en": "Yes, of course. Of course I have[n]disillusioned you.[n]"
   },
   {
    "id": "000a54",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですよね。[n]幻滅しますよね。[n]",
-   "en": "Yes, of course. Of course I have disillusioned[n]you.[n]"
+   "en": "Yes, of course. Of course I have[n]disillusioned you.[n]"
   },
   {
    "id": "000a8b",
@@ -398,14 +398,14 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・出ましょうか。[n]お勘定は任せてください。[n]",
-   "en": "...Shall we be going? Please leave the bill to[n]me.[n]"
+   "en": "...Shall we be going? Please leave the bill[n]to me.[n]"
   },
   {
    "id": "000d0a",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "えぇ、それではまた、[n]学校でお会いしましょう・・[n]",
-   "en": "Yes. Well then, I shall see you again at[n]school...[n]"
+   "en": "Yes. Well then, I shall see you again[n]at school...[n]"
   },
   {
    "id": "000d87",

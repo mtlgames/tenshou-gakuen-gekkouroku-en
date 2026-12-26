@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えぇ、先ほどからそうではないかと[n]思ってましたが。[n]",
-   "en": "Yes. I have suspected as much for some time[n]now.[n]"
+   "en": "Yes. I have suspected as much for some[n]time now.[n]"
   },
   {
    "id": "0001d8",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "妄言はそこまでにしたら、どうかしら？[n]",
-   "en": "How about you stop the crazy talk right[n]there?[n]"
+   "en": "How about you stop the crazy talk[n]right there?[n]"
   },
   {
    "id": "000429",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "その構造は、貴様の結界を参考に[n]",
-   "en": "For its structure, I used your barrier as a[n]reference[n]"
+   "en": "For its structure, I used your barrier as[n]a reference[n]"
   },
   {
    "id": "0007e0",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "[r:2:まがまが]禍々しい、まさに鬼王というべき姿。[n]",
-   "en": "How sinister. Truly, a form befitting a Demon[n]King.[n]"
+   "en": "How sinister. Truly, a form befitting a[n]Demon King.[n]"
   },
   {
    "id": "000a15",
@@ -300,14 +300,14 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "オーッス、マコっちゃん。[n]郷司のじいちゃんから頼まれてねぇ。[n]",
-   "en": "Yo, Makocchan! The old Chief asked us to[n]come.[n]"
+   "en": "Yo, Makocchan! The old Chief asked us[n]to come.[n]"
   },
   {
    "id": "000ada",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴音も、大学さぼって来たんだよー[n]",
-   "en": "Kotone ditched her college classes to come,[n]tooo![n]"
+   "en": "Kotone ditched her college classes to[n]come, tooo![n]"
   },
   {
    "id": "000b12",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "二十日分はわたしの方が[n]若くなったって計算になるのかしら。[n]",
-   "en": "does that mean I came out of this twenty days[n]younger than you?[n]"
+   "en": "does that mean I've gotten twenty days[n]younger, compared to you?[n]"
   },
   {
    "id": "000e20",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "最後の戦いだ。気合いいれていこうぜ、[n][c:610100]。[n]",
-   "en": "It's the last battle. Let's get fired up,[n][c:610100]![n]"
+   "en": "It's the last battle. Let's get fired[n]up, [c:610100]![n]"
   },
   {
    "id": "001090",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "気合い入れ過ぎも、よくないわよ。[n]",
-   "en": "Getting too fired up isn't good either, you[n]know.[n]"
+   "en": "Getting too fired up isn't good either,[n]you know.[n]"
   },
   {
    "id": "001233",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部、[n]",
-   "en": "Tenshoukan High School Executive[n]Committee,[n]"
+   "en": "Tenshoukan High School[n]Executive Committee,[n]"
   }
  ]
 }

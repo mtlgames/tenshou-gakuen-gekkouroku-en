@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今日も一日機材運びで走り回ってたんだ[n]これぐらい必要だっての。[n]",
-   "en": "Dude, I spent another whole day running[n]around with the gear. I need at least this[n]much.[n]"
+   "en": "Dude, I spent another whole day[n]running around with the gear. I need at[n]least this much.[n]"
   },
   {
    "id": "0000c7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そう思って多めに作っておきました。[n]えっへん。[n]",
-   "en": "I guessed you'd say that, so I made extra.[n]Ahem![n]"
+   "en": "I guessed you'd say that, so I made[n]extra. Ahem![n]"
   },
   {
    "id": "00010c",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生も今日は皮むきに専念しましたー[n]",
-   "en": "Today Teacher stuck to the peeling toooo![n]"
+   "en": "And Teacher stuck to peeling todaaay![n]"
   },
   {
    "id": "000170",
@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんだぁ？撮影プランについてか？[n]",
-   "en": "What is it? Something about the shooting[n]plan?[n]"
+   "en": "What is it? Something about the[n]shooting plan?[n]"
   },
   {
    "id": "00023b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。とっても大事なこと忘れてる。[n]",
-   "en": "Yup. You're forgetting something suuuper[n]important.[n]"
+   "en": "Yup. You're forgetting something[n]suuuper important.[n]"
   },
   {
    "id": "000275",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わーい、海だ！[n]いくよ、由紀ちゃん、理緒ちゃん。[n]",
-   "en": "Yaaay, the sea! Let's gooo, Yuki-chan,[n]Rio-chan![n]"
+   "en": "Yaaay, the sea! Let's gooo,[n]Yuki-chan, Rio-chan![n]"
   },
   {
    "id": "000686",

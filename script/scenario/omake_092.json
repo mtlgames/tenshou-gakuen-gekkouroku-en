@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "00016e",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "まぁ、鬼王直々に“神の器”やなんて[n]言われてご指名受けたら、[n]",
-   "en": "I mean, when a Demon King calls you the[n]\"vessel of the gods\" and asks for you in[n]person...[n]"
+   "en": "I mean, when a Demon King calls you[n]the \"vessel of the gods\" and asks for you[n]in person...[n]"
   },
   {
    "id": "000456",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "うーん、何って…ワイらの力のことや。[n]",
-   "en": "Hmm, what about us? Well... about our[n]power.[n]"
+   "en": "Hmm, what about us? Well... about[n]our power.[n]"
   },
   {
    "id": "000652",
@@ -188,14 +188,14 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "遺伝子操作で無理矢理引き出したもん[n]なんや。[n]",
-   "en": "It got dragged outta us by force, with genetic[n]manipulation.[n]"
+   "en": "It got dragged outta us by force, with[n]genetic manipulation.[n]"
   },
   {
    "id": "0006f3",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "昔話になるけどな、以前の月詠学院では[n]そういうことが行われてたんや。[n]",
-   "en": "This is ancient history now, but that's the[n]kinda thing that used to go on at Tsukuyomi[n]Academy.[n]"
+   "en": "This is ancient history now, but that's the[n]kinda thing that used to go on at[n]Tsukuyomi Academy.[n]"
   },
   {
    "id": "00074e",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "せやけどな、そうやって力を引き出した[n]代わりに、[n]",
-   "en": "Thing is, in return for draggin' out that[n]power...[n]"
+   "en": "Thing is, in return for draggin' out[n]that power...[n]"
   },
   {
    "id": "00081d",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "アホな話や。[n]",
-   "en": "Pretty dumb story, huh?[n]"
+   "en": "Ain't that just the stupidest damn thing...[n]"
   },
   {
    "id": "000a29",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ラギーたちは、とっさに張った[n]防御結界で難を逃れたが[n]",
-   "en": "Raggy and the others threw up a defensive[n]barrier in the nick of time and came out[n]okay...[n]"
+   "en": "Raggy and the others threw up a[n]defensive barrier in the nick of time and[n]came out okay...[n]"
   },
   {
    "id": "000af3",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "忘れてくれ。[n]今は戦うしかないんやからな。[n]",
-   "en": "Forget I said it. Right now, all we can do is[n]fight.[n]"
+   "en": "Forget I said it. Right now, all we can do[n]is fight.[n]"
   },
   {
    "id": "00104f",

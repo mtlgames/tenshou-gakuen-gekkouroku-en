@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あんなバケモノと戦う力が[n]あるなんてな。[n]",
-   "en": "You've actually got the power to fight those[n]monsters.[n]"
+   "en": "You've actually got the power to fight[n]those monsters.[n]"
   },
   {
    "id": "000221",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そのためにも、[n]みんなで生きて戻らなきゃな。[n]",
-   "en": "And for that, we've all gotta make it back[n]alive.[n]"
+   "en": "And for that, we've all gotta make it[n]back alive.[n]"
   },
   {
    "id": "0003e8",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "せめてここで寝てる連中の[n]世話くらいはするよ。[n]",
-   "en": "I can at least look after the people sleeping in[n]here.[n]"
+   "en": "I can at least look after the people sleeping[n]in here.[n]"
   },
   {
    "id": "0005b0",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ・・じゃあな。[n]頼むぜ、[c:600000]。[n]",
-   "en": "Yeah... See you. We're counting on you,[n][c:600000].[n]"
+   "en": "Yeah... See you. We're counting on[n]you, [c:600000].[n]"
   },
   {
    "id": "000a0a",

@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "約束忘れないでよ、アイスおごり。[n]",
-   "en": "Don't forget your promise. The ice cream's on[n]you.[n]"
+   "en": "Don't forget your promise. The ice cream's[n]on you.[n]"
   },
   {
    "id": "00014b",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチー、罰として買ってきて。[n]",
-   "en": "Mitchy, you go buy it! That's your[n]punishment.[n]"
+   "en": "Mitchy, you go buy it! That's[n]your punishment.[n]"
   },
   {
    "id": "00019f",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うんうん、ミッチーと光の[n]チームワークの勝利だよ。[n]",
-   "en": "Yup, yup, Mitchy and Hikaru's teamwork did[n]it![n]"
+   "en": "Yup, yup, Mitchy and Hikaru's teamwork[n]did it![n]"
   },
   {
    "id": "000382",

@@ -23,7 +23,7 @@
    "id": "000083",
    "kind": "dlg",
    "jp": "本戦闘より、[n]「相陣連技」を使うことができます[n]",
-   "en": "From this battle on, you can use Combo[n]Skills.[n]"
+   "en": "From this battle on, you can use[n]Combo Skills.[n]"
   },
   {
    "id": "0000ba",
@@ -41,7 +41,7 @@
    "id": "000121",
    "kind": "dlg",
    "jp": "使用条件はキャラクターの組み合わせと[n]配置、そして、合計消費験力です[n]",
-   "en": "It depends on which characters take part,[n]where they stand, and the total gen power it[n]costs.[n]"
+   "en": "It depends on which characters take part,[n]where they stand, and the total gen power[n]it costs.[n]"
   },
   {
    "id": "00016e",
@@ -53,7 +53,7 @@
    "id": "0001ad",
    "kind": "dlg",
    "jp": "条件がそろうとメインコマンドの[n]「相陣連技」が使用できるようになります[n]",
-   "en": "When the conditions are met, Combo Skill[n]becomes available among the main[n]commands.[n]"
+   "en": "When the conditions are met, Combo[n]Skill becomes available among the[n]main commands.[n]"
   },
   {
    "id": "000203",

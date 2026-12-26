@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういや、[n][c:610100]に聞いたよ。[n]",
-   "en": "Oh yeah, [c:610100] told me about[n]you.[n]"
+   "en": "Oh yeah, [c:610100] told me[n]about you.[n]"
   },
   {
    "id": "0001e3",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴ね、いま、とうきょうで、[n]だいがくせいなんだっ。[n]",
-   "en": "Guess what? Koto's a college student in Tokyo[n]now![n]"
+   "en": "Guess what? Koto's a college student in[n]Tokyo now![n]"
   },
   {
    "id": "0003c1",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "琴姉ちゃんが東京で大学生かよ。[n]へぇーーーー・・・・[n]",
-   "en": "Koto-neechan, a college student in Tokyo.[n]Wooow...[n]"
+   "en": "Koto-neechan, a college student in[n]Tokyo. Wooow...[n]"
   },
   {
    "id": "000463",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "まいにち、けっこー、[n]大変なんだよっ！[n]",
-   "en": "Every single day! It's preeetty hard, you[n]know![n]"
+   "en": "Every single day! It's preeetty hard,[n]you know![n]"
   },
   {
    "id": "0004df",

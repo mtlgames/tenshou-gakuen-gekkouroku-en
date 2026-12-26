@@ -34,21 +34,21 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "夕ちゃんのお気に入りだよね、[n]満腹ラーメン。[n]",
-   "en": "Manpuku Ramen's your favorite, huh,[n]Yuu-chan![n]"
+   "en": "Manpuku Ramen's your favorite,[n]huh, Yuu-chan![n]"
   },
   {
    "id": "00010e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "参考までに聞きたいんだが、[n]",
-   "en": "Just outta curiosity, I wanna ask you guys[n]something.[n]"
+   "en": "Just outta curiosity, I wanna ask you[n]guys something.[n]"
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "二人とも、いま欲しいものとか[n]あるか？[n]",
-   "en": "Is there anything the two of you want right[n]now?[n]"
+   "en": "Is there anything the two of you want[n]right now?[n]"
   },
   {
    "id": "00017d",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたしはねぇ・・・[n]あ、新しいスコープサイトほしい。[n]",
-   "en": "Lemme think... Oh! I want a new scope sight![n]"
+   "en": "Lemme think... Oh! I want a new[n]telescopic sight![n]"
   },
   {
    "id": "0001f0",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "光用だな。[n]じゃ、それ探してみるか。[n]",
-   "en": "That's for Hikaru, huh? Okay, let's go look for[n]one.[n]"
+   "en": "That's for Hikaru, huh? Okay, let's go look[n]for one.[n]"
   },
   {
    "id": "00053d",
@@ -188,21 +188,21 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『スコープサイト』を手に入れた。[n]",
-   "en": "Obtained the Scope Sight.[n]"
+   "en": "Obtained the Telescopic Sight.[n]"
   },
   {
    "id": "0005a1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕がご所望のやつだな。[n]",
-   "en": "That's the one Yuu's got her heart set on,[n]huh?[n]"
+   "en": "That's the one Yuu's got her heart set[n]on, huh?[n]"
   },
   {
    "id": "0005cf",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "じゃ、買っていこうぜ。[n]夕も喜ぶだろうよ。[n]",
-   "en": "Okay, let's go buy one. Yuu's gonna be happy[n]too.[n]"
+   "en": "Okay, let's go buy one. Yuu's gonna love it.[n]"
   },
   {
    "id": "000610",
@@ -247,7 +247,7 @@
    "id": "000986",
    "kind": "choice",
    "jp": "スコープサイト。",
-   "en": "The scope sight."
+   "en": "The telescopic sight."
   },
   {
    "id": "00099c",

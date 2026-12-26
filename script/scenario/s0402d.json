@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "おやおや、[n][c:600000]くんに結崎くん。[n]",
-   "en": "Well, well, [c:600000]-kun and[n]Yuuzaki-kun.[n]"
+   "en": "Well, well, [c:600000]-kun[n]and Yuuzaki-kun.[n]"
   },
   {
    "id": "000053",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はい、出来るだけ、可能な限り、[n]やれる範囲で気を付けます。[n]",
-   "en": "Yes, ma'am! We'll be careful, as much as[n]possible, to the extent that we can, within[n]reason.[n]"
+   "en": "Yes, ma'am! We'll be careful, as much as[n]possible, to the extent that we can,[n]within reason.[n]"
   },
   {
    "id": "000396",

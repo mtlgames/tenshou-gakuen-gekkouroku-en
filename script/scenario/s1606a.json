@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ちっちゃいころ、[n]いっしょに遊んだでしょ？[n]",
-   "en": "We played together when you were itty-bitty,[n]'member?[n]"
+   "en": "We played together when you were[n]itty-bitty, 'member?[n]"
   },
   {
    "id": "0001a0",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴と[c:600100]くんは[n]おともだちだよね！[n]",
-   "en": "'Cause Koto and [c:600100]-kun are[n]friends![n]"
+   "en": "'Cause Koto and [c:600100]-kun[n]are friends![n]"
   },
   {
    "id": "000398",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わーーい、おこったっ！[n][c:600100]くんがおこった！[n]",
-   "en": "Yaaaay, he got mad! [c:600100]-kun got[n]mad![n]"
+   "en": "Yaaaay, he got mad! [c:600100]-kun[n]got mad![n]"
   },
   {
    "id": "000403",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "にゃははっ！[n][c:600100]くんがきどってる。[n]",
-   "en": "Nyahaha! [c:600100]-kun's acting all[n]cool![n]"
+   "en": "Nyahaha! [c:600100]-kun's acting[n]all cool![n]"
   },
   {
    "id": "000440",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あのさ、琴姉ちゃん。[n]一応、おれもいるんで・・[n]",
-   "en": "U-Uh, hey, Koto-neechan? I'm kinda here too,[n]y'know...[n]"
+   "en": "U-Uh, hey, Koto-neechan? I'm kinda here[n]too, y'know...[n]"
   },
   {
    "id": "000754",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、はじめまして、[n]館脇道文です・・[n]",
-   "en": "U-Um, how do you do? I'm Michifumi[n]Tatewaki...[n]"
+   "en": "U-Um, how do you do? I'm[n]Michifumi Tatewaki...[n]"
   },
   {
    "id": "00080e",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、はじめまして、[n]館脇道文です・・[n]",
-   "en": "U-Um, how do you do? I'm Michifumi[n]Tatewaki...[n]"
+   "en": "U-Um, how do you do? I'm[n]Michifumi Tatewaki...[n]"
   },
   {
    "id": "0009f5",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "[c:600100]くんと一緒に[n]水族館に行きたいのだっ。[n]",
-   "en": "Koto wants to go to the aquarium with[n][c:600100]-kun![n]"
+   "en": "Koto wants to go to the aquarium[n]with [c:600100]-kun![n]"
   },
   {
    "id": "000aa0",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・これは、おれらに拒否権は[n]ないような・・・[n]",
-   "en": "...Something tells me we don't get a say in[n]this...[n]"
+   "en": "...Something tells me we don't get a say[n]in this...[n]"
   },
   {
    "id": "000b2a",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴、また一つかしこくなったよ！[n]ありがとう[c:600100]くん！！[n]",
-   "en": "Koto got a little bit smarter again! Thank you,[n][c:600100]-kun!![n]"
+   "en": "Koto got a little bit smarter again! Thank[n]you, [c:600100]-kun!![n]"
   },
   {
    "id": "000e4d",
@@ -594,14 +594,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれもなんだか[n]いいことした気分っすよ。[n]",
-   "en": "Now I kinda feel like I did a good deed too,[n]ma'am.[n]"
+   "en": "Now I kinda feel like I did a good deed[n]too, ma'am.[n]"
   },
   {
    "id": "001264",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "よーし、この調子で[n]もっともっと遊ぶんだーー[n]",
-   "en": "Okaaay, let's keep it up and play more and[n]mooore![n]"
+   "en": "Okaaay, let's keep it up and play more[n]and mooore![n]"
   },
   {
    "id": "0012a7",

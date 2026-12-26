@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぃーーっす。[n]カナちゃん、弁当食べてたんだ。[n]",
-   "en": "'Suuup! Oh, you were eating your lunch,[n]Kana-chan.[n]"
+   "en": "'Suuup! Oh, you were eating your[n]lunch, Kana-chan.[n]"
   },
   {
    "id": "000090",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ[c:610100]、[n]お前もそう思うだろ？[n]",
-   "en": "Hey, [c:610100], you think so too,[n]right?[n]"
+   "en": "Hey, [c:610100], you think so[n]too, right?[n]"
   },
   {
    "id": "000209",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]が[n]嫁になってくれってさ。[n]",
-   "en": "[c:610100] wants you to marry[n]him.[n]"
+   "en": "[c:610100] wants you to[n]marry him.[n]"
   },
   {
    "id": "00025f",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]が[n]嫁になってくれってさ。[n]",
-   "en": "[c:610100] wants you to marry[n]him.[n]"
+   "en": "[c:610100] wants you to[n]marry him.[n]"
   },
   {
    "id": "00035b",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うお、なんだよ？[n]なんで怒ってるんだ？[n]",
-   "en": "Whoa, what the heck? What are you mad[n]about?[n]"
+   "en": "Whoa, what the heck? What are you[n]mad about?[n]"
   },
   {
    "id": "00043e",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んだよ、その顔。[n]ノリわりーな。[n]",
-   "en": "Dude, what's with that face? Way to kill the[n]mood.[n]"
+   "en": "Dude, what's with that face? Way to kill[n]the mood.[n]"
   },
   {
    "id": "0004d2",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "たはははは。[n]教師の[r:1:かがみ]鑑だね、カナちゃん。[n]",
-   "en": "Tahahaha! You're a model teacher,[n]Kana-chan.[n]"
+   "en": "Tahahaha! You're a model[n]teacher, Kana-chan.[n]"
   },
   {
    "id": "0006a6",

@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "海洋テーマパークかあ。[n]来たことないや。[n]",
-   "en": "A marine theme park, huh? I've never been to[n]one.[n]"
+   "en": "A marine theme park, huh? I've never been[n]to one.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ここ、ジェットコースターが面白いよ。[n]すんごい怖いの。[n]",
-   "en": "The roller coaster here's a blast. It's suuuper[n]scary![n]"
+   "en": "The roller coaster here's a blast. It's[n]suuuper scary![n]"
   },
   {
    "id": "0000a6",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょっと待てこら！[n]おれは由紀ちゃんと・・・[n]",
-   "en": "Hey, wait just a minute! I'm riding with[n]Yuki-chan...[n]"
+   "en": "Hey, wait just a minute! I'm riding[n]with Yuki-chan...[n]"
   },
   {
    "id": "0005ca",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気色悪いことを真顔で言うなっ！！[n]",
-   "en": "Don't say creepy stuff like that with a straight[n]face!![n]"
+   "en": "Don't say creepy stuff like that with a[n]straight face!![n]"
   },
   {
    "id": "0008a3",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おかしな言い方はやめてくれっ！[n]",
-   "en": "Would you stop putting it in that peculiar[n]way!?[n]"
+   "en": "Would you stop putting it in that[n]peculiar way!?[n]"
   },
   {
    "id": "000a88",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、なんだか[r:2:しゃくぜん]釈然としない・・・[n]",
-   "en": "S-Somehow, I am not entirely satisfied with[n]this...[n]"
+   "en": "S-Somehow, I am not entirely satisfied[n]with this...[n]"
   },
   {
    "id": "000b96",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おつかれー。こっから見てたよー[n]",
-   "en": "Welcome baaack! I was watching from over[n]here![n]"
+   "en": "Welcome baaack! I was watching from[n]over here![n]"
   },
   {
    "id": "000d37",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "アトラクション、一通り回りたいな。[n]この組み合わせで。[n]",
-   "en": "I'd love to go on all the rides. In these same[n]pairs.[n]"
+   "en": "I'd love to go on all the rides. In these[n]same pairs.[n]"
   },
   {
    "id": "000e1a",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "じゃあ、乗る相手を決めようか。[n][c:610200]は誰と乗る？[n]",
-   "en": "Then let us decide who rides with whom.[n][c:610200], whom will you ride[n]with?[n]"
+   "en": "Then let us decide who rides with whom.[n][c:610200], whom will you[n]ride with?[n]"
   },
   {
    "id": "000f00",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "えーーーっ。[n]私、結崎しか残ってないじゃん。[n]",
-   "en": "Whaaat? That leaves me with nobody but[n]Yuuzaki.[n]"
+   "en": "Whaaat? That leaves me with nobody[n]but Yuuzaki.[n]"
   },
   {
    "id": "000f9b",
@@ -650,7 +650,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ、お先に。[n]乗ろ、[c:610300]。[n]",
-   "en": "Okay, we're going first. Get on,[n][c:610300].[n]"
+   "en": "Okay, we're going first. Get[n]on, [c:610300].[n]"
   },
   {
    "id": "001424",
@@ -699,7 +699,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大口あけてわめいてただろうが！[n]",
-   "en": "You were screaming with your mouth wide[n]open![n]"
+   "en": "You were screaming with your mouth[n]wide open![n]"
   },
   {
    "id": "00159d",
@@ -713,14 +713,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃん、こういうの苦手なんだ？[n]",
-   "en": "Rio-chan, you're no good with this kinda[n]thing?[n]"
+   "en": "Rio-chan, you're no good with this[n]kinda thing?[n]"
   },
   {
    "id": "001622",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "苦手っていうか・・[n]生まれてはじめて乗ったから。[n]",
-   "en": "It's not that... It was my first time ever on[n]one.[n]"
+   "en": "It's not that... It was my first time ever[n]on one.[n]"
   },
   {
    "id": "001669",
@@ -783,21 +783,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "館脇、どうかした？[n]顔が引きつってるよ？[n]",
-   "en": "Tatewaki, is something wrong? Your face is[n]twitching.[n]"
+   "en": "Tatewaki, is something wrong? Your face[n]is twitching.[n]"
   },
   {
    "id": "001828",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え？あ、いや、そんなことないよ。[n]じゃあ僕は理緒と。[n]",
-   "en": "Hm? Ah, no, not at all. Then I shall ride with[n]Rio.[n]"
+   "en": "Hm? Ah, no, not at all. Then I shall ride[n]with Rio.[n]"
   },
   {
    "id": "001873",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんかきみ、げんなりしてない？[n]",
-   "en": "Why do you look so fed up?[n]"
+   "en": "Why do you look so let down?[n]"
   },
   {
    "id": "0018a9",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うわー、[n]これからどーなるんだろー、[n]",
-   "en": "It's like, \"Oh wow, what's gonna happen to us[n]noooow?\"[n]"
+   "en": "It's like, \"Oh wow, what's gonna happen to[n]us noooow?\"[n]"
   },
   {
    "id": "00196c",
@@ -860,7 +860,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あぁ、面白かったあ。[n]え、どしたの[c:610600]？[n]",
-   "en": "Ahh, that was fun! Huh, what is it,[n][c:610600]?[n]"
+   "en": "Ahh, that was fun! Huh, what is[n]it, [c:610600]?[n]"
   },
   {
    "id": "001a85",
@@ -909,7 +909,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだかさっきから[n]様子がおかしいよ？[n]",
-   "en": "You've been acting kind of strange for a while[n]now.[n]"
+   "en": "You've been acting kind of strange for a[n]while now.[n]"
   },
   {
    "id": "001c0c",
@@ -1007,7 +1007,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もうちょいマシな見分け方できねーの？[n]",
-   "en": "Don't you have a better way of telling 'em[n]apart?[n]"
+   "en": "Don't you have a better way of telling[n]'em apart?[n]"
   },
   {
    "id": "001f2a",
@@ -1021,14 +1021,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、あの魚の名前[n]言ってみなさいよ。[n]",
-   "en": "that one there, tell me what that fish is[n]called.[n]"
+   "en": "that one there, tell me what that fish[n]is called.[n]"
   },
   {
    "id": "001f93",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あれはお前・・・[n]カツオだよ、カツオ。[n]",
-   "en": "Th-That's, uh, c'mon, dude... It's a bonito. A[n]bonito.[n]"
+   "en": "Th-That's, uh, c'mon, dude... It's a bonito.[n]A bonito.[n]"
   },
   {
    "id": "001fd4",
@@ -1091,7 +1091,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前、いつからそんなやつに[n]なっちまった・・[n]",
-   "en": "Dude, since when did you turn into a guy like[n]that...[n]"
+   "en": "Dude, since when did you turn into a guy[n]like that...[n]"
   },
   {
    "id": "0021b0",
@@ -1210,7 +1210,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いつまでもバカなこと言ってないで、[n]先に進みましょ。[n]",
-   "en": "Stop talking nonsense already and let's move[n]on.[n]"
+   "en": "Stop talking nonsense already and let's[n]move on.[n]"
   },
   {
    "id": "002545",

@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。お前も止めろよ。[n]",
-   "en": "C'mon, [c:610100], help me stop[n]him.[n]"
+   "en": "C'mon, [c:610100], help me[n]stop him.[n]"
   },
   {
    "id": "000314",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]、[n]おまえは戦う力を持っている。[n]",
-   "en": "[c:610400]. You have the power to[n]fight.[n]"
+   "en": "[c:610400]. You have the power[n]to fight.[n]"
   },
   {
    "id": "00034e",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "アレはいずれ避けられない相手よ。[n]",
-   "en": "then sooner or later we'll have to face that[n]thing.[n]"
+   "en": "then sooner or later we'll have to face[n]that thing.[n]"
   },
   {
    "id": "0004da",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちっ、これじゃあ[n]おれが臆病者みたいじゃねぇか。[n]",
-   "en": "Tch. Now I'm the one who looks like a[n]chicken.[n]"
+   "en": "Tch. Now I'm the one who looks like[n]a chicken.[n]"
   },
   {
    "id": "0005a2",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも・・・わたしの力も[n]お役に立てるなら・・・[n]",
-   "en": "I will help too... If my power can be of any[n]use...[n]"
+   "en": "I will help too... If my power can be of[n]any use...[n]"
   },
   {
    "id": "0006f8",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "電波障害も収まったようですね。[n]",
-   "en": "It seems the radio interference has cleared[n]up.[n]"
+   "en": "It seems the radio interference has[n]cleared up.[n]"
   },
   {
    "id": "0007af",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "切れてしまいました。[n]最後はよく聞き取れませんでした。[n]",
-   "en": "We were cut off. I didn't quite catch the last[n]part.[n]"
+   "en": "We were cut off. I didn't quite catch the[n]last part.[n]"
   },
   {
    "id": "0008d0",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は「逃げる」に賛成ですが、[n]多数決ですから、仕方ないですね。[n]",
-   "en": "I voted for \"running away\" myself, but the[n]majority has spoken. I suppose I have no[n]choice.[n]"
+   "en": "I voted for \"running away\" myself, but[n]the majority has spoken. I suppose I have[n]no choice.[n]"
   },
   {
    "id": "00096c",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "昴生の考えに全面賛成って[n]わけじゃないけど、[n]",
-   "en": "It's not like I agree with everything Kousei[n]says,[n]"
+   "en": "It's not like I agree with everything[n]Kousei says,[n]"
   },
   {
    "id": "000aa6",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "電波障害も収まったようですね。[n]",
-   "en": "It seems the radio interference has cleared[n]up.[n]"
+   "en": "It seems the radio interference has[n]cleared up.[n]"
   },
   {
    "id": "000c72",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ここでバラバラになるのは最悪の手だ。[n]",
-   "en": "Splitting up here would be the worst move of[n]all.[n]"
+   "en": "Splitting up here would be the worst move[n]of all.[n]"
   },
   {
    "id": "000dd1",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まいったなぁ。[n]おれたちも行こうぜ、[c:610100]。[n]",
-   "en": "Aw, man. Guess we're going too,[n][c:610100].[n]"
+   "en": "Aw, man. Guess we're going[n]too, [c:610100].[n]"
   },
   {
    "id": "000edb",
@@ -440,14 +440,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも・・・[n]わたしの力もお役に立てるなら・・・[n]",
-   "en": "I will help too... If my power can be of any[n]use...[n]"
+   "en": "I will help too... If my power can be of[n]any use...[n]"
   },
   {
    "id": "000f7d",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あっ、あん野郎切りよった。[n]",
-   "en": "Hey! That little punk hung up on me![n]"
+   "en": "Hey! That little punk went and hung up[n]on me![n]"
   },
   {
    "id": "000faf",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "しかし、あいつらだけで[n]大丈夫やろうか？[n]",
-   "en": "But are they really gonna be okay on their[n]own?[n]"
+   "en": "But are they really gonna be okay on[n]their own?[n]"
   },
   {
    "id": "00107f",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "大丈夫だ。信じよう。[n]あの子らの力を。[n]",
-   "en": "They will be fine. Let us believe in their[n]strength.[n]"
+   "en": "They will be fine. Let us believe in[n]their strength.[n]"
   },
   {
    "id": "001133",
@@ -524,14 +524,14 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "あきらめて、命乞いかい？[n]",
-   "en": "Have you given up? Come to beg for your[n]lives?[n]"
+   "en": "Have you given up? Come to beg for[n]your lives?[n]"
   },
   {
    "id": "001208",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "でも、ダメだよ。[n]きみたちは、みーんな殺しちゃうから。[n]",
-   "en": "Too bad! I'm going to kill eeevery last one of[n]you.[n]"
+   "en": "Too bad! I'm going to kill eeevery last one[n]of you.[n]"
   },
   {
    "id": "001255",
@@ -587,14 +587,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わ・・・わたしも・・・[n]えっと、がんばります・・・[n]",
-   "en": "S-So will I... Um, I will do my best...[n]"
+   "en": "I... I will fight, too... Um, I will do my best...[n]"
   },
   {
    "id": "00144e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "月詠学院退魔班の力を見せてあげるわ。[n]ちょっと強烈よ。[n]",
-   "en": "We'll show you what Tsukuyomi Academy's[n]Exorcism Squad can do. It packs a bit of a[n]punch.[n]"
+   "en": "We'll show you what Tsukuyomi[n]Academy's Exorcism Squad can do. It packs[n]a bit of a punch.[n]"
   },
   {
    "id": "001499",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "普通には殺さない、殺さないぞ！！[n]",
-   "en": "I won't kill you the normal way! I won't, I[n]WON'T!![n]"
+   "en": "I won't kill you the normal way! I won't,[n]I WON'T!![n]"
   },
   {
    "id": "0015af",

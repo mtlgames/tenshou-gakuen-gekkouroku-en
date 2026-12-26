@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "宝蔵院先輩、もう[r:1:とし]年なんじゃないの？[n]",
-   "en": "Houzouin-senpai, sure you're not just getting[n]old?[n]"
+   "en": "Houzouin-senpai, sure you're not just[n]getting old?[n]"
   },
   {
    "id": "0002a9",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "天魔の圧力が急激に弱まっています。[n]",
-   "en": "The pressure from the tenma is weakening[n]rapidly.[n]"
+   "en": "The pressure from the tenma is[n]weakening rapidly.[n]"
   },
   {
    "id": "000375",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大丈夫。[n]今は眠ってるけど安定してきたわ。[n]",
-   "en": "She's all right. She's asleep now, but she's[n]stabilizing.[n]"
+   "en": "She's all right. She's asleep now, but[n]she's stabilizing.[n]"
   },
   {
    "id": "0008a7",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "よかったら良いお店を紹介しますよ。[n]",
-   "en": "If you'd like, I can show you a really good[n]place![n]"
+   "en": "If you'd like, I can show you a really[n]good place![n]"
   },
   {
    "id": "000ac3",

@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "相陣連技用[n]①メインコマンド[n]",
-   "en": "Field Screen (Combo Skill)[n]1. Main Commands[n]"
+   "en": "Field Screen (Combo Skill) 1.[n]Main Commands[n]"
   },
   {
    "id": "000039",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]技選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select skill[n]"
+   "en": "Controls: Up / Down buttons: Select skill[n]"
   },
   {
    "id": "00006e",
@@ -41,19 +41,19 @@
    "id": "00012b",
    "kind": "dlg",
    "jp": "その相陣連技を出すための[n]条件を確認することができます[n]",
-   "en": "to check the conditions for using that Combo[n]Skill.[n]"
+   "en": "to check the conditions for using that[n]Combo Skill.[n]"
   },
   {
    "id": "000171",
    "kind": "dlg",
    "jp": "相陣連技用[n]②ブリーフィング画面－相陣連技[n]",
-   "en": "Field Screen (Combo Skill)[n]2. Briefing Screen - Combo Skill[n]"
+   "en": "Field Screen (Combo Skill) 2. Briefing Screen[n]- Combo Skill[n]"
   },
   {
    "id": "0001a8",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "0001c3",

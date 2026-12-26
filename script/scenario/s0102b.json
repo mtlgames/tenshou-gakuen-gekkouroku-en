@@ -27,14 +27,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "すごい。買う人いるのかな？[n]",
-   "en": "That's crazy. I wonder if anybody really buys[n]it?[n]"
+   "en": "That's crazy. I wonder if anybody really[n]buys it?[n]"
   },
   {
    "id": "00010b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "道行く人もかっこいいよね。[n]",
-   "en": "Even the people walking by look cool, don't[n]they?[n]"
+   "en": "Even the people walking by look cool,[n]don't they?[n]"
   },
   {
    "id": "00013d",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、[n]そんなことない？[n]",
-   "en": "Don't you ever feel that way,[n][c:610f00]?[n]"
+   "en": "Don't you ever feel that[n]way, [c:610f00]?[n]"
   },
   {
    "id": "0001ac",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・冗談？[n]おもしろいね。[n]",
-   "en": "...Was that a joke? You're funny.[n]"
+   "en": "...You like me? That's a joke, right?[n]You're funny.[n]"
   },
   {
    "id": "000205",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、やっぱりそうなんだ？[n]気が合うねー[n]",
-   "en": "Oh, so you do too? We've got a lot in[n]common![n]"
+   "en": "Oh, so you do too? We've got a lot[n]in common![n]"
   },
   {
    "id": "0002b1",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もうちょっと堂々としてなきゃな、[n]うん。[n]",
-   "en": "I should try to be a little more confident.[n]Yeah.[n]"
+   "en": "I should try to be a little more[n]confident. Yeah.[n]"
   },
   {
    "id": "0003a9",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、やっぱりそうなんだ？[n]気が合うねー[n]",
-   "en": "Oh, so you do too? We've got a lot in[n]common![n]"
+   "en": "Oh, so you do too? We've got a lot[n]in common![n]"
   },
   {
    "id": "000501",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もうちょっと堂々としてなきゃな、[n]うん。[n]",
-   "en": "I should try to be a little more confident.[n]Yeah.[n]"
+   "en": "I should try to be a little more[n]confident. Yeah.[n]"
   },
   {
    "id": "0005f9",
@@ -195,14 +195,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]を田舎者って[n]言いたいわけじゃなくて・・[n]",
-   "en": "I wasn't trying to say you're a hick,[n][c:610f00]...[n]"
+   "en": "I wasn't trying to say you're a[n]hick, [c:610f00]...[n]"
   },
   {
    "id": "000672",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ごめん、わたし、[n]変なこと言っちゃったね。[n]",
-   "en": "Sorry. That was a weird thing for me to say,[n]huh?[n]"
+   "en": "Sorry. That was a weird thing for me to[n]say, huh?[n]"
   },
   {
    "id": "0006b3",

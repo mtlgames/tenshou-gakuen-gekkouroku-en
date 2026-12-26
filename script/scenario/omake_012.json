@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "さっきの写真、現像したぜ。[n]・・・見るか？[n]",
-   "en": "I developed that photo from before. ...Wanna[n]see?[n]"
+   "en": "I developed that photo from before.[n]...Wanna see?[n]"
   },
   {
    "id": "000087",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "マジメなやつだ、[n]ってのはわかったから。[n]",
-   "en": "You're the serious type. All right, I get the[n]picture.[n]"
+   "en": "You're the serious type. All right, I get[n]the picture.[n]"
   },
   {
    "id": "000314",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕の血がそうさせるんだ。[n]宿命、ってやつだな、うん。[n]",
-   "en": "It's in my blood. You could call it destiny,[n]yeah.[n]"
+   "en": "It's in my blood. You could call it[n]destiny, yeah.[n]"
   },
   {
    "id": "0003b9",

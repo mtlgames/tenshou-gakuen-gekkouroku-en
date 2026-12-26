@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなんだったら、ＳＧコースには[n]あんたみたいなのいらないよ。[n]",
-   "en": "If that's how it is, the SG course has no use for[n]the likes of you.[n]"
+   "en": "If that's how it is, we don't need someone like[n]you in the SG course.[n]"
   },
   {
    "id": "000282",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "天照郷の田舎に帰りな。[n]",
-   "en": "Go on back to the sticks, back to Tenshou[n]Village.[n]"
+   "en": "Go on back to the sticks, back to[n]Tenshou Village.[n]"
   },
   {
    "id": "0002b0",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "とりあえず、戻ろうぜ。[n]みんな心配してるだろうから。[n]",
-   "en": "Anyway, let's head back. Everybody's prob'ly[n]worried.[n]"
+   "en": "Anyway, let's head back. Everybody's[n]prob'ly worried.[n]"
   },
   {
    "id": "00033f",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ごめんなさい・・わたしのせいで・・・[n]わたしのことを、かばって・・・[n]",
-   "en": "I'm sorry... It's my fault... You were protecting[n]me...[n]"
+   "en": "I'm sorry... It's my fault... You were[n]protecting me...[n]"
   },
   {
    "id": "000662",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんていうか、そういう時に[n]身体が動いちまうっていうか。[n]",
-   "en": "How do I put it... When stuff like that[n]happens, he's already movin' before he[n]thinks.[n]"
+   "en": "How do I put it... When stuff like that[n]happens, he's already movin' before[n]he thinks.[n]"
   },
   {
    "id": "000708",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "女性を守ってうけた傷は、男の勲章だ。[n]誇って良いんだぜ、[c:611000]。[n]",
-   "en": "A wound taken protecting a woman is a man's[n]medal of honor. Wear it with pride,[n][c:611000]![n]"
+   "en": "A wound taken protecting a woman is a[n]man's medal of honor. Wear it with[n]pride, [c:611000]![n]"
   },
   {
    "id": "0007d2",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あーー、ところでおれの焼きそばは？[n]",
-   "en": "Ohhh, by the way, where are my fried[n]noodles?[n]"
+   "en": "Ohhh, by the way, where are my[n]fried noodles?[n]"
   },
   {
    "id": "000a0b",

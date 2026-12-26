@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "大丈夫、光？[n]なにかあったの？[n]",
-   "en": "Are you okay, Hikaru? Did something[n]happen?[n]"
+   "en": "Are you okay, Hikaru? Did[n]something happen?[n]"
   },
   {
    "id": "00004f",
@@ -48,14 +48,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でもでも、心配だったんだもん。[n]",
-   "en": "But, but, I was worried![n]"
+   "en": "But, but, Hikaru was worried![n]"
   },
   {
    "id": "000191",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーだけじゃなくて、[n]みんなのこと心配なんだもん。[n]",
-   "en": "And not just about Mitchy. I worry about[n]everybody![n]"
+   "en": "And not just about Mitchy. Hikaru worries[n]about everybody![n]"
   },
   {
    "id": "0001de",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ＳＧコースのこと秘密にしなくちゃ[n]いけないけど[n]",
-   "en": "I know we have to keep the SG course stuff[n]secret,[n]"
+   "en": "I know we have to keep the SG course[n]stuff secret,[n]"
   },
   {
    "id": "000587",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのね、[c:610600]　[n]聞いてくれる？[n]",
-   "en": "Hey, [c:610600], will you listen to[n]something?[n]"
+   "en": "Hey, [c:610600], will you listen[n]to something?[n]"
   },
   {
    "id": "000722",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっぱり光って足手まといなのかなぁ。[n]",
-   "en": "Maybe Hikaru really does just drag everyone[n]down...[n]"
+   "en": "Maybe Hikaru really does just drag[n]everyone down...[n]"
   },
   {
    "id": "000d1f",

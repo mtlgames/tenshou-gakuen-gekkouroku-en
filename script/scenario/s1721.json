@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。それじゃあ、がんばってね[n][c:610600]！カナちゃん！[n]",
-   "en": "Yup! Good luck, then! [c:610600]![n]Kana-chan![n]"
+   "en": "Yup! Good luck, then![n][c:610600]! Kana-chan![n]"
   },
   {
    "id": "000337",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "天魔のことビックリしてないか、[n]ですかぁ？[n]",
-   "en": "Wasn't I surprised about the tenma, you[n]saaay?[n]"
+   "en": "Wasn't I surprised about the tenma,[n]you saaay?[n]"
   },
   {
    "id": "000551",
@@ -181,21 +181,21 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "天魔っていうのは見たこともなかったし、[n]",
-   "en": "I'd never actually seen any of these tenma,[n]though.[n]"
+   "en": "I'd never actually seen any of these[n]tenma, though.[n]"
   },
   {
    "id": "00065f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "姫宮学長に説明されてもぉ、ちょっと[n]良くわからないとこもあったけどぉ[n]",
-   "en": "Even when Headmistress Himemiya explained[n]it to meee, there were some bits I didn't quite[n]get...[n]"
+   "en": "Even when Headmistress Himemiya[n]explained it to meee, there were some bits I[n]didn't quite get...[n]"
   },
   {
    "id": "0006ba",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みんなが頑張ってるのは[n]よく知ってまーす。[n]",
-   "en": "...but I know very well how hard you're all[n]trying![n]"
+   "en": "...but I know very well how hard you're[n]all trying![n]"
   },
   {
    "id": "0006fb",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生も[c:611700]のこと大好き[n]ですよぉ。[n]",
-   "en": "Teacher loves you lots and lots too,[n][c:611700]![n]"
+   "en": "Teacher loves you lots and lots[n]too, [c:611700]![n]"
   },
   {
    "id": "000881",
@@ -258,14 +258,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "だから、元気をなくさないでぇ[n]頑張ってね。[n]",
-   "en": "So don't you get dooown, and do your best,[n]okay?[n]"
+   "en": "So don't you get dooown, and do your[n]best, okay?[n]"
   },
   {
    "id": "000921",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生はみんなのことが大好き、[n]この学校が大好き。[n]",
-   "en": "Teacher loves everybody. And she loves this[n]school.[n]"
+   "en": "Teacher loves everybody. And she loves[n]this school.[n]"
   },
   {
    "id": "000968",
@@ -279,14 +279,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってって応援してる。[n]",
-   "en": "...but she's cheering for you all. \"You can do[n]it!\"[n]"
+   "en": "...but she's cheering for you all. \"You can[n]do it!\"[n]"
   },
   {
    "id": "0009fb",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]もがんばってね。[n]",
-   "en": "You do your best too, [c:611700],[n]okay?[n]"
+   "en": "You do your best too,[n][c:611700], okay?[n]"
   },
   {
    "id": "000a26",
@@ -307,14 +307,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うんうん。[c:611700]は笑顔なのが[n]一番にあってるよ。[n]",
-   "en": "Yes, yes. A smile suits you best of all,[n][c:611700]![n]"
+   "en": "Yes, yes. A smile suits you best of[n]all, [c:611700]![n]"
   },
   {
    "id": "000abb",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生はみんなのことが大好き、[n]この学校が大好き。[n]",
-   "en": "Teacher loves everybody. And she loves this[n]school.[n]"
+   "en": "Teacher loves everybody. And she loves[n]this school.[n]"
   },
   {
    "id": "000b02",
@@ -328,14 +328,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってって応援してる。[n]",
-   "en": "...but she's cheering for you all. \"You can do[n]it!\"[n]"
+   "en": "...but she's cheering for you all. \"You can[n]do it!\"[n]"
   },
   {
    "id": "000b95",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]もがんばってね。[n]",
-   "en": "You do your best too, [c:611700],[n]okay?[n]"
+   "en": "You do your best too,[n][c:611700], okay?[n]"
   },
   {
    "id": "000bc0",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そうですかぁ・・・[c:611700]も[n]元気なくなっちゃってますかぁ・・・[n]",
-   "en": "I seee... So you're feeling down too,[n][c:611700]...[n]"
+   "en": "I seee... So you're feeling down[n]too, [c:611700]...[n]"
   },
   {
    "id": "000c3b",
@@ -370,14 +370,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "元気になるように、応援してる。[n]",
-   "en": "She'll keep cheering until you're all smiles[n]again.[n]"
+   "en": "She'll keep cheering until you're all[n]smiles again.[n]"
   },
   {
    "id": "000cfa",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生はみんなのことが大好き、[n]この学校が大好き。[n]",
-   "en": "Teacher loves everybody. And she loves this[n]school.[n]"
+   "en": "Teacher loves everybody. And she loves[n]this school.[n]"
   },
   {
    "id": "000d41",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってって応援してる。[n]",
-   "en": "...but she's cheering for you all. \"You can do[n]it!\"[n]"
+   "en": "...but she's cheering for you all. \"You can[n]do it!\"[n]"
   },
   {
    "id": "000dd4",

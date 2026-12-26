@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、[n]周りの人もいい人だし。[n]",
-   "en": "Mm-hmm, and the people around me are[n]nice.[n]"
+   "en": "Mm-hmm, and the people around me[n]are nice.[n]"
   },
   {
    "id": "000160",
@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]も[n]早く慣れるといいね・・[n]",
-   "en": "I hope you get used to it soon too,[n][c:610f00]...[n]"
+   "en": "I hope you get used to it soon[n]too, [c:610f00]...[n]"
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうしたらきっと、[n]ここが好きになれると思う。[n]",
-   "en": "Once you do, I'm sure you'll get to like it[n]here.[n]"
+   "en": "Once you do, I'm sure you'll get to like[n]it here.[n]"
   },
   {
    "id": "0002e9",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いまじゃ、向うと変わらないくらい[n]好き。[n]",
-   "en": "These days I like it about as much as back[n]home.[n]"
+   "en": "These days I like it about as much as[n]back home.[n]"
   },
   {
    "id": "00041f",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]も[n]早く慣れてほしいな・・[n]",
-   "en": "I hope you get used to it soon too,[n][c:610f00]...[n]"
+   "en": "I hope you get used to it soon[n]too, [c:610f00]...[n]"
   },
   {
    "id": "000491",

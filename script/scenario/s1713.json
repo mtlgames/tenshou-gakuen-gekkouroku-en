@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そんなこと外にこれっぽっちも[n]出そうとしない。[n]",
-   "en": "...and yet she doesn't let the least bit of it[n]show.[n]"
+   "en": "...and yet she doesn't let the least bit of[n]it show.[n]"
   },
   {
    "id": "00041e",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "何って、験力が発現してからすぐに転校、[n]退魔に手をそめて、[n]",
-   "en": "All what? Your gen power awakened and you[n]were transferred at once, set to work as an[n]exorcist...[n]"
+   "en": "All what? Your gen power awakened and[n]you were transferred at once, set to work as[n]an exorcist...[n]"
   },
   {
    "id": "0004f3",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたしも仁科も、[n]もともと退魔の家の出身だし、[n]",
-   "en": "Nishina and I both come from families of[n]exorcists.[n]"
+   "en": "Nishina and I both come from families[n]of exorcists.[n]"
   },
   {
    "id": "00065d",
@@ -251,14 +251,14 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "これでも、可憐な女子高生。[n]",
-   "en": "I'll have you know I'm a delicate high school[n]girl.[n]"
+   "en": "I'll have you know I'm a delicate high[n]school girl.[n]"
   },
   {
    "id": "000945",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ロマンチックな夢を見ることもある[n]のにね・・・？[n]",
-   "en": "I do have romantic dreams now and then, you[n]know...?[n]"
+   "en": "I do have romantic dreams now and then,[n]you know...?[n]"
   },
   {
    "id": "00098c",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それは、もう一回言ってくれたら言う。[n]",
-   "en": "You'll get it once you've said it one more[n]time.[n]"
+   "en": "You'll get it once you've said it one[n]more time.[n]"
   },
   {
    "id": "000aa3",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "多分、あなたの見つけたのは正解だと[n]思うわよ。[n]",
-   "en": "I expect that what you've found is the right[n]answer.[n]"
+   "en": "I expect that what you've found is the[n]right answer.[n]"
   },
   {
    "id": "00114a",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたを巻き込むことになってしまった[n]ようだもんね。[n]",
-   "en": "It seems we ended up dragging you into all of[n]this.[n]"
+   "en": "It seems we ended up dragging you into all[n]of this.[n]"
   },
   {
    "id": "001428",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だから、もう少しだけ一緒に[n]戦って頂戴。[n]",
-   "en": "So please, fight alongside us just a little[n]longer.[n]"
+   "en": "So please, fight alongside us just a[n]little longer.[n]"
   },
   {
    "id": "001536",
@@ -713,7 +713,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だから、もう少しだけ一緒に[n]戦って頂戴。[n]",
-   "en": "So please, fight alongside us just a little[n]longer.[n]"
+   "en": "So please, fight alongside us just a[n]little longer.[n]"
   },
   {
    "id": "0017b3",

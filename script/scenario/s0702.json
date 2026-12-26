@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "jos",
    "jp": "たしか、名前は・・・[c:600000]ちゃん。[n]",
-   "en": "And your name was... [c:600000]-chan, I[n]think.[n]"
+   "en": "And your name was... [c:600000]-chan,[n]I think.[n]"
   },
   {
    "id": "0000cd",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "jos",
    "jp": "かわいい顔して面白いこと言うのね。[n]天照の子って、みんなそんな感じなの？[n]",
-   "en": "Such a cute face, and you say such funny[n]things. Are all the kids from Tenshou like[n]that?[n]"
+   "en": "Such a cute face, and you say such funny[n]things. Are all the kids from Tenshou[n]like that?[n]"
   },
   {
    "id": "00014e",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、理緒ちゃん。[n]元気にしてた・・みたいね。[n]",
-   "en": "Oh, Rio-chan. Have you been well...? I see you[n]have.[n]"
+   "en": "Oh, Rio-chan. Have you been well...? I see[n]you have.[n]"
   },
   {
    "id": "00032a",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
+   "en": "Weeell then, I'll go drop off my report at[n]the Headmistress's office before everyone[n]gets here.[n]"
   },
   {
    "id": "0005bf",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "操さん、何か勘違いしてませんか？[n]",
-   "en": "Misao-san, aren't you getting the wrong idea[n]here?[n]"
+   "en": "Misao-san, aren't you getting the wrong[n]idea here?[n]"
   },
   {
    "id": "00061f",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？なに見てんのよ、[c:610300]。[n]",
-   "en": "Hm? What are you looking at,[n][c:610300]?[n]"
+   "en": "Hm? What are you looking[n]at, [c:610300]?[n]"
   },
   {
    "id": "0006c4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、操さん。戻ったんですね。[n]お帰りなさい。[n]",
-   "en": "Oh, Misao-san. You're back. It's good to see[n]you.[n]"
+   "en": "Oh, Misao-san. You're back. It's good to[n]see you.[n]"
   },
   {
    "id": "000707",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": "Yes, sir.[n]"
+   "en": "Yes.[n]"
   },
   {
    "id": "00075e",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
+   "en": "Weeell then, I'll go drop off my report at[n]the Headmistress's office before everyone[n]gets here.[n]"
   },
   {
    "id": "000884",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
+   "en": "I'm in the SG course too. I am a[n]third-year, though.[n]"
   },
   {
    "id": "000bf2",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
+   "en": "I'm in the SG course too. I am a[n]third-year, though.[n]"
   },
   {
    "id": "000cd2",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、緊張してるの？[n]ちょっと涙目よ。[n]",
-   "en": "Fufu, are you nervous? You're a little[n]teary-eyed.[n]"
+   "en": "Fufu, are you nervous? You're a[n]little teary-eyed.[n]"
   },
   {
    "id": "000d42",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
+   "en": "I'm in the SG course too. I am a[n]third-year, though.[n]"
   },
   {
    "id": "000dbe",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、どうしたの？[n]そんな顔しちゃって。[n]",
-   "en": "Oh, what's the matter? Making a face like[n]that.[n]"
+   "en": "Oh, what's the matter? Making a face[n]like that.[n]"
   },
   {
    "id": "000e4e",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
+   "en": "I'm in the SG course too. I am a[n]third-year, though.[n]"
   },
   {
    "id": "000eca",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
+   "en": "Weeell then, I'll go drop off my report at[n]the Headmistress's office before everyone[n]gets here.[n]"
   },
   {
    "id": "0012b0",
@@ -592,97 +592,97 @@
    "id": "0013b9",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "0013e1",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001404",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "00144e",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001471",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001aa0",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001b51",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001c02",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001cb8",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001cdb",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001d91",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001db4",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001e64",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001e87",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001f37",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "001f5a",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   }
  ]
 }

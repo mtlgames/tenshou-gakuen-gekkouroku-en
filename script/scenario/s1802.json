@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "えっと・・・[n]今、午後７時だからまだ先だよ。[n]",
-   "en": "Let's see... It's 7 PM now, so you've still got a[n]while.[n]"
+   "en": "Let's see... It's 7 PM now, so you've still got[n]a while.[n]"
   },
   {
    "id": "0000a2",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "光さん、幸せそうな寝顔してますよね。[n]",
-   "en": "You look so happy when you are asleep,[n]Hikaru-san.[n]"
+   "en": "You look so happy when you are[n]asleep, Hikaru-san.[n]"
   },
   {
    "id": "00015d",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]。[n]さっきはすまなかったな。[n]",
-   "en": "[c:610400]. About before... I'm[n]sorry.[n]"
+   "en": "[c:610400]. About before...[n]I'm sorry.[n]"
   },
   {
    "id": "000326",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "言わば立体構造のような状態だわ。[n]",
-   "en": "but this one is, so to speak,[n]three-dimensional.[n]"
+   "en": "but this one is, so to[n]speak, three-dimensional.[n]"
   },
   {
    "id": "0004c4",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なに、バカなこと考えてるんだ、[n][c:610100]。[n]",
-   "en": "What kinda dumb idea are you cooking up,[n][c:610100]?[n]"
+   "en": "What kinda dumb idea are you cooking[n]up, [c:610100]?[n]"
   },
   {
    "id": "000ab6",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時も、そんな顔してた。[n]",
-   "en": "You had that same look on your face back[n]then.[n]"
+   "en": "You had that same look on your face[n]back then.[n]"
   },
   {
    "id": "000c41",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時も、そんな顔してた。[n]",
-   "en": "You had that same look on your face back[n]then.[n]"
+   "en": "You had that same look on your face[n]back then.[n]"
   },
   {
    "id": "000ddf",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前はそうやって、[n]一人で背負い込もうとする。[n]",
-   "en": "You always try to carry the whole load by[n]yourself.[n]"
+   "en": "You always try to carry the whole load[n]by yourself.[n]"
   },
   {
    "id": "000e88",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時も、そんな顔してた。[n]",
-   "en": "You had that same look on your face back[n]then.[n]"
+   "en": "You had that same look on your face[n]back then.[n]"
   },
   {
    "id": "000fc4",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この校庭一つとったって、[n]思い出でいっぱいだぜ。[n]",
-   "en": "I mean, just take this field. It's packed with[n]memories.[n]"
+   "en": "I mean, just take this field. It's packed[n]with memories.[n]"
   },
   {
    "id": "00118d",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この場所が、[n]ここにいるみんなが好きなんだ。[n]",
-   "en": "I love this place, and I love everybody who's[n]here.[n]"
+   "en": "I love this place, and I love everybody[n]who's here.[n]"
   },
   {
    "id": "00129a",
@@ -573,7 +573,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "最後になって、この場所を[n]嫌いにならないために。[n]",
-   "en": "So I don't end up hating this place at the very[n]end.[n]"
+   "en": "So I don't end up hating this place at the[n]very end.[n]"
   },
   {
    "id": "001328",

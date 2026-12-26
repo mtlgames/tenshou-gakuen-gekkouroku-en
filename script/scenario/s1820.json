@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:610b00]、少々耳をかしてください。[n]",
-   "en": "[c:610b00], lend me your ear a[n]moment.[n]"
+   "en": "[c:610b00], lend me your ear[n]a moment.[n]"
   },
   {
    "id": "000307",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "実はわたしもアイラブユーです。[n]",
-   "en": "In truth, I, too... as they say in English, 'I love[n]you.'[n]"
+   "en": "In truth, I, too... as they say in English, 'I[n]love you.'[n]"
   },
   {
    "id": "00033d",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "さあ、授業を抜け出した[c:610b00]も[n]",
-   "en": "Now then, [c:610b00], my fellow[n]truant,[n]"
+   "en": "Now then, [c:610b00], my[n]fellow truant,[n]"
   },
   {
    "id": "00041e",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "存分にその笑顔を見せてくださいませ。[n]",
-   "en": "Pray let me see that smile to my heart's[n]content.[n]"
+   "en": "Pray let me see that smile to my[n]heart's content.[n]"
   },
   {
    "id": "000500",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ささ、急いで。[n]なぜまた、そのような顔を？[n]",
-   "en": "Come, come, make haste. Why the long face[n]again?[n]"
+   "en": "Come, come, make haste. Why the long[n]face again?[n]"
   },
   {
    "id": "000541",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "さあ、授業を抜け出した[c:610b00]も[n]",
-   "en": "Now then, [c:610b00], my fellow[n]truant,[n]"
+   "en": "Now then, [c:610b00], my[n]fellow truant,[n]"
   },
   {
    "id": "00068f",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "存分にその笑顔を見せてくださいませ。[n]",
-   "en": "Pray let me see that smile to my heart's[n]content.[n]"
+   "en": "Pray let me see that smile to my[n]heart's content.[n]"
   },
   {
    "id": "000771",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ささ、急いで。[n]なぜまた、そのような顔を？[n]",
-   "en": "Come, come, make haste. Why the long face[n]again?[n]"
+   "en": "Come, come, make haste. Why the long[n]face again?[n]"
   },
   {
    "id": "0007b2",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:610b00]の笑顔が２０時間たっぷり[n]見られると思いこれに決めたんです。[n]",
-   "en": "I settled on it thinking I could gaze upon your[n]smile for twenty full hours,[n][c:610b00].[n]"
+   "en": "I settled on it thinking I could gaze[n]upon your smile for twenty full[n]hours, [c:610b00].[n]"
   },
   {
    "id": "000982",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "もし間違いがあるようでしたら[n]おっしゃってください。[n]",
-   "en": "If there is any mistake, I would have you tell[n]me.[n]"
+   "en": "If there is any mistake, I would have you[n]tell me.[n]"
   },
   {
    "id": "000b4b",
@@ -328,14 +328,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "東京まで来たというのに・・・[n]",
-   "en": "thinking I would at last see you smile,[n]{CALL}...[n]"
+   "en": "thinking I would at last see you[n]smile, {CALL}...[n]"
   },
   {
    "id": "000bc0",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ですが、これを観れば[c:610b00]の[n]機嫌も直るはずです。[n]",
-   "en": "However, once you have seen this, your[n]spirits are sure to mend,[n][c:610b00].[n]"
+   "en": "However, once you have seen[n]this, your spirits are sure to[n]mend, [c:610b00].[n]"
   },
   {
    "id": "000c09",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "あぁ、どうなさったのですか？[n]そのようなお顔をなさって・・・[n]",
-   "en": "Ah, whatever is the matter? To make such a[n]face...[n]"
+   "en": "Ah, whatever is the matter? To make such[n]a face...[n]"
   },
   {
    "id": "000d69",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "験力を失ったこと・・・[n]まだ悩んでらっしゃるんですね・・・[n]",
-   "en": "The loss of your gen power... It troubles you[n]still...[n]"
+   "en": "The loss of your gen power... It troubles[n]you still...[n]"
   },
   {
    "id": "000dec",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "一時でも心を癒してください。[n]",
-   "en": "and let your heart be healed, if only for a[n]while.[n]"
+   "en": "and let your heart be healed, if only for[n]a while.[n]"
   },
   {
    "id": "000eba",

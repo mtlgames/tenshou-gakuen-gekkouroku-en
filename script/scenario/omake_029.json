@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今さら、可哀想だのとムダな言い合いは[n]するつもりはない。[n]",
-   "en": "I'm not wasting breath on whether he's to be[n]pitied. Not now.[n]"
+   "en": "I'm not wasting my breath arguing over who[n]feels sorry for him. Not now.[n]"
   },
   {
    "id": "000380",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。こいつは、もう完全に[n]乗っ取られている。[n]",
-   "en": "Hmph. This one's gone. Taken over[n]completely.[n]"
+   "en": "Hmph. This one's gone. Taken[n]over completely.[n]"
   },
   {
    "id": "00057c",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あぁ。[n]その時でも、おれは変わらない。[n]",
-   "en": "Yeah. Even then, I won't change.[n]"
+   "en": "Yeah. Makes no difference. Not even then.[n]"
   },
   {
    "id": "0006d6",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今さら、可哀想だのとムダな言い合いは[n]するつもりはない。[n]",
-   "en": "I'm not wasting breath on whether he's to be[n]pitied. Not now.[n]"
+   "en": "I'm not wasting my breath arguing over who[n]feels sorry for him. Not now.[n]"
   },
   {
    "id": "000869",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": "Yes, sir.[n]"
+   "en": "Yes.[n]"
   },
   {
    "id": "000d66",
@@ -398,14 +398,14 @@
    "kind": "dlg",
    "speaker": "pol",
    "jp": "中は全面通行禁止になっております。[n]車両は誘導に従ってください。[n]",
-   "en": "The area ahead is closed to all traffic.[n]Vehicles, please follow the officers'[n]directions.[n]"
+   "en": "The area ahead is closed to all[n]traffic. Vehicles, please follow the[n]officers' directions.[n]"
   },
   {
    "id": "000e1b",
    "kind": "dlg",
    "speaker": "pol",
    "jp": "関係者以外の立ち入りも禁止です。[n]おい！そこテープから中に入るな！！[n]",
-   "en": "No unauthorized persons beyond this point,[n]either. Hey! You there! Stay behind that[n]tape!![n]"
+   "en": "No unauthorized persons beyond this[n]point, either. Hey! You there! Stay behind[n]that tape!![n]"
   },
   {
    "id": "000e76",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "age",
    "jp": "御封石の破壊活動が目的のようです。[n]",
-   "en": "Destroying that Seal Stone appears to be their[n]objective.[n]"
+   "en": "Destroying that Seal Stone appears to be[n]their objective.[n]"
   },
   {
    "id": "00100d",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "東京湾遊覧飛行は楽しんでもらえたか？[n]",
-   "en": "Did you enjoy your scenic flight over Tokyo[n]Bay?[n]"
+   "en": "Did you enjoy your scenic flight over[n]Tokyo Bay?[n]"
   },
   {
    "id": "0013c9",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "遅刻してもらっては困るからな。[n]さっそく仕事だ。[n]",
-   "en": "We can't have you arriving late. Now, to[n]work.[n]"
+   "en": "We can't have you arriving late. Now,[n]to work.[n]"
   },
   {
    "id": "00149a",

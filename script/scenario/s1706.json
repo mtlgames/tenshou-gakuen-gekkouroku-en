@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000821",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、[c:610100]。[n]おまえはなぜ戦ってる？[n]",
-   "en": "Hey, [c:610100]. Why do you[n]fight?[n]"
+   "en": "Hey, [c:610100]. Why do[n]you fight?[n]"
   },
   {
    "id": "000cb1",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でもさ、今は・・・守りたいものが[n]できたからな。[n]",
-   "en": "But now... I've got something I wanna protect,[n]y'know?[n]"
+   "en": "But now... I've got something I wanna[n]protect, y'know?[n]"
   },
   {
    "id": "000d96",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今の台詞、おれには似合わなかったな。[n]はははははははは。[n]",
-   "en": "Man, that line did not suit me at all.[n]Ahahahahahaha![n]"
+   "en": "Man, that line did not suit me at[n]all. Ahahahahahaha![n]"
   },
   {
    "id": "000e01",

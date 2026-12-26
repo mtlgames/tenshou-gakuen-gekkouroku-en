@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "やっぱり天魔の巣だったようだな。[n]親玉もいるはずだから、気をつけろよ。[n]",
-   "en": "Looks like it's a tenma nest, all right. Their[n]boss should be in here too, so watch[n]yourselves.[n]"
+   "en": "Looks like it's a tenma nest, all right.[n]Their boss should be in here too, so[n]watch yourselves.[n]"
   },
   {
    "id": "000113",
@@ -55,7 +55,7 @@
    "id": "0001ef",
    "kind": "dlg",
    "jp": "部隊内のユニットの行動順番は[n]決まっておらず、[n]",
-   "en": "The units within a squad have no fixed turn[n]order.[n]"
+   "en": "The units within a squad have no fixed[n]turn order.[n]"
   },
   {
    "id": "000226",

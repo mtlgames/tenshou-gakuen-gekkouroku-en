@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "jos",
    "jp": "たしか、名前は・・・[c:600000]ちゃん。[n]",
-   "en": "And your name was... [c:600000]-chan, I[n]think.[n]"
+   "en": "And your name was... [c:600000]-chan,[n]I think.[n]"
   },
   {
    "id": "0000d7",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "jos",
    "jp": "かわいい顔して面白いこと言うのね。[n]天照の子って、みんなそんな感じなの？[n]",
-   "en": "Such a cute face, and you say such funny[n]things. Are all the kids from Tenshou like[n]that?[n]"
+   "en": "Such a cute face, and you say such funny[n]things. Are all the kids from Tenshou[n]like that?[n]"
   },
   {
    "id": "000158",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、理緒ちゃん。[n]元気にしてた・・みたいね。[n]",
-   "en": "Oh, Rio-chan. Have you been well...? I see you[n]have.[n]"
+   "en": "Oh, Rio-chan. Have you been well...? I see[n]you have.[n]"
   },
   {
    "id": "000334",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
+   "en": "Weeell then, I'll go drop off my report at[n]the Headmistress's office before everyone[n]gets here.[n]"
   },
   {
    "id": "0005c9",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "操さん、何か勘違いしてませんか？[n]",
-   "en": "Misao-san, aren't you getting the wrong idea[n]here?[n]"
+   "en": "Misao-san, aren't you getting the wrong[n]idea here?[n]"
   },
   {
    "id": "000629",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？なに見てんのよ、[c:610300]。[n]",
-   "en": "Hm? What are you looking at,[n][c:610300]?[n]"
+   "en": "Hm? What are you looking[n]at, [c:610300]?[n]"
   },
   {
    "id": "0006ce",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、操さん。戻ったんですね。[n]お帰りなさい。[n]",
-   "en": "Oh, Misao-san. You're back. It's good to see[n]you.[n]"
+   "en": "Oh, Misao-san. You're back. It's good to[n]see you.[n]"
   },
   {
    "id": "000711",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": "Yes, sir.[n]"
+   "en": "Yes.[n]"
   },
   {
    "id": "000768",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
+   "en": "Weeell then, I'll go drop off my report at[n]the Headmistress's office before everyone[n]gets here.[n]"
   },
   {
    "id": "00088e",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
+   "en": "I'm in the SG course too. I am a[n]third-year, though.[n]"
   },
   {
    "id": "000bfc",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
+   "en": "I'm in the SG course too. I am a[n]third-year, though.[n]"
   },
   {
    "id": "000cdc",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、緊張してるの？[n]ちょっと涙目よ。[n]",
-   "en": "Fufu, are you nervous? You're a little[n]teary-eyed.[n]"
+   "en": "Fufu, are you nervous? You're a[n]little teary-eyed.[n]"
   },
   {
    "id": "000d4c",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
+   "en": "I'm in the SG course too. I am a[n]third-year, though.[n]"
   },
   {
    "id": "000dc8",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、どうしたの？[n]そんな顔しちゃって。[n]",
-   "en": "Oh, what's the matter? Making a face like[n]that.[n]"
+   "en": "Oh, what's the matter? Making a face[n]like that.[n]"
   },
   {
    "id": "000e58",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
+   "en": "I'm in the SG course too. I am a[n]third-year, though.[n]"
   },
   {
    "id": "000ed4",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
+   "en": "Weeell then, I'll go drop off my report at[n]the Headmistress's office before everyone[n]gets here.[n]"
   },
   {
    "id": "0012ba",

@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "こっちの状況は・・見てのとおり、[n]改善無しだ。[n]",
-   "en": "The situation here is... as you see. No[n]improvement.[n]"
+   "en": "The situation here is... as you see.[n]No improvement.[n]"
   },
   {
    "id": "000096",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だよね。希望は捨てないよ。[n]うん、絶対捨てない。[n]",
-   "en": "Right? I'm not giving up hope. Mm-hmm, not[n]ever.[n]"
+   "en": "Right? I'm not giving up hope. Mm-hmm,[n]not ever.[n]"
   },
   {
    "id": "000326",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まぁ、落ち着け。[n]いまは自分に出来ることを考えろ。[n]",
-   "en": "Come now, calm yourself. For now, think only[n]of what you are able to do.[n]"
+   "en": "Easy, now! Just think about what you can do[n]right now.[n]"
   },
   {
    "id": "00077c",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "じゃあな、[c:611000]。[n]しっかりしてくれよ。[n]",
-   "en": "Well, see you, [c:611000]. Do pull[n]yourself together![n]"
+   "en": "Well, see you, [c:611000]. Get a[n]grip, all right?[n]"
   },
   {
    "id": "00086e",

@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "居眠りしてるんじゃないだろうなぁ。[n]",
-   "en": "You wouldn't be dozing off up here, would[n]you?[n]"
+   "en": "You wouldn't be dozing off up here,[n]would you?[n]"
   },
   {
    "id": "000298",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、愛のためでもなんでもいいさ。[n]",
-   "en": "Well, do it for love, do it for whatever you[n]want.[n]"
+   "en": "Well, do it for love, do it for whatever[n]you want.[n]"
   },
   {
    "id": "00076f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "戦うための何かがあるなら、[n]そいつはベターだ。[n]",
-   "en": "If you've got something to fight for, that's[n]better.[n]"
+   "en": "If you've got something to fight for,[n]that's better.[n]"
   },
   {
    "id": "0007b4",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そのことを悔やんではいない。[n]その代わりにおれは戦う力を得た。[n]",
-   "en": "I don't regret it. I got the power to fight in[n]return.[n]"
+   "en": "I don't regret it. I got the power to fight[n]in return.[n]"
   },
   {
    "id": "000b49",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だが今は戦いから逃げることはできない。[n]",
-   "en": "But right now there's no running from this[n]fight.[n]"
+   "en": "But right now there's no running from[n]this fight.[n]"
   },
   {
    "id": "000d76",

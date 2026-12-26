@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "age",
    "jp": "道路封鎖はあと１５分で終了します。[n]",
-   "en": "The roads will be fully closed off in fifteen[n]minutes.[n]"
+   "en": "The roads will be fully closed off in[n]fifteen minutes.[n]"
   },
   {
    "id": "000074",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "あとは、“彼ら”の到着を待つだけだな。[n]",
-   "en": "Then all that remains is to wait for \"them\" to[n]arrive.[n]"
+   "en": "Then all that remains is to wait for \"them\"[n]to arrive.[n]"
   },
   {
    "id": "000228",
@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[r:7:つくよみがくいんたいまはん]月詠学院退魔班です。[n]",
-   "en": "We're the Exorcism Squad from Tsukuyomi[n]Academy.[n]"
+   "en": "We're the Exorcism Squad from[n]Tsukuyomi Academy.[n]"
   },
   {
    "id": "000325",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "許可は出ているはずですので[n]確認をお願いします。[n]",
-   "en": "We should already have clearance. Please[n]check.[n]"
+   "en": "We should already have clearance.[n]Please check.[n]"
   },
   {
    "id": "00036c",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それから、ミッチーと呼ぶのは[n]やめてくれないか。[n]",
-   "en": "Also, would you kindly stop calling me[n]Mitchy?[n]"
+   "en": "Also, would you kindly stop calling[n]me Mitchy?[n]"
   },
   {
    "id": "0006d9",
@@ -293,21 +293,21 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "大抵は、そんな風にとらえられて[n]終わってしまう。[n]",
-   "en": "In most cases, people take them for[n]something of the sort and that is the end of[n]it.[n]"
+   "en": "In most cases, people take them for[n]something of the sort and that is the end[n]of it.[n]"
   },
   {
    "id": "000a97",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "だが、凶悪化し直接人を襲うような[n]事例が増えたのは最近のことだな。[n]",
-   "en": "However, it is only recently that we have seen[n]more of them turn vicious and attack people[n]directly.[n]"
+   "en": "However, it is only recently that we have[n]seen more of them turn vicious and attack[n]people directly.[n]"
   },
   {
    "id": "000af0",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そこで、おれたちに[n]お声がかかるのも増えたということね。[n]",
-   "en": "And that's why our phone won't stop ringing,[n]huh?[n]"
+   "en": "And that's why our phone won't stop[n]ringing, huh?[n]"
   },
   {
    "id": "000b3f",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "京羅樹教官、[n]四角四境の陣の展開終わりました。[n]",
-   "en": "Instructor Kyouragi. Four Corners Formation[n]deployed.[n]"
+   "en": "Instructor Kyouragi. Four Corners[n]Formation deployed.[n]"
   },
   {
    "id": "000c7d",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "月詠学院の新退魔班だな。[n]",
-   "en": "Tsukuyomi Academy's new Exorcism Squad,[n]yes.[n]"
+   "en": "Tsukuyomi Academy's new Exorcism[n]Squad, yes.[n]"
   },
   {
    "id": "000d8a",

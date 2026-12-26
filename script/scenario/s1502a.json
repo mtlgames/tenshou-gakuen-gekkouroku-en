@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ、[c:610f00]、[n]忘れ物？[n]",
-   "en": "Huh? [c:610f00], did you forget[n]something?[n]"
+   "en": "Huh? [c:610f00], did you[n]forget something?[n]"
   },
   {
    "id": "000049",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]。[n]ちょっといいかな？[n]",
-   "en": "Oh, [c:610f00]. Do you have a[n]second?[n]"
+   "en": "Oh, [c:610f00]. Do you have[n]a second?[n]"
   },
   {
    "id": "00012e",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "待ってるからね。[n]絶対来てね。[n]",
-   "en": "I'll be waiting for you. You'd better come,[n]okay?[n]"
+   "en": "I'll be waiting for you. You'd better[n]come, okay?[n]"
   },
   {
    "id": "00027f",

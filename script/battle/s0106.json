@@ -48,7 +48,7 @@
    "id": "000206",
    "kind": "dlg",
    "jp": "属性には「相克」関係があります[n]",
-   "en": "The elements have \"advantages\" over one[n]another.[n]"
+   "en": "The elements have \"advantages\" over[n]one another.[n]"
   },
   {
    "id": "00022e",
@@ -66,31 +66,31 @@
    "id": "000279",
    "kind": "dlg",
    "jp": "[r:3:もくこくど]木克土（「木」は「土」に強い）[n][r:3:かこくきん]火克金（「火」は「金」に強い）[n]",
-   "en": "Wood is strong against Earth.[n]Fire is strong against Metal.[n]"
+   "en": "Wood is strong against Earth. Fire is strong[n]against Metal.[n]"
   },
   {
    "id": "0002df",
    "kind": "dlg",
    "jp": "[r:3:どこくすい]土克水（「土」は「水」に強い）[n][r:3:きんこくもく]金克木（「金」は「木」に強い）[n]",
-   "en": "Earth is strong against Water.[n]Metal is strong against Wood.[n]"
+   "en": "Earth is strong against Water. Metal is strong[n]against Wood.[n]"
   },
   {
    "id": "000347",
    "kind": "dlg",
    "jp": "[r:3:すいこくか]水克火（「水」は「火」に強い）[n]となります[n]",
-   "en": "Water is strong against Fire.[n]Those are all the match-ups.[n]"
+   "en": "Water is strong against Fire. Those are all[n]the match-ups.[n]"
   },
   {
    "id": "000388",
    "kind": "dlg",
    "jp": "注意！[n]「無」は相克関係の影響を受けません[n]",
-   "en": "Note![n]The None element is unaffected by[n]advantages.[n]"
+   "en": "Note! The None element is unaffected[n]by advantages.[n]"
   },
   {
    "id": "0003bb",
    "kind": "dlg",
    "jp": "『転生學園月光録』では[n]この関係の逆も成立しています[n]",
-   "en": "In Tenshou Gakuen Gekkouroku, each[n]advantage also works in reverse, as a[n]weakness.[n]"
+   "en": "In Tenshou Gakuen Gekkouroku,[n]each advantage also works in[n]reverse, as a weakness.[n]"
   },
   {
    "id": "0003f8",
@@ -102,7 +102,7 @@
    "id": "000435",
    "kind": "dlg",
    "jp": "「相克」関係は、[n]攻撃や技の効果に影響を与えます[n]",
-   "en": "Advantages influence the effect of attacks and[n]skills.[n]"
+   "en": "Advantages influence the effect of attacks[n]and skills.[n]"
   },
   {
    "id": "00046e",

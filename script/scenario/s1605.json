@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "解除のための鎮守人を、[n]二十名以上待機させていますが・・・[n]",
-   "en": "at least twenty shizumori standing by to undo[n]it...[n]"
+   "en": "at least twenty shizumori standing by to[n]undo it...[n]"
   },
   {
    "id": "000168",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "age",
    "jp": "衛星写真にもノイズが入って正確な所は[n]わかりませんが直径は約７００メートル[n]",
-   "en": "There's noise on the satellite photos as well,[n]so we can't be exact, but it's about 700 meters[n]across[n]"
+   "en": "There's noise on the satellite photos as well,[n]so we can't be exact, but it's about 700[n]meters across[n]"
   },
   {
    "id": "000284",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "中がどのような状態になっているか[n]気になりますが、[n]",
-   "en": "I am concerned about the state of things[n]inside,[n]"
+   "en": "I am concerned about the state of[n]things inside,[n]"
   },
   {
    "id": "000459",

@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、覚えておるぞ。[n]元気のよいガキだった。[n]",
-   "en": "Aye, I remember it well. A lively little brat, ye[n]were.[n]"
+   "en": "Aye, I remember it well. A lively little brat,[n]ye were.[n]"
   },
   {
    "id": "0001ee",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "今日はありがとうございました、[n]宝蔵院先輩。[n]",
-   "en": "Thank you very much for today,[n]Houzouin-senpai.[n]"
+   "en": "Thank you very much for[n]today, Houzouin-senpai.[n]"
   },
   {
    "id": "000716",

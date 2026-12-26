@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "おやおや、確かきみたちは[n]あの時の子供たちだね。[n]",
-   "en": "My, my. Aren't you those children I met that[n]time?[n]"
+   "en": "My, my. Aren't you those children I met[n]that time?[n]"
   },
   {
    "id": "000298",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "どうも、郷に戻ってから[n]何人か殺してくれたようだし。[n]",
-   "en": "It sounds like he even killed a few people for[n]me once he got back to the village.[n]"
+   "en": "Sounds like that shizumori even killed a few[n]people for me once he got back to the village.[n]"
   },
   {
    "id": "00076b",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "ぼくら鬼王が人を殺すのは当然のことだ。[n]",
-   "en": "It's only natural for us Demon Kings to kill[n]humans.[n]"
+   "en": "It's only natural for us Demon Kings to[n]kill humans.[n]"
   },
   {
    "id": "00085f",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "おやおや、声も出せないほど[n]怖いのかい？[n]",
-   "en": "My, my. Are you too scared to even make a[n]sound?[n]"
+   "en": "My, my. Are you too scared to even make[n]a sound?[n]"
   },
   {
    "id": "000932",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "たーっぷりと今言ったことを後悔させて[n]それから、気が向いたら殺してあげる。[n]",
-   "en": "I'll make you regret saying that, over and over[n]and over. And then, if I feel like it, I'll kill[n]you.[n]"
+   "en": "I'll make you regret saying that, over and[n]over and over. And then, if I feel like it, I'll[n]kill you.[n]"
   },
   {
    "id": "000b71",
@@ -419,14 +419,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふざけんな。[n]そりゃ、お前のただの趣味だろうが！！[n]",
-   "en": "Cut the crap! That's just how you get your[n]kicks!![n]"
+   "en": "Cut the crap! That's just how you get[n]your kicks!![n]"
   },
   {
    "id": "000eee",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "食らえ！！『[r:2:てんじゅう]天獣　[r:2:えんこ]炎虎』！[n]",
-   "en": "Eat this!! Heavenly Beast Enko![n]"
+   "en": "Eat this!! 'Heavenly Beast Enko'![n]"
   },
   {
    "id": "000f3e",
@@ -447,14 +447,14 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おう、[c:611300]。やっと起きたか。[n]",
-   "en": "Hey, [c:611300]. Finally awake,[n]huh?[n]"
+   "en": "Hey, [c:611300]. Finally[n]awake, huh?[n]"
   },
   {
    "id": "000fc8",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "これで、全員生きてることだけは[n]確認できたな。[n]",
-   "en": "Well, that tells us everybody's alive, if nothin'[n]else.[n]"
+   "en": "Well, that tells us everybody's alive, if[n]nothin' else.[n]"
   },
   {
    "id": "00100d",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "いや・・・・わたし違うもん・・・・[n]",
-   "en": "No... I am not like that...[n]"
+   "en": "No... I'm not like that...[n]"
   },
   {
    "id": "0010dd",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だ・・だって・・・わたしだって・・・[n]",
-   "en": "B-But... Even I...[n]"
+   "en": "B-But... I don't know, either...[n]"
   },
   {
    "id": "001170",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "や・・・やだ・・・・・[n]わたし、そんなんじゃ・・・・・・・・[n]",
-   "en": "N-No... Please... I am not... I am not like[n]that...[n]"
+   "en": "N-No... Please... I'm not... I'm not like that...[n]"
   },
   {
    "id": "001222",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔に操られた鎮守人の姿を。[n]",
-   "en": "That shizumori with a tenma pulling his[n]strings.[n]"
+   "en": "That shizumori with a tenma pulling[n]his strings.[n]"
   },
   {
    "id": "001349",
@@ -601,14 +601,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "いや、いやよ。[n]わたし何も知らない。わからない。[n]",
-   "en": "No, no! I do not know anything. I do not[n]understand.[n]"
+   "en": "No, no! I don't know anything! I[n]don't understand![n]"
   },
   {
    "id": "00153d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今は知らなくても、いずれ知る。[n]おまえは天魔だ。[n]",
-   "en": "You may not know now, but you will. You're a[n]tenma.[n]"
+   "en": "You may not know now, but you will. You're[n]a tenma.[n]"
   },
   {
    "id": "001584",
@@ -643,14 +643,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "やだ！！[n]わたし、何もしてないもん！[n]",
-   "en": "No!! I have not done anything![n]"
+   "en": "No!! I didn't do anything![n]"
   },
   {
    "id": "00168c",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・わたし・・・[n]人間じゃないかもしれないけど・・[n]",
-   "en": "I... I... Maybe I am not human, but...[n]"
+   "en": "I... I... Maybe I'm not human, but...[n]"
   },
   {
    "id": "0016db",
@@ -678,7 +678,7 @@
    "kind": "dlg",
    "speaker": "ten",
    "jp": "いろいろやってあげようと[n]思ってたのにぃ。[n]",
-   "en": "And I had sooo many things I wanted to do to[n]you.[n]"
+   "en": "And I had sooo many things I wanted to do[n]to you.[n]"
   },
   {
    "id": "0017c6",
@@ -769,7 +769,7 @@
    "kind": "dlg",
    "speaker": "man",
    "jp": "私を父と呼んでくれるか…昴生、行け。[n]ここは私が通しはしない。[n]",
-   "en": "So you will call me Father... Kousei, go. I will[n]let nothing past this point.[n]"
+   "en": "You called me Father... Kousei, go. I will let[n]nothing past this point.[n]"
   },
   {
    "id": "001b75",
@@ -783,7 +783,7 @@
    "kind": "dlg",
    "speaker": "man",
    "jp": "もはや、この手に抱くことができぬ[n]我が子よ。[n]",
-   "en": "My child, whom I can no longer hold in these[n]arms.[n]"
+   "en": "My child, whom I can no longer hold in[n]these arms.[n]"
   },
   {
    "id": "001be4",
@@ -797,7 +797,7 @@
    "kind": "dlg",
    "speaker": "man",
    "jp": "『天上天下　月影』。[n]",
-   "en": "Heaven and Earth: Moon Shadow.[n]"
+   "en": "'Heaven and Earth: Moon Shadow.'[n]"
   },
   {
    "id": "001c59",

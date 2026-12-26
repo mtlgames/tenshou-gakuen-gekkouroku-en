@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだってぇ？こっちはお前が[n]ブツブツ呪文をとなえているあいだ[n]",
-   "en": "Say what? While you were off mumbling your[n]spells,[n]"
+   "en": "Say what? While you were off mumbling[n]your spells,[n]"
   },
   {
    "id": "0001a6",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "やっぱり同じね。[n]魂神の反応はないわ。[n]",
-   "en": "Same as before. There's no tamagami[n]reaction.[n]"
+   "en": "Same as before. There's no[n]tamagami reaction.[n]"
   },
   {
    "id": "0003d8",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれたちと違ってさ。[n]",
-   "en": "Not like with us.[n]"
+   "en": "We see it a little differently here, though.[n]"
   },
   {
    "id": "000453",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、そういうむずかしいことは[n]お任せするよ、学長。[n]",
-   "en": "Well, I'll leave the tough stuff to you,[n]Headmistress.[n]"
+   "en": "Well, I'll leave the tough stuff to[n]you, Headmistress.[n]"
   },
   {
    "id": "000570",

@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "時計塔で晃ちゃんが見張りに[n]立っているが、今は姿が見えないらしい。[n]",
-   "en": "...Kou-chan's up on the clock tower keeping[n]watch. He says there's no sign of them right[n]now.[n]"
+   "en": "...Kou-chan's up on the clock tower[n]keeping watch. He says there's no sign of[n]them right now.[n]"
   },
   {
    "id": "000163",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "では、七瀬さんや伊達先輩のように意識[n]を保っている一般の生徒がいるのは？[n]",
-   "en": "Then how do you explain ordinary students[n]who are still conscious, like Nanase-san and[n]Date-senpai?[n]"
+   "en": "Then how do you explain ordinary students[n]who are still conscious, like Nanase-san[n]and Date-senpai?[n]"
   },
   {
    "id": "000558",
    "kind": "dlg",
    "speaker": "him",
    "jp": "月詠の生徒の多くは、[n]験力の発現はしていなくても、[n]",
-   "en": "Most of the kids at Tsukuyomi were brought[n]here because they've got the potential for gen[n]power...[n]"
+   "en": "Most of the kids at Tsukuyomi were brought[n]here because they've got the potential for[n]gen power...[n]"
   },
   {
    "id": "0005a1",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大丈夫、大丈夫。[n]今なら何食ってもウマイって。[n]",
-   "en": "It's cool, it's cool. Right now anything'd taste[n]great![n]"
+   "en": "It's cool, it's cool. Right now anything'd[n]taste great![n]"
   },
   {
    "id": "000813",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こちらから討って出ることは[n]むずかしそうですね。[n]",
-   "en": "...it would seem difficult for us to go on the[n]offensive.[n]"
+   "en": "...it would seem difficult for us to go on[n]the offensive.[n]"
   },
   {
    "id": "000a1a",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "天魔の侵入があった場合は、即座に対処。[n]",
-   "en": "If any tenma get in, deal with them on the[n]spot.[n]"
+   "en": "If any tenma get in, deal with them on[n]the spot.[n]"
   },
   {
    "id": "000b49",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "意識を取り戻した生徒で、それなりに[n]使えそうだったら武器を提供して。[n]",
-   "en": "And if any of the students who woke up look[n]like they can handle themselves, give them a[n]weapon.[n]"
+   "en": "And if any of the students who woke up[n]look like they can handle themselves, give[n]them a weapon.[n]"
   },
   {
    "id": "000c47",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "とにかくはシャワーを浴びて、着替えを[n]したいわね。[n]",
-   "en": "All I want is a shower and a change of[n]clothes.[n]"
+   "en": "All I want is a shower and a change[n]of clothes.[n]"
   },
   {
    "id": "000dc4",

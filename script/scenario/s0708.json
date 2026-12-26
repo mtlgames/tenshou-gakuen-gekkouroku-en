@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "gir",
    "jp": "あなたたち・・・だれ？[n]",
-   "en": "You people... Who are you?[n]"
+   "en": "You... Who are you...?[n]"
   },
   {
    "id": "000108",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": "Yes, sir.[n]"
+   "en": "Yes.[n]"
   },
   {
    "id": "000341",

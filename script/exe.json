@@ -155,7 +155,7 @@
    "id": "0da5a0",
    "kind": "menu",
    "jp": "■%sは正常に戻りました",
-   "en": "%s came back to normal."
+   "en": "%s returned to normal."
   },
   {
    "id": "0da600",
@@ -215,7 +215,7 @@
    "id": "0da6a8",
    "kind": "menu",
    "jp": "%sは%dの修練度を手に入れた",
-   "en": "%s gained %d training."
+   "en": "%s gained %d Training points."
   },
   {
    "id": "0da6c8",
@@ -245,7 +245,7 @@
    "id": "0dc640",
    "kind": "menu",
    "jp": "ゲームを終了してタイトルに戻りますか？",
-   "en": "Quit the game and return to the title?"
+   "en": "Quit the game and return to the title screen?"
   },
   {
    "id": "0dc678",
@@ -305,7 +305,7 @@
    "id": "0ddea0",
    "kind": "menu",
    "jp": "ゲームを終了してタイトルに戻りますか？",
-   "en": "Quit the game and return to the title?"
+   "en": "Quit the game and return to the title screen?"
   },
   {
    "id": "0dded8",
@@ -365,7 +365,7 @@
    "id": "0de028",
    "kind": "menu",
    "jp": "月島マリンパーク",
-   "en": "Marine Park"
+   "en": "Tsukishima Marine Park"
   },
   {
    "id": "0de040",
@@ -431,7 +431,7 @@
    "id": "0de0e8",
    "kind": "menu",
    "jp": "紫上家・別邸",
-   "en": "Shinokami Villa"
+   "en": "Shinokami Family Villa"
   },
   {
    "id": "0de250",
@@ -749,7 +749,7 @@
    "id": "0df420",
    "kind": "menu",
    "jp": "出撃条件を満たしていません",
-   "en": "You do not meet the conditions to deploy."
+   "en": "The conditions to deploy have not been met."
   },
   {
    "id": "0df8a8",
@@ -887,7 +887,7 @@
    "id": "0e0238",
    "kind": "menu",
    "jp": "%sのメモリーカ－ド(PS2)を調べています。[n]メモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": "Checking the memory card (PS2)[n]in MEMORY CARD %s.[n]Do not remove the memory card (PS2)."
+   "en": "Checking the memory card (PS2)[n]in MEMORY CARD %s. Do not insert[n]or remove a memory card (PS2)."
   },
   {
    "id": "0e0298",
@@ -905,7 +905,7 @@
    "id": "0e0328",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)をフォーマット[n]しています。%sのメモリーカード(PS2)[n]を抜き差ししないでください。",
-   "en": "Formatting the memory card (PS2) in[n]MEMORY CARD %s. Do not remove the[n]memory card (PS2) in MEMORY CARD %s."
+   "en": "Formatting the memory card (PS2) in[n]MEMORY CARD %s. Do not insert or remove[n]a memory card (PS2) in MEMORY CARD %s."
   },
   {
    "id": "0e0390",
@@ -935,7 +935,7 @@
    "id": "0e0458",
    "kind": "menu",
    "jp": "ゲームデータを作成中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": "Creating game data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
+   "en": "Creating game data.[n]Do not insert or remove a memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e04a8",
@@ -965,7 +965,7 @@
    "id": "0e0588",
    "kind": "menu",
    "jp": "ゲームデータをロードしています。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": "Loading game data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
+   "en": "Loading game data.[n]Do not insert or remove a memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e05e0",
@@ -1019,7 +1019,7 @@
    "id": "0e0748",
    "kind": "menu",
    "jp": "ゲームデータをセーブ中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": "Saving game data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
+   "en": "Saving game data.[n]Do not insert or remove a memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e07a0",
@@ -1055,7 +1055,7 @@
    "id": "0e08b8",
    "kind": "menu",
    "jp": "セーブ中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": "Saving.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
+   "en": "Saving.[n]Do not insert or remove a memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e0900",
@@ -1085,7 +1085,7 @@
    "id": "0e0980",
    "kind": "menu",
    "jp": "戦闘中断データのロード中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": "Loading suspended battle data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
+   "en": "Loading suspended battle data.[n]Do not insert or remove a memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e09d8",
@@ -1097,13 +1097,13 @@
    "id": "0e0a08",
    "kind": "menu",
    "jp": "戦闘中断データの削除中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": "Deleting suspended battle data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
+   "en": "Deleting suspended battle data.[n]Do not insert or remove a memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e0a60",
    "kind": "menu",
    "jp": "おまけデータをセーブ中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": "Saving extras data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
+   "en": "Saving extras data.[n]Do not insert or remove a memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e0ab8",
@@ -1367,7 +1367,7 @@
    "id": "0e1e58",
    "kind": "menu",
    "jp": "撃破数　×　%2d",
-   "en": "Defeated x %2d"
+   "en": "Enemies Defeated x %2d"
   },
   {
    "id": "0e1e68",
@@ -1385,7 +1385,7 @@
    "id": "0e1f40",
    "kind": "menu",
    "jp": "修練度 %3d 獲得",
-   "en": "Gained %3d training"
+   "en": "Gained %3d Training"
   },
   {
    "id": "0e1f80",
@@ -1403,7 +1403,7 @@
    "id": "0e2060",
    "kind": "menu",
    "jp": "今までに見たイベントシーンを見ることができます",
-   "en": "Watch the event scenes you have seen so far."
+   "en": "View the event scenes you have seen so far."
   },
   {
    "id": "0e2090",
@@ -1427,13 +1427,13 @@
    "id": "0e2120",
    "kind": "menu",
    "jp": "ＳＥ（効果音）を聴くことができます",
-   "en": "Listen to the sound effects."
+   "en": "Listen to the sound effects (SE)."
   },
   {
    "id": "0e2148",
    "kind": "menu",
    "jp": "ミニゲームをプレイすることができます",
-   "en": "Play the minigames."
+   "en": "Play the mini-games."
   },
   {
    "id": "0e2170",
@@ -1463,13 +1463,13 @@
    "id": "0e21b0",
    "kind": "menu",
    "jp": "ＳＥ鑑賞",
-   "en": "Sounds"
+   "en": "SE Gallery"
   },
   {
    "id": "0e21c0",
    "kind": "menu",
    "jp": "ミニゲーム",
-   "en": "Minigames"
+   "en": "Mini-Games"
   },
   {
    "id": "0e21f0",
@@ -1541,7 +1541,7 @@
    "id": "0e2300",
    "kind": "menu",
    "jp": "人名・地名",
-   "en": "Names/Sites"
+   "en": "People/Sites"
   },
   {
    "id": "0e2320",
@@ -2393,13 +2393,13 @@
    "id": "0e74b0",
    "kind": "menu",
    "jp": "終了",
-   "en": "End"
+   "en": "OK"
   },
   {
    "id": "0e74b8",
    "kind": "menu",
    "jp": "記号",
-   "en": "Sign"
+   "en": "!?#"
   },
   {
    "id": "0e74c0",
@@ -2825,7 +2825,7 @@
    "id": "0e7a30",
    "kind": "menu",
    "jp": "サブ",
-   "en": "Sub"
+   "en": "Supporting"
   },
   {
    "id": "0e7a38",

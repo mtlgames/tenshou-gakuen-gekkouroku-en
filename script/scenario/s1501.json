@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうね、もうちょっと布団の中で[n]ぬくぬくしたいって思っちゃう季節ね。[n]",
-   "en": "Yeah, it's that time of year when you just[n]want to stay snuggled up in bed a little[n]longer.[n]"
+   "en": "Yeah, it's that time of year when you[n]just want to stay snuggled up in bed a[n]little longer.[n]"
   },
   {
    "id": "0000e8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光はもうコタツ出したよ。[n]部屋に置いてるの、光専用コタツ。[n]",
-   "en": "Hikaru's already got her kotatsu out! It's right[n]there in her room. Hikaru's very own private[n]kotatsu![n]"
+   "en": "Hikaru's already got her kotatsu out! It's[n]right there in her room. Hikaru's very own[n]private kotatsu![n]"
   },
   {
    "id": "000139",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "正月はこっちで迎えるんだろ。[n]",
-   "en": "You'll be spending New Year's here with us,[n]right?[n]"
+   "en": "You'll be spending New Year's here with[n]us, right?[n]"
   },
   {
    "id": "000410",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしも、今年は残ろうかなぁって[n]思ってるんだ。[n]",
-   "en": "I've been thinking maybe I'll stay this year,[n]too.[n]"
+   "en": "I've been thinking maybe I'll stay this[n]year, too.[n]"
   },
   {
    "id": "00048a",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だったら、[c:610100]も由紀ちゃんも[n]正月はおれの家にくればいいよ。[n]",
-   "en": "Then you and [c:610100] should[n]both come over to my place for New Year's,[n]Yuki-chan![n]"
+   "en": "Then you and [c:610100][n]should both come over to my place for[n]New Year's, Yuki-chan![n]"
   },
   {
    "id": "00055c",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だって、待機・・・[n]いえ、今年は戻らないつもり。[n]",
-   "en": "How can I? We're on standby... I mean, no.[n]I'm not going back this year.[n]"
+   "en": "But we're on stand-- I mean, no. I'm not going[n]back this year.[n]"
   },
   {
    "id": "00073c",

@@ -95,7 +95,7 @@
    "id": "000652",
    "kind": "table",
    "jp": "(rubi@ひめみやけ@3)姫宮家[n][n](rubi@うしとら@2)丑寅(rubi@あんちゅうき@3)暗中鬼の(rubi@えき@1)役の後に天照郷を出、[n]月詠を作った家の一つ。[n]戦後、経済的な成功を収め、[n]姫宮財閥という表の顔を持っている。[n]月詠の経済的支柱となっていたが、[n][n]鎮守人の家系としては有力な能力者を[n]輩出できなかった焦りからか、[n]ネオゲノム計画には、[n]子弟である姫宮伊織を参加させた。",
-   "en": "The Himemiya Family[n][n]One of the families that left Tenshou Village[n]after the Ushitora Dark Demon War and[n]founded Tsukuyomi. After World War II they[n]prospered in business, and their public face is[n]the Himemiya conglomerate. They were[n]Tsukuyomi's economic mainstay, but perhaps[n]from frustration at never having produced a[n]strong shizumori, they had their own child,[n]Iori Himemiya, take part in the Neo Genome[n]Project."
+   "en": "The Himemiya Family[n][n]One of the families that left Tenshou Village[n]after the Ushitora Dark Demon War and[n]founded Tsukuyomi. After World War II they[n]prospered in business, and their public face[n]is the Himemiya conglomerate. They were[n]Tsukuyomi's economic mainstay, but[n]perhaps from frustration at never having[n]produced a strong shizumori, they had their[n]own child, Iori Himemiya, take part in the[n]Neo Genome Project."
   },
   {
    "id": "0007b4",
@@ -107,7 +107,7 @@
    "id": "0007bc",
    "kind": "table",
    "jp": "(rubi@ごふうち@3)御封地[n][n]大地に流れる力をコントロールするため、[n]設置されたポイントの総称。[n]その中で天照郷と密接に関連し、[n][n]時に天照郷に力を送り、[n]時に天照郷からの力を排出し、[n](rubi@おにおう@2)鬼王を封じ続けるために設置された[n]十三の御封地が(rubi@じゅうさんれんざ@4)十三連座である。",
-   "en": "Seal Site[n][n]Points set up to control the power that flows[n]through the earth. Among them, thirteen are[n]closely linked to Tenshou Village, at times[n]sending it power, at times draining power[n]from it, and were set up to keep the Demon[n]Kings sealed. These are the Thirteen Linked[n]Seals."
+   "en": "Seal Site[n][n]Points set up to control the power that flows[n]through the earth. Among them, thirteen[n]are closely linked to Tenshou Village, at[n]times sending it power, at times draining[n]power from it, and were set up to keep the[n]Demon Kings sealed. These are the Thirteen[n]Linked Seals."
   },
   {
    "id": "0008db",
@@ -179,7 +179,7 @@
    "id": "000bec",
    "kind": "table",
    "jp": "(rubi@ねおげのむけいかく@7)ネオゲノム計画[n][n]天照郷出身の(rubi@み@1)神(rubi@こ@1)子候補から[n]採取した遺伝子を利用して、[n](rubi@とう@1)討(rubi@ま@1)魔のための究極の肉体創りを[n]目指した計画。[n]しかし計画は途中で(rubi@とん@1)頓(rubi@ざ@1)挫し、[n]代わりに既存の人間への[n]遺伝子操作による験力発現を[n]目指すこととなる。[n]月詠学院前学長・森准一郎により[n]推し進められた。",
-   "en": "Neo Genome Project[n][n]A project that aimed to create the ultimate[n]body for quelling, using genes taken from[n]Divine Child candidates born in Tenshou[n]Village. It broke down midway, and turned[n]instead to awakening gen power in existing[n]people through gene manipulation. It was[n]pushed forward by Jun'ichirou Mori, former[n]headmaster of Tsukuyomi Academy."
+   "en": "Neo Genome Project[n][n]A project that aimed to create the ultimate[n]body for quelling, using genes taken from[n]Divine Child candidates born in Tenshou[n]Village. The plan stalled, however, and turned[n]instead to awakening gen power in living[n]people through gene manipulation. It was[n]pushed forward by Jun'ichirou Mori, former[n]headmaster of Tsukuyomi Academy."
   },
   {
    "id": "000d55",
@@ -203,19 +203,19 @@
    "id": "000edc",
    "kind": "table",
    "jp": "(rubi@まをうつ@4)魔を討つ[n][n]天に(rubi@あだ@1)仇なす闇の者・天魔を討伐する、[n]月詠側の総称。[n]月詠では、天魔はすべからく悪であると[n]解釈、そのため、封じるなどはせず、[n]確実に滅ぼしていくという考え方。[n][n]天照が行う「討魔」と根底は同じだが、[n]別の意味合いを持っている。",
-   "en": "Slaying Evil[n][n]Tsukuyomi's term for subduing the tenma,[n]beings of darkness that defy heaven. At[n]Tsukuyomi all tenma are held to be evil, so[n]they are never sealed, but destroyed without[n]fail. At root this is the same as the 'quelling'[n]done at Tenshou, but it has a different[n]meaning."
+   "en": "Slaying Evil[n][n]Tsukuyomi's 'exorcism' of the tenma, beings of[n]darkness that defy heaven. At Tsukuyomi all[n]tenma are held to be evil, so they are never[n]sealed, but destroyed without fail. At root this[n]is the same as the 'quelling' done at Tenshou,[n]but it has a different meaning."
   },
   {
    "id": "000fe8",
    "kind": "name",
    "jp": "天照館高等学校自治執行部",
-   "en": "Tenshoukan Executive Committee"
+   "en": "Tenshoukan Student Executive Committee"
   },
   {
    "id": "001002",
    "kind": "table",
    "jp": "(rubi@てんしょうかんこうとうがっこうじちしっこうぶ@12)天照館高等学校自治執行部[n][n]元々は生徒自治組織だったが、[n][n]現在は験力に目覚めた学生による、[n](rubi@とう@1)討(rubi@ま@1)魔組織となっている。",
-   "en": "Tenshoukan Executive Committee[n][n]Originally a body for student self-government,[n]it is now an organization of students who have[n]awakened to gen power and quell tenma."
+   "en": "Tenshoukan High School Student Executive[n]Committee Originally a body for student[n]self-government, it is now an organization of[n]students who have awakened to gen power[n]and quell tenma."
   },
   {
    "id": "0010c8",
@@ -251,7 +251,7 @@
    "id": "00130f",
    "kind": "table",
    "jp": "(rubi@みこ@2)神子[n][n]天照郷の伝説に、救世主として[n]定められた者の呼び名。[n]現在は伝説上の存在ではなく、[n]特別に高い験力を持つ者への[n]呼称としても使われている。",
-   "en": "Divine Child[n][n]The name for one destined, in the legends of[n]Tenshou Village, to be a savior. Today it is not[n]only a figure of legend, but also a title for[n]those with exceptionally strong gen power."
+   "en": "Divine Child[n][n]The name for one destined, in the legends of[n]Tenshou Village, to be a savior. Today it is[n]no longer only a word of legend, but also a[n]title for people with exceptionally strong[n]gen power."
   },
   {
    "id": "0013b1",
@@ -311,7 +311,7 @@
    "id": "0017e1",
    "kind": "table",
    "jp": "(rubi@ゆうざきけ@3)結崎家[n][n]天照郷の家系の一つ。[n][n](rubi@こうしん@2)庚申(rubi@てん@1)天(rubi@ま@1)魔の(rubi@へん@1)変の後に、[n]天照郷から月詠側に付くことになった、[n]少数の家のうちの一つ。[n][n]古武道の家系で、その流派は動作に[n]独特のリズムを持っており、[n]時に舞や踊りのように[n]優美であるとされている。",
-   "en": "The Yuuzaki Family[n][n]One of the families of Tenshou Village, and[n]one of the few that left it for Tsukuyomi's side[n]after the Koushin Tenma Incident. They are a[n]family of old martial arts. The movements of[n]their style have a rhythm of their own, and[n]are said to be at times as graceful as a dance."
+   "en": "The Yuuzaki Family[n][n]One of the families of Tenshou Village, and[n]one of the few that left it for Tsukuyomi's side[n]after the Koushin Tenma Incident. They have[n]a long tradition of martial arts. The[n]movements of their style have a rhythm of[n]their own, and are said to be at times as[n]graceful as a dance."
   },
   {
    "id": "00190c",
@@ -335,7 +335,7 @@
    "id": "001979",
    "kind": "table",
    "jp": "(rubi@かみかり@3)神借り[n][n]人は神の一部を借りてこの世に生を受け、[n]死とともに借りてきたものを返す、[n]という考え方。[n][n]一般的なものではないが、[n][n]験力発現者には過去に存在した人間の[n]記憶やビジョンが出現することがあり、[n]その理由の仮説の一つ。[n][n]過去の人間と現在の人間は[n]別の人間であるが、[n]その魂に共有するものがあるため、[n]記憶の共有などが存在する。[n]特に験力のような異能を持った人間は、[n]より強力な神の一部を授かっており、[n]それを共有した過去の人物も、歴史に[n]名を残すような働きをしていた場合が[n]多いのではないかと考えられている。",
-   "en": "God-Borrowing[n][n]The idea that people are given life in this[n]world by borrowing a part of a god, and return[n]what they borrowed at death. It is not a[n]common belief, but those who awaken to gen[n]power may have memories or visions of people[n]who lived in the past, and this is one theory as[n]to why. The person of the past and that of[n]today are different people, but their souls[n]have something in common, and so memories[n]may be shared. Those with unusual abilities[n]like gen power are thought to have received a[n]part of a mightier god, and the people of the[n]past who shared it often to have left their[n]names in history."
+   "en": "God-Borrowing[n][n]The idea that people are given life in this[n]world by borrowing a part of a god, and return[n]what they borrowed at death. It is not a[n]common belief, but those who awaken to gen[n]power may have memories or visions of people[n]who lived in the past, and this is one theory as[n]to why. The person of the past and that of[n]today are different people, but their souls[n]have something in common, and so memories[n]may be shared. Those with unusual abilities[n]like gen power are thought to have received a[n]part of a mightier god, and many people of the[n]past who shared that part are thought to have[n]made their mark on history."
   },
   {
    "id": "001b85",
@@ -371,7 +371,7 @@
    "id": "001ded",
    "kind": "table",
    "jp": "(rubi@りゅうけつ@2)龍穴[n][n]風水学における概念で、[n][n]地のエネルギーが吹き出す、[n](rubi@れいみょう@2)霊妙なる地とされている。[n]因果関係は不明だが[n]天魔出現の報告が多い。",
-   "en": "Dragon's Lair[n][n]A concept of feng shui: a sacred, mysterious[n]place where the energy of the earth wells up.[n]It is not known how the two are related, but[n]many appearances of tenma are reported[n]there."
+   "en": "Dragon's Lair[n][n]A concept of feng shui: a sacred, mysterious[n]place where the energy of the earth wells[n]up. It is not known how the two are related,[n]but many appearances of tenma are[n]reported there."
   },
   {
    "id": "001e97",
@@ -383,7 +383,7 @@
    "id": "001e9f",
    "kind": "table",
    "jp": "(rubi@えるてぃーち@3)ＬＴ値[n][n]験力を発するための気合いや[n]脳波レベルを数値化したもの。[n]主に験力使用者のコンディション判断に[n]使われているが、[n]験力の素質を持った者は[n]この数値が総じて高いため、[n]鎮守人候補者の選別にも[n]利用されている。[n]ＬＴはＬｉｖｅ　Ｔｅｎｓｉｏｎａｌ　[n]ｍｅｒｉｔの略。",
-   "en": "LT Value[n][n]The spirit and brain-wave level needed to use[n]gen power, expressed as a number. It is mostly[n]used to judge the condition of gen power[n]users, but as those with a gift for gen power[n]all score high, it is also used to pick out[n]shizumori candidates. LT stands for 'Live[n]Tensional merit'."
+   "en": "LT Value[n][n]The spirit and brain-wave level needed to use[n]gen power, expressed as a number. It is mostly[n]used to judge the condition of gen power[n]users, but as those with a gift for gen power[n]generally score high, it is also used to pick out[n]shizumori candidates. LT stands for 'Live[n]Tensional merit'."
   },
   {
    "id": "001fc2",
@@ -491,7 +491,7 @@
    "id": "002643",
    "kind": "table",
    "jp": "(rubi@がんりゅう@2)巌流[n][n]水間谷桔梗の使う剣法。[n]系統は不明だが、[n]極意五点が伝わっていることから、[n]一刀流の流れを汲むと思われる。[n]佐々木小次郎の称した巌流との関係は[n]不明だが、[n]小次郎の師匠だったという説のある[n](rubi@かねまき@2)鐘捲(rubi@じ@1)自(rubi@さい@1)斎は一刀流の開祖、[n](rubi@い@1)伊(rubi@とう@1)藤(rubi@いっとうさい@3)一刀斎の師匠でもある。",
-   "en": "Ganryuu[n][n]The sword style used by Kikyou Mimatani. Its[n]lineage is unknown, but as it hands down the[n]Five Secret Points, it seems to stem from the[n]Ittou style. Its relation to the Ganryuu that[n]Kojirou Sasaki claimed is unclear, but Jisai[n]Kanemaki, by one account Kojirou's master,[n]also taught Ittousai Itou, the founder of the[n]Ittou style."
+   "en": "Ganryuu[n][n]The sword style used by Kikyou Mimatani. Its[n]lineage is unknown, but as it hands down the[n]Five Secret Points, it seems to stem from the[n]Ittou style. Its relation to the style that[n]Kojirou Sasaki called Ganryuu is unclear, but[n]Jisai Kanemaki, by one account Kojirou's[n]master, also taught Ittousai Itou, the founder[n]of the Ittou style."
   },
   {
    "id": "0027a5",
@@ -503,7 +503,7 @@
    "id": "0027b1",
    "kind": "table",
    "jp": "(rubi@じゅじゅつどーむ@5)呪術ドーム[n][n]月詠学院を丸ごと飲み込み、[n]封印してしまった結界。[n]呪術ドームと呼ばれていた。[n][n]複雑な立体構造を持っており、[n]およそ一ヶ月の間、持続した。[n]この間、神祇庁による報道規制と[n]天照郷鎮守人による人払いの結界により[n]人目を避ける工作が行われていたが、[n][n]人の目に映らなくなる[n]（気に止めなくなる）結界の効果も[n]カメラ等の機器にまでは[n]影響を及ぼすことができず、[n]その周囲を撮影すると[n]妙なものが写ると噂になった。",
-   "en": "Curse Dome[n][n]The barrier that swallowed Tsukuyomi[n]Academy whole and sealed it off. It was known[n]as the curse dome. It had a complex[n]three-dimensional structure and lasted for[n]about a month. In that time the Divine Affairs[n]Agency's press restrictions, and a barrier set[n]by the shizumori of Tenshou Village to keep[n]people away, hid it from the public. But[n]though that barrier made people not see it (or[n]pay it no mind), it had no effect on cameras[n]and other devices, and rumors spread that[n]strange things showed up in pictures of the[n]area."
+   "en": "Curse Dome[n][n]The barrier that swallowed Tsukuyomi[n]Academy whole and sealed it off. It was[n]known as the curse dome. It had a complex[n]three-dimensional structure and lasted for[n]about a month. In that time the Divine[n]Affairs Agency's press restrictions, and a[n]barrier set by the shizumori of Tenshou[n]Village to keep people away, hid it from the[n]public. But though that barrier made people[n]not see it (or pay it no mind), it had no effect[n]on cameras and other devices, and rumors[n]spread that strange things showed up in[n]pictures of the area."
   },
   {
    "id": "002968",

@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "0000c4",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "キャーーー！！[n]なんか首筋に変なの通った！！[n]",
-   "en": "EEEEEEK!! Something weird just brushed my[n]neck!![n]"
+   "en": "EEEEEEK!! Something weird just brushed[n]my neck!![n]"
   },
   {
    "id": "0004e6",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "『かわいいところがある』ってバカに[n]してるの？[n]",
-   "en": "'You have a cute side'? Are you making fun of[n]me?[n]"
+   "en": "'You have a cute side'? Are you making fun[n]of me?[n]"
   },
   {
    "id": "000687",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "『かわいいところがある』ってバカに[n]してるの？[n]",
-   "en": "'You have a cute side'? Are you making fun of[n]me?[n]"
+   "en": "'You have a cute side'? Are you making fun[n]of me?[n]"
   },
   {
    "id": "00072f",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悪かったわね。わたしにだって[n]苦手なものぐらいあるわよ。[n]",
-   "en": "Well, excuse me. Even I've got things I can't[n]handle.[n]"
+   "en": "Well, excuse me. Even I've got things I[n]can't handle.[n]"
   },
   {
    "id": "000adc",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よおし、[c:610100]はおれの組な。[n]",
-   "en": "All riiight, [c:610100], you're with[n]me![n]"
+   "en": "All riiight, [c:610100], you're[n]with me![n]"
   },
   {
    "id": "000cb9",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "000d44",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・あの、ダメだったら[n]良いんですけど。[n]",
-   "en": "U-Um... If you would rather not, that is all[n]right.[n]"
+   "en": "U-Um... If you would rather not, that is[n]all right.[n]"
   },
   {
    "id": "000fab",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだか落っこちそうな…ワアア！！[n]",
-   "en": "Feels like we're gonna fall right off--[n]WAAAH!![n]"
+   "en": "Feels like we're gonna fall right[n]off-- WAAAH!![n]"
   },
   {
    "id": "0011aa",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "い、今のは不意打ちだったから・・・[n]",
-   "en": "Th-That one just caught me off guard, that's[n]all...[n]"
+   "en": "Th-That one just caught me off guard,[n]that's all...[n]"
   },
   {
    "id": "001266",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "なんだか、こういうの[n]ドキドキするんですよ。[n]",
-   "en": "Things like this somehow make my heart[n]pound.[n]"
+   "en": "Things like this somehow make my[n]heart pound.[n]"
   },
   {
    "id": "0013fe",
@@ -650,21 +650,21 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、思い出とかそういうのないから[n]",
-   "en": "I do not have any memories or things like[n]that.[n]"
+   "en": "I do not have any memories to look back on.[n]"
   },
   {
    "id": "00151d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "今日は楽しい思い出ができて[n]嬉しいです。[n]",
-   "en": "So I am happy to have a fun one from today.[n]"
+   "en": "So I am very happy to have made such a fun[n]memory today.[n]"
   },
   {
    "id": "00155c",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "そんなこと・・・・[n]",
-   "en": "Oh, that is...[n]"
+   "en": "Oh, to say that you love me...[n]"
   },
   {
    "id": "001586",
@@ -678,7 +678,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、なんだよ。[n]おれはオジャマ虫なのかぁ？[n]",
-   "en": "Hey, hey, what's this? Am I the third wheel[n]here?[n]"
+   "en": "Hey, hey, what's this? Am I the third[n]wheel here?[n]"
   },
   {
    "id": "001601",
@@ -811,7 +811,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれと[c:610100]が一緒なら[n]馬鹿な思い出をいくらでも作れるさ。[n]",
-   "en": "Put me and [c:610100] together,[n]and we can make all the dumb memories you[n]want.[n]"
+   "en": "Put me and [c:610100] together,[n]and we can make all the dumb memories[n]you want.[n]"
   },
   {
    "id": "001a52",
@@ -895,7 +895,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "えっと、ここに[n]ミステリーハウスって言う・・・[n]",
-   "en": "Um, here there is something called a \"Mystery[n]House\"...[n]"
+   "en": "Um, here there is something called a[n]\"Mystery House\"...[n]"
   },
   {
    "id": "001ce7",

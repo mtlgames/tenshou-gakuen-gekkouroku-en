@@ -59,7 +59,7 @@
    "id": "000295",
    "kind": "table",
    "jp": "(rubi@まんぷくらーめん@6)満腹ラーメン[n][n]月詠学院の、特に男子生徒御用達の[n]ラーメン屋。[n]にんにくたっぷりのラーメンは[n]スタミナ満点だが、[n]女子からはやや敬遠されている。",
-   "en": "Manpuku Ramen[n][n]A ramen shop favored by the students of[n]Tsukuyomi Academy, the boys above all. Its[n]ramen, loaded with garlic, is packed with[n]energy, but the girls tend to keep their[n]distance."
+   "en": "Manpuku Ramen[n][n]A ramen shop favored by the students of[n]Tsukuyomi Academy, the boys above all.[n]Its ramen, loaded with garlic, is packed[n]with energy, but the girls tend to keep[n]their distance."
   },
   {
    "id": "000340",
@@ -95,7 +95,7 @@
    "id": "000565",
    "kind": "table",
    "jp": "(rubi@もりじゅんいちろう@4)森准一郎[n][n]前作、転生學園幻蒼録にて登場。[n]月詠学院の前学院長。[n]ネオゲノム計画を(rubi@かくさく@2)画策し、[n](rubi@しんせい@2)真世(rubi@き@1)紀の王となる野望を持つが、[n]伊波飛鳥らの活躍により[n]その野望は(rubi@つい@1)潰える。",
-   "en": "Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou[n]Gakuen Gensouroku. Former headmaster of[n]Tsukuyomi Academy. He schemed up the Neo[n]Genome Project with the ambition of[n]becoming king of the True Century, but Asuka[n]Inami and his friends put an end to it."
+   "en": "Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou[n]Gakuen Gensouroku. Former headmaster of[n]Tsukuyomi Academy. He plotted the Neo[n]Genome Project with the ambition of[n]becoming king of the True Century, but Asuka[n]Inami and his friends put an end to it."
   },
   {
    "id": "000661",
@@ -143,7 +143,7 @@
    "id": "00083d",
    "kind": "table",
    "jp": "(rubi@きくみやどう@3)菊宮堂[n][n]表向きは骨董屋だが、[n][n]退魔用のアイテム・武器等を[n]販売している鎮守人御用達の店。[n]店長は(rubi@きくみやあや@3)菊宮彩(rubi@め@1)女だが、不在がちで、[n](rubi@いち@1)一(rubi@の@1)之(rubi@せ@1)瀬(rubi@か@1)伽(rubi@づき@1)月が代理店長を務めている。",
-   "en": "Kikumiya-dou[n][n]On the surface an antique shop, but it sells[n]items and weapons for exorcism, and[n]shizumori are its regulars. Its owner is Ayame[n]Kikumiya, but she is often away, and Kazuki[n]Ichinose is acting manager."
+   "en": "Kikumiya-dou[n][n]On the surface an antique shop, but it sells[n]items and weapons for exorcism, and[n]shizumori are its regulars. Its manager is[n]Ayame Kikumiya, but she is often away, and[n]Kazuki Ichinose is acting manager."
   },
   {
    "id": "000951",
@@ -191,7 +191,7 @@
    "id": "000aaf",
    "kind": "table",
    "jp": "(rubi@みょうじんかん@3)明神館[n][n]験力発現の素質を持った苗子と呼ばれる[n]子供たちを育てるために建てられた施設。[n]その多くが鎮守人によって日本各地から[n]集められた孤児たちであり、[n]幼児から学生まで[n]様々の年頃の少年少女が住んでいる。",
-   "en": "Myoujinkan[n][n]A home built to raise the children called[n]naeko, who have the gift to awaken gen[n]power. Most are orphans gathered from all[n]over Japan by the shizumori, and boys and[n]girls of all ages live here, from infants to[n]students."
+   "en": "Myoujinkan[n][n]A home built to raise the children called[n]naeko, who have the gift to awaken gen[n]power. Most are orphans gathered from[n]all over Japan by the shizumori, and boys[n]and girls of all ages live here, from infants[n]to students."
   },
   {
    "id": "000b97",
@@ -227,7 +227,7 @@
    "id": "000c97",
    "kind": "table",
    "jp": "(rubi@そうようさん@3)蒼鷹山[n][n]夏合宿のオリエンテーリングで[n]登った山。",
-   "en": "Mt. Souyou[n][n]The mountain climbed in the orienteering at[n]the summer camp."
+   "en": "Mt. Souyou[n][n]The mountain the students climbed when they[n]went orienteering at the summer camp."
   },
   {
    "id": "000ce5",
@@ -251,7 +251,7 @@
    "id": "000d82",
    "kind": "table",
    "jp": "(rubi@かぜのとう@3)風の塔[n][n]神奈川県川崎市と千葉県木更津市を繋ぐ、[n]東京湾アクアラインに付設して[n]川崎市浮島の沖合約５キロに作られた[n]人工島。直径約１００メートル。[n]トンネル内の送排気を行う[n]ダクトの機能を果たしている。[n](rubi@こうしんてん@3)庚申天(rubi@ま@1)魔の(rubi@へん@1)変で、[n][n]十三連座が崩壊しかけたことに[n]危機感をもった神祇庁の協力により、[n]その最深部には鬼王・大嶽丸を封じた[n]十三連座の一つを構成する御封石が[n]密かに移築されていた。",
-   "en": "Tower of Wind[n][n]An artificial island about 100 meters across,[n]some 5 km off Ukishima in Kawasaki. It was[n]built as part of the Tokyo Bay Aqua-Line,[n]which links Kawasaki in Kanagawa with[n]Kisarazu in Chiba, and serves as a duct to[n]ventilate the tunnel. When the Koushin[n]Tenma Incident nearly brought down the[n]Thirteen Linked Seals, the Divine Affairs[n]Agency saw the danger and helped to move a[n]Seal Stone, the part of the Linked Seals that[n]held the Demon King Ootakemaru, in secret to[n]its deepest level."
+   "en": "Tower of Wind[n][n]An artificial island about 100 meters across,[n]some 5 kilometers off Ukishima in Kawasaki.[n]It was built as part of the Tokyo Bay[n]Aqua-Line, which links Kawasaki in Kanagawa[n]with Kisarazu in Chiba, and serves as a duct to[n]ventilate the tunnel. When the Koushin[n]Tenma Incident nearly brought down the[n]Thirteen Linked Seals, the Divine Affairs[n]Agency saw the danger and helped to secretly[n]move a Seal Stone, the part of the Linked[n]Seals that held the Demon King Ootakemaru,[n]to the island's deepest level."
   },
   {
    "id": "000f3c",

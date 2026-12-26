@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "出口は教室の後ろ側のドアだ。[n]",
-   "en": "The exit's the door at the back of the[n]classroom.[n]"
+   "en": "The exit's the door at the back of[n]the classroom.[n]"
   },
   {
    "id": "000761",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・とりあえず出るか。[n]伊地知を締め上げて話を聞こう。[n]",
-   "en": "...Let's just get out. I'll wring the story out of[n]Ijichi.[n]"
+   "en": "...Let's just get out. I'll wring the story out[n]of Ijichi.[n]"
   },
   {
    "id": "000b96",
@@ -412,14 +412,14 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "いや、正直、かなり考えたぜ。[n]",
-   "en": "Man, I gotta tell you, I racked my brains over[n]it.[n]"
+   "en": "Man, I gotta tell you, I racked my brains[n]over it.[n]"
   },
   {
    "id": "000ca1",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "夜中、じーーっと空間の一点を[n]睨み続けてたら、ふっ、と[n]",
-   "en": "I'm up in the middle of the night, just[n]staaaring at one spot in the air, and then,[n]poof...[n]"
+   "en": "I'm up in the middle of the night, just[n]staaaring at one spot in the air, and[n]then, poof...[n]"
   },
   {
    "id": "000cee",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "行くぞ、[c:610400]　[n]もうここには用はない。[n]",
-   "en": "Let's go, [c:610400]. We're done[n]here.[n]"
+   "en": "Let's go, [c:610400]. We're[n]done here.[n]"
   },
   {
    "id": "000e18",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "まさか実際に存在しているとは[n]夢にも思っていまい。[n]",
-   "en": "He'd never dream that the thing actually[n]exists.[n]"
+   "en": "He'd never dream that the thing[n]actually exists.[n]"
   },
   {
    "id": "001019",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "勘違いするな、[n]感傷にひたっているわけではない。[n]",
-   "en": "Don't get me wrong. I'm not wallowing in[n]sentiment.[n]"
+   "en": "Don't get me wrong. I'm not wallowing[n]in sentiment.[n]"
   },
   {
    "id": "001184",

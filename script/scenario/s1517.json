@@ -34,21 +34,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "大きいとはいえ、すぐなくなりそうね。[n]",
-   "en": "It's big, but it looks like it'll be gone in no[n]time.[n]"
+   "en": "It's big, but it looks like it'll be gone in[n]no time.[n]"
   },
   {
    "id": "000125",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うーん、ちょっとさっきケーキを[n]食べ過ぎちゃったかしら。[n]",
-   "en": "Hmm, perhaps I had a little too much cake[n]earlier.[n]"
+   "en": "Hmm, perhaps I had a little too much[n]cake earlier.[n]"
   },
   {
    "id": "000174",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そりゃあ、小さいとはいえ３つも[n]食べたら・・・[n]",
-   "en": "Well, if you eat three of them, even small[n]ones...[n]"
+   "en": "Well, if you eat three of them, even[n]small ones...[n]"
   },
   {
    "id": "0001b9",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うんうん、いまのとこ生涯一番の[n]クリスマス！[n]",
-   "en": "Yup, yup! Best Christmas of my whole life so[n]far![n]"
+   "en": "Yup, yup! Best Christmas of my whole life[n]so far![n]"
   },
   {
    "id": "000469",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どうだ、[c:610100]。[n]楽しんでるか？[n]",
-   "en": "How's it going, [c:610100]? Having[n]fun?[n]"
+   "en": "How's it going, [c:610100]?[n]Having fun?[n]"
   },
   {
    "id": "0004a0",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それじゃあ、みんな手元には[n]プレゼント回ったか？[n]",
-   "en": "Okay, has everybody got a present in their[n]hands?[n]"
+   "en": "Okay, has everybody got a present in[n]their hands?[n]"
   },
   {
    "id": "000593",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "自分のプレゼントが自分のとこに[n]来た奴はいないよな？[n]",
-   "en": "Nobody ended up with their own present,[n]right?[n]"
+   "en": "Nobody ended up with their own[n]present, right?[n]"
   },
   {
    "id": "0005de",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "中は、ボサノヴァにゴスペルに・・[n]かんつぉーね？[n]",
-   "en": "Let's see, there's bossa nova, gospel...[n]Can-tso-neh?[n]"
+   "en": "Let's see, there's bossa nova,[n]gospel... Can-tso-neh?[n]"
   },
   {
    "id": "0008a4",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ど、どういうのが良いのか[n]わからなかったんで・・・[n]",
-   "en": "I-I did not know what kind of thing would be[n]good...[n]"
+   "en": "I-I did not know what kind of thing would[n]be good...[n]"
   },
   {
    "id": "000bfb",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まぁ、確かに[r:2:はにわ]埴輪よりはセンスいいわ。[n]",
-   "en": "Well, sure, better taste than your haniwa,[n]anyway.[n]"
+   "en": "Well, sure, better taste than your[n]haniwa, anyway.[n]"
   },
   {
    "id": "000e00",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、前から読んでみたかったんだ。[n]えっと・・・[n]",
-   "en": "Yes, I have long wanted to read this. Let me[n]see...[n]"
+   "en": "Yes, I have long wanted to read this. Let[n]me see...[n]"
   },
   {
    "id": "000f7a",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、これは誰のだ？[n]",
-   "en": "Ho! And whose is this?[n]"
+   "en": "Aha! And whose is this?[n]"
   },
   {
    "id": "001056",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、[c:610500]なの。[n]ありがとう。[n]",
-   "en": "Oh my, from [c:610500]? Thank[n]you.[n]"
+   "en": "Oh my, from [c:610500]?[n]Thank you.[n]"
   },
   {
    "id": "00110c",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、かわいいソックス。[n]これは・・・[c:610f00]？[n]",
-   "en": "Oh, what cute socks! Are these... from[n][c:610f00]?[n]"
+   "en": "Oh, what cute socks! Are these...[n]from [c:610f00]?[n]"
   },
   {
    "id": "001514",
@@ -692,7 +692,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いろいろとセットになってるから・・・[n]",
-   "en": "It's a whole set with a bunch of different[n]ones...[n]"
+   "en": "It's a whole set with a bunch of[n]different ones...[n]"
   },
   {
    "id": "001660",
@@ -713,7 +713,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "これは良いものを。[n]",
-   "en": "These are fine blades.[n]"
+   "en": "A most excellent gift.[n]"
   },
   {
    "id": "0016d4",
@@ -811,7 +811,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "誰ですか、これ？[n]これ選んでくれたの！[n]",
-   "en": "Who's this from? Who picked this out for[n]me!?[n]"
+   "en": "Who's this from? Who picked this out[n]for me!?[n]"
   },
   {
    "id": "0019bd",
@@ -832,7 +832,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "家宝にします！[n]いえ、します！！[n]",
-   "en": "I'll make it a family heirloom! No, I really[n]will!![n]"
+   "en": "I'll make it a family heirloom! No, I[n]really will!![n]"
   },
   {
    "id": "001a50",
@@ -927,7 +927,7 @@
    "id": "0035a5",
    "kind": "dlg",
    "jp": "館脇は『象形寓意図叢書』を装備。[n]",
-   "en": "Tatewaki equipped the Book of Hieroglyphic[n]Figures.[n]"
+   "en": "Tatewaki equipped the Book of[n]Hieroglyphic Figures.[n]"
   },
   {
    "id": "0035f9",
@@ -945,7 +945,7 @@
    "id": "003697",
    "kind": "dlg",
    "jp": "深山木は『スコープサイト』を装備。[n]",
-   "en": "Miyamagi equipped the Scope Sight.[n]"
+   "en": "Miyamagi equipped the Telescopic Sight.[n]"
   },
   {
    "id": "0036ed",

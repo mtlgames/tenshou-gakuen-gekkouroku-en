@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ち、ちがうんです、[n]こ、これはちがうんです！[n]",
-   "en": "N-No, it's not like that! It's r-really not like[n]that![n]"
+   "en": "N-No, it's not like that! It's r-really not[n]like that![n]"
   },
   {
    "id": "00005d",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "お久しぶりです[c:610b00]。[n]前回の帰省から２ヶ月ぶりでしょうか？[n]",
-   "en": "It has been some time, [c:610b00].[n]Two months since your last homecoming, I[n]believe?[n]"
+   "en": "It has been some time,[n][c:610b00]. Two months since[n]your last homecoming, I believe?[n]"
   },
   {
    "id": "000180",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "実は今、とりこみ中でして。[n]",
-   "en": "In truth, you find us in the midst of a certain[n]matter.[n]"
+   "en": "In truth, you find us in the midst of a[n]certain matter.[n]"
   },
   {
    "id": "0001f1",
@@ -76,14 +76,14 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "や、やめてください！[n][c:610a00]にバラすのだけは・・・[n]",
-   "en": "P-Please, don't! Anything but telling[n][c:610a00]...[n]"
+   "en": "P-Please, don't! Anything but[n]telling [c:610a00]...[n]"
   },
   {
    "id": "0002a0",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "数学で赤点、[n]いわゆるレッドポイントを取った。[n]",
-   "en": "He got a red mark in mathematics. A failing[n]grade. What is known, in English, as a \"Red[n]Point.\"[n]"
+   "en": "He got a red mark in mathematics. What is[n]known, in English, as a \"Red Point.\"[n]"
   },
   {
    "id": "0002e5",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "みっちりマンツーマンで鍛えてもらうわ。[n]",
-   "en": "I'll have {CALL} drill you thoroughly,[n]one-on-one.[n]"
+   "en": "I'll have {CALL} drill you[n]thoroughly, one-on-one.[n]"
   },
   {
    "id": "00048f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょっと油断してただけなんです。[n][c:610a00]は信じてくれますよね？[n]",
-   "en": "I just let my guard down a little, that's all.[n]You believe me, don't you,[n][c:610a00]?[n]"
+   "en": "I just let my guard down a little,[n]that's all. You believe me, don't[n]you, [c:610a00]?[n]"
   },
   {
    "id": "0004e4",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "本当なんです、何かの間違いなんです。[n]",
-   "en": "It's true, I swear! There's been some kind of[n]mistake![n]"
+   "en": "It's true, I swear! There's been some kind[n]of mistake![n]"
   },
   {
    "id": "000839",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "巌流奥義、絶水妙剣の一太刀。[n]",
-   "en": "Secret art of Ganryuu. One stroke of Zessui[n]Myouken.[n]"
+   "en": "Secret art of Ganryuu. One stroke of[n]Zessui Myouken.[n]"
   },
   {
    "id": "000891",

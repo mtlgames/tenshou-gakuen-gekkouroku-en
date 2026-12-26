@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "[c:600100]くん！[n]東京行ったんじゃなかったっけ？[n]",
-   "en": "[c:600100]-kun! Didn't you go off to[n]Tokyo?[n]"
+   "en": "[c:600100]-kun! Didn't you go off[n]to Tokyo?[n]"
   },
   {
    "id": "000110",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "退魔に使う武器や道具を、[n]取り扱ってる店なんだ。[n]",
-   "en": "it's a shop that deals in weapons and tools for[n]exorcism.[n]"
+   "en": "it's a shop that deals in weapons and tools[n]for exorcism.[n]"
   },
   {
    "id": "00036d",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "なんでも良いから[n]ほら買い物して行きなよ！[n]",
-   "en": "Anything's fine, just c'mon and buy[n]something![n]"
+   "en": "Anything's fine, just c'mon and[n]buy something![n]"
   },
   {
    "id": "000419",
@@ -153,14 +153,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "盗み聞きするつもりは[n]なかったんですけど・・[n]",
-   "en": "We didn't mean to eavesdrop or anything,[n]but...[n]"
+   "en": "We didn't mean to eavesdrop or[n]anything, but...[n]"
   },
   {
    "id": "00051f",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "・・そう。[n]そんなこと話してたんだ・・[n]",
-   "en": "...I see. So that's what they were talking[n]about...[n]"
+   "en": "...I see. So that's what they were[n]talking about...[n]"
   },
   {
    "id": "00055c",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あんたらも来なよ。[n]うん、ごはん食べよう。[n]",
-   "en": "You two should come too. Yeah, let's all eat[n]together.[n]"
+   "en": "You two should come too. Yeah, let's all[n]eat together.[n]"
   },
   {
    "id": "000616",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、あたし幼なじみなんだけどさ。[n]",
-   "en": "See, he and I go way back. We grew up[n]together.[n]"
+   "en": "See, he and I go way back. We grew[n]up together.[n]"
   },
   {
    "id": "0007ec",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "いまごろなにしてんのかな、[n]あいつ・・[n]",
-   "en": "Wonder what that guy's up to right about[n]now...[n]"
+   "en": "Wonder what that guy's up to right[n]about now...[n]"
   },
   {
    "id": "000993",

@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "00016e",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし、普通の人を見下していたのかも[n]しれない。[n]",
-   "en": "Maybe I've been looking down on normal[n]people.[n]"
+   "en": "Maybe I've been looking down on[n]normal people.[n]"
   },
   {
    "id": "00069a",
@@ -202,21 +202,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから・・・由紀にもあんなこと[n]言っちゃったし・・・[n]",
-   "en": "That's why... I ended up saying that to Yuki,[n]too...[n]"
+   "en": "That's why... I ended up saying that to[n]Yuki, too...[n]"
   },
   {
    "id": "000747",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "多分、わたしはまた傷つけた・・・[n]あやまらなくっちゃ・・・[n]",
-   "en": "I probably hurt her again... I have to[n]apologize...[n]"
+   "en": "I probably hurt her again... I have[n]to apologize...[n]"
   },
   {
    "id": "000798",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし、普通の人を見下していたのかも[n]しれない。[n]",
-   "en": "Maybe I've been looking down on normal[n]people.[n]"
+   "en": "Maybe I've been looking down on[n]normal people.[n]"
   },
   {
    "id": "0007df",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "鬼王さえも倒す力を持っているのに、[n]",
-   "en": "You've even got the power to beat a Demon[n]King.[n]"
+   "en": "You've even got the power to beat a[n]Demon King.[n]"
   },
   {
    "id": "000928",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "似合わないこと、言っちゃいそうだよ。[n]",
-   "en": "You'll make me say something that's not like[n]me.[n]"
+   "en": "You'll make me say something that's not[n]like me.[n]"
   },
   {
    "id": "000af8",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうやってって・・・その・・・[n]",
-   "en": "What do you mean, how...? Well... you[n]know...[n]"
+   "en": "What do you mean, how...? Well...[n]you know...[n]"
   },
   {
    "id": "000d9b",

@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]①総額と残高[n]",
-   "en": "School Store (Sell)[n]1. Total and Funds[n]"
+   "en": "School Store (Sell) 1. Total and Funds[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000058",
@@ -35,13 +35,13 @@
    "id": "000110",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]②アイテムカテゴリー[n]",
-   "en": "School Store (Sell)[n]2. Item Categories[n]"
+   "en": "School Store (Sell) 2. Item Categories[n]"
   },
   {
    "id": "000145",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー左右：カテゴリー選択[n]",
-   "en": "Controls:[n]Left / Right buttons: Select category[n]"
+   "en": "Controls: Left / Right buttons: Select category[n]"
   },
   {
    "id": "000178",
@@ -65,19 +65,19 @@
    "id": "000267",
    "kind": "dlg",
    "jp": "それぞれの品物を[n]売却する時に選択します[n]",
-   "en": "Select one of them when you sell that kind of[n]item.[n]"
+   "en": "Select one of them when you sell that kind[n]of item.[n]"
   },
   {
    "id": "00029c",
    "kind": "dlg",
    "jp": "所持品売却時には、[n]",
-   "en": "When you sell from the Inventory, choose[n]from[n]"
+   "en": "When you sell from the Inventory,[n]choose from[n]"
   },
   {
    "id": "0002bc",
    "kind": "dlg",
    "jp": "武器／装備品／[n]回復系アイテム／攻撃系アイテム[n]",
-   "en": "Weapons / Gear / Healing Items / Attack[n]Items,[n]"
+   "en": "Weapons / Gear / Healing Items /[n]Attack Items,[n]"
   },
   {
    "id": "0002f7",
@@ -89,13 +89,13 @@
    "id": "000339",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]③アイテム番号と総数[n]",
-   "en": "School Store (Sell)[n]3. Item Number and Total[n]"
+   "en": "School Store (Sell) 3. Item Number and Total[n]"
   },
   {
    "id": "00036e",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000389",
@@ -107,13 +107,13 @@
    "id": "0003dd",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]④アイテム一覧[n]",
-   "en": "School Store (Sell)[n]4. Item List[n]"
+   "en": "School Store (Sell) 4. Item List[n]"
   },
   {
    "id": "00040c",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]品物選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select item[n]"
+   "en": "Controls: Up / Down buttons: Select item[n]"
   },
   {
    "id": "000443",
@@ -131,7 +131,7 @@
    "id": "0004a5",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]⑤売るアイテム一覧[n]",
-   "en": "School Store (Sell)[n]5. List of Items to Sell[n]"
+   "en": "School Store (Sell) 5. List of Items to Sell[n]"
   },
   {
    "id": "0004d8",
@@ -143,7 +143,7 @@
    "id": "00050d",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]アイテム選択・個数選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select item, select[n]quantity[n]"
+   "en": "Controls: Up / Down buttons: Select item,[n]select quantity[n]"
   },
   {
    "id": "000552",
@@ -155,7 +155,7 @@
    "id": "0005a7",
    "kind": "dlg",
    "jp": "なお、装備中の武器は[n]売却することができません[n]",
-   "en": "Note that you cannot sell a weapon that is[n]equipped.[n]"
+   "en": "Note that you cannot sell a weapon that[n]is equipped.[n]"
   },
   {
    "id": "000604",

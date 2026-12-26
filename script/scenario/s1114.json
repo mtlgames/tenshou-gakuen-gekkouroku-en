@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いや、僕こそゴメン。[n]なんだか八つ当たりみたいになって。[n]",
-   "en": "No, I'm the one who should be sorry. I'm[n]afraid I rather took it out on you.[n]"
+   "en": "No, I'm the one who should be sorry. I took[n]my frustration out on you.[n]"
   },
   {
    "id": "0000e4",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーが光にあやまってるよ。[n]めっずらしいーー[n]",
-   "en": "Mitchy's saying sorry to Hikaru! That's sooo[n]rare![n]"
+   "en": "Mitchy's saying sorry to Hikaru! That's[n]sooo rare![n]"
   },
   {
    "id": "000147",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーい、先生がー[n]様子を見にいったときにはー[n]",
-   "en": "Yeees! When Teacher went to see how he was[n]doooing,[n]"
+   "en": "Yeees! When Teacher went to see how he[n]was doooing,[n]"
   },
   {
    "id": "00037b",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "でも、もう一時間以上待ってるぞ。[n]",
-   "en": "Even so, we have been waiting for over an[n]hour.[n]"
+   "en": "Even so, we have been waiting for over[n]an hour.[n]"
   },
   {
    "id": "0003f4",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]おまえ見てこいよ。[n]",
-   "en": "Hey, [c:610100]. Go take a look,[n]dude.[n]"
+   "en": "Hey, [c:610100]. Go take a[n]look, dude.[n]"
   },
   {
    "id": "00046e",
@@ -160,21 +160,21 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ついに、われら映画研究部の努力の[n]結晶がついにベールを脱ぐときがきた！[n]",
-   "en": "At long last, the time has come to unveil the[n]fruits of our Film Club's blood, sweat, and[n]tears![n]"
+   "en": "At long last, the time has come to unveil[n]the fruits of our Film Club's blood, sweat,[n]and tears![n]"
   },
   {
    "id": "000584",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "タイトルは[n]『聖なる闇にささやくものの侵入』！[n]",
-   "en": "Its title: 'Invasion of the Whisperer in Holy[n]Darkness'![n]"
+   "en": "Its title: 'Invasion of the Whisperer in[n]Holy Darkness'![n]"
   },
   {
    "id": "0005c9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "近日公開、乞うご期・・・・・[n]",
-   "en": "Coming soon to a screen near you! Do not[n]miss...[n]"
+   "en": "Coming soon to a screen near you! Do[n]not miss...[n]"
   },
   {
    "id": "0005fd",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よーーし、[n]じゃあーー先生、ふんぱつしてーー[n]",
-   "en": "Okaaay! In that case, Teacher's going to[n]splurge[n]"
+   "en": "Okaaay! In that case, Teacher's going[n]to splurge[n]"
   },
   {
    "id": "0006da",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、そっち支えて・・・[n]",
-   "en": "[c:610f00], hold him up on that[n]side...[n]"
+   "en": "[c:610f00], hold him up on[n]that side...[n]"
   },
   {
    "id": "000804",

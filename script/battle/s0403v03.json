@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よしっと、これで掃除は終わったかな？[n]",
-   "en": "Aaand done! Guess that's the trash taken out,[n]huh?[n]"
+   "en": "Aaand done! Guess that's the trash taken[n]out, huh?[n]"
   },
   {
    "id": "000056",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それに、先ほどのあの強い邪気は[n]この程度の小物ではないはず。[n]",
-   "en": "Besides, that powerful malice we felt earlier[n]cannot have come from small fry such as[n]these.[n]"
+   "en": "Besides, that powerful malice we felt[n]earlier cannot have come from small fry[n]such as these.[n]"
   },
   {
    "id": "000150",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "南宮くん！[n]このままでは全滅します。[n]",
-   "en": "Nanguu-kun! At this rate, we'll all be wiped[n]out![n]"
+   "en": "Nanguu-kun! At this rate, we'll all be[n]wiped out![n]"
   },
   {
    "id": "0003cb",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "頼む。ここは、僕が食い止める。[n]戻って郷司様に知らせてくれ！[n]",
-   "en": "Please. I'll hold him off here. Go back and tell[n]Chief-sama![n]"
+   "en": "Please. I'll hold him off here. Go back and[n]tell Chief-sama![n]"
   },
   {
    "id": "0004ad",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "boy",
    "jp": "でも、いつまでもつのかなぁ？[n]",
-   "en": "But I wonderrr, how long can you keep it[n]uuup?[n]"
+   "en": "But I wonderrr, how long can you keep[n]it uuup?[n]"
   },
   {
    "id": "00059e",

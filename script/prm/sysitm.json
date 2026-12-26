@@ -11,7 +11,7 @@
    "id": "00232f",
    "kind": "item",
    "jp": "霊木刀",
-   "en": "Spirit Wood Sword"
+   "en": "Spiritwood Sword"
   },
   {
    "id": "002336",
@@ -155,7 +155,7 @@
    "id": "00243f",
    "kind": "item",
    "jp": "無銘の太刀",
-   "en": "Nameless Tachi"
+   "en": "Unsigned Tachi"
   },
   {
    "id": "00244a",
@@ -251,7 +251,7 @@
    "id": "0024ff",
    "kind": "item",
    "jp": "秘節棍・羅刹改",
-   "en": "Rakshasa Cue Kai"
+   "en": "Refined Rakshasa Cue"
   },
   {
    "id": "00250e",
@@ -293,7 +293,7 @@
    "id": "002538",
    "kind": "item",
    "jp": "緋龍の直刀",
-   "en": "Red Dragon Sword"
+   "en": "Scarlet Dragon Sword"
   },
   {
    "id": "002543",
@@ -305,7 +305,7 @@
    "id": "00254c",
    "kind": "item",
    "jp": "無銘の大太刀",
-   "en": "Nameless Oodachi"
+   "en": "Unsigned Oodachi"
   },
   {
    "id": "002559",
@@ -341,7 +341,7 @@
    "id": "00258c",
    "kind": "item",
    "jp": "子狐丸・影",
-   "en": "Dark Kogitsunemaru"
+   "en": "Shadow Kogitsunemaru"
   },
   {
    "id": "002598",
@@ -437,19 +437,19 @@
    "id": "002619",
    "kind": "item",
    "jp": "大玄翁棍",
-   "en": "Great Sledge Club"
+   "en": "Great Sledgehammer"
   },
   {
    "id": "002622",
    "kind": "item",
    "jp": "大玄翁棍",
-   "en": "Great Sledge Club"
+   "en": "Great Sledgehammer"
   },
   {
    "id": "00262b",
    "kind": "item",
    "jp": "大玄翁棍",
-   "en": "Great Sledge Club"
+   "en": "Great Sledgehammer"
   },
   {
    "id": "002634",
@@ -461,7 +461,7 @@
    "id": "002639",
    "kind": "item",
    "jp": "五爪の龍笛",
-   "en": "Five-Claw Ryuuteki"
+   "en": "Five-Claw Dragon Flute"
   },
   {
    "id": "002644",
@@ -509,7 +509,7 @@
    "id": "002689",
    "kind": "item",
    "jp": "体練天石",
-   "en": "Heaven Vigor Stone"
+   "en": "Heavenly Vigor Stone"
   },
   {
    "id": "002692",
@@ -533,7 +533,7 @@
    "id": "0026ab",
    "kind": "item",
    "jp": "霊翔天石",
-   "en": "Heaven Gen Stone"
+   "en": "Heavenly Gen Stone"
   },
   {
    "id": "0026b4",
@@ -605,13 +605,13 @@
    "id": "00273b",
    "kind": "item",
    "jp": "雨露の首飾り",
-   "en": "Rain Dew Necklace"
+   "en": "Rain and Dew Necklace"
   },
   {
    "id": "002748",
    "kind": "item",
    "jp": "飛燕のブレス",
-   "en": "Swallow Bracelet"
+   "en": "Flying Swallow Bracelet"
   },
   {
    "id": "002755",
@@ -881,7 +881,7 @@
    "id": "00297d",
    "kind": "item",
    "jp": "スコープサイト",
-   "en": "Scope Sight"
+   "en": "Telescopic Sight"
   },
   {
    "id": "00298c",
@@ -941,7 +941,7 @@
    "id": "0029f9",
    "kind": "item",
    "jp": "スコープサイト",
-   "en": "Scope Sight"
+   "en": "Telescopic Sight"
   },
   {
    "id": "002a08",
@@ -1001,7 +1001,7 @@
    "id": "002a7f",
    "kind": "item",
    "jp": "バインドリング",
-   "en": "Bind Ring"
+   "en": "Binding Ring"
   },
   {
    "id": "002a8e",
@@ -1085,7 +1085,7 @@
    "id": "002b1d",
    "kind": "item",
    "jp": "万能神湯",
-   "en": "Divine Cure-All"
+   "en": "Divine Cure-All Tonic"
   },
   {
    "id": "002b26",
@@ -1493,13 +1493,13 @@
    "id": "002dcb",
    "kind": "desc",
    "jp": "邪を祓い鎮め、封じる木刀　主人公用",
-   "en": "Wooden sword to quell[n]and seal evil. For the hero"
+   "en": "Sword to exorcise, quell[n]and seal evil. For the hero"
   },
   {
    "id": "002dee",
    "kind": "desc",
    "jp": "霊威が宿る神霊の依りつかれる杖　主人公用",
-   "en": "Staff in which a divine[n]spirit dwells. For the hero"
+   "en": "Mystic staff that hosts a[n]divine spirit. For the hero"
   },
   {
    "id": "002e17",
@@ -1523,7 +1523,7 @@
    "id": "002e7e",
    "kind": "desc",
    "jp": "繊維強化プラスチックで編んだグローブ　結崎用",
-   "en": "Gloves of woven fiberglass[n]plastic. For Yuuzaki"
+   "en": "Gloves of fiber-reinforced[n]plastic. For Yuuzaki"
   },
   {
    "id": "002eab",
@@ -1541,7 +1541,7 @@
    "id": "002f01",
    "kind": "desc",
    "jp": "竜の首に巻かれていたといわれる布　結崎用",
-   "en": "Cloth said to come from a[n]dragon's neck. For Yuuzaki"
+   "en": "Cloth said to have bound a[n]dragon's neck. For Yuuzaki"
   },
   {
    "id": "002f2a",
@@ -1571,7 +1571,7 @@
    "id": "002fcc",
    "kind": "desc",
    "jp": "必ず相手を死に至らしめるという凶弾　館脇用",
-   "en": "Cruel bullet said to kill[n]without fail. For Tatewaki"
+   "en": "Deadly bullet said to kill[n]without fail. For Tatewaki"
   },
   {
    "id": "002ff7",
@@ -1583,7 +1583,7 @@
    "id": "003020",
    "kind": "desc",
    "jp": "生死を司る神の力が込められた魔弾　館脇用",
-   "en": "Bullet of the god of life[n]and death. For Tatewaki"
+   "en": "Magic bullet of the life and[n]death god. For Tatewaki"
   },
   {
    "id": "003049",
@@ -1619,19 +1619,19 @@
    "id": "0030f0",
    "kind": "desc",
    "jp": "トランプの起源といわれるカード　天草用",
-   "en": "Said to be the first playing[n]cards. For Amakusa"
+   "en": "Said to be where playing[n]cards began. For Amakusa"
   },
   {
    "id": "003117",
    "kind": "desc",
    "jp": "銘が削り取られている太刀　剣持用",
-   "en": "Tachi, its maker's name[n]filed off. For Kenmochi"
+   "en": "Tachi, maker's signature[n]filed off. For Kenmochi"
   },
   {
    "id": "003138",
    "kind": "desc",
    "jp": "大阪正宗と評される二代目国貞の名刀　剣持用",
-   "en": "Kunisada II's 'Osaka[n]Masamune'. For Kenmochi"
+   "en": "By Kunisada II, the 'Osaka[n]Masamune'. For Kenmochi"
   },
   {
    "id": "003163",
@@ -1643,7 +1643,7 @@
    "id": "003184",
    "kind": "desc",
    "jp": "十ニ代目兼定が鍛えた二つ胴の大業物　剣持用",
-   "en": "Kanesada XII's best: it cuts[n]two bodies. For Kenmochi"
+   "en": "Kanesada XII's two-body[n]cutter. For Kenmochi"
   },
   {
    "id": "0031af",
@@ -1709,7 +1709,7 @@
    "id": "003319",
    "kind": "desc",
    "jp": "百年戦争で英国を勝利に導いた長弓　深山木用",
-   "en": "Longbow of the Hundred[n]Years' War. For Miyamagi"
+   "en": "English longbow, Hundred[n]Years' War. For Miyamagi"
   },
   {
    "id": "003344",
@@ -1721,13 +1721,13 @@
    "id": "003371",
    "kind": "desc",
    "jp": "幾重にも節がわかれる改良型のキュー　京羅樹用",
-   "en": "Improved cue with joint[n]upon joint. For Kyouragi"
+   "en": "Refined cue in many[n]sections. For Kyouragi"
   },
   {
    "id": "00339e",
    "kind": "desc",
    "jp": "静型といわれる反りのない大薙刀　南宮用",
-   "en": "Great naginata, uncurved[n]'still' type. For Nanguu"
+   "en": "Great naginata, straight[n]Shizuka type. For Nanguu"
   },
   {
    "id": "0033c5",
@@ -1739,19 +1739,19 @@
    "id": "0033f0",
    "kind": "desc",
    "jp": "鎌倉時代に活躍した刀工兼光の大薙刀　南宮用",
-   "en": "Naginata by Kanemitsu of[n]Kamakura. For Nanguu"
+   "en": "Kamakura-era naginata by[n]Kanemitsu. For Nanguu"
   },
   {
    "id": "00341b",
    "kind": "desc",
    "jp": "刀身の横に破魔の梵字が刻まれた大薙刀　南宮用",
-   "en": "Naginata etched with holy[n]Sanskrit. For Nanguu"
+   "en": "Naginata etched with a[n]Sanskrit ward. For Nanguu"
   },
   {
    "id": "003448",
    "kind": "desc",
    "jp": "刃渡り一尺五寸ほどの無銘の直刀　仁科用",
-   "en": "Nameless straight sword,[n]18-inch blade. For Nishina"
+   "en": "Unsigned straight sword,[n]18-inch blade. For Nishina"
   },
   {
    "id": "00346f",
@@ -1769,7 +1769,7 @@
    "id": "0034bf",
    "kind": "desc",
    "jp": "空気の摩擦熱で発火する仕掛け手裏剣　仁科用",
-   "en": "Trick shuriken lit by the[n]friction of air. For Nishina"
+   "en": "Trick shuriken that ignites[n]by air friction. For Nishina"
   },
   {
    "id": "0034ea",
@@ -1787,7 +1787,7 @@
    "id": "003538",
    "kind": "desc",
    "jp": "上品な刃文を持つ刀身３尺の大太刀　水間谷用",
-   "en": "Elegantly tempered 3-foot[n]oodachi. For Mimatani"
+   "en": "Three-foot oodachi, fine[n]temper line. For Mimatani"
   },
   {
    "id": "003563",
@@ -1817,19 +1817,19 @@
    "id": "0035fa",
    "kind": "desc",
    "jp": "荒ぶる妖獣の力を込めた勾玉",
-   "en": "Magatama that holds the[n]power of a raging beast"
+   "en": "Magatama with the power[n]of a raging demon beast"
   },
   {
    "id": "003615",
    "kind": "desc",
    "jp": "荒ぶる妖獣の力を込めた勾玉",
-   "en": "Magatama that holds the[n]power of a raging beast"
+   "en": "Magatama with the power[n]of a raging demon beast"
   },
   {
    "id": "003630",
    "kind": "desc",
    "jp": "荒ぶる妖獣の力を込めた勾玉",
-   "en": "Magatama that holds the[n]power of a raging beast"
+   "en": "Magatama with the power[n]of a raging demon beast"
   },
   {
    "id": "00364b",
@@ -1889,19 +1889,19 @@
    "id": "00377a",
    "kind": "desc",
    "jp": "禍々しい霊気をまとった豪胆な造りの双刀",
-   "en": "Boldly made twin swords[n]cloaked in a sinister aura"
+   "en": "Twin swords of bold make,[n]cloaked in a sinister aura"
   },
   {
    "id": "0037a1",
    "kind": "desc",
    "jp": "禍々しい霊気をまとった豪胆な造りの双刀",
-   "en": "Boldly made twin swords[n]cloaked in a sinister aura"
+   "en": "Twin swords of bold make,[n]cloaked in a sinister aura"
   },
   {
    "id": "0037c8",
    "kind": "desc",
    "jp": "禍々しい霊気をまとった豪胆な造りの双刀",
-   "en": "Boldly made twin swords[n]cloaked in a sinister aura"
+   "en": "Twin swords of bold make,[n]cloaked in a sinister aura"
   },
   {
    "id": "0037ef",
@@ -1925,7 +1925,7 @@
    "id": "003840",
    "kind": "desc",
    "jp": "先端に赤い紅が付いている純白のキセル",
-   "en": "Pure white pipe with red[n]rouge on its tip"
+   "en": "Pure white pipe with a[n]touch of rouge on its tip"
   },
   {
    "id": "003865",
@@ -1937,7 +1937,7 @@
    "id": "003884",
    "kind": "desc",
    "jp": "村正を凌ぐといわれる嫡子・正重の鍛えた刀",
-   "en": "Sword by Masashige, heir[n]said to surpass Muramasa"
+   "en": "By Masashige, the heir[n]said to surpass Muramasa"
   },
   {
    "id": "0038ad",
@@ -1955,7 +1955,7 @@
    "id": "003903",
    "kind": "desc",
    "jp": "天魔が使う刀で人が持つと呪われる",
-   "en": "Tenma's sword that curses[n]any human who holds it"
+   "en": "Tenma sword that curses[n]any human who holds it"
   },
   {
    "id": "00392e",
@@ -1967,7 +1967,7 @@
    "id": "00394d",
    "kind": "desc",
    "jp": "装備者の体力を上昇させる聖石",
-   "en": "Holy stone that raises the[n]wearer's HP."
+   "en": "Holy stone that raises the[n]bearer's HP"
   },
   {
    "id": "00396a",
@@ -1997,13 +1997,13 @@
    "id": "0039f8",
    "kind": "desc",
    "jp": "装備者の初期験力を大幅に上昇させる真石",
-   "en": "True stone. Greatly raises[n]the bearer's starting gen"
+   "en": "True stone that greatly[n]raises the starting gen"
   },
   {
    "id": "003a1f",
    "kind": "desc",
    "jp": "装備者の初期験力を飛躍的に上昇させる天の石",
-   "en": "Heavenly stone that vastly[n]raises one's starting gen"
+   "en": "Heavenly stone. Vastly[n]raises the starting gen"
   },
   {
    "id": "003a4a",
@@ -2105,7 +2105,7 @@
    "id": "003ca6",
    "kind": "desc",
    "jp": "幸運を呼ぶといわれるストラップ",
-   "en": "Strap said to bring good[n]luck"
+   "en": "Strap said to bring[n]good luck"
   },
   {
    "id": "003cc5",
@@ -2153,19 +2153,19 @@
    "id": "003dda",
    "kind": "desc",
    "jp": "集中力を高めクリティカルを狙うたすき",
-   "en": "Sash that heightens focus[n]to aim for critical hits"
+   "en": "Sash that heightens focus[n]for critical hits"
   },
   {
    "id": "003dff",
    "kind": "desc",
    "jp": "集中力を研ぎ澄まし、一撃を繰り出すたすき",
-   "en": "Sash that hones focus to[n]deliver a single strike"
+   "en": "Sash that hones focus for[n]one decisive strike"
   },
   {
    "id": "003e28",
    "kind": "desc",
    "jp": "臨界まで気を高め、とどめを狙うたすき",
-   "en": "Sash that brings spirit to[n]the brink to finish a foe"
+   "en": "Sash that builds spirit to[n]its peak to finish a foe"
   },
   {
    "id": "003e4d",
@@ -2177,13 +2177,13 @@
    "id": "003e78",
    "kind": "desc",
    "jp": "移動力を少し増加させるアンクレット",
-   "en": "Anklet that slightly raises[n]movement"
+   "en": "Anklet that slightly[n]raises movement"
   },
   {
    "id": "003e9b",
    "kind": "desc",
    "jp": "移動力を増加させるアンクレット",
-   "en": "Anklet that raises[n]movement"
+   "en": "Anklet that[n]raises movement"
   },
   {
    "id": "003eba",
@@ -2207,7 +2207,7 @@
    "id": "003f2d",
    "kind": "desc",
    "jp": "火属性の美しいピジョンブラッドの襟章",
-   "en": "Beautiful pigeon-blood[n]lapel pin. Fire element"
+   "en": "Beautiful pigeon's blood[n]ruby pin. Fire element"
   },
   {
    "id": "003f52",
@@ -2243,7 +2243,7 @@
    "id": "004007",
    "kind": "desc",
    "jp": "防衛力と感応力を上昇させるカフス　館脇用",
-   "en": "Cuffs that raise Defense[n]and Sense. For Tatewaki"
+   "en": "Cuff links: raise Defense[n]and Sense. For Tatewaki"
   },
   {
    "id": "004030",
@@ -2303,13 +2303,13 @@
    "id": "0041a9",
    "kind": "desc",
    "jp": "運と毒耐性を上昇させるバングル　若林用",
-   "en": "Raises Luck, resists poison.[n]For Wakabayashi"
+   "en": "Bangle: raises Luck, resists[n]poison. For Wakabayashi"
   },
   {
    "id": "0041d0",
    "kind": "desc",
    "jp": "感応力と麻痺耐を上昇させるメガネ　鷹取用",
-   "en": "Raises Sense, resists[n]paralysis. For Takatori"
+   "en": "Glasses: raise Sense, resist[n]paralysis. For Takatori"
   },
   {
    "id": "0041f9",
@@ -2453,7 +2453,7 @@
    "id": "0044e4",
    "kind": "desc",
    "jp": "真新しい傷で文字が読めない白金の認識票",
-   "en": "Platinum tag, unreadable[n]under fresh scratches"
+   "en": "Platinum tag, its text lost[n]under fresh scratches"
   },
   {
    "id": "00450b",
@@ -2699,13 +2699,13 @@
    "id": "004b51",
    "kind": "desc",
    "jp": "風を招き従え、大ダメージを与える　対象：複数",
-   "en": "Bends wind to deal heavy[n]damage. Target: group"
+   "en": "Wields wind for heavy[n]damage. Target: group"
   },
   {
    "id": "004b7e",
    "kind": "desc",
    "jp": "火炎攻撃でダメージを与える　対象：単体",
-   "en": "Attacks with flames that[n]deal damage. Target: one"
+   "en": "Deals damage with flames.[n]Target: one"
   },
   {
    "id": "004ba5",
@@ -2723,7 +2723,7 @@
    "id": "004bfd",
    "kind": "desc",
    "jp": "炎を焦し従え、大ダメージを与える　対象：複数",
-   "en": "Bends flames to deal heavy[n]damage. Target: group"
+   "en": "Wields flames for heavy[n]damage. Target: group"
   },
   {
    "id": "004c2a",
@@ -2747,7 +2747,7 @@
    "id": "004cb1",
    "kind": "desc",
    "jp": "地を砕き従え、大ダメージを与える　対象：複数",
-   "en": "Bends earth to deal heavy[n]damage. Target: group"
+   "en": "Shatters earth for heavy[n]damage. Target: group"
   },
   {
    "id": "004cde",
@@ -2771,7 +2771,7 @@
    "id": "004d61",
    "kind": "desc",
    "jp": "雷を発し従え、大ダメージを与える　対象：複数",
-   "en": "Bends bolts to deal heavy[n]damage. Target: group"
+   "en": "Wields lightning for heavy[n]damage. Target: group"
   },
   {
    "id": "004d8e",
@@ -2783,7 +2783,7 @@
    "id": "004dbb",
    "kind": "desc",
    "jp": "沼が敵を蝕み、大ダメージを与える　対象：単体",
-   "en": "A bog eats at a foe for[n]heavy damage. Target: one"
+   "en": "A bog engulfs a foe for[n]heavy damage. Target: one"
   },
   {
    "id": "004de8",
@@ -2795,7 +2795,7 @@
    "id": "004e13",
    "kind": "desc",
    "jp": "水を引き従え、大ダメージを与える　対象：複数",
-   "en": "Bends water to deal heavy[n]damage. Target: group"
+   "en": "Wields water for heavy[n]damage. Target: group"
   },
   {
    "id": "004e40",
@@ -2849,7 +2849,7 @@
    "id": "004f74",
    "kind": "desc",
    "jp": "部隊長の指揮範囲を広げる扇　対象：単体",
-   "en": "Fan that extends a leader's[n]command. Target: one"
+   "en": "Fan that extends a leader's[n]reach. Target: one"
   },
   {
    "id": "004f9b",
@@ -2861,7 +2861,7 @@
    "id": "004fc4",
    "kind": "desc",
    "jp": "対象の攻撃回数を増やす霊薬　対象：単体",
-   "en": "Elixir that adds extra[n]attacks. Target: one"
+   "en": "Elixir that raises attack[n]count. Target: one"
   },
   {
    "id": "004feb",
@@ -2873,25 +2873,25 @@
    "id": "005018",
    "kind": "desc",
    "jp": "敵がアイテムを落とし易くなる宝玉　対象：全体",
-   "en": "Gem that makes foes drop[n]more items. Target: all"
+   "en": "Gem that raises item drop[n]chances. Target: all"
   },
   {
    "id": "005045",
    "kind": "desc",
    "jp": "使用者の修練値が増加する福袋　対象：単体",
-   "en": "Lucky bag that raises the[n]user's training. Target: one"
+   "en": "Lucky bag that raises[n]Training. Target: one"
   },
   {
    "id": "00506e",
    "kind": "desc",
    "jp": "所持者の戦闘不能を一度だけ回避する形代",
-   "en": "Effigy that saves its holder[n]from a knockout, once"
+   "en": "Effigy that saves its holder[n]from one knockout"
   },
   {
    "id": "005095",
    "kind": "desc",
    "jp": "対象を強く突き飛ばす鉾　対象：単体",
-   "en": "Spear that thrusts a target[n]far back. Target: one"
+   "en": "Spear that knocks a target[n]far back. Target: one"
   },
   {
    "id": "0050b8",
@@ -2945,7 +2945,7 @@
    "id": "005206",
    "kind": "desc",
    "jp": "対象の属性を一時的に無に変える　対象：単体",
-   "en": "Changes element to none[n]for a time. Target: one"
+   "en": "Changes element to None[n]for a time. Target: one"
   }
  ]
 }

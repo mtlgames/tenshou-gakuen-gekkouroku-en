@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしも、単語帳見終わったら[n]寮に戻って自習室で勉強するつもり。[n]",
-   "en": "Once I'm done with these cards, I'm going[n]back to the dorm to use the study room[n]myself.[n]"
+   "en": "Once I'm done with these cards, I'm[n]going back to the dorm to use the study[n]room myself.[n]"
   },
   {
    "id": "000329",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]がここで勉強するって[n]いうなら自由にしてもいいわよ。[n]",
-   "en": "...so if you want to study here,[n][c:610300], go ahead. Suit[n]yourself.[n]"
+   "en": "...so if you want to study here,[n][c:610300], go ahead.[n]Suit yourself.[n]"
   },
   {
    "id": "000541",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん、験力に目覚めて[n]それで、天照館の執行部に入ったんだ。[n]",
-   "en": "Huh. So your gen power awakened, and that's[n]how you got into Tenshoukan's Executive[n]Committee.[n]"
+   "en": "Huh. So your gen power awakened, and[n]that's how you got into Tenshoukan's[n]Executive Committee.[n]"
   },
   {
    "id": "0006ea",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは、わたしがやるべきことの[n]ためにここにいる。[n]",
-   "en": "I'm here because there's something I have to[n]do.[n]"
+   "en": "I'm here because there's something I have[n]to do.[n]"
   },
   {
    "id": "000877",

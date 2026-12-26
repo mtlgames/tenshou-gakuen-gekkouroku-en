@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "あらこんにちは。[n]よく会うわね。[n]",
-   "en": "Oh, hello! We sure do run into each other a[n]lot![n]"
+   "en": "Oh, hello! We sure do run into each other[n]a lot![n]"
   },
   {
    "id": "000051",
@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "無理はだめよ。[c:600000]くんも。[n]",
-   "en": "Now, don't you push yourself! You too,[n][c:600000]-kun![n]"
+   "en": "Now, don't you push yourself! You[n]too, [c:600000]-kun![n]"
   },
   {
    "id": "000148",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "最近、天魔がよく出てくる[n]らしいけど・・[n]",
-   "en": "I hear the tenma have been turning up a lot[n]lately...[n]"
+   "en": "I hear the tenma have been turning up a[n]lot lately...[n]"
   },
   {
    "id": "000187",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・なんだか天照館の先生は[n]優しいっすね。[n]",
-   "en": "...Man, the teachers at Tenshoukan are so[n]nice.[n]"
+   "en": "...Man, the teachers at Tenshoukan are[n]so nice.[n]"
   },
   {
    "id": "00021e",

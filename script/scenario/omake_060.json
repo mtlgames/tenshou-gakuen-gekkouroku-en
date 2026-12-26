@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よぉ、[c:610100]。ここにいたのか。[n]",
-   "en": "Hey, [c:610100]. So this is where[n]you were.[n]"
+   "en": "Hey, [c:610100]. So this is where[n]you were, huh?[n]"
   },
   {
    "id": "00005a",
@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前も知ってるだろう、うちの親父の[n]厳しいこと。[n]",
-   "en": "You know how strict my old man is, right?[n]"
+   "en": "You know how strict my old man is.[n]"
   },
   {
    "id": "0000c7",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれって験力を発現させるための[n]修行だったんだなぁ。[n]",
-   "en": "but all that was training to bring out my gen[n]power.[n]"
+   "en": "but all that was training to bring out my[n]gen power.[n]"
   },
   {
    "id": "00014b",
@@ -76,21 +76,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは験力の発現が当たり前の[n]ことのように要求されていた。[n]",
-   "en": "Me, they expected my gen power to show up[n]like it was the most natural thing in the[n]world.[n]"
+   "en": "Me, they expected my gen power to show[n]up like it was the most natural thing in[n]the world.[n]"
   },
   {
    "id": "0002f4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "結崎家は六年前の天魔との戦いで[n]天照郷を離れ月詠側に付くことになった。[n]",
-   "en": "After the battle with the tenma six years ago,[n]my family left Tenshou Village and sided with[n]Tsukuyomi.[n]"
+   "en": "After the battle with the tenma six years ago,[n]my family left Tenshou Village and sided[n]with Tsukuyomi.[n]"
   },
   {
    "id": "000351",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから、結果を出すことを[n][r:2:ことさら]殊更に要求されてたんだ。[n]",
-   "en": "So they were extra hard on me about getting[n]results.[n]"
+   "en": "So they were extra hard on me about[n]getting results.[n]"
   },
   {
    "id": "0003a9",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから、いつまでも一人前扱いしない[n]親父に反発もした。[n]",
-   "en": "That's why I fought with my old man, too. He[n]never would treat me like I could pull my own[n]weight.[n]"
+   "en": "That's why I fought with my old man, too. He[n]never would treat me like I could pull my[n]own weight.[n]"
   },
   {
    "id": "000443",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、いいか。[n]おれにも見えたもんな。[n]",
-   "en": "Eh, whatever. At least I can see it now, too.[n]"
+   "en": "Eh, whatever. I can finally see what I'm[n]fighting for, too.[n]"
   },
   {
    "id": "000900",
@@ -265,21 +265,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、いいか。[n]おれにも見えたもんな。[n]",
-   "en": "Eh, whatever. At least I can see it now, too.[n]"
+   "en": "Eh, whatever. I can finally see what I'm[n]fighting for, too.[n]"
   },
   {
    "id": "0009df",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今度はおれが守ってやるさ、[n]",
-   "en": "From now on, I'll be the one doing the[n]protecting.[n]"
+   "en": "From now on, I'll be the one doing[n]the protecting.[n]"
   },
   {
    "id": "000a11",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、[n]お前も夕もいっしょにな。[n]",
-   "en": "I'll look after you and Yuu both,[n][c:610100].[n]"
+   "en": "I'll look after you and Yuu[n]both, [c:610100].[n]"
   },
   {
    "id": "000a47",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれにも見えたもんな。[n]",
-   "en": "At least I can see it now, too.[n]"
+   "en": "I can finally see what I'm fighting for, too.[n]"
   },
   {
    "id": "000b04",
@@ -335,21 +335,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれにも見えたもんな。[n]",
-   "en": "At least I can see it now, too.[n]"
+   "en": "I can finally see what I'm fighting for, too.[n]"
   },
   {
    "id": "000bd4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今度はおれが守ってやるさ、[n]",
-   "en": "From now on, I'll be the one doing the[n]protecting.[n]"
+   "en": "From now on, I'll be the one doing[n]the protecting.[n]"
   },
   {
    "id": "000c06",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、[n]お前も夕もいっしょにな。[n]",
-   "en": "I'll look after you and Yuu both,[n][c:610100].[n]"
+   "en": "I'll look after you and Yuu[n]both, [c:610100].[n]"
   },
   {
    "id": "000c3c",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "親がいるのはありがたいことだって。[n]ちゃんとわかってるよ。[n]",
-   "en": "I'm lucky to have parents at all. I get that, for[n]real.[n]"
+   "en": "I'm lucky to have parents at all. I get that,[n]for real.[n]"
   },
   {
    "id": "000ceb",

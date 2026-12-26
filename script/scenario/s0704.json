@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "age",
    "jp": "周囲の封鎖完了してます。もともと[n]人気がないところですから楽でしたね。[n]",
-   "en": "The area is fully sealed off. There's never[n]anyone around here anyway, so it was easy[n]work.[n]"
+   "en": "The area is fully sealed off. There's never[n]anyone around here anyway, so it was[n]easy work.[n]"
   },
   {
    "id": "0000e5",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "地の力、地脈の吹き出るポイント。[n]風水で言う[r:2:りゅうけつ]龍穴があることが多い。[n]",
-   "en": "...are often points where the earth's energy[n]gushes from its veins. In feng shui, a \"dragon's[n]lair.\"[n]"
+   "en": "...are often points where the earth's energy[n]gushes from its veins. In feng shui, a[n]\"dragon's lair.\"[n]"
   },
   {
    "id": "000299",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "age",
    "jp": "では、天魔たちは龍穴から生まれると？[n]",
-   "en": "Then tenma are born from these dragon's[n]lairs?[n]"
+   "en": "Then tenma are born from these[n]dragon's lairs?[n]"
   },
   {
    "id": "00031e",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "天魔たちがどうやって現れるのかは[n]いまだによくわかっていない。[n]",
-   "en": "We still know very little about how tenma[n]manifest.[n]"
+   "en": "We still know very little about how[n]tenma manifest.[n]"
   },
   {
    "id": "000393",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "途中のサービスエリアですませておいて[n]よかったわ。[n]",
-   "en": "Good thing I went at the rest stop on the way[n]here.[n]"
+   "en": "Good thing I went at the rest stop on the[n]way here.[n]"
   },
   {
    "id": "0004d7",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "格好良くヘリで登場とか、[r:2:ゆうずう]融通を利かす[n]ってわけにはいかんのんかいな？[n]",
-   "en": "Couldn't you bend the rules a little and let us[n]make a cool entrance by helicopter or[n]somethin'?[n]"
+   "en": "Couldn't you bend the rules a little and[n]let us make a cool entrance by helicopter[n]or somethin'?[n]"
   },
   {
    "id": "00060a",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ホラーハウス前までは、全員で入る。[n]リーダー役は操に任す。[n]",
-   "en": "You all go in together, far as the front of the[n]Horror House. Misao, I'm puttin' you in[n]charge.[n]"
+   "en": "You all go in together, far as the front of[n]the Horror House. Misao, I'm puttin' you[n]in charge.[n]"
   },
   {
    "id": "000849",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "心がこもってない台詞ね。[n]",
-   "en": "You could at least try to sound like you mean[n]it.[n]"
+   "en": "You could at least try to sound like you[n]mean it.[n]"
   },
   {
    "id": "000a17",

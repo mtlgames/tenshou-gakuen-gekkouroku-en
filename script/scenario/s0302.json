@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんやぁー昔話に花が咲いてるんかぁ？[n]",
-   "en": "Well, now, y'all swappin' tales of the good old[n]days?[n]"
+   "en": "Well, now, y'all swappin' tales of the good[n]old days?[n]"
   },
   {
    "id": "000280",
@@ -69,28 +69,28 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "御神晃、全国、御封地行脚の旅を[n]終えて無事、戻ってまいりましたぁ。[n]",
-   "en": "Kou Mikami, back safe and sound from his[n]grand pilgrimage to the Seal Sites of the[n]nation![n]"
+   "en": "Kou Mikami, back safe and sound from[n]his grand pilgrimage to the Seal Sites of[n]the nation![n]"
   },
   {
    "id": "00030b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "いやぁー今回はマジで辛かったでぇー[n]",
-   "en": "Hoo boy, this time was downright rough, I tell[n]ya.[n]"
+   "en": "Hoo boy, this time was downright rough, I[n]tell ya.[n]"
   },
   {
    "id": "000345",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "旅から旅への日々、目的地はどこも[n]人里はなれた山奥や、[n]",
-   "en": "Day after day on the road, and every last stop[n]was way up in the mountains, miles from[n]anybody,[n]"
+   "en": "Day after day on the road, and every last[n]stop was way up in the mountains, miles[n]from anybody,[n]"
   },
   {
    "id": "000392",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "森をぬう獣道をたどってしか[n]たどり着けない[r:1:ほこら]祠とか、[n]",
-   "en": "or some little shrine ya can't even get to[n]without followin' animal trails through the[n]woods.[n]"
+   "en": "or some little shrine ya can't even get to[n]without followin' animal trails through[n]the woods.[n]"
   },
   {
    "id": "0003e8",
@@ -104,14 +104,14 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "さすがのワイも、少々ヘコんだわ。[n]",
-   "en": "Even a fella like me got a tad down in the[n]dumps.[n]"
+   "en": "Even a fella like me got a tad down in[n]the dumps.[n]"
   },
   {
    "id": "000458",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ご苦労さま。[n]紹介するわね、[c:611400]。[n]",
-   "en": "Good work out there. Let me introduce you,[n][c:611400].[n]"
+   "en": "Good work out there. Let me introduce[n]you, [c:611400].[n]"
   },
   {
    "id": "000493",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイはどっちかっちゅうと後方支援が[n]多いんや。[n]",
-   "en": "I'm mostly the fella backin' y'all up from the[n]rear.[n]"
+   "en": "I'm mostly the fella backin' y'all up from[n]the rear.[n]"
   },
   {
    "id": "000634",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "お、お、おい。[n]なんや、なにするんや。[n]",
-   "en": "Wh-Whoa, hey! What's this? What're ya[n]doin'?[n]"
+   "en": "Wh-Whoa, hey! What's this? What're[n]ya doin'?[n]"
   },
   {
    "id": "0006e4",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんや？[n]ずいぶんと、喜んどるなぁ。[n]",
-   "en": "What's this? You're lookin' mighty happy[n]there.[n]"
+   "en": "What's this? You're lookin' mighty[n]happy there.[n]"
   },
   {
    "id": "000911",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ナマの大阪人を見たのが初めてで[n]嬉しいんじゃないのか？[n]",
-   "en": "Maybe he's thrilled to see his first real live[n]Osakan?[n]"
+   "en": "Maybe he's thrilled to see his first real[n]live Osakan?[n]"
   },
   {
    "id": "00099d",
@@ -272,21 +272,21 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それ以前に、エセ大阪人ってどういう[n]こっちゃ。[n]",
-   "en": "And more to the point, what's a \"phony[n]Osakan\" supposed to be?[n]"
+   "en": "And more to the point, what's that \"phony[n]Osakan\" s'posed to mean?[n]"
   },
   {
    "id": "000a67",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そういうこっちゃ。[n]",
-   "en": "Just what it sounds like, I reckon.[n]"
+   "en": "Just what it's s'posed to mean, I reckon.[n]"
   },
   {
    "id": "000a91",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おう。[n]天照郷育ちってことか？[n]",
-   "en": "Yessir. So you were raised in Tenshou Village,[n]huh?[n]"
+   "en": "Yessir. So you were raised in Tenshou[n]Village, huh?[n]"
   },
   {
    "id": "000ac6",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ラギー、教育がなってないんと[n]ちゃうか？[n]",
-   "en": "Raggy, ain't ya been teachin' this boy any[n]manners?[n]"
+   "en": "Raggy, ain't ya been teachin' this boy[n]any manners?[n]"
   },
   {
    "id": "000bea",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おうおう、なんやぁ？[n]ノリわるいんちゃうか？[n]",
-   "en": "Hey, hey, what's this? Ain't you a bit of a wet[n]blanket?[n]"
+   "en": "Hey, hey, what's this? Ain't you a bit of a[n]wet blanket?[n]"
   },
   {
    "id": "000cd6",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "めずらしい生き物を見て、[n]混乱してるんだろ。[n]",
-   "en": "He's seen a rare creature, and now he's all[n]confused.[n]"
+   "en": "He's seen a rare creature, and now he's[n]all confused.[n]"
   },
   {
    "id": "000edf",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "どうも、信用されてないみたいだぞ。[n]",
-   "en": "Looks like you're not exactly trusted around[n]here.[n]"
+   "en": "Looks like you're not exactly trusted[n]around here.[n]"
   },
   {
    "id": "0010f9",
@@ -643,14 +643,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "恋愛については、光がいろいろと教えて[n]あげるよ。[n]",
-   "en": "Hikaru will teach you all sorts of things about[n]love![n]"
+   "en": "Hikaru will teach you all sorts of things[n]about love![n]"
   },
   {
    "id": "0017be",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まさか、[c:610200]も[n]本気じゃないだろ？[n]",
-   "en": "Surely you aren't serious either,[n][c:610200]?[n]"
+   "en": "Surely you aren't serious[n]either, [c:610200]?[n]"
   },
   {
    "id": "0017f9",
@@ -664,14 +664,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そいつ、わたしと会ったときも、[n]そんなこと言ってたよ。[n]",
-   "en": "He said the same kind of thing when he met[n]me.[n]"
+   "en": "He said the same kind of thing when he[n]met me.[n]"
   },
   {
    "id": "001870",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーー？[n][c:610600]って、何？[n]",
-   "en": "Whaaat? [c:610600], what's this[n]about?[n]"
+   "en": "Whaaat? [c:610600], what's[n]this about?[n]"
   },
   {
    "id": "0018a1",
@@ -895,7 +895,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光のことは、光って呼んでいいよ。[n][c:610600]は[c:610600]でいい？[n]",
-   "en": "You can just call Hikaru \"Hikaru\"![n][c:610600], is it okay if I call you[n][c:610600]?[n]"
+   "en": "You can just call Hikaru \"Hikaru\"![n][c:610600], is it okay if I call[n]you [c:610600]?[n]"
   },
   {
    "id": "001fdc",
@@ -916,14 +916,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なぁに、[c:610600]。[n]どうしたの？[n]",
-   "en": "What is it, [c:610600]? What's[n]wrong?[n]"
+   "en": "What is it, [c:610600]?[n]What's wrong?[n]"
   },
   {
    "id": "002092",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ！わかったぁ、ミッチーのことで[n]嫉妬してるんだね。[n]",
-   "en": "Oh! I get iiit, you're jealous because of[n]Mitchy![n]"
+   "en": "Oh! I get iiit, you're jealous because[n]of Mitchy![n]"
   },
   {
    "id": "0020dd",
@@ -958,7 +958,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光は、ガッツのある男の子が好きだから[n]がんばってね。[n]",
-   "en": "Hikaru likes boys with guts, so do your best,[n]okay?[n]"
+   "en": "Hikaru likes boys with guts, so do your[n]best, okay?[n]"
   },
   {
    "id": "0021e5",
@@ -972,7 +972,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ん？ん？ん？[n]どうしたの？[c:610600]。[n]",
-   "en": "Hm? Hm? Hmmm? What's the matter,[n][c:610600]?[n]"
+   "en": "Hm? Hm? Hmmm? What's the[n]matter, [c:610600]?[n]"
   },
   {
    "id": "00224a",
@@ -1091,7 +1091,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "どうして悩んでるのぉ？[n]光、ショックだよぉーーーー！[n]",
-   "en": "Why would you have to debate it? Hikaru's in[n]shoooock![n]"
+   "en": "Why would you have to debate it? Hikaru's[n]in shoooock![n]"
   },
   {
    "id": "00264a",
@@ -1119,14 +1119,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それで、旧校舎の件はどうする？[n]",
-   "en": "So, what do we do about the old school[n]building?[n]"
+   "en": "So, what do we do about the old[n]school building?[n]"
   },
   {
    "id": "00271c",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あかん、あかん。[n]ワイは長旅から戻ったばっかりや。[n]",
-   "en": "Nope, no way. I only just got back from a long[n]haul.[n]"
+   "en": "Nope, no way. I only just got back from a[n]long haul.[n]"
   },
   {
    "id": "002765",
@@ -1231,79 +1231,79 @@
    "id": "003376",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003450",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003469",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "0034a9",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "00354e",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003584",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "0035a7",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "0035ec",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "00360f",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "0037e3",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "0037f9",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003970",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003993",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003a82",
@@ -1321,37 +1321,37 @@
    "id": "003bf9",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003c1c",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003d0b",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003e65",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "003fbf",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "0040e1",
    "kind": "name",
    "jp": "女生徒",
-   "en": "Girl Student"
+   "en": "Schoolgirl"
   },
   {
    "id": "0044e6",

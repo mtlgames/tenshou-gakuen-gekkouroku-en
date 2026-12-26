@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "まったく、都合の良い時以外は[n]封じ込めやがってあの、[r:1:アマ]女。[n]",
-   "en": "Damn that wench, keeping me locked up[n]except when it suits her.[n]"
+   "en": "Damn that woman, keeping me locked up[n]except when it suits her![n]"
   },
   {
    "id": "00027f",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "さあて、久々に外に出られたんだ、[n]暴れさせてもらうよ！[n]",
-   "en": "Now then, I'm finally out again. I'm gonna go[n]wild![n]"
+   "en": "Now then, I'm finally out again. I'm gonna[n]go wild![n]"
   },
   {
    "id": "000311",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "天魔が山ほどいるんだろ。[n]",
-   "en": "There's a whole mountain of tenma out there,[n]right?[n]"
+   "en": "There's a whole mountain of tenma out[n]there, right?[n]"
   },
   {
    "id": "0003a9",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "簡単に言うと、転移する先への想いの[n]強さが術の成功の要となるのです。[n]",
-   "en": "Put simply, the strength of one's feelings for[n]the destination is the key to the spell's[n]success.[n]"
+   "en": "Put simply, the strength of one's feelings[n]for the destination is the key to the[n]spell's success.[n]"
   },
   {
    "id": "0008b8",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "右に同じく。[n]",
-   "en": "I echo the one on my right.[n]"
+   "en": "Likewise.[n]"
   },
   {
    "id": "000a75",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "でも、確かにその方が[n]成功率は高いと思います。[n]",
-   "en": "However, it is true that their chances of[n]success would be higher.[n]"
+   "en": "However, it is true that the chances of success[n]would be higher if they went.[n]"
   },
   {
    "id": "000d4d",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "最も繋がりが強いはずですし[n]",
-   "en": "their ties should be stronger than anyone[n]else's.[n]"
+   "en": "their ties should be stronger than[n]anyone else's.[n]"
   },
   {
    "id": "000dfa",
@@ -412,14 +412,14 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ですって。[n]どうしますか、若林教官？[n]",
-   "en": "So she says. What will you do, Instructor[n]Wakabayashi?[n]"
+   "en": "So she says. What will you do,[n]Instructor Wakabayashi?[n]"
   },
   {
    "id": "000eba",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "鬼王との決着をつけると言ってましたが[n]理由はそれだけですか、南宮くん？[n]",
-   "en": "You said you want to settle things with the[n]Demon King. Is that your only reason,[n]Nanguu-kun?[n]"
+   "en": "You said you want to settle things with[n]the Demon King. Is that your only[n]reason, Nanguu-kun?[n]"
   },
   {
    "id": "000f17",
@@ -461,14 +461,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "右と左に同じです。[n]",
-   "en": "I echo the ones on my right and on my left.[n]"
+   "en": "Likewise, on both counts.[n]"
   },
   {
    "id": "001086",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたしの剣は、人を守るための剣です。[n]",
-   "en": "My sword is for protecting people.[n]"
+   "en": "My sword exists to protect others.[n]"
   },
   {
    "id": "0010c2",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ただし、僕も一緒に行きます。[n]４人までなら大丈夫ですね、紫上さん。[n]",
-   "en": "On one condition: I'm coming with you. Up to[n]four people should be fine, shouldn't they,[n]Shinokami-san?[n]"
+   "en": "On one condition: I'm coming with you. Up[n]to four people should be fine, shouldn't[n]they, Shinokami-san?[n]"
   },
   {
    "id": "001171",
@@ -524,14 +524,14 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "あなたには、外での指揮という役割が[n]あると思いますよ。[n]",
-   "en": "You, I believe, have a role to play out here, in[n]command.[n]"
+   "en": "You, I believe, have a role to play out here,[n]in command.[n]"
   },
   {
    "id": "0012c3",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それに、彼女同様にわたしにも部下を[n]殺された恨みがありますし。[n]",
-   "en": "Besides, much like her, I have a grudge of my[n]own. They killed my men.[n]"
+   "en": "Besides, like the President, I have a score of[n]my own to settle. They killed my men.[n]"
   },
   {
    "id": "001318",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "では、すぐに構造解析に取りかかろう。[n]",
-   "en": "Then I'll start on the structural analysis at[n]once.[n]"
+   "en": "Then I'll start on the structural analysis[n]at once.[n]"
   },
   {
    "id": "00151d",

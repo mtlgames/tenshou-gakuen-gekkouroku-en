@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、覚えておるぞ。[n]元気のよいガキだった。[n]",
-   "en": "Aye, I remember it well. A lively little brat, ye[n]were.[n]"
+   "en": "Aye, I remember it well. A lively little brat,[n]ye were.[n]"
   },
   {
    "id": "00032d",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・頑張りますけど、[n]気張るのはちょっと。[n]",
-   "en": "...We'll do our best, but... straining? Not so[n]much.[n]"
+   "en": "...We'll do our best, but... straining? Not[n]so much.[n]"
   },
   {
    "id": "0006a9",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "人間、いざというときは[n]気張らにゃならん。[n]",
-   "en": "When push comes to shove, a body's got to[n]strain![n]"
+   "en": "When push comes to shove, a body's got[n]to strain![n]"
   },
   {
    "id": "00074d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "気張って、気張って、[n]気張りまくるんじゃ。[n]",
-   "en": "Strain, and strain, and then strain some[n]more![n]"
+   "en": "Strain, and strain, and then strain[n]some more![n]"
   },
   {
    "id": "00078e",

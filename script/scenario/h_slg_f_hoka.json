@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "功労者用[n]①功労者特典選択[n]",
-   "en": "Field Screen (MVP)[n]1. Choosing the MVP Bonus[n]"
+   "en": "Field Screen (MVP) 1. Choosing the[n]MVP Bonus[n]"
   },
   {
    "id": "000037",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select[n]"
+   "en": "Controls: Up / Down buttons: Select[n]"
   },
   {
    "id": "00006a",
@@ -23,19 +23,19 @@
    "id": "000086",
    "kind": "dlg",
    "jp": "バトルモードで勝利条件を満たすと、[n]戦闘評価画面が表示されます[n]",
-   "en": "When you meet the victory condition in[n]Battle Mode, the Battle Rating screen is[n]shown.[n]"
+   "en": "When you meet the victory condition[n]in Battle Mode, the Battle Rating[n]screen is shown.[n]"
   },
   {
    "id": "0000d1",
    "kind": "dlg",
    "jp": "その戦闘で勝利にいちばん貢献した[n]キャラクターには、[n]",
-   "en": "The character who did the most to win the[n]battle[n]"
+   "en": "The character who did the most to win[n]the battle[n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "jp": "装備品、修練度、または技が[n]功労者特典として与えられます[n]",
-   "en": "is given gear, Training or a skill as the MVP[n]Bonus.[n]"
+   "en": "is given gear, Training or a skill as the[n]MVP Bonus.[n]"
   },
   {
    "id": "000157",

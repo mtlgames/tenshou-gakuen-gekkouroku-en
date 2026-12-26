@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、じゃあ、[n]今日は[c:610f00]に付き合って、[n]",
-   "en": "Okay! Then today I'll tag along with you,[n][c:610f00],[n]"
+   "en": "Okay! Then today I'll tag along with[n]you, [c:610f00],[n]"
   },
   {
    "id": "0001b4",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、じゃあ、ちょっと[n]ブラブラしていこうか・・[n]",
-   "en": "Okay, let's just wander around for a bit,[n]then...[n]"
+   "en": "Okay, let's just wander around for a[n]bit, then...[n]"
   },
   {
    "id": "0003cb",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、じゃあ、ちょっと[n]ブラブラしていこうか・・[n]",
-   "en": "Okay, let's just wander around for a bit,[n]then...[n]"
+   "en": "Okay, let's just wander around for a[n]bit, then...[n]"
   },
   {
    "id": "00057b",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、じゃあ、ちょっと[n]ブラブラしていこうか・・[n]",
-   "en": "Okay, let's just wander around for a bit,[n]then...[n]"
+   "en": "Okay, let's just wander around for a[n]bit, then...[n]"
   },
   {
    "id": "00071f",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・[n][c:610f00]って、変わってるね・・[n]",
-   "en": "...You're kind of strange, aren't you,[n][c:610f00]...?[n]"
+   "en": "...You're kind of strange, aren't[n]you, [c:610f00]...?[n]"
   },
   {
    "id": "0008a7",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そう。[c:610f00]は[n]にぎやかなところが好きなんだね。[n]",
-   "en": "I see. You like lively places, don't you,[n][c:610f00]?[n]"
+   "en": "I see. You like lively places, don't[n]you, [c:610f00]?[n]"
   },
   {
    "id": "000920",

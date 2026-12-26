@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "はぐれたんか？[n]ようある話やなぁ。[n]",
-   "en": "Got yourself lost, huh? Happens to the best of[n]us.[n]"
+   "en": "Got yourself lost, huh? Happens to the best[n]of us.[n]"
   },
   {
    "id": "00009a",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]も一緒に[n]行きましょうか？[n]",
-   "en": "Would you like to come along with us,[n][c:611700]?[n]"
+   "en": "Would you like to come along with[n]us, [c:611700]?[n]"
   },
   {
    "id": "000102",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ぬいぐるみとか、お菓子のデザインとか、[n]マスコットとか、[n]",
-   "en": "Stuffed toys, cookie designs, mascots, ya name[n]it.[n]"
+   "en": "Stuffed toys, cookie designs, mascots, ya[n]name it.[n]"
   },
   {
    "id": "0004b6",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "しかもな、ユーカリの葉て、[n]毒物やねん。[n]",
-   "en": "And what's more, them eucalyptus leaves are[n]poison.[n]"
+   "en": "And what's more, them eucalyptus leaves[n]are poison.[n]"
   },
   {
    "id": "000779",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたしも、もうコアラのお菓子[n]食べれそうにないですー[n]",
-   "en": "I don't think I can eat koala cookies anymore,[n]eitherrr.[n]"
+   "en": "I don't think I can eat koala cookies[n]anymore, eitherrr.[n]"
   },
   {
    "id": "0008ed",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "不毛だわ・・・[n]我ながら不毛な教育成果だわ・・[n]",
-   "en": "How pointless... As teaching results go, that's[n]pretty pointless, if I do say so myself...[n]"
+   "en": "How useless... As lessons go, that's[n]spectacularly useless, if I do say so myself...[n]"
   },
   {
    "id": "0009e9",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "まともな活動もしなさいよ、[n]あんたは・・[n]",
-   "en": "and do some proper work for once, would[n]you...?[n]"
+   "en": "and do some proper work for once,[n]would you...?[n]"
   },
   {
    "id": "000c5d",

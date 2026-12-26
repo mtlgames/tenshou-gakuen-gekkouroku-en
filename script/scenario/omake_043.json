@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "まったく・・[n]旅行に同行しなければ、[n]",
-   "en": "Unbelievable... Unless I came along on this[n]trip,[n]"
+   "en": "Unbelievable... Unless I came along on[n]this trip,[n]"
   },
   {
    "id": "00023e",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれだってこんなばかばかしい[n]行事に付き合いたくはないさ。[n]",
-   "en": "It's not as if I want any part of this ridiculous[n]event.[n]"
+   "en": "It's not as if I want any part of this[n]ridiculous event.[n]"
   },
   {
    "id": "000398",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "man",
    "jp": "ハーイ。ニッポン人、オモイデ、[n]イパーーイよ。[n]",
-   "en": "Haaai! Nippon people! Memories, maaany[n]many![n]"
+   "en": "Haaai! Nippon people! Memories,[n]maaany many![n]"
   },
   {
    "id": "000429",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・なんだこいつは。[n]追い払え、[c:610400]。[n]",
-   "en": "...Who is this? Get rid of him,[n][c:610400].[n]"
+   "en": "...Who is this? Get rid of[n]him, [c:610400].[n]"
   },
   {
    "id": "000494",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その写真を捨てろ。[n]誰にも見せるな。[n]",
-   "en": "Throw that photo away. Don't show it to[n]anyone.[n]"
+   "en": "Throw that photo away. Don't show it[n]to anyone.[n]"
   },
   {
    "id": "0009a8",

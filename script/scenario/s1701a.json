@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それより、眠ったままのみんなの[n]様子をみてるよ。[n]",
-   "en": "I'd rather keep an eye on everyone who's still[n]asleep.[n]"
+   "en": "I'd rather keep an eye on everyone who's[n]still asleep.[n]"
   },
   {
    "id": "000158",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・あなたのために作ったの。[n]気持ち、入れてあるから。[n]",
-   "en": "...I made it for you. I put my whole heart into[n]it.[n]"
+   "en": "...I made it for you. I put my whole heart[n]into it.[n]"
   },
   {
    "id": "000266",
@@ -137,7 +137,7 @@
    "id": "000b77",
    "kind": "dlg",
    "jp": "『バインドリング』を装備した。[n]",
-   "en": "Equipped the Bind Ring.[n]"
+   "en": "Equipped the Binding Ring.[n]"
   },
   {
    "id": "000bdc",

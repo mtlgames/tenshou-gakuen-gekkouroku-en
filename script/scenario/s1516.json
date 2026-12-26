@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "0000ed",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そっかぁ・・でも、あっちも良いし・・[n]悩むわぁー[n]",
-   "en": "I seeee... But that one's nice too... Oh, what a[n]dilemmaaa.[n]"
+   "en": "I seeee... But that one's nice too... Oh, what[n]a dilemmaaa.[n]"
   },
   {
    "id": "0002e6",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あーれー？[n][c:611700]、どこに行きましたー？[n]",
-   "en": "Huuuh? [c:611700], where did you[n]gooo?[n]"
+   "en": "Huuuh? [c:611700], where did[n]you gooo?[n]"
   },
   {
    "id": "0004e4",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "もしかして、迷子さんになっちゃい[n]ましたかー？[n]",
-   "en": "Could it be you've turned into a little lost[n]laaamb?[n]"
+   "en": "Could it be you've turned into a little[n]lost laaamb?[n]"
   },
   {
    "id": "000529",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう、なってないわ。[n]帰ってきたらキツーく問いつめて・・・[n]",
-   "en": "Really, he's hopeless. When he gets back, I[n]shall have some veeery pointed questions for[n]him...[n]"
+   "en": "Really, he's hopeless. When he gets back, I[n]shall have some veeery pointed questions[n]for him...[n]"
   },
   {
    "id": "000642",

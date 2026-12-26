@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もうすぐ戦いが起こるなんて[n]信じられない。[n]",
-   "en": "I can't believe there's going to be a battle[n]soon.[n]"
+   "en": "I can't believe there's going to be a[n]battle soon.[n]"
   },
   {
    "id": "0000c8",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]も[n]景色見に来たの？[n]",
-   "en": "Did you come to see the view too,[n][c:610600]?[n]"
+   "en": "Did you come to see the view[n]too, [c:610600]?[n]"
   },
   {
    "id": "00015f",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "お祈りしましょう。[n]みなが無事に戻れるように・・[n]",
-   "en": "Let us pray. That everyone may come back[n]safely...[n]"
+   "en": "Let us pray. That everyone may come[n]back safely...[n]"
   },
   {
    "id": "000281",

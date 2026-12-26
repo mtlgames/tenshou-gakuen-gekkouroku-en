@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "今のワイにはかなわんことや。[n]",
-   "en": "But that ain't somethin' I can manage these[n]days.[n]"
+   "en": "But that ain't somethin' I can manage[n]these days.[n]"
   },
   {
    "id": "000136",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "気をつけてな。[n]通信はつないだままにしといてくれ。[n]",
-   "en": "You be careful. And keep the line open for[n]me.[n]"
+   "en": "You be careful. And keep the line open[n]for me.[n]"
   },
   {
    "id": "0001c8",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "大丈夫です。[n]少し休めば落ち着くと思います。[n]",
-   "en": "I'm all right. If I rest a little, I'm sure I'll calm[n]down.[n]"
+   "en": "I'm all right. If I rest a little, I'm sure I'll[n]calm down.[n]"
   },
   {
    "id": "000418",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "了解や。必要やったら、[n]理緒を外へ出してもええで。[n]",
-   "en": "Got it. If need be, you can send Rio on outta[n]there.[n]"
+   "en": "Got it. If need be, you can send Rio on[n]outta there.[n]"
   },
   {
    "id": "0004de",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そういうわけにはいかないでしょ。[n]一人の所を襲われたら、どうするの？[n]",
-   "en": "You know I can't allow that. What would you[n]do if you were attacked while you were[n]alone?[n]"
+   "en": "You know I can't allow that. What would[n]you do if you were attacked while you[n]were alone?[n]"
   },
   {
    "id": "00074d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかりました・・・[n]調子が戻ったら、すぐに追いかけます。[n]",
-   "en": "All right... I'll catch up as soon as I'm feeling[n]better.[n]"
+   "en": "All right... I'll catch up as soon as I'm[n]feeling better.[n]"
   },
   {
    "id": "00079c",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "こんなんじゃダメだな・・・・・[n]迷惑かけてる・・・・[n]",
-   "en": "I can't go on like this... I'm being a burden to[n]everyone...[n]"
+   "en": "I can't go on like this... I'm being a burden[n]to everyone...[n]"
   },
   {
    "id": "000847",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]に言われるようじゃ、[n]いよいよダメだなぁ・・・[n]",
-   "en": "If even you're telling me that,[n][c:610300], I really must be[n]hopeless...[n]"
+   "en": "If even you're telling me that,[n][c:610300], I really must[n]be hopeless...[n]"
   },
   {
    "id": "0008f4",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしね・・・小さい頃から、[n]声が聞こえたの。[n]",
-   "en": "You know... ever since I was little, I've heard[n]voices.[n]"
+   "en": "You know... ever since I was little, I've[n]heard voices.[n]"
   },
   {
    "id": "000a0a",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういう悲鳴みたいな感覚だけが[n]伝わってくるの。[n]",
-   "en": "...that's all that reaches me. A feeling, like a[n]scream.[n]"
+   "en": "...that's all that reaches me. A feeling, like[n]a scream.[n]"
   },
   {
    "id": "000b54",
@@ -370,14 +370,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもわたしの耳には、[n]死の恐怖におしつぶされそうな、[n]",
-   "en": "But I could hear it. How close the fear of[n]death was to crushing her...[n]"
+   "en": "But I could hear it. My mother's voice, almost[n]crushed by the fear of dying...[n]"
   },
   {
    "id": "000cd0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悲鳴のような母の声が聞こえていた。[n]",
-   "en": "My mother's voice was like a scream.[n]"
+   "en": "It was like a scream.[n]"
   },
   {
    "id": "000d0a",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは、そういう感情を無視して[n]生きる方法を学んだ。[n]",
-   "en": "So I learned how to live by ignoring those[n]emotions.[n]"
+   "en": "So I learned how to live by ignoring[n]those emotions.[n]"
   },
   {
    "id": "000e7f",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから、わたしは・・・[n]その声を守るために戦うの。[n]",
-   "en": "So that's why I... I fight to protect those[n]voices.[n]"
+   "en": "So that's why I... I fight to protect[n]those voices.[n]"
   },
   {
    "id": "000fe3",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それに・・・あの日、あの病室には[n]",
-   "en": "And besides... in that hospital room, on that[n]day...[n]"
+   "en": "And besides... in that hospital room, on[n]that day...[n]"
   },
   {
    "id": "00106e",
@@ -496,14 +496,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さっき聞こえたのは、[n]ただの苦痛の声じゃない。[n]",
-   "en": "What I heard before wasn't just a voice in[n]pain.[n]"
+   "en": "What I heard before wasn't just a voice[n]in pain.[n]"
   },
   {
    "id": "001186",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "孤独な声だった。[n]この先には何かあるのよ。[n]",
-   "en": "It was a lonely voice. There's something up[n]ahead.[n]"
+   "en": "It was a lonely voice. There's something[n]up ahead.[n]"
   },
   {
    "id": "0011c7",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "御神や。[n]どないした、理緒。[n]",
-   "en": "Mikami here. What's the matter, Rio?[n]"
+   "en": "Mikami here. What's goin' on, Rio?[n]"
   },
   {
    "id": "0012b1",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": "Yes, sir.[n]"
+   "en": "Yes.[n]"
   },
   {
    "id": "001365",

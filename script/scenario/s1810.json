@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、うれしいかな。[n]わたしも好きだよ。[n]",
-   "en": "But I guess I'm happy. I love you too, you[n]know.[n]"
+   "en": "But I guess I'm happy. I love you too,[n]you know.[n]"
   },
   {
    "id": "000328",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、どういう言い方しても[n]テレちゃうなぁ。[n]",
-   "en": "Hmm, it makes me blush whichever way I say[n]it.[n]"
+   "en": "Hmm, it makes me blush whichever way I[n]say it.[n]"
   },
   {
    "id": "0003ee",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "別に彼氏になったわけじゃなかった[n]よね。[n]",
-   "en": "It's not like you're actually my boyfriend, are[n]you?[n]"
+   "en": "It's not like you're actually my boyfriend,[n]are you?[n]"
   },
   {
    "id": "0004a4",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん。[n]やっぱり・・・気にしてたんだ・・・[n]",
-   "en": "Oh, I'm sorry. So it was... bothering you after[n]all...[n]"
+   "en": "Oh, I'm sorry. So it was... bothering you[n]after all...[n]"
   },
   {
    "id": "0005d9",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]には、やっぱり特別な力が[n]あると思うよ。[n]",
-   "en": "I think you really do have a special power,[n][c:610f00].[n]"
+   "en": "I think you really do have a special[n]power, [c:610f00].[n]"
   },
   {
    "id": "000641",
@@ -223,14 +223,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の持ってる特別な力。[n]それがあるよ。[n]",
-   "en": "You have a special power all your own,[n][c:610f00].[n]"
+   "en": "You have a special power all your[n]own, [c:610f00].[n]"
   },
   {
    "id": "0007d1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "一緒にいてくれたら、[n]わたしに一杯元気をくれるもん。[n]",
-   "en": "Just having you with me cheers me up so[n]much.[n]"
+   "en": "Just having you with me cheers me up[n]so much.[n]"
   },
   {
    "id": "00081c",

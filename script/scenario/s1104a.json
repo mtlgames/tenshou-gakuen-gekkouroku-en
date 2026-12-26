@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんた、洋食は全部[n]フランス料理だと思ってるでしょ？[n]",
-   "en": "You think all Western food is French, don't[n]you?[n]"
+   "en": "You think all Western food is French,[n]don't you?[n]"
   },
   {
    "id": "00013f",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "それよりあんたのそれ、[n]くさいんだけど。[n]",
-   "en": "Never mind that. That thing you're eating[n]stinks.[n]"
+   "en": "Never mind that. That thing you're[n]eating stinks.[n]"
   },
   {
    "id": "000286",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぃーーっす。[n]ヒマなんで遊びに来ましたぁ。[n]",
-   "en": "'Suuup! We were bored, so we came to hang[n]out![n]"
+   "en": "'Suuup! We were bored, so we came to[n]hang out![n]"
   },
   {
    "id": "000377",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あぁ、もう、[n]どいつもこいつも・・[n]",
-   "en": "Oh, for crying out loud, every last one of[n]you...[n]"
+   "en": "Oh, for crying out loud, every last one[n]of you...[n]"
   },
   {
    "id": "0003f1",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、二人はともかく、[n]僕は・・？[n]",
-   "en": "U-Um, leaving those two aside, what about[n]me...?[n]"
+   "en": "U-Um, leaving those two aside, what[n]about me...?[n]"
   },
   {
    "id": "000db4",

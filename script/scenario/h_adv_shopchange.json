@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "全体マップ　－マップ移動－[n]①行動ポイント[n]",
-   "en": "Campus Map - Moving Around[n]1. Action Points[n]"
+   "en": "Campus Map - Moving Around 1.[n]Action Points[n]"
   },
   {
    "id": "000047",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000062",
@@ -35,13 +35,13 @@
    "id": "000130",
    "kind": "dlg",
    "jp": "全体マップ　－マップ移動－[n]②移動可能場所[n]",
-   "en": "Campus Map - Moving Around[n]2. Places You Can Go[n]"
+   "en": "Campus Map - Moving Around 2. Places You[n]Can Go[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー上下：移動場所選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select place[n]"
+   "en": "Controls: Up / Down buttons: Select place[n]"
   },
   {
    "id": "000198",
@@ -65,13 +65,13 @@
    "id": "000237",
    "kind": "dlg",
    "jp": "全体マップ　－マップ移動－[n]③人物アイコン[n]",
-   "en": "Campus Map - Moving Around[n]3. Character Icons[n]"
+   "en": "Campus Map - Moving Around 3.[n]Character Icons[n]"
   },
   {
    "id": "00026e",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000289",
@@ -101,13 +101,13 @@
    "id": "00039a",
    "kind": "dlg",
    "jp": "全体マップ　－マップ移動－[n]④同行者アイコン[n]",
-   "en": "Campus Map - Moving Around[n]4. Companion Icons[n]"
+   "en": "Campus Map - Moving Around 4.[n]Companion Icons[n]"
   },
   {
    "id": "0003d3",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "0003ee",

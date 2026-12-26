@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "どうしてミッチーを[n]怒らせちゃったんだろう。[n]",
-   "en": "so why did I have to go and make Mitchy[n]mad?[n]"
+   "en": "so why did I have to go and make[n]Mitchy mad?[n]"
   },
   {
    "id": "00017a",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それで、イジめられることに[n]なったんだと思う。[n]",
-   "en": "and I think that's how I ended up getting[n]bullied.[n]"
+   "en": "and I think that's how I ended up[n]getting bullied.[n]"
   },
   {
    "id": "0005f5",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "その頃は、[n]光の験力はまだ目覚めてなくって、[n]",
-   "en": "Hikaru's gen power hadn't awakened yet back[n]then,[n]"
+   "en": "Hikaru's gen power hadn't awakened yet[n]back then,[n]"
   },
   {
    "id": "0007d1",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "くやしくって後つけたりもしたんだ。[n]",
-   "en": "It bugged me so much, I even followed him[n]around.[n]"
+   "en": "It bugged me so much, I even followed[n]him around.[n]"
   },
   {
    "id": "00089d",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "光、あなたは本当にＳＧコースを[n]やめたいの？[n]",
-   "en": "Hikaru, do you really want to quit the SG[n]course?[n]"
+   "en": "Hikaru, do you really want to quit the[n]SG course?[n]"
   },
   {
    "id": "000ec9",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "光、あなたは本当にＳＧコースを[n]やめたいの？[n]",
-   "en": "Hikaru, do you really want to quit the SG[n]course?[n]"
+   "en": "Hikaru, do you really want to quit the[n]SG course?[n]"
   },
   {
    "id": "00101c",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そっかぁ・・・[n][c:610600]も、そう思うんだ。[n]",
-   "en": "Oh, okay... So you think so too,[n][c:610600].[n]"
+   "en": "Oh, okay... So you think so[n]too, [c:610600].[n]"
   },
   {
    "id": "0011ba",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]が、[n]そんな顔するとは思わなかったよ。[n]",
-   "en": "I didn't think you'd make a face like that,[n][c:610600].[n]"
+   "en": "I didn't think you'd make a face like[n]that, [c:610600].[n]"
   },
   {
    "id": "001600",
@@ -734,14 +734,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "夕ちゃん、[c:610600]も、[n]みんないるし、みんな頑張ってるもん。[n]",
-   "en": "Yuu-chan, and [c:610600].[n]Everybody's here, and everybody's working so[n]hard![n]"
+   "en": "Yuu-chan, and [c:610600].[n]Everybody's here, and everybody's working[n]so hard![n]"
   },
   {
    "id": "001987",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光も、みんなの力になりたい。[n]みんなの役に立ちたいよ。[n]",
-   "en": "Hikaru wants to help everybody too. I want to[n]be useful to everybody![n]"
+   "en": "Hikaru wants to help everybody too. Hikaru[n]wants to be useful to everybody![n]"
   },
   {
    "id": "0019d4",
@@ -797,7 +797,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "光、あなたの皆のことを大事に思って、[n]皆のためにって気持ちは貴重なものよ。[n]",
-   "en": "Hikaru, the way you care about everyone and[n]want to do things for them is something[n]precious.[n]"
+   "en": "Hikaru, the way you care about everyone[n]and want to do things for them is[n]something precious.[n]"
   },
   {
    "id": "001bc4",
@@ -839,7 +839,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]、わかったけど[n]ちょっとは空気読みなさい。[n]",
-   "en": "[c:610500], point taken, but do try[n]to read the room a little.[n]"
+   "en": "[c:610500], we get it, it's love. But[n]do try to read the room a little.[n]"
   },
   {
    "id": "001d68",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]、[n]あなたはどうしてそうなの。[n]",
-   "en": "[c:610500], why must you be like[n]that?[n]"
+   "en": "[c:610500], why must you be[n]like that?[n]"
   },
   {
    "id": "001e3e",
@@ -902,7 +902,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]。[n]あのねぇ、こういうときは[n]",
-   "en": "[c:610500]. Listen, at a time like[n]this,[n]"
+   "en": "[c:610500]. Listen, at a time[n]like this,[n]"
   },
   {
    "id": "001f0f",
@@ -1014,7 +1014,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]、光、来るわよ！[n]",
-   "en": "[c:610500], Hikaru, here they[n]come![n]"
+   "en": "[c:610500], Hikaru, here[n]they come![n]"
   },
   {
    "id": "00238f",
@@ -1077,14 +1077,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、あの、ミッチーはわるくなくって[n]わたしがね・・・[n]",
-   "en": "U-Um, it's not Mitchy's fault! I was the one[n]who...[n]"
+   "en": "U-Um, it's not Mitchy's fault! I was the[n]one who...[n]"
   },
   {
    "id": "0025c0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみは関係ない。[n]僕の問題だ。[n]",
-   "en": "This has nothing to do with you. It's my own[n]problem.[n]"
+   "en": "This has nothing to do with you. It's my[n]own problem.[n]"
   },
   {
    "id": "0025f5",
@@ -1238,7 +1238,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "使い魔呼び出しの簡単な魔法陣と呪文を[n]真夜中に試してみたんだ。[n]",
-   "en": "In the dead of night, I tried out a simple[n]magic circle and incantation for summoning a[n]familiar.[n]"
+   "en": "In the dead of night, I tried out a simple[n]magic circle and incantation for summoning[n]a familiar.[n]"
   },
   {
    "id": "002b3a",
@@ -1294,7 +1294,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それから、自分の力を磨くことに[n]夢中になった。[n]",
-   "en": "From then on, I threw myself into honing my[n]power.[n]"
+   "en": "From then on, I threw myself into honing[n]my power.[n]"
   },
   {
    "id": "002d78",
@@ -1315,7 +1315,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕の術は、西洋魔術の多くのシンボルを[n]験力の集中に利用しているんだ。[n]",
-   "en": "My own arts use the many symbols of[n]Western magic as a means of focusing gen[n]power.[n]"
+   "en": "My own arts use the many symbols of[n]Western magic as a means of focusing[n]gen power.[n]"
   },
   {
    "id": "002e60",
@@ -1364,7 +1364,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いや、光は昔っから妙に[n]カンのするどいところもあったし[n]",
-   "en": "No... Hikaru has always had an oddly sharp[n]intuition,[n]"
+   "en": "No... Hikaru has always had an oddly[n]sharp intuition,[n]"
   },
   {
    "id": "003083",
@@ -1413,7 +1413,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、[n]僕は強くならなきゃいけない。[n]",
-   "en": "[c:610200], I have to become[n]stronger.[n]"
+   "en": "[c:610200], I have to[n]become stronger.[n]"
   },
   {
    "id": "00325d",
@@ -1434,7 +1434,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、男二人で何してるんだ？[n]",
-   "en": "Yo! What're two guys doing out here all alone[n]together?[n]"
+   "en": "Yo! What're two guys doing out here all[n]alone together?[n]"
   },
   {
    "id": "00330a",
@@ -1455,7 +1455,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんなこと言っても、僕はきみにも[n]嫉妬しているんだよ。[n]",
-   "en": "You can say that, but I'm jealous of you as[n]well, you know.[n]"
+   "en": "You call me a friend, but I'm jealous of you as[n]well, you know.[n]"
   },
   {
    "id": "00339d",
@@ -1469,14 +1469,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみの持つ力に、僕は嫉妬した。[n]それでも・・・[n]",
-   "en": "I was jealous of the power you have. Even so,[n]you...[n]"
+   "en": "I was jealous of the power you have. And even[n]so, you...[n]"
   },
   {
    "id": "00343e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それでも、[n][c:610100]の返事は変わんねーよ。[n]",
-   "en": "Even so, [c:610100]'s answer ain't[n]gonna change, dude.[n]"
+   "en": "Even so, [c:610100] ain't gonna[n]change his answer, dude. You're friends.[n]"
   },
   {
    "id": "00347d",
@@ -1511,7 +1511,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮といい、お気楽なものだ。[n]",
-   "en": "You and Ryou both. It must be nice to be so[n]carefree.[n]"
+   "en": "You and Ryou both. It must be nice to be[n]so carefree.[n]"
   },
   {
    "id": "0035a2",
@@ -1581,7 +1581,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕が力を求めるのは間違っているって[n]言うのかい？[n]",
-   "en": "Are you telling me it's wrong of me to want[n]power?[n]"
+   "en": "Are you telling me it's wrong of me to[n]want power?[n]"
   },
   {
    "id": "00377c",
@@ -1595,7 +1595,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "みんなを、光を危険な目に[n]あわせないですんだはずだ。[n]",
-   "en": "and kept everyone... kept Hikaru out of[n]danger.[n]"
+   "en": "and kept everyone... kept Hikaru out[n]of danger.[n]"
   },
   {
    "id": "003808",
@@ -1609,14 +1609,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "たしかに、君には大きな力が眠っている。[n]",
-   "en": "It's true that a great power lies dormant in[n]you.[n]"
+   "en": "It's true that a great power lies dormant[n]in you.[n]"
   },
   {
    "id": "003868",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの鬼王をも倒すだけの力がね。[n]",
-   "en": "Power enough to defeat even that Demon[n]King.[n]"
+   "en": "Power enough to defeat even that[n]Demon King.[n]"
   },
   {
    "id": "00389e",
@@ -1658,7 +1658,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "必要ないなら、[n]僕がもらい受けたいと思うけどね。[n]",
-   "en": "If you don't need it, I'd gladly take it off your[n]hands.[n]"
+   "en": "If you don't need it, I'd gladly take it off[n]your hands.[n]"
   },
   {
    "id": "0039d9",
@@ -1700,7 +1700,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "みんなを、光を危険な目に[n]あわせないですんだはずだ。[n]",
-   "en": "and kept everyone... kept Hikaru out of[n]danger.[n]"
+   "en": "and kept everyone... kept Hikaru out[n]of danger.[n]"
   },
   {
    "id": "003b41",
@@ -1735,7 +1735,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "必要ないなら、[n]僕がもらい受けたいと思うけどね。[n]",
-   "en": "If you don't need it, I'd gladly take it off your[n]hands.[n]"
+   "en": "If you don't need it, I'd gladly take it off[n]your hands.[n]"
   },
   {
    "id": "003c3e",
@@ -1805,7 +1805,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "必要ないなら、[n]僕がもらい受けたいと思うけどね。[n]",
-   "en": "If you don't need it, I'd gladly take it off your[n]hands.[n]"
+   "en": "If you don't need it, I'd gladly take it off[n]your hands.[n]"
   },
   {
    "id": "003e66",
@@ -1854,7 +1854,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "必要ないなら、[n]僕がもらい受けたいと思うけどね。[n]",
-   "en": "If you don't need it, I'd gladly take it off your[n]hands.[n]"
+   "en": "If you don't need it, I'd gladly take it off[n]your hands.[n]"
   },
   {
    "id": "003ff3",
@@ -1882,7 +1882,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こう見えてもよ、[c:610100]は[n]おまえのこと心配してるんだぜ。[n]",
-   "en": "He might not look it, but[n][c:610100]'s worried about you,[n]dude.[n]"
+   "en": "He might not look it, but[n][c:610100]'s worried about[n]you, dude.[n]"
   },
   {
    "id": "004102",
@@ -1903,7 +1903,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "当たり前だろ、ダチなんだからな。[n]そうだろ、[c:610100]。[n]",
-   "en": "Well, duh! You're our buddy. Right,[n][c:610100]?[n]"
+   "en": "Well, duh! You're our buddy.[n]Right, [c:610100]?[n]"
   },
   {
    "id": "0041a3",
@@ -1952,7 +1952,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "マジメすぎるか・・・[n]よく言われるよ。[n]",
-   "en": "Too serious, am I...? I'm told that rather[n]often.[n]"
+   "en": "Too serious, am I...? I'm told that[n]rather often.[n]"
   },
   {
    "id": "004339",
@@ -2036,7 +2036,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、やっと気が付いたよ。[n]バカかもしれないなぁ。[n]",
-   "en": "Yes, I only just figured it out. Perhaps I am an[n]idiot.[n]"
+   "en": "Yes, I only just figured it out. Perhaps I am[n]an idiot.[n]"
   },
   {
    "id": "0046ae",
@@ -2064,7 +2064,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんか、微妙に雰囲気がちがう気が[n]するが・・・[n]",
-   "en": "I can't help feeling that the mood here is[n]subtly off, somehow...[n]"
+   "en": "I can't help feeling that's a subtly[n]different sort of love from what we were[n]talking about...[n]"
   },
   {
    "id": "00478e",
@@ -2106,7 +2106,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、大丈夫、大丈夫。[n]ちょっとへそ曲げてただけだし。[n]",
-   "en": "Aw, it's cool, it's cool. He was just in a bit of a[n]sulk.[n]"
+   "en": "Aw, it's cool, it's cool. He was just in a bit of[n]a sulk.[n]"
   },
   {
    "id": "004905",

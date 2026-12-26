@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えー。じゃあ[c:610600]教えてよ。[n]",
-   "en": "Awww. Then you teach me,[n][c:610600]![n]"
+   "en": "Awww. Then you teach[n]me, [c:610600]![n]"
   },
   {
    "id": "000143",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もしかして光の魅力にメロメロ？[n]",
-   "en": "Could it be you just can't resist Hikaru's[n]charms?[n]"
+   "en": "Could it be you just can't resist[n]Hikaru's charms?[n]"
   },
   {
    "id": "0001a3",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "横で騒がれて集中できない僕は[n]アンハッピーだ。[n]",
-   "en": "And I can't concentrate with this racket[n]beside me, so that makes one unhappy[n]person.[n]"
+   "en": "And I can't concentrate with this[n]racket beside me, so that makes one[n]unhappy person.[n]"
   },
   {
    "id": "000404",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光、今の様子からは[n]想像できないだろうけどさ、[n]",
-   "en": "You'd never imagine it from the way Hikaru is[n]now...[n]"
+   "en": "You'd never imagine it from the way Hikaru[n]is now...[n]"
   },
   {
    "id": "0009f2",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "中学生になった時から、あんな風に[n]活発になって最初は少し面食らったけど[n]",
-   "en": "Once she started middle school, she became[n]as lively as this. I was a little taken aback at[n]first...[n]"
+   "en": "Once she started middle school, she[n]became as lively as this. I was a little taken[n]aback at first...[n]"
   },
   {
    "id": "000aa0",
@@ -377,14 +377,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光のこと、ちょっと大目に見てやって[n]くれると助かるよ。[n]",
-   "en": "I'd be grateful if you could go a little easy on[n]Hikaru.[n]"
+   "en": "I'd be grateful if you could go a little easy[n]on Hikaru.[n]"
   },
   {
    "id": "000ba4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、なに言ってるんだよ。[n]そういうんじゃないって。[n]",
-   "en": "Wh-What are you saying? It isn't like that at[n]all.[n]"
+   "en": "Wh-What are you saying? It isn't like that[n]at all.[n]"
   },
   {
    "id": "000bed",
@@ -447,14 +447,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみが、ああいうの苦手だってのは[n]わかってるよ。[n]",
-   "en": "I do realize you aren't good with that sort of[n]thing.[n]"
+   "en": "I do realize you aren't good with that sort[n]of thing.[n]"
   },
   {
    "id": "000e23",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "でも、すこしガマンしてくれると[n]助かるよ。[n]",
-   "en": "But if you could put up with it a little, I'd be[n]grateful.[n]"
+   "en": "But if you could put up with it a little, I'd[n]be grateful.[n]"
   },
   {
    "id": "000e64",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "アレ？でも、図書館じゃなかった気が[n]するなぁ。[n]",
-   "en": "Huh? But I kinda feel like it wasn't in the[n]library...[n]"
+   "en": "Huh? But I kinda feel like it wasn't in[n]the library...[n]"
   },
   {
    "id": "000fbb",

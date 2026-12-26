@@ -6,21 +6,21 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それでは、[n]今月もよろしくお願いします。[n]",
-   "en": "Well then, I'll be counting on you again this[n]month.[n]"
+   "en": "Well then, I'll be counting on you again[n]this month.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "月詠学院から提供の[n]データ受け取りと、実地での確認。[n]",
-   "en": "You are to collect the data Tsukuyomi[n]Academy is providing and check things on[n]site.[n]"
+   "en": "You are to collect the data Tsukuyomi[n]Academy is providing and check things[n]on site.[n]"
   },
   {
    "id": "0000a4",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それから、神祇庁への書簡が[n]ここにあります。[n]",
-   "en": "And, um, here is a letter for the Divine Affairs[n]Agency.[n]"
+   "en": "And, um, here is a letter for the Divine[n]Affairs Agency.[n]"
   },
   {
    "id": "0000e7",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それはやっぱり、[n][c:610a00]のご機嫌取り次第ですね！[n]",
-   "en": "That all depends on whether[n][c:610a00] can keep her in a good[n]mood![n]"
+   "en": "That all depends on whether[n][c:610a00] can keep her in a[n]good mood![n]"
   },
   {
    "id": "0002ac",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "さーて、次はどこへ行こうか[n][c:610900]。[n]",
-   "en": "Nooow then, where shall we go next,[n][c:610900]?[n]"
+   "en": "Nooow then, where shall we go[n]next, [c:610900]?[n]"
   },
   {
    "id": "000348",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたしには総代として、[n]あなたの面倒を見る義務があるのよ。[n]",
-   "en": "And as President, I have a duty to look after[n]you.[n]"
+   "en": "And as President, I have a duty to look[n]after you.[n]"
   },
   {
    "id": "000610",
@@ -188,14 +188,14 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう、どうして[c:610900]は[n]唐突にそういうこと言うのよ。[n]",
-   "en": "Honestly, why do you always say things like[n]that out of nowhere, [c:610900]?[n]"
+   "en": "Honestly, why must you always[n]tell me you love me out of[n]nowhere, [c:610900]?[n]"
   },
   {
    "id": "00067d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "こっちにも心の準備ってものが[n]あるんだから。[n]",
-   "en": "A girl needs time to prepare herself, you[n]know.[n]"
+   "en": "A girl needs time to prepare herself,[n]you know.[n]"
   },
   {
    "id": "0006c0",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "よしよし、ちゃんとわかったみたいね。[n]",
-   "en": "Good, good. It seems you understand[n]perfectly.[n]"
+   "en": "Good, good. It seems you[n]understand perfectly.[n]"
   },
   {
    "id": "0007c4",

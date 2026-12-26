@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "七瀬神宮から、天照郷の[r:4:ぼうぎょけっかい]防御結界に[n]乱れが出たという知らせがありまして。[n]",
-   "en": "Nanase Shrine has informed us of a[n]disturbance in Tenshou Village's Defense[n]Barrier.[n]"
+   "en": "Nanase Shrine has informed us of a[n]disturbance in Tenshou Village's[n]Defense Barrier.[n]"
   },
   {
    "id": "000256",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "麒一、大津理事長に報告をお願いします。[n]",
-   "en": "Kiichi, report this to Chairman Ootsu, if you[n]would.[n]"
+   "en": "Kiichi, report this to Chairman Ootsu, if[n]you would.[n]"
   },
   {
    "id": "00036d",
@@ -104,21 +104,21 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "教官と[c:610900]が丁度、戻ってきて[n]くれて助かりました。[n]",
-   "en": "so it is most fortunate that you and[n][c:610900] came back just now,[n]Instructor.[n]"
+   "en": "so it is most fortunate that you and[n][c:610900] came back just[n]now, Instructor.[n]"
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "執行部だけで処理できると思います。[n]",
-   "en": "I believe the Committee can handle this on its[n]own.[n]"
+   "en": "I believe the Committee can handle this on[n]its own.[n]"
   },
   {
    "id": "000477",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "[c:610900]。長旅のあとで申し訳[n]ないけど力をかりるわよ。[n]",
-   "en": "[c:610900], I am sorry to ask this[n]after your long journey, but I will need your[n]strength.[n]"
+   "en": "[c:610900], I am sorry to ask[n]this after your long journey, but I will need[n]your strength.[n]"
   },
   {
    "id": "0004bf",
@@ -132,21 +132,21 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "どういう意味かしら？[n]",
-   "en": "And what is that supposed to mean?[n]"
+   "en": "You love me? And what is that supposed[n]to mean?[n]"
   },
   {
    "id": "00050d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "冗談を言ってる場合ではないこと、[n]わかってると思うけど？[n]",
-   "en": "I trust you do realize that this is no time for[n]jokes?[n]"
+   "en": "I trust you do realize that this is no time[n]for jokes?[n]"
   },
   {
    "id": "00055c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "すぐに出るわ。[n]若林教官もよろしくて？[n]",
-   "en": "We leave at once. Are you ready, Instructor[n]Wakabayashi?[n]"
+   "en": "We leave at once. Are you ready,[n]Instructor Wakabayashi?[n]"
   },
   {
    "id": "000599",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "若林教官もよろしくて？[n]",
-   "en": "Are you ready as well, Instructor[n]Wakabayashi?[n]"
+   "en": "Are you ready as well,[n]Instructor Wakabayashi?[n]"
   },
   {
    "id": "0006d7",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はい！[n]",
-   "en": "Yes, ma'am![n]"
+   "en": "Absolutely![n]"
   },
   {
    "id": "00099f",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "忍者みたいではなく、忍者です！[n]仁科家は先祖代々から忍者の家系です。[n]",
-   "en": "Not \"like\" a ninja! I am a ninja! The Nishina[n]family has been a ninja family for[n]generations![n]"
+   "en": "Not \"like\" a ninja! I am a ninja! The[n]Nishina family has been a ninja family[n]for generations![n]"
   },
   {
    "id": "000b0c",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーん。厳しい父親ねぇ。[n]ちょっとはその気持ちわかるぜ。[n]",
-   "en": "Huh. A strict dad, eh? I kinda know how that[n]feels.[n]"
+   "en": "Huh. A strict dad, eh? I kinda know how[n]that feels.[n]"
   },
   {
    "id": "000bc5",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "邪気が突然、現れました。[n]",
-   "en": "An evil presence has just appeared, out of[n]nowhere.[n]"
+   "en": "An evil presence has just appeared, out[n]of nowhere.[n]"
   },
   {
    "id": "000c89",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "来ますね。[n]南宮くん。戦闘の準備を。[n]",
-   "en": "Here it comes. Nanguu-kun, prepare for[n]battle.[n]"
+   "en": "Here it comes. Nanguu-kun, prepare[n]for battle.[n]"
   },
   {
    "id": "000d05",

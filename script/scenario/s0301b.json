@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "高いとこが好きなのは[n]おれだけじゃねーぜ。[n]",
-   "en": "I'm not the only one who likes high places,[n]y'know.[n]"
+   "en": "I'm not the only one who likes high[n]places, y'know.[n]"
   },
   {
    "id": "00032c",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "つーわけで、[n]ヒマだから行こうぜ。[n]",
-   "en": "So, since we've got nothing to do, c'mon, let's[n]go.[n]"
+   "en": "So, since we've got nothing to do, c'mon,[n]let's go.[n]"
   },
   {
    "id": "0003fd",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "しばらくのんびりしていこうか。[n]戻ったら、また忙しくなりそうだし。[n]",
-   "en": "Why don't we take it easy here for a while?[n]Things look set to get busy again once we go[n]back.[n]"
+   "en": "Why don't we take it easy here for a while?[n]Things look set to get busy again once we[n]go back.[n]"
   },
   {
    "id": "000782",
@@ -251,14 +251,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前、いつからそんなヤツに[n]なっちまったんだ・・[n]",
-   "en": "Dude, since when did you turn into a guy like[n]that...[n]"
+   "en": "Dude, since when did you turn into a guy[n]like that...[n]"
   },
   {
    "id": "0007f1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]の方は[n]ちょっとはマトモってことね。[n]",
-   "en": "So [c:610300] is the halfway sane[n]one.[n]"
+   "en": "So [c:610300] is the halfway[n]sane one.[n]"
   },
   {
    "id": "00082f",

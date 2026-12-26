@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今日、一日は単独行動をとらせてもらう。[n]",
-   "en": "For today, and today only, I'll be operating[n]solo.[n]"
+   "en": "For today, and today only, I'll be[n]operating solo.[n]"
   },
   {
    "id": "0000c3",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "バレンタインデー。[n]あぁ、もうそんな時期か。[n]",
-   "en": "Valentine's Day. Ah, is it that time of year[n]already?[n]"
+   "en": "Valentine's Day. Ah, is it that time of[n]year already?[n]"
   },
   {
    "id": "00028b",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やー、ミッチー。[n]今日は何の日か知ってる？[n]",
-   "en": "Hiii, Mitchy! Do you know what day it is[n]today?[n]"
+   "en": "Hiii, Mitchy! Do you know what day it[n]is today?[n]"
   },
   {
    "id": "0003b4",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーほどじゃないけど、お返しも[n]期待してるよー[n]",
-   "en": "Doesn't have to be as big as Mitchy's, but[n]Hikaru's expecting a present back from you[n]toooo![n]"
+   "en": "Doesn't have to be as big as Mitchy's, but[n]Hikaru's expecting a present back from[n]you toooo![n]"
   },
   {
    "id": "0005af",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それじゃあねー[n][c:610600]、ミッチー[n]",
-   "en": "See you laterrr, [c:610600],[n]Mitchy![n]"
+   "en": "See you laterrr,[n][c:610600], Mitchy![n]"
   },
   {
    "id": "0008c1",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ん？夕じゃないか、何か用かい？[n]",
-   "en": "Hm? Yuu, is that you? Can I help you with[n]something?[n]"
+   "en": "Hm? Yuu, is that you? Can I help you[n]with something?[n]"
   },
   {
    "id": "000986",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あの、いろいろ良くしてくれてるし、[n]それで、その・・・[n]",
-   "en": "Um, you are always so good to me, and so,[n]well...[n]"
+   "en": "Um, you are always so good to me, and[n]so, well...[n]"
   },
   {
    "id": "000a78",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ん？夕じゃないか、何か用かい？[n]",
-   "en": "Hm? Yuu, is that you? Can I help you with[n]something?[n]"
+   "en": "Hm? Yuu, is that you? Can I help you[n]with something?[n]"
   },
   {
    "id": "000c0b",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ん？あれ、七瀬さん何か用事？[n]",
-   "en": "Hm? Oh, Nanase-san. Did you need[n]something?[n]"
+   "en": "Hm? Oh, Nanase-san. Did you[n]need something?[n]"
   },
   {
    "id": "001091",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "じゃあ、僕は先に帰るから、[n]じゃあな[c:610200]。[n]",
-   "en": "Well then, I'll head home first. See you,[n][c:610200].[n]"
+   "en": "Well then, I'll head home first. See[n]you, [c:610200].[n]"
   },
   {
    "id": "001149",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっとお話ししたいなって思って。[n]",
-   "en": "so I just thought I'd like to chat with you a[n]little.[n]"
+   "en": "so I just thought I'd like to chat with you[n]a little.[n]"
   },
   {
    "id": "0012a5",
@@ -594,14 +594,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だから、[c:610f00]に危ないことして[n]欲しくないって思ってる。[n]",
-   "en": "So I don't want you to do dangerous things,[n][c:610f00].[n]"
+   "en": "So I don't want you putting yourself in[n]danger, [c:610f00].[n]"
   },
   {
    "id": "001460",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、[c:610f00]には、それをする[n]理由があるんだよね・・・[n]",
-   "en": "But you've got a reason to do them, don't you,[n][c:610f00]...?[n]"
+   "en": "But you've got your reasons for it, don't[n]you, [c:610f00]...?[n]"
   },
   {
    "id": "0014ad",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、[c:610f00]には[n][c:610f00]の世界があるんだよね。[n]",
-   "en": "But I guess you've got your own world,[n][c:610f00].[n]"
+   "en": "But I guess you've got your own[n]world, [c:610f00].[n]"
   },
   {
    "id": "00157d",
@@ -650,7 +650,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まさか天照郷にはバレンタインデーが[n]なくって意味がわからないとか、[n]",
-   "en": "Don't tell me there's no Valentine's Day in[n]Tenshou Village and you don't know what it[n]means.[n]"
+   "en": "Don't tell me there's no Valentine's Day in[n]Tenshou Village and you don't know what[n]it means.[n]"
   },
   {
    "id": "001676",
@@ -678,7 +678,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もうちょっと、悩んでみるね。[n]",
-   "en": "I think I'll wrestle with it a little longer.[n]"
+   "en": "I guess I'll mull it over a little longer.[n]"
   },
   {
    "id": "001739",
@@ -741,7 +741,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まさか天照郷にはバレンタインデーが[n]なくって意味がわからないとか、[n]",
-   "en": "Don't tell me there's no Valentine's Day in[n]Tenshou Village and you don't know what it[n]means.[n]"
+   "en": "Don't tell me there's no Valentine's Day in[n]Tenshou Village and you don't know what[n]it means.[n]"
   },
   {
    "id": "001944",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ん？あれ、七瀬さん何か用事？[n]",
-   "en": "Hm? Oh, Nanase-san. Did you need[n]something?[n]"
+   "en": "Hm? Oh, Nanase-san. Did you[n]need something?[n]"
   },
   {
    "id": "001bae",
@@ -881,7 +881,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いま帰りなんだ、[c:610300]。[n]",
-   "en": "So you're on your way home now,[n][c:610300].[n]"
+   "en": "So you're on your way home[n]now, [c:610300].[n]"
   },
   {
    "id": "001db9",
@@ -923,7 +923,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "チョコレートと[n]『ＰＴドッグタグ』を手に入れた。[n]",
-   "en": "Obtained chocolate and the Platinum Dog[n]Tag.[n]"
+   "en": "Obtained chocolate and the Platinum[n]Dog Tag.[n]"
   },
   {
    "id": "001f0a",
@@ -986,7 +986,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "こんな子供が、羅生さまを・・・[n]",
-   "en": "To think a child like this could do that to[n]Rashou-sama...[n]"
+   "en": "To think a child like this could do that[n]to Rashou-sama...[n]"
   },
   {
    "id": "0020f6",
@@ -1056,7 +1056,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "『前略。[n]寒さ厳しくなっておりますが、[n]",
-   "en": "'Greetings. The cold has grown quite severe of[n]late,[n]"
+   "en": "'Greetings. The cold has grown quite severe[n]of late,[n]"
   },
   {
    "id": "002309",
@@ -1077,7 +1077,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "最後の鬼王の行方は、こちらでも捜索中[n]ですがまだ行方は知れないようです。[n]",
-   "en": "We, too, are searching for the last Demon[n]King, but it seems his whereabouts remain[n]unknown.[n]"
+   "en": "We, too, are searching for the last Demon[n]King, but it seems his whereabouts[n]remain unknown.[n]"
   },
   {
    "id": "002407",
@@ -1147,7 +1147,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "『[c:610b00]へ[n]お元気ですか？わたしは元気です。[n]",
-   "en": "'To [c:610b00]. Are you well? I am[n]well.[n]"
+   "en": "'To [c:610b00]. Are you well? I[n]am well.[n]"
   },
   {
    "id": "00269e",
@@ -1175,7 +1175,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "同封したのは、チョコと贈呈品です。[n]",
-   "en": "What I have enclosed is chocolate and an[n]offering.[n]"
+   "en": "What I have enclosed is chocolate and[n]an offering.[n]"
   },
   {
    "id": "002797",
@@ -1217,14 +1217,14 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "チョコレートと[n]『銀の懐中時計』を手に入れた。[n]",
-   "en": "Obtained chocolate and the Silver Pocket[n]Watch.[n]"
+   "en": "Obtained chocolate and the Silver[n]Pocket Watch.[n]"
   },
   {
    "id": "002924",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "『前略。[n]寒さ厳しくなっておりますが、[n]",
-   "en": "'Greetings. The cold has grown quite severe of[n]late,[n]"
+   "en": "'Greetings. The cold has grown quite severe[n]of late,[n]"
   },
   {
    "id": "002961",
@@ -1245,7 +1245,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "最後の鬼王の行方は、こちらでも捜索中[n]ですがまだ行方は知れないようです。[n]",
-   "en": "We, too, are searching for the last Demon[n]King, but it seems his whereabouts remain[n]unknown.[n]"
+   "en": "We, too, are searching for the last Demon[n]King, but it seems his whereabouts[n]remain unknown.[n]"
   },
   {
    "id": "002a5f",
@@ -1315,7 +1315,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "『[c:610b00]へ[n]お元気ですか？わたしは元気です。[n]",
-   "en": "'To [c:610b00]. Are you well? I am[n]well.[n]"
+   "en": "'To [c:610b00]. Are you well? I[n]am well.[n]"
   },
   {
    "id": "002cf6",
@@ -1343,7 +1343,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "総代曰く、お世話になった方にチョコを[n]贈るしきたりがあるとのこと。[n]",
-   "en": "According to the President, it is the custom to[n]present chocolate to those to whom one is[n]indebted.[n]"
+   "en": "According to the President, it is the custom[n]to present chocolate to those to whom one[n]is indebted.[n]"
   },
   {
    "id": "002dfc",
@@ -1378,7 +1378,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "チョコレートと[n]『銀の懐中時計』を手に入れた。[n]",
-   "en": "Obtained chocolate and the Silver Pocket[n]Watch.[n]"
+   "en": "Obtained chocolate and the Silver[n]Pocket Watch.[n]"
   },
   {
    "id": "002f34",
@@ -1399,7 +1399,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "用？そうね、用があるのよ。[n]今日はまだ３時間は残っているからね、[n]",
-   "en": "What for? Let me see, I do have a reason.[n]There are still three hours left of today, after[n]all.[n]"
+   "en": "What for? Let me see, I do have a reason.[n]There are still three hours left of today,[n]after all.[n]"
   },
   {
    "id": "003009",
@@ -1462,7 +1462,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "チョコレートと[n]『バインドリング』を手に入れた。[n]",
-   "en": "Obtained chocolate and the Bind Ring.[n]"
+   "en": "Obtained chocolate and the Binding Ring.[n]"
   },
   {
    "id": "003256",
@@ -1532,7 +1532,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なるほど、義理チョコオンリーの寂しい[n]青春を送ってる[c:610100]に[n]",
-   "en": "I see. To poor [c:610100], living[n]out a lonely youth on nothing but courtesy[n]chocolate,[n]"
+   "en": "I see. To poor [c:610100],[n]living out a lonely youth on nothing but[n]courtesy chocolate,[n]"
   },
   {
    "id": "00348a",
@@ -1546,7 +1546,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いいか[c:610100]、男と男の秘密だぞ。[n]これはな、ダミーチョコと言うものだ。[n]",
-   "en": "Listen, [c:610100], this is a secret,[n]man to man. This here is what they call decoy[n]chocolate.[n]"
+   "en": "Listen, [c:610100], this is a[n]secret, man to man. This here is what they[n]call decoy chocolate.[n]"
   },
   {
    "id": "00350d",
@@ -1656,7 +1656,7 @@
    "id": "003fa3",
    "kind": "dlg",
    "jp": "『バインドリング』を装備した。[n]",
-   "en": "Equipped the Bind Ring.[n]"
+   "en": "Equipped the Binding Ring.[n]"
   },
   {
    "id": "004008",

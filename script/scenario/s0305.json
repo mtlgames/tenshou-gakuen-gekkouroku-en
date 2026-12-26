@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "オプターレ　アドレスケレ[n]　ナスキー　ウンブラ[n]",
-   "en": "Optare, adolescere,[n]nasci, umbra.[n]"
+   "en": "Optare, adolescere, nasci, umbra.[n]"
   },
   {
    "id": "0000fd",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あー[c:610600]ってそういう人なんだ[n]",
-   "en": "Ohhh, so that's the kind of guy you are,[n][c:610600].[n]"
+   "en": "Ohhh, so that's the kind of guy you[n]are, [c:610600].[n]"
   },
   {
    "id": "00041c",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーには、ミッチーの[n][c:610600]には、[c:610600]の[n]",
-   "en": "Mitchy's got Mitchy's good points, and you,[n][c:610600],[n]"
+   "en": "Mitchy's got Mitchy's good points, and[n]you, [c:610600],[n]"
   },
   {
    "id": "00063a",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース[n]　ポシティオー　ケントルム[n]",
-   "en": "Volare Lemures,[n]positio, centrum.[n]"
+   "en": "Volare Lemures, positio, centrum.[n]"
   },
   {
    "id": "0007a4",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース[n]　コンフィマーティオー[n]",
-   "en": "Volare Lemures,[n]confirmatio.[n]"
+   "en": "Volare Lemures, confirmatio.[n]"
   },
   {
    "id": "00080f",
@@ -250,13 +250,13 @@
    "id": "0008b7",
    "kind": "place",
    "jp": "旧校舎内",
-   "en": "Inside the Old School"
+   "en": "In the Old School"
   },
   {
    "id": "000f35",
    "kind": "caption",
    "jp": "旧校舎内",
-   "en": "Inside Old School"
+   "en": "In the Old School"
   }
  ]
 }

@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "きみのおかげでみんな無事で[n]助かったんだから、[n]",
-   "en": "It's thanks to you that everyone is safe and[n]sound,[n]"
+   "en": "It's thanks to you that everyone is safe[n]and sound,[n]"
   },
   {
    "id": "00020a",
@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それに、[n]力があってもなくても、[n]",
-   "en": "And besides, whether you have your power or[n]not,[n]"
+   "en": "And besides, whether you have your power[n]or not,[n]"
   },
   {
    "id": "00027c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]はわたしの大事な[n]生徒ですからねー[n]",
-   "en": "you're my precious, precious studeeent,[n][c:611700].[n]"
+   "en": "you're my precious, precious[n]studeeent, [c:611700].[n]"
   },
   {
    "id": "0002b8",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]はそういうことばっかり[n]言うよねー[n]",
-   "en": "You're always saying things like thaaat,[n][c:611700].[n]"
+   "en": "You're always telling Teacher you love[n]herrr, [c:611700].[n]"
   },
   {
    "id": "0003c2",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はい、[c:611700]も一緒に・・[n]",
-   "en": "Okay, [c:611700], now you try it,[n]too...[n]"
+   "en": "Okay, [c:611700], now you try[n]it, too...[n]"
   },
   {
    "id": "000701",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]は元気があって[n]いい子ですねー[n]",
-   "en": "What a good, cheerful boy you are,[n][c:611700]![n]"
+   "en": "What a good, cheerful boy you[n]are, [c:611700]![n]"
   },
   {
    "id": "000798",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はい、[c:611700]も一緒に・・[n]",
-   "en": "Okay, [c:611700], now you try it,[n]too...[n]"
+   "en": "Okay, [c:611700], now you try[n]it, too...[n]"
   },
   {
    "id": "0008ff",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "験力をなくしたからって[n]不良になることないですよー[n]",
-   "en": "Losing your gen power is no reason to go[n]baaad![n]"
+   "en": "Losing your gen power is no reason to[n]go baaad![n]"
   },
   {
    "id": "000a16",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "験力をなくしたからって[n]不良になることないですよー[n]",
-   "en": "Losing your gen power is no reason to go[n]baaad![n]"
+   "en": "Losing your gen power is no reason to[n]go baaad![n]"
   },
   {
    "id": "000bb4",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "大丈夫ですか？[n]元気が出てきました？[n]",
-   "en": "Are you all right? Do you feel more cheerful[n]now?[n]"
+   "en": "Are you all right? Do you feel more[n]cheerful now?[n]"
   },
   {
    "id": "000d2e",
@@ -419,14 +419,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ほんとに、[c:611700]は[n]困った生徒さんですねー[n]",
-   "en": "Really, what a handful of a student you are,[n][c:611700]![n]"
+   "en": "Really, what a handful of a student you[n]are, [c:611700]![n]"
   },
   {
    "id": "000dc2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "でも先生、[c:611700]のこと[n]大好きですよー[n]",
-   "en": "But Teacher just loooves you,[n][c:611700]![n]"
+   "en": "But Teacher just loooves[n]you, [c:611700]![n]"
   },
   {
    "id": "000dff",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "頭を撫でてあげますから、[n]機嫌なおしてねー[n]",
-   "en": "I'll pat you on the head, so cheer up for me,[n]okaaay?[n]"
+   "en": "I'll pat you on the head, so cheer up for[n]me, okaaay?[n]"
   },
   {
    "id": "000eed",

@@ -111,14 +111,14 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "などしたことはいい一度たりとも・・[n]",
-   "en": "...is something that I have n-never once, not[n]ever...[n]"
+   "en": "...is something that I have n-never once,[n]not ever...[n]"
   },
   {
    "id": "000396",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ところで、この教室が[n]お化け屋敷なの？[n]",
-   "en": "By the way, is this classroom the haunted[n]house?[n]"
+   "en": "By the way, is this classroom the[n]haunted house?[n]"
   },
   {
    "id": "0003d3",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "出口は教室の後ろ側のドアです。[n]",
-   "en": "The exit is the door at the back of the[n]classroom.[n]"
+   "en": "The exit is the door at the back of[n]the classroom.[n]"
   },
   {
    "id": "0005ce",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ところで、あのお化けのデザインは[n]あなたが？[n]",
-   "en": "By the way, was it you who designed that[n]ghost?[n]"
+   "en": "By the way, was it you who designed[n]that ghost?[n]"
   },
   {
    "id": "000baa",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "験力を持った人間でないと、[n]天魔は見えないから。[n]",
-   "en": "After all, only people with gen power can see[n]tenma.[n]"
+   "en": "After all, only people with gen power can[n]see tenma.[n]"
   },
   {
    "id": "000e5a",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "背負わなきゃいけないものも[n]出てきたりするのよね。[n]",
-   "en": "...then there will be burdens he has to carry,[n]too.[n]"
+   "en": "...then there will be burdens he has to[n]carry, too.[n]"
   },
   {
    "id": "000ef0",

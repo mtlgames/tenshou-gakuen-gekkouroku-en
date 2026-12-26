@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "１０００年ぶりに目覚めてみたが、[n]ヒトはバカになってるんじゃないのか？[n]",
-   "en": "I wake up for the first time in 1,000 years,[n]and what do I find? Have humans gotten[n]stupider?[n]"
+   "en": "I wake up for the first time in 1,000[n]years, and what do I find? Have humans[n]gotten stupider?[n]"
   },
   {
    "id": "000170",
@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "策も充分に練ってあるし、[n]",
-   "en": "Our plan has been worked out to the last[n]detail,[n]"
+   "en": "Our plan has been worked out to the[n]last detail,[n]"
   },
   {
    "id": "0001c0",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "彼らのおかげで準備にも充分時間が[n]かけられたわ。[n]",
-   "en": "and thanks to them, we had ample time to[n]prepare.[n]"
+   "en": "and thanks to them, we had ample time[n]to prepare.[n]"
   },
   {
    "id": "000207",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わるいけど。鎮めさせてもらうわよ。[n]",
-   "en": "My apologies, but we shall be quelling you[n]now.[n]"
+   "en": "My apologies, but we shall be quelling[n]you now.[n]"
   },
   {
    "id": "00036c",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だが、脅威なのはあの陣の容量でさえ[n]吸い尽くすことのできぬ鬼王の力だな。[n]",
-   "en": "But that Demon King's power is the real[n]threat. Even that formation can't drain all of[n]it.[n]"
+   "en": "But that Demon King's power is the real[n]threat. Even that formation can't drain all[n]of it.[n]"
   },
   {
    "id": "0004fc",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "数百年ぶりに目覚めたのに、残念ね。[n][r:5:よもつひらさか]黄泉比良坂を越えていってもらうわよ。[n]",
-   "en": "Awake after hundreds of years, and now this.[n]What a pity. Off you go, over Yomotsu[n]Hirasaka.[n]"
+   "en": "Awake after all those centuries, and now[n]this. What a pity. Off you go, over[n]Yomotsu Hirasaka.[n]"
   },
   {
    "id": "0006d4",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "おのれぇ・・・・このぼくが・・・[n]このぼくが・・ヒトごときにぃ・・・・[n]",
-   "en": "Curse youuu... How can I... How can I lose... to[n]mere humans...?[n]"
+   "en": "Nooo... How could I... How could I lose... to a[n]bunch of humans...!?[n]"
   }
  ]
 }

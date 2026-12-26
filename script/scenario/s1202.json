@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "とりあえず役割分担とサイン決めとくぞ。[n]盛り上げ役はおれがやるからよ、[n]",
-   "en": "First off, let's sort out our roles and hand[n]signals. I'll be the one who gets the party[n]going...[n]"
+   "en": "First off, let's sort out our roles and[n]hand signals. I'll be the one who gets[n]the party going...[n]"
   },
   {
    "id": "0000f8",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "おはよう、[c:610300]。[n]あら、一人なの？[n]",
-   "en": "Morning, [c:610300]. Huh, all[n]alone?[n]"
+   "en": "Morning, [c:610300]. Huh,[n]all alone?[n]"
   },
   {
    "id": "00048a",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "なんなら、操って呼んでもいいわよ。[n]",
-   "en": "If you like, you may even call me just plain[n]Misao.[n]"
+   "en": "If you like, you may even call me just[n]plain Misao.[n]"
   },
   {
    "id": "00079d",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "月詠祭に誰を誘いますか？[n]",
-   "en": "Who will you invite to the Tsukuyomi[n]Festival?[n]"
+   "en": "Who will you invite to the[n]Tsukuyomi Festival?[n]"
   },
   {
    "id": "000a00",

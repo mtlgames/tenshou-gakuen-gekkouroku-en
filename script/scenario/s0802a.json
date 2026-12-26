@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]って、[n]英会話、出来る？[n]",
-   "en": "Hey, [c:610600], can you speak[n]English?[n]"
+   "en": "Hey, [c:610600], can you[n]speak English?[n]"
   },
   {
    "id": "00014e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いえーい。[n]らぶ・みー・てんだー[n]",
-   "en": "Yaaay! Rabu mii tendaaa![n]"
+   "en": "Yaaay! Looove me tendaaa![n]"
   },
   {
    "id": "000185",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "大丈夫かな・・[n]なんだか不安になってきたぞ。[n]",
-   "en": "Are we gonna be okay...? Now I'm getting[n]worried![n]"
+   "en": "Are we gonna be okay...? Now I'm[n]getting worried![n]"
   },
   {
    "id": "000467",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "おみやげって、[n]どんなものを買うのですか？[n]",
-   "en": "What kind of things does one buy as a[n]souvenir?[n]"
+   "en": "What kind of things does one buy as[n]a souvenir?[n]"
   },
   {
    "id": "0004e1",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、[n]じゃあコアラグッズを探そうよ。[n]",
-   "en": "Okay, then let's look for some koala[n]souvenirs![n]"
+   "en": "Okay, then let's look for some[n]koala souvenirs![n]"
   },
   {
    "id": "00071a",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、[n]じゃあコアラグッズを探そうよ。[n]",
-   "en": "Okay, then let's look for some koala[n]souvenirs![n]"
+   "en": "Okay, then let's look for some[n]koala souvenirs![n]"
   },
   {
    "id": "00090e",
@@ -475,14 +475,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "さすが、[c:610600]。[n]いいとこあるー！[n]",
-   "en": "That's [c:610600] for you! What a[n]sweetie![n]"
+   "en": "That's [c:610600] for you! What[n]a sweetie![n]"
   },
   {
    "id": "000ee2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よし、あとでわたしが[n]学長から取り立てるよ。[n]",
-   "en": "Okay! I'll collect it from the headmistress[n]later![n]"
+   "en": "Okay! I'll collect it from the[n]headmistress later![n]"
   },
   {
    "id": "000f25",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。だって、せっかくの旅行なのに[n]お小遣い無しじゃ、寂しいもんね。[n]",
-   "en": "Mm-hmm. It's a special trip, after all. It'd be[n]sad not to have any spending money, you[n]know?[n]"
+   "en": "Mm-hmm. It's a special trip, after all. It'd[n]be sad not to have any spending money,[n]you know?[n]"
   },
   {
    "id": "0010f5",

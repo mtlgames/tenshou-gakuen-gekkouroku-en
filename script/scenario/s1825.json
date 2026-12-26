@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "前も言ったけどねぇー[n]楽しまないとダメよぉ。[n]",
-   "en": "I've told you before, you've gotta have some[n]fuuun.[n]"
+   "en": "I've told you before, you've gotta have[n]some fuuun.[n]"
   },
   {
    "id": "0000d0",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "はい、カフェラテで良かったのよね[n][c:611400]。[n]",
-   "en": "Here you go. A caffe latte was okay, right,[n][c:611400]?[n]"
+   "en": "Here you go. A caffe latte was okay,[n]right, [c:611400]?[n]"
   },
   {
    "id": "0003f0",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "うんうん、そうねぇ。[n]わたしも今、フリーだしぃ[n]",
-   "en": "Mm-hmm, let's see. I'm single myself right[n]now...[n]"
+   "en": "Mm-hmm, let's see. I'm single myself[n]right now...[n]"
   },
   {
    "id": "0005c1",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "うーん、最初はちょっと気安すぎる[n]かなぁ。[n]",
-   "en": "Hmm, maybe that's a little too familiar for[n]starters.[n]"
+   "en": "Hmm, maybe that's a little too familiar[n]for starters.[n]"
   },
   {
    "id": "000681",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "何よぉ、ちょっとぐらい良いじゃない。[n]冗談なんだから。[n]",
-   "en": "Oh, what? Can't I have a little fun? I'm only[n]joking.[n]"
+   "en": "Oh, what? Can't I have a little fun? I'm[n]only joking.[n]"
   },
   {
    "id": "0006f2",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "[c:611500]がずいぶんと[n]落ち込んでるぞ。[n]",
-   "en": "[c:611500] looks to be quite[n]dejected.[n]"
+   "en": "[c:611500] looks to be[n]quite dejected.[n]"
   },
   {
    "id": "000746",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "ちょっとぉ凛ちゃん、[n]それってどういう意味よぉ。[n]",
-   "en": "Heeey, Rin-chan, just what is that supposed to[n]mean?[n]"
+   "en": "Heeey, Rin-chan, just what is that supposed[n]to mean?[n]"
   },
   {
    "id": "000c4c",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そうだな。きみにはすまないことを[n]したと思ってる。[n]",
-   "en": "Yes. I feel that we have done you a great[n]wrong.[n]"
+   "en": "Yes. I feel that we have done you a[n]great wrong.[n]"
   },
   {
    "id": "000cf8",

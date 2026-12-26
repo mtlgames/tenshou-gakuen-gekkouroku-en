@@ -11,7 +11,7 @@
    "id": "00002e",
    "kind": "table",
    "jp": "(rubi@しかくしきようのじん@6)四角四境の陣[n][n]天魔を一定区域に封じ込めるための陣。[n][n]都会での退魔は、一般人への被害が[n]出ないよう、まずこの結界を構築して、[n]天魔の逃亡を阻止してから[n]行われることが多い。",
-   "en": "Four Corners Formation[n][n]A formation to confine tenma within a set[n]area. So that ordinary people come to no[n]harm, exorcisms in the city often begin with[n]building this barrier, to keep the tenma from[n]escaping."
+   "en": "Four Corners Formation[n][n]A formation to confine tenma within a set[n]area. So that ordinary people come to no[n]harm, exorcisms in the city often begin with[n]building this barrier, to keep the tenma[n]from escaping."
   },
   {
    "id": "0000fa",
@@ -35,7 +35,7 @@
    "id": "000186",
    "kind": "table",
    "jp": "(rubi@びーあいてぃーるーむ@6)ＢＩＴルーム[n][n]ＳＧコース専用の教室。[n][n]主にミーティングや任務前の[n]ブリーフィングに使用されている。[n]入室にはキー代わりとなっている、[n]ＳＧコース生用の携帯電話が必要。[n]ＢＩＴは、[n][n]Ｂｉｏｌｏｇｉｃａｌ　Ｉｎｆｏｒ－[n]ｍａｔｉｏｎ　Ｔｅｃｈｎｏｌｏｇｙ[n]（生体情報工学）の略。",
-   "en": "BIT Room[n][n]A classroom for the SG course only, used[n]mostly for meetings and pre-mission briefings.[n]To enter, one needs the mobile phone made[n]for SG course students, which serves as the[n]key. BIT stands for 'Biological Information[n]Technology'."
+   "en": "BIT Room[n][n]A classroom for the SG course only, used[n]mostly for meetings and pre-mission[n]briefings. To enter, one needs the mobile[n]phone made for SG course students, which[n]serves as the key. BIT stands for 'Biological[n]Information Technology'."
   },
   {
    "id": "0002b7",
@@ -71,7 +71,7 @@
    "id": "0004ab",
    "kind": "table",
    "jp": "(rubi@つくよみのふらんしす・こっぽら@13)月詠のフランシス・コッポラ[n][n]フランシス・コッポラは[n]アメリカ生まれの映画監督。[n]「ゴッド・ファーザー」[n]「地獄の黙示録」などの作品で有名。[n]伊達槇三郎が月詠の[n]フランシス・コッポラと、[n]本当に呼ばれているかは不明。",
-   "en": "The Francis Coppola of Tsukuyomi[n][n]Francis Coppola is a film director born in[n]America, famous for works such as 'The[n]Godfather' and 'Apocalypse Now'. It is not[n]known whether anybody really calls[n]Makisaburou Date the Francis Coppola of[n]Tsukuyomi."
+   "en": "The Francis Coppola of Tsukuyomi[n][n]Francis Coppola is a film director born[n]in America, famous for works such as[n]'The Godfather' and 'Apocalypse Now'. It[n]is not known whether anybody really[n]calls Makisaburou Date the Francis[n]Coppola of Tsukuyomi."
   },
   {
    "id": "0005ab",
@@ -83,7 +83,7 @@
    "id": "0005bb",
    "kind": "table",
    "jp": "(rubi@ぱるむ・どーる@7)パルム・ドール[n][n]パルム・ドール[n]（Ｐａｌｍｅ　ｄ’Ｏｒ）。[n]フランス・カンヌの町を舞台に、[n]毎年開催される映画の大イベント、[n]「カンヌ国際映画祭」の最高賞の名前。[n][n]世界各国からノミネートされた[n]映画作品の中から選ばれる。",
-   "en": "Palme d'Or[n][n]The name of the top award of the Cannes[n]International Film Festival, a great film event[n]held every year in the town of Cannes in[n]France. The winner is chosen from among[n]films nominated from all over the world."
+   "en": "Palme d'Or[n][n]The name of the top award of the Cannes[n]International Film Festival, a major film event[n]held every year in the town of Cannes in[n]France. The winner is chosen from among[n]films nominated from all over the world."
   },
   {
    "id": "0006b1",
@@ -119,7 +119,7 @@
    "id": "00082d",
    "kind": "table",
    "jp": "(rubi@ひっさつかいしゃくにん@5)必殺介錯人[n][n]時代劇のテレビシリーズ。[n]一番の見せ場は悪人の介錯シーン。[n]視聴率はあまり高いとは言えないが、[n]根強いファンがいる。[n]最近は介錯シーンがどんどん[n]アクロバティックになってきている。",
-   "en": "Sure-Kill Second[n][n]A period drama series on TV. The highlight is[n]always the scene where the villain is[n]beheaded. Its ratings are not very high, but it[n]has devoted fans. Lately the beheadings have[n]been getting more and more acrobatic."
+   "en": "Sure-Kill Second[n][n]A period drama series on TV. The highlight is[n]always the scene where the second beheads[n]the villain as he commits seppuku. Its ratings[n]are not very high, but it has devoted fans.[n]Lately the beheadings have been getting more[n]and more acrobatic."
   },
   {
    "id": "000910",
@@ -131,7 +131,7 @@
    "id": "000920",
    "kind": "table",
    "jp": "(rubi@しょうりんふーりがん@7)少林フーリガン[n][n]少林寺拳法を使うフーリガンが、[n]ライバルである警備員と戦う、[n]アクション映画。",
-   "en": "Shaolin Hooligan[n][n]An action movie in which a hooligan who uses[n]Shaolin kung fu fights his rivals, the security[n]guards."
+   "en": "Shaolin Hooligan[n][n]An action movie in which a hooligan who[n]uses Shorinji Kempo fights his rivals, the[n]security guards."
   },
   {
    "id": "0009a2",
@@ -191,7 +191,7 @@
    "id": "000e31",
    "kind": "table",
    "jp": "(rubi@ぱんくいきょうそうきんぐ@9)パン食い競争キング[n][n]パン食い競争マスターたちの中でも、[n]最高位にあたる栄誉ある称号。",
-   "en": "Bread-Eating King[n][n]The most honored title of all, even among the[n]masters of the bread-eating race."
+   "en": "Bread-Eating King[n][n]The most honored title of all, even among[n]Bread-Eating Masters."
   },
   {
    "id": "000eae",
@@ -251,7 +251,7 @@
    "id": "00125b",
    "kind": "table",
    "jp": "(rubi@きんこししんけっかい@6)禁錮四神結界[n][n]天照郷に伝わる対(rubi@おにおう@2)鬼王用の秘術。[n]対象の験力を奪い取る。[n]構築するためには[n]相手を包囲する必要があり、[n]また、構築のための準備にも[n]時間がかかる。",
-   "en": "Four Gods Prison Barrier[n][n]A secret art against Demon Kings, handed[n]down in Tenshou Village. It takes away the[n]target's gen power. To build it the enemy must[n]be surrounded, and preparing it takes time."
+   "en": "Four Gods Prison Barrier[n][n]A secret art against Demon Kings, handed[n]down in Tenshou Village. It takes away the[n]target's gen power. To build it, the casters[n]must surround their target, and the[n]preparations take time."
   },
   {
    "id": "00132b",
@@ -263,7 +263,7 @@
    "id": "001337",
    "kind": "table",
    "jp": "(rubi@よもつひらさか@5)黄泉比良坂[n][n]現世と黄泉の国の境となる坂。[n][n]ここを越えていくということは[n]死を意味する。[n]かつては自由に行き来できたが、[n][n]イザナギ命が亡き妻である[n]イザナミ命を迎えに行くも、[n]その途上にて逃げ帰り、巨大な岩により[n](rubi@ふさ@1)塞いでしまったとされている。",
-   "en": "Yomotsu Hirasaka[n][n]The slope on the border between this world[n]and Yomi, the land of the dead. To cross it[n]means death. Once people could come and go[n]freely, but it is said that the god Izanagi, on[n]his way to fetch his dead wife Izanami, turned[n]and fled, and blocked the slope with a giant[n]boulder."
+   "en": "Yomotsu Hirasaka[n][n]The slope on the border between this world[n]and Yomi, the land of the dead. To cross it[n]means death. Once people could come and go[n]freely, but it is said that the god Izanagi, on[n]his way to fetch his dead wife Izanami,[n]turned and fled, and blocked the slope with a[n]giant boulder."
   },
   {
    "id": "00144f",
@@ -287,7 +287,7 @@
    "id": "001538",
    "kind": "table",
    "jp": "(rubi@しちさほうおうのじん@6)七佐法王の陣[n][n]対象の行動を縛り、[n]一定時間、無力にする術。[n]発動までに、ある程度の時間が必要。",
-   "en": "Dharma King Formation[n][n]A spell that binds its target and leaves it[n]powerless for a set time. It takes a certain[n]time before it works."
+   "en": "Dharma King Formation[n][n]A spell that binds its target and leaves it[n]powerless for a set time. It needs some time to[n]take effect."
   },
   {
    "id": "0015ba",
@@ -323,7 +323,7 @@
    "id": "0016de",
    "kind": "table",
    "jp": "(rubi@せいなるやみにささやくもののしんにゅう@14)聖なる闇にささやくものの侵入[n][n]伊達槇三郎が、[n]月詠祭とコンテスト参加用に撮った、[n]８ミリ自主映画。[n]ジャンルはＳＦホラーとなっているが、[n]ミステリーやコメディとしての要素も[n]含んでおり、その評価は分かれる。[n]後にネット上に流出、一部には[n]熱狂的ファンが発生したという噂も……。",
-   "en": "Invasion of the Whisperer in Holy Darkness[n][n]An independent 8mm film shot by[n]Makisaburou Date for the Tsukuyomi Festival[n]and a contest. It is billed as sci-fi horror, but[n]also has elements of mystery and comedy, and[n]opinions on it are divided. Later it leaked[n]onto the internet, and rumor has it that it[n]won some fanatical fans..."
+   "en": "Invasion of the Whisperer in Holy Darkness[n][n]An independent 8mm film shot by[n]Makisaburou Date for the Tsukuyomi Festival[n]and a contest. It is billed as science fiction[n]horror, but also has elements of mystery and[n]comedy, and opinions on it are divided. Later[n]it leaked onto the internet, and rumor has it[n]that it won some fanatical admirers..."
   },
   {
    "id": "001824",
@@ -335,7 +335,7 @@
    "id": "001836",
    "kind": "table",
    "jp": "(rubi@しるばーばれっと@8)シルバーバレット[n][n]儀式を施した純度９９．９９９％の[n]銀で作られた弾丸。[n]弾丸として形成後、[n]発射の衝撃に耐えられるように、[n]セラミックコーティングが施されている。[n][n]対天魔用の武器として、[n][n]神祇庁・月詠共同で研究開発されてきた[n]成果の一つ。",
-   "en": "Silver Bullet[n][n]A bullet made of ritually treated silver,[n]99.9999% pure. After it is formed, it is given a[n]ceramic coating to withstand the shock of[n]firing. As a weapon against tenma, it is one of[n]the fruits of joint research and development[n]by the Divine Affairs Agency and Tsukuyomi."
+   "en": "Silver Bullet[n][n]A bullet made of ritually treated silver,[n]99.999% pure. After it is formed, it is given a[n]ceramic coating to withstand the shock of[n]firing. As a weapon against tenma, it is one of[n]the fruits of joint research and development[n]by the Divine Affairs Agency and Tsukuyomi."
   },
   {
    "id": "001941",
@@ -347,7 +347,7 @@
    "id": "001951",
    "kind": "table",
    "jp": "(rubi@しるばーほーく@7)シルバーホーク[n][n]儀式を施した純度９９．９９９％の[n]銀のシャフトで作られたアロー。[n]アローとして形成するために[n]セラミックコーティングが施されている。[n]対天魔用の武器として、[n][n]神祇庁・月詠共同で研究開発されてきた[n]成果の一つ。",
-   "en": "Silver Hawk[n][n]An arrow with a shaft of ritually treated[n]silver, 99.9999% pure, given a ceramic coating[n]to form it into an arrow. As a weapon against[n]tenma, it is one of the fruits of joint research[n]and development by the Divine Affairs Agency[n]and Tsukuyomi."
+   "en": "Silver Hawk[n][n]An arrow with a shaft of ritually treated[n]silver, 99.999% pure, given a ceramic coating[n]to form it into an arrow. As a weapon against[n]tenma, it is one of the fruits of joint research[n]and development by the Divine Affairs Agency[n]and Tsukuyomi."
   },
   {
    "id": "001a4c",
@@ -359,7 +359,7 @@
    "id": "001a54",
    "kind": "table",
    "jp": "(rubi@りゅうおうふ@3)竜王布[n][n]東海竜王の持っていた武具の一つと[n]されているが、由来は定かではない。[n]香港で行われていた地下オークションに[n]出品されたものを、[n]姫宮学長が競り落とした。",
-   "en": "Dragon King Cloth[n][n]Said to be one of the arms of the Dragon King[n]of the Eastern Sea, but its origin is uncertain.[n]It was put up at an underground auction held[n]in Hong Kong, and Headmistress Himemiya[n]won the bidding."
+   "en": "Dragon King Cloth[n][n]Said to be part of the battle gear of the Dragon[n]King of the Eastern Sea, but its origin is[n]uncertain. It was put up at an underground[n]auction held in Hong Kong, and Headmistress[n]Himemiya won the bidding."
   },
   {
    "id": "001b0e",
@@ -383,7 +383,7 @@
    "id": "001c45",
    "kind": "table",
    "jp": "(rubi@ほくしん　はぐん@5)北辰　破軍[n][n]天照郷から分かれ、月詠を作った家の[n]一つが受け継いできた重宝の一つ。[n]強大な力を持つが、心に歪みがあれば[n]人に害なす凶剣と言われ、[n]姫宮家が封印管理をしてきた剣。",
-   "en": "Hokushin Hagun[n][n]One of the treasures handed down by a family[n]that split from Tenshou Village and founded[n]Tsukuyomi. It has immense power, but is said[n]to be a cursed sword that harms people if the[n]heart is warped. The Himemiya kept it sealed."
+   "en": "Hokushin Hagun One of the treasures handed[n]down by a family that split from Tenshou[n]Village and founded Tsukuyomi. It has[n]immense power, but is said to be a cursed[n]sword that harms people if its wielder's heart[n]is warped. The Himemiya kept it sealed."
   },
   {
    "id": "001d11",
@@ -395,7 +395,7 @@
    "id": "001d19",
    "kind": "table",
    "jp": "(rubi@うずめ@3)宇受売[n][n]舞坂家において、[n]門外不出とされていた宝具。[n]巫女舞用の(rubi@ひおうぎ@2)檜扇。その由来は[n]神代にも(rubi@さかのぼ@1)遡るとも言われている。[n]舞坂操が月詠学院入学時、操の父から[n]密かに姫宮学長に預けられていた品。",
-   "en": "Uzume[n][n]A treasure the Maisaka family never let out of[n]its hands: a cypress fan for shrine dances, said[n]to date back to the age of the gods. When[n]Misao Maisaka entered Tsukuyomi Academy,[n]her father secretly left it with Headmistress[n]Himemiya."
+   "en": "Uzume[n][n]A treasure the Maisaka family never let out[n]of its hands: a cypress fan for shrine dances,[n]said to date back to the age of the gods.[n]When Misao Maisaka entered Tsukuyomi[n]Academy, her father secretly left it with[n]Headmistress Himemiya."
   },
   {
    "id": "001e06",
@@ -407,7 +407,7 @@
    "id": "001e14",
    "kind": "table",
    "jp": "(rubi@きんまじざいけっかい@6)禁魔自在結界[n][n]天魔の攻撃に対して、(rubi@おお@1)大(rubi@つ@1)津(rubi@かつひこ@2)勝彦が[n]天照郷全体に張り巡らせた結界。[n]天魔を寄せ付けない強力な[n]結界ではあるが、[n]その範囲が広く、術者は験力を[n]注ぎ込み続けて維持する必要がある。",
-   "en": "Tenma-Warding Barrier[n][n]The barrier Katsuhiko Ootsu set around the[n]whole of Tenshou Village against the tenma[n]attack. It is powerful and keeps tenma away,[n]but covers such a wide area that the caster[n]must keep pouring in gen power to maintain[n]it."
+   "en": "Tenma-Warding Barrier[n][n]The barrier Katsuhiko Ootsu set around the[n]whole of Tenshou Village against the tenma[n]attack. It is powerful and keeps tenma away,[n]but covers such a wide area that the caster[n]must keep pouring in gen power to[n]maintain it."
   },
   {
    "id": "001f18",
@@ -431,7 +431,7 @@
    "id": "002022",
    "kind": "table",
    "jp": "(rubi@しょうけいぐういずそうしょ@7)象形寓意図叢書[n][n]１８世紀後半、西仏の錬金術師が[n]匿名で出版した錬金術実践書。[n](rubi@ぐう@1)寓(rubi@い@1)意(rubi@ず@1)図をふんだんに用い、複雑な[n]練金手法を分かりやすく解説している。",
-   "en": "Book of Hieroglyphic Figures[n]A practical alchemy book, published[n]anonymously in the late 18th century by an[n]alchemist from western France. Its many[n]allegorical pictures make complex methods[n]easy to understand."
+   "en": "Book of Hieroglyphic Figures A practical[n]alchemy book, published anonymously in the[n]late 18th century by an alchemist from[n]western France. Its many allegorical pictures[n]make complex methods easy to understand."
   },
   {
    "id": "002100",
@@ -443,7 +443,7 @@
    "id": "00210a",
    "kind": "table",
    "jp": "(rubi@せんかわしゅうこ@4)千川集湖[n][n]１７世紀後半、間宮流忍術の[n]開祖により(rubi@へんさん@2)編纂された忍術書。[n]伊賀流忍術書「(rubi@まんせんしゅうかい@4)万川集海」の[n]盗作ではないかと、[n]歴史家のあいだで噂されている。",
-   "en": "Senkawa Shuuko[n][n]A ninjutsu manual compiled in the late 17th[n]century by the founder of Mamiya-style[n]ninjutsu. Historians whisper that it may be a[n]plagiarism of the Iga ninja manual[n]'Bansenshuukai'."
+   "en": "Senkawa Shuuko A ninjutsu manual compiled[n]in the late 17th century by the founder of[n]Mamiya-style ninjutsu. Its title means 'A[n]Thousand Rivers Fill a Lake'. Historians[n]whisper that it was plagiarized from the Iga[n]manual 'Bansenshuukai', 'Ten Thousand Rivers[n]Fill the Sea'."
   },
   {
    "id": "0021e6",
@@ -455,7 +455,7 @@
    "id": "0021f0",
    "kind": "table",
    "jp": "(rubi@ごくいごてん@4)極意五点[n][n]一刀流に伝わる妙剣、絶妙剣、真剣、[n](rubi@こんじちょう@3)金翅鳥王剣、独妙剣を指す。[n]一刀流を創始した(rubi@い@1)伊(rubi@とう@1)藤(rubi@いっとうさい@3)一刀斎が、[n]師である(rubi@かねまき@2)鐘捲(rubi@じ@1)自(rubi@さい@1)斎より[n]受け継いだとされている。[n][n]流派によっては、「五天」「五典」[n]「五行」とも呼ばれることがある。",
-   "en": "Five Secret Points[n][n]The five sword techniques handed down in the[n]Ittou style: Myouken, Zetsumyouken, Shinken,[n]Konjichou-ouken and Dokumyouken. Ittousai[n]Itou, who founded the style, is said to have[n]received them from his master, Jisai[n]Kanemaki. Some schools also call them the[n]'Five Heavens', the 'Five Canons' or the 'Five[n]Elements'."
+   "en": "Five Secret Points[n][n]The five sword techniques handed down in[n]the Ittou style: Myouken, Zetsumyouken,[n]Shinken, Konjichou-ouken and[n]Dokumyouken. Ittousai Itou, who founded the[n]style, is said to have received them from his[n]master, Jisai Kanemaki. Some schools also call[n]them the 'Five Heavens', the 'Five Canons' or[n]the 'Five Elements'."
   },
   {
    "id": "002350",
@@ -497,25 +497,25 @@
    "id": "002595",
    "kind": "name",
    "jp": "必殺介錯人　大江戸百介錯",
-   "en": "Sure-Kill Second: 100 Heads in Edo"
+   "en": "Sure-Kill Second: A Hundred Beheadings in Edo"
   },
   {
    "id": "0025af",
    "kind": "table",
    "jp": "(rubi@ひっさつかいしゃくにん　おおえどひゃくかいしゃく@12)必殺介錯人　大江戸百介錯[n][n]必殺介錯人、初映画化作品。[n][n]上映時間１１０分中で[n]１００回介錯を行うため、[n]およそ一分に一回の割合で[n]介錯シーンが存在する。",
-   "en": "Sure-Kill Second:[n]A Hundred Beheadings in Edo[n]The first film version of 'Sure-Kill Second'. To[n]fit 100 beheadings into a running time of 110[n]minutes, there is a beheading scene about[n]once a minute."
+   "en": "Sure-Kill Second: A Hundred Beheadings in[n]Edo The first film version of 'Sure-Kill Second'.[n]To fit 100 beheadings into a running time of[n]110 minutes, there is a beheading scene about[n]once a minute."
   },
   {
    "id": "002685",
    "kind": "name",
    "jp": "必殺介錯人　北の大地に咲く介錯",
-   "en": "Sure-Kill Second: Northern Land"
+   "en": "Sure-Kill Second: Blooms in the Northern Land"
   },
   {
    "id": "0026a5",
    "kind": "table",
    "jp": "(rubi@ひっさつかいしゃくにん　きたのだいちにさくかいしゃく@15)必殺介錯人　北の大地に咲く介錯[n][n]必殺介錯人、最新作。[n][n]ラブロマンスの要素が盛り込まれた[n]野心作であった。[n]ラストの恋人を介錯するシーンは[n]涙なしには見られない、[n]というのがファンの評。",
-   "en": "Sure-Kill Second:[n]The Second Blooms in the Northern Land[n]The latest 'Sure-Kill Second'. It was an[n]ambitious work with elements of romance.[n]The fans say that no one can watch the last[n]scene, in which he beheads his lover, without[n]tears."
+   "en": "Sure-Kill Second: The Second Blooms in the[n]Northern Land The latest 'Sure-Kill Second'. It[n]was an ambitious work with elements of[n]romance. The fans say that no one can watch[n]the last scene, in which he beheads his lover,[n]without tears."
   }
  ]
 }

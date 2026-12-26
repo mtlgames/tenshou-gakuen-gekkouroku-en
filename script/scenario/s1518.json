@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、プレゼント交換も終了したし、[n]",
-   "en": "Good! Now that the presents have been[n]exchanged...[n]"
+   "en": "Good! Now that the presents have[n]been exchanged...[n]"
   },
   {
    "id": "000054",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ここに取り出した１．５リットルの[n]ペットボトル１０本・・・[n]",
-   "en": "Here before you I have ten 1.5-liter plastic[n]bottles...[n]"
+   "en": "Here before you I have ten 1.5-liter[n]plastic bottles...[n]"
   },
   {
    "id": "000190",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんで、大晦日までトレーニング[n]なんですか？[n]",
-   "en": "Why do we have to train even on New Year's[n]Eve?[n]"
+   "en": "Why do we have to train even on New[n]Year's Eve?[n]"
   },
   {
    "id": "000363",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "紅白戦。[n]確かに面白い趣向ですね。[n]",
-   "en": "Red Against White. Certainly an amusing[n]idea.[n]"
+   "en": "Red Against White. Certainly an[n]amusing idea.[n]"
   },
   {
    "id": "000475",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そんなぁ、ミッチーと敵味方で[n]戦うことになるのぉ？[n]",
-   "en": "Nooo, me and Mitchy have to fight as[n]enemiiies?[n]"
+   "en": "Nooo, me and Mitchy have to fight[n]as enemiiies?[n]"
   },
   {
    "id": "000575",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "初詣の後は、書き初め、初夢、初節句、[n]初笑い、初売り、初がつお、初耳、初孫[n]",
-   "en": "Next come first brushstrokes, first dream, first[n]festival, first laugh, first sale, first bonito,[n]first I've heard, first grandchild.[n]"
+   "en": "Next come first brushstrokes, first dream, first[n]festival, first laugh, first sale, first bonito,[n]first I've heard of it, first grandchild.[n]"
   },
   {
    "id": "00077c",

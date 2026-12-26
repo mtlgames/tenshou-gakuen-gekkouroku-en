@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "操さん、ご卒業おめでとうございます。[n]",
-   "en": "Misao-san, congratulations on your[n]graduation.[n]"
+   "en": "Misao-san, congratulations on[n]your graduation.[n]"
   },
   {
    "id": "000056",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "やっぱり、裏で金が・・・[n]",
-   "en": "There's gotta be some money under the[n]table...[n]"
+   "en": "There's gotta be some money under[n]the table...[n]"
   },
   {
    "id": "000157",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、そう言えば[c:610500]は？[n]",
-   "en": "Oh my, come to think of it, where's[n][c:610500]?[n]"
+   "en": "Oh my, come to think of it,[n]where's [c:610500]?[n]"
   },
   {
    "id": "00025a",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あらあら、こんな所で一人で[n]何してるのかな、[c:610500]。[n]",
-   "en": "Oh my, oh my. What are you doing in a place[n]like this all by yourself,[n][c:610500]?[n]"
+   "en": "Oh my, oh my. What are you[n]doing in a place like this all by[n]yourself, [c:610500]?[n]"
   },
   {
    "id": "00030c",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それとも、わたしが大学で・・・[n]",
-   "en": "Or are you worried that, once I'm at[n]university...[n]"
+   "en": "Or are you worried that, once I'm[n]at university...[n]"
   },
   {
    "id": "000393",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "親孝行にもなるしね。[n]",
-   "en": "It would make me a good daughter for once,[n]too.[n]"
+   "en": "It would make me a good daughter for[n]once, too.[n]"
   },
   {
    "id": "000677",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それを[c:610500]に[n]見てもらいたくって。[n]",
-   "en": "and I'd love for you to see it,[n][c:610500].[n]"
+   "en": "and I'd love for you to see[n]it, [c:610500].[n]"
   },
   {
    "id": "00089b",

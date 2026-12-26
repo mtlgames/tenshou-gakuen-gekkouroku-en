@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ねぇねぇ、[c:610600]は[n]お腹すかない？[n]",
-   "en": "Hey, hey, [c:610600], aren't you[n]hungry?[n]"
+   "en": "Hey, hey, [c:610600], aren't[n]you hungry?[n]"
   },
   {
    "id": "000258",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ねぇねぇ、[c:610600]、[n]聞いてもいい？[n]",
-   "en": "Hey, hey, [c:610600], can I ask you[n]something?[n]"
+   "en": "Hey, hey, [c:610600], can I ask[n]you something?[n]"
   },
   {
    "id": "0002c3",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "昨日、寝てる時にね、[n]怖い夢みちゃったよ。[n]",
-   "en": "When I was asleep yesterday, I had a scary[n]dream.[n]"
+   "en": "When I was asleep yesterday, I had a[n]scary dream.[n]"
   },
   {
    "id": "000385",
@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "由紀ちゃんとか、伊達先輩とか、[n]カナちゃんとか[n]",
-   "en": "It'd be Yuki-chan, and Date-senpai, and[n]Kana-chan...[n]"
+   "en": "It'd be Yuki-chan, and Date-senpai,[n]and Kana-chan...[n]"
   },
   {
    "id": "00049e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "体育館にいるみんなとかも…でしょ？[n]",
-   "en": "...and everybody in the gymnasium, too...[n]right?[n]"
+   "en": "...and everybody in the gymnasium,[n]too... right?[n]"
   },
   {
    "id": "0004d8",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]の笑顔みてたら[n]勇気が湧いてきたよ。[n]",
-   "en": "Seeing you smile makes me feel braver,[n][c:610600]![n]"
+   "en": "Seeing you smile makes me feel[n]braver, [c:610600]![n]"
   },
   {
    "id": "000621",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんか、[c:610600]に話したらね[n]不安がどっか行ったみたい。[n]",
-   "en": "I told you about it, [c:610600],[n]and now it's like my worries have all flown[n]away![n]"
+   "en": "I told you about it, [c:610600],[n]and now it's like my worries have all[n]flown away![n]"
   },
   {
    "id": "0007e5",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "約束してくれたら、光、がんばれるよ。[n]",
-   "en": "If you promise me that, Hikaru can keep on[n]fighting![n]"
+   "en": "If you promise me that, Hikaru can keep[n]on fighting![n]"
   }
  ]
 }

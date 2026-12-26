@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "また来ることがあったら[n]こっちにも寄ってよ。[n]",
-   "en": "If you ever come back, drop by here too,[n]okay?[n]"
+   "en": "If you ever come back, drop by here[n]too, okay?[n]"
   },
   {
    "id": "000200",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "[c:600100]くん！[n]東京行ったんじゃなかったっけ？[n]",
-   "en": "[c:600100]-kun! Didn't you go off to[n]Tokyo?[n]"
+   "en": "[c:600100]-kun! Didn't you go off[n]to Tokyo?[n]"
   },
   {
    "id": "0002c9",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "退魔に使う武器や道具を、[n]取り扱ってる店なんだ。[n]",
-   "en": "it's a shop that deals in weapons and tools for[n]exorcism.[n]"
+   "en": "it's a shop that deals in weapons and tools[n]for exorcism.[n]"
   },
   {
    "id": "000513",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "なんでも良いから[n]ほら買い物して行きなよ！[n]",
-   "en": "Anything's fine, just c'mon and buy[n]something![n]"
+   "en": "Anything's fine, just c'mon and[n]buy something![n]"
   },
   {
    "id": "0005bf",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "いろいろお願いが[n]あったんだけどな。[n]",
-   "en": "I could've asked you for a whole bunch of[n]favors.[n]"
+   "en": "I could've asked you for a whole bunch[n]of favors.[n]"
   },
   {
    "id": "0006bd",

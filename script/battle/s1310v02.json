@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "こんなものでよろしいかな？[n]淑女紳士の方々。[n]",
-   "en": "Is this to your satisfaction, ladies and[n]gentlemen?[n]"
+   "en": "Is this to your satisfaction, ladies[n]and gentlemen?[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ちょっとサービスしすぎだけどね。[n]",
-   "en": "You are being a little too generous, if[n]anything.[n]"
+   "en": "You are being a little too generous,[n]if anything.[n]"
   },
   {
    "id": "000095",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "逃げられてしまいましたね。[n]",
-   "en": "He has gotten away from us.[n]"
+   "en": "It seems he has eluded us.[n]"
   },
   {
    "id": "0001cd",

@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "まったく、どうせ格好つけたんでしょう。[n]なんとか助けられたからよかったけど。[n]",
-   "en": "Honestly, I bet you were trying to look cool.[n]Good thing we managed to save you, but still.[n]"
+   "en": "Honestly, I bet you were trying to look cool.[n]You're lucky I managed to save you.[n]"
   },
   {
    "id": "0001ea",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "教官、大丈夫っすか・・・って[n]大丈夫じゃなさそうですね。[n]",
-   "en": "Instructor, you okay, sir? ...Uh, guess that's a[n]no.[n]"
+   "en": "Instructor, you okay, sir? ...Uh, guess that's[n]a no.[n]"
   },
   {
    "id": "0002cc",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なんだ、そんなにニコニコして。[n]ちゃんと、わかってんのかぁ？[n]",
-   "en": "What's with the big grin? You suuure you get[n]it?[n]"
+   "en": "What's with the big grin? You suuure you[n]get it?[n]"
   },
   {
    "id": "00069b",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そうだな。[n]簡単には答えは出ない話だろう。[n]",
-   "en": "Yeah. Guess there's no easy answer to that[n]one.[n]"
+   "en": "Yeah. Guess there's no easy answer to[n]that one.[n]"
   },
   {
    "id": "000a4d",
@@ -321,14 +321,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あーーん？あんた、まさか赤点とか[n]じゃないわよね。[n]",
-   "en": "Huuuh? Hey, don't tell me you flunked[n]something.[n]"
+   "en": "Huuuh? Hey, don't tell me you[n]flunked something.[n]"
   },
   {
    "id": "000b56",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えっと・・・学年主任の好物とか[n]知りませんかね？[n]",
-   "en": "Um... You wouldn't happen to know what the[n]head of our year likes to eat, would you,[n]ma'am?[n]"
+   "en": "Um... You wouldn't happen to know what[n]the head of our year likes to eat, would[n]you, ma'am?[n]"
   },
   {
    "id": "000b9d",

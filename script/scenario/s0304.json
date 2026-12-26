@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "来る必要も、理由もない。[n]",
-   "en": "There's no need to come here. No reason,[n]either.[n]"
+   "en": "There's no need to come here. No[n]reason, either.[n]"
   },
   {
    "id": "00007c",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "は、はい。[n]",
-   "en": "Y-Yes, sir.[n]"
+   "en": "Y-Yes, of course.[n]"
   },
   {
    "id": "000834",
@@ -307,14 +307,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ。[n]変な下心あるんじゃないでしょうね。[n]",
-   "en": "Wh-What? You'd better not have any funny[n]ideas.[n]"
+   "en": "Wh-What? You'd better not have any[n]funny ideas.[n]"
   },
   {
    "id": "00099a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁまぁ、妙なことでもめるなって。[n]",
-   "en": "C'mon, c'mon, don't go fighting over weird[n]stuff.[n]"
+   "en": "C'mon, c'mon, don't go fighting over[n]weird stuff.[n]"
   },
   {
    "id": "0009d4",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "悪趣味って？どういうこと？[n]どういうことなの、ミッチー[n]",
-   "en": "Terrible taste? How come? How come,[n]Mitchy?[n]"
+   "en": "Terrible taste? How come? How[n]come, Mitchy?[n]"
   },
   {
    "id": "000bc0",

@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "わたし、いろいろ反省したんだからぁ。[n]",
-   "en": "I've done a whole lot of soul-searching, you[n]knooow.[n]"
+   "en": "I've done a whole lot of soul-searching,[n]you knooow.[n]"
   },
   {
    "id": "0000d6",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "うん、感謝してるよ、[c:600000]くん。[n]",
-   "en": "Mm-hm, I'm grateful to you,[n][c:600000]-kun.[n]"
+   "en": "Mm-hm, I'm grateful to[n]you, [c:600000]-kun.[n]"
   },
   {
    "id": "000264",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "帝梨訶をひっくり返すと[n][r:3:かりてい]訶梨帝・・・[n]",
-   "en": "Read the characters of her name backward,[n]and you get \"Karitei\"...[n]"
+   "en": "Read the \"Mikado\" in Rika's name as[n]\"Tei\". Then turn Tei-ri-ka around, and you[n]get \"Ka-ri-tei\"...[n]"
   },
   {
    "id": "00044d",
@@ -146,14 +146,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "カーリーは、[n]インドにおいては破壊を司る神だが、[n]",
-   "en": "In India, Kali is the deity who presides over[n]destruction,[n]"
+   "en": "In India, Kali is the deity who presides[n]over destruction,[n]"
   },
   {
    "id": "0004ea",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "日本では鬼子母神[n]として[r:1:あが]崇められている。[n]",
-   "en": "but in Japan she is worshiped as the mother[n]goddess Kishimojin.[n]"
+   "en": "but in Japan she is worshiped as Kishimojin,[n]guardian of mothers and children.[n]"
   },
   {
    "id": "000534",
@@ -181,21 +181,21 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "けれど、いまのわたしが善性へ[n]目覚めた事は本当よ。[n]",
-   "en": "But it is true that the good in me has[n]awakened.[n]"
+   "en": "But it is true that the good in me[n]has awakened.[n]"
   },
   {
    "id": "000648",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "あなたたちのおかげで、ね。[n]",
-   "en": "And it's all thanks to you.[n]"
+   "en": "And I have all of you to thank for it.[n]"
   },
   {
    "id": "00067a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・・うん。[n]僕は・・信じられるよ。[n]",
-   "en": "...Yes. I... can believe that.[n]"
+   "en": "...Yes. I... think I can believe you.[n]"
   },
   {
    "id": "0006b9",

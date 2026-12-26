@@ -48,21 +48,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ギャグだよな？[n]",
-   "en": "Dude, you're kidding, right?[n]"
+   "en": "Dude, that 'I love you' was a joke, right?[n]"
   },
   {
    "id": "000196",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ギャグだと思うよ。[n]",
-   "en": "I believe he is kidding, yes.[n]"
+   "en": "I believe it was a joke, yes.[n]"
   },
   {
    "id": "0001c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こんなときでも余裕だな。[n]",
-   "en": "Man, you can joke around even at a time like[n]this.[n]"
+   "en": "Man, you can joke around even at a time[n]like this.[n]"
   },
   {
    "id": "0001f0",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、なんだ、[n]なんで怒るんだ？[n]",
-   "en": "Whoa, what the? What are you getting mad[n]for?[n]"
+   "en": "Whoa, what the? What are you getting[n]mad for?[n]"
   },
   {
    "id": "000305",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んだよ、[n]テンション低い返事だな・・[n]",
-   "en": "C'mon, dude, that's one downer of an[n]answer...[n]"
+   "en": "C'mon, dude, that's one downer of[n]an answer...[n]"
   },
   {
    "id": "000418",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んだよ、[n]テンション低い返事だな・・[n]",
-   "en": "C'mon, dude, that's one downer of an[n]answer...[n]"
+   "en": "C'mon, dude, that's one downer of[n]an answer...[n]"
   },
   {
    "id": "000453",

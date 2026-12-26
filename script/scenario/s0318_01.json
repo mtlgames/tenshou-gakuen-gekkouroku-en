@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、優勝とかあるのかって？[n]",
-   "en": "Huh? You wanna know if there even is a[n]championship?[n]"
+   "en": "Huh? You wanna know if there even is[n]a championship?[n]"
   },
   {
    "id": "0000a5",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それとあとは作戦だ。他のやつらを[n]邪魔しつつ自分だけパンを…[n]",
-   "en": "And then there's strategy. Like, get in the[n]other guys' way and snag the bread all for[n]myself...[n]"
+   "en": "And then there's strategy. Like, get in[n]the other guys' way and snag the bread[n]all for myself...[n]"
   },
   {
    "id": "000447",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、理緒も走ってるじゃん。[n]やっぱり足速いよなぁ。[n]",
-   "en": "Oh, hey, Rio's running too. Man, she really is[n]fast.[n]"
+   "en": "Oh, hey, Rio's running too. Man, she really[n]is fast.[n]"
   },
   {
    "id": "0005cd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それに・・・良い足してるし・・ンンッ[n]",
-   "en": "And... she's got some nice legs on her...[n]Ahem![n]"
+   "en": "And... she's got some nice legs on[n]her... Ahem![n]"
   },
   {
    "id": "000609",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーい、光ー！！[n][c:610100]が・・・・[n]",
-   "en": "Heeey, Hikaru!! [c:610100] says[n]he...[n]"
+   "en": "Heeey, Hikaru!! [c:610100][n]says he...[n]"
   },
   {
    "id": "000a41",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でもカナちゃんとつきあうのは[n]大変そうだけどな。[n]",
-   "en": "Going out with Kana-chan sounds rough,[n]though.[n]"
+   "en": "Going out with Kana-chan sounds[n]rough, though.[n]"
   },
   {
    "id": "000ae2",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あーおれはこの世の女性全てを[n]愛してるんだ。[n]",
-   "en": "Me, I love every woman in the whole world,[n]man.[n]"
+   "en": "Me, I love every woman in the whole[n]world, man.[n]"
   },
   {
    "id": "000be7",

@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よかったぁ。[n]がんばったかいがありましたーー[n]",
-   "en": "Oh, gooood. Then it was worth aaall the[n]effort![n]"
+   "en": "Oh, gooood. Then it was worth aaall[n]the effort![n]"
   },
   {
    "id": "0000a8",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おいしかったよ、由紀ちゃん！[n]先生！[c:610600]！[n]",
-   "en": "That was yummy, Yuki-chan! Sensei![n][c:610600]![n]"
+   "en": "That was yummy, Yuki-chan![n]Sensei! [c:610600]![n]"
   },
   {
    "id": "000113",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よかったぁ。[n]がんばったかいがありましたーー[n]",
-   "en": "Oh, gooood. Then it was worth aaall the[n]effort![n]"
+   "en": "Oh, gooood. Then it was worth aaall[n]the effort![n]"
   },
   {
    "id": "0001b1",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと変わった風土料理だと[n]思えば・・・[n]",
-   "en": "If you think of it as some slightly odd local[n]specialty...[n]"
+   "en": "If you think of it as some slightly odd[n]local specialty...[n]"
   },
   {
    "id": "0002f5",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "駅からの荷物運びに、露天風呂の掃除と[n]ヘトヘトになったからな。[n]",
-   "en": "Hauling the luggage from the station, then[n]cleaning the open-air bath... It has left us[n]exhausted.[n]"
+   "en": "Hauling the luggage from the station,[n]then cleaning the open-air bath... It has[n]left us exhausted.[n]"
   },
   {
    "id": "000415",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "５日目は日程が余るようなら、映研恒例[n]願掛けオリエンテーリングを行う。[n]",
-   "en": "Should we have day five to spare, we will[n]uphold a Film Club tradition: Wish-Making[n]Orienteering![n]"
+   "en": "Should we have day five to spare, we will[n]uphold a Film Club tradition:[n]Wish-Making Orienteering![n]"
   },
   {
    "id": "00057f",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "５日目の夜には花火大会をやって、[n]翌日の朝にここを発つ。[n]",
-   "en": "On the night of day five we hold a grand[n]fireworks show, and the next morning we[n]leave.[n]"
+   "en": "On the night of day five we hold a grand[n]fireworks show, and the next morning[n]we leave.[n]"
   },
   {
    "id": "000770",

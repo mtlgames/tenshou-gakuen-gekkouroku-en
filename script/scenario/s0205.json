@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それがさぁ、中から女の悲鳴が[n]聞こえてきてさ、[n]",
-   "en": "Well, y'see, we heard a girl screaming from[n]inside,[n]"
+   "en": "Well, y'see, we heard a girl screaming[n]from inside,[n]"
   },
   {
    "id": "0000aa",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、言ってたろ。おれの幼なじみで、[n]交歓学生で来た[c:610100]。[n]",
-   "en": "Yeah, I told you, remember? My childhood[n]friend [c:610100], the exchange[n]student.[n]"
+   "en": "Yeah, I told you, remember? My childhood[n]friend [c:610100], the[n]exchange student.[n]"
   },
   {
    "id": "0001c4",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それから、にやけ顔はあまり[n]ほめられたものじゃないわよ。[n]",
-   "en": "Also, that smirk of yours isn't doing you any[n]favors.[n]"
+   "en": "Also, that smirk of yours isn't doing you[n]any favors.[n]"
   },
   {
    "id": "0003e6",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それから、うじうじした男って嫌いなの。[n]",
-   "en": "Also, I hate guys who can't make up their[n]minds.[n]"
+   "en": "Also, I hate guys who can't make up[n]their minds.[n]"
   },
   {
    "id": "0005cb",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その辺りよくわかってないのさ。[n]交歓学生で来たのも特別でね。[n]",
-   "en": "He's still pretty hazy on all that. Him coming[n]here as an exchange student's a special case,[n]too.[n]"
+   "en": "He's still pretty hazy on all that. And his[n]coming here as an exchange student is a[n]special case, too.[n]"
   },
   {
    "id": "00092f",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、ちょっとやめてよぉ。[n]はずかしいよぉ。[n]",
-   "en": "Oh, come on, stop iiit. You're embarrassing[n]meee.[n]"
+   "en": "Oh, come on, stop iiit. You're[n]embarrassing meee.[n]"
   },
   {
    "id": "000dd6",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん。[n]事情があるのかもしれないのにね。[n]",
-   "en": "Ah, sorry. You might have your reasons, after[n]all.[n]"
+   "en": "Ah, sorry. You might have your reasons,[n]after all.[n]"
   },
   {
    "id": "001140",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、理緒。おはよう。[n]研修おわったんだ。[n]",
-   "en": "Ah, Rio. Good morning. So your training's[n]over.[n]"
+   "en": "Ah, Rio. Good morning. So your[n]training's over.[n]"
   },
   {
    "id": "00135f",
@@ -608,14 +608,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは・・・[c:610100]、嫌われたな。[n]",
-   "en": "Ha ha ha... Looks like she hates you,[n][c:610100].[n]"
+   "en": "Ha ha ha... Looks like she hates[n]you, [c:610100].[n]"
   },
   {
    "id": "0014dc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さすがに結崎の幼なじみなだけは[n]あるわね。[n]",
-   "en": "Well, he is Yuuzaki's childhood friend. It[n]figures.[n]"
+   "en": "Well, he is Yuuzaki's childhood friend.[n]It figures.[n]"
   },
   {
    "id": "00151d",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "水守先生のことだから、[n]来るのは５分後だと思うけど。[n]",
-   "en": "Though knowing Mizumori-sensei, I expect it[n]will be another five minutes before she turns[n]up.[n]"
+   "en": "Though knowing Mizumori-sensei, I expect[n]it will be another five minutes before she[n]turns up.[n]"
   },
   {
    "id": "001708",
@@ -727,7 +727,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "えーーっと、お、いたいた。[n][c:611000]！[n]",
-   "en": "Let me see... Ah, there you are![n][c:611000]![n]"
+   "en": "Let me see... Ah, there you[n]are! [c:611000]![n]"
   },
   {
    "id": "001885",
@@ -783,7 +783,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ま、また勝手に・・・[n]",
-   "en": "Th-There he goes, deciding things on his own[n]again...[n]"
+   "en": "Th-There he goes, deciding things on his[n]own again...[n]"
   },
   {
    "id": "001a1e",
@@ -944,7 +944,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、えっと・・・とりあえず、[n]お買い物行かないといけないみたいね。[n]",
-   "en": "U-Um... For now, it looks like we have to go[n]shopping.[n]"
+   "en": "U-Um... For now, it looks like we have to[n]go shopping.[n]"
   },
   {
    "id": "001f8c",

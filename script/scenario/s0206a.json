@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あら、どうしたの？[n]さっそく問題でもあった？[n]",
-   "en": "Oh, what's the matter? Got a problem[n]already?[n]"
+   "en": "Oh, what's the matter? Got a[n]problem already?[n]"
   },
   {
    "id": "00005d",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "ごめんね、ボクちゃん。[n]また今度遊びましょうね。[n]",
-   "en": "Sorry, sonny boy. We'll play some other time,[n]okay?[n]"
+   "en": "Sorry, sonny boy. We'll play some other[n]time, okay?[n]"
   },
   {
    "id": "0001c5",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "てなわけで、くるりと回って[n]帰りなさい。[n]",
-   "en": "So with that, turn right around and head on[n]home.[n]"
+   "en": "So with that, turn right around and head[n]on home.[n]"
   },
   {
    "id": "0002e8",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あ、御神のこと知らないか。[n]まあいいや。[n]",
-   "en": "Oh, right, you don't know Mikami. Ah,[n]whatever.[n]"
+   "en": "Oh, right, you don't know Mikami.[n]Ah, whatever.[n]"
   },
   {
    "id": "000396",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "てなわけで、くるりと回って[n]帰りなさい。[n]",
-   "en": "So with that, turn right around and head on[n]home.[n]"
+   "en": "So with that, turn right around and head[n]on home.[n]"
   },
   {
    "id": "000440",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "どっちかというと放っておく人だから。[n]",
-   "en": "If anything, I'm the type who just lets you[n]bomb.[n]"
+   "en": "If anything, I'm the type who just lets[n]you bomb.[n]"
   },
   {
    "id": "00079a",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "フォローなしで[n]置き去りにしちゃうから、ね？[n]",
-   "en": "I'll walk off and leave you dying up there. Got[n]it?[n]"
+   "en": "I'll walk off and leave you dying up there.[n]Got it?[n]"
   },
   {
    "id": "00081c",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんまりややこしいボケに[n]ツッコミとか出来ないから。[n]",
-   "en": "I can't play straight man when the gag's that[n]complicated.[n]"
+   "en": "I can't play straight man when the gag's[n]that complicated.[n]"
   },
   {
    "id": "000b04",

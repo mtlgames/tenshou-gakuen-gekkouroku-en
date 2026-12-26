@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あれって・・あの明かりって、[n]全部おうちなんですか？[n]",
-   "en": "Are those... Are all of those lights people's[n]homes?[n]"
+   "en": "Are those... Are all of those lights[n]people's homes?[n]"
   },
   {
    "id": "00091f",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "なんか・・・すごいです。[n]わたし、あんまり記憶がなくて・・・[n]",
-   "en": "It's... It's amazing. I don't have many[n]memories...[n]"
+   "en": "It's... It's amazing. I don't have[n]many memories...[n]"
   },
   {
    "id": "000a12",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "人間がウジャウジャいることにか？[n]東京は人が多すぎだとは思うけどな。[n]",
-   "en": "By how the place is crawling with people? I[n]mean, Tokyo's got way too many, if you ask[n]me.[n]"
+   "en": "By how the place is crawling with people?[n]I mean, Tokyo's got way too many, if you[n]ask me.[n]"
   },
   {
    "id": "000b32",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・・こんなに多くの人が[n]寄り添って生きてるのって[n]",
-   "en": "I think... the way so many people live close[n]together like this...[n]"
+   "en": "I think... the way so many people live side by[n]side, close to one another...[n]"
   },
   {
    "id": "000be1",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "赤坂神社で、[c:610f00]たちが[n]なにか化け物みたいなのと戦っているの[n]",
-   "en": "At Akasaka Shrine. [c:610f00], I[n]saw you and the others fighting some kind of[n]monster.[n]"
+   "en": "At Akasaka Shrine. [c:610f00], I[n]saw you and the others fighting some kind[n]of monster.[n]"
   },
   {
    "id": "001225",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、でも、わたし・・・心配で・・・[n][c:610f00]のことが・・・[n]",
-   "en": "But... But I'm... I'm worried... About you,[n][c:610f00]...[n]"
+   "en": "But... But I'm... I'm worried... About[n]you, [c:610f00]...[n]"
   },
   {
    "id": "00136a",
@@ -608,7 +608,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんな・・・わたしも少しは[n][c:610f00]や理緒のこと理解したいし[n]",
-   "en": "That's not... I want to understand you and[n][c:610f00], Rio, even if it's only a[n]little...[n]"
+   "en": "That's not... I want to understand you and[n][c:610f00], Rio, even if it's only[n]a little...[n]"
   },
   {
    "id": "0014b1",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それは簡単に埋められるようなこと[n]じゃない。[n]",
-   "en": "It's not something you can bridge just like[n]that.[n]"
+   "en": "It's not something you can bridge just[n]like that.[n]"
   },
   {
    "id": "001591",

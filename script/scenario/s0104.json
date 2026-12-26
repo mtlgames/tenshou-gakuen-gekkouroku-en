@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "よしっと、これで以上ね。[n]情報の入力も完了。[n]",
-   "en": "Aaand that's everything. Your info's all in the[n]system.[n]"
+   "en": "Aaand that's everything. Your info's all in[n]the system.[n]"
   },
   {
    "id": "00005d",
@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "互いの教育課程の内容向上のため[n]ということになってるの。[n]",
-   "en": "and about improving the curriculum at both[n]schools.[n]"
+   "en": "and about improving the curriculum at[n]both schools.[n]"
   },
   {
    "id": "0001ce",
    "kind": "dlg",
    "speaker": "him",
    "jp": "でも、その真の目的は『天魔』討伐の[n][r:3:しずもり]鎮守人養成機関同士の情報交換ね。[n]",
-   "en": "The real point, though, is to let two places[n]that train shizumori to fight 'tenma' swap[n]information.[n]"
+   "en": "The real point, though, is to let two[n]places that train shizumori to fight[n]'tenma' swap information.[n]"
   },
   {
    "id": "000238",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。[n]",
-   "en": "Yes, let's see...[n]"
+   "en": "Yes, well...[n]"
   },
   {
    "id": "00029d",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "ってことで力ずくで解決したんだけどね。[n]",
-   "en": "and that's how we settled things. By brute[n]force.[n]"
+   "en": "and that's how we settled things. By[n]brute force.[n]"
   },
   {
    "id": "0006b3",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あなたの派遣も、天照館高校から[n]月詠学院への援助ということになるわ。[n]",
-   "en": "Sending you here also counts as Tenshoukan[n]High School lending Tsukuyomi Academy a[n]hand.[n]"
+   "en": "Sending you here also counts as[n]Tenshoukan High School lending[n]Tsukuyomi Academy a hand.[n]"
   },
   {
    "id": "0007ba",
@@ -258,14 +258,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。[n]",
-   "en": "Yes, let's see...[n]"
+   "en": "Yes, well...[n]"
   },
   {
    "id": "000b1a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "天照では、天魔を一方的に敵視はせず、[n]討つのではなく[r:1:しず]鎮めるという考えです。[n]",
-   "en": "At Tenshou, we don't simply treat tenma as[n]enemies. The idea is to quell them, not to slay[n]them.[n]"
+   "en": "At Tenshou, we don't simply treat tenma as[n]enemies. The idea is to quell them, not to[n]slay them.[n]"
   },
   {
    "id": "000b86",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "天魔に対抗できるのは、ごく限られた[n]力を授かった者のみ。[n]",
-   "en": "The only ones who can stand up to tenma are[n]the very few who have been granted the[n]power.[n]"
+   "en": "The only ones who can stand up to tenma[n]are the very few who have been granted[n]the power.[n]"
   },
   {
    "id": "000c33",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "その多くは、全国各地に散らばり[n]人知れず天魔との戦いや、[n]",
-   "en": "Most of them are scattered all over the[n]country, fighting tenma where nobody can[n]see,[n]"
+   "en": "Most of them are scattered all over the[n]country, fighting tenma where nobody[n]can see,[n]"
   },
   {
    "id": "000de9",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "わ、わ、わ、[c:610c00]！[n]突然、なんてことを・・・[n]",
-   "en": "Wh-Wh-What are you saying all of a sudden,[n][c:610c00]!?[n]"
+   "en": "Wh-Wh-What are you saying all of a[n]sudden, [c:610c00]!?[n]"
   },
   {
    "id": "00102e",
@@ -573,7 +573,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "でも、そういうタイプの男って[n]よく知ってるのよ。[n]",
-   "en": "But believe me, I know guys like you inside[n]out.[n]"
+   "en": "But believe me, I know guys like you[n]inside out.[n]"
   },
   {
    "id": "00169c",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]、大丈夫かい？[n]これから一年間あるんだよ。[n]",
-   "en": "[c:610c00], are you all right?[n]You've got a whole year ahead of you, you[n]know.[n]"
+   "en": "[c:610c00], are you all right?[n]You've got a whole year ahead of you,[n]you know.[n]"
   },
   {
    "id": "00183f",
@@ -748,14 +748,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]が、所属していた[n]天照館高校執行部も[n]",
-   "en": "The Executive Committee you belonged to at[n]Tenshoukan High School,[n][c:610c00],[n]"
+   "en": "The Executive Committee you[n]belonged to at Tenshoukan High[n]School, [c:610c00],[n]"
   },
   {
    "id": "001d3d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "その実態は学生退魔組織ですから、[n]それと同じだと思っていいですよ。[n]",
-   "en": "is really a student exorcism organization as[n]well, so you can think of this as the same[n]thing.[n]"
+   "en": "is really a student organization for fighting[n]tenma as well, so you can think of this as the[n]same thing.[n]"
   },
   {
    "id": "001d96",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "とりあえず、これで身体能力の[n]テストをさせてもらうわ。[n]",
-   "en": "For now, I'll use it to test your physical[n]abilities.[n]"
+   "en": "For now, I'll use it to test your[n]physical abilities.[n]"
   },
   {
    "id": "002058",

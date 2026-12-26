@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "わかった。すぐに鎮守人の方に連絡を…[n]",
-   "en": "Understood. I will contact the shizumori at[n]once...[n]"
+   "en": "Understood. I will contact the shizumori[n]at once...[n]"
   },
   {
    "id": "000150",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もう招集の連絡は入れたわ。[n]今度こそ直接対決できるんでしょうね。[n]",
-   "en": "I have already sent out the summons. This[n]time we shall get to face them directly, I[n]trust?[n]"
+   "en": "I have already sent out the summons.[n]This time we shall get to face them[n]directly, I trust?[n]"
   },
   {
    "id": "0001a7",

@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "でもごめんなさい、[n]いまはもうお店閉めちゃってて・・[n]",
-   "en": "Sorry, though. I've already closed up shop for[n]now...[n]"
+   "en": "Sorry, though. I've already closed up shop[n]for now...[n]"
   },
   {
    "id": "0001c3",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "退魔に使う武器や道具を、[n]取り扱ってる店なんだ。[n]",
-   "en": "it's a shop that deals in weapons and tools for[n]exorcism.[n]"
+   "en": "it's a shop that deals in weapons and tools[n]for exorcism.[n]"
   },
   {
    "id": "0004ce",

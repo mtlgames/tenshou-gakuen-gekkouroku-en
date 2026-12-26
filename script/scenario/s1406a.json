@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "東京行ったっきり連絡くれないから、[n]どうしたのかと思ってたよ。[n]",
-   "en": "You went off to Tokyo and I never heard a[n]peep from you! I was wondering what'd[n]happened![n]"
+   "en": "You went off to Tokyo and I never heard[n]a peep from you! I was wondering[n]what'd happened![n]"
   },
   {
    "id": "0000fc",
@@ -97,14 +97,14 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "退魔に使う武器や道具を、[n]取り扱ってる店なんだ。[n]",
-   "en": "it's a shop that deals in weapons and tools for[n]exorcism.[n]"
+   "en": "it's a shop that deals in weapons and tools[n]for exorcism.[n]"
   },
   {
    "id": "00034f",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そっか、[c:600100]くんも[n]今度の戦いに参加してたんだ。[n]",
-   "en": "Oh, so you were in on this last fight too,[n][c:600100]-kun.[n]"
+   "en": "Oh, so you were in on this last fight[n]too, [c:600100]-kun.[n]"
   },
   {
    "id": "000398",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、[n]とりあえず買い物してってよ。[n]",
-   "en": "Well, anyway, buy something while you're[n]here![n]"
+   "en": "Well, anyway, buy something while[n]you're here![n]"
   },
   {
    "id": "0003ff",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、そう、[n]結奈が言ってた通り、[n]",
-   "en": "Yep, that's right. It's just like Yuina always[n]said.[n]"
+   "en": "Yep, that's right. It's just like Yuina[n]always said.[n]"
   },
   {
    "id": "0006d7",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "んで[c:600100]くん、[n]次はいつ来れるの？[n]",
-   "en": "So, [c:600100]-kun, when can you come[n]next?[n]"
+   "en": "So, [c:600100]-kun, when can you[n]come next?[n]"
   },
   {
    "id": "000886",

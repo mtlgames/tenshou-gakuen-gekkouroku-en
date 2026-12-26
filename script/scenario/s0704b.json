@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ひょっとして、[n]また手伝ってくれるのかな？[n]",
-   "en": "Could it be that you've come to help me[n]again?[n]"
+   "en": "Could it be that you've come to help[n]me again?[n]"
   },
   {
    "id": "00008e",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕、その手の冗談、[n]苦手なんだよ、ほんとに。[n]",
-   "en": "I'm simply no good with jokes of that sort. I[n]mean it.[n]"
+   "en": "I'm simply no good with these joke[n]confessions of yours. I mean it.[n]"
   },
   {
    "id": "000131",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ルネサンス以前の自然科学について[n]調べているんだ。[n]",
-   "en": "I'm researching natural science before the[n]Renaissance.[n]"
+   "en": "I'm researching natural science up to and[n]including the Renaissance.[n]"
   },
   {
    "id": "000399",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そう、魔術師あるいは錬金術師と[n]呼ばれた人々だね。[n]",
-   "en": "Yes, the men who were called magicians, or[n]alchemists.[n]"
+   "en": "Yes, the men who were called magicians,[n]or alchemists.[n]"
   },
   {
    "id": "00042d",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "彼らの成果を踏み台にして[n]",
-   "en": "...it was on the foundation of their[n]achievements...[n]"
+   "en": "...it was on the foundation of[n]their achievements...[n]"
   },
   {
    "id": "0004ef",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみも遅れないようにね。[n]それじゃあ。[n]",
-   "en": "Mind that you aren't late either. See you[n]then.[n]"
+   "en": "Mind that you aren't late either. See[n]you then.[n]"
   },
   {
    "id": "0006c4",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "えぇっと、隠秘学に関する本は、[n]どこだったかな・・・[n]",
-   "en": "Now, let me see, where were the books on[n]occultism...[n]"
+   "en": "Now, let me see, where were the books[n]on occultism...[n]"
   },
   {
    "id": "00096e",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "手伝わせてばかりで悪いから、ね・・[n]",
-   "en": "I feel bad always making you help me, you[n]see...[n]"
+   "en": "I feel bad always making you help me,[n]you see...[n]"
   },
   {
    "id": "000ac0",
@@ -314,14 +314,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "レンズに指紋がつくから[n]やめてくれ！[n]",
-   "en": "Stop that, you'll get fingerprints on my[n]lenses![n]"
+   "en": "Stop that, you'll get fingerprints on[n]my lenses![n]"
   },
   {
    "id": "000b2b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ちょ、ちょっと、[n]僕の口がなにか・・・？[n]",
-   "en": "J-Just a moment, is there something on my[n]mouth...?[n]"
+   "en": "J-Just a moment, is there something on[n]my mouth...?[n]"
   },
   {
    "id": "000b6a",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そそそそそれじゃあ！[n]う、うん、さよなら！！[n]",
-   "en": "S-S-S-So if you'll excuse me! Y-Yes, well,[n]goodbye!![n]"
+   "en": "S-S-S-So if you'll excuse me! Y-Yes,[n]well, goodbye!![n]"
   },
   {
    "id": "000e03",

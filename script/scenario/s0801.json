@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]、結崎くん、館脇くん。[n]",
-   "en": "Oh, [c:610f00]! Yuuzaki-kun,[n]Tatewaki-kun![n]"
+   "en": "Oh, [c:610f00]![n]Yuuzaki-kun, Tatewaki-kun![n]"
   },
   {
    "id": "00017e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "みんな、朝から元気だな・・・[n]",
-   "en": "How is everyone so lively this early in the[n]morning...?[n]"
+   "en": "How is everyone so lively this early in[n]the morning...?[n]"
   },
   {
    "id": "0001b2",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "しかし、なんで修学旅行が海外なんだ？[n]京都や九州で十分だよ。[n]",
-   "en": "Besides, why must a school trip go overseas?[n]Kyoto or Kyushu would have been quite[n]sufficient.[n]"
+   "en": "Besides, why must a school trip go[n]overseas? Kyoto or Kyushu would have been[n]quite sufficient.[n]"
   },
   {
    "id": "0002d1",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "９月のオーストラリアは冬だぞ。[n]",
-   "en": "It's September, dude. That's winter in[n]Australia.[n]"
+   "en": "It's September, dude. That's winter[n]in Australia.[n]"
   },
   {
    "id": "0003ef",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "わたしはエステとショッピングに[n]行ってくるわ。[n]",
-   "en": "I'm off to the spa, and then I'm going[n]shopping.[n]"
+   "en": "I'm off to the spa, and then I'm[n]going shopping.[n]"
   },
   {
    "id": "000885",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "姫宮夕です・・・[n]・・・・よろしくおねがいします。[n]",
-   "en": "I am Yuu Himemiya... It is... very nice to meet[n]you.[n]"
+   "en": "I am Yuu Himemiya... It is... very nice to[n]meet you.[n]"
   },
   {
    "id": "000a65",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "見知らぬ土地の新しい風を感じることは[n]それだけで、大きな学びとなるもんだ。[n]",
-   "en": "To feel a fresh wind blowing in a land[n]unknown! That alone is a magnificent[n]education![n]"
+   "en": "To feel a fresh wind blowing in a[n]land unknown! That alone is a[n]magnificent education![n]"
   },
   {
    "id": "000bb8",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "伊達先輩も操さんも[n]大きなバッグ持ってたような気が・・・[n]",
-   "en": "I seem to recall that Date-senpai and[n]Misao-san were both carrying rather large[n]bags...[n]"
+   "en": "I seem to recall that Date-senpai and[n]Misao-san were both carrying rather[n]large bags...[n]"
   },
   {
    "id": "000ce2",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "どうせ、お金はほとんど[n]ウチから出てるんだから。[n]",
-   "en": "Most of the money's coming out of our pocket[n]anyway.[n]"
+   "en": "Most of the money's coming out of our[n]pocket anyway.[n]"
   },
   {
    "id": "000e83",

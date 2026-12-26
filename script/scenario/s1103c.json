@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "う・・・観るんだ。[n]うん、じゃあチケット買おうよ。[n]",
-   "en": "Y-You do, huh? Okay, let's go buy tickets,[n]then.[n]"
+   "en": "Y-You do, huh? Okay, let's go buy[n]tickets, then.[n]"
   },
   {
    "id": "0001bd",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よく見たらそうだね、Ｒ１８って[n]書いてあるよ。[n]",
-   "en": "Now that I look, it's right there. It says[n]\"R-18.\"[n]"
+   "en": "Now that I look, it's right there. It[n]says \"R-18.\"[n]"
   },
   {
    "id": "0002e6",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうだね。[n]ちょっとイヤだよね。[n]",
-   "en": "Yeah. It'd be a little uncomfortable, wouldn't[n]it?[n]"
+   "en": "Yeah. It'd be a little uncomfortable,[n]wouldn't it?[n]"
   },
   {
    "id": "000349",

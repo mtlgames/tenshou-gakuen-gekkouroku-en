@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うん、お前の佃煮はうまいぞ。[n]お前の顔は忘れても、佃煮は忘れん。[n]",
-   "en": "Yes, your simmered tsukudani is superb. I[n]may forget your face, but never your[n]tsukudani.[n]"
+   "en": "Yes, your simmered tsukudani is[n]superb. I may forget your face, but[n]never your tsukudani.[n]"
   },
   {
    "id": "0001f7",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ光、おれにも弁当くれよ。[n]",
-   "en": "Aw, Hikaru, c'mon, gimme some of your lunch[n]too.[n]"
+   "en": "Aw, Hikaru, c'mon, gimme some of your[n]lunch too.[n]"
   },
   {
    "id": "000259",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いきなり私の弁当箱に[n]お箸つっこんで、[n]",
-   "en": "stuck his chopsticks in my lunch box, outta[n]nowhere,[n]"
+   "en": "stuck his chopsticks in my lunch box,[n]outta nowhere,[n]"
   },
   {
    "id": "000307",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "先輩、[n]よっぽど腹へってたんだなあ。[n]",
-   "en": "Man, you must've been really starving,[n]senpai.[n]"
+   "en": "Man, you must've been really[n]starving, senpai.[n]"
   },
   {
    "id": "000372",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おい館脇、ボケは言い過ぎだ。[n]光と結崎と[c:611000]に謝れ。[n]",
-   "en": "Hey, Tatewaki, \"clowns\" is going too far.[n]Apologize to Hikaru, Yuuzaki and[n][c:611000].[n]"
+   "en": "Hey, Tatewaki, \"clowns\" is going too[n]far. Apologize to Hikaru, Yuuzaki[n]and [c:611000].[n]"
   },
   {
    "id": "00043d",

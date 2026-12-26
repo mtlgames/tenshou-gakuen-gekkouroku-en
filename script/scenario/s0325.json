@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、[c:610300]。[n]何か用？[n]",
-   "en": "Oh, [c:610300]. Do you need[n]something?[n]"
+   "en": "Oh, [c:610300]. Do you[n]need something?[n]"
   },
   {
    "id": "00025c",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんで、そんなこと指図されなきゃ[n]いけないの？[n]",
-   "en": "Why do I have to take orders from you about[n]that?[n]"
+   "en": "Why do I have to take orders from you[n]about that?[n]"
   },
   {
    "id": "000330",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎といい、せっかちな男が[n]多いんだから。[n]",
-   "en": "First Yuuzaki, now you. Why are guys all so[n]impatient?[n]"
+   "en": "First Yuuzaki, now you. Why are guys all[n]so impatient?[n]"
   },
   {
    "id": "0003b4",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それから、その天魔。[n]外から入ったやつじゃない。[n]",
-   "en": "And that tenma. It didn't come in from[n]outside.[n]"
+   "en": "And that tenma. It didn't come in[n]from outside.[n]"
   },
   {
    "id": "000623",

@@ -104,14 +104,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・・・・・ねぇ。[n]なんか話題はないの？[n]",
-   "en": "... Hey. Don't you have anything to talk[n]about?[n]"
+   "en": "... Hey. Don't you have anything to[n]talk about?[n]"
   },
   {
    "id": "000397",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さすがに無言のままじゃ空気悪いわよ。[n]アンタって天照郷の生まれ？[n]",
-   "en": "It gets awkward if we just keep quiet the[n]whole way. Were you born in Tenshou[n]Village?[n]"
+   "en": "It gets awkward if we just keep quiet[n]the whole way. Were you born in[n]Tenshou Village?[n]"
   },
   {
    "id": "0003ee",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたはすぐそういうことする。[n]",
-   "en": "There you go again, doing that kind of thing.[n]"
+   "en": "There you go again with the sweet talk.[n]"
   },
   {
    "id": "000495",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それは、なんなの？テレかくし？[n]",
-   "en": "What is that, anyway? Are you just[n]embarrassed?[n]"
+   "en": "What is that, anyway? Is that how you hide it[n]when you're embarrassed?[n]"
   },
   {
    "id": "0004cb",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもいいんじゃない。[n]ちゃんと帰れる場所があるんでしょう？[n]",
-   "en": "But that's fine, isn't it? You've got a place you[n]can go back to.[n]"
+   "en": "Still, that must be nice. You've got a place you[n]can go home to, right?[n]"
   },
   {
    "id": "0006a1",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なにか、嫌な思い出でもあるの？[n]",
-   "en": "Does it bring back bad memories or[n]something?[n]"
+   "en": "Does it bring back bad memories[n]or something?[n]"
   },
   {
    "id": "0007e6",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "たしか、そろそろ次の神社のはず[n]だけど・・・[n]",
-   "en": "We should be getting to the next shrine about[n]now...[n]"
+   "en": "We should be getting to the next shrine[n]about now...[n]"
   },
   {
    "id": "0008a2",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だ、大丈夫よ。そんなに[n]大げさに・・・[n]",
-   "en": "I-I'm fine! You don't have to make such a[n]fuss...[n]"
+   "en": "I-I'm fine! You don't have to make such[n]a fuss...[n]"
   },
   {
    "id": "000bc8",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どこか、雨宿りできるところを[n]探したほうがいいね。[n]",
-   "en": "We'd better look for somewhere to take[n]shelter.[n]"
+   "en": "We'd better look for somewhere to[n]take shelter.[n]"
   },
   {
    "id": "000d7a",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "この雨の中、歩くのは良い選択じゃない。[n]",
-   "en": "Walking on in this rain wouldn't be a smart[n]choice.[n]"
+   "en": "Walking on in this rain wouldn't be a[n]smart choice.[n]"
   },
   {
    "id": "000e30",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "雨は入ってこないけど、風は結構くる…[n]",
-   "en": "The rain doesn't get in, but there's quite a[n]wind...[n]"
+   "en": "The rain doesn't get in, but there's quite[n]a wind...[n]"
   },
   {
    "id": "000ee3",

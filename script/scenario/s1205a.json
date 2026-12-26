@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ヒマ人同士で[n]ぶらぶらしてるだけ。[n]",
-   "en": "We're just two bored people wandering[n]around.[n]"
+   "en": "We're just two bored people[n]wandering around.[n]"
   },
   {
    "id": "0001f3",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・な、なによこれ。[n]真っ暗なだけじゃない。[n]",
-   "en": "...Wh-What is this? It's just pitch-black, that's[n]all.[n]"
+   "en": "...Wh-What is this? It's just pitch-black,[n]that's all.[n]"
   },
   {
    "id": "000417",
@@ -188,14 +188,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ。後ろにいるんなら[n]すぐ返事しなさいよ。[n]",
-   "en": "Wh-What the... If you were right behind me,[n]you could've answered![n]"
+   "en": "Wh-What the... If you were right behind me,[n]you could've answered sooner![n]"
   },
   {
    "id": "0005ff",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょ、ちょっと、変な冗談やめてよ。[n]いるんでしょ？[n]",
-   "en": "H-Hey, this isn't funny. You're there, aren't[n]you?[n]"
+   "en": "H-Hey, this isn't funny. You're there,[n]aren't you?[n]"
   },
   {
    "id": "000648",
@@ -370,21 +370,21 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そのわりには、結構悲鳴が[n]聞こえていたような・・・[n]",
-   "en": "'Cause I could've sworn I heard an awful lot of[n]screaming...[n]"
+   "en": "'Cause I could've sworn I heard an awful lot[n]of screaming...[n]"
   },
   {
    "id": "000b11",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "バ、バカじゃないの。[n]こういうの慣れてるのよ！[n]",
-   "en": "A-Are you stupid? I'm used to this kind of[n]thing![n]"
+   "en": "A-Are you stupid? I'm used to this kind[n]of thing![n]"
   },
   {
    "id": "000b56",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、[n]他のところに行こうよ。[n]",
-   "en": "[c:610300], let's go somewhere[n]else.[n]"
+   "en": "[c:610300], let's go[n]somewhere else.[n]"
   },
   {
    "id": "000b8a",

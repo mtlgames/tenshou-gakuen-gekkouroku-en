@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふぅ、ふぅ・・・[n]これ、けっこー大変だね・・・[n]",
-   "en": "Huff, puff... This is... pretty hard work, isn't[n]it...?[n]"
+   "en": "Huff, puff... This is... pretty hard work,[n]isn't it...?[n]"
   },
   {
    "id": "00028d",
@@ -97,28 +97,28 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "高いよっ！寒いよっ！[n]手すりがないよ～～～っ！[n]",
-   "en": "It's so high! It's so cold! There's no[n]handraaail![n]"
+   "en": "It's so high! It's so cold! There's[n]no handraaail![n]"
   },
   {
    "id": "000324",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "こわいこわいこわいっ！[n]むりむり、絶対むりっ！[n]",
-   "en": "Scary, scary, scary! I can't do this! No way, no[n]way![n]"
+   "en": "Scary, scary, scary! I can't do this! No way,[n]no way![n]"
   },
   {
    "id": "000369",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、平気なの！？[n]信じられないっ。私、絶対むりっ。[n]",
-   "en": "[c:610f00], you're okay with this!?[n]I don't believe it! There's no way I can do[n]this![n]"
+   "en": "[c:610f00], you're okay with[n]this!? I don't believe it! There's no way I can[n]do this![n]"
   },
   {
    "id": "0003b3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ね、下りよう？[n]危ないよ、ここ。[n]",
-   "en": "Hey, let's go down, okay? It's dangerous up[n]here.[n]"
+   "en": "Hey, let's go down, okay? It's dangerous[n]up here.[n]"
   },
   {
    "id": "0003ea",
@@ -146,14 +146,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ぜんぜん平気なんだもん。[n]ちょっと尊敬した。[n]",
-   "en": "It didn't bother you one bit. I kind of admire[n]that.[n]"
+   "en": "It didn't bother you one bit. I kind of[n]admire that.[n]"
   },
   {
    "id": "0004bc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、それじゃあ。[n]また遊ぼうね。[n]",
-   "en": "Okay, see you. Let's do something together[n]again.[n]"
+   "en": "Okay, see you. Let's do something[n]together again.[n]"
   },
   {
    "id": "0004f5",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、それじゃあ。[n]ＳＧコースの方もがんばってね。[n]",
-   "en": "Okay, see you. Good luck with the SG course,[n]too.[n]"
+   "en": "Okay, see you. Good luck with the SG[n]course, too.[n]"
   },
   {
    "id": "00059d",

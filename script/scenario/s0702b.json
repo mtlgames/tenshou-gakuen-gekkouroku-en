@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]。[n]来てくれてありがとう。[n]",
-   "en": "Oh, [c:610f00]. Thanks for[n]coming.[n]"
+   "en": "Oh, [c:610f00]. Thanks[n]for coming.[n]"
   },
   {
    "id": "000055",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、あのね、[n]そんな大した話じゃないの。[n]",
-   "en": "Um, so, you know, it's nothing that big,[n]really.[n]"
+   "en": "Um, so, you know, it's nothing that[n]big, really.[n]"
   },
   {
    "id": "000096",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・・もう。[n]私、真面目に聞いてるのに。[n]",
-   "en": "...Oh, you. I'm being serious here.[n]"
+   "en": "...Oh, you big flirt. I'm asking you[n]seriously here.[n]"
   },
   {
    "id": "000156",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ほら、私、田舎の人だから。[n]ちょっとショックだった。[n]",
-   "en": "I'm a country girl, you know? It was kind of a[n]shock.[n]"
+   "en": "I'm a country girl, you know? It was kind of[n]a shock.[n]"
   },
   {
    "id": "0005a2",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あーーー・・・ショック。[n]すごい恥ずかしいよ。[n]",
-   "en": "Ohhhh... What a shock. This is so[n]embarrassing.[n]"
+   "en": "Ohhhh... What a shock. This is[n]so embarrassing.[n]"
   },
   {
    "id": "00066b",
@@ -202,14 +202,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ、[c:610f00]？[n]忘れ物？[n]",
-   "en": "Huh? [c:610f00]? Did you forget[n]something?[n]"
+   "en": "Huh? [c:610f00]? Did you[n]forget something?[n]"
   },
   {
    "id": "00078a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あはは、おっちょこちょいだねー[n]気をつけなよ。[n]",
-   "en": "Ahaha, you're such a scatterbrain! Be careful,[n]okay?[n]"
+   "en": "Ahaha, you're such a scatterbrain! Be[n]careful, okay?[n]"
   },
   {
    "id": "0007cf",

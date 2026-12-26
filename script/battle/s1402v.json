@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]！[n]どこにいたのよ！通信も通じないし！[n]",
-   "en": "[c:610300]! Where were you!? We[n]couldn't even reach you on the[n]communicator![n]"
+   "en": "[c:610300]! Where were[n]you!? We couldn't even reach you on[n]the communicator![n]"
   },
   {
    "id": "0000e9",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照郷の力を見せようじゃないか。[n]",
-   "en": "Let us show them what Tenshou Village can[n]do.[n]"
+   "en": "Let us show them what Tenshou Village[n]can do.[n]"
   },
   {
    "id": "000410",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]！[n]どこにいたのよ！通信も通じないし！[n]",
-   "en": "[c:610300]! Where were you!? We[n]couldn't even reach you on the[n]communicator![n]"
+   "en": "[c:610300]! Where were[n]you!? We couldn't even reach you on[n]the communicator![n]"
   },
   {
    "id": "0004fd",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "おやおや。大歓迎だね、[c:610d00]。[n]",
-   "en": "My, my. Quite the warm welcome,[n][c:610d00].[n]"
+   "en": "My, my. Quite the warm[n]welcome, [c:610d00].[n]"
   },
   {
    "id": "00059e",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "鎮守人の鷹取先輩ですか！？[n]",
-   "en": "Aren't you Takatori-senpai, of the[n]shizumori!?[n]"
+   "en": "Aren't you Takatori-senpai, of[n]the shizumori!?[n]"
   },
   {
    "id": "0005fe",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ここはさっさと祓って先へ進もう。[n]天照郷の力を見せようじゃないか。[n]",
-   "en": "Let us exorcise this lot quickly and press on.[n]Let us show them what Tenshou Village can[n]do.[n]"
+   "en": "Let us exorcise this lot quickly and press[n]on. Let us show them what Tenshou Village[n]can do.[n]"
   },
   {
    "id": "00083d",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]！[n]どこにいたのよ！通信も通じないし！[n]",
-   "en": "[c:610300]! Where were you!? We[n]couldn't even reach you on the[n]communicator![n]"
+   "en": "[c:610300]! Where were[n]you!? We couldn't even reach you on[n]the communicator![n]"
   },
   {
    "id": "000945",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "鎮守人の隊長を務めてる鷹取祥悟。[n]目的は同じゆえ、同道させてもらうよ。[n]",
-   "en": "Shougo Takatori, a captain of the shizumori.[n]We share the same goal, so allow me to join[n]you.[n]"
+   "en": "Shougo Takatori, a captain of the[n]shizumori. We share the same goal, so allow[n]me to join you.[n]"
   },
   {
    "id": "000a7a",

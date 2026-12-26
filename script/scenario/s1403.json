@@ -13,14 +13,14 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "久しぶりだったが、[n]腕はおちておらんようじゃのう。[n]",
-   "en": "It's been a good while, but it seems I've not[n]lost my touch![n]"
+   "en": "It's been a good while, lass, but I see ye[n]haven't lost your touch![n]"
   },
   {
    "id": "00009f",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしだって、トレーニングは[n]欠かしてないよ。[n]",
-   "en": "Hey, I've been keeping up my training too,[n]y'know![n]"
+   "en": "Hey, I've been keeping up my training[n]too, y'know![n]"
   },
   {
    "id": "0000e4",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "誠も教官らしくやってるようじゃのう。[n]どれ、ワシらも急ぐとするか。[n]",
-   "en": "So Makoto's making a proper instructor of[n]himself, eh? Well then, we'd best hurry along[n]too![n]"
+   "en": "So Makoto's making a proper instructor of[n]himself, eh? Well then, we'd best hurry[n]along too![n]"
   },
   {
    "id": "000347",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "いえ、鬼王さまにお仕えしている[n]呉羽と申します。[n]",
-   "en": "Oh, no. My name is Kureha, and I serve my[n]lord Demon King.[n]"
+   "en": "Oh, no. I am Kureha. I have the honor of[n]serving the Demon Kings.[n]"
   },
   {
    "id": "00054d",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "大嶽丸さまの持つ験力は、あなた方とは[n]比べものにならない量ですから[n]",
-   "en": "Ootakemaru-sama, however, possesses gen[n]power far beyond anything you could hope to[n]match.[n]"
+   "en": "Ootakemaru-sama, however, possesses gen[n]power far beyond anything you could hope[n]to match.[n]"
   },
   {
    "id": "000890",

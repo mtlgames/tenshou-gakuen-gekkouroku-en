@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "紫上さーーんっ！[n]お久しぶりです、結崎でーーす！[n]",
-   "en": "Shinokami-saaan! Long time no see! It's me,[n]Yuuzakiii![n]"
+   "en": "Shinokami-saaan! Long time no see! It's[n]me, Yuuzakiii![n]"
   },
   {
    "id": "0000c4",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "えぇっと・・[n]結崎亮くんかな、たしか。[n]",
-   "en": "Let me see... You are Ryou Yuuzaki-kun, I[n]believe?[n]"
+   "en": "Let me see... You are Ryou Yuuzaki-kun,[n]I believe?[n]"
   },
   {
    "id": "0001b5",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道場通ったのも紫上さん[n]目当てっていうか・・[n]",
-   "en": "I kinda only went to the dojo to see you,[n]Shinokami-san...[n]"
+   "en": "I kinda only went to the dojo to see[n]you, Shinokami-san...[n]"
   },
   {
    "id": "000294",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "交歓学生。[n]そうですか、なつかしいですね。[n]",
-   "en": "An exchange student. I see. That brings back[n]memories.[n]"
+   "en": "An exchange student. I see. That brings[n]back memories.[n]"
   },
   {
    "id": "00045f",
@@ -195,14 +195,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気にしないでください、[n]紫上さん。[n]",
-   "en": "Don't pay any attention to him,[n]Shinokami-san.[n]"
+   "en": "Don't pay any attention to[n]him, Shinokami-san.[n]"
   },
   {
    "id": "0006c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "冗談です、冗談。[n]",
-   "en": "He's kidding, just kidding.[n]"
+   "en": "That \"I love you\" was a joke, ma'am. Just[n]a joke.[n]"
   },
   {
    "id": "0006e8",
@@ -321,14 +321,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、こいつ時々、[n]突然怒るんです。[n]",
-   "en": "Ah, he just kinda blows up sometimes, out of[n]nowhere.[n]"
+   "en": "Ah, he just kinda blows up sometimes, out[n]of nowhere.[n]"
   },
   {
    "id": "000b3c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気にしないでください。[n]冗談です、冗談。[n]",
-   "en": "Don't let it bug you. He's kidding, just[n]kidding.[n]"
+   "en": "Don't let it bug you. He's kidding,[n]just kidding.[n]"
   },
   {
    "id": "000b7b",
@@ -370,14 +370,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こいつ時々、突然こうなるんです。[n]",
-   "en": "He just gets like this sometimes, out of[n]nowhere.[n]"
+   "en": "He just gets like this sometimes, out[n]of nowhere.[n]"
   },
   {
    "id": "000cb5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気にしないでください。[n]冗談です、冗談。[n]",
-   "en": "Don't let it bug you. He's kidding, just[n]kidding.[n]"
+   "en": "Don't let it bug you. He's kidding,[n]just kidding.[n]"
   },
   {
    "id": "000cf4",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・大変なようね。[n]",
-   "en": "...It sounds as though you are having a hard[n]time.[n]"
+   "en": "...It sounds as though you are having a[n]hard time.[n]"
   },
   {
    "id": "000dc1",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・大変なようね。[n]",
-   "en": "...It sounds as though you are having a hard[n]time.[n]"
+   "en": "...It sounds as though you are having a[n]hard time.[n]"
   },
   {
    "id": "000e89",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれら、アゴで使われてます。[n]",
-   "en": "He's got us running around at his beck and[n]call.[n]"
+   "en": "He's got us running around at his beck[n]and call.[n]"
   },
   {
    "id": "000f9c",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "ふふ・・[n]目に浮かぶなあ。姫宮さんは元気？[n]",
-   "en": "Hehe... I can just picture it. Is Himemiya-san[n]well?[n]"
+   "en": "Hehe... I can just picture it. Is[n]Himemiya-san well?[n]"
   },
   {
    "id": "001071",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "あはは・・・彼女らしいね。[n]鳳翔さんには会った？[n]",
-   "en": "Ahaha... That is just like her. Have you met[n]Houshou-san?[n]"
+   "en": "Ahaha... That is just like her. Have you[n]met Houshou-san?[n]"
   },
   {
    "id": "001171",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "神祇庁でばりばり仕事してますよ。[n]かっこいいっすよねー、あの人。[n]",
-   "en": "She's kicking butt over at the Divine Affairs[n]Agency. She's sooo cool, don'tcha think,[n]ma'am?[n]"
+   "en": "She's kicking butt over at the Divine[n]Affairs Agency. She's sooo cool, don'tcha[n]think, ma'am?[n]"
   },
   {
    "id": "0011fa",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "私？[n]私は・・・謹慎中。[n]",
-   "en": "Me? I am... confined to my home.[n]"
+   "en": "Me? I am... under orders to stay at home.[n]"
   },
   {
    "id": "0012cb",
@@ -573,14 +573,14 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "それで謹慎中なの。[n]すごく退屈よ。[n]",
-   "en": "And so I am confined here. It is terribly[n]boring.[n]"
+   "en": "And so I must stay at home. It is[n]terribly boring.[n]"
   },
   {
    "id": "00139d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それって・・[n]いつまで謹慎なんですか？[n]",
-   "en": "Wait... How long are you gonna be stuck[n]here?[n]"
+   "en": "Wait... How long are you gonna be[n]stuck here?[n]"
   },
   {
    "id": "0013da",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "長話に付き合わせて、ごめんね。[n]",
-   "en": "I am sorry to have kept you talking for so[n]long.[n]"
+   "en": "I am sorry to have kept you talking for[n]so long.[n]"
   },
   {
    "id": "00159a",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "よかったらまた来てね。[n]それじゃあ・・[n]",
-   "en": "Please come again, if you like. Goodbye for[n]now...[n]"
+   "en": "Please come again, if you like. Goodbye[n]for now...[n]"
   },
   {
    "id": "00163e",

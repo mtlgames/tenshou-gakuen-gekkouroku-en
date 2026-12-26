@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ・・・女性陣はみんなで風呂か？[n]",
-   "en": "Haaah... So the ladies are all in the bath[n]together?[n]"
+   "en": "Haaah... So the ladies are all in the[n]bath together?[n]"
   },
   {
    "id": "00011e",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "忘れたのかよ、[c:610100]、道文。[n]",
-   "en": "Did you guys forget? [c:610100]?[n]Michifumi?[n]"
+   "en": "Did you guys forget?[n][c:610100]? Michifumi?[n]"
   },
   {
    "id": "0001cc",
@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうそう、あの風呂掃除の時の仕掛けが[n]今こそ役に立つ時だ。[n]",
-   "en": "That's right! Remember what we rigged up[n]when we cleaned the bath? Now's its time to[n]shine![n]"
+   "en": "That's right! Remember what we rigged up[n]when we cleaned the bath? Now's its time[n]to shine![n]"
   },
   {
    "id": "000247",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、こら、結崎。[n][c:610200]も！！[n]",
-   "en": "Ah, stop right there, Yuuzaki! And you,[n][c:610200]!![n]"
+   "en": "Ah, stop right there, Yuuzaki! And[n]you, [c:610200]!![n]"
   },
   {
    "id": "00027c",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（うーん、由紀ちゃんって[n]結構胸あるなぁー）[n]",
-   "en": "(Hmmm, Yuki-chan's got a pretty big chest,[n]huh...)[n]"
+   "en": "(Hmmm, Yuki-chan's got a pretty big[n]chest, huh...)[n]"
   },
   {
    "id": "0003f4",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（水守先生は・・・まぁ大人だし[n]時間はまだまだある！）[n]",
-   "en": "(And Mizumori-sensei is... well, she's a[n]grown-up. I've still got loads and loads of[n]time!)[n]"
+   "en": "(And Mizumori-sensei is... well, she's a[n]grown-up. I've still got loads and loads[n]of time!)[n]"
   },
   {
    "id": "0004c0",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（うーん、由紀ちゃんって[n]結構胸あるなぁー）[n]",
-   "en": "(Hmmm, Yuki-chan's got a pretty big chest,[n]huh...)[n]"
+   "en": "(Hmmm, Yuki-chan's got a pretty big[n]chest, huh...)[n]"
   },
   {
    "id": "00069b",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（水守先生は・・・まぁ大人だし[n]時間はまだまだある！）[n]",
-   "en": "(And Mizumori-sensei is... well, she's a[n]grown-up. I've still got loads and loads of[n]time!)[n]"
+   "en": "(And Mizumori-sensei is... well, she's a[n]grown-up. I've still got loads and loads[n]of time!)[n]"
   },
   {
    "id": "000767",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これでよしっと。[n]大丈夫？もう傷は痛まない？[n]",
-   "en": "There, all done. Are you okay? Does it still[n]hurt?[n]"
+   "en": "There, all done. Are you okay? Does it[n]still hurt?[n]"
   },
   {
    "id": "000e30",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、だめ・・・・このまま[n]寝てしまいそうだ・・・[n]",
-   "en": "Ahh, I'm done for... I'm gonna fall asleep right[n]here...[n]"
+   "en": "Ahh, I'm done for... I'm gonna fall asleep[n]right here...[n]"
   },
   {
    "id": "00147c",

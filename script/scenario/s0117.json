@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ってわけさ。アンダスタン？[n]",
-   "en": "on you boys' shoulders, all three of you.[n]Understand?[n]"
+   "en": "on you boys' shoulders, all three of[n]you. Understand?[n]"
   },
   {
    "id": "0002d6",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ダマされてるって、[n]なぁ[c:610200]。[n]",
-   "en": "You are being had. Wouldn't you agree,[n][c:610200]?[n]"
+   "en": "You are being had. Wouldn't you[n]agree, [c:610200]?[n]"
   },
   {
    "id": "000350",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "[r:3:じんぎちょう]神祇庁の調べでは、天魔の巣に[n]なっている可能性が高いということだ。[n]",
-   "en": "According to the Divine Affairs Agency,[n]there's a good chance it's turned into a tenma[n]nest.[n]"
+   "en": "According to the Divine Affairs Agency,[n]there's a good chance it's turned into a[n]tenma nest.[n]"
   },
   {
    "id": "00042e",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "鎮守人とよばれる特殊能力者の[n]養成機関だ。[n]",
-   "en": "are training institutions for people with[n]special abilities, called shizumori.[n]"
+   "en": "both train people with special powers, what[n]we call shizumori.[n]"
   },
   {
    "id": "000582",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それらを監視、監督している[n]国の秘密機関が神祇庁だ。[n]",
-   "en": "The Divine Affairs Agency is the secret[n]government body that watches and supervises[n]them.[n]"
+   "en": "The Divine Affairs Agency is the secret[n]government body that watches and[n]supervises them.[n]"
   },
   {
    "id": "0005cd",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "月詠を対天魔での実戦部隊と見ている。[n]",
-   "en": "sees Tsukuyomi as its combat unit against[n]tenma.[n]"
+   "en": "sees Tsukuyomi as its combat unit[n]against tenma.[n]"
   },
   {
    "id": "00069c",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時折来る美人のお姉さんは、[n]てっきり教官の彼女かと思ってたよ。[n]",
-   "en": "And here I figured that hot lady who shows[n]up now and then was your girlfriend,[n]Instructor.[n]"
+   "en": "And here I figured that hot lady who[n]shows up now and then was your[n]girlfriend, Instructor.[n]"
   },
   {
    "id": "0008ca",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、神祇庁のお姉さん。[n]",
-   "en": "Oh, it's the lady from the Divine Affairs[n]Agency.[n]"
+   "en": "Oh, it's the lady from the Divine[n]Affairs Agency.[n]"
   },
   {
    "id": "000c00",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そういえば、会うのは４回目のはず[n]なのに挨拶もしてなかったな。[n]",
-   "en": "Come to think of it, this should be our fourth[n]meeting, and yet I have never introduced[n]myself.[n]"
+   "en": "Come to think of it, this should be our[n]fourth meeting, and yet I have never[n]introduced myself.[n]"
   },
   {
    "id": "000ca7",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "つまらん冗談だ。[n]",
-   "en": "That is a poor joke.[n]"
+   "en": "In love with me? That is a poor joke.[n]"
   },
   {
    "id": "000d8e",

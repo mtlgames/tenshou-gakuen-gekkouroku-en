@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あれ、[c:610600]もなんだか[n]いつもと違うなぁ。[n]",
-   "en": "Huh? You're kinda different from usual too,[n][c:610600].[n]"
+   "en": "Huh? You're kinda different from usual[n]too, [c:610600].[n]"
   },
   {
    "id": "000313",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "確かに、天照郷に着く前に墜落死じゃ[n]冗談ではすまない。[n]",
-   "en": "Indeed. Crashing to our deaths before we[n]even reach Tenshou Village would be taking[n]the kidding too far.[n]"
+   "en": "Indeed. Crashing to our deaths before we[n]even reach Tenshou Village would be no joke[n]at all.[n]"
   },
   {
    "id": "0004c5",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたしの弓ならなんとかいけるかな。[n]",
-   "en": "I think I might manage somehow with my[n]bow.[n]"
+   "en": "I think I might manage somehow with[n]my bow.[n]"
   },
   {
    "id": "000566",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "簡易だが、短時間ならなんとかなる。[n]",
-   "en": "It's a makeshift one, but it'll do for a short[n]while.[n]"
+   "en": "It's a makeshift one, but it'll do for a[n]short while.[n]"
   },
   {
    "id": "00068f",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お、落ちる？[n]",
-   "en": "A-Are we going down?[n]"
+   "en": "A-Are we crashing?[n]"
   },
   {
    "id": "0006db",

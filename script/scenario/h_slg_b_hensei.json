@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]①名前[n]",
-   "en": "Briefing Screen (Setup)[n]1. Name[n]"
+   "en": "Briefing Screen (Setup) 1. Name[n]"
   },
   {
    "id": "000039",
    "kind": "dlg",
    "jp": "【操作】Ｌ１ボタン⇔Ｒ１ボタン[n]キャラ選択[n]",
-   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
+   "en": "Controls: L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "000070",
@@ -23,13 +23,13 @@
    "id": "0000a6",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]②ステータス[n]",
-   "en": "Briefing Screen (Setup)[n]2. Stats[n]"
+   "en": "Briefing Screen (Setup) 2. Stats[n]"
   },
   {
    "id": "0000d5",
    "kind": "dlg",
    "jp": "【操作】Ｌ１ボタン⇔Ｒ１ボタン[n]キャラ選択[n]",
-   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
+   "en": "Controls: L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "00010c",
@@ -47,7 +47,7 @@
    "id": "0001a0",
    "kind": "dlg",
    "jp": "戦闘時の各種ステータスに[n]様々な影響を与えます[n]",
-   "en": "which has various effects on the stats in[n]battle.[n]"
+   "en": "which has various effects on the stats[n]in battle.[n]"
   },
   {
    "id": "0001db",
@@ -71,19 +71,19 @@
    "id": "0002b2",
    "kind": "dlg",
    "jp": "部隊長を選択する場合は、[n]慎重に決定しましょう[n]",
-   "en": "so think carefully when you choose a squad[n]leader.[n]"
+   "en": "so think carefully when you choose a[n]squad leader.[n]"
   },
   {
    "id": "0002f0",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]③相陣連技[n]",
-   "en": "Briefing Screen (Setup)[n]3. Combo Skills[n]"
+   "en": "Briefing Screen (Setup) 3. Combo Skills[n]"
   },
   {
    "id": "00031d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000338",
@@ -125,13 +125,13 @@
    "id": "0004b0",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]④キャラクターリスト[n]",
-   "en": "Briefing Screen (Setup)[n]4. Character List[n]"
+   "en": "Briefing Screen (Setup) 4. Character List[n]"
   },
   {
    "id": "0004e7",
    "kind": "dlg",
    "jp": "【操作】Ｌ１ボタン⇔Ｒ１ボタン[n]キャラ選択[n]",
-   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
+   "en": "Controls: L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "00051e",
@@ -161,13 +161,13 @@
    "id": "000612",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]⑤編成ウィンドウ[n]",
-   "en": "Briefing Screen (Setup)[n]5. Setup Window[n]"
+   "en": "Briefing Screen (Setup) 5. Setup Window[n]"
   },
   {
    "id": "000645",
    "kind": "dlg",
    "jp": "【操作】Ｌ１ボタン⇔Ｒ１ボタン[n]キャラ選択[n]",
-   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
+   "en": "Controls: L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "00067c",

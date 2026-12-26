@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "背中を預けることになる。[n]頼むぞ。[n]",
-   "en": "You'll have my back in there. I'm counting on[n]you.[n]"
+   "en": "You'll have my back in there. I'm counting[n]on you.[n]"
   },
   {
    "id": "00011c",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "絶対によ！[n][c:610300]、昴生！[n]",
-   "en": "No matter what! [c:610300],[n]Kousei![n]"
+   "en": "No matter what![n][c:610300], Kousei![n]"
   }
  ]
 }

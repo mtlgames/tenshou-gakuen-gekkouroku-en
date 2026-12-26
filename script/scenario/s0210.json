@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "今日は最高の花見日よりなのかも。[n]",
-   "en": "This might be the perfect day for blossom[n]viewing.[n]"
+   "en": "This might be the perfect day for[n]blossom viewing.[n]"
   },
   {
    "id": "000266",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "天魔が罠を張ってた？[n]勘違いじゃないの？[n]",
-   "en": "Tenma laid a trap? Sure you're not imagining[n]things?[n]"
+   "en": "Tenma laid a trap? Sure you're not[n]imagining things?[n]"
   },
   {
    "id": "000460",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたしーー本当にーー、[n]ちゃんと先生できてるー？[n]",
-   "en": "Am I reallyyy, trulyyy doing a proper job as a[n]teacherrr?[n]"
+   "en": "Am I reallyyy, trulyyy doing a proper job as[n]a teacherrr?[n]"
   },
   {
    "id": "0009e4",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ほんとー？[n]でも、でもーー毎日、不安でーー[n]",
-   "en": "Reallyyy? But, but, every day I'm sooo[n]worried...[n]"
+   "en": "Reallyyy? But, but, every day I'm[n]sooo worried...[n]"
   },
   {
    "id": "000aa2",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まんまーある、きれいなお月さぁーん。[n]あの娘よりぃきれいなーお月さぁーん。[n]",
-   "en": "So big and rouuund, oh pretty Mister Mooon![n]Prettier than that girl, oh pretty Mister[n]Mooon![n]"
+   "en": "So big and rouuund, oh pretty Mister[n]Mooon! Prettier than that girl, oh pretty[n]Mister Mooon![n]"
   },
   {
    "id": "000ce0",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うむ。少々、計算があわなかったか。[n]鍋の具もつきたし、追加が必要だな。[n]",
-   "en": "Hm. A slight miscalculation on my part. The[n]ingredients have run out. We require[n]reinforcements.[n]"
+   "en": "Hm. A slight miscalculation on my part.[n]The ingredients have run out. We[n]require reinforcements.[n]"
   },
   {
    "id": "000d75",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "行ってらっしゃーい。[n]わざと迷子になるなよー[c:610100]。[n]",
-   "en": "Have fuuun! No getting lost on purpose,[n][c:610100]![n]"
+   "en": "Have fuuun! No getting lost on[n]purpose, [c:610100]![n]"
   },
   {
    "id": "000ee8",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、出店が結構あって助かったね。[n]結崎くんの焼きそばもちゃんと買ったし[n]",
-   "en": "It's a good thing there were so many stalls,[n]though. We even got Yuuzaki-kun's fried[n]noodles.[n]"
+   "en": "It's a good thing there were so many[n]stalls, though. We even got Yuuzaki-kun's[n]fried noodles.[n]"
   },
   {
    "id": "000fbe",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "い、いいよー子供っぽくてはずかしいよ。[n]",
-   "en": "N-No, that's okaaay. It's so childish, I'd be[n]embarrassed.[n]"
+   "en": "N-No, that's okaaay. It's so childish, I'd[n]be embarrassed.[n]"
   },
   {
    "id": "00110a",
@@ -482,14 +482,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、わたしそんなに欲しそうな顔[n]してたかなぁ？[n]",
-   "en": "Did I really look like I wanted it that badly,[n]though?[n]"
+   "en": "Did I really look like I wanted it that[n]badly, though?[n]"
   },
   {
    "id": "001179",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、ちょっと顔ほころんじゃうな。[n]ふふ、ありがとう。[n]",
-   "en": "But I just can't help smiling. Hee hee, thank[n]you.[n]"
+   "en": "But I just can't help smiling. Hee hee,[n]thank you.[n]"
   },
   {
    "id": "0011c6",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "みんなのとこに戻る前に食べちゃう。[n][c:610f00]も、手伝ってよね。[n]",
-   "en": "I'm going to eat it all before we get back to[n]the others. You have to help too,[n][c:610f00].[n]"
+   "en": "I'm going to eat it all before we get[n]back to the others. You have to help[n]too, [c:610f00].[n]"
   },
   {
    "id": "00125c",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ヒドいなぁ。[n]確かに子供っぽかったけどさぁ。[n]",
-   "en": "That's mean. I know it was childish of me, but[n]still...[n]"
+   "en": "That's mean. I know it was childish of me,[n]but still...[n]"
   },
   {
    "id": "0012df",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんな顔しなくてもでしょ。[n]",
-   "en": "You don't have to make a face like that, do[n]you?[n]"
+   "en": "You don't have to make a face like that,[n]do you?[n]"
   },
   {
    "id": "0013f2",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしもね、高校から[n]東京に出てきたんだ。[n]",
-   "en": "I only came to Tokyo for high school too, you[n]know.[n]"
+   "en": "I only came to Tokyo for high school too,[n]you know.[n]"
   },
   {
    "id": "001479",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、時期はずれの血液検査？[n]",
-   "en": "Hmmm, like a blood test at an odd time of[n]year?[n]"
+   "en": "Hmmm, like a blood test at an odd time[n]of year?[n]"
   },
   {
    "id": "00163d",
@@ -664,7 +664,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "奨学金は本当に出るみたいだったし、[n]",
-   "en": "but it looked like I really would get a[n]scholarship,[n]"
+   "en": "but it looked like I really would get[n]a scholarship,[n]"
   },
   {
    "id": "00181e",
@@ -678,14 +678,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まぁ、そんなわけで七瀬由紀さんは、[n]",
-   "en": "So anyway, that's how a certain Yuki[n]Nanase-san[n]"
+   "en": "So anyway, that's how a certain[n]Yuki Nanase-san[n]"
   },
   {
    "id": "001894",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はるばる田舎から大都会東京に出てきて[n]そりゃーー目をみはることばかりさ。[n]",
-   "en": "came all the way from the sticks to the great[n]big city of Tokyo, and my oh my, what a lot to[n]gawk at![n]"
+   "en": "came all the way from the sticks to the great[n]big city of Tokyo, and boy, was there a lot to[n]stare at![n]"
   },
   {
    "id": "0018f3",
@@ -720,7 +720,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "またぁ？[n]そんなことばっかり言って。[n]",
-   "en": "Again? You're always saying things like that.[n]"
+   "en": "Again? You're always telling me you love me.[n]"
   },
   {
    "id": "0019fd",
@@ -748,7 +748,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、[c:610f00]って、[n]そういう冗談いうのね。[n]",
-   "en": "Oh, you. So you make jokes like that,[n][c:610f00].[n]"
+   "en": "Oh, [c:610f00]. So you're the type[n]to joke about being in love, huh?[n]"
   },
   {
    "id": "001ab0",
@@ -811,14 +811,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "握手しようよ、友達の握手。[n]",
-   "en": "Let's shake hands. A handshake between[n]friends.[n]"
+   "en": "Let's shake hands. A handshake[n]between friends.[n]"
   },
   {
    "id": "001cae",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えーー、どうして、そうなるのよぉ…[n]",
-   "en": "Whaaat? Why does it make you feel like[n]thaaat...?[n]"
+   "en": "Whaaat? Why does it make you feel[n]like thaaat...?[n]"
   },
   {
    "id": "001ce8",
@@ -839,7 +839,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ほら、握手しよ。友達の握手！[n]",
-   "en": "Come on, let's shake. A handshake between[n]friends![n]"
+   "en": "Come on, let's shake. A handshake[n]between friends![n]"
   },
   {
    "id": "001da0",
@@ -965,7 +965,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "急いでね。[n]",
-   "en": "Be quick about it.[n]"
+   "en": "Hurry, okay?[n]"
   },
   {
    "id": "0020d0",
@@ -1021,7 +1021,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "急いでね。[n]",
-   "en": "Be quick about it.[n]"
+   "en": "Hurry, okay?[n]"
   },
   {
    "id": "00224b",
@@ -1063,7 +1063,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]と理緒がむこうに！！[n]",
-   "en": "[c:610f00] and Rio are still over[n]there!![n]"
+   "en": "[c:610f00] and Rio are still[n]over there!![n]"
   },
   {
    "id": "0023be",
@@ -1098,7 +1098,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わかってるって、まかせとけ。[n]",
-   "en": "I know, I know. Leave it to us.[n]"
+   "en": "Don't you worry. Leave it to us.[n]"
   },
   {
    "id": "0024ca",
@@ -1119,7 +1119,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まだボケっとしてるの、[c:610300]？[n]",
-   "en": "Still standing there in a daze,[n][c:610300]?[n]"
+   "en": "Still standing there in a[n]daze, [c:610300]?[n]"
   },
   {
    "id": "00257b",
@@ -1174,7 +1174,7 @@
    "id": "003b9f",
    "kind": "choice",
    "jp": "かばう",
-   "en": "Cover"
+   "en": "Shield her"
   },
   {
    "id": "003bab",

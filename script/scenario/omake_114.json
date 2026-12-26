@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "今年はバカ騒ぎにはなっていない[n]けどね。[n]",
-   "en": "so at least it hasn't turned into a zoo this[n]year.[n]"
+   "en": "so at least it hasn't turned into a zoo[n]this year.[n]"
   },
   {
    "id": "000186",
@@ -174,14 +174,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、あらたまってそういうこと[n]言うのって変ですかね？[n]",
-   "en": "Oh, is it strange to say something like that so[n]formally?[n]"
+   "en": "Oh, is it strange to say something like that[n]so formally?[n]"
   },
   {
    "id": "000583",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、何もわからない暗闇で生まれて[n]",
-   "en": "I was born in a darkness where I understood[n]nothing.[n]"
+   "en": "I was born in a darkness where I[n]understood nothing.[n]"
   },
   {
    "id": "0005bf",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、こうして[c:610800]と[n]お話ししているだけで・・・[n]",
-   "en": "Just talking with you like this,[n][c:610800]...[n]"
+   "en": "Just talking with you like[n]this, [c:610800]...[n]"
   },
   {
    "id": "000896",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "やっぱり・・・ダメ・・・ですか。[n]そういう風に思っちゃ・・・[n]",
-   "en": "So it is... wrong of me... after all? To feel that[n]way...[n]"
+   "en": "So it is... wrong of me... after all? To feel[n]that way...[n]"
   },
   {
    "id": "000957",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしは天魔で、[n][c:610800]は人間で・・・[n]",
-   "en": "I am a tenma, and you are a human,[n][c:610800]...[n]"
+   "en": "I am a tenma, and you are a[n]human, [c:610800]...[n]"
   },
   {
    "id": "000ad7",

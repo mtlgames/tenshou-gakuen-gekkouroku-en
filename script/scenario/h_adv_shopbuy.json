@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]①総額と残高[n]",
-   "en": "School Store (Buy)[n]1. Total and Funds[n]"
+   "en": "School Store (Buy) 1. Total and Funds[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000058",
@@ -35,13 +35,13 @@
    "id": "000108",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]②アイテムカテゴリー[n]",
-   "en": "School Store (Buy)[n]2. Item Categories[n]"
+   "en": "School Store (Buy) 2. Item Categories[n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー左右：カテゴリー選択[n]",
-   "en": "Controls:[n]Left / Right buttons: Select category[n]"
+   "en": "Controls: Left / Right buttons: Select category[n]"
   },
   {
    "id": "000170",
@@ -95,13 +95,13 @@
    "id": "000326",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]③アイテム番号と総数[n]",
-   "en": "School Store (Buy)[n]3. Item Number and Total[n]"
+   "en": "School Store (Buy) 3. Item Number and Total[n]"
   },
   {
    "id": "00035b",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000376",
@@ -113,13 +113,13 @@
    "id": "0003ca",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]④アイテム一覧[n]",
-   "en": "School Store (Buy)[n]4. Item List[n]"
+   "en": "School Store (Buy) 4. Item List[n]"
   },
   {
    "id": "0003f9",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]品物選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select item[n]"
+   "en": "Controls: Up / Down buttons: Select item[n]"
   },
   {
    "id": "000430",
@@ -143,7 +143,7 @@
    "id": "0004a4",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]⑤買うアイテム一覧[n]",
-   "en": "School Store (Buy)[n]5. List of Items to Buy[n]"
+   "en": "School Store (Buy) 5. List of Items to Buy[n]"
   },
   {
    "id": "0004d7",
@@ -155,7 +155,7 @@
    "id": "00050c",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]品物選択・個数選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select item, select[n]quantity[n]"
+   "en": "Controls: Up / Down buttons: Select item,[n]select quantity[n]"
   },
   {
    "id": "00054d",

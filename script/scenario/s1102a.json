@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "操さん、映画に出る気ありません？[n]",
-   "en": "Misao-san, wouldn't you like to be in the[n]movie?[n]"
+   "en": "Misao-san, wouldn't you like to be in[n]the movie?[n]"
   },
   {
    "id": "00016b",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あらあら、積極的ね。[n]どうしようかなあ・・[n]",
-   "en": "Oh my, aren't you forward? Whatever shall I[n]do...?[n]"
+   "en": "Oh my, aren't you forward? Whatever shall[n]I do...?[n]"
   },
   {
    "id": "000276",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "来年、舞坂先輩は[n]卒業してますよ・・[n]",
-   "en": "Next year you'll have graduated,[n]Maisaka-senpai...[n]"
+   "en": "Next year you'll have[n]graduated, Maisaka-senpai...[n]"
   },
   {
    "id": "00056a",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "じゃあみなさん、[n]映画作り頑張ってね・・[n]",
-   "en": "Well then, all of you, good luck with your[n]film...[n]"
+   "en": "Well then, all of you, good luck with[n]your film...[n]"
   },
   {
    "id": "000763",

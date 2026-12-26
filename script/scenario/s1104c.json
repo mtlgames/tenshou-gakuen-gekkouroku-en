@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "偶然です、偶然。[n]学祭の買い出しの帰りで・・[n]",
-   "en": "It's a coincidence, just a coincidence. We're[n]on our way back from shopping for the school[n]festival...[n]"
+   "en": "It's a coincidence, just a coincidence. We're[n]on our way back from shopping for the[n]school festival...[n]"
   },
   {
    "id": "0000ef",
@@ -55,21 +55,21 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "いま必死に取り戻しとるところや。[n]",
-   "en": "Now we're workin' like crazy to make up for[n]it.[n]"
+   "en": "Now we're workin' like crazy to make up[n]for it.[n]"
   },
   {
    "id": "0001d5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "んなこと言って、[n]あんた充分、楽しんでたでしょうが。[n]",
-   "en": "Oh, come off it. You had plenty of fun back[n]then.[n]"
+   "en": "Oh, come off it. You had plenty of fun[n]back then.[n]"
   },
   {
    "id": "000220",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まあいいわ。[n]わたし達はこれからここでごはんなの。[n]",
-   "en": "Well, never mind. We're about to have dinner[n]here.[n]"
+   "en": "Well, never mind. We're about to have[n]dinner here.[n]"
   },
   {
    "id": "000269",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "学長に食事をおごってもらう[n]約束をした？[n]",
-   "en": "The headmistress promised to treat you to a[n]meal?[n]"
+   "en": "The headmistress promised to treat you to[n]a meal?[n]"
   },
   {
    "id": "000413",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかってるならさっさと戻る！[n]",
-   "en": "If you know that, then get back there, on the[n]double![n]"
+   "en": "If you know that, then get back there, on[n]the double![n]"
   },
   {
    "id": "000523",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "だからって取りすぎ！！[n]",
-   "en": "That doesn't mean you can pile it up like[n]that!![n]"
+   "en": "That doesn't mean you can pile it up[n]like that!![n]"
   },
   {
    "id": "00089c",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "おいしいです、とっても。[n]ね、[c:610f00]？[n]",
-   "en": "It's delicious, it really is. Right,[n][c:610f00]?[n]"
+   "en": "It's delicious, it really is.[n]Right, [c:610f00]?[n]"
   },
   {
    "id": "000a44",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・最近の子はわからないな。[n]",
-   "en": "...I do not understand young people these[n]days.[n]"
+   "en": "...I do not understand young people[n]these days.[n]"
   },
   {
    "id": "000dea",

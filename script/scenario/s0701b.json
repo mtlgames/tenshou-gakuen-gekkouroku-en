@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたし、ここの部活には[n]入ってないから。[n]",
-   "en": "I'm not actually a member of this club, you[n]know.[n]"
+   "en": "I'm not actually a member of this club,[n]you know.[n]"
   },
   {
    "id": "00017c",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうしたら槇三郎が[n]追いかけてきて、[n]",
-   "en": "And then Makisaburou came running after[n]me...[n]"
+   "en": "And then Makisaburou came running[n]after me...[n]"
   },
   {
    "id": "0003c1",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "微妙なシーンっすね、[n]それ・・[n]",
-   "en": "That's, uh... kind of an awkward scene,[n]ma'am...[n]"
+   "en": "That's, uh... kind of an awkward[n]scene, ma'am...[n]"
   },
   {
    "id": "000471",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "微妙なシーンっすね、[n]それ・・[n]",
-   "en": "That's, uh... kind of an awkward scene,[n]ma'am...[n]"
+   "en": "That's, uh... kind of an awkward[n]scene, ma'am...[n]"
   },
   {
    "id": "0008a6",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふふ・・[n]なにか面白いことないかしら。[n]",
-   "en": "Fufufu... I wonder if anything else fun is going[n]on.[n]"
+   "en": "Fufufu... I wonder if anything else fun is[n]going on.[n]"
   },
   {
    "id": "0009a4",

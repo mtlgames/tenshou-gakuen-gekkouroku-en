@@ -174,14 +174,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、うしろにいたんだ。[n]全然気がつかなかったよー[n]",
-   "en": "Whoa, you were behind me! I totally didn't[n]noootice![n]"
+   "en": "Whoa, you were behind me! I totally[n]didn't noootice![n]"
   },
   {
    "id": "000584",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "変な冗談やめてよう・・[n]ね、返事して？[n]",
-   "en": "Stop it, that's not funnyyy... C'mon, answer[n]me?[n]"
+   "en": "Stop it, that's not funnyyy... C'mon,[n]answer me?[n]"
   },
   {
    "id": "0005c1",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "い、いたたたた・・・[n]なになになんなのいまのぉ！？[n]",
-   "en": "O-Owowowow... What, what, what WAS[n]that!?[n]"
+   "en": "O-Owowowow... What, what, what[n]WAS that!?[n]"
   },
   {
    "id": "0007bd",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕が考えたんだ、[n]アンゲロップワァァァ！！って。[n]",
-   "en": "I came up with it myself, you know.[n]\"ANGELOPPWAAAHH!!\"[n]"
+   "en": "I came up with it myself, you[n]know. \"ANGELOPPWAAAHH!!\"[n]"
   },
   {
    "id": "000a50",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "意味わかんないけど[n]勢いはあった！[n]",
-   "en": "I dunno what it means, but it sure had[n]oomph![n]"
+   "en": "I dunno what it means, but it sure[n]had oomph![n]"
   },
   {
    "id": "000aab",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ううん、もういい！[n]一回で飽きた！[n]",
-   "en": "Nope, I'm good! One time and I'm bored[n]already![n]"
+   "en": "Nope, I'm good! One time and I'm[n]bored already![n]"
   },
   {
    "id": "000b59",

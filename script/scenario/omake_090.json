@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "00016e",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "お腹の虫が鳴くのが聞こえてるわよ。[n]",
-   "en": "I can hear a certain tummy rumbling, you[n]know.[n]"
+   "en": "I can hear a certain tummy rumbling,[n]you know.[n]"
   },
   {
    "id": "000263",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ご飯も用意してくれてるみたいだから[n]早く行きなさい。[n]",
-   "en": "They've got a meal ready for you too, so hurry[n]along.[n]"
+   "en": "They've got a meal ready for you too, so[n]hurry along.[n]"
   },
   {
    "id": "000315",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まぁ、大丈夫よね。あなたなら。[n]",
-   "en": "Well, I'm sure you're all right. It's you, after[n]all.[n]"
+   "en": "Well, I'm sure you're all right. It's you,[n]after all.[n]"
   },
   {
    "id": "0003df",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "天照郷とは別の退魔の家系、[n]神祇庁とも[r:2:えんあさ]縁浅からざる関係で[n]",
-   "en": "An exorcist line, separate from Tenshou[n]Village, and with rather close ties to the[n]Agency...[n]"
+   "en": "An exorcist line, separate from Tenshou[n]Village, and with rather close ties to[n]the Agency...[n]"
   },
   {
    "id": "00050b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしも小さい頃から、舞坂家の巫女と[n]しての教育を受けてきたの。[n]",
-   "en": "So from the time I was little, I was brought up[n]to be the shrine maiden of the Maisaka[n]family.[n]"
+   "en": "So from the time I was little, I was[n]brought up to be the shrine maiden of the[n]Maisaka family.[n]"
   },
   {
    "id": "000562",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "結崎に聞いたんだけど、[c:610500]は[n]“苗子”で家族がいないんだよね。[n]",
-   "en": "Yuuzaki told me you're a \"naeko,\"[n][c:610500]. That you don't have a[n]family.[n]"
+   "en": "Yuuzaki told me you're a \"naeko,\"[n][c:610500]. That you don't have[n]a family.[n]"
   },
   {
    "id": "0007a7",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "不安と恐怖で身体が震えそうよ・・・[n]",
-   "en": "...I'm so anxious and afraid that I could start[n]shaking...[n]"
+   "en": "...I'm so anxious and afraid that I could[n]start shaking...[n]"
   },
   {
    "id": "000856",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、[n]ちょっとだけ目をつぶってくれる？[n]",
-   "en": "Say, would you close your eyes for just a[n]moment?[n]"
+   "en": "Say, would you close your eyes for just[n]a moment?[n]"
   },
   {
    "id": "0008ef",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、[n]ちょっとだけ目をつぶってくれる？[n]",
-   "en": "Say, would you close your eyes for just a[n]moment?[n]"
+   "en": "Say, would you close your eyes for just[n]a moment?[n]"
   },
   {
    "id": "000952",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "その笑顔を見てたら、不安も消えるわね。[n]",
-   "en": "When I look at that smile, all my worries melt[n]away.[n]"
+   "en": "When I look at that smile, all my worries[n]melt away.[n]"
   },
   {
    "id": "000b0e",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それに、あなたの気持ちも考えて[n]なかった・・[n]",
-   "en": "And I didn't even stop to consider your[n]feelings...[n]"
+   "en": "And I didn't even stop to consider[n]your feelings...[n]"
   },
   {
    "id": "000e3d",

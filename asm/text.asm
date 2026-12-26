@@ -270,6 +270,18 @@ NICKNAME    equ 0x12
     nop
     nop
     nop
+.org 0x160770                   ; x of the three names, as in picture 2969 (gfx/save.json)
+    addiu   a0, zero, 84
+.org 0x160798
+    addiu   a0, zero, 258
+.org 0x1607C0
+    addiu   a0, zero, 458
+.org 0x161B08                   ; and of the cursor's square
+    addiu   a0, a0, 84 - 8
+.org 0x161DAC
+    addiu   a0, a0, 258 - 8
+.org 0x161DF8
+    addiu   a0, a0, 458 - 8
 .org 0x160794
     addiu   t2, s1, GIVEN
 .org 0x1607B8

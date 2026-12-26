@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "0000cd",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "も、もちろんさ。[n]なぁ[c:610200]もそうだろ。[n]",
-   "en": "O-Of course. You thought so too, didn't you,[n][c:610200]?[n]"
+   "en": "O-Of course. You thought so too, didn't[n]you, [c:610200]?[n]"
   },
   {
    "id": "0003b1",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、ね、楽しいよね、[n]ミッチー、[c:610600]。[n]",
-   "en": "Hey, hey, it's fun, right, Mitchy?[n][c:610600]?[n]"
+   "en": "Hey, hey, it's fun, right,[n]Mitchy? [c:610600]?[n]"
   },
   {
    "id": "00065a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そ・・そうだな。[n]どうだ、[c:610200]？[n]",
-   "en": "Y-Yes... I suppose so. What do you say,[n][c:610200]?[n]"
+   "en": "Y-Yes... I suppose so. What do you[n]say, [c:610200]?[n]"
   },
   {
    "id": "000693",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、じゃあ、もう一回行こう！[n]ね、もう一回！！！[n]",
-   "en": "Then, then, let's go again! C'mon, one more[n]time!!![n]"
+   "en": "Then, then, let's go again! C'mon, one[n]more time!!![n]"
   },
   {
    "id": "000700",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]も、ああ言ってるんだから[n]行くよーー[n]",
-   "en": "You heard [c:610600], so here we[n]gooo![n]"
+   "en": "You heard [c:610600], so here[n]we gooo![n]"
   },
   {
    "id": "000d19",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "こうなったら、ギネスに挑戦かなぁ。[n]ね、ミッチー、[c:610600]。[n]",
-   "en": "At this point, maybe we should go for a[n]Guinness World Record! Right, Mitchy?[n][c:610600]?[n]"
+   "en": "At this point, maybe we should go for a[n]Guinness World Record! Right,[n]Mitchy? [c:610600]?[n]"
   },
   {
    "id": "000eb1",
@@ -566,14 +566,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そうだ、あっちのヘルズマウンテン[n]っていうヤツに・・・[n]",
-   "en": "I know! That one over there, Hell's[n]Mountain...[n]"
+   "en": "I know! That one over there,[n]Hell's Mountain...[n]"
   },
   {
    "id": "0010d0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]・・・逃げよう・・・・・[n]",
-   "en": "[c:610200]... Let us make a run for[n]it...[n]"
+   "en": "[c:610200]... Let us make a run[n]for it...[n]"
   },
   {
    "id": "001103",

@@ -2,7 +2,9 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate: not started.
+- **Phase:** 6. Translate: every line is English and reviewed per batch; pictures redrawn; story review round 1 being
+  settled (`work/qa/story/reports/`, fixes in `work/tl/fix/story_*.tsv`), then round 2 (`tools/review.py story`); movies
+  (`gfx/movies/`, `tools/movies.py check`) being redrawn. Phase 7's tools are ready: `tools/gate.py`.
 - **Phase 5 passed (2026-12-27):** proportional English font (D10) and engine patch `asm/text.asm`; `tools/build.py`
   puts English in; `tools/marker.py` builds the marker disc. All 51 text groups have a box and a shot
   (`docs/boxes.tsv`; `bash tools/debug/boxes.sh` remakes the shots); check: `tools/width_gate.py --marker`.
@@ -17,11 +19,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   hour on a loaded machine; `--resume` reuses proven states.
 - **Phase 0, 1 passed (2026-12-26):** tool chain in `tools/`; recon in `docs/re/` (archives and obfuscation, script
   bytecode, encoding, fonts, graphics and movie survey).
-- **Next:** phase 6: glossary (start from the prequel's), translator and reviewer briefs, `tools/batches.py`, a pilot
-  batch, then the script. Budgets for the brief: `tools/boxes_px.py` (dialogue 3 lines of 450 px, 191 bytes a page).
-  `[c:61..]` is what a character calls the hero (`docs/re/text.md`).
+- **Next:** phase 8: every line shown once by `tools/debug/walk.py` (new, untested), menus by `tools/debug/boxes.sh ISO OUT`,
+  the same tour on the original disc, verdicts by codex (`vqa.py`); then phase 9: `tools/release.py` from the skill's
+  assets, README's placeholders, playtests.
 - **Tools:** `tools/arc.py` (extract to `work/arc`), `tools/scr.py` (parse scripts), `tools/extract.py` (text),
-  `tools/tim2.py` (graphics sheets).
+  `tools/tim2.py` (graphics sheets), `tools/batches.py` (translation), `tools/review.py` (codex), `tools/gfx.py` and
+  `tools/movies.py` (redraws from the recipes in `gfx/`), `tools/audit.py`, `tools/leftover.py`.
 - **Facts for later phases:**
   - Script jumps are s16: `extract.rebuild` stops with an error when English pushes one too far (the marker build caps
     its filler at 14000 bytes a script for that).

@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あら、[c:610900]。[n]街へ行ったんじゃないの？[n]",
-   "en": "Oh, [c:610900]. Didn't you go into[n]town?[n]"
+   "en": "Oh, [c:610900]. Didn't you go[n]into town?[n]"
   },
   {
    "id": "000059",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よぉ、[c:610100]。[n]来てたのか。[n]",
-   "en": "Hey, [c:610100]. So you came too,[n]huh?[n]"
+   "en": "Hey, [c:610100]. So you came[n]too, huh?[n]"
   },
   {
    "id": "0001dd",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それでは、きみの方も[n]ふせってしまうよ。[n]",
-   "en": "At this rate, you'll end up in a sickbed[n]yourself.[n]"
+   "en": "At this rate, you'll end up in a[n]sickbed yourself.[n]"
   },
   {
    "id": "00037b",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "[c:610900]が満足するまで[n]看護してから休みます。[n]",
-   "en": "We will stay and nurse her until[n][c:610900] is satisfied, and then[n]rest.[n]"
+   "en": "We shall stay and nurse her until[n][c:610900] is ready to leave, and[n]then rest.[n]"
   },
   {
    "id": "000a91",

@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": "Good! With that, the casting of our groups is[n]complete![n]"
+   "en": "Good! With that, the casting of our groups[n]is complete![n]"
   },
   {
    "id": "0000d1",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ご希望のジェットコースターはある？[n]",
-   "en": "Any particular roller coaster you'd like to go[n]on?[n]"
+   "en": "Any particular roller coaster you'd like to[n]go on?[n]"
   },
   {
    "id": "00024f",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ホントは全部制覇！したいけど、[n]さすがに時間ないから絞らないとね。[n]",
-   "en": "I'd really love to conquer them all! But there[n]isn't time, so I guess we'll have to narrow it[n]down.[n]"
+   "en": "I'd really love to conquer them all! But[n]there isn't time, so I guess we'll have to[n]narrow it down.[n]"
   },
   {
    "id": "000330",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、何言ってるのよ。[n]そんなこと言ってぇ・・・・[n]",
-   "en": "Oh, stop it, what are you saying? When you[n]say things like that...[n]"
+   "en": "Oh, stop it, what are you saying? If you keep[n]telling me you love me like that...[n]"
   },
   {
    "id": "000758",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、そういうのダメ？[n]",
-   "en": "Is that kind of ride a bit much for you,[n][c:610f00]?[n]"
+   "en": "Is that kind of ride a bit much for[n]you, [c:610f00]?[n]"
   },
   {
    "id": "000bf4",

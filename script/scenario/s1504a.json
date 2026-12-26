@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よう、[c:610100]。[n]お前も暇つぶしか。[n]",
-   "en": "Yo, [c:610100]. You killing time[n]too?[n]"
+   "en": "Yo, [c:610100]. You killing[n]time too?[n]"
   },
   {
    "id": "000053",
@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ちょうどいま、[n]議論が白熱していたところだ。[n]",
-   "en": "We were in the very midst of a white-hot[n]debate![n]"
+   "en": "We were in the very midst of a[n]white-hot debate![n]"
   },
   {
    "id": "0000c2",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、[n]おれも白熱したおぼえはない。[n]",
-   "en": "Yeah, I don't remember getting white-hot[n]either.[n]"
+   "en": "Yeah, I don't remember getting[n]white-hot either.[n]"
   },
   {
    "id": "000136",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いえ、[n]この設問自体に問題があります。[n]",
-   "en": "No, there is a problem with the question[n]itself.[n]"
+   "en": "No, there is a problem with the[n]question itself.[n]"
   },
   {
    "id": "000305",

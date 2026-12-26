@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やあ、[c:610200]。[n]それに亮も。[n]",
-   "en": "Hello, [c:610200]. And Ryou as[n]well.[n]"
+   "en": "Hello, [c:610200]. And Ryou[n]as well.[n]"
   },
   {
    "id": "00004d",
@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "伊達先輩に[n]無理矢理付き合わされて・・[n]",
-   "en": "Date-senpai dragged me into it against my[n]will...[n]"
+   "en": "Date-senpai dragged me into it against[n]my will...[n]"
   },
   {
    "id": "0000c7",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うお、マジか。[n]・・で、どっちを買うんだ？[n]",
-   "en": "Whoa, for real? ...So, which one are you[n]buying?[n]"
+   "en": "Whoa, for real? ...So, which one are[n]you buying?[n]"
   },
   {
    "id": "0004e4",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "男にプレゼントなんか[n]買いたくないよな。[n]",
-   "en": "Who wants to go buying presents for a guy,[n]right?[n]"
+   "en": "Who wants to go buying presents for a[n]guy, right?[n]"
   },
   {
    "id": "000686",

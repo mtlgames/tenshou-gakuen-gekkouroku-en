@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "あなたの心も身体も、[n]あなたのものではない。[n]",
-   "en": "Neither your heart nor your body belongs to[n]you.[n]"
+   "en": "Neither your heart nor your body belongs[n]to you.[n]"
   },
   {
    "id": "000275",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "おや、会っていない？[n]では、なぜ生きていると？[n]",
-   "en": "Oh, you have not? Then why do you say he is[n]alive?[n]"
+   "en": "Oh, you have not? Then why do you say he[n]is alive?[n]"
   },
   {
    "id": "00062c",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "あなたにはわからないでしょう。[n]他の人にもわかりません。[n]",
-   "en": "You would not understand. Nor would anyone[n]else.[n]"
+   "en": "You would not understand. Nor would[n]anyone else.[n]"
   },
   {
    "id": "0006cc",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "あなたは、ご自分が聞きたいものを[n]聞いているだけだ。[n]",
-   "en": "You are merely hearing what you want to[n]hear.[n]"
+   "en": "You are merely hearing what you want[n]to hear.[n]"
   },
   {
    "id": "0008cf",

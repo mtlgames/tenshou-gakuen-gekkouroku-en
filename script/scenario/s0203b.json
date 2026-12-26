@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、[n][c:610f00]と一緒だったから・・[n]",
-   "en": "Mm-hmm, I was with [c:610f00],[n]so...[n]"
+   "en": "Mm-hmm, I was with[n][c:610f00], so...[n]"
   },
   {
    "id": "0001d4",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "とりあえずラーメンに関しては[n]３対２で却下。[n]",
-   "en": "Anyway, the ramen is voted down, three to[n]two.[n]"
+   "en": "Anyway, the ramen is voted down, three[n]to two.[n]"
   },
   {
    "id": "000363",

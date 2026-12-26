@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はい、ちゃんとバンドも借りてきたよー[n]",
-   "en": "Ta-daaa! I even borrowed the straps for our[n]legs![n]"
+   "en": "Ta-daaa! I even borrowed the straps for[n]our legs![n]"
   },
   {
    "id": "0002ac",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それじゃ、さっそくスタート！[n]いくよ、ミッチー！[c:610600]！[n]",
-   "en": "Then let's get started! Here we go, Mitchy![n][c:610600]![n]"
+   "en": "Then let's get started! Here we go,[n]Mitchy! [c:610600]![n]"
   },
   {
    "id": "0003ed",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと不安になってきちゃった。[n]迷惑かけたらごめんね、[c:610f00]。[n]",
-   "en": "Now I'm getting a bit nervous. Sorry if I end[n]up causing you trouble,[n][c:610f00].[n]"
+   "en": "Now I'm getting a bit nervous.[n]Sorry if I end up causing you[n]trouble, [c:610f00].[n]"
   },
   {
    "id": "00091c",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、ちょっと[c:610f00]。[n]何を・・・・[n]",
-   "en": "Huh? Hey, [c:610f00]. What are[n]you...[n]"
+   "en": "Huh? Hey, [c:610f00]. What[n]are you...[n]"
   },
   {
    "id": "000b2c",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "努力は身長差も克服できるわ。[n]",
-   "en": "Even a height difference is no match for hard[n]work![n]"
+   "en": "Even a height difference is no match for[n]hard work![n]"
   },
   {
    "id": "000df1",
@@ -468,21 +468,21 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あー、うれしそうな顔してたのって[n]そういうこと？[n]",
-   "en": "Ohhh, so that's what that happy face was[n]about?[n]"
+   "en": "Ohhh, so that's what that happy face[n]was about?[n]"
   },
   {
    "id": "000f95",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "嘘、嘘。冗談。[n]さぁ、練習を続けようよ。[n]",
-   "en": "Just kidding, just kidding. Come on, let's keep[n]practicing.[n]"
+   "en": "Just kidding, just kidding. Come on, let's[n]keep practicing.[n]"
   },
   {
    "id": "000fd4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あっ、ひっどーい。[n]どうせわたしは足短いですよー[n]",
-   "en": "Hey, that's so mean! Fine, so I've got short[n]legs![n]"
+   "en": "Hey, that's so mean! Fine, so I've got[n]short legs![n]"
   },
   {
    "id": "00101b",
@@ -538,28 +538,28 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うっ……[n]そう冷静に言われると、傷ついちゃう…[n]",
-   "en": "Ugh... When you say it that calmly, it kind of[n]hurts...[n]"
+   "en": "Ugh... When you say it that calmly, it kind[n]of hurts...[n]"
   },
   {
    "id": "001205",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばれ由紀ちゃん。[n]足の長さじゃない。[n]",
-   "en": "Hang in there, Yuki-chan. It's not about leg[n]length.[n]"
+   "en": "Hang in there, Yuki-chan. It's not about[n]leg length.[n]"
   },
   {
    "id": "001244",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これは身長差、身長差。[n]",
-   "en": "It's just the height difference. The height[n]difference.[n]"
+   "en": "It's just the height difference. The[n]height difference.[n]"
   },
   {
    "id": "001272",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "さぁ練習の続きよ。[n]ハンデを克服よ。[n]",
-   "en": "Okay, back to practice. Time to overcome our[n]handicap![n]"
+   "en": "Okay, back to practice. Time to overcome[n]our handicap![n]"
   },
   {
    "id": "0012ad",

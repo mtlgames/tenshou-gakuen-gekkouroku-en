@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "体力使っちゃった感じ。[n]ホテルに残るよ。[n]",
-   "en": "I just used up all my energy. I'll stay at the[n]hotel.[n]"
+   "en": "I just used up all my energy. I'll stay at[n]the hotel.[n]"
   },
   {
    "id": "000262",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だな。[n][c:610100]はどうする？[n]",
-   "en": "Yeah, let's. What're you gonna do,[n][c:610100]?[n]"
+   "en": "Yeah, let's. What're you gonna[n]do, [c:610100]?[n]"
   },
   {
    "id": "00042a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、じゃあ[c:610f00]も[n]一緒に行こう。[n]",
-   "en": "Mm-hmm, then come along with us,[n][c:610f00]![n]"
+   "en": "Mm-hmm, then come along with[n]us, [c:610f00]![n]"
   },
   {
    "id": "000465",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "究極のボディランゲージを[n]見せてやるぜ。[n]",
-   "en": "I'm gonna show you the ultimate in body[n]language.[n]"
+   "en": "I'm gonna show you the ultimate in[n]body language.[n]"
   },
   {
    "id": "000561",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、それじゃあ、[n]またあとでね、[c:610200]。[n]",
-   "en": "Yes. We'll see you later, then,[n][c:610200].[n]"
+   "en": "Yes. We'll see you later,[n]then, [c:610200].[n]"
   },
   {
    "id": "00068c",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "旅行の楽しみ方は[n]個人の自由だよ。[n]",
-   "en": "Everyone is free to enjoy a trip in his own[n]way.[n]"
+   "en": "Everyone is free to enjoy a trip in his[n]own way.[n]"
   },
   {
    "id": "0007f2",

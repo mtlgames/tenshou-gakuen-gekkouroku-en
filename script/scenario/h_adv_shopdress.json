@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]①総額と残高[n]",
-   "en": "School Store (Equip)[n]1. Total and Funds[n]"
+   "en": "School Store (Equip) 1. Total and Funds[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000058",
@@ -35,13 +35,13 @@
    "id": "00010c",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]②アイテムカテゴリー[n]",
-   "en": "School Store (Equip)[n]2. Item Categories[n]"
+   "en": "School Store (Equip) 2. Item Categories[n]"
   },
   {
    "id": "000141",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー左右：カテゴリー選択[n]",
-   "en": "Controls:[n]Left / Right buttons: Select category[n]"
+   "en": "Controls: Left / Right buttons: Select category[n]"
   },
   {
    "id": "000174",
@@ -89,13 +89,13 @@
    "id": "000346",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]③アイテム番号と総数[n]",
-   "en": "School Store (Equip)[n]3. Item Number and Total[n]"
+   "en": "School Store (Equip) 3. Item Number[n]and Total[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000396",
@@ -107,13 +107,13 @@
    "id": "0003ea",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]④アイテム一覧[n]",
-   "en": "School Store (Equip)[n]4. Item List[n]"
+   "en": "School Store (Equip) 4. Item List[n]"
   },
   {
    "id": "000419",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]装備枠または品物選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select slot or item[n]"
+   "en": "Controls: Up / Down buttons: Select slot[n]or item[n]"
   },
   {
    "id": "00045c",
@@ -137,13 +137,13 @@
    "id": "0004ee",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]⑤ステータス[n]",
-   "en": "School Store (Equip)[n]5. Stats[n]"
+   "en": "School Store (Equip) 5. Stats[n]"
   },
   {
    "id": "00051b",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000536",
@@ -161,7 +161,7 @@
    "id": "0005ba",
    "kind": "dlg",
    "jp": "ステータス変化は[n]各ステータス数値の下に[n]",
-   "en": "The changes are shown below each stat's[n]number,[n]"
+   "en": "The changes are shown below each[n]stat's number,[n]"
   },
   {
    "id": "0005ef",

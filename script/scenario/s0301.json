@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだな、天照館では[r:4:たんりょくのぎょう]胆力の行を[n]やっているころかな、[c:610100]。[n]",
-   "en": "Yeah. Bet they're doing the Trial of Courage[n]at Tenshoukan right about now, huh,[n][c:610100]?[n]"
+   "en": "Yeah. Bet they're doing the Trial of[n]Courage at Tenshoukan right about now,[n]huh, [c:610100]?[n]"
   },
   {
    "id": "000112",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "題して『けだるい昼休み』、これだ。[n]",
-   "en": "I'll call it 'A Languid Lunch Break'. That's the[n]one.[n]"
+   "en": "I'll call it 'A Languid Lunch Break'. That's[n]the one.[n]"
   },
   {
    "id": "00021c",
@@ -76,14 +76,14 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "写真家の[r:1:さが]性だね。[n]",
-   "en": "What can I say? It's in a photographer's[n]blood.[n]"
+   "en": "What can I say? It's in a[n]photographer's blood.[n]"
   },
   {
    "id": "0002eb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なにが写真家だよ。[n]",
-   "en": "Photographer, my foot.[n]"
+   "en": "Yeah, right. Some photographer.[n]"
   },
   {
    "id": "000315",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いま、君たちの足を撮ってたよ。[n]",
-   "en": "He was photographing your legs just now, you[n]two.[n]"
+   "en": "He was photographing your legs just now,[n]you two.[n]"
   },
   {
    "id": "0003b1",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "それでさ、その旧校舎のあったあたりさ、[n]幽霊が出るって噂があるんだ。[n]",
-   "en": "So anyway, rumor has it there's a ghost[n]around where that old school building used to[n]be.[n]"
+   "en": "So anyway, rumor has it there's a ghost in the[n]area around that old school building.[n]"
   },
   {
    "id": "000851",

@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わかったか？[n]わかったら涙をふいて練習開始だ。[n]",
-   "en": "Got it? Then dry those tears, and let's start[n]practicing.[n]"
+   "en": "Got it? Then dry those tears, and let's[n]start practicing.[n]"
   },
   {
    "id": "0007c9",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その自信に満ちあふれた顔を見ていれば[n]",
-   "en": "One look at that face, just bursting with[n]confidence,[n]"
+   "en": "One look at that face, just bursting[n]with confidence,[n]"
   },
   {
    "id": "00096c",
@@ -335,14 +335,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それがわかったのなら、[n]もはや敵はなし。[n]",
-   "en": "If you know that, no one can stand in your[n]way.[n]"
+   "en": "If you know that, no one can stand in[n]your way.[n]"
   },
   {
    "id": "000b11",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あとは最終調整だけだ。[n]はじめるぞ。[n]",
-   "en": "All that's left is the final tune-up. Let's do[n]this![n]"
+   "en": "All that's left is the final tune-up. Let's[n]do this![n]"
   },
   {
    "id": "000b4c",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれもお前と争うことになるのは[n]心苦しい。[n]",
-   "en": "It breaks my heart that I've gotta fight you,[n]too.[n]"
+   "en": "It breaks my heart that I've gotta fight[n]you, too.[n]"
   },
   {
    "id": "000d57",

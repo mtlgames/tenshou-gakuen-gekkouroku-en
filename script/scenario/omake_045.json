@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ・・・・そうだね。[n]ずいぶん前のことだけど・・[n]",
-   "en": "Oh... You're right. That was quite a while ago,[n]though...[n]"
+   "en": "Oh... You're right. That was quite a while[n]ago, though...[n]"
   },
   {
    "id": "00015b",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと、[n]覚えててくれたんだ。[n]",
-   "en": "You actually remembered something like[n]that.[n]"
+   "en": "You actually remembered something[n]like that.[n]"
   },
   {
    "id": "0001b8",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・時間が経つのって早いね。[n]もうすぐ冬だよ。[n]",
-   "en": "...Time goes by so fast, doesn't it? It's almost[n]winter.[n]"
+   "en": "...Time goes by so fast, doesn't it? It's[n]almost winter.[n]"
   },
   {
    "id": "000251",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よう、[c:610100]、[n]それに由紀ちゃんも。[n]",
-   "en": "Yo, [c:610100]! And Yuki-chan[n]too![n]"
+   "en": "Yo, [c:610100]! And[n]Yuki-chan too![n]"
   },
   {
    "id": "000460",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういうギャグやめろよ。[n]",
-   "en": "Dude, quit it with that gag.[n]"
+   "en": "Dude, quit it with the 'I love you' gag.[n]"
   },
   {
    "id": "000523",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、ダンスが気に入ってくれた[n]ことはわかったよ、うん。[n]",
-   "en": "Yeah, okay, I get it, you liked the dancing.[n]Uh-huh.[n]"
+   "en": "Yeah, okay, I get it, what you loved was the[n]dancing. Uh-huh.[n]"
   },
   {
    "id": "0005af",

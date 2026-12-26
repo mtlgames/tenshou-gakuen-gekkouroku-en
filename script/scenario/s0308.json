@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "オプターレ　アドレスケレ[n]　ナスキー　ウンブラ[n]",
-   "en": "Optare, adolescere,[n]nasci, umbra.[n]"
+   "en": "Optare, adolescere, nasci, umbra.[n]"
   },
   {
    "id": "0000f3",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "験力が[r:2:はつげん]発現してから覚えたわけ？[n]",
-   "en": "Did you pick it up after your gen power[n]awakened?[n]"
+   "en": "Did you pick it up after your gen[n]power awakened?[n]"
   },
   {
    "id": "000267",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もともと、そういうのに[n]興味はあったんだ。[n]",
-   "en": "But I was always interested in that sort of[n]thing.[n]"
+   "en": "But I was always interested in that sort[n]of thing.[n]"
   },
   {
    "id": "00038d",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース[n]　ポシティオー　ケントルム[n]",
-   "en": "Volare Lemures,[n]positio, centrum.[n]"
+   "en": "Volare Lemures, positio, centrum.[n]"
   },
   {
    "id": "0005cc",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース[n]　コンフィマーティオー[n]",
-   "en": "Volare Lemures,[n]confirmatio.[n]"
+   "en": "Volare Lemures, confirmatio.[n]"
   },
   {
    "id": "000637",
@@ -201,13 +201,13 @@
    "id": "0006db",
    "kind": "place",
    "jp": "旧校舎内",
-   "en": "Inside the Old School"
+   "en": "In the Old School"
   },
   {
    "id": "000bc9",
    "kind": "caption",
    "jp": "旧校舎内",
-   "en": "Inside Old School"
+   "en": "In the Old School"
   }
  ]
 }

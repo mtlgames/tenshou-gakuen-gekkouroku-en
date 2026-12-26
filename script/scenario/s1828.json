@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "聞いたよ！[n]もう一年、月詠行きだって？[n]",
-   "en": "I heard! You're off to Tsukuyomi for another[n]year?[n]"
+   "en": "I heard! You're off to Tsukuyomi for[n]another year?[n]"
   },
   {
    "id": "000098",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "今度の戦いでは、[n]わたしたちは裏方役だったから[n]",
-   "en": "We were just the backstage crew for this[n]battle,[n]"
+   "en": "We were just the backstage crew for[n]this battle,[n]"
   },
   {
    "id": "0003a2",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "鎮守人のほとんどを東京に取られて・・[n]",
-   "en": "Nearly all the shizumori were taken off to[n]Tokyo...[n]"
+   "en": "Nearly all the shizumori were taken off[n]to Tokyo...[n]"
   },
   {
    "id": "000410",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "[c:600100]くん、たいへんだったねー[n]",
-   "en": "You had a reeeally hard time,[n][c:600100]-kun![n]"
+   "en": "You had a reeeally hard[n]time, [c:600100]-kun![n]"
   },
   {
    "id": "0005ee",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "呼出したりして、すまなかったね[n][c:610d00]。[n]",
-   "en": "I'm sorry to have called you out like this,[n][c:610d00].[n]"
+   "en": "I'm sorry to have called you out like[n]this, [c:610d00].[n]"
   },
   {
    "id": "0006ec",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "もし仮に、鬼王の要求がわたしの命[n]だったら、喜んで差し出しただろう。[n]",
-   "en": "Had it been my life the Demon King[n]demanded, I would gladly have handed it[n]over,[n]"
+   "en": "Had it been my life the Demon King[n]demanded, I would gladly have handed[n]it over,[n]"
   },
   {
    "id": "0008f5",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それがわれわれ鎮守人・・・[n]",
-   "en": "That, I believe, is the mission of us[n]shizumori...[n]"
+   "en": "That, I believe, is the mission of[n]us shizumori...[n]"
   },
   {
    "id": "00096c",

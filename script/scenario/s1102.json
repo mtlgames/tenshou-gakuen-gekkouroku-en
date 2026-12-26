@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、[n]ちゃんと役割分担も決めてあるからな。[n]",
-   "en": "Indeed! And I have assigned each of you your[n]role![n]"
+   "en": "Indeed! And I have assigned each of you[n]your role![n]"
   },
   {
    "id": "0001c8",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "コンビニ弁当ってわけには・・・[n]",
-   "en": "Couldn't we, like, just get convenience store[n]bento...?[n]"
+   "en": "Couldn't we, like, just get convenience[n]store bento...?[n]"
   },
   {
    "id": "0003a3",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、映画研究部の未来は[n]由紀、[c:611000]の双肩に[n]",
-   "en": "Very well! Upon the shoulders of Yuki and[n][c:611000][n]"
+   "en": "Very well! Upon the shoulders of Yuki[n]and [c:611000][n]"
   },
   {
    "id": "000521",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんか・・・[c:610f00]って・・・[n]伊達先輩の言うことは素直に聞くね・・[n]",
-   "en": "You know... [c:610f00]... you're[n]awfully obedient when it's Date-senpai[n]talking...[n]"
+   "en": "You know... [c:610f00]...[n]you're awfully obedient when it's[n]Date-senpai talking...[n]"
   },
   {
    "id": "0006af",
@@ -286,14 +286,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んじゃ、ちょっと行ってきますよ[n]伊達先輩。[n]",
-   "en": "Okay, we're just gonna pop out for a bit,[n]Date-senpai.[n]"
+   "en": "Okay, we're just gonna pop out for a[n]bit, Date-senpai.[n]"
   },
   {
    "id": "0009ca",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "行ってらっしゃーい。[n]あと・・・逃げるのはなしにしてね。[n]",
-   "en": "See you laaater. And... no running away,[n]okay?[n]"
+   "en": "See you laaater. And... no running[n]away, okay?[n]"
   },
   {
    "id": "000a19",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれー？[n]京羅樹教官。退院してたんですか？[n]",
-   "en": "Huh? Instructor Kyouragi. You're out of the[n]hospital?[n]"
+   "en": "Huh? Instructor Kyouragi. You're out of[n]the hospital?[n]"
   },
   {
    "id": "000b46",

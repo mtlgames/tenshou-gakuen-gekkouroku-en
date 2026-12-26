@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いい加減にしろ、おびえてるぜ。[n]",
-   "en": "That's enough, man. Can't you see she's[n]scared?[n]"
+   "en": "That's enough, man. Can't you see[n]she's scared?[n]"
   },
   {
    "id": "00021e",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そいつは人の姿形をしているが、[n]さっきお前たちも倒した天魔と同類だ。[n]",
-   "en": "That thing may have a human shape, but it's[n]the same as the tenma you people just took[n]down.[n]"
+   "en": "That thing may have a human shape, but[n]it's the same as the tenma you people just[n]took down.[n]"
   },
   {
    "id": "0003cb",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれの拳を振るうさ。[n]でも、それは今じゃない。[n]",
-   "en": "...then I'll let my fists do the talkin'. But not[n]now.[n]"
+   "en": "...then I'll let my fists do the talkin'. But[n]not now.[n]"
   },
   {
    "id": "0005d2",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "『[r:2:まろう]魔狼　[r:2:ぎんが]銀牙』[n]",
-   "en": "Demon Wolf Ginga![n]"
+   "en": "'Demon Wolf Ginga'![n]"
   },
   {
    "id": "000644",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いい加減にしろ、おびえてるぜ。[n]",
-   "en": "That's enough, man. Can't you see she's[n]scared?[n]"
+   "en": "That's enough, man. Can't you see[n]she's scared?[n]"
   },
   {
    "id": "0006a0",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そいつは人の姿形をしているが、[n]さっきお前たちも倒した天魔と同類だ。[n]",
-   "en": "That thing may have a human shape, but it's[n]the same as the tenma you people just took[n]down.[n]"
+   "en": "That thing may have a human shape, but[n]it's the same as the tenma you people just[n]took down.[n]"
   },
   {
    "id": "0007d5",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれの拳を振るうさ。[n]でも、それは今じゃない。[n]",
-   "en": "...then I'll let my fists do the talkin'. But not[n]now.[n]"
+   "en": "...then I'll let my fists do the talkin'. But[n]not now.[n]"
   },
   {
    "id": "0009dc",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "『[r:2:まろう]魔狼　[r:2:ぎんが]銀牙』[n]",
-   "en": "Demon Wolf Ginga![n]"
+   "en": "'Demon Wolf Ginga'![n]"
   },
   {
    "id": "000a4e",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "『[r:2:あらまい]荒舞』[n]",
-   "en": "Wild Dance![n]"
+   "en": "'Wild Dance'![n]"
   },
   {
    "id": "000aa3",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんか…天魔ってイメージじゃないな。[n]",
-   "en": "Somehow... she hardly fits my image of a[n]tenma.[n]"
+   "en": "Somehow... she hardly fits my image of[n]a tenma.[n]"
   },
   {
    "id": "0011e2",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ふ、ふぁぁぁぁ・・・目が回る・・・[n]ふぁぁぁぁぁぁぁ。[n]",
-   "en": "F-Fwaaaah... Everything is spinning...[n]Fwaaaaaaaah.[n]"
+   "en": "F-Fwaaaah... Everything is[n]spinning... Fwaaaaaaaah.[n]"
   },
   {
    "id": "001267",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "寮に部屋も用意しておいたから。[n]",
-   "en": "I've had a room made ready for her in the[n]dorm.[n]"
+   "en": "I've had a room made ready for her in[n]the dorm.[n]"
   },
   {
    "id": "001373",
@@ -594,7 +594,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "寮のお風呂って、すっごい[n]豪華なんだよ。[n]",
-   "en": "The bath at the dorm is suuuper fancy,[n]y'know![n]"
+   "en": "The bath at the dorm is suuuper[n]fancy, y'know![n]"
   },
   {
    "id": "00146c",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "彼女の検査はお願いする。[n]本当に天魔なのかどうか確証がほしい。[n]",
-   "en": "I leave her examination to you. I want it[n]confirmed whether or not she truly is a[n]tenma.[n]"
+   "en": "I leave her examination to you. I want[n]it confirmed whether or not she truly is[n]a tenma.[n]"
   },
   {
    "id": "0015e4",
@@ -657,21 +657,21 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "せっかくの手がかりをつぶしたくない。[n]",
-   "en": "At last we have a lead. I do not want to see it[n]ruined.[n]"
+   "en": "At last we have a lead. I do not want to see[n]it ruined.[n]"
   },
   {
    "id": "00169b",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "神祇庁も無能ではないから、[n]いつかはバレると思うが[n]",
-   "en": "The Divine Affairs Agency is not[n]incompetent, so I expect it will come out[n]someday.[n]"
+   "en": "The Divine Affairs Agency is not[n]incompetent, so I expect it will come[n]out someday.[n]"
   },
   {
    "id": "0016e4",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "それまではお願いしたい。[n]迷惑をかける。[n]",
-   "en": "Until then, I ask this of you. I am sorry for the[n]trouble.[n]"
+   "en": "Until then, I ask this of you. I am sorry for[n]the trouble.[n]"
   },
   {
    "id": "001723",

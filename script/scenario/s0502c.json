@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、こりゃパズルみたいなもんだ。[n]この式の両辺にｘを掛けて…そうそう。[n]",
-   "en": "Ah, this one's nothing but a puzzle. Multiply[n]both sides of the equation by x... Yes, that's[n]it![n]"
+   "en": "Ah, this one's nothing but a puzzle.[n]Multiply both sides of the equation by x...[n]Yes, that's it![n]"
   },
   {
    "id": "00013a",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そう、あのカミナリ親父がさ・・[n]",
-   "en": "Yup, him. The one who's always blowing his[n]top...[n]"
+   "en": "Yup, him. The one who's always blowing[n]his top...[n]"
   },
   {
    "id": "0006b5",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前には両親いなかったもんな。[n]すまない。[n]",
-   "en": "Right, you grew up without your folks. Sorry,[n]man.[n]"
+   "en": "Right, you grew up without your folks.[n]Sorry, man.[n]"
   },
   {
    "id": "000807",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？あぁ、親父もお袋も元気だよ。[n]親父の方は元気すぎるがな。[n]",
-   "en": "Huh? Oh yeah, my old man and my mom are[n]both doing great. A little too great, in his[n]case.[n]"
+   "en": "Huh? Oh yeah, my old man and my mom[n]are both doing great. A little too great, in[n]his case.[n]"
   },
   {
    "id": "0009cb",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でも、ありがとよ。[n]一緒に悩んでくれてさ。[n]",
-   "en": "But thanks, man. For worrying about it with[n]me.[n]"
+   "en": "But thanks, man. For worrying about it[n]with me.[n]"
   },
   {
    "id": "000cd2",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]そこの棚のとこだ、早く出してくれ。[n]",
-   "en": "Hey, [c:610100]. They're on that[n]shelf over there. C'mon, hurry up and get 'em[n]out![n]"
+   "en": "Hey, [c:610100]. They're on that[n]shelf over there. C'mon, hurry up and get[n]'em out![n]"
   },
   {
    "id": "000ea9",

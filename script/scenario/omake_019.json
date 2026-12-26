@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、なんだよそれ。[n]２０連発？？？[n]",
-   "en": "Whoa, what the heck is that? Twenty in a[n]row???[n]"
+   "en": "Whoa, what the heck is that? Twenty in[n]a row???[n]"
   },
   {
    "id": "0001ca",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "みんな最終日だから、元気ね。[n]",
-   "en": "It's the last day, so everybody's full of energy,[n]huh?[n]"
+   "en": "It's the last day, so everybody's full of[n]energy, huh?[n]"
   },
   {
    "id": "00027a",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その花火とって、[c:610f00]。[n]うん。[n]",
-   "en": "pass me that firework, [c:610f00]?[n]Mm-hmm.[n]"
+   "en": "pass me that firework,[n][c:610f00]? Mm-hmm.[n]"
   },
   {
    "id": "0002db",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "打ち上げ花火みたいな派手なのも[n]良いけど、こういう普通のもいいよね。[n]",
-   "en": "The big flashy ones that shoot up are fun, but[n]I guess the ordinary ones like this are nice[n]too.[n]"
+   "en": "The big flashy ones that shoot up are fun,[n]but I guess the ordinary ones like this are[n]nice too.[n]"
   },
   {
    "id": "00035c",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "夜の暗闇の中に光の筋みたいのが残って[n]それが不思議だったな。[n]",
-   "en": "it leaves something like a streak of light in[n]the dark. I always thought that was like[n]magic.[n]"
+   "en": "it leaves something like a streak of light[n]in the dark. I always thought that was[n]like magic.[n]"
   },
   {
    "id": "000404",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、そこの線香花火とってよ。[n]",
-   "en": "[c:610300], hand me one of those[n]sparklers.[n]"
+   "en": "[c:610300], hand me one of[n]those sparklers.[n]"
   },
   {
    "id": "00052b",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よーし、これにまとめて火をつけて…[n]",
-   "en": "Okaaay, let's light a whole bunch of them at[n]once...[n]"
+   "en": "Okaaay, let's light a whole bunch of them[n]at once...[n]"
   },
   {
    "id": "000755",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "１年早いけど僕もそれで。[n]",
-   "en": "It's a year early for me, but I'll wish for the[n]same.[n]"
+   "en": "It's a year early for me, but I'll wish for[n]the same.[n]"
   },
   {
    "id": "0009c2",

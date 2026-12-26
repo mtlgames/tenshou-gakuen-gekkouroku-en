@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そ、そんなの一人でやりなさいよ！[n]わたし、こっちでやるから。[n]",
-   "en": "D-Do those by yourself! I'll do mine over[n]here.[n]"
+   "en": "D-Do those by yourself! I'll do mine[n]over here.[n]"
   },
   {
    "id": "00031f",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]一人で練習じゃさびしいってわけ？[n]",
-   "en": "Hmmm. So you get lonely practicing all by[n]yourself?[n]"
+   "en": "Hmmm. So you get lonely practicing all[n]by yourself?[n]"
   },
   {
    "id": "000bca",
@@ -405,14 +405,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]って、[n]陸上でもやってたの？[n]",
-   "en": "[c:610300], did you do track or[n]something?[n]"
+   "en": "[c:610300], did you do track[n]or something?[n]"
   },
   {
    "id": "000df0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "山道を走りまわっていた？[n]結崎といっしょに？[n]",
-   "en": "You ran around on mountain paths? With[n]Yuuzaki?[n]"
+   "en": "You ran around on mountain paths?[n]With Yuuzaki?[n]"
   },
   {
    "id": "000e33",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎！[n]だ、だれが・・・何しにきたのさ？[n]",
-   "en": "Yuuzaki! Wh-Who's... What are you doing[n]here?[n]"
+   "en": "Yuuzaki! Wh-Who's... What are you[n]doing here?[n]"
   },
   {
    "id": "000f16",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "呼びに来たんだ。オジャマだった？[n]",
-   "en": "and I came to get you guys. Am I interrupting[n]something?[n]"
+   "en": "and I came to get you guys. Am I[n]interrupting something?[n]"
   },
   {
    "id": "000fda",

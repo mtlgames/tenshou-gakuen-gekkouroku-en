@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえと一緒なら、良い機会じゃん。[n]",
-   "en": "And with you along, it's the perfect chance,[n]dude.[n]"
+   "en": "And with you along, it's the perfect[n]chance, dude.[n]"
   },
   {
    "id": "0001a8",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "わたしの出来る範囲で、努力しますから。[n]",
-   "en": "I'll make every effort to help, as far as I'm[n]able.[n]"
+   "en": "I'll make every effort to help, as far as[n]I'm able.[n]"
   },
   {
    "id": "000ddc",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そもそもマスコミに紹介されることも[n]ありませんから。[n]",
-   "en": "and it never appears in the press in the first[n]place.[n]"
+   "en": "and it never appears in the press in the[n]first place.[n]"
   },
   {
    "id": "00106a",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ガキのころはそんなこと思いも[n]しなかったなぁ。[n]",
-   "en": "Never even crossed my mind when I was a[n]kid.[n]"
+   "en": "Never even crossed my mind when I was[n]a kid.[n]"
   },
   {
    "id": "00110c",
@@ -454,14 +454,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ここにいる人たちは、代々、[n]鎮守人を生み出す血統の家系か[n]",
-   "en": "The people here either come from bloodlines[n]that have produced shizumori for[n]generations,[n]"
+   "en": "The people here either come from[n]bloodlines that have produced shizumori[n]for generations,[n]"
   },
   {
    "id": "0011ae",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうでなければ、[n]その素質を持つと認められ、[n]",
-   "en": "or else they were recognized as having the[n]gift[n]"
+   "en": "or else they were recognized as having[n]the gift[n]"
   },
   {
    "id": "0011f1",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あまり・・・おおっぴらには[n]言いませんから・・・[n]",
-   "en": "Well... it isn't something we talk about very[n]openly...[n]"
+   "en": "Well... it isn't something we talk about[n]very openly...[n]"
   },
   {
    "id": "001438",
@@ -580,14 +580,14 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "お帰りなさい若林教官、[c:610a00]。[n]",
-   "en": "Welcome home, Instructor Wakabayashi,[n][c:610a00]![n]"
+   "en": "Welcome home, Instructor[n]Wakabayashi, [c:610a00]![n]"
   },
   {
    "id": "0015df",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]こいつ知り合いか？[n]",
-   "en": "Hey, [c:610100]. You know this[n]kid?[n]"
+   "en": "Hey, [c:610100]. You know[n]this kid?[n]"
   },
   {
    "id": "001618",
@@ -650,7 +650,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そんなに、再会を喜んでくれて、[n]うれしいです。[n]",
-   "en": "so I'm really happy you're this glad to see me[n]again![n]"
+   "en": "so I'm really happy you're this glad to see[n]me again![n]"
   },
   {
    "id": "00187f",
@@ -664,7 +664,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ずいぶんと、慕われてるな[c:610100]。[n]",
-   "en": "Wow, he really looks up to you,[n][c:610100].[n]"
+   "en": "Wow, he really looks up to[n]you, [c:610100].[n]"
   },
   {
    "id": "0018e7",
@@ -699,7 +699,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ずいぶんと、慕われてるな[c:610100]。[n]",
-   "en": "Wow, he really looks up to you,[n][c:610100].[n]"
+   "en": "Wow, he really looks up to[n]you, [c:610100].[n]"
   },
   {
    "id": "0019fd",
@@ -720,14 +720,14 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そんなに、再会を喜んでくれて、[n]うれしいです。[n]",
-   "en": "so I'm really happy you're this glad to see me[n]again![n]"
+   "en": "so I'm really happy you're this glad to see[n]me again![n]"
   },
   {
    "id": "001ad6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ずいぶんと、慕われてるな[c:610100]。[n]",
-   "en": "Wow, he really looks up to you,[n][c:610100].[n]"
+   "en": "Wow, he really looks up to[n]you, [c:610100].[n]"
   },
   {
    "id": "001b0e",
@@ -860,7 +860,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夜はよく寝た方がいいぞ。[n]",
-   "en": "You oughta get some decent sleep at night,[n]dude.[n]"
+   "en": "You oughta get some decent sleep at[n]night, dude.[n]"
   },
   {
    "id": "001fb1",
@@ -888,7 +888,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "月詠で言うＳＧコースのように、[n]退魔を行う学生組織が執行部です。[n]",
-   "en": "The Executive Committee is a student group[n]that performs exorcisms, much like the SG[n]course at Tsukuyomi.[n]"
+   "en": "The Executive Committee is a student group[n]that fights tenma, much as the SG course[n]performs exorcisms at Tsukuyomi.[n]"
   },
   {
    "id": "0020a7",
@@ -909,7 +909,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "呼んでいるようですから、[n]行ってみましょう。[n]",
-   "en": "It seems she's asking for us, so let's go and see[n]her.[n]"
+   "en": "It seems she's asking for us, so let's go and[n]see her.[n]"
   },
   {
    "id": "00224f",

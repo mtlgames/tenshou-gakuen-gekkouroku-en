@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、いいのが撮れたら[n]教えてやるよ。[n]",
-   "en": "Yeah, I'll let you know when I get a good[n]shot.[n]"
+   "en": "Yeah, I'll let you know when I get a[n]good shot.[n]"
   },
   {
    "id": "000113",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、撮れたぜ、[n]すさまじいばかりのスクープが。[n]",
-   "en": "Yeah, I got it, all right. One monster of a[n]scoop.[n]"
+   "en": "Yeah, I got it, all right. One monster of[n]a scoop.[n]"
   },
   {
    "id": "0001a9",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そう、あのあと撮れたスクープ写真だ。[n]",
-   "en": "That's right. This is the scoop I shot after[n]that.[n]"
+   "en": "That's right. This is the scoop I shot[n]after that.[n]"
   },
   {
    "id": "00025a",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "堪能してくれ、[n]僕の魂のポートレート！！[n]",
-   "en": "Drink it in, pal! The portrait I poured my soul[n]into!![n]"
+   "en": "Drink it in, pal! The portrait I poured my[n]soul into!![n]"
   },
   {
    "id": "000411",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "すまないが、また次のチャンスを[n]待っていてくれ・・[n]",
-   "en": "Sorry, but you'll have to wait for the next[n]chance...[n]"
+   "en": "Sorry, but you'll have to wait for the[n]next chance...[n]"
   },
   {
    "id": "0004f9",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "な、なんだ[c:600000]、[n]その手つきは！？[n]",
-   "en": "Wh-What are you doing with those hands,[n][c:600000]!?[n]"
+   "en": "Wh-What are you doing with those[n]hands, [c:600000]!?[n]"
   },
   {
    "id": "000582",

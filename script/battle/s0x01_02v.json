@@ -48,14 +48,14 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "おびただしい数の天魔を倒して[n]能力は限界まで発現して・・[n]",
-   "en": "You've beaten tenma beyond counting, and[n]your powers have awakened to their very[n]limit...[n]"
+   "en": "You've beaten tenma beyond counting,[n]and your powers have awakened to their[n]very limit...[n]"
   },
   {
    "id": "0001b6",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "まさに向かうところ敵無し、[n]って感じね。[n]",
-   "en": "You must feel like nothing can stand in your[n]way.[n]"
+   "en": "You must feel like nothing can stand in[n]your way.[n]"
   },
   {
    "id": "0001f5",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "おびただしい数の天魔を倒して[n]能力は限界まで発現して・・[n]",
-   "en": "You've beaten tenma beyond counting, and[n]your powers have awakened to their very[n]limit...[n]"
+   "en": "You've beaten tenma beyond counting,[n]and your powers have awakened to their[n]very limit...[n]"
   },
   {
    "id": "0006d1",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "まさに向かうところ敵無し、[n]って感じね。[n]",
-   "en": "You must feel like nothing can stand in your[n]way.[n]"
+   "en": "You must feel like nothing can stand in[n]your way.[n]"
   },
   {
    "id": "000710",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "全員、からからに干涸らびるまで[n]",
-   "en": "Until every one of you is all shriveled and[n]dry,[n]"
+   "en": "Until every one of you is all shriveled[n]and dry,[n]"
   },
   {
    "id": "0007c1",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "心おきなく旅立つといいわ。[n]",
-   "en": "and be on your way without a care in the[n]world.[n]"
+   "en": "and be on your way without a care in[n]the world.[n]"
   },
   {
    "id": "000a00",
@@ -573,7 +573,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そりゃ、[n]ちょっと都合が良すぎるな・・[n]",
-   "en": "C'mon, that's a little too convenient, don'tcha[n]think...?[n]"
+   "en": "C'mon, that's a little too convenient,[n]don'tcha think...?[n]"
   },
   {
    "id": "0010e0",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ずいぶん独りよがりなご意見ですね。[n]",
-   "en": "My, my. That is a rather self-centered point of[n]view.[n]"
+   "en": "My, my. That is a rather self-centered point[n]of view.[n]"
   },
   {
    "id": "0012f3",
@@ -670,7 +670,7 @@
    "id": "001a1b",
    "kind": "dlg",
    "jp": "９９階制覇です[n]おめでとうございます[n]",
-   "en": "You have conquered all 99 floors.[n]Congratulations![n]"
+   "en": "You have conquered all 99[n]floors. Congratulations![n]"
   },
   {
    "id": "001a51",
@@ -682,7 +682,7 @@
    "id": "001ab3",
    "kind": "dlg",
    "jp": "本階層をクリアしました[n]行を続けますか？[n]",
-   "en": "You have cleared this floor. Continue[n]training?[n]"
+   "en": "You have cleared this floor.[n]Continue training?[n]"
   },
   {
    "id": "001ae2",

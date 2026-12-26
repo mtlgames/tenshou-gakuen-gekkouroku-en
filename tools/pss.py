@@ -130,7 +130,7 @@ def encode(data, raw, changed):
     todo = {k for k, (g, after) in enumerate(zip(gops, gops[1:])) if any(f in changed for f in range(g[2] - 3, after[2]))}
     out = bytearray(old)
     with tempfile.TemporaryDirectory() as tmp:
-        for q in (2, 3, 4, 5, 6, 8, 10, 12):
+        for q in (2, 3, 4, 5, 6, 8, 10, 12, 16, 22, 31):
             es = Path(tmp) / "v.m2v"
             cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "yuv420p", "-s", f"{W}x{H}", "-r", f"{rate[0]}/{rate[1]}",
                    "-i", str(raw), "-c:v", "mpeg2video", "-q:v", str(q),

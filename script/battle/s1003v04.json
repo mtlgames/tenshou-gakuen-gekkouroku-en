@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "くそっ、なぜだ。[n]なぜ、おれの剣が通じない。[n]",
-   "en": "Damn it, why? Why won't my sword get[n]through?[n]"
+   "en": "Damn it, why? Why won't my sword[n]get through?[n]"
   },
   {
    "id": "0000c5",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]の魂神の力なのか、[n]それが何なのかわかりませんが、[n]",
-   "en": "I do not know what that was, or whether[n][c:610800] did it with the power[n]of a tamagami, but...[n]"
+   "en": "I do not know if it was the power of the[n]tamagami within [c:610800], or[n]what it was, but...[n]"
   },
   {
    "id": "000258",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だから、あなたの言うように、人とは[n]相容れぬ存在なのかもしれません。[n]",
-   "en": "So perhaps it is as you say, and I am[n]something that cannot live alongside people.[n]"
+   "en": "So perhaps you are right. Perhaps I can never[n]live side by side with humans.[n]"
   },
   {
    "id": "0003e5",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あなたがわたしを討って、[n]それで、すむのなら・・・[n]",
-   "en": "If striking me down would be the end of it...[n]"
+   "en": "If you could put an end to this by striking[n]me down...[n]"
   },
   {
    "id": "000456",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・すまん。[n]",
-   "en": "...Thanks.[n]"
+   "en": "...Sorry.[n]"
   },
   {
    "id": "0009e7",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、[c:610100]、昴生。[n]今たすけるぞ！[n]",
-   "en": "Yo, [c:610100], Kousei! Hang on,[n]we're comin' to help![n]"
+   "en": "Yo, [c:610100], Kousei! Hang on,[n]we're coming to help![n]"
   },
   {
    "id": "000c61",

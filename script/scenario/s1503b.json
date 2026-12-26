@@ -27,14 +27,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光に無理矢理連れてこられて・・[n]",
-   "en": "...but Hikaru dragged me along against my[n]will.[n]"
+   "en": "...but Hikaru dragged me along against[n]my will.[n]"
   },
   {
    "id": "0000fe",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だーかーらー、[n]三回食べなきゃダメなのー[n]",
-   "en": "I keep telling youuu, you've gotta eat it three[n]times![n]"
+   "en": "I keep telling youuu, you've gotta eat it[n]three times![n]"
   },
   {
    "id": "00013d",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "がんばって食べよう。[n][c:610600]も。[n]",
-   "en": "Let's do our best and eat up! You too,[n][c:610600]![n]"
+   "en": "Let's do our best and eat up! You[n]too, [c:610600]![n]"
   },
   {
    "id": "00027b",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "無理だ・・[n]このラーメンは僕には無理だ・・[n]",
-   "en": "It's impossible... This ramen is simply beyond[n]me...[n]"
+   "en": "It's impossible... This ramen is simply[n]beyond me...[n]"
   },
   {
    "id": "000446",

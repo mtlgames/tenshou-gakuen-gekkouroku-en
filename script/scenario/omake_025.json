@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、覚えておるぞ。[n]元気のよいガキだった。[n]",
-   "en": "Aye, I remember it well. A lively little brat, ye[n]were.[n]"
+   "en": "Aye, I remember it well. A lively little brat,[n]ye were.[n]"
   },
   {
    "id": "000283",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "よかったらお主らもタヌキ汁を[n]食っていけ。[n]",
-   "en": "Stay and have some tanuki stew, lads, if ye[n]like.[n]"
+   "en": "Stay and have some tanuki stew, lads, if[n]ye like.[n]"
   },
   {
    "id": "0004f2",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "おひさー[n]琴音だよ、[r:4:さなだことね]真田琴音っ！[n]",
-   "en": "Long time no seeee! It's Kotone! Kotone[n]Sanada![n]"
+   "en": "Long time no seeee! It's Kotone![n]Kotone Sanada![n]"
   },
   {
    "id": "00070b",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴ね、いま、とうきょうで、[n]だいがくせいなんだっ！[n]",
-   "en": "Guess what? Koto's a you-nee-ver-sity student[n]in Tokyo now![n]"
+   "en": "Guess what? Koto's a college student in[n]Tokyo now![n]"
   },
   {
    "id": "0008f0",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "琴音が東京にいっておるあいだ、[n]預かる約束での。[n]",
-   "en": "I promised to mind him while Kotone's off in[n]Tokyo.[n]"
+   "en": "I promised to mind him while Kotone's off[n]in Tokyo.[n]"
   },
   {
    "id": "000c7c",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "アル、どこ・・・？[n]早く会いたいよぅ。[n]",
-   "en": "Al, where are you...? Koto wants to see you[n]sooon.[n]"
+   "en": "Al, where are you...? Koto wants to see[n]you sooon.[n]"
   },
   {
    "id": "000d24",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴がとうきょうにいくときは、[n]まだすごーーくちっちゃかったんだよ！[n]",
-   "en": "When Koto went to Tokyo, he was still[n]teeeny-tiny![n]"
+   "en": "When Koto went to Tokyo, he was[n]still teeeny-tiny![n]"
   },
   {
    "id": "000ef8",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "見つかったけど、[n]またどっか行ったのだーー[n]",
-   "en": "Koto found him, but he ran off somewhere[n]agaaain![n]"
+   "en": "Koto found him, but he ran off[n]somewhere agaaain![n]"
   },
   {
    "id": "0010ed",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "アル、呼べばすぐ[n]とんでくるのにーー？？？[n]",
-   "en": "Al always comes zooming when Koto calls[n]him???[n]"
+   "en": "Al always comes zooming when Koto[n]calls him???[n]"
   },
   {
    "id": "0013b9",

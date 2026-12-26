@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "たこ焼き屋まではあったんだよね？[n]だったらこの近辺に落ちてるはずだよ。[n]",
-   "en": "You still had it at the takoyaki stand, didn't[n]you? Then it must be somewhere around[n]here.[n]"
+   "en": "You still had it at the takoyaki stand,[n]didn't you? Then it must be somewhere[n]around here.[n]"
   },
   {
    "id": "0002a2",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・って違うでしょ！[n]光のお腹さわってもしょうがないの！[n]",
-   "en": "...Wait, no! There's no point poking Hikaru's[n]tummy![n]"
+   "en": "...Wait, no! There's no point poking[n]Hikaru's tummy![n]"
   },
   {
    "id": "0004f8",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はい、[n][c:610200]にお礼を言って。[n]",
-   "en": "Now then, say thank you to[n][c:610200].[n]"
+   "en": "Now then, say thank you[n]to [c:610200].[n]"
   },
   {
    "id": "000637",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、関係ないとこに触るのは[n]どうかと思ったよ。[n]",
-   "en": "But y'know, I'm not so sure about you[n]touching places that had nothing to do with[n]it![n]"
+   "en": "But y'know, I'm not so sure about you[n]touching places that had nothing to do[n]with it![n]"
   },
   {
    "id": "000740",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でなかったら触らないよ、普通。[n]そうだよね、[c:610f00]？[n]",
-   "en": "I mean, without a reason like that, you'd[n]never go touching someone. Right,[n][c:610f00]?[n]"
+   "en": "I mean, without a reason like that,[n]you'd never go touching someone.[n]Right, [c:610f00]?[n]"
   },
   {
    "id": "000987",
@@ -335,14 +335,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっちの道端に落ちてたぜ。[n]",
-   "en": "It was lying on the side of the road over[n]there.[n]"
+   "en": "It was lying on the side of the road[n]over there.[n]"
   },
   {
    "id": "000ab2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、それそれ！[n]さんきゅー、亮ちゃん！[n]",
-   "en": "Ooh, that's it, that's it! Thank yooou,[n]Ryou-chan![n]"
+   "en": "Ooh, that's it, that's it! Thank[n]yooou, Ryou-chan![n]"
   },
   {
    "id": "000aef",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮がむこうの通りを[n]探しに行ったみたいだけど・・[n]",
-   "en": "I believe Ryou went to search the street over[n]there...[n]"
+   "en": "I believe Ryou went to search the street[n]over there...[n]"
   },
   {
    "id": "000bbe",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん・・[n]でもなにはともあれ、良かったよ。[n]",
-   "en": "Y-Yes... But in any event, I'm glad it was[n]found.[n]"
+   "en": "Y-Yes... But in any event, I'm glad it[n]was found.[n]"
   },
   {
    "id": "000d65",

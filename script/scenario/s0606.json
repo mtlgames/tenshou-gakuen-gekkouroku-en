@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "良いのかなぁ？伊達先輩と光、[n]スタスタ行っちゃって姿見えないし。[n]",
-   "en": "straight down this path. Date-senpai and[n]Hikaru went zooming off, and I can't see them[n]anymore.[n]"
+   "en": "straight down this path. Date-senpai and[n]Hikaru went zooming off, and I can't see[n]them anymore.[n]"
   },
   {
    "id": "000410",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の故郷って何て[n]名前だったっけ？[n]",
-   "en": "What was your hometown called again,[n][c:610f00]?[n]"
+   "en": "What was your hometown called[n]again, [c:610f00]?[n]"
   },
   {
    "id": "000503",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の故郷って何て[n]名前だったっけ？[n]",
-   "en": "What was your hometown called again,[n][c:610f00]?[n]"
+   "en": "What was your hometown called[n]again, [c:610f00]?[n]"
   },
   {
    "id": "000651",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の故郷って確か・・・・[n]なんか、めずらしい名前だったよね。[n]",
-   "en": "Your hometown is, um... It had kind of an[n]unusual name, didn't it,[n][c:610f00]?[n]"
+   "en": "Your hometown is, um... It had[n]kind of an unusual name, didn't[n]it, [c:610f00]?[n]"
   },
   {
    "id": "00087f",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？そもそも、迷子になるのが・・・[n]って？[n]",
-   "en": "Huh? \"Then how come you got lost in the first[n]place\"...?[n]"
+   "en": "Huh? \"Then how come you got lost in the[n]first place\"...?[n]"
   },
   {
    "id": "000ac5",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だ、大丈夫だよ。[n][c:610f00]の後に拭かせてもらうよ。[n]",
-   "en": "I-It's fine. I'll dry off after you,[n][c:610f00].[n]"
+   "en": "I-It's fine. I'll dry off after[n]you, [c:610f00].[n]"
   },
   {
    "id": "00124a",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え・・・[n]今のって・・・・[c:610f00]・・・・[n]",
-   "en": "Huh...? What was that just now...?[n][c:610f00]...[n]"
+   "en": "Huh...? What was that just[n]now...? [c:610f00]...[n]"
   },
   {
    "id": "00184a",

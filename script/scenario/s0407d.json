@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "楽しい時間に[n]あんな話をしてしまって・・[n]",
-   "en": "You were having such a good time, and I had[n]to go and bring all that up...[n]"
+   "en": "You were having such a good time, and then[n]the talk had to turn to all that...[n]"
   },
   {
    "id": "000130",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "なつかしい。[n]ずいぶん昔のことのよう。[n]",
-   "en": "It takes me back. It feels like such a long time[n]ago.[n]"
+   "en": "It takes me back. It feels like such a long[n]time ago.[n]"
   },
   {
    "id": "0004b6",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うまく言えないけど・・[n]なんか、わかる。[n]",
-   "en": "I can't really explain it, but... I just kinda get[n]it.[n]"
+   "en": "I can't really explain it, but... I just kinda[n]get it.[n]"
   },
   {
    "id": "0005a7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "生きてるといいですね、[n]その人。[n]",
-   "en": "I hope he's still alive, the guy you're waiting[n]for.[n]"
+   "en": "I hope he's still alive, the guy you're[n]waiting for.[n]"
   },
   {
    "id": "0005de",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "正直・・怖くなるときもある。[n]",
-   "en": "To be honest... there are times when I am[n]afraid.[n]"
+   "en": "To be honest... there are times when I[n]am afraid.[n]"
   },
   {
    "id": "000734",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "私は私の願望に[r:2:ほんろう]翻弄されて[n]いるだけかもしれない・・[n]",
-   "en": "Perhaps I am only being led astray by my own[n]wishes...[n]"
+   "en": "Perhaps I am only being led astray by my own[n]wishful thinking...[n]"
   },
   {
    "id": "0007d3",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こいつなりに賛成の[n]意味なんで・・・[n]",
-   "en": "but that's just his way of saying he's on your[n]side...[n]"
+   "en": "but that's just his way of saying he's on[n]your side...[n]"
   },
   {
    "id": "0008d6",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・言ってくれてありがとう。[n]胸に留めておく。[n]",
-   "en": "...Thank you for telling me. I will take it to[n]heart.[n]"
+   "en": "...Thank you for telling me. I will take it[n]to heart.[n]"
   },
   {
    "id": "000ad3",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "[c:611100]には[n]関係ないよね。[n]",
-   "en": "It has nothing to do with you,[n][c:611100].[n]"
+   "en": "It has nothing to do with[n]you, [c:611100].[n]"
   },
   {
    "id": "000b29",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "えぇ、待ってる。[n]それじゃあ、また・・・[n]",
-   "en": "Yes, I will be waiting. Well then, until next[n]time...[n]"
+   "en": "Yes, I will be waiting. Well then, until[n]next time...[n]"
   },
   {
    "id": "00113d",

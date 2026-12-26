@@ -59,7 +59,7 @@
    "id": "00019b",
    "kind": "dlg",
    "jp": "「移動」と「行動」の実行順は[n]決まっていません[n]",
-   "en": "You can move and take your action in either[n]order.[n]"
+   "en": "You can move and take your action in[n]either order.[n]"
   },
   {
    "id": "0001d2",
@@ -101,7 +101,7 @@
    "id": "000328",
    "kind": "dlg",
    "jp": "画面左上にコマンドが表示されます[n]",
-   "en": "The commands appear in the upper left of the[n]screen.[n]"
+   "en": "The commands appear in the upper left of[n]the screen.[n]"
   },
   {
    "id": "000352",
@@ -113,7 +113,7 @@
    "id": "000399",
    "kind": "dlg",
    "jp": "移動可能範囲が緑色で表示されます[n]",
-   "en": "The area the unit can move to is shown in[n]green.[n]"
+   "en": "The area the unit can move to is shown[n]in green.[n]"
   },
   {
    "id": "0003c3",
@@ -137,7 +137,7 @@
    "id": "00047c",
    "kind": "dlg",
    "jp": "ユニットの[n]攻撃方法を説明いたします[n]",
-   "en": "This section explains how to attack with[n]units.[n]"
+   "en": "This section explains how to attack[n]with units.[n]"
   },
   {
    "id": "0004a9",
@@ -149,13 +149,13 @@
    "id": "0004ec",
    "kind": "dlg",
    "jp": "画面左上にコマンドが表示されます[n]",
-   "en": "The commands appear in the upper left of the[n]screen.[n]"
+   "en": "The commands appear in the upper left of[n]the screen.[n]"
   },
   {
    "id": "000516",
    "kind": "dlg",
    "jp": "「攻撃」もしくは「技」を選択し[n]○ボタンを押します[n]",
-   "en": "Select Attack or Skill and press the Circle[n]button.[n]"
+   "en": "Select Attack or Skill and press the[n]Circle button.[n]"
   },
   {
    "id": "000551",

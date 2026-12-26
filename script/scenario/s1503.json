@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "では、しばらくお願いします。[n]",
-   "en": "Well then, we shall be in your care for a[n]while.[n]"
+   "en": "Well then, we shall be in your care for[n]a while.[n]"
   },
   {
    "id": "00004e",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "確かに設備“だけ”は良い物が揃って[n]いるようですわね。[n]",
-   "en": "It is certainly true that your facilities, and[n]\"only\" your facilities, appear to be of fine[n]quality.[n]"
+   "en": "It is certainly true that your facilities,[n]and \"only\" your facilities, appear to be of[n]fine quality.[n]"
   },
   {
    "id": "00013e",
@@ -160,14 +160,14 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そ、それって、どういう意味ですか？[n]",
-   "en": "Wh-What do you mean by that!?[n]"
+   "en": "Y-You love me!? Wh-What do you mean[n]by that!?[n]"
   },
   {
    "id": "000579",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そ、そ、そんな。[n]友達扱いじゃなくていいですよ。[n]",
-   "en": "Oh, n-n-no! You don't have to treat me like a[n]friend![n]"
+   "en": "Oh, n-n-no! You don't have to treat me like[n]a friend![n]"
   },
   {
    "id": "0005c0",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "前の戦いの後遺症じゃ・・・・[n]",
-   "en": "Don't tell me it's some aftereffect of the last[n]battle...[n]"
+   "en": "Don't tell me it's some aftereffect of the[n]last battle...[n]"
   },
   {
    "id": "00088f",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "月詠でお世話になることになったの[n][c:610900]。[n]",
-   "en": "We shall be in Tsukuyomi's care,[n][c:610900].[n]"
+   "en": "We shall be in Tsukuyomi's[n]care, [c:610900].[n]"
   },
   {
    "id": "000a27",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "月詠学院のバーチャル戦闘プログラムを[n]使って合同訓練を行うのが目的よ。[n]",
-   "en": "...but the aim is for us to train together using[n]Tsukuyomi Academy's virtual combat[n]program.[n]"
+   "en": "...but the aim is for us to train together[n]using Tsukuyomi Academy's virtual[n]combat program.[n]"
   },
   {
    "id": "000ac2",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "久しぶりです、[c:600000][c:600100]どの。[n]",
-   "en": "It has been a long time, [c:600100][n][c:600000]-dono.[n]"
+   "en": "It has been a long time,[n][c:600100] [c:600000]-dono.[n]"
   },
   {
    "id": "000bdf",
@@ -412,14 +412,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "はい、わたしも[c:610b00]のことを[n]密かにお慕い申し上げていました。[n]",
-   "en": "Yes. I, too, have secretly yearned for you,[n][c:610b00].[n]"
+   "en": "Yes. I, too, have secretly yearned for[n]you, [c:610b00].[n]"
   },
   {
    "id": "000ea1",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "一時も忘れたことなどありません。[n]",
-   "en": "Not for one moment have you left my[n]thoughts.[n]"
+   "en": "Not for one moment have you left[n]my thoughts.[n]"
   },
   {
    "id": "000ed9",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（華麗にスルーしてる・・・・）[n]",
-   "en": "(She glossed right over it, and with such[n]elegance...)[n]"
+   "en": "(She glossed right over it, and with[n]such elegance...)[n]"
   },
   {
    "id": "000fd2",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（華麗にスルーしてる・・・・）[n]",
-   "en": "(She glossed right over it, and with such[n]elegance...)[n]"
+   "en": "(She glossed right over it, and with[n]such elegance...)[n]"
   },
   {
    "id": "001034",
@@ -531,14 +531,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "仁科くんは男子寮にお世話になることに[n]なります。[n]",
-   "en": "...and Nishina-kun will be staying in the boys'[n]dormitory.[n]"
+   "en": "...and Nishina-kun will be staying in the[n]boys' dormitory.[n]"
   },
   {
    "id": "0012c3",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いろいろと教えてあげてください、[n][c:610c00]。[n]",
-   "en": "Please show them how everything works,[n][c:610c00].[n]"
+   "en": "Please show them how everything[n]works, [c:610c00].[n]"
   },
   {
    "id": "001304",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "どれほどのものか拝見させて頂きますわ。[n]",
-   "en": "I shall be the judge of just how impressive it[n]is.[n]"
+   "en": "I shall be the judge of just how impressive[n]it is.[n]"
   },
   {
    "id": "00139d",

@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "どうしてミッチーを[n]怒らせちゃったんだろう。[n]",
-   "en": "so why did I have to go and make Mitchy[n]mad?[n]"
+   "en": "so why did I have to go and make[n]Mitchy mad?[n]"
   },
   {
    "id": "00017a",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それで、イジめられることに[n]なったんだと思う。[n]",
-   "en": "and I think that's how I ended up getting[n]bullied.[n]"
+   "en": "and I think that's how I ended up[n]getting bullied.[n]"
   },
   {
    "id": "0005f5",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "その頃は、[n]光の験力はまだ目覚めてなくって、[n]",
-   "en": "Hikaru's gen power hadn't awakened yet back[n]then,[n]"
+   "en": "Hikaru's gen power hadn't awakened yet[n]back then,[n]"
   },
   {
    "id": "0007d1",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "くやしくって後つけたりもしたんだ。[n]",
-   "en": "It bugged me so much, I even followed him[n]around.[n]"
+   "en": "It bugged me so much, I even followed[n]him around.[n]"
   },
   {
    "id": "00089d",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "光、あなたは本当にＳＧコースを[n]やめたいの？[n]",
-   "en": "Hikaru, do you really want to quit the SG[n]course?[n]"
+   "en": "Hikaru, do you really want to quit the[n]SG course?[n]"
   },
   {
    "id": "000ec9",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "光、あなたは本当にＳＧコースを[n]やめたいの？[n]",
-   "en": "Hikaru, do you really want to quit the SG[n]course?[n]"
+   "en": "Hikaru, do you really want to quit the[n]SG course?[n]"
   },
   {
    "id": "00101c",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そっかぁ・・・[n][c:610600]も、そう思うんだ。[n]",
-   "en": "Oh, okay... So you think so too,[n][c:610600].[n]"
+   "en": "Oh, okay... So you think so[n]too, [c:610600].[n]"
   },
   {
    "id": "0011ba",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]が、[n]そんな顔するとは思わなかったよ。[n]",
-   "en": "I didn't think you'd make a face like that,[n][c:610600].[n]"
+   "en": "I didn't think you'd make a face like[n]that, [c:610600].[n]"
   },
   {
    "id": "001600",
@@ -734,14 +734,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "夕ちゃん、[c:610600]も、[n]みんないるし、みんな頑張ってるもん。[n]",
-   "en": "Yuu-chan, and [c:610600].[n]Everybody's here, and everybody's working so[n]hard![n]"
+   "en": "Yuu-chan, and [c:610600].[n]Everybody's here, and everybody's working[n]so hard![n]"
   },
   {
    "id": "001987",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光も、みんなの力になりたい。[n]みんなの役に立ちたいよ。[n]",
-   "en": "Hikaru wants to help everybody too. I want to[n]be useful to everybody![n]"
+   "en": "Hikaru wants to help everybody too. Hikaru[n]wants to be useful to everybody![n]"
   },
   {
    "id": "0019d4",
@@ -797,7 +797,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "光、あなたの皆のことを大事に思って、[n]皆のためにって気持ちは貴重なものよ。[n]",
-   "en": "Hikaru, the way you care about everyone and[n]want to do things for them is something[n]precious.[n]"
+   "en": "Hikaru, the way you care about everyone[n]and want to do things for them is[n]something precious.[n]"
   },
   {
    "id": "001bc4",
@@ -839,7 +839,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]、わかったけど[n]ちょっとは空気読みなさい。[n]",
-   "en": "[c:610500], point taken, but do try[n]to read the room a little.[n]"
+   "en": "[c:610500], we get it, it's love. But[n]do try to read the room a little.[n]"
   },
   {
    "id": "001d68",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]、[n]あなたはどうしてそうなの。[n]",
-   "en": "[c:610500], why must you be like[n]that?[n]"
+   "en": "[c:610500], why must you be[n]like that?[n]"
   },
   {
    "id": "001e3e",
@@ -902,7 +902,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]。[n]あのねぇ、こういうときは[n]",
-   "en": "[c:610500]. Listen, at a time like[n]this,[n]"
+   "en": "[c:610500]. Listen, at a time[n]like this,[n]"
   },
   {
    "id": "001f0f",
@@ -1014,7 +1014,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]、光、来るわよ！[n]",
-   "en": "[c:610500], Hikaru, here they[n]come![n]"
+   "en": "[c:610500], Hikaru, here[n]they come![n]"
   }
  ]
 }

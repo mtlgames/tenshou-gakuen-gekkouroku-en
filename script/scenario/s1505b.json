@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、わたしはこれからお風呂でも[n]入ろうかと思って。[n]",
-   "en": "Yes, I was just thinking I might get in the[n]bath.[n]"
+   "en": "Yes, I was just thinking I might get in[n]the bath.[n]"
   },
   {
    "id": "0000a4",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、今日はわたしが[n]お風呂の掃除当番なの。[n]",
-   "en": "Yes, you see, it's my turn to clean the bath[n]today.[n]"
+   "en": "Yes, you see, it's my turn to clean the[n]bath today.[n]"
   },
   {
    "id": "0001b0",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "お疲れさま。[n]おかげできれいになったわ。[n]",
-   "en": "Good work. It's all nice and clean, thanks to[n]you.[n]"
+   "en": "Good work. It's all nice and clean, thanks[n]to you.[n]"
   },
   {
    "id": "0002b1",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "え？もうイヤだ？[n]そんなこと言わずに、ね？[n]",
-   "en": "Hm? Never again? Oh, don't be like that.[n]Please?[n]"
+   "en": "Hm? Never again? Oh, don't be like[n]that. Please?[n]"
   },
   {
    "id": "000326",

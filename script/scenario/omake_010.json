@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "みんな集まったようだな。[n]神祇庁から緊急連絡があった。[n]",
-   "en": "Looks like everybody's here. We've had an[n]emergency call from the Divine Affairs[n]Agency.[n]"
+   "en": "Looks like everybody's here. We've had[n]an emergency call from the Divine[n]Affairs Agency.[n]"
   },
   {
    "id": "000071",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今夜ですか？[n]あのぉ・・・テスト前なんですけど？[n]",
-   "en": "Tonight? Um... We do have exams coming up,[n]sir...[n]"
+   "en": "Tonight? Um... We do have exams coming[n]up, sir...[n]"
   },
   {
    "id": "0001a1",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、特別に試験は免除とか？[n]",
-   "en": "Then do we, like, get to skip exams just this[n]once?[n]"
+   "en": "Then do we, like, get to skip exams just[n]this once?[n]"
   },
   {
    "id": "0001fb",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "今は知らんぷりや。[n]",
-   "en": "...but now they're playin' dumb.[n]"
+   "en": "...but now the folks over in Tenshou are[n]playin' dumb.[n]"
   },
   {
    "id": "00043c",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "郷内部の権力闘争により[n]有効な手を打つことができなかった。[n]",
-   "en": "On top of that, a power struggle inside the[n]village kept them from doing anything that[n]worked.[n]"
+   "en": "On top of that, a power struggle inside the[n]village kept them from doing anything[n]that worked.[n]"
   },
   {
    "id": "0005e9",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "より近代的、現実に即した方法での[n]退魔を[r:2:はたがしら]旗頭に天照郷を離れ、[n]",
-   "en": "They left Tenshou Village under the banner[n]of a more modern, more realistic kind of[n]exorcism...[n]"
+   "en": "They left Tenshou Village under the[n]banner of a more modern, more realistic[n]kind of exorcism...[n]"
   },
   {
    "id": "00073e",
@@ -202,21 +202,21 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "結崎、お前の家のように、その後も[n]天照郷を離れて月詠に付く家もあった。[n]",
-   "en": "Yuuzaki, other families left Tenshou Village[n]for Tsukuyomi later on, too. Yours is one of[n]them.[n]"
+   "en": "Yuuzaki, other families left Tenshou[n]Village for Tsukuyomi later on, too. Yours[n]is one of them.[n]"
   },
   {
    "id": "0007e4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それゆえ、天照郷は月詠を[n]分家、一部の反発者として[r:1:さげす]蔑み、[n]",
-   "en": "So Tenshou Village looked down on[n]Tsukuyomi as a branch family, a handful of[n]malcontents...[n]"
+   "en": "So Tenshou Village looked down on[n]Tsukuyomi as a branch family, a handful[n]of malcontents...[n]"
   },
   {
    "id": "000840",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "月詠は天照郷は古いやり方に固執する[n]旧勢力と反発した。[n]",
-   "en": "...and Tsukuyomi pushed back against[n]Tenshou Village as an old guard stuck in its[n]ways.[n]"
+   "en": "...and Tsukuyomi wrote Tenshou Village off as[n]an old guard stuck in its ways.[n]"
   },
   {
    "id": "00088d",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "六年前の事件がきっかけで、今は[n]天照館と月詠の交流は始まっているが、[n]",
-   "en": "The incident six years ago got Tenshoukan[n]and Tsukuyomi started on exchanges...[n]"
+   "en": "Since the incident six years ago,[n]Tenshoukan and Tsukuyomi are finally on[n]speaking terms...[n]"
   },
   {
    "id": "00091e",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "カンニングペーパーでも作るのか？[n]",
-   "en": "What will you be doing with it, making cheat[n]sheets?[n]"
+   "en": "What will you be doing with it, making[n]cheat sheets?[n]"
   },
   {
    "id": "000c33",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、そうとも言う。さーてと、[n][c:610100]、どっかよってくか？[n]",
-   "en": "Well, you could call it that. Sooo,[n][c:610100], wanna stop off[n]somewhere?[n]"
+   "en": "Well, you could call it that. Sooo,[n][c:610100], wanna stop[n]off somewhere?[n]"
   },
   {
    "id": "000d31",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "さてと、今日の現場はちょいと[n]遠いからな。さっさと出発するで。[n]",
-   "en": "Now then, today's site's a ways off, so let's get[n]goin'.[n]"
+   "en": "Now then, today's site's a ways off, so let's[n]get goin'.[n]"
   },
   {
    "id": "000fb5",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "結崎、それから昴生と[c:610700]は[n]おれの車だ。さっさと乗れ。[n]",
-   "en": "Yuuzaki, you're in my car, and so are Kousei[n]and [c:610700]. Hop in, on the[n]double.[n]"
+   "en": "Yuuzaki, you're in my car, and so are[n]Kousei and [c:610700]. Hop in,[n]on the double.[n]"
   },
   {
    "id": "0010b3",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "入り口は二つ。[n]正面と、裏手に続く細い山道。[n]",
-   "en": "There are two entrances. The front, and a[n]narrow mountain path that leads round to the[n]rear.[n]"
+   "en": "There are two entrances. The front, and a[n]narrow mountain path that leads round to[n]the rear.[n]"
   },
   {
    "id": "00130a",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "正面から先に入るので、人数は多め。[n]",
-   "en": "The front team goes in first, so it gets more[n]people.[n]"
+   "en": "The front team goes in first, so it gets[n]more people.[n]"
   },
   {
    "id": "0015ab",

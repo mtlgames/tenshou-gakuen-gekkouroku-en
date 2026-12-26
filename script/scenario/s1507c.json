@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "こんにちは、[c:610a00]、[n]それに結崎先輩！[n]",
-   "en": "Hello, [c:610a00]! And[n]Yuuzaki-senpai![n]"
+   "en": "Hello, [c:610a00]![n]And Yuuzaki-senpai![n]"
   },
   {
    "id": "000057",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっす。[n]さっそく渋谷見物か。[n]",
-   "en": "Yo! Seeing the sights in Shibuya already,[n]huh?[n]"
+   "en": "Yo! Seeing the sights in Shibuya[n]already, huh?[n]"
   },
   {
    "id": "00008c",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "参考までに、お前が欲しいものも[n]聞いていいか。[n]",
-   "en": "Just outta curiosity, mind if I ask what you'd[n]want?[n]"
+   "en": "Just outta curiosity, mind if I ask what[n]you'd want?[n]"
   },
   {
    "id": "0001a7",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだそりゃ。[n]巻物みたいなもんか？[n]",
-   "en": "What the heck's that? Like a scroll or[n]something?[n]"
+   "en": "What the heck's that? Like a scroll[n]or something?[n]"
   },
   {
    "id": "0002b8",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大きめの書店に行けば[n]置いてそうだが・・[n]",
-   "en": "One of the bigger bookstores oughta have it,[n]but...[n]"
+   "en": "One of the bigger bookstores oughta have[n]it, but...[n]"
   },
   {
    "id": "000492",

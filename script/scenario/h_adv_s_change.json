@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用交換[n]①総数と残数[n]",
-   "en": "School Store (Trade)[n]1. Total and Left[n]"
+   "en": "School Store (Trade) 1. Total and Left[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000058",
@@ -35,19 +35,19 @@
    "id": "00011c",
    "kind": "dlg",
    "jp": "ショップ画面用交換[n]②アイテムカテゴリー[n]",
-   "en": "School Store (Trade)[n]2. Item Categories[n]"
+   "en": "School Store (Trade) 2. Item Categories[n]"
   },
   {
    "id": "000151",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー左右：カテゴリー選択[n]",
-   "en": "Controls:[n]Left / Right buttons: Select category[n]"
+   "en": "Controls: Left / Right buttons: Select category[n]"
   },
   {
    "id": "000184",
    "kind": "dlg",
    "jp": "交換時にアイテムカテゴリーを[n]切り替えることができます[n]",
-   "en": "While trading, you can switch between item[n]categories.[n]"
+   "en": "While trading, you can switch between[n]item categories.[n]"
   },
   {
    "id": "0001c7",
@@ -77,13 +77,13 @@
    "id": "00029d",
    "kind": "dlg",
    "jp": "ショップ画面用交換[n]③アイテム番号と総数[n]",
-   "en": "School Store (Trade)[n]3. Item Number and Total[n]"
+   "en": "School Store (Trade) 3. Item Number[n]and Total[n]"
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "0002ed",
@@ -95,13 +95,13 @@
    "id": "000341",
    "kind": "dlg",
    "jp": "ショップ画面用交換[n]④アイテム一覧[n]",
-   "en": "School Store (Trade)[n]4. Item List[n]"
+   "en": "School Store (Trade) 4. Item List[n]"
   },
   {
    "id": "000370",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]装備枠またはアイテム選択[n]",
-   "en": "Controls:[n]Up / Down buttons: Select slot or item[n]"
+   "en": "Controls: Up / Down buttons: Select slot[n]or item[n]"
   },
   {
    "id": "0003b7",

@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "やっと本格的に動けるようになると[n]聞いたが、[r:2:くれは]呉羽。[n]",
-   "en": "I hear we can at last begin to move in earnest,[n]Kureha.[n]"
+   "en": "I hear we can at last begin to move in[n]earnest, Kureha.[n]"
   },
   {
    "id": "000070",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "えぇ、この近くに潜んでいるのは[n]こちらの調査でわかっています。[n]",
-   "en": "Yes. Our investigation has shown that it lurks[n]nearby.[n]"
+   "en": "Yes. Our investigation has shown that it[n]lurks nearby.[n]"
   },
   {
    "id": "0003f4",
@@ -104,14 +104,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "天照の鎮守人の討伐隊が、[n]天照郷を襲った天魔のあとを[n]",
-   "en": "A hunting party of Tenshou's shizumori was[n]pursuing the tenma that attacked Tenshou[n]Village,[n]"
+   "en": "A hunting party of Tenshou's shizumori[n]was pursuing the tenma that attacked[n]Tenshou Village,[n]"
   },
   {
    "id": "00046f",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "追っていたのですが、[n]逆襲にあい全滅しました。[n]",
-   "en": "but it turned upon them, and they were wiped[n]out.[n]"
+   "en": "but it turned upon them, and they were[n]wiped out.[n]"
   },
   {
    "id": "0004b4",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "のっとった身体はそのままですが、[n]中身はすでに天魔のものです。[n]",
-   "en": "The stolen body is unchanged, but what[n]dwells within is already wholly tenma.[n]"
+   "en": "The body it stole is unchanged, but what is[n]inside already belongs to the tenma.[n]"
   },
   {
    "id": "0006ef",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "力も上級天魔に近いものがあります。[n]",
-   "en": "Its strength, too, comes close to that of a high[n]tenma.[n]"
+   "en": "Its strength, too, comes close to that of a[n]high tenma.[n]"
   },
   {
    "id": "000729",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "下級な天魔の召喚も考えられますので[n]気をつけてください。[n]",
-   "en": "It may well summon lesser tenma. Be on your[n]guard.[n]"
+   "en": "It may well summon lesser tenma. Be on[n]your guard.[n]"
   },
   {
    "id": "0007b2",

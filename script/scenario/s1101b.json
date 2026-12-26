@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふぅ。なんだか重々しい[n]雰囲気だったね。[n]",
-   "en": "Phew. The mood in there was kind of heavy,[n]huh?[n]"
+   "en": "Phew. The mood in there was kind of[n]heavy, huh?[n]"
   },
   {
    "id": "000059",
@@ -20,21 +20,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんて言ってあげればいいか、[n]わからない。[n]",
-   "en": "I never know what I'm supposed to say to[n]them.[n]"
+   "en": "I never know what I'm supposed to say[n]to them.[n]"
   },
   {
    "id": "0000ca",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも光のことだから、[n]すぐに立ち直ると思うけど。[n]",
-   "en": "But it's Hikaru. I think she'll bounce right[n]back.[n]"
+   "en": "But it's Hikaru. I think she'll bounce[n]right back.[n]"
   },
   {
    "id": "000111",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・意味わかんない、それ。[n]",
-   "en": "...That makes no sense.[n]"
+   "en": "...Love? That makes no sense.[n]"
   },
   {
    "id": "000145",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしの希望も含まれてるけどね、[n]もちろん。[n]",
-   "en": "Some of that's wishful thinking on my part, of[n]course.[n]"
+   "en": "Some of that's wishful thinking on my part,[n]of course.[n]"
   },
   {
    "id": "0003d2",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]もいい加減、[n]うんざりするでしょ、[n]",
-   "en": "You must be getting pretty sick of it too,[n][c:610300]...[n]"
+   "en": "You must be getting pretty sick of it[n]too, [c:610300]...[n]"
   },
   {
    "id": "000572",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・なによそれ。[n]・・・・・変な人。[n]",
-   "en": "...What's that supposed to mean? ...You're[n]weird.[n]"
+   "en": "...What's that supposed to mean?[n]...You're weird.[n]"
   },
   {
    "id": "00074b",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなはっきり[n]言わなくていいじゃない！[n]",
-   "en": "You didn't have to say it straight out like[n]that![n]"
+   "en": "You didn't have to say it straight out[n]like that![n]"
   },
   {
    "id": "000813",

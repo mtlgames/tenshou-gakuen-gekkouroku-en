@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って足が速いから[n]追いつくので精一杯って感じ。[n]",
-   "en": "You're such a fast runner,[n][c:610f00]. It's all I can do to keep[n]up.[n]"
+   "en": "You're such a fast runner,[n][c:610f00]. It's all I can do to[n]keep up.[n]"
   },
   {
    "id": "0004e0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "リレーに出た方が良かったんじゃない？[n]",
-   "en": "Wouldn't you have been better off in the[n]relay?[n]"
+   "en": "Wouldn't you have been better off in[n]the relay?[n]"
   },
   {
    "id": "00051c",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えー、じゃあ今から種目変えるって[n]冷たいなぁ。[n]",
-   "en": "Whaaat? So you'd switch events now? That's[n]cold.[n]"
+   "en": "Whaaat? So you'd switch events now?[n]That's cold.[n]"
   },
   {
    "id": "000905",
@@ -279,21 +279,21 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あー、やっぱり本当は[n]リレーに出たかったんだ。[n]",
-   "en": "Ohhh, so you really did want to be in the[n]relay.[n]"
+   "en": "Ohhh, so you really did want to be in[n]the relay.[n]"
   },
   {
    "id": "0009ab",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、素直じゃない人だなぁ。[n]",
-   "en": "Honestly, why can't you just come out and say[n]so?[n]"
+   "en": "Honestly, why can't you just come out and[n]say so?[n]"
   },
   {
    "id": "0009df",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、もうダメだよ。[n]種目決まっちゃったんだから、[n]",
-   "en": "But it's too late now. The events are all[n]decided,[n]"
+   "en": "But it's too late now. The events are[n]all decided,[n]"
   },
   {
    "id": "000a28",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、今から悩まれても・・・[n]",
-   "en": "Hmm, it's a bit late to start agonizing over[n]it...[n]"
+   "en": "Hmm, it's a bit late to start agonizing[n]over it...[n]"
   },
   {
    "id": "000b19",

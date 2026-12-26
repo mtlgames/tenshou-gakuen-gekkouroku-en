@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "[c:600100]くん！？[n]東京行ったんじゃなかったっけ？[n]",
-   "en": "[c:600100]-kun!? Didn't you go off to[n]Tokyo?[n]"
+   "en": "[c:600100]-kun!? Didn't you go off[n]to Tokyo?[n]"
   },
   {
    "id": "000097",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "退魔に使う武器や道具を、[n]取り扱ってる店なんだ。[n]",
-   "en": "it's a shop that deals in weapons and tools for[n]exorcism.[n]"
+   "en": "it's a shop that deals in weapons and tools[n]for exorcism.[n]"
   },
   {
    "id": "0002f4",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "なんでも良いから[n]ほら買い物して行きなよ！[n]",
-   "en": "Anything's fine, just c'mon and buy[n]something![n]"
+   "en": "Anything's fine, just c'mon and[n]buy something![n]"
   },
   {
    "id": "0003a0",
@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、あたしもちょくちょく、[n]家に遊びに行くんだ。[n]",
-   "en": "Yeah, I go hang out at her place pretty often[n]too.[n]"
+   "en": "Yeah, I go hang out at her place pretty[n]often too.[n]"
   },
   {
    "id": "000462",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あんたらもヒマなときに[n]行ってあげなよ。[n]",
-   "en": "You guys go see her too, when you've got[n]time.[n]"
+   "en": "You guys go see her too, when you've[n]got time.[n]"
   },
   {
    "id": "0004a1",

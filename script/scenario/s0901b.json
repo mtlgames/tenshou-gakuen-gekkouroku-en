@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]たち、[n]帰ってきた。[n]",
-   "en": "Oh, [c:610f00] and the others are[n]back.[n]"
+   "en": "Oh, [c:610f00] and the others[n]are back.[n]"
   },
   {
    "id": "00004f",
@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "寮長がいない、ってだけで[n]すげー騒ぎだ。[n]",
-   "en": "The dorm manager's gone and everybody goes[n]nuts.[n]"
+   "en": "The dorm manager's gone and everybody[n]goes nuts.[n]"
   },
   {
    "id": "0000bc",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから朝まで騒ごう、[n]ってことで。[n]",
-   "en": "So we're partying till morning. That's the[n]plan.[n]"
+   "en": "So we're partying till morning. That's[n]the plan.[n]"
   },
   {
    "id": "000179",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふーふーして食べるんだよ、[n]ふーふー[n]",
-   "en": "You gotta blow on it before you eat it! Phoo,[n]phoooo![n]"
+   "en": "You gotta blow on it before you eat it![n]Phoo, phoooo![n]"
   },
   {
    "id": "000311",
@@ -314,21 +314,21 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん・・昼間のことなんだけど。[n]",
-   "en": "Mm... It's about what happened this[n]afternoon.[n]"
+   "en": "Mm... It's about what happened[n]this afternoon.[n]"
   },
   {
    "id": "00093d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんな大した話でもなくて・・・[n]でも一度、聞いておきたいの。[n]",
-   "en": "It's not that big a deal or anything... But[n]there's something I've been wanting to ask[n]you.[n]"
+   "en": "It's not that big a deal or anything... But[n]there's something I've been wanting to[n]ask you.[n]"
   },
   {
    "id": "000990",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここにいる人、私と伊達先輩以外、[n]みんなＳＧコースの人だよね。[n]",
-   "en": "The people here... Except for me and[n]Date-senpai, they're all in the SG course,[n]right?[n]"
+   "en": "The people here... Except for me and[n]Date-senpai, they're all in the SG[n]course, right?[n]"
   },
   {
    "id": "0009e5",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "聞いちゃいけないことだ、って[n]わかってるけど、でも・・・[n]",
-   "en": "I know it's something I'm not supposed to ask,[n]but...[n]"
+   "en": "I know it's something I'm not supposed to[n]ask, but...[n]"
   },
   {
    "id": "000b00",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・すぐごまかすよね。[n]",
-   "en": "...You're always so quick to dodge the[n]question.[n]"
+   "en": "...You're always so quick to dodge[n]the question.[n]"
   },
   {
    "id": "000d60",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと、[n]あるはずないよね。でも・・・[n]",
-   "en": "There's no way it's anything like that, right?[n]But...[n]"
+   "en": "There's no way it's anything like that,[n]right? But...[n]"
   },
   {
    "id": "000eb4",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと、[n]あるはずないよね。でも・・・[n]",
-   "en": "There's no way it's anything like that, right?[n]But...[n]"
+   "en": "There's no way it's anything like that,[n]right? But...[n]"
   },
   {
    "id": "000fc3",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと、[n]あるはずないよね。でも・・・[n]",
-   "en": "There's no way it's anything like that, right?[n]But...[n]"
+   "en": "There's no way it's anything like that,[n]right? But...[n]"
   },
   {
    "id": "0011de",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしても[c:610f00]に[n]聞いてほしかった。[n]",
-   "en": "but I just really wanted you to hear it,[n][c:610f00].[n]"
+   "en": "but I just really wanted you to hear[n]it, [c:610f00].[n]"
   },
   {
    "id": "001359",
@@ -699,14 +699,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "みんな寝てるね・・・[n]なんか私、目が覚めちゃった。[n]",
-   "en": "Everyone's out cold... I'm kind of wide awake[n]now.[n]"
+   "en": "Everyone's out cold... I'm kind of wide[n]awake now.[n]"
   },
   {
    "id": "00161c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "見て、結崎の寝顔。[n]悩みなんてなさそうね。[n]",
-   "en": "Look at Yuuzaki's face. Not a care in the[n]world.[n]"
+   "en": "Look at Yuuzaki's face. Not a care in[n]the world.[n]"
   },
   {
    "id": "00165d",
@@ -727,7 +727,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・[n]・・・私、手品なんかしないよ。[n]",
-   "en": "...[n]...I don't do magic tricks, you know.[n]"
+   "en": "... ...I don't do magic tricks, you know.[n]"
   },
   {
    "id": "00172a",

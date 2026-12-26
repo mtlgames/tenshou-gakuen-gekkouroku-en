@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "教室でおもしろい[n]見せ物があったんだ。[n]",
-   "en": "There was one heck of a show in the[n]classroom.[n]"
+   "en": "There was one heck of a show in[n]the classroom.[n]"
   },
   {
    "id": "0000b7",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "で、二人で中庭にしけこんで・・・[n]",
-   "en": "And then the two of them snuck off to the[n]courtyard...[n]"
+   "en": "And then the two of them snuck off to[n]the courtyard...[n]"
   },
   {
    "id": "00016c",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なるほど。[n]青春してるね、[c:610200]。[n]",
-   "en": "Well, well. Enjoying your youth, are you,[n][c:610200]?[n]"
+   "en": "Well, well. Enjoying your youth, are[n]you, [c:610200]?[n]"
   },
   {
    "id": "0001d1",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前、ほんと好奇心旺盛だな。[n]",
-   "en": "You're seriously curious about everything,[n]huh?[n]"
+   "en": "You're seriously curious about[n]everything, huh?[n]"
   },
   {
    "id": "000488",

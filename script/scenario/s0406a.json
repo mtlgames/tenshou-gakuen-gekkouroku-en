@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "えぇっと・・[n]結崎亮くんかな、たしか。[n]",
-   "en": "Let me see... You are Ryou Yuuzaki-kun, I[n]believe?[n]"
+   "en": "Let me see... You are Ryou Yuuzaki-kun,[n]I believe?[n]"
   },
   {
    "id": "000215",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道場通ったのも紫上さん[n]目当てっていうか・・[n]",
-   "en": "I kinda only went to the dojo to see you,[n]Shinokami-san...[n]"
+   "en": "I kinda only went to the dojo to see[n]you, Shinokami-san...[n]"
   },
   {
    "id": "0002f4",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "彼は天照館の執行部員の[n][c:600000][c:600100]くんです。[n]",
-   "en": "This is [c:600100] [c:600000]-kun, a[n]member of Tenshoukan's Executive[n]Committee.[n]"
+   "en": "This is [c:600100][n][c:600000]-kun, a member of[n]Tenshoukan's Executive Committee.[n]"
   },
   {
    "id": "000424",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "交歓学生。[n]そうですか、なつかしいですね。[n]",
-   "en": "An exchange student. I see. That brings back[n]memories.[n]"
+   "en": "An exchange student. I see. That brings[n]back memories.[n]"
   },
   {
    "id": "0004b8",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "紫上さん、あの、[n]これは彼らの冗談で・・[n]",
-   "en": "Um, Shinokami-san, this is just their idea of a[n]joke...[n]"
+   "en": "Um, Shinokami-san, when he says he loves[n]you, that's just their idea of a joke...[n]"
   },
   {
    "id": "0006dd",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、こいつ時々、[n]突然怒るんです。[n]",
-   "en": "Ah, he just kinda blows up sometimes, out of[n]nowhere.[n]"
+   "en": "Ah, he just kinda blows up sometimes, out[n]of nowhere.[n]"
   },
   {
    "id": "000bc1",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[c:610a00]、[n]どうしちゃったんです？[n]",
-   "en": "[c:610a00], what's gotten into[n]youuu?[n]"
+   "en": "[c:610a00], what's gotten[n]into youuu?[n]"
   },
   {
    "id": "000d5f",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・大変なようね。[n]",
-   "en": "...It sounds as though you are having a hard[n]time.[n]"
+   "en": "...It sounds as though you are having a[n]hard time.[n]"
   },
   {
    "id": "000f79",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれら、アゴで使われてます。[n]",
-   "en": "He's got us running around at his beck and[n]call.[n]"
+   "en": "He's got us running around at his beck[n]and call.[n]"
   },
   {
    "id": "001092",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "ふふ・・[n]目に浮かぶなあ。姫宮さんは元気？[n]",
-   "en": "Hehe... I can just picture it. Is Himemiya-san[n]well?[n]"
+   "en": "Hehe... I can just picture it. Is[n]Himemiya-san well?[n]"
   },
   {
    "id": "001167",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "うふ・・・彼女らしいね。[n]鳳翔さんには会った？[n]",
-   "en": "Hee hee... That is just like her. Have you met[n]Houshou-san?[n]"
+   "en": "Hee hee... That is just like her. Have you[n]met Houshou-san?[n]"
   },
   {
    "id": "001265",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "神祇庁でばりばり仕事してますよ。[n]かっこいいっすよねー、あの人。[n]",
-   "en": "She's kicking butt over at the Divine Affairs[n]Agency. She's sooo cool, don'tcha think,[n]ma'am?[n]"
+   "en": "She's kicking butt over at the Divine[n]Affairs Agency. She's sooo cool, don'tcha[n]think, ma'am?[n]"
   },
   {
    "id": "0012ee",
@@ -587,14 +587,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの・・紫上さんは、いまなにを？[n]",
-   "en": "Um... So what are you doing these days,[n]Shinokami-san?[n]"
+   "en": "Um... So what are you doing these[n]days, Shinokami-san?[n]"
   },
   {
    "id": "00138f",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "私？[n]私は・・・謹慎中。[n]",
-   "en": "Me? I am... confined to my home.[n]"
+   "en": "Me? I am... under orders to stay at home.[n]"
   },
   {
    "id": "0013be",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "また美沙紀さんと一緒に[n]おうかがいします。[n]",
-   "en": "I'll come and visit again, together with[n]Misaki-san.[n]"
+   "en": "I'll come and visit again, together[n]with Misaki-san.[n]"
   },
   {
    "id": "001587",
@@ -671,7 +671,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "それじゃあね、[c:611100]、[n]結崎くん。[n]",
-   "en": "Goodbye for now, [c:611100],[n]Yuuzaki-kun.[n]"
+   "en": "Goodbye for now,[n][c:611100], Yuuzaki-kun.[n]"
   },
   {
    "id": "0015f0",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "気持ちは分かるけど、[n]彼女は微妙な立場にあるからね。[n]",
-   "en": "I know how you feel, but she's in a delicate[n]position.[n]"
+   "en": "I know how you feel, but she's in a[n]delicate position.[n]"
   },
   {
    "id": "001675",
@@ -699,7 +699,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それって、さっきの謹慎中ってのと…[n]",
-   "en": "Does that have to do with what she said,[n]about being confined to her home...?[n]"
+   "en": "Does that have to do with what she said,[n]about being under orders to stay at home...?[n]"
   },
   {
    "id": "00170a",
@@ -734,7 +734,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そして紫上さんは、[n]九条さんと親しい間柄にありました。[n]",
-   "en": "And Shinokami-san was very close to[n]Kujou-san.[n]"
+   "en": "And Shinokami-san was very close[n]to Kujou-san.[n]"
   },
   {
    "id": "0018b3",
@@ -769,7 +769,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "突然、道場にも[n]姿を見せなくなっていましたし。[n]",
-   "en": "She suddenly stopped showing up at the dojo,[n]too.[n]"
+   "en": "She suddenly stopped showing up at the[n]dojo, too.[n]"
   },
   {
    "id": "001a09",
@@ -797,7 +797,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "今の彼女は、その九条宗家から謹慎、[n]いや軟禁状態にある。[n]",
-   "en": "That same Kujou main house now has her[n]confined to her home. No, it's outright house[n]arrest.[n]"
+   "en": "That same Kujou main house now has her[n]under orders to stay at home. No, it's outright[n]house arrest.[n]"
   },
   {
    "id": "001b05",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そして、血縁の問題で彼女は[n]宗家から追いつめられているみたいだ。[n]",
-   "en": "And over a matter of blood, it seems, the[n]main house has her backed into a corner.[n]"
+   "en": "And over some question of the bloodline, it[n]seems, the main house has her backed into[n]a corner.[n]"
   },
   {
    "id": "001bc8",

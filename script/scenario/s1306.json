@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もし、この十三連座が崩壊すれば・・・[n]",
-   "en": "Were the Thirteen Linked Seals to collapse[n]altogether...[n]"
+   "en": "Were the Thirteen Linked Seals to[n]collapse altogether...[n]"
   },
   {
    "id": "0001f3",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、その辺は何度も目の当たりにして[n]いるからイヤってほど知ってるよ。[n]",
-   "en": "Yeah, we've seen that part up close plenty of[n]times. We know it better than we'd ever want[n]to.[n]"
+   "en": "Yeah, we've seen that part up close plenty of[n]times. We know it better than we'd ever[n]want to.[n]"
   },
   {
    "id": "0002e4",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "姫宮学長とは比べものにならないぐらい[n]鋭い眼光。[n]",
-   "en": "That glare's waaay sharper than Headmistress[n]Himemiya's.[n]"
+   "en": "That glare's waaay sharper than[n]Headmistress Himemiya's.[n]"
   },
   {
    "id": "0004bb",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "鬼王白面を倒したという、[n]実績がありましたから。[n]",
-   "en": "it's because you have a real achievement to[n]your names. You defeated the Demon King[n]Byakumen.[n]"
+   "en": "it's because you have a real achievement[n]to your names. You defeated the Demon[n]King Byakumen.[n]"
   },
   {
    "id": "0006ff",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだな、そのためにワザワザ来たんだ、[n]今度こそ覚悟を見せてやるさ。[n]",
-   "en": "Yeah, that's what we came all the way out[n]here for. This time we'll show 'em what we're[n]made of![n]"
+   "en": "Yeah, that's what we came all the way out[n]here for. This time we'll show 'em we've got[n]the resolve![n]"
   },
   {
    "id": "000845",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道文？[n]怖じ気づいているわけじゃないよな。[n]",
-   "en": "Michifumi? You're not getting cold feet, are[n]you?[n]"
+   "en": "Michifumi? You're not getting cold feet,[n]are you?[n]"
   },
   {
    "id": "0008f9",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やりましょう、教官。[n]わたし達はそのためにいるのですから。[n]",
-   "en": "Let's do it, Instructor. That's what we're here[n]for.[n]"
+   "en": "Let's do it, Instructor. That's what we're[n]here for.[n]"
   },
   {
    "id": "000b03",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、シリアスな時に[n]何言ってるんだ？[n]",
-   "en": "Whoa, whoa, what are you saying? We're[n]being serious here![n]"
+   "en": "Whoa, whoa, what's all this about love!?[n]We're being serious here![n]"
   },
   {
    "id": "000bdd",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、うれしそうだな[c:610100]。[n]",
-   "en": "What's this? You look pretty happy,[n][c:610100].[n]"
+   "en": "What's this? You look pretty[n]happy, [c:610100].[n]"
   },
   {
    "id": "000c49",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大丈夫だって、おれがついてるから。[n]",
-   "en": "It's gonna be fine, dude. You've got me with[n]you.[n]"
+   "en": "It's gonna be fine, dude. You've got me[n]with you.[n]"
   },
   {
    "id": "000d2a",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "鬼王と相対した時に、[c:610900]の[n]魂神の力が必要になるかもしれません。[n]",
-   "en": "When we face the Demon King, we may need[n]the power of the tamagami within[n][c:610900].[n]"
+   "en": "When we face the Demon King, we[n]may need the power of the tamagami[n]within [c:610900].[n]"
   },
   {
    "id": "000fd8",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "は、はい。[n]",
-   "en": "Y-Yes, ma'am.[n]"
+   "en": "Y-Yes![n]"
   },
   {
    "id": "001148",

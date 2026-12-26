@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "会うなり[n]そういうリアクションかよ。[n]",
-   "en": "That's the first thing you say when you see[n]me?[n]"
+   "en": "That's the first thing you say when you[n]see me?[n]"
   },
   {
    "id": "00008e",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いや、そんな[r:2:ひんぱん]頻繁でも[n]ないと思うけど・・[n]",
-   "en": "No, I shouldn't say it's as frequent as all[n]that...[n]"
+   "en": "No, I shouldn't say it's as frequent as[n]all that...[n]"
   },
   {
    "id": "00021e",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よかったら買い物[n]つきあってくれない？[n]",
-   "en": "If you want, how about coming shopping with[n]me?[n]"
+   "en": "If you want, how about coming shopping[n]with me?[n]"
   },
   {
    "id": "000485",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんでおれには教えないで[n][c:610100]には教えるんだ？[n]",
-   "en": "How come you won't tell me, but you'll tell[n][c:610100]?[n]"
+   "en": "How come you won't tell me, but you'll[n]tell [c:610100]?[n]"
   },
   {
    "id": "000500",

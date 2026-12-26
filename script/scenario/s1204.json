@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "始まるみたいだが行かなくていいのか？[n]",
-   "en": "Looks like it's starting. Shouldn't you be[n]there?[n]"
+   "en": "Looks like it's starting. Shouldn't you[n]be there?[n]"
   },
   {
    "id": "000153",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういえば、そろそろ映画の上映時間[n]じゃないの？[n]",
-   "en": "Come to think of it, isn't the movie starting[n]soon?[n]"
+   "en": "Come to think of it, isn't the movie[n]starting soon?[n]"
   },
   {
    "id": "00025e",

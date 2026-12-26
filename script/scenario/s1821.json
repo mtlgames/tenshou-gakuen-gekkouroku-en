@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おう、[c:610700]。[n]何してるんだ？[n]",
-   "en": "Yo, [c:610700]. What're you up[n]to?[n]"
+   "en": "Yo, [c:610700]. What're you[n]up to?[n]"
   },
   {
    "id": "00004f",
@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "験力を失ったお前は退魔班から外れて[n]訓練と任務には参加できなくなったが[n]",
-   "en": "With your gen power gone, you're off the[n]Exorcism Squad, and out of training and[n]missions.[n]"
+   "en": "With your gen power gone, you're off[n]the Exorcism Squad, and out of training[n]and missions.[n]"
   },
   {
    "id": "000103",
@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "験力を失ったことを気にしてるのか？[n]",
-   "en": "Is it losing your gen power that's bugging[n]you?[n]"
+   "en": "Is it losing your gen power that's[n]bugging you?[n]"
   },
   {
    "id": "0001bc",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "はは、まぁいいか。[n]心細いなら力になってやるよ。[n]",
-   "en": "Ha ha, well, why not? If you're feeling lonely,[n]I'll be there for you.[n]"
+   "en": "Ha ha, love, huh? Well, why not? If you're[n]feeling lonely, I'll be there for you.[n]"
   },
   {
    "id": "000203",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "今の状態、守る力を失ったことを[n]決して喜んではいない。[n]",
-   "en": "There's no way you're happy about how[n]things are now, with your power to protect[n]gone.[n]"
+   "en": "There's no way you're happy about how[n]things are now, with your power to[n]protect gone.[n]"
   },
   {
    "id": "00038a",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "験力は使えないが、剣の修行相手なら[n]いくらでも付き合うぜ。[n]",
-   "en": "You can't use gen power, but if you need a[n]partner for sword practice, I'm game any[n]time.[n]"
+   "en": "You can't use gen power, but if you need[n]a partner for sword practice, I'm game[n]any time.[n]"
   },
   {
    "id": "0008f1",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ビシビシいくぞ。[n]気をぬくなよ[c:610700]。[n]",
-   "en": "I'm not going easy on you. Stay sharp,[n][c:610700].[n]"
+   "en": "I'm not going easy on you. Stay[n]sharp, [c:610700].[n]"
   },
   {
    "id": "000a1a",

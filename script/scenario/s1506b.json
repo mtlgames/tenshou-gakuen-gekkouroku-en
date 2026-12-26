@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、いや、うん、[n]それはそうなんだが・・うん。[n]",
-   "en": "Uh, no, I mean, yeah, that's what I said, but...[n]yeah.[n]"
+   "en": "Uh, no, I mean, yeah, that's what I said,[n]but... yeah.[n]"
   },
   {
    "id": "0001f9",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はい。わたし、うれしいです。[n]行きましょう、[c:610800]。[n]",
-   "en": "Good. I am very happy. Let us go,[n][c:610800].[n]"
+   "en": "Good. I am very happy. Let us[n]go, [c:610800].[n]"
   },
   {
    "id": "0002bc",

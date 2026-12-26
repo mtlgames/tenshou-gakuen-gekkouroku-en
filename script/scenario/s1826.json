@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "前も言ったけどねぇー[n]楽しまないとダメよぉ。[n]",
-   "en": "I've told you before, you've gotta have some[n]fuuun.[n]"
+   "en": "I've told you before, you've gotta have[n]some fuuun.[n]"
   },
   {
    "id": "0000d0",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "はい、カフェラテで良かったのよね[n][c:611400]。[n]",
-   "en": "Here you go. A caffe latte was okay, right,[n][c:611400]?[n]"
+   "en": "Here you go. A caffe latte was okay,[n]right, [c:611400]?[n]"
   },
   {
    "id": "0003f2",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "よく、わからないが・・・[n]",
-   "en": "I am not quite sure I follow, but...[n]"
+   "en": "You have feelings for me? I am not quite sure[n]I follow...[n]"
   },
   {
    "id": "0005e4",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "落ち込んでいるわけではないようだな。[n]安心した。[n]",
-   "en": "It seems you are not dejected after all. I am[n]relieved.[n]"
+   "en": "It seems you are not dejected after all. I[n]am relieved.[n]"
   },
   {
    "id": "000708",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "天魔や験力のことはよく知ってるし[n]天照にも月詠にも顔が利く。[n]",
-   "en": "He knows all about tenma and gen power, and[n]he's well connected at both Tenshou and[n]Tsukuyomi.[n]"
+   "en": "He knows all about tenma and gen power,[n]and he's well connected at both Tenshou[n]and Tsukuyomi.[n]"
   },
   {
    "id": "000bf5",

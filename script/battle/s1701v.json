@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もう何時間連続で戦ってるんだ？[n]",
-   "en": "How many hours have we been fighting[n]nonstop?[n]"
+   "en": "How many hours have we been[n]fighting nonstop?[n]"
   },
   {
    "id": "00016e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "メシだって、どれぐらい前に食ったのか[n]覚えてないし・・・[n]",
-   "en": "I can't even remember how long ago I last[n]ate...[n]"
+   "en": "I can't even remember how long ago I[n]last ate...[n]"
   },
   {
    "id": "0001bd",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "天魔の攻撃が止んだみたい。[n]",
-   "en": "Sounds like the tenma have stopped[n]attacking.[n]"
+   "en": "Sounds like the tenma have[n]stopped attacking.[n]"
   },
   {
    "id": "00021b",

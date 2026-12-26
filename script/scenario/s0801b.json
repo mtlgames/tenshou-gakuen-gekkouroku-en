@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "姫宮学長が決めたプランだからね・・[n]放任主義にもほどがあると思う。[n]",
-   "en": "Well, Headmistress Himemiya did plan it...[n]There are limits to how hands-off one should[n]be.[n]"
+   "en": "Well, Headmistress Himemiya did plan it...[n]There are limits to how hands-off one[n]should be.[n]"
   },
   {
    "id": "00017a",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こっちのが好きだな。[n]学長ナイス。[n]",
-   "en": "I like it better this way. Nice one,[n]Headmistress![n]"
+   "en": "I like it better this way. Nice[n]one, Headmistress![n]"
   },
   {
    "id": "0001f4",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "水守先生が、[n]面白かったって言ってた。[n]",
-   "en": "Mizumori-sensei said she had a great time[n]there.[n]"
+   "en": "Mizumori-sensei said she had a great[n]time there.[n]"
   },
   {
    "id": "00028b",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]も[n]それでいいかな？[n]",
-   "en": "Is that all right with you as well,[n][c:610200]?[n]"
+   "en": "Is that all right with you as[n]well, [c:610200]?[n]"
   },
   {
    "id": "00032e",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "んじゃ、[n]昴生は[c:610300]に任せたね。[n]",
-   "en": "Okay, then I'll leave Kousei to you,[n][c:610300].[n]"
+   "en": "Okay, then I'll leave Kousei to[n]you, [c:610300].[n]"
   },
   {
    "id": "00061f",

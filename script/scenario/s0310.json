@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは、そいつを仲間と認めた[n]わけじゃない。[n]",
-   "en": "I don't remember accepting him as a[n]teammate.[n]"
+   "en": "I don't remember accepting him as[n]a teammate.[n]"
   },
   {
    "id": "00017d",
@@ -111,14 +111,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "結界の中でぬくぬくと暮らし[n]",
-   "en": "but you live snug and warm inside your[n]barrier,[n]"
+   "en": "but you live snug and warm inside[n]your barrier,[n]"
   },
   {
    "id": "0003f6",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照の連中とはちがうんだよ。[n]",
-   "en": "spouting nonsense about \"quelling\" tenma.[n]We're not like you Tenshou lot.[n]"
+   "en": "spouting nonsense about \"quelling\" tenma.[n]We're nothing like that crowd at Tenshou.[n]"
   },
   {
    "id": "00044f",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "言い過ぎなら、どうすると言うんだ館脇。[n]",
-   "en": "And if it is, what are you going to do about it,[n]Tatewaki?[n]"
+   "en": "And if it is, what are you going to do about[n]it, Tatewaki?[n]"
   },
   {
    "id": "0004bd",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照とはちがうんだよ。[n]",
-   "en": "We're not like you Tenshou lot, with your[n]nonsense about \"quelling\" tenma.[n]"
+   "en": "We're nothing like Tenshou, with its[n]nonsense about \"quelling\" tenma.[n]"
   },
   {
    "id": "00064f",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "言い過ぎなら、どうすると言うんだ館脇。[n]",
-   "en": "And if it is, what are you going to do about it,[n]Tatewaki?[n]"
+   "en": "And if it is, what are you going to do about[n]it, Tatewaki?[n]"
   },
   {
    "id": "0006bd",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照とはちがうんだよ。[n]",
-   "en": "We're not like you Tenshou lot, with your[n]nonsense about \"quelling\" tenma.[n]"
+   "en": "We're nothing like Tenshou, with its[n]nonsense about \"quelling\" tenma.[n]"
   },
   {
    "id": "000885",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "言い過ぎなら、どうすると言うんだ館脇。[n]",
-   "en": "And if it is, what are you going to do about it,[n]Tatewaki?[n]"
+   "en": "And if it is, what are you going to do about[n]it, Tatewaki?[n]"
   },
   {
    "id": "0008f3",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いくら見つけやすいからって、[n]それぞれ単独で探索は・・・[n]",
-   "en": "I know it's easy to spot, but c'mon, everybody[n]searching on their own is...[n]"
+   "en": "I get that splitting up makes it easier to find,[n]but c'mon, everybody searching on their[n]own is...[n]"
   },
   {
    "id": "0009bb",
@@ -299,7 +299,7 @@
    "id": "000ad3",
    "kind": "place",
    "jp": "旧校舎内",
-   "en": "Inside the Old School"
+   "en": "In the Old School"
   },
   {
    "id": "000c1b",

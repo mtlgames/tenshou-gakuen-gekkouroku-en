@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、わたしも本借りてから[n]行くよ。[n]",
-   "en": "Mm-hmm, I'll come too, once I've borrowed a[n]book.[n]"
+   "en": "Mm-hmm, I'll come too, once I've borrowed[n]a book.[n]"
   },
   {
    "id": "0000ad",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "館脇くん、伊達先輩に[n]気に入られてるから・・[n]",
-   "en": "Well, Date-senpai's taken a liking to you,[n]Tatewaki-kun...[n]"
+   "en": "Well, Date-senpai's taken a liking to[n]you, Tatewaki-kun...[n]"
   },
   {
    "id": "00014b",
@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕もそこそこ楽しんではいるから・・[n]",
-   "en": "I am enjoying myself to some extent, after[n]all...[n]"
+   "en": "I am enjoying myself to some extent,[n]after all...[n]"
   },
   {
    "id": "00030f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだかいつもうやむやなまま、[n]伊達先輩に巻き込まれてる気がする。[n]",
-   "en": "I feel as though Date-senpai always drags me[n]into things before anything has been properly[n]settled.[n]"
+   "en": "I feel as though Date-senpai always drags me[n]into things before anything has been[n]properly settled.[n]"
   },
   {
    "id": "000368",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "部員不足なんだから、[n]協力してよ、ね？[n]",
-   "en": "We're short on members, so help us out,[n]okay?[n]"
+   "en": "We're short on members, so help us[n]out, okay?[n]"
   },
   {
    "id": "0003d5",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まあ・・いいけどさ。[n]気にしてないよ、うん。[n]",
-   "en": "Well... never mind. It doesn't bother me.[n]Really.[n]"
+   "en": "Well... never mind. It doesn't bother[n]me. Really.[n]"
   },
   {
    "id": "00052e",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もう少し自分の意見を言うべきかな。[n]",
-   "en": "I wonder if I should speak my mind a little[n]more.[n]"
+   "en": "I wonder if I should speak my mind a[n]little more.[n]"
   },
   {
    "id": "000636",

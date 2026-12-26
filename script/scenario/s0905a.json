@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕のことは学長から[n]許可も出てるぜ？[n]",
-   "en": "The headmistress gave the okay for Yuu,[n]y'know?[n]"
+   "en": "The headmistress gave the okay for[n]Yuu, y'know?[n]"
   },
   {
    "id": "00016f",
@@ -289,7 +289,7 @@
    "id": "000b15",
    "kind": "place",
    "jp": "旧校舎内",
-   "en": "Inside the Old School"
+   "en": "In the Old School"
   }
  ]
 }

@@ -233,7 +233,7 @@
    "id": "00233a",
    "kind": "item",
    "jp": "投影鬼",
-   "en": "Cast Shade"
+   "en": "Virtual Shade"
   },
   {
    "id": "002341",
@@ -359,19 +359,19 @@
    "id": "0023c1",
    "kind": "item",
    "jp": "狙狩土",
-   "en": "Earth Sniper"
+   "en": "Earth Stalker"
   },
   {
    "id": "0023c8",
    "kind": "item",
    "jp": "狙狩火",
-   "en": "Fire Sniper"
+   "en": "Fire Stalker"
   },
   {
    "id": "0023cf",
    "kind": "item",
    "jp": "狙狩木",
-   "en": "Wood Sniper"
+   "en": "Wood Stalker"
   },
   {
    "id": "0023d6",
@@ -395,19 +395,19 @@
    "id": "0023eb",
    "kind": "item",
    "jp": "木洛神",
-   "en": "Wood Naiad"
+   "en": "Wood Nymph"
   },
   {
    "id": "0023f2",
    "kind": "item",
    "jp": "土洛神",
-   "en": "Earth Naiad"
+   "en": "Earth Nymph"
   },
   {
    "id": "0023f9",
    "kind": "item",
    "jp": "火洛神",
-   "en": "Fire Naiad"
+   "en": "Fire Nymph"
   },
   {
    "id": "002400",
@@ -509,7 +509,7 @@
    "id": "002460",
    "kind": "item",
    "jp": "天魔石",
-   "en": "Tenma Rock"
+   "en": "Tenma Stone"
   },
   {
    "id": "002469",

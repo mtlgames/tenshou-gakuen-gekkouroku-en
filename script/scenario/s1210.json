@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "客もかなり集まってきている。[n]ぐずぐずするな。[n]",
-   "en": "We've drawn quite a crowd already. No[n]dawdling![n]"
+   "en": "We've drawn quite a crowd already.[n]No dawdling![n]"
   },
   {
    "id": "000098",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "だが背中越しに、[n]カニ星人の怒鳴り声が聞こえた！！[n]",
-   "en": "But from behind me, I heard the Crab Alien's[n]bellow!![n]"
+   "en": "But from behind me, I heard the Crab[n]Alien's bellow!![n]"
   },
   {
    "id": "000c90",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "お前らの名前は蟹三郎と蟹子。[n]",
-   "en": "Your names are Kanizaburou and Kaniko.[n]\"Kani,\" as in \"crab.\"[n]"
+   "en": "Your names are Kanizaburou and Kaniko.[n]Crab... and crab![n]"
   },
   {
    "id": "000e5d",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "もしかしてお前ら・・[n]正体はカニ星人じゃないのか！？[n]",
-   "en": "Could it be that you two... are really Crab[n]Aliens!?[n]"
+   "en": "Could it be that you two... are really[n]Crab Aliens!?[n]"
   },
   {
    "id": "000f06",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "うわーーん、うわーーん。[n]",
-   "en": "Waaaaah! Waaaaah![n]"
+   "en": "Waaaaah. Waaaaah.[n]"
   },
   {
    "id": "0010dc",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "じつはおれ、とんでもない、[n]じけんに、まきこまれて、[n]",
-   "en": "The truth is. I have been. Dragged into. An[n]outrageous...[n]"
+   "en": "The truth is. I have been. Dragged into.[n]An outrageous...[n]"
   },
   {
    "id": "00115b",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "だが、せなかごしに、[n]カニ星人の、どなりごえが、[n]",
-   "en": "But from. Behind me. The Crab Alien's.[n]Bellow...[n]"
+   "en": "But from. Behind me. The Crab[n]Alien's. Bellow...[n]"
   },
   {
    "id": "001456",
@@ -734,7 +734,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "もしかして、おまえら、しょうたいは、[n]カニ星人じゃ、ないのか。[n]",
-   "en": "Could it be. That you two. Are really. Crab[n]Aliens?[n]"
+   "en": "Could it be. That you two. Are really.[n]Crab Aliens?[n]"
   },
   {
    "id": "001734",
@@ -790,7 +790,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "昨夜、部活が終わって[n]家路を急いでいたら、[n]",
-   "en": "Last night, as I was hurrying home after club[n]practice,[n]"
+   "en": "Last night, as I was hurrying home after[n]club practice,[n]"
   },
   {
    "id": "001911",
@@ -867,7 +867,7 @@
    "kind": "dlg",
    "speaker": "kas",
    "jp": "お前がピンチのときにはいつでも[n]駆けつけてやる！[n]",
-   "en": "Whenever you're in trouble, I'll come[n]running![n]"
+   "en": "Whenever you're in trouble, I'll[n]come running![n]"
   },
   {
    "id": "001bb4",
@@ -923,7 +923,7 @@
    "kind": "dlg",
    "speaker": "kas",
    "jp": "おまえが、ピンチの、ときには、[n]いつでも、かけつけるぜ。[n]",
-   "en": "Whenever. You are in. A pinch. I'll come.[n]Running.[n]"
+   "en": "Whenever. You are in. A pinch. I'll[n]come. Running.[n]"
   },
   {
    "id": "001d97",
@@ -1105,7 +1105,7 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことなら[n]なんでもお見通しだよ！[n]",
-   "en": "When it comes to you, nothing EVER escapes[n]me![n]"
+   "en": "When it comes to you, nothing EVER[n]escapes me![n]"
   },
   {
    "id": "0022c1",
@@ -1154,7 +1154,7 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことは[n]なんでもお見通しだよー[n]",
-   "en": "When it comes to yooou, nothing escapes[n]meee.[n]"
+   "en": "When it comes to yooou, nothing[n]escapes meee.[n]"
   },
   {
    "id": "00244f",

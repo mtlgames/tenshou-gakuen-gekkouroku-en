@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それが良いですよ[c:610a00]。[n]ね、教官もそう思いますよね。[n]",
-   "en": "You should do that, [c:610a00]![n]Right? You think so too, don't you,[n]Instructor?[n]"
+   "en": "You should do that,[n][c:610a00]! Right? You think[n]so too, don't you, Instructor?[n]"
   },
   {
    "id": "0001e8",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それは矛盾なのではないかと[n]考えてしまいます。[n]",
-   "en": "I can't help wondering whether that isn't a[n]contradiction.[n]"
+   "en": "I can't help wondering whether that isn't[n]a contradiction.[n]"
   },
   {
    "id": "00069a",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。[n]",
-   "en": "Yes, let's see...[n]"
+   "en": "Yes, well...[n]"
   },
   {
    "id": "0007a6",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "僕にもっと力があればと[n]今でも思っていますよ。[n]",
-   "en": "Even now, I think to myself, if only I had been[n]stronger.[n]"
+   "en": "Even now, I think to myself, if only I had[n]been stronger.[n]"
   },
   {
    "id": "000990",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それが良いですよ、[c:610a00]。[n]ね、教官もそう思いますよね。[n]",
-   "en": "You should do that, [c:610a00]![n]Right? You think so too, don't you,[n]Instructor?[n]"
+   "en": "You should do that,[n][c:610a00]! Right? You think[n]so too, don't you, Instructor?[n]"
   },
   {
    "id": "000f3b",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "でも、やっぱり天照郷は[n]",
-   "en": "But, you know, when it comes to Tenshou[n]Village,[n]"
+   "en": "But, you know, when it comes to[n]Tenshou Village,[n]"
   },
   {
    "id": "00116b",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "うーん、そういうクラブじゃないと[n]思うけど・・・[n]",
-   "en": "Ummm, I don't think it's that kind of club...[n]"
+   "en": "Ummm, I don't mean the after-school kind[n]of club...[n]"
   },
   {
    "id": "001259",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]、少しお話があります。[n]お時間よろしいかしら？[n]",
-   "en": "[c:611200], there is something I[n]wish to discuss with you. Might I have a[n]moment?[n]"
+   "en": "[c:611200], there is[n]something I wish to discuss with you.[n]Might I have a moment?[n]"
   },
   {
    "id": "001347",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "そろそろ結婚を考えているんだ[n]とか・・・[n]",
-   "en": "Or that he is thinking it is about time he got[n]married...[n]"
+   "en": "Or that he is thinking it is about time he[n]got married...[n]"
   },
   {
    "id": "0015f7",
@@ -678,7 +678,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あら、[c:611200]は[n]若林の肩をもつのですか？[n]",
-   "en": "Oh? Do you mean to take Wakabayashi's side,[n][c:611200]?[n]"
+   "en": "Oh? Do you mean to take Wakabayashi's[n]side, [c:611200]?[n]"
   },
   {
    "id": "001782",
@@ -741,7 +741,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いえ、せっかく[c:610c00]の[n]帰省なんで夕食でも一緒にと思って。[n]",
-   "en": "Oh, well, since [c:610c00] is home[n]for once, I thought we might all have dinner[n]together.[n]"
+   "en": "Oh, well, since [c:610c00] is[n]home for once, I thought we might all have[n]dinner together.[n]"
   },
   {
    "id": "001972",
@@ -790,7 +790,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "さ、さぁ行きますわよ！[n]時間もありませんし！[n]",
-   "en": "C-Come, let us be off! There is no time to[n]lose![n]"
+   "en": "C-Come, let us be off! There is no time[n]to lose![n]"
   },
   {
    "id": "001ad7",

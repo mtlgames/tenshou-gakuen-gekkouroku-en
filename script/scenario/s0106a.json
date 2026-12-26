@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "喜ぶ人も、[n]時にはいるかもしれません。[n]",
-   "en": "who would be delighted to hear such words[n]from someone they have only just met.[n]"
+   "en": "who would be delighted to hear words of love[n]from someone they have only just met.[n]"
   },
   {
    "id": "00024f",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "申し訳ありません、[n]少々戸惑ってしまいました。[n]",
-   "en": "I am most terribly sorry. I was a little taken[n]aback.[n]"
+   "en": "I am most terribly sorry. I was a little[n]taken aback.[n]"
   },
   {
    "id": "0005cf",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "申し訳ありません、[n]少々戸惑ってしまいました。[n]",
-   "en": "I am most terribly sorry. I was a little taken[n]aback.[n]"
+   "en": "I am most terribly sorry. I was a little[n]taken aback.[n]"
   },
   {
    "id": "00071f",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あの・・・？[n]なにか問題がありましたでしょうか？[n]",
-   "en": "Pardon me...? Might there be some sort of[n]problem?[n]"
+   "en": "Pardon me...? Might there be some sort[n]of problem?[n]"
   },
   {
    "id": "000995",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "申し訳ありません、[n]少々戸惑ってしまいました。[n]",
-   "en": "I am most terribly sorry. I was a little taken[n]aback.[n]"
+   "en": "I am most terribly sorry. I was a little[n]taken aback.[n]"
   },
   {
    "id": "000a86",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]に説明した方が[n]良さそうだね。[n]",
-   "en": "I had better explain this place to you,[n][c:610200].[n]"
+   "en": "I had better explain this place to[n]you, [c:610200].[n]"
   },
   {
    "id": "000bd7",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だが、地下にＳＧコースの[n]学生専用の売り場がある。[n]",
-   "en": "In the basement, however, there is a sales[n]floor exclusively for students of the SG[n]course.[n]"
+   "en": "In the basement, however, there is a[n]sales floor exclusively for students of the[n]SG course.[n]"
   },
   {
    "id": "000c8d",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ＳＧコースの学生だけで[n]行くのが望ましいね。[n]",
-   "en": "it is best that only SG course students go[n]along.[n]"
+   "en": "it is best that only SG course students[n]go along.[n]"
   },
   {
    "id": "000d90",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "こちらが[n]ＳＧコース専用の売り場になります。[n]",
-   "en": "This is the sales floor reserved for the SG[n]course.[n]"
+   "en": "This is the sales floor reserved for the[n]SG course.[n]"
   },
   {
    "id": "000fb9",

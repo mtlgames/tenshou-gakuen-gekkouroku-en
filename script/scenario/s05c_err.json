@@ -5,7 +5,7 @@
    "id": "000011",
    "kind": "dlg",
    "jp": "[c:600500]には、[n]すでに行っている[n]",
-   "en": "You have already been to[n][c:600500].[n]"
+   "en": "You have already been[n]to [c:600500].[n]"
   }
  ]
 }

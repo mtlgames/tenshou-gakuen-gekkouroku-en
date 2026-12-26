@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "ここは神聖な学長室なの。[n]",
-   "en": "This is the headmistress's office. It's sacred[n]ground.[n]"
+   "en": "This is the headmistress's office. It's[n]sacred ground.[n]"
   },
   {
    "id": "0001dc",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:611400]から[n]デートに誘われちゃったぁ。[n]",
-   "en": "[c:611400] just asked me out on a[n]daaate![n]"
+   "en": "[c:611400] just asked me out on[n]a daaate![n]"
   },
   {
    "id": "000517",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・あのねえ、でも、[n]それとこれとは別っていうか・・・[n]",
-   "en": "...But listen, that's one thing, and this is[n]another...[n]"
+   "en": "...But listen, that's one thing, and this[n]is another...[n]"
   },
   {
    "id": "000868",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・・・・・・・・・・[n]・・・・・・・・・・で？[n]",
-   "en": "...And?[n]"
+   "en": "...... ...And?[n]"
   },
   {
    "id": "0009e9",

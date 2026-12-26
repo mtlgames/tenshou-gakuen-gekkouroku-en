@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "wom",
    "jp": "やっぱり[c:600100]くんだっ。[n]わーーい、[c:600100]くんだっ！[n]",
-   "en": "It IS [c:600100]-kun! Yaaay, it's[n][c:600100]-kun![n]"
+   "en": "It IS [c:600100]-kun! Yaaay,[n]it's [c:600100]-kun![n]"
   },
   {
    "id": "0000ee",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ちっちゃいころ、[n]いっしょに遊んだでしょ？[n]",
-   "en": "We played together when you were itty-bitty,[n]'member?[n]"
+   "en": "We played together when you were[n]itty-bitty, 'member?[n]"
   },
   {
    "id": "0001d6",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴と[c:600100]くんは[n]おともだちだもんね！！[n]",
-   "en": "'Cause Koto and [c:600100]-kun are[n]friends!![n]"
+   "en": "'Cause Koto and [c:600100]-kun[n]are friends!![n]"
   },
   {
    "id": "0003c1",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "にゃははっ！[n][c:600100]くんがきどってる～～。[n]",
-   "en": "Nyahaha! [c:600100]-kun's acting all[n]coooool![n]"
+   "en": "Nyahaha! [c:600100]-kun's acting[n]all coooool![n]"
   },
   {
    "id": "0004e7",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うん、これからいっつも[n]いっしょに遊べるねっ！[n]",
-   "en": "Yup! Now we can play together aaall the[n]time![n]"
+   "en": "Yup! Now we can play together aaall[n]the time![n]"
   },
   {
    "id": "0007d3",

@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "コンパスの使い方は昨日教えた通りだ。[n]",
-   "en": "You use the compass the way I taught you[n]yesterday.[n]"
+   "en": "You use the compass the way I taught[n]you yesterday.[n]"
   },
   {
    "id": "0000a9",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しつもーん。[n]やっぱり男女ペアで？[n]",
-   "en": "Questiooon! We're going in boy-girl pairs,[n]right?[n]"
+   "en": "Questiooon! We're going in boy-girl[n]pairs, right?[n]"
   },
   {
    "id": "000135",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ビリになったペアは、[n]花火大会の後かたづけな。[n]",
-   "en": "The pair that comes in last cleans up after the[n]fireworks![n]"
+   "en": "The pair that comes in last cleans up after[n]the fireworks![n]"
   },
   {
    "id": "000316",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、道文、[n]ちょっとこっち来いよ。[n]",
-   "en": "[c:610100], Michifumi, c'mere a[n]sec.[n]"
+   "en": "[c:610100], Michifumi, c'mere[n]a sec.[n]"
   },
   {
    "id": "00037a",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、はい、はい、すぐ引きますよ。[n]とりあえず[c:610100]、お前からゴー！[n]",
-   "en": "Oh, right, right, we're drawing right now![n]Okay, [c:610100], you're up first.[n]Go![n]"
+   "en": "Oh, right, right, we're drawing right now![n]Okay, [c:610100], you're up[n]first. Go![n]"
   },
   {
    "id": "0006a8",

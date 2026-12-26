@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "このラーメン屋さん、[n]男の子に人気なの。[n]",
-   "en": "This ramen place is really popular with the[n]boys.[n]"
+   "en": "This ramen place is really popular with[n]the boys.[n]"
   },
   {
    "id": "000059",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "濃厚だねこれ・・[n]コレステロールのかたまりみたい。[n]",
-   "en": "This is so rich... It's like one big lump of[n]cholesterol.[n]"
+   "en": "This is so rich... It's like one big lump[n]of cholesterol.[n]"
   },
   {
    "id": "0001b1",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、私もそう思う。[n]もうちょっとあっさりしてるといいな。[n]",
-   "en": "Yeah, I think so too. I wish it was a little[n]lighter.[n]"
+   "en": "Yeah, I think so too. I wish it was a[n]little lighter.[n]"
   },
   {
    "id": "0002d9",

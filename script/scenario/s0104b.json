@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]のこと、[n]伊達先輩に話してみようかな。[n]",
-   "en": "Maybe I'll tell Date-senpai about you,[n][c:610f00].[n]"
+   "en": "Maybe I'll tell Date-senpai about[n]you, [c:610f00].[n]"
   },
   {
    "id": "000175",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん、ううん、[n]なんでもない、気にしないで。[n]",
-   "en": "Oh, sorry, no, it's nothing! Don't worry about[n]it.[n]"
+   "en": "Oh, sorry, no, it's nothing! Don't worry[n]about it.[n]"
   },
   {
    "id": "0002d6",

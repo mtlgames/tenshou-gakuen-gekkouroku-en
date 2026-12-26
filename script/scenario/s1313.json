@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "voi",
    "jp": "聞こえるか・・・[c:600000][c:600100]・・・[n]",
-   "en": "Can you hear me... [c:600100][n][c:600000]...[n]"
+   "en": "Can you hear me...[n][c:600100] [c:600000]...[n]"
   },
   {
    "id": "000051",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "だが、すでにお前は験力を振るい[n]鬼王との戦いに身を投じている。[n]",
-   "en": "Yet you already wield gen power, and have[n]cast yourself into battle with the Demon[n]Kings.[n]"
+   "en": "Yet you already wield gen power, and[n]have cast yourself into battle with the[n]Demon Kings.[n]"
   },
   {
    "id": "00036b",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "仕方あるまい。[n]",
-   "en": "It must be done, then.[n]"
+   "en": "Then you leave me no choice.[n]"
   },
   {
    "id": "0004ae",

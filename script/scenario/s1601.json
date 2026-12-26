@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、ガキのときからそうだからな。[n]実は最近も起こしてもらってるんだ。[n]",
-   "en": "Yeah, we've been like this since we were[n]brats. Truth is, he's even been waking me up[n]lately.[n]"
+   "en": "Yeah, we've been like this since we were[n]brats. Truth is, he's even been waking me[n]up lately.[n]"
   },
   {
    "id": "0000eb",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光はー、今日も元気いっぱい。[n]エネルギー満タン、全開１００％！[n]",
-   "en": "Hikaru's, like, bursting with energy today too![n]Tank full, throttle open, one hundred[n]percent![n]"
+   "en": "Hikaru's, like, bursting with energy today[n]too! Tank full, throttle open, one[n]hundred percent![n]"
   },
   {
    "id": "0001be",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "おはよう。[n]朝から騒がしいわね。[n]",
-   "en": "Morning. Do you have to be this loud first[n]thing?[n]"
+   "en": "Morning. Do you have to be this loud[n]first thing?[n]"
   },
   {
    "id": "0003bc",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃんも、元気わけてあげる。[n]",
-   "en": "Hikaru'll share some energy with you too,[n]Rio-chan![n]"
+   "en": "Hikaru'll share some energy with you[n]too, Rio-chan![n]"
   },
   {
    "id": "000424",
@@ -146,14 +146,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん。理緒ちゃんだから教えてあげる[n]来週って、あの日があるじゃない。[n]",
-   "en": "Hmmm. I'll tell you, 'cause it's you, Rio-chan.[n]You know what day's coming up next week,[n]right?[n]"
+   "en": "Hmmm. I'll tell you, 'cause it's you,[n]Rio-chan. You know what day's coming up[n]next week, right?[n]"
   },
   {
    "id": "0004dd",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だからねぇー、手作り実験してみたの。[n]これが結構うまくいってねー[n]",
-   "en": "Sooo, I did an experiment and tried making[n]some myself! And it turned out pretty darn[n]good![n]"
+   "en": "Sooo, I did an experiment and tried[n]making some myself! And it turned out[n]pretty darn good![n]"
   },
   {
    "id": "000534",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へっへぇ、由紀ちゃんにも教えて[n]あげようか？[n]",
-   "en": "Heh heeeh. Want Hikaru to teach you too,[n]Yuki-chan?[n]"
+   "en": "Heh heeeh. Want Hikaru to teach you[n]too, Yuki-chan?[n]"
   },
   {
    "id": "0005e9",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーい、みなさーん、[n]ホームルームの時間をはじめますよー[n]",
-   "en": "Okaaay, everyone, it's time to start[n]homeroooom![n]"
+   "en": "Okaaay, everyone, it's time to[n]start homeroooom![n]"
   },
   {
    "id": "000664",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "どういう意味ですかー結崎くーん。[n]",
-   "en": "And just what is that supposed to mean,[n]Yuuzaki-kuuun?[n]"
+   "en": "And just what is that supposed to[n]mean, Yuuzaki-kuuun?[n]"
   },
   {
    "id": "000729",
@@ -230,21 +230,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さーて、今日は練習もないし[n]遊びに出ようぜ、[c:610100]、道文。[n]",
-   "en": "Okaaay, no training today, so let's go out and[n]have some fun, [c:610100],[n]Michifumi![n]"
+   "en": "Okaaay, no training today, so let's go out[n]and have some fun,[n][c:610100], Michifumi![n]"
   },
   {
    "id": "0007cb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そうだな、久々に街へ出てみようか。[n]",
-   "en": "Good idea. It has been a while. Let's go into[n]town.[n]"
+   "en": "Good idea. It has been a while. Let's go[n]into town.[n]"
   },
   {
    "id": "000805",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お？めずらしく、付き合いがいいね。[n]",
-   "en": "Ooh? You're actually up for it? That's rare,[n]dude.[n]"
+   "en": "Ooh? You're actually up for it? That's[n]rare, dude.[n]"
   },
   {
    "id": "00083f",

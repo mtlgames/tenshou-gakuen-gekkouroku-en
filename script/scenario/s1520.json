@@ -76,14 +76,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まぁまぁ、[n]勝負は時の運よ。[n]",
-   "en": "Now, now. Sometimes it just comes down to[n]luck.[n]"
+   "en": "Now, now. Sometimes it just comes down[n]to luck.[n]"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、もう一回やっても負けないわよ。[n]",
-   "en": "We could go again and we still wouldn't lose,[n]though.[n]"
+   "en": "We could go again and we still wouldn't[n]lose, though.[n]"
   },
   {
    "id": "00026e",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "みんな、なかなか出てこないね。[n]",
-   "en": "They're taking a while to come out, aren't[n]they?[n]"
+   "en": "They're taking a while to come out,[n]aren't they?[n]"
   },
   {
    "id": "00034f",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、来た来た。[n][c:610f00]！みんなぁ！[n]",
-   "en": "Oh, there they are! [c:610f00]![n]Everyone![n]"
+   "en": "Oh, there they are![n][c:610f00]! Everyone![n]"
   },
   {
    "id": "000501",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう待ちかねたぜ。[n]さぁ、さっそく初日の出を見にいくぞ。[n]",
-   "en": "Ho, you've kept me waiting! Now, let us be off[n]to see the first sunrise![n]"
+   "en": "There you are at last! Now, we're off to see[n]the first sunrise![n]"
   },
   {
    "id": "0005c8",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "車は用意してある。さぁさぁさぁ、[n]急ぐぞ。[n]",
-   "en": "The car stands ready. Come, come, come,[n]make haste![n]"
+   "en": "The car's all ready! Come on, come on, come[n]on, move it![n]"
   },
   {
    "id": "000633",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "バカやろう。[n]失礼なこと言うな。さぁ、行くぞ。[n]",
-   "en": "Dummy, watch your mouth. Okay, let's roll.[n]"
+   "en": "Why, you little... Show some respect! Okay,[n]let's roll.[n]"
   },
   {
    "id": "0007f3",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "まずは呼び出した意図を教えて[n]もらおうか？[n]",
-   "en": "First, however, tell me why you called me[n]here.[n]"
+   "en": "First, however, tell me why you called[n]me here.[n]"
   },
   {
    "id": "00086c",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "君には、そのことがよくわかっている[n]はずだ。[n]",
-   "en": "You, of all people, should understand that[n]well.[n]"
+   "en": "You, of all people, should understand[n]that well.[n]"
   },
   {
    "id": "000b24",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれには他の道があるのではないかと[n]思えてならない。[n]",
-   "en": "I cannot help but think there may be another[n]way.[n]"
+   "en": "I cannot help but think there may be[n]another way.[n]"
   },
   {
    "id": "000c1c",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "そして人は人の領域を魔は魔の領域を[n]互いに犯すことはなかった。[n]",
-   "en": "And man kept to man's domain, and demon to[n]demon's. Neither trespassed on the other.[n]"
+   "en": "And humans kept to their own domain,[n]and tenma to theirs. Neither trespassed on[n]the other.[n]"
   },
   {
    "id": "000d14",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "人と魔の間に新たな約を結べるのでは[n]ないか？そう考えている。[n]",
-   "en": "Could a new pact not be made between[n]humans and demons? That is what I am[n]considering.[n]"
+   "en": "Could a new pact not be made[n]between humans and tenma? That is[n]what I am considering.[n]"
   },
   {
    "id": "000e24",
@@ -426,14 +426,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "だが、それは神祇庁の考えとは違う。[n]",
-   "en": "That, however, is not the position of the[n]Agency.[n]"
+   "en": "That, however, is not the position of[n]the Agency.[n]"
   },
   {
    "id": "000e90",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "それではこれまでの戦いが無意味に[n]なってしまう。[n]",
-   "en": "It would render every battle we have fought[n]meaningless.[n]"
+   "en": "It would render every battle we have[n]fought meaningless.[n]"
   },
   {
    "id": "000ed7",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "天照、月詠、そして神祇庁をも[n]敵に回すかもしれない道だぞ。[n]",
-   "en": "That path may make enemies of Tenshou,[n]Tsukuyomi and even the Divine Affairs[n]Agency.[n]"
+   "en": "That path may make enemies of[n]Tenshou, Tsukuyomi and even the[n]Divine Affairs Agency.[n]"
   },
   {
    "id": "001025",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "勝手な男だな。[n]",
-   "en": "You are a selfish man.[n]"
+   "en": "You are a man who does whatever he wants.[n]"
   },
   {
    "id": "001217",

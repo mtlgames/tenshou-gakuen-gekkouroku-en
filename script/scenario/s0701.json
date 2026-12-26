@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "夏休み終わったけど、まだまだ暑いね。[n]合宿の後は、帰省してたんだけど、[n]",
-   "en": "Summer break's over, but it's still so hot, isn't[n]it? I went back home after the camp, and you[n]know...[n]"
+   "en": "Summer break's over, but it's still so hot,[n]isn't it? I went back home after the camp,[n]and you know...[n]"
   },
   {
    "id": "000077",
@@ -27,14 +27,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。土佐県。[n]館脇くんは、東京生まれ？江戸っ子？[n]",
-   "en": "Mm-hmm. Tosa Prefecture. Were you born in[n]Tokyo, Tatewaki-kun? A real old-Tokyo type?[n]"
+   "en": "Mm-hmm. Tosa Prefecture. Were you born[n]in Tokyo, Tatewaki-kun? A real true-blue[n]Tokyo boy?[n]"
   },
   {
    "id": "000128",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "江戸っ子って感じではないけど、[n]こっちの生まれになるね。[n]",
-   "en": "I would hardly call myself an old-Tokyo type,[n]but yes, I was born here.[n]"
+   "en": "I would hardly call myself true-blue, but yes, I[n]was born here.[n]"
   },
   {
    "id": "000177",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "最近、カリキュラムが多くてね。[n]",
-   "en": "Our schedule has been rather demanding of[n]late.[n]"
+   "en": "Our schedule has been rather demanding[n]of late.[n]"
   },
   {
    "id": "000513",

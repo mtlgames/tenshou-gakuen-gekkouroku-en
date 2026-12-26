@@ -18,6 +18,7 @@ import exe
 import extract
 import font
 import gfx
+import gfx_staffroll
 import iso9660
 import movies
 import width_gate
@@ -119,6 +120,7 @@ def script_texts():
 if __name__ == "__main__":
     changed, elf = english(script_texts(), WORK)
     changed["out"] |= gfx.patches(changed["out"])
+    gfx_staffroll.fresh()  # movies.py takes the staff roll as made
     changed["movie"] = movies.made()
     build(WORK, OUT, changed, elf)
     verify(OUT, changed, elf)

@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "戻ったら、学校の中庭で[n]待っててくれ。[n]",
-   "en": "When you get back, wait for me in the school[n]courtyard.[n]"
+   "en": "When you get back, wait for me in the[n]school courtyard.[n]"
   },
   {
    "id": "0001b2",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "無事に帰れることを祈っていてくれ。[n]じゃあな。[n]",
-   "en": "Pray that I make it home in one piece. See ya,[n]pal.[n]"
+   "en": "Pray that I make it home in one piece. See[n]ya, pal.[n]"
   },
   {
    "id": "000268",
@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、僕はまだしばらく[n]ここに潜入していく。[n]",
-   "en": "Yeah, I'm staying undercover here for a while[n]yet.[n]"
+   "en": "Yeah, I'm staying undercover here for a[n]while yet.[n]"
   },
   {
    "id": "0002e0",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "無事に帰れることを祈っていてくれ。[n]じゃあな。[n]",
-   "en": "Pray that I make it home in one piece. See ya,[n]pal.[n]"
+   "en": "Pray that I make it home in one piece. See[n]ya, pal.[n]"
   },
   {
    "id": "00034e",

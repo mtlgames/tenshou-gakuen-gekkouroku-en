@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "なによ凛ちゃん、[n]怒んないでよーー[n]",
-   "en": "What's the matter, Rin-chan? Don't be[n]maaad![n]"
+   "en": "What's the matter, Rin-chan? Don't[n]be maaad![n]"
   },
   {
    "id": "000053",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "もーー、[n]そんな怒らなくていいじゃない。[n]",
-   "en": "Oh, come ooon, you don't have to get that[n]angry.[n]"
+   "en": "Oh, come ooon, you don't have to get[n]that angry.[n]"
   },
   {
    "id": "000146",
@@ -62,14 +62,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "見合い話など頼んだ覚えはない！[n]",
-   "en": "I do not recall asking you to play[n]matchmaker![n]"
+   "en": "I do not recall asking you to arrange a[n]marriage meeting![n]"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、あの、見合いっていうか、[n]合コンっていうんだけど。[n]",
-   "en": "Yeah, um, I wouldn't say \"matchmaker.\" It's[n]called a group date.[n]"
+   "en": "Yeah, um, it's less of a marriage meeting,[n]more what you'd call a group date.[n]"
   },
   {
    "id": "000281",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "わたし達、まだ若いんだから、[n]仕事に明け暮れて二十代を過ごすのは[n]",
-   "en": "We're still young, you and I. Spending our[n]twenties doing nothing but work, day in, day[n]out,[n]"
+   "en": "We're still young, you and I. Spending our[n]twenties doing nothing but work, day in,[n]day out,[n]"
   },
   {
    "id": "0003e8",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "たまには楽しむこともしなきゃ、[n]ね？[n]",
-   "en": "You've got to have some fun once in a while,[n]right?[n]"
+   "en": "You've got to have some fun once in a[n]while, right?[n]"
   },
   {
    "id": "000453",
@@ -146,14 +146,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "きみは・・天照館の交歓学生か。[n]",
-   "en": "You are... the exchange student from[n]Tenshoukan.[n]"
+   "en": "You are... the exchange student[n]from Tenshoukan.[n]"
   },
   {
    "id": "0004e8",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "ちょうどよかった、この学長を[n]なんとかしてくれ。[n]",
-   "en": "Good timing. Do something about this[n]headmistress.[n]"
+   "en": "Good timing. Do something about[n]this headmistress.[n]"
   },
   {
    "id": "00052f",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "だって、[n][c:611400]もそう思わない？[n]",
-   "en": "But come on, don't you think so too,[n][c:611400]?[n]"
+   "en": "But come on, don't you think so[n]too, [c:611400]?[n]"
   },
   {
    "id": "0005ab",
@@ -251,14 +251,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "責任ある立場にいるのだから、もう少し[n]節度というものをだな・・・[n]",
-   "en": "You hold a position of responsibility. You[n]should show a little more in the way of[n]moderation...[n]"
+   "en": "You hold a position of responsibility.[n]You should show a little more in the way[n]of moderation...[n]"
   },
   {
    "id": "0008e0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ああもう、わかったわかった。[n]私が悪かったわよぉ。[n]",
-   "en": "Oh, all right, I get it, I get it. It's all my fault,[n]okaaay?[n]"
+   "en": "Oh, all right, I get it, I get it. It's all my[n]fault, okaaay?[n]"
   },
   {
    "id": "000929",

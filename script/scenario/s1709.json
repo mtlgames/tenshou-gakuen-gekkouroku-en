@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それだけが、おれの生きる意味だと[n]思っていた。[n]",
-   "en": "I thought that was the only meaning my life[n]had.[n]"
+   "en": "I thought that was the only meaning my[n]life had.[n]"
   },
   {
    "id": "000496",
@@ -188,14 +188,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そして、おれはその遺伝子操作の最後の[n]被験者だ。[n]",
-   "en": "And I'm the last subject of that genetic[n]manipulation.[n]"
+   "en": "And I'm the last subject of that[n]genetic manipulation.[n]"
   },
   {
    "id": "0006d1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれが遺伝子操作を受けたときには、[n]代償が発生することもわかっていたが、[n]",
-   "en": "When I had the genetic manipulation, I[n]already knew there'd be a price...[n]"
+   "en": "I knew there'd be a price before I went[n]through with the genetic manipulation...[n]"
   },
   {
    "id": "000730",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "正確に言うと、他者に感情移入する[n]能力がない。[n]",
-   "en": "To be exact, I can't empathize with other[n]people.[n]"
+   "en": "To be exact, I can't empathize with[n]other people.[n]"
   },
   {
    "id": "00084d",
@@ -279,14 +279,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]。[n]お前は大きな力を持っている。[n]",
-   "en": "[c:610400]. You have a great[n]power.[n]"
+   "en": "[c:610400]. You have a[n]great power.[n]"
   },
   {
    "id": "000a0e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あの鬼王でさえ[r:2:りょうが]凌駕する力を。[n]",
-   "en": "A power that surpasses even that Demon[n]King.[n]"
+   "en": "A power that surpasses even that[n]Demon King.[n]"
   },
   {
    "id": "000a51",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前は、今のお前と同じでいられると[n]思うか？[n]",
-   "en": "...do you think you can still be who you are[n]now?[n]"
+   "en": "...do you think you can still be who you[n]are now?[n]"
   },
   {
    "id": "000b49",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こんな時にまで、そんなことを[n]言ってられるお前なら[n]",
-   "en": "If you can still talk about love at a time like[n]this...[n]"
+   "en": "If you can still talk about love at a time[n]like this...[n]"
   },
   {
    "id": "000be2",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "変わらずにいられる自信がある[n]ようだな。[n]",
-   "en": "Sounds like you're confident you won't[n]change.[n]"
+   "en": "Sounds like you're confident you[n]won't change.[n]"
   },
   {
    "id": "000cf1",

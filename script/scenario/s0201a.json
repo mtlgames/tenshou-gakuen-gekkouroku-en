@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]のような人が[n]いてくれるとうれしいよ。[n]",
-   "en": "so I'm glad to have someone like you around,[n][c:610200].[n]"
+   "en": "so I'm glad to have someone like you[n]around, [c:610200].[n]"
   },
   {
    "id": "000465",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "じゃあ、僕は勉強だから・・[n]うん、また。[n]",
-   "en": "Well, I have studying to do, so... Yes, see you[n]later.[n]"
+   "en": "Well, I have studying to do, so... Yes, see[n]you later.[n]"
   },
   {
    "id": "0005b5",
@@ -181,14 +181,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "じゃあ、僕は勉強だから・・[n]うん、また。[n]",
-   "en": "Well, I have studying to do, so... Yes, see you[n]later.[n]"
+   "en": "Well, I have studying to do, so... Yes, see[n]you later.[n]"
   },
   {
    "id": "000650",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、なんだい、その[n]悲しみに満ちた表情は・・・？[n]",
-   "en": "Wh-What is it? Why that look of utter[n]sorrow...?[n]"
+   "en": "Wh-What is it? Why that look of[n]utter sorrow...?[n]"
   },
   {
    "id": "000697",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "じゃあ、僕は勉強だから・・[n]うん、また。[n]",
-   "en": "Well, I have studying to do, so... Yes, see you[n]later.[n]"
+   "en": "Well, I have studying to do, so... Yes, see[n]you later.[n]"
   },
   {
    "id": "000775",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ごめん、てっきり勉強かと[n]思ったよ。[n]",
-   "en": "I'm sorry. I simply assumed you had come to[n]study.[n]"
+   "en": "I'm sorry. I simply assumed you had come[n]to study.[n]"
   },
   {
    "id": "0007e7",

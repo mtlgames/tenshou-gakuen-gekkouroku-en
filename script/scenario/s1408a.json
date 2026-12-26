@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、[c:610300]？[n]偶然だね。[n]",
-   "en": "Huh, [c:610300]? What a[n]coincidence.[n]"
+   "en": "Huh, [c:610300]? What[n]a coincidence.[n]"
   },
   {
    "id": "00004b",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・気のせいかな。[n]ていうか、どうでもいいか。[n]",
-   "en": "...Maybe I'm imagining it. Whatever. Doesn't[n]matter.[n]"
+   "en": "...Maybe I'm imagining it. Whatever.[n]Doesn't matter.[n]"
   },
   {
    "id": "0001bb",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]って、[n]すごく小さい頃に[n]",
-   "en": "[c:610300], when you were really[n]little,[n]"
+   "en": "[c:610300], when you were[n]really little,[n]"
   },
   {
    "id": "00028a",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ごめん・・わたし、[n]人の気持ちがわからないんだよ。[n]",
-   "en": "Sorry... I just don't understand how people[n]feel.[n]"
+   "en": "Sorry... I just don't understand how[n]people feel.[n]"
   },
   {
    "id": "0006a0",

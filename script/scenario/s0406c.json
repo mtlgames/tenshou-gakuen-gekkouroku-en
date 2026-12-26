@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "あら、[c:611100]に結崎くん。[n]いらっしゃい。[n]",
-   "en": "Oh, [c:611100] and Yuuzaki-kun.[n]Welcome.[n]"
+   "en": "Oh, [c:611100] and[n]Yuuzaki-kun. Welcome.[n]"
   },
   {
    "id": "000083",
@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "みんなでごはんでも[n]食べようと思って。[n]",
-   "en": "Figured we could all have a meal together or[n]something.[n]"
+   "en": "Figured we could all have a meal together[n]or something.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "おぉ、[c:600100]くん[n]久しぶりーっ！！[n]",
-   "en": "Heeey, [c:600100]-kun! Long time no[n]see!![n]"
+   "en": "Heeey, [c:600100]-kun! Long time[n]no see!![n]"
   },
   {
    "id": "00019d",
@@ -97,14 +97,14 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あぁ、大丈夫。[n]その制服、月詠だよね。[n]",
-   "en": "Oh, it's fine. That's a Tsukuyomi uniform,[n]right?[n]"
+   "en": "Oh, it's fine. That's a Tsukuyomi[n]uniform, right?[n]"
   },
   {
    "id": "000377",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしも天照館で執行部員をやってた。[n]結局、鎮守人にはならなかったけどね。[n]",
-   "en": "I was on Tenshoukan's Executive Committee[n]myself. Never did become a shizumori,[n]though.[n]"
+   "en": "I was on Tenshoukan's Executive[n]Committee myself. Never did become a[n]shizumori, though.[n]"
   },
   {
    "id": "0003d8",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "結崎くんは面識がないか。[n]",
-   "en": "Ah, you two haven't met, have you,[n]Yuuzaki-kun?[n]"
+   "en": "Ah, you two haven't met, have[n]you, Yuuzaki-kun?[n]"
   },
   {
    "id": "000657",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "なんかこう、衝動を抑えきれない[n]年齢だもんねえ。[n]",
-   "en": "Well, y'know, he's at that age where he just[n]can't hold himself back.[n]"
+   "en": "Well, y'know, he's at that age where he just[n]can't help blurting out \"I love you.\"[n]"
   },
   {
    "id": "0008c0",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・・わかってます。[n]でもお手柔らかに、ね。[n]",
-   "en": "...I am aware of that. But do go easy on me, all[n]right?[n]"
+   "en": "...I am aware of that. But do go easy on me,[n]all right?[n]"
   },
   {
    "id": "000974",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どもですっ！[n]これ、この肉の塊がうまい。[n]",
-   "en": "Thanks! These, uh, these hunks of meat are[n]awesome.[n]"
+   "en": "Thanks! These, uh, these hunks of meat[n]are awesome.[n]"
   },
   {
    "id": "0011a7",
@@ -580,7 +580,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "結奈、料理うまいよねーー[n]これ、アジの南蛮漬け、芸術品だよ。[n]",
-   "en": "You're such a good cook, Yuina! This[n]marinated fried horse mackerel's a work of[n]art.[n]"
+   "en": "You're such a good cook, Yuina! This[n]marinated fried horse mackerel's a work[n]of art.[n]"
   },
   {
    "id": "001274",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ここで豚の角煮を[n]作っていてよろしいの？[n]",
-   "en": "Are you content to stand here braising pork[n]belly?[n]"
+   "en": "Are you content to stand here braising[n]pork belly?[n]"
   },
   {
    "id": "0014ce",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "・・やめようよ。[n]ごはん食べてるのに。[n]",
-   "en": "...Let's not do this. We're in the middle of a[n]meal.[n]"
+   "en": "...Let's not do this. We're in the middle of[n]a meal.[n]"
   },
   {
    "id": "001614",
@@ -769,7 +769,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・あなた本当は、九条家に入り、[n]",
-   "en": "...Is it not, in truth, simply that you cannot[n]bear[n]"
+   "en": "...Is it not, in truth, simply that you[n]cannot bear[n]"
   },
   {
    "id": "001829",
@@ -783,7 +783,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "我が身大事を隠すため、[n]言葉を[r:1:もてあそ]弄び周りを[r:2:ほんろう]翻弄しているのでは？[n]",
-   "en": "Are you not playing with words and toying[n]with all of us, to hide that you put yourself[n]first?[n]"
+   "en": "Are you not playing with words and[n]toying with all of us, to hide that you put[n]yourself first?[n]"
   },
   {
    "id": "0018ef",
@@ -839,7 +839,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "綾人様が生きていることは、[n]私の中で確信になっている。[n]",
-   "en": "That Ayahito-sama is alive is, to me, a[n]certainty.[n]"
+   "en": "That Ayahito-sama is alive is, to me,[n]a certainty.[n]"
   },
   {
    "id": "001af9",
@@ -867,7 +867,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "自分自身でもなぜそんなことを[n]確信するのか、[n]",
-   "en": "Why am I so certain of such a thing? Even to[n]myself,[n]"
+   "en": "Why am I so certain of such a thing? Even[n]to myself,[n]"
   },
   {
    "id": "001c0f",
@@ -888,7 +888,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それは異形な、エゴの固まりの[n]ようなものではありませんか？[n]",
-   "en": "Is it not a grotesque thing, a lump of sheer[n]ego?[n]"
+   "en": "Is it not a grotesque thing, a lump of[n]sheer ego?[n]"
   },
   {
    "id": "001ceb",
@@ -1133,14 +1133,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "は、ははは・・・[n]いや、ほら、ね？[n]",
-   "en": "H-Ha ha ha... Well, there you have it, you[n]see?[n]"
+   "en": "H-Ha ha ha... Well, there you have it,[n]you see?[n]"
   },
   {
    "id": "00241b",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "本当はすごく怖い人なんだよ、[n]は、はははは・・・[n]",
-   "en": "Really, she's a very scary person. H-Ha ha ha[n]ha...[n]"
+   "en": "Really, she's a very scary person. H-Ha ha[n]ha ha...[n]"
   },
   {
    "id": "002462",

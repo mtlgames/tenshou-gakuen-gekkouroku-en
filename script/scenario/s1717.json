@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
+   "en": "Hey, does that weird wall let in the light[n]from outside? It's starting to look kinda[n]like sunset.[n]"
   },
   {
    "id": "000164",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ちょうど良かった。[n]深山木さん、交代ですよ。[n]",
-   "en": "Oh, good timing. Miyamagi-san, it's time to[n]switch.[n]"
+   "en": "Oh, good timing. Miyamagi-san, it's time[n]to switch.[n]"
   },
   {
    "id": "000262",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]も、月詠の皆さんと[n]仲良くやっているようですね。[n]",
-   "en": "You seem to be getting along well with[n]everyone at Tsukuyomi too,[n][c:610c00].[n]"
+   "en": "You seem to be getting along[n]well with everyone at Tsukuyomi[n]too, [c:610c00].[n]"
   },
   {
    "id": "0003ab",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "理不尽ですが、そこに意味はあると…[n]",
-   "en": "It makes no sense, and yet there's meaning in[n]it...[n]"
+   "en": "It makes no sense, and yet there's meaning[n]in it...[n]"
   },
   {
    "id": "000b04",

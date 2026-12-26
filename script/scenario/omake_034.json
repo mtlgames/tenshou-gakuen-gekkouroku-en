@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "いろんな乗り物があるから・・・[n]遊興場だ！[n]",
-   "en": "There are all manner of rides... A pleasure[n]ground![n]"
+   "en": "There are all manner of rides... A[n]pleasure ground![n]"
   },
   {
    "id": "0000f2",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "残念ですけど・・またの機会にします。[n]",
-   "en": "It is a pity, but... I will save it for another[n]time.[n]"
+   "en": "It is a pity, but... I will save it for[n]another time.[n]"
   },
   {
    "id": "0003fa",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それより、確かここに天照館と月詠の[n]先生達が来てるはずなんだが・・[n]",
-   "en": "More importantly, the teachers from[n]Tenshoukan and Tsukuyomi should be here[n]somewhere...[n]"
+   "en": "More importantly, the teachers from[n]Tenshoukan and Tsukuyomi should be[n]here somewhere...[n]"
   },
   {
    "id": "000490",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・他校の人事に口出しは[n]いたしませんが[n]",
-   "en": "...I shall not meddle in the staffing of another[n]school,[n]"
+   "en": "...I shall not meddle in the staffing of[n]another school,[n]"
   },
   {
    "id": "000733",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]？[n]それにみんなも。[n]",
-   "en": "[c:611700]? And everybody else,[n]too![n]"
+   "en": "[c:611700]? And everybody[n]else, too![n]"
   },
   {
    "id": "000d18",
@@ -405,14 +405,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "なによあんた達。[n]つけてきたの？[n]",
-   "en": "What are you lot doing here? Did you follow[n]us?[n]"
+   "en": "What are you lot doing here? Did you[n]follow us?[n]"
   },
   {
    "id": "000d99",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "つけてないッスよ。[n]偶然っす、偶然。[n]",
-   "en": "No, ma'am, we didn't! It's a coincidence, total[n]coincidence![n]"
+   "en": "No, ma'am, we didn't! It's a coincidence,[n]total coincidence![n]"
   },
   {
    "id": "000dd4",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "じゃーーん。[n]先生のおすすめはこれ！[n]",
-   "en": "Ta-daaa! This is the one Teacher[n]recommends![n]"
+   "en": "Ta-daaa! This is the one[n]Teacher recommends![n]"
   },
   {
    "id": "001091",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "必ずみんなでかぶることー[n]",
-   "en": "make suuure everybody pulls it over[n]themselves![n]"
+   "en": "make suuure everybody pulls it[n]over themselves![n]"
   },
   {
    "id": "00126d",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "乗り物は六人乗りなので、[n]二組に分かれますよーー[n]",
-   "en": "Each car seats six, so we'll split up into two[n]teeeams![n]"
+   "en": "Each car seats six, so we'll split up into[n]two teeeams![n]"
   },
   {
    "id": "00137f",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "（と、いいつつ・・・[n]盛大に水を浴びせるのもいいかもな）[n]",
-   "en": "(Then again... giving them a good, thorough[n]soaking might not be so bad either.)[n]"
+   "en": "(Then again... it'd be pretty hilarious to give[n]'em all a good soaking...)[n]"
   },
   {
    "id": "00174b",
@@ -741,7 +741,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "もしかしてジェットコースター、[n]はじめてか？[n]",
-   "en": "Don't tell me this is your first time on a roller[n]coaster?[n]"
+   "en": "Don't tell me this is your first time on a[n]roller coaster?[n]"
   },
   {
    "id": "00183c",
@@ -790,7 +790,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "天照郷のジジイ共、[n]くたばれーーーーーーっ！！[n]",
-   "en": "You old geezers in Tenshou Village can drop[n]deeeeeead!![n]"
+   "en": "You old geezers in Tenshou Village can[n]drop deeeeeead!![n]"
   },
   {
    "id": "00198a",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その絶叫顔、[n]目に焼き付けます、お姉さん！[n]",
-   "en": "I'm never gonna forget that screaming face,[n]miss![n]"
+   "en": "I'm never gonna forget that screaming[n]face, miss![n]"
   },
   {
    "id": "001a71",
@@ -832,7 +832,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "凛ちゃん、[n]えぇ声やねえ。[n]",
-   "en": "That's a mighty fine voice ya got there,[n]Rin-chan.[n]"
+   "en": "That's a mighty fine voice ya got[n]there, Rin-chan.[n]"
   },
   {
    "id": "001acc",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "オッケー。後ろの席もしっかり[n]かぶったわね？[n]",
-   "en": "Okay. Everybody in the back's covered up too,[n]right?[n]"
+   "en": "Okay. Everybody in the back's covered up[n]too, right?[n]"
   },
   {
    "id": "001c2c",
@@ -958,7 +958,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、[n]水守先生に悪気はないですから・・[n]",
-   "en": "U-Um, Mizumori-sensei means no harm by[n]it...[n]"
+   "en": "U-Um, Mizumori-sensei means no harm[n]by it...[n]"
   },
   {
    "id": "001eca",
@@ -1112,7 +1112,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、[n]水守先生に悪気はないですから・・[n]",
-   "en": "U-Um, Mizumori-sensei means no harm by[n]it...[n]"
+   "en": "U-Um, Mizumori-sensei means no harm[n]by it...[n]"
   },
   {
    "id": "002381",
@@ -1133,21 +1133,21 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "最後のところで、[n]このビニールをかぶればいいんだね。[n]",
-   "en": "So at the very end, we pull this plastic over[n]ourselves.[n]"
+   "en": "So at the very end, we pull this plastic[n]over ourselves.[n]"
   },
   {
    "id": "002441",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ビニールを引き出す役は[n]任せたよ、[c:610c00]。[n]",
-   "en": "I'll leave pulling out the plastic to you,[n][c:610c00].[n]"
+   "en": "I'll leave pulling out the plastic to[n]you, [c:610c00].[n]"
   },
   {
    "id": "002482",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]、[n]私は濡れたくありません。[n]",
-   "en": "[c:611200], I do not wish to get[n]wet.[n]"
+   "en": "[c:611200], I do not wish to[n]get wet.[n]"
   },
   {
    "id": "0024b8",
@@ -1294,7 +1294,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]、ビニールの用意を。[n]",
-   "en": "[c:610c00], please get the plastic[n]ready.[n]"
+   "en": "[c:610c00], please get the[n]plastic ready.[n]"
   },
   {
    "id": "002933",
@@ -1308,7 +1308,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ＯＫ。[n]後ろもしっかりかぶりましたね？[n]",
-   "en": "OK. Is everyone in the back properly covered[n]too?[n]"
+   "en": "OK. Is everyone in the back properly[n]covered too?[n]"
   },
   {
    "id": "0029b5",
@@ -1350,7 +1350,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ひゃぁぁーーーーーーーっ！！[n]",
-   "en": "Hyaaaaaaaaah!![n]"
+   "en": "Eeeeeeeeeek!![n]"
   },
   {
    "id": "002ad6",
@@ -1371,7 +1371,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おかえりーー。ここから見てたぜ。[n]",
-   "en": "Welcome baaack! We were watching from[n]here.[n]"
+   "en": "Welcome baaack! We were watching[n]from here.[n]"
   },
   {
    "id": "002b5a",
@@ -1413,7 +1413,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "それにしてはずいぶんとしっかり、[n]お隣の手を握りしめていたような・・[n]",
-   "en": "And yet I could have sworn you were[n]clutching your neighbor's hand rather[n]tightly...[n]"
+   "en": "And yet I could have sworn you were[n]clutching your neighbor's hand[n]rather tightly...[n]"
   },
   {
    "id": "002ce8",
@@ -1441,7 +1441,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みなさん、[n]楽しく遊びましょうねーー[n]",
-   "en": "Everyone, let's play nice and have fun,[n]okaaay?[n]"
+   "en": "Everyone, let's play nice and have[n]fun, okaaay?[n]"
   },
   {
    "id": "002db4",
@@ -1483,7 +1483,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ひゃーーーーーーーっ！！[n]",
-   "en": "Hyaaaaaaaah!![n]"
+   "en": "Eeeeeeeeek!![n]"
   },
   {
    "id": "002ebd",

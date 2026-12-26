@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ！あそこに、[n]館脇さんと光さんがいますね。[n]",
-   "en": "Oh! Tatewaki-san and Hikaru-san are over[n]there.[n]"
+   "en": "Oh! Tatewaki-san and Hikaru-san are[n]over there.[n]"
   },
   {
    "id": "0001b8",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "３－Ｃのショータイムが面白いって[n]聞いたからね。[n]",
-   "en": "'Cause I heard Class 3-C's Showtime is super[n]funny![n]"
+   "en": "'Cause I heard Class 3-C's Showtime is[n]super funny![n]"
   },
   {
    "id": "0002a6",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あと２０分でラブラブカップルが[n]始まるし[n]",
-   "en": "Lovey-Dovey Couples starts in twenty[n]minutes...[n]"
+   "en": "Lovey-Dovey Couples starts in[n]twenty minutes...[n]"
   },
   {
    "id": "000364",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "早く彼女作った方がいいよなぁ。[n]",
-   "en": "...we should really hurry up and get ourselves[n]girlfriends.[n]"
+   "en": "...we should really hurry up and get[n]ourselves girlfriends.[n]"
   },
   {
    "id": "0005ff",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもああいうのも、いいのかなぁ。[n]",
-   "en": "Maybe that kind of thing isn't so bad,[n]though...[n]"
+   "en": "Maybe that kind of thing isn't so[n]bad, though...[n]"
   },
   {
    "id": "0006fd",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、行こうぜ。[n]お化けからはおれが守ってやるさ。[n]",
-   "en": "All right, let's go. I'll protect you from the[n]ghosts![n]"
+   "en": "All right, let's go. I'll protect you from[n]the ghosts![n]"
   },
   {
    "id": "000d77",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、ちがうよね？[n]",
-   "en": "You're not like that, right,[n][c:610f00]?[n]"
+   "en": "But you don't... right, [c:610f00]?[n]"
   },
   {
    "id": "000f07",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]おい、あれって確か天照館の・・・[n]",
-   "en": "Huh? Hey, aren't those guys from[n]Tenshoukan...?[n]"
+   "en": "Huh? Hey, aren't those guys[n]from Tenshoukan...?[n]"
   },
   {
    "id": "0010b0",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、あそこ。[n]天照館の方たちじゃありませんか？[n]",
-   "en": "Oh, over there. Aren't those the people from[n]Tenshoukan?[n]"
+   "en": "Oh, over there. Aren't those the people[n]from Tenshoukan?[n]"
   },
   {
    "id": "001345",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "鎮守人の方々が作戦で出払って、[n]郷の守りが薄くなっているのに。[n]",
-   "en": "All the shizumori are away on their[n]operation, so the village is short on[n]defenders...[n]"
+   "en": "All the shizumori are away on[n]their operation, so the village is[n]short on defenders...[n]"
   },
   {
    "id": "0015ff",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "なんでしたら、帰りは[r:4:てんいけっかい]転移結界で。[n]",
-   "en": "If need be, we might return by transfer[n]barrier.[n]"
+   "en": "If need be, we might return by[n]transfer barrier.[n]"
   },
   {
    "id": "0016d6",
@@ -741,7 +741,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それにそれなりの儀式も必要だし。[n]",
-   "en": "...and it calls for a fair amount of ritual,[n]besides.[n]"
+   "en": "...and it calls for a fair amount of[n]ritual, besides.[n]"
   },
   {
    "id": "001806",
@@ -853,14 +853,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "天照郷の方も忙しく動いていたみたい[n]だから、息抜きにでも来たのかしらね。[n]",
-   "en": "Tenshou Village seems to have had its hands[n]full too. Perhaps they came here for a[n]breather.[n]"
+   "en": "Tenshou Village seems to have had its[n]hands full too. Perhaps they came here for[n]a breather.[n]"
   },
   {
    "id": "001b94",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、行っちゃいましたね。[n]ご挨拶したかったのに。[n]",
-   "en": "Oh, they have gone. I wanted to say hello to[n]them.[n]"
+   "en": "Oh, they have gone. I wanted to say hello[n]to them.[n]"
   },
   {
    "id": "001bdb",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれって天照館の若林教官じゃないの？[n]",
-   "en": "Hey, isn't that Instructor Wakabayashi from[n]Tenshoukan?[n]"
+   "en": "Hey, isn't that Instructor Wakabayashi[n]from Tenshoukan?[n]"
   },
   {
    "id": "001c33",
@@ -923,7 +923,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？[n]あれって、天照館の教官じゃないの？[n]",
-   "en": "Hm? Isn't that the instructor from[n]Tenshoukan?[n]"
+   "en": "Hm? Isn't that the instructor[n]from Tenshoukan?[n]"
   },
   {
    "id": "001da3",
@@ -937,7 +937,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あそこ、あそこ！[n]あれって、若林教官じゃないの？[n]",
-   "en": "Over there, over there! Isn't that Instructor[n]Wakabayashi?[n]"
+   "en": "Over there, over there! Isn't that[n]Instructor Wakabayashi?[n]"
   },
   {
    "id": "001e0c",
@@ -958,7 +958,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、あそこにいるのって[n]若林教官じゃないかしら？[n]",
-   "en": "Oh my, isn't that Instructor Wakabayashi over[n]there?[n]"
+   "en": "Oh my, isn't that Instructor Wakabayashi[n]over there?[n]"
   },
   {
    "id": "001eca",
@@ -972,7 +972,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、あそこにいる人って[n]天照館の方じゃありませんか？[n]",
-   "en": "Oh, isn't that person over there from[n]Tenshoukan?[n]"
+   "en": "Oh, isn't that person over there[n]from Tenshoukan?[n]"
   },
   {
    "id": "001f45",
@@ -1063,14 +1063,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。[n]",
-   "en": "Yes, let's see...[n]"
+   "en": "Yes, well...[n]"
   },
   {
    "id": "002265",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それで、執行部の子たちは？[n]",
-   "en": "Now then, where are the youngsters of the[n]Committee?[n]"
+   "en": "Now then, where are the youngsters of[n]the Committee?[n]"
   },
   {
    "id": "002297",
@@ -1098,14 +1098,14 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "でも、執行部のメンバーが学院祭の[n]視察なんてしてていいのかしら？[n]",
-   "en": "But is it quite proper for members of the[n]Committee to be off inspecting a school[n]festival?[n]"
+   "en": "But is it quite proper for members of[n]the Committee to be off inspecting a[n]school festival?[n]"
   },
   {
    "id": "002397",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。微妙な時期ですが、[n]具体的に対策があるわけじゃないですし[n]",
-   "en": "Well, yes, the timing is a bit delicate, but it's[n]not as if there's any concrete step we could[n]take...[n]"
+   "en": "Well, yes, the timing is a bit delicate, but[n]it's not as if there's any concrete step we[n]could take...[n]"
   },
   {
    "id": "0023f2",
@@ -1140,7 +1140,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "まぁ、そのおかげで一緒にいられる[n]時間ができましたから[n]",
-   "en": "Well, it has given you and me some time[n]together...[n]"
+   "en": "Well, it has given you and me some[n]time together...[n]"
   },
   {
    "id": "00254b",
@@ -1259,7 +1259,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "『どうしたんや？』って、[n]聞きたくなるっちゅうもんやろ。[n]",
-   "en": "Anybody'd wanna ask 'em, 'What's the[n]matter?'[n]"
+   "en": "Anybody'd wanna ask 'em, 'What's[n]the matter?'[n]"
   },
   {
    "id": "002912",
@@ -1336,14 +1336,14 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "せっかくなら、[n]カップルで歩いたらどうや？[n]",
-   "en": "Day like this, why don'tcha go around as a[n]couple?[n]"
+   "en": "Long as you're out here, why don'tcha go[n]around with Hikaru, as a couple?[n]"
   },
   {
    "id": "002b44",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光とはそういう関係じゃありません。[n]",
-   "en": "Hikaru and I do not have that kind of[n]relationship.[n]"
+   "en": "Hikaru and I do not have that kind[n]of relationship.[n]"
   },
   {
    "id": "002b7e",
@@ -1511,7 +1511,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ど、どういう意味ですか、御神教官。[n]",
-   "en": "Wh-What's that supposed to mean, Instructor[n]Mikami?[n]"
+   "en": "Wh-What's that supposed to mean,[n]Instructor Mikami?[n]"
   },
   {
    "id": "0030d5",
@@ -1525,14 +1525,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちがいます。変な想像しないでください。[n]",
-   "en": "Wrong. And stop imagining weird stuff,[n]please.[n]"
+   "en": "Wrong. And stop imagining weird[n]stuff, please.[n]"
   },
   {
    "id": "003154",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "変な想像って、どういう想像や？[n]",
-   "en": "Weird stuff? Now what kinda stuff would that[n]be?[n]"
+   "en": "Weird stuff? Now what kinda stuff would[n]that be?[n]"
   },
   {
    "id": "00318a",
@@ -1581,7 +1581,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "お、[c:611300]と光やないかい。[n]",
-   "en": "Well, if it ain't [c:611300] and[n]Hikaru.[n]"
+   "en": "Well, if it ain't [c:611300][n]and Hikaru.[n]"
   },
   {
    "id": "0032d1",
@@ -1602,7 +1602,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "やるなぁ、そういうことやったんかぁ。[n]",
-   "en": "Smooth operator, ain'tcha? So that's how it is,[n]huh?[n]"
+   "en": "Smooth operator, ain'tcha? So that's how it[n]is, huh?[n]"
   },
   {
    "id": "00337a",
@@ -1665,7 +1665,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、そういうことですわ、御神教官。[n]",
-   "en": "Yes, that is exactly how it is, Instructor[n]Mikami.[n]"
+   "en": "Yes, that is exactly how it is,[n]Instructor Mikami.[n]"
   },
   {
    "id": "003558",
@@ -1693,7 +1693,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おーい、ホンマに付き合ってんのんか？[n]マジで？[n]",
-   "en": "Heeey, are you two really goin' out? No[n]kiddin'?[n]"
+   "en": "Heeey, are you two really goin' out?[n]No kiddin'?[n]"
   },
   {
    "id": "00364c",
@@ -1749,7 +1749,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "良いでしょ！[n]そういうことにしてるんだから。[n]",
-   "en": "What's wrong with that!? That's our official[n]story.[n]"
+   "en": "What's wrong with that!? That's our[n]official story.[n]"
   },
   {
    "id": "0037c7",

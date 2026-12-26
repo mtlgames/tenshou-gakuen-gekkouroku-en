@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やあ、[c:610200]。[n]勉強かい？[n]",
-   "en": "Hello, [c:610200]. Are you[n]studying?[n]"
+   "en": "Hello, [c:610200]. Are[n]you studying?[n]"
   },
   {
    "id": "00004b",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、じゃあ、またあとで。[n]お互い頑張ろう。[n]",
-   "en": "Yes, well, I'll see you later. Let us both do our[n]best.[n]"
+   "en": "Yes, well, I'll see you later. Let us both do[n]our best.[n]"
   },
   {
    "id": "0002eb",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、うん、またあとで。[n]お互い頑張ろう。[n]",
-   "en": "Ah, yes, I'll see you later. Let us both do our[n]best.[n]"
+   "en": "Ah, yes, I'll see you later. Let us both do[n]our best.[n]"
   },
   {
    "id": "000586",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、そうだね、[n]問題ないに決まってるよね。[n]",
-   "en": "Yes, you're right, of course you are perfectly[n]fine.[n]"
+   "en": "Yes, you're right, of course you are[n]perfectly fine.[n]"
   },
   {
    "id": "0005ef",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "小魚とか食べた方がいいよ？[n]",
-   "en": "You might try eating small fish, bones and all.[n]"
+   "en": "You might try eating small fish, bones and all.[n]It's good for the temper.[n]"
   },
   {
    "id": "000658",

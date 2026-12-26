@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光、最後のミッション、[n]なんで動いたんだよ。[n]",
-   "en": "Hikaru, in that last mission, why did you[n]move?[n]"
+   "en": "Hikaru! In that last mission, why did[n]you move!?[n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は動くなって言ったはずだぞ。[n]",
-   "en": "I distinctly told you to stay where you were.[n]"
+   "en": "I specifically told you not to move![n]"
   },
   {
    "id": "000173",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え？おい、[c:610100]、どうしよう？[n]一体どうしたんだ、急に？[n]",
-   "en": "Huh? Hey, [c:610100], what do we[n]do? What the heck's gotten into them all of a[n]sudden?[n]"
+   "en": "Huh? Hey, [c:610100], what do[n]we do? What the heck's gotten into them all[n]of a sudden?[n]"
   },
   {
    "id": "0003ee",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーーん、夫婦ゲンカ？ってとこ？[n]ははは。[n]",
-   "en": "Hmmm, a lovers' spat? Somethin' like that?[n]Hahaha.[n]"
+   "en": "Hmmm, a marital spat? Somethin' like[n]that? Hahaha.[n]"
   },
   {
    "id": "000706",
@@ -251,21 +251,21 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと、気になるから光の様子[n]みてくるね。[n]",
-   "en": "I'm a little worried, so I'll go check on Hikaru,[n]okay?[n]"
+   "en": "I'm a little worried, so I'll go check on[n]Hikaru, okay?[n]"
   },
   {
    "id": "000861",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そだ。気になるって言えば、[n]部室にも顔出してみてね。[n]",
-   "en": "Oh, right. That's another thing I'm worried[n]about. Could you look in on the clubroom[n]too?[n]"
+   "en": "Oh, right. That's another thing I'm[n]worried about. Could you look in on the[n]clubroom too?[n]"
   },
   {
    "id": "0008b0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんか、伊達先輩。昨日も徹夜で[n]部室に[r:1:こ]籠もってたみたいだから。[n]",
-   "en": "It sounds like Date-senpai shut himself up in[n]there and pulled another all-nighter last[n]night.[n]"
+   "en": "It sounds like Date-senpai shut himself up[n]in there and pulled another all-nighter[n]last night.[n]"
   },
   {
    "id": "00090e",

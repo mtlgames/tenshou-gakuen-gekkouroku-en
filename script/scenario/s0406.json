@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "昨日の一件、どうなりました？[n]",
-   "en": "So what happened with that business[n]yesterday?[n]"
+   "en": "So what happened with that[n]business yesterday?[n]"
   },
   {
    "id": "0000bf",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "結局、行方知らずみたいです。[n]追跡は続けるようですが、[n]",
-   "en": "In the end, it seems his whereabouts are[n]unknown. They intend to continue the[n]pursuit,[n]"
+   "en": "In the end, it seems his whereabouts[n]are unknown. They intend to continue[n]the pursuit,[n]"
   },
   {
    "id": "00010c",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうっすか。じゃあ、行ってみますわ。[n]",
-   "en": "Gotcha, ma'am. Guess I'll go check on him,[n]then.[n]"
+   "en": "Gotcha, ma'am. Guess I'll go check on[n]him, then.[n]"
   },
   {
    "id": "0003a5",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたが、その力をどのように[n]振るうかは自由です。[n]",
-   "en": "How you choose to wield that power is up to[n]you.[n]"
+   "en": "How you choose to wield that power is up[n]to you.[n]"
   },
   {
    "id": "000781",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたしは、あなたが強い人だと[n]信じていますから。[n]",
-   "en": "Because I believe that you are a strong[n]person.[n]"
+   "en": "Because I believe that you are a[n]strong person.[n]"
   },
   {
    "id": "000863",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "なに言ってるのよ。[n]もう都会に染まったのかしら？[n]",
-   "en": "What are you saying? Has the big city rubbed[n]off on you already?[n]"
+   "en": "You love me? Has the big city rubbed off on[n]you already?[n]"
   },
   {
    "id": "000937",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": "Look at this article in the magazine. Do you[n]see?[n]"
+   "en": "Look at this article in the magazine. Do[n]you see?[n]"
   },
   {
    "id": "0009e0",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お店で買うしかないのよね。[n]いい？[n]",
-   "en": "and the only way to get it is at the shop itself.[n]Please?[n]"
+   "en": "and the only way to get it is at the shop[n]itself. Please?[n]"
   },
   {
    "id": "000aeb",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": "Look at this article in the magazine. Do you[n]see?[n]"
+   "en": "Look at this article in the magazine. Do[n]you see?[n]"
   },
   {
    "id": "000c0a",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お店で買うしかないのよね。[n]いい？[n]",
-   "en": "and the only way to get it is at the shop itself.[n]Please?[n]"
+   "en": "and the only way to get it is at the shop[n]itself. Please?[n]"
   },
   {
    "id": "000d15",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": "Look at this article in the magazine. Do you[n]see?[n]"
+   "en": "Look at this article in the magazine. Do[n]you see?[n]"
   },
   {
    "id": "000e3b",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お店で買うしかないのよね。[n]いい？[n]",
-   "en": "and the only way to get it is at the shop itself.[n]Please?[n]"
+   "en": "and the only way to get it is at the shop[n]itself. Please?[n]"
   },
   {
    "id": "000f46",
@@ -440,14 +440,14 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えっとね・・・[n]ちょ、ちょっと待っててね。[n]",
-   "en": "Okay, um... J-Just wait here a moment, all[n]right?[n]"
+   "en": "Okay, um... J-Just wait here a moment,[n]all right?[n]"
   },
   {
    "id": "000fe8",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": "Look at this article in the magazine. Do you[n]see?[n]"
+   "en": "Look at this article in the magazine. Do[n]you see?[n]"
   },
   {
    "id": "00101c",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お店で買うしかないのよね。[n]いい？[n]",
-   "en": "and the only way to get it is at the shop itself.[n]Please?[n]"
+   "en": "and the only way to get it is at the shop[n]itself. Please?[n]"
   },
   {
    "id": "001127",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、やっぱりいいわよ。[n]迷惑みたいだし。[n]",
-   "en": "Oh, never mind after all. It looks like I'd be[n]imposing.[n]"
+   "en": "Oh, never mind after all. It looks like I'd[n]be imposing.[n]"
   },
   {
    "id": "0011fd",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーーん。それで、[n]用事の方はもういいのかい？総代さん。[n]",
-   "en": "Hmmm. So, are you done with him now,[n]President-san?[n]"
+   "en": "Hmmm. So, are you done with him[n]now, President-san?[n]"
   },
   {
    "id": "0013c1",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっかぁ、じゃあ街に出てみようぜ、[n][c:610100]。[n]",
-   "en": "Cool. Then let's go check out the town,[n][c:610100].[n]"
+   "en": "Cool. Then let's go check out the[n]town, [c:610100].[n]"
   },
   {
    "id": "00153a",

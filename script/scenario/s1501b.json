@@ -55,14 +55,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "寄り道ですかあ？[n]",
-   "en": "Are we making a little stop on the way[n]hooome?[n]"
+   "en": "Are we making a little stop on the[n]way hooome?[n]"
   },
   {
    "id": "0001ad",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "でも、[c:611700]は[n]いつもいい子だから・・・[n]",
-   "en": "But you're always such a good boy,[n][c:611700]...[n]"
+   "en": "But you're always such a good[n]boy, [c:611700]...[n]"
   },
   {
    "id": "0001ec",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生はー、ここのラテに[n]",
-   "en": "You know whaaat? Teacher just loves[n]putting...[n]"
+   "en": "You know whaaat? Teacher just[n]loves putting...[n]"
   },
   {
    "id": "0002a5",
@@ -118,14 +118,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生、昨日、新しいお料理を発明したの。[n]",
-   "en": "Teacher invented a brand-new dish[n]yesterday![n]"
+   "en": "Teacher invented a brand-new[n]dish yesterday![n]"
   },
   {
    "id": "000389",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "イワシ・高菜・玉葱シチュー、[n]って名前なの。[n]",
-   "en": "It's called Sardine, Mustard Green and Onion[n]Stew.[n]"
+   "en": "It's called Sardine, Mustard Green and[n]Onion Stew.[n]"
   },
   {
    "id": "0003cc",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "イワシと玉葱は良かったけど、[n]高菜が余計だったみたい。[n]",
-   "en": "The sardines and onions were nice, but I[n]think I could have done without the mustard[n]greens.[n]"
+   "en": "The sardines and onions were nice, but I[n]think I could have done without the[n]mustard greens.[n]"
   },
   {
    "id": "00046a",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "お魚を見ていると[n]気持ちがなごむの。[n]",
-   "en": "Watching the fishies makes me feel all calm[n]inside.[n]"
+   "en": "Watching the fishies makes me feel all[n]calm inside.[n]"
   },
   {
    "id": "00076d",
@@ -244,21 +244,21 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ちょっと気になったけど、[n]どうなんだろう？[n]",
-   "en": "You know, Teacher was just wondering about[n]something.[n]"
+   "en": "You know, Teacher was just wondering[n]about something.[n]"
   },
   {
    "id": "0007f9",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]と二人で歩いてると・・・[n]",
-   "en": "When the two of us are out walking like this,[n][c:611700]...[n]"
+   "en": "When the two of us are out walking like[n]this, [c:611700]...[n]"
   },
   {
    "id": "00082c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "他の人からはどう見えるのかな？[n]",
-   "en": "...what do you suppose we look like to other[n]people?[n]"
+   "en": "...what do you suppose we look like to[n]other people?[n]"
   },
   {
    "id": "000860",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そうかなあ・・[n]でもそうかもなあ・・[n]",
-   "en": "Do you think sooo...? But maybe you're[n]riiight...[n]"
+   "en": "Do you think sooo...? But maybe[n]you're riiight...[n]"
   },
   {
    "id": "000a9e",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "やだーー[n]それはないですよーー[n]",
-   "en": "Oh, stooop! Not in a million yeeears![n]"
+   "en": "Oh, stooop! We couldn't possibly look[n]like thaaat![n]"
   },
   {
    "id": "000b14",

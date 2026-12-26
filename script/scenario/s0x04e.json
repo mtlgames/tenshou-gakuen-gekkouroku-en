@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたくし、[n]この店を任されております、[n]",
-   "en": "I have the honor of being entrusted with this[n]store,[n]"
+   "en": "I have the honor of being entrusted with[n]this store,[n]"
   },
   {
    "id": "000085",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "申し訳ありませんが、[n]これも規則ですので。[n]",
-   "en": "I am most terribly sorry, but those are the[n]rules.[n]"
+   "en": "I am most terribly sorry, but those are[n]the rules.[n]"
   },
   {
    "id": "0001d1",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ＳＧコースの学生さん、ですね。[n]",
-   "en": "You are with the SG course, if I am not[n]mistaken.[n]"
+   "en": "You are with the SG course, if I am[n]not mistaken.[n]"
   },
   {
    "id": "0002fe",

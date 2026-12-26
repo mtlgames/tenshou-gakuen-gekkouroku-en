@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "フィールド移動用[n]①メインコマンド[n]",
-   "en": "Field Screen (Move)[n]1. Main Commands[n]"
+   "en": "Field Screen (Move) 1. Main Commands[n]"
   },
   {
    "id": "00003f",
@@ -53,13 +53,13 @@
    "id": "0001c3",
    "kind": "dlg",
    "jp": "フィールド移動用[n]②移動可能範囲[n]",
-   "en": "Field Screen (Move)[n]2. Movement Range[n]"
+   "en": "Field Screen (Move) 2. Movement Range[n]"
   },
   {
    "id": "0001f0",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー：キャラ選択[n]",
-   "en": "Controls:[n]Directional buttons: Select character[n]"
+   "en": "Controls: Directional buttons:[n]Select character[n]"
   },
   {
    "id": "00021b",
@@ -71,7 +71,7 @@
    "id": "00025a",
    "kind": "dlg",
    "jp": "移動可能範囲が表示されます[n]",
-   "en": "and the character's movement range is[n]shown.[n]"
+   "en": "and the character's movement range[n]is shown.[n]"
   },
   {
    "id": "000282",
@@ -83,19 +83,19 @@
    "id": "0002bf",
    "kind": "dlg",
    "jp": "敵の移動可能範囲が表示されます[n]",
-   "en": "the enemy's movement range is shown as[n]well.[n]"
+   "en": "the enemy's movement range is shown[n]as well.[n]"
   },
   {
    "id": "0002ee",
    "kind": "dlg",
    "jp": "フィールド移動用[n]③部隊アイコン[n]",
-   "en": "Field Screen (Move)[n]3. Squad Icons[n]"
+   "en": "Field Screen (Move) 3. Squad Icons[n]"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000336",
@@ -113,19 +113,19 @@
    "id": "0003d0",
    "kind": "dlg",
    "jp": "星３個の部隊アイコンは、[n]部隊長を表しています[n]",
-   "en": "A squad icon with three stars marks the squad[n]leader.[n]"
+   "en": "A squad icon with three stars marks the[n]squad leader.[n]"
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "jp": "フィールド移動用[n]④基本ステータス[n]",
-   "en": "Field Screen (Move)[n]4. Basic Stats[n]"
+   "en": "Field Screen (Move) 4. Basic Stats[n]"
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000458",
@@ -143,13 +143,13 @@
    "id": "0004ce",
    "kind": "dlg",
    "jp": "フィールド移動用[n]⑤部隊長効果[n]",
-   "en": "Field Screen (Move)[n]5. Leader Effect[n]"
+   "en": "Field Screen (Move) 5. Leader Effect[n]"
   },
   {
    "id": "0004f9",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": "Controls:[n]None[n]"
+   "en": "Controls: None[n]"
   },
   {
    "id": "000514",
@@ -167,7 +167,7 @@
    "id": "0005aa",
    "kind": "dlg",
    "jp": "効果が得られるタイミングは、[n]各効果ごとに異なります[n]",
-   "en": "When it takes effect depends on the Leader[n]Effect.[n]"
+   "en": "When it takes effect depends on the[n]Leader Effect.[n]"
   },
   {
    "id": "0005eb",

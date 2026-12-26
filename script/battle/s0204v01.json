@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どうも、さっきの悲鳴、[n]罠だったみたいだな。[n]",
-   "en": "It would appear that scream earlier was a[n]trap.[n]"
+   "en": "It would appear that scream earlier was[n]a trap.[n]"
   },
   {
    "id": "000097",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれが戻ってくるまで待機って[n]言ったはずだぞ。[n]",
-   "en": "I'm pretty sure I told you to wait till I got[n]back.[n]"
+   "en": "I'm pretty sure I told you to wait till I[n]got back.[n]"
   },
   {
    "id": "00017d",
@@ -62,14 +62,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なにやってるのよ。[n]魂神、使ってもいいって。[n]",
-   "en": "What are you doing? He says we can use our[n]tamagami.[n]"
+   "en": "What are you doing? He says we can use[n]our tamagami.[n]"
   },
   {
    "id": "00022c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "どうも、相手が相手らしいからな。[n]大丈夫だ。後始末は凛に頼んである。[n]",
-   "en": "Yeah, sounds like this one's no pushover.[n]Don't worry, I asked Rin to handle the[n]cleanup.[n]"
+   "en": "Yeah, sounds like this one's no[n]pushover. Don't worry, I asked Rin to[n]handle the cleanup.[n]"
   },
   {
    "id": "000287",

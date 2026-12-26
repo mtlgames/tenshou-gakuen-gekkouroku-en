@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすがにここじゃ、[n]ツマミは買えねーよな。[n]",
-   "en": "Guess we're not gonna find any snacks here,[n]huh.[n]"
+   "en": "Guess we're not gonna find any snacks[n]here, huh.[n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "たまにはまともなことも[n]言えるんだね。[n]",
-   "en": "So you are capable of talking sense once in a[n]while.[n]"
+   "en": "So you are capable of talking sense once in[n]a while.[n]"
   },
   {
    "id": "000098",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はいはい、ケンカしないで。[n]ほかのとこに行きましょ。[n]",
-   "en": "Okay, okay, no fighting. Let's try somewhere[n]else.[n]"
+   "en": "Okay, okay, no fighting. Let's try[n]somewhere else.[n]"
   },
   {
    "id": "00017f",

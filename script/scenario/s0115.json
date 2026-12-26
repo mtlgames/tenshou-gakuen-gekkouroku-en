@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "彼は天照館高校の交歓学生として、[n]この月詠学院に来ることとなりました。[n]",
-   "en": "He's come to us at Tsukuyomi Academy as an[n]exchange student from Tenshoukan High[n]School.[n]"
+   "en": "He's come to us at Tsukuyomi Academy as[n]an exchange student from Tenshoukan[n]High School.[n]"
   },
   {
    "id": "0000f7",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どこで、そんなキザなセリフを覚えて[n]きたんだ、[c:610100]。[n]",
-   "en": "Where'd you pick up a cheesy line like that,[n][c:610100]?[n]"
+   "en": "Where'd you pick up a cheesy line like[n]that, [c:610100]?[n]"
   },
   {
    "id": "000208",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え、え、え、あーー[c:611700]、[n]緊張しちゃってるのよね、そうよね。[n]",
-   "en": "Huh? Huh? Ohhh, [c:611700],[n]you're just nervous, aren't you? That's it, isn't[n]it?[n]"
+   "en": "Huh? Huh? Ohhh, [c:611700],[n]you're just nervous, aren't you? That's it,[n]isn't it?[n]"
   },
   {
    "id": "000334",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生・・・[n]ちょっと悲しくなってきちゃうから。[n]",
-   "en": "Because Teacher... is starting to feel a little[n]sad.[n]"
+   "en": "Because Teacher... is starting to feel a[n]little sad.[n]"
   },
   {
    "id": "000480",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]ーーー[n]",
-   "en": "[c:611700]---[n]"
+   "en": "Ohhh, [c:611700]![n]"
   },
   {
    "id": "0004cb",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えっとぉ、[c:611700]も[n]緊張してるみたいだけど[n]",
-   "en": "Ummm, it looks like [c:611700] is[n]nervous,[n]"
+   "en": "Ummm, it looks like [c:611700][n]is nervous,[n]"
   },
   {
    "id": "000585",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "今日は、教科書みせてもらってね。[n]",
-   "en": "Have her share her textbook with you today,[n]okay?[n]"
+   "en": "Have her share her textbook with you[n]today, okay?[n]"
   },
   {
    "id": "000689",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って悪戯好きなのね。[n]",
-   "en": "You like playing pranks, don't you,[n][c:610f00]?[n]"
+   "en": "You like playing pranks, don't[n]you, [c:610f00]?[n]"
   },
   {
    "id": "00091c",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、やっぱり[c:610f00]って[n]変わってるかも。[n]",
-   "en": "Hmm, I guess you really are kind of strange,[n][c:610f00].[n]"
+   "en": "Hmm, I guess you really are kind of[n]strange, [c:610f00].[n]"
   },
   {
    "id": "0009d8",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "本気にしちゃう女の子とか、いるよー[n]",
-   "en": "so some girls might actually fall for it, you[n]know?[n]"
+   "en": "so some girls might actually fall for it,[n]you know?[n]"
   },
   {
    "id": "000b66",
@@ -356,14 +356,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだか、[c:610f00]って無邪気に[n]笑うんだね。[n]",
-   "en": "You've got such an innocent smile,[n][c:610f00].[n]"
+   "en": "You've got such an innocent[n]smile, [c:610f00].[n]"
   },
   {
    "id": "000ce2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん。変な意味じゃなくって、[n]自然な笑顔だなぁーって思った。うん。[n]",
-   "en": "Oh, sorry! I don't mean that in a bad way. I[n]just thought, wow, what a natural smile.[n]Yeah.[n]"
+   "en": "Oh, sorry! I don't mean that in a bad[n]way. I just thought, wow, what a natural[n]smile. Yeah.[n]"
   },
   {
    "id": "000d41",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って、ぶっきらぼうな[n]感じだね。[n]",
-   "en": "You come off as kind of blunt,[n][c:610f00].[n]"
+   "en": "You come off as kind of[n]blunt, [c:610f00].[n]"
   },
   {
    "id": "000ebe",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしたの？わたし、何か[n]気に障ること言っちゃった？[n]",
-   "en": "What's wrong? Did I say something that upset[n]you?[n]"
+   "en": "What's wrong? Did I say something that[n]upset you?[n]"
   },
   {
    "id": "000f8c",
@@ -594,14 +594,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "つまり、[c:610f00]、結崎くん、[n]館脇くんで三兄弟だね。[n]",
-   "en": "So that means you three are brothers![n][c:610f00], Yuuzaki-kun and[n]Tatewaki-kun.[n]"
+   "en": "So that means you three are brothers![n][c:610f00], Yuuzaki-kun[n]and Tatewaki-kun.[n]"
   },
   {
    "id": "001592",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うんうん。いいかも。[n]雰囲気で言うと・・・[n]",
-   "en": "Mm-hmm, I like it. If I go by the impression I[n]get...[n]"
+   "en": "Mm-hmm, I like it. If I go by the impression[n]I get...[n]"
   },
   {
    "id": "0015d3",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "結崎くんがお調子者の三男かな。[n]",
-   "en": "and Yuuzaki-kun's the goofy youngest, I[n]guess.[n]"
+   "en": "and Yuuzaki-kun's the goofy youngest,[n]I guess.[n]"
   },
   {
    "id": "001656",
@@ -769,7 +769,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、良い返事だが一つ言っておく。[n]",
-   "en": "Yeah, good answer, but let me tell you one[n]thing.[n]"
+   "en": "Yeah, good answer, but let me tell you[n]one thing.[n]"
   },
   {
    "id": "001bdf",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "死なない程度には、加減するから[n]ノープロブレムだ。[n]",
-   "en": "I'll go easy enough to keep you alive, so no[n]problem.[n]"
+   "en": "I'll go easy enough to keep you alive, so[n]no problem.[n]"
   },
   {
    "id": "001db3",
@@ -909,7 +909,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さて、もう一人、[r:2:みかみ]御神って教官がいるが[n]今は遠征に出てる。[n]",
-   "en": "Now then, we've got one more instructor,[n]name of Mikami, but he's away on an[n]expedition.[n]"
+   "en": "Now then, we've got one more[n]instructor, name of Mikami, but he's[n]away on an expedition.[n]"
   },
   {
    "id": "002191",
@@ -937,7 +937,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "時には『ミッション』で[n]呼び出されることもある。[n]",
-   "en": "But sometimes you'll get called out on a[n]'mission'.[n]"
+   "en": "But sometimes you'll get called out on[n]a 'mission'.[n]"
   },
   {
    "id": "0022be",
@@ -1007,7 +1007,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "トレーニングはどうだった[c:610200]。[n]ＶＴ、バーチャルトレーニングは、[n]",
-   "en": "How did you find the training,[n][c:610200]? VT, that is, virtual[n]training,[n]"
+   "en": "How did you find the training,[n][c:610200]? VT, that is,[n]virtual training,[n]"
   },
   {
    "id": "002532",
@@ -1035,7 +1035,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あーーー、おれ今日は練習あるんだ。[n]ダンスユニットの。[n]",
-   "en": "Ahhh, I've got practice today. With my dance[n]group.[n]"
+   "en": "Ahhh, I've got practice today. With my[n]dance group.[n]"
   },
   {
    "id": "00265d",
@@ -1056,7 +1056,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、そういうわけで、[n]わるいけど、[c:610100]　[n]",
-   "en": "Anyway, that's how it is, so sorry,[n][c:610100],[n]"
+   "en": "Anyway, that's how it is, so[n]sorry, [c:610100],[n]"
   },
   {
    "id": "00271b",

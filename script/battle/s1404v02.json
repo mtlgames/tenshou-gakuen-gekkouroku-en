@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "あの石・・・結界の元でしょうかね？[n]",
-   "en": "That stone... Might it be the source of the[n]barrier?[n]"
+   "en": "That stone... Might it be the source of[n]the barrier?[n]"
   },
   {
    "id": "0000a5",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "もちろん手出しは出来ませんけどね、[n]ほほほ。[n]",
-   "en": "Not that you can lay a finger on it, of course.[n]Hohoho.[n]"
+   "en": "Not that you can lay a finger on it, of[n]course. Hohoho.[n]"
   },
   {
    "id": "000112",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "と、とにかく、結界を作り出している[n]石を優先して破壊しましょう。[n]",
-   "en": "A-Anyway, let's concentrate on destroying[n]the stones that are creating the barrier.[n]"
+   "en": "A-Anyway, let's concentrate on destroying[n]the stone that's creating the barrier.[n]"
   },
   {
    "id": "0004fc",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんだか、悲鳴みたいにも聞こえる。[n]イヤな感じ。[n]",
-   "en": "It almost sounds like screaming. I don't like[n]it.[n]"
+   "en": "It almost sounds like screaming. I don't[n]like it.[n]"
   },
   {
    "id": "000706",

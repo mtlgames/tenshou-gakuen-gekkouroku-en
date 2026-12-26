@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "ＳＧコースの生徒さんか。[n]優秀なんだね。[n]",
-   "en": "A student in the SG course? You must be very[n]gifted.[n]"
+   "en": "A student in the SG course? You must be[n]very gifted.[n]"
   },
   {
    "id": "0001ae",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "ちゃんと真面目に教官やってる？[n]",
-   "en": "Are they taking their jobs as instructors[n]seriously?[n]"
+   "en": "Are they taking their jobs as[n]instructors seriously?[n]"
   },
   {
    "id": "000305",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "不安をあおる言い方だねえ・・[n]",
-   "en": "Dear me, that does not put one's mind at[n]ease...[n]"
+   "en": "Dear me, that does not put one's mind[n]at ease...[n]"
   },
   {
    "id": "0003b0",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "こっちはわりと頼れるのよね。[n]",
-   "en": "but ours are actually pretty dependable, you[n]know![n]"
+   "en": "but ours are actually pretty dependable,[n]you know![n]"
   },
   {
    "id": "00041f",
@@ -160,14 +160,14 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "[r:4:いなみあすか]伊波飛鳥。あの学年の子らの中でも[n]飛び抜けていたわ。[n]",
-   "en": "Asuka Inami. Even among the kids of that[n]year, he was head and shoulders above the[n]rest.[n]"
+   "en": "Asuka Inami. Even among the kids of that[n]year, he was head and shoulders above[n]the rest.[n]"
   },
   {
    "id": "0005a3",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "でも、六年前に天照郷を飛び出したきり[n]音沙汰なしなのよね・・[n]",
-   "en": "But he up and left Tenshou Village six years[n]ago, and we haven't heard a peep from him[n]since...[n]"
+   "en": "But he up and left Tenshou Village six[n]years ago, and we haven't heard a peep[n]from him since...[n]"
   },
   {
    "id": "0005f6",

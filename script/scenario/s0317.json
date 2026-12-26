@@ -55,14 +55,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、いいや。[n]まずは柔軟体操からな、[c:610100]。[n]",
-   "en": "Eh, whatever. Warm-ups first,[n][c:610100].[n]"
+   "en": "Eh, whatever. Warm-ups[n]first, [c:610100].[n]"
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、[n]ちょっと身体固いんじゃないのか？[n]",
-   "en": "[c:610100], dude, aren't you kinda[n]stiff?[n]"
+   "en": "[c:610100], dude, aren't you[n]kinda stiff?[n]"
   },
   {
    "id": "00027a",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、授業終了。[n]練習に行くぞ、[c:610100]。[n]",
-   "en": "All right, class is over! Let's go practice,[n][c:610100]![n]"
+   "en": "All right, class is over! Let's go[n]practice, [c:610100]![n]"
   },
   {
    "id": "00050d",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は、無事に終わればそれでいいよ。[n]",
-   "en": "I'll be content if we get through it in one[n]piece.[n]"
+   "en": "I'll be content if we get through it in[n]one piece.[n]"
   },
   {
    "id": "000621",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、今日は実戦練習をするぞ。[n]",
-   "en": "Okay! Today we practice like it's the real[n]thing![n]"
+   "en": "Okay! Today we practice like it's the[n]real thing![n]"
   },
   {
    "id": "000657",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほら、ふざけてないで、練習スタート！[n]",
-   "en": "C'mon, quit messing around. Let's get[n]practicing![n]"
+   "en": "C'mon, quit messing around. Let's[n]get practicing![n]"
   },
   {
    "id": "00093f",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さぁさぁ、そんなことより、[n]練習をはじめるぞ。[n]",
-   "en": "C'mon, c'mon, forget about that. Let's get[n]practicing![n]"
+   "en": "C'mon, c'mon, forget about that. Let's[n]get practicing![n]"
   },
   {
    "id": "000d95",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さぁ、立つんだ。[n]立って、練習だ、[c:610100]。[n]",
-   "en": "Now, on your feet! On your feet, and practice,[n][c:610100]![n]"
+   "en": "Now, on your feet! On your feet, and[n]practice, [c:610100]![n]"
   },
   {
    "id": "00101f",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そしてパンの所まで走っていったら[n]手を使わずジャンプして[n]",
-   "en": "Then when you get to the bread, you jump, no[n]hands,[n]"
+   "en": "Then when you get to the bread, you jump,[n]no hands,[n]"
   },
   {
    "id": "0010f5",

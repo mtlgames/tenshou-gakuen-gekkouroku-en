@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "カメラのバッテリーが[n]どこかへ消えてしまった。[n]",
-   "en": "The camera's battery has vanished without a[n]trace![n]"
+   "en": "The camera's battery has vanished without[n]a trace![n]"
   },
   {
    "id": "00010c",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わかりました。探しましょう、[n][c:610800]。[n]",
-   "en": "Understood. Let us look for it,[n][c:610800].[n]"
+   "en": "Understood. Let us look for[n]it, [c:610800].[n]"
   },
   {
    "id": "00019a",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "この部屋、もう少し[n]片づけた方がいいと思います。[n]",
-   "en": "I think this room should be cleaned up a little[n]more.[n]"
+   "en": "I think this room should be cleaned up a[n]little more.[n]"
   },
   {
    "id": "000310",

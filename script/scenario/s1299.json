@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "sei",
    "jp": "いいね。はい、お二人さん。[n]ごあんなーい。[n]",
-   "en": "That's the spirit! Okay, party of two, right this[n]waaay![n]"
+   "en": "That's the spirit! Okay, party of two, right[n]this waaay![n]"
   },
   {
    "id": "00012c",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "これが完成図です[n]絵柄を覚えてください[n]",
-   "en": "This is the finished picture. Memorize the[n]design.[n]"
+   "en": "This is the finished picture. Memorize[n]the design.[n]"
   },
   {
    "id": "00019b",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "スタートボタンでリタイア[n]セレクトボタンで完成絵表示[n]",
-   "en": "START button: Give up[n]SELECT button: Show the finished picture[n]"
+   "en": "START button: Give up SELECT button: Show[n]the finished picture[n]"
   },
   {
    "id": "000244",

@@ -48,14 +48,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "これあったらいいな、[n]って思うものとか・・[n]",
-   "en": "Like, something you think it'd be nice to[n]have...[n]"
+   "en": "Like, something you think it'd be nice[n]to have...[n]"
   },
   {
    "id": "0001a8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "強いてあげれば、[r:3:めくぎぬ]目釘抜きが[n]必要だな。[n]",
-   "en": "If I had to name something, I need a mekugi[n]remover.[n]"
+   "en": "If I had to name something, I need a[n]mekugi remover.[n]"
   },
   {
    "id": "0001f4",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっか。[n]目釘抜きをご所望だったな。[n]",
-   "en": "Cool. The man wants a mekugi remover,[n]right?[n]"
+   "en": "Cool. The man wants a mekugi[n]remover, right?[n]"
   },
   {
    "id": "0003c6",

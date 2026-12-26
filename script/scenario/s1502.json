@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ばっちりプログラムも組んでおいたし[n]特別カリキュラムも予定している。[n]",
-   "en": "I've got a perfect little program all lined up,[n]and there's a special curriculum on the way,[n]too.[n]"
+   "en": "I've got a perfect little program all lined[n]up, and there's a special curriculum on the[n]way, too.[n]"
   },
   {
    "id": "0003d0",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、そんなに喜んでくれるの。[n]ありがとう。[n]",
-   "en": "Oh my, are you that happy for me? Thank[n]you.[n]"
+   "en": "Oh my, are you that happy for me?[n]Thank you.[n]"
   },
   {
    "id": "000832",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、ヒドイわねぇ。[n]ズルじゃないわよ。[n]",
-   "en": "Oh, how mean of you. I didn't cheat, you[n]know.[n]"
+   "en": "Oh, how mean of you. I didn't cheat,[n]you know.[n]"
   },
   {
    "id": "0008f8",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、ツレないわねぇ。[n]ズルじゃないわよ。[n]",
-   "en": "Oh, how cold you are. I didn't cheat, you[n]know.[n]"
+   "en": "Oh, how cold you are. I didn't cheat,[n]you know.[n]"
   },
   {
    "id": "000976",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あらぁ、[c:610500]もわたしのこと[n]疑ってるの？[n]",
-   "en": "Oh dear, do you suspect me too,[n][c:610500]?[n]"
+   "en": "Oh dear, do you suspect me[n]too, [c:610500]?[n]"
   },
   {
    "id": "0009f4",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "おつかれさまです、[c:610800]。[n]",
-   "en": "Thank you for your hard work,[n][c:610800].[n]"
+   "en": "Thank you for your hard[n]work, [c:610800].[n]"
   },
   {
    "id": "000b2d",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いきなり何言ってるのよ。[n]",
-   "en": "Where did that come from all of a sudden?[n]"
+   "en": "Wh-What do you mean, you love me? Where[n]did that come from!?[n]"
   },
   {
    "id": "000c39",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まったく、[c:610300]は何がそんなに[n]うれしいのよ。[n]",
-   "en": "Honestly, what are you so happy about,[n][c:610300]?[n]"
+   "en": "Honestly, what are you so happy[n]about, [c:610300]?[n]"
   },
   {
    "id": "000e40",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょ、ちょっとダイエットが必要って[n]どういう意味よ！[n]",
-   "en": "Wh-What do you mean, I need to go on a[n]diet!?[n]"
+   "en": "Wh-What do you mean, I need to go on[n]a diet!?[n]"
   },
   {
    "id": "001038",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから、そんな目で見ないでくれる[n][c:610300]。[n]",
-   "en": "So would you stop looking at me like that,[n][c:610300]?[n]"
+   "en": "So would you stop looking at me like[n]that, [c:610300]?[n]"
   },
   {
    "id": "00112b",

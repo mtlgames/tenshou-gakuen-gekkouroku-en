@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "これが天照館の男子寮、[n][r:3:けいせつりょう]蛍雪寮だ。[n]",
-   "en": "This is the Tenshoukan boys' dorm, Keisetsu[n]Dorm.[n]"
+   "en": "This is the Tenshoukan boys' dorm,[n]Keisetsu Dorm.[n]"
   },
   {
    "id": "000068",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]は、[n]どっちの寮が好き？[n]",
-   "en": "Which dorm do you like better,[n][c:610600]?[n]"
+   "en": "Which dorm do you like[n]better, [c:610600]?[n]"
   },
   {
    "id": "00023e",

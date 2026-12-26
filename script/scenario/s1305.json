@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "本格的に襲ってくるんはこれからなんか、[n]それとも天照郷の結界を恐れとんのか。[n]",
-   "en": "So are they fixin' to attack for real later on?[n]Or are they scared of Tenshou Village's[n]barrier?[n]"
+   "en": "So are they fixin' to attack for real later[n]on? Or are they scared of Tenshou[n]Village's barrier?[n]"
   },
   {
    "id": "000337",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "部屋を準備しておいたので、こちらへ[n]どうぞ。[n]",
-   "en": "We have prepared a room for you. This way,[n]please.[n]"
+   "en": "We have prepared a room for you. This[n]way, please.[n]"
   },
   {
    "id": "0003b8",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "天照郷は旧家が多くて、それぞれの家の[n]当主様が集まった会議の中で相談して[n]",
-   "en": "Tenshou Village has a lot of old families, and[n]the heads of all of them get together in a[n]council[n]"
+   "en": "Tenshou Village has a lot of old families,[n]and the heads of all of them get together in[n]a council[n]"
   },
   {
    "id": "0004fe",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "インスタントコーヒーとは[n]違うんですね。[n]",
-   "en": "So it is not done the same way as instant[n]coffee.[n]"
+   "en": "So it is not done the same way as[n]instant coffee.[n]"
   },
   {
    "id": "00076a",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーん。じゃあ天照郷の中を案内するよ。[n]",
-   "en": "Huh. Then I'll show you guys around Tenshou[n]Village.[n]"
+   "en": "Huh. Then I'll show you guys around[n]Tenshou Village.[n]"
   },
   {
    "id": "000885",

@@ -5,13 +5,13 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "情報画面用相性値[n]①相性値ランキング[n]",
-   "en": "Briefing Screen (Affinity)[n]1. Affinity Rankings[n]"
+   "en": "Briefing Screen (Affinity) 1. Affinity Rankings[n]"
   },
   {
    "id": "000041",
    "kind": "dlg",
    "jp": "【操作】Ｌ１ボタン⇔Ｒ１ボタン[n]キャラ選択[n]",
-   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
+   "en": "Controls: L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "000078",

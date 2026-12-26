@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "わたし、ここの宮司を務める、[n][r:3:みかどりか]帝梨訶。[n]",
-   "en": "I'm the head priestess of this shrine, Rika[n]Mikado.[n]"
+   "en": "I'm the head priestess of this shrine,[n]Rika Mikado.[n]"
   },
   {
    "id": "000099",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "少し荒っぽいけど、[n]我慢してね。[n]",
-   "en": "This will be a little rough, but bear with me,[n]okay?[n]"
+   "en": "This will be a little rough, but bear with[n]me, okay?[n]"
   },
   {
    "id": "00018d",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "ではここの説明をするわね。[n]よく聞いて。[n]",
-   "en": "Now, let me explain this place to you. Listen[n]closely.[n]"
+   "en": "Now, let me explain this place to you.[n]Listen closely.[n]"
   },
   {
    "id": "00033a",

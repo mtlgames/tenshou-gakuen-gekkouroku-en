@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "やあ、[n][c:610f00]もひなたぼっこ？[n]",
-   "en": "Hi. Are you out basking in the sun too,[n][c:610f00]?[n]"
+   "en": "Hi. Are you out basking in the sun[n]too, [c:610f00]?[n]"
   },
   {
    "id": "00004f",
@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ｚｚｚｚｚ・・・[n]むにゃ・・・むぅ・・・・[n]",
-   "en": "Zzzzz...[n]Mumble... mmm...[n]"
+   "en": "Zzzzz... Mumble... mmm...[n]"
   },
   {
    "id": "000236",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・ちくわ・・・[n]・・・だいこん・・・・[n]",
-   "en": "...Fish cakes...[n]...Daikon...[n]"
+   "en": "...Fish cakes... ...Daikon...[n]"
   },
   {
    "id": "000277",

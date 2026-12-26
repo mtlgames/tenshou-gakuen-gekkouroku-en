@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "どこまで信じられる話かは[n]分からないけど。[n]",
-   "en": "...so I cannot say how far the tale is to be[n]believed.[n]"
+   "en": "...so I cannot say how far the tale is to[n]be believed.[n]"
   },
   {
    "id": "0001a8",
    "kind": "dlg",
    "speaker": "him",
    "jp": "魂神と心を通い合わせる？[n]魂神が意識を持っているということ？[n]",
-   "en": "Communed with his tamagami? Are you[n]saying that the tamagami has a mind of its[n]own?[n]"
+   "en": "Communed with his tamagami? Are you[n]saying that the tamagami has a mind of[n]its own?[n]"
   },
   {
    "id": "0001fb",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "魂神は[r:6:セルフイメージ]自分自身の姿が映し出されたもの。[n]",
-   "en": "A tamagami is a projection of one's own[n]self-image.[n]"
+   "en": "A tamagami is a reflection of your own self.[n]"
   },
   {
    "id": "000297",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もともと本家の考えを別家が持ち出した[n]だけの話ですもの、同じで当たり前よ。[n]",
-   "en": "It was the main house's idea, and a branch[n]merely made off with it. Naturally it is the[n]same.[n]"
+   "en": "It was the main house's idea, and a[n]branch merely made off with it. Naturally[n]it is the same.[n]"
   },
   {
    "id": "0003d0",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]もやや混乱している所が[n]ありましたが、大体はその通りです。[n]",
-   "en": "[c:610c00] was a little confused[n]on some points, but that's more or less how it[n]was.[n]"
+   "en": "[c:610c00] was a little confused[n]on some points, but that's more or less how[n]it was.[n]"
   },
   {
    "id": "000502",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それがきっかけで今まで存在した心理的[n]なカギが外れたということかしら？[n]",
-   "en": "Might that have been what released some[n]mental block that had been in place until[n]then?[n]"
+   "en": "Might that have been what released[n]some mental block that had been in[n]place until then?[n]"
   },
   {
    "id": "000673",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "時に、自分ではない過去の誰かの[n]記憶を持つ者が現れる。[n]",
-   "en": "Now and then there appears someone with[n]the memories of another, someone from the[n]past.[n]"
+   "en": "Now and then there appears someone with[n]the memories of another, someone from[n]the past.[n]"
   },
   {
    "id": "00099f",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "仏教で言う輪廻転生に近い考えですわね。[n]",
-   "en": "It resembles the Buddhist idea of the cycle of[n]rebirth.[n]"
+   "en": "It resembles the Buddhist idea of the cycle[n]of rebirth.[n]"
   },
   {
    "id": "000a2e",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "そして、全ての生きとし生けるものが[n]あまねく魂を持ち、[n]",
-   "en": "And if every living thing under the sun has a[n]soul...[n]"
+   "en": "And if every living thing under the sun has[n]a soul...[n]"
   },
   {
    "id": "000b44",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "人と天魔が同じものと？[n]",
-   "en": "You mean that humans and tenma are the[n]same?[n]"
+   "en": "You mean that humans and tenma are[n]the same?[n]"
   },
   {
    "id": "000bf1",

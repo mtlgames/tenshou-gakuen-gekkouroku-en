@@ -97,14 +97,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "練習も今日で最後だから、[n]タイム計ってみようか。[n]",
-   "en": "Since it's our last practice, why don't we time[n]ourselves?[n]"
+   "en": "Since it's our last practice, why don't we[n]time ourselves?[n]"
   },
   {
    "id": "00036e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、そうだね。ミッチー光ペアと[n][c:610600]由紀ちゃんペアで競争ね。[n]",
-   "en": "Ooh, good idea! It's Team Mitchy and Hikaru[n]versus Team [c:610600] and[n]Yuki-chan![n]"
+   "en": "Ooh, good idea! It's Team Mitchy and[n]Hikaru versus Team [c:610600][n]and Yuki-chan![n]"
   },
   {
    "id": "0003c5",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう・・・[n]ちゃんとわかってるのかなぁ・・・[n]",
-   "en": "Honestly... I wonder if you really get it...[n]"
+   "en": "Honestly... You do know I only meant the[n]race, right...?[n]"
   },
   {
    "id": "0005a1",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、そんなにいらない？[n]アイス、嫌い？[n]",
-   "en": "Huh, that's too many? Don't you like ice[n]cream?[n]"
+   "en": "Huh, that's too many? Don't you like[n]ice cream?[n]"
   },
   {
    "id": "0006ec",
@@ -223,14 +223,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。[n]まずは、これを勝って、アイスゲット！[n]",
-   "en": "Mm-hmm. First we win this, and get our ice[n]cream![n]"
+   "en": "Mm-hmm. First we win this, and get our[n]ice cream![n]"
   },
   {
    "id": "000772",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もちろん、明日も一等賞を狙おうね。[n]",
-   "en": "And we'll go for first prize tomorrow too, of[n]course.[n]"
+   "en": "And we'll go for first prize tomorrow too,[n]of course.[n]"
   },
   {
    "id": "0007ac",

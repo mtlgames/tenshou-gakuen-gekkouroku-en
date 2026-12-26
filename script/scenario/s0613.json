@@ -34,21 +34,21 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あ！外！外！[n]見てー雨あがってる！[n]",
-   "en": "Oh! Outside! Outside! Loook, the rain's[n]stopped![n]"
+   "en": "Oh! Outside! Outside! Loook, the[n]rain's stopped![n]"
   },
   {
    "id": "000100",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みんな心配してるから、急ごうね！[n]",
-   "en": "Everyone will be worried about us, so let's[n]hurry![n]"
+   "en": "Everyone will be worried about us, so[n]let's hurry![n]"
   },
   {
    "id": "000138",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あ、来た来た。[n]先生たちが最後ですよー[n]",
-   "en": "Ah, here they come! Sensei, you two are the[n]last![n]"
+   "en": "Ah, here they come! Sensei, you two are[n]the last![n]"
   },
   {
    "id": "000175",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まったく、おまえってそういうの[n]奥手だからなぁ。[n]",
-   "en": "Jeez, you're always so shy about this kinda[n]stuff.[n]"
+   "en": "Jeez, you're always so shy about this[n]kinda stuff.[n]"
   },
   {
    "id": "0004f7",

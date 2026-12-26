@@ -3,6 +3,77 @@
     "sub": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7, "size": 26, "box": [20, 226, 600, 34], "color": [255, 255, 255], "outline": [20, 60, 190, 2], "glow": [40, 120, 255, 5]},
     "name": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7, "size": 34, "box": [20, 382, 600, 46], "color": [255, 255, 255], "outline": [10, 0, 10, 3]}
   },
+  "tamagami01": {
+    "still": 84,
+    "erase": [{"box": [264, 382, 100, 24], "from": 42, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 371, 600, 46], "text": "Messenger Shiratori", "from": 40, "full": 50}]
+  },
+  "tamagami02": {
+    "still": 84,
+    "erase": [{"box": [262, 376, 114, 24], "from": 47, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 365, 600, 46], "text": "Heavenly Beast Enko", "from": 46, "full": 56}]
+  },
+  "tamagami03": {
+    "still": 84,
+    "erase": [{"box": [182, 378, 276, 24], "from": 50, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 367, 600, 46], "text": "Magician of the Abyss", "from": 46, "full": 56}]
+  },
+  "tamagami04": {
+    "still": 84,
+    "erase": [{"box": [228, 369, 184, 24], "from": 50, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 358, 600, 46], "text": "Vanishing Apostle", "from": 46, "full": 56}]
+  },
+  "tamagami05": {
+    "still": 84,
+    "erase": [{"box": [262, 369, 116, 24], "from": 48, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 358, 600, 46], "text": "Demon Wolf Ginga", "from": 46, "full": 56}]
+  },
+  "tamagami06": {
+    "still": 84,
+    "erase": [{"box": [264, 382, 114, 24], "from": 48, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 371, 600, 46], "text": "Kamaitachi Mizukaze", "from": 46, "full": 56}]
+  },
+  "tamagami07": {
+    "still": 84,
+    "text": [{"style": "name", "box": [20, 398, 600, 46], "text": "Beast God Nue", "from": 46, "full": 56}]
+  },
+  "tamagami08": {
+    "still": 84,
+    "erase": [{"box": [238, 378, 162, 24], "from": 48, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}]
+  },
+  "tamagami09": {
+    "still": 88,
+    "erase": [{"box": [268, 360, 132, 24], "from": 46, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 349, 600, 46], "text": "Heavenly Beast Enko", "from": 46, "full": 56}]
+  },
+  "tamagami10": {
+    "still": 84,
+    "erase": [{"box": [264, 369, 106, 24], "from": 50, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 358, 600, 46], "text": "Secret Butterfly Youki", "from": 46, "full": 56}]
+  },
+  "tamagami11": {
+    "still": 84,
+    "text": [{"style": "name", "box": [20, 398, 600, 46], "text": "Old Tanuki Maru", "from": 46, "full": 56}]
+  },
+  "tamagami12": {
+    "still": 84,
+    "text": [{"style": "name", "box": [20, 388, 600, 46], "text": "Spirit Hare Nami", "from": 46, "full": 56}]
+  },
+  "tamagami13": {
+    "still": 84,
+    "erase": [{"box": [262, 369, 116, 24], "from": 50, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 358, 600, 46], "text": "Demon Wolf Yamato", "from": 46, "full": 56}]
+  },
+  "tamagami14": {
+    "still": 84,
+    "erase": [{"box": [250, 369, 140, 24], "from": 46, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 358, 600, 46], "text": "Wise Owl Itetsuchi", "from": 46, "full": 56}]
+  },
+  "tamagami15": {
+    "still": 84,
+    "erase": [{"box": [228, 369, 184, 24], "from": 50, "at": 76, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [{"style": "name", "box": [20, 358, 600, 46], "text": "Hound Fuutenmaru", "from": 46, "full": 56}]
+  },
   "sojin01": {
     "erase": [{"box": [204, 384, 234, 23], "from": 194, "at": 227, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}]
   },
