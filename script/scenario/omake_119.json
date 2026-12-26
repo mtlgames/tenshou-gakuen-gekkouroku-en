@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。[n]",
-   "en": ""
+   "en": "Yes, let's see...[n]"
   },
   {
    "id": "0007a6",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000850",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それは良かった。[n]",
-   "en": ""
+   "en": "I'm glad.[n]"
   },
   {
    "id": "0008c6",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "000d73",

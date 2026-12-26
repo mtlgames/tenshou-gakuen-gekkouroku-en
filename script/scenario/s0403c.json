@@ -6,175 +6,175 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "あれえ？[n][c:600100]くんだっ！[n]",
-   "en": ""
+   "en": "Huuuh? It's [c:600100]-kun![n]"
   },
   {
    "id": "00004b",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴もね、[n]がっこうがおやすみだから、[n]",
-   "en": ""
+   "en": "Koto's school is on vacation, so guess what?[n]"
   },
   {
    "id": "000086",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "かえってきたのーーっ！[n]",
-   "en": ""
+   "en": "Koto came hooome![n]"
   },
   {
    "id": "0000b4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれ、琴姉ちゃん？[n]",
-   "en": ""
+   "en": "Huh? Koto-neechan?[n]"
   },
   {
    "id": "0000de",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "あれ～っ！？[n]亮くんっ！？[n]",
-   "en": ""
+   "en": "Whaaat!? Ryou-kun!?[n]"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わーーー、ひさしぶりーー♪[n]",
-   "en": ""
+   "en": "Yaaay, long time no seeee♪[n]"
   },
   {
    "id": "000141",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "相変わらず脳天気だねえ。[n]",
-   "en": ""
+   "en": "Still as happy-go-lucky as ever, huh?[n]"
   },
   {
    "id": "000171",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴は変わんないよっ！[n]琴は琴だもんっ！[n]",
-   "en": ""
+   "en": "Koto never changes! 'Cause Koto is Koto![n]"
   },
   {
    "id": "0001ae",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういや、[n][c:610100]に聞いたよ。[n]",
-   "en": ""
+   "en": "Oh yeah, [c:610100] told me about[n]you.[n]"
   },
   {
    "id": "0001e3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いま東京にいるんだって？[n]",
-   "en": ""
+   "en": "You're living in Tokyo now, right?[n]"
   },
   {
    "id": "000213",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "もう、なにびっくりしてるの[n][c:600100]くん？[n]",
-   "en": ""
+   "en": "Geez, why are you so surprised,[n][c:600100]-kun?[n]"
   },
   {
    "id": "000252",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴音だよっ！[r:4:さなだことね]真田琴音！[n]忘れちゃった？ひどいよぉ。[n]",
-   "en": ""
+   "en": "It's Kotone! Kotone Sanada! Did you forget?[n]You're so meeean![n]"
   },
   {
    "id": "0002ae",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ありゃ、琴姉ちゃん？[n]",
-   "en": ""
+   "en": "Whoa, Koto-neechan?[n]"
   },
   {
    "id": "0002da",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わ、亮くんっ！[n]亮くんもいるっ！[n]",
-   "en": ""
+   "en": "Wow, Ryou-kun! Ryou-kun's here too![n]"
   },
   {
    "id": "000311",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "相変わらずだねえ。[n]",
-   "en": ""
+   "en": "You haven't changed a bit, huh?[n]"
   },
   {
    "id": "00033b",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴は変わんないよっ！[n]琴は琴だもんっ。[n]",
-   "en": ""
+   "en": "Koto never changes! 'Cause Koto is Koto![n]"
   },
   {
    "id": "000378",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴ね、いま、とうきょうで、[n]だいがくせいなんだっ。[n]",
-   "en": ""
+   "en": "Guess what? Koto's a college student in Tokyo[n]now![n]"
   },
   {
    "id": "0003c1",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "知ってたあ？[n]",
-   "en": ""
+   "en": "Did you knooow?[n]"
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、マジ？[n]知らなかったな。[n]",
-   "en": ""
+   "en": "Whoa, for real? I had no idea.[n]"
   },
   {
    "id": "000418",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "琴姉ちゃんが東京で大学生かよ。[n]へぇーーーー・・・・[n]",
-   "en": ""
+   "en": "Koto-neechan, a college student in Tokyo.[n]Wooow...[n]"
   },
   {
    "id": "000463",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うん、とうきょうで[n]べんきょうしてるの。[n]",
-   "en": ""
+   "en": "Yep! Koto's studying in Tokyo![n]"
   },
   {
    "id": "0004a2",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "まいにち、けっこー、[n]大変なんだよっ！[n]",
-   "en": ""
+   "en": "Every single day! It's preeetty hard, you[n]know![n]"
   },
   {
    "id": "0004df",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うん・・・そういや琴姉ちゃん、[n]やけに成績はいいんだよな・・・[n]",
-   "en": ""
+   "en": "Yeah... Come to think of it, you always did get[n]weirdly good grades, Koto-neechan...[n]"
   },
   {
    "id": "000534",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うん、だから、[n]とうきょうでもあそんでねっ。[n]",
-   "en": ""
+   "en": "Yep! So play with Koto in Tokyo too, okay?[n]"
   },
   {
    "id": "000577",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ぜったいだよっ。[n]",
-   "en": ""
+   "en": "You have to promise![n]"
   },
   {
    "id": "0005d4",
@@ -186,13 +186,13 @@
    "id": "00062b",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "00071d",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   }
  ]
 }

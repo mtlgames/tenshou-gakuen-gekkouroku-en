@@ -6,143 +6,143 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よう[c:600000]。[n]",
-   "en": ""
+   "en": "Hey, [c:600000].[n]"
   },
   {
    "id": "00003e",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "さっきの写真、現像したぜ。[n]・・・見るか？[n]",
-   "en": ""
+   "en": "I developed that photo from before. ...Wanna[n]see?[n]"
   },
   {
    "id": "00007d",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "お前、顔に似合わずスケベだな。[n]よし、心ゆくまで堪能してくれ。[n]",
-   "en": ""
+   "en": "You're a bigger perv than you look, pal. All[n]right, feast your eyes to your heart's content.[n]"
   },
   {
    "id": "0000d2",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "今回はこれだけだ。[n]",
-   "en": ""
+   "en": "That's all I've got this time.[n]"
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "またチャンスあったら、[n]僕のミラクルフォト見せてやるよ。[n]",
-   "en": ""
+   "en": "Next time I get the chance, I'll show you[n]another of my miracle photos.[n]"
   },
   {
    "id": "00014b",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "なに、心配するな。[n]報道に人生を捧げる覚悟は出来てる。[n]",
-   "en": ""
+   "en": "Hey, don't you worry. I'm ready to give my life[n]to the news.[n]"
   },
   {
    "id": "000198",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "命がけで次のスクープを[n]入手してやるぜ・・・・！！[n]",
-   "en": ""
+   "en": "I'll put my neck on the line to get you the[n]next scoop...!![n]"
   },
   {
    "id": "0001e1",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "へ？　見ねーの？[n]・・あらまあ。[n]",
-   "en": ""
+   "en": "Huh? You don't wanna look? ...Well, well.[n]"
   },
   {
    "id": "000218",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "じゃ、いいや。[n]",
-   "en": ""
+   "en": "Fine, suit yourself.[n]"
   },
   {
    "id": "00023e",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よう[c:600000]。[n]",
-   "en": ""
+   "en": "Hey, [c:600000].[n]"
   },
   {
    "id": "000262",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "なんだ、[n]さっきの写真に未練でもあるのか？[n]",
-   "en": ""
+   "en": "What, still pining for that photo from before?[n]"
   },
   {
    "id": "0002a3",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "はは、冗談だよ。[n]",
-   "en": ""
+   "en": "Ha ha, just kidding.[n]"
   },
   {
    "id": "0002cb",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "マジメなやつだ、[n]ってのはわかったから。[n]",
-   "en": ""
+   "en": "You're the serious type. All right, I get the[n]picture.[n]"
   },
   {
    "id": "00030a",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "だが僕は、いい[r:1:え]画が撮れると[n]思ったらシャッターを切る男だ。[n]",
-   "en": ""
+   "en": "But me, when I see a good shot, I'm the kind[n]of man who hits the shutter.[n]"
   },
   {
    "id": "000364",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕の血がそうさせるんだ。[n]宿命、ってやつだな、うん。[n]",
-   "en": ""
+   "en": "It's in my blood. You could call it destiny,[n]yeah.[n]"
   },
   {
    "id": "0003af",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そんなわけで、またな。[n]",
-   "en": ""
+   "en": "So, on that note, see you around.[n]"
   },
   {
    "id": "0003dd",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "次はもっと度肝を抜くような[n]スクープをお目にかけるぜ。[n]",
-   "en": ""
+   "en": "Next time I'll show you a scoop that'll really[n]knock your socks off.[n]"
   },
   {
    "id": "000452",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "0004d4",
    "kind": "choice",
    "jp": "見る。",
-   "en": ""
+   "en": "Yes, show me."
   },
   {
    "id": "0004e0",
    "kind": "choice",
    "jp": "見ない。",
-   "en": ""
+   "en": "No, thanks."
   },
   {
    "id": "000661",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   }
  ]
 }

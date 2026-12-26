@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ちっちゃいころ、[n]いっしょに遊んだでしょ？[n]",
-   "en": ""
+   "en": "We played together when you were itty-bitty,[n]'member?[n]"
   },
   {
    "id": "0001a0",
@@ -76,21 +76,21 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "そうだよっ、うんうんっ！[n]",
-   "en": ""
+   "en": "That's right! Yup, yup![n]"
   },
   {
    "id": "00026e",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴と[c:600100]くんは[n]おともだちだもんねっ。[n]",
-   "en": ""
+   "en": "Koto and [c:600100]-kun are friends,[n]aren't we![n]"
   },
   {
    "id": "0002ad",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴もうれしいよっ！[n]",
-   "en": ""
+   "en": "Koto's happy too![n]"
   },
   {
    "id": "0002d7",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "にゃはははっ！[n]",
-   "en": ""
+   "en": "Nyahahaha![n]"
   },
   {
    "id": "0003be",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ほんとはうれしいくせにっ！[n]",
-   "en": ""
+   "en": "You're really happy, though! Koto can tell![n]"
   },
   {
    "id": "000472",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ほんとはうれしいくせにっ！[n]",
-   "en": ""
+   "en": "You're really happy, though! Koto can tell![n]"
   },
   {
    "id": "000518",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ほんとはうれしいくせにっ！[n]",
-   "en": ""
+   "en": "You're really happy, though! Koto can tell![n]"
   },
   {
    "id": "0005b1",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "だからとうきょうにいるの！[n]",
-   "en": ""
+   "en": "That's why Koto's in Tokyo![n]"
   },
   {
    "id": "00064f",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "やったーー！[n]",
-   "en": ""
+   "en": "Hooraaay![n]"
   },
   {
    "id": "0006ad",
@@ -621,31 +621,31 @@
    "id": "001394",
    "kind": "place",
    "jp": "月島マリンパーク",
-   "en": ""
+   "en": "Marine Park"
   },
   {
    "id": "0013d0",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001456",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "00147f",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001755",
    "kind": "place",
    "jp": "月島マリンパーク",
-   "en": ""
+   "en": "Marine Park"
   },
   {
    "id": "001934",

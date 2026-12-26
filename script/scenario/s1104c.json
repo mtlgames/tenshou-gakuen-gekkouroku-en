@@ -167,21 +167,21 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "ぶーぶー言わないの。[n]",
-   "en": ""
+   "en": "No bellyaching.[n]"
   },
   {
    "id": "0005a4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "てなわけで、[n]今日もがんばってきなさい！[n]",
-   "en": ""
+   "en": "So with that said, get out there and give it all[n]you've got today too![n]"
   },
   {
    "id": "0005e3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "以上！[n]",
-   "en": ""
+   "en": "That's all![n]"
   },
   {
    "id": "000601",
@@ -446,7 +446,7 @@
    "id": "000ef3",
    "kind": "place",
    "jp": "六本木ヒルズ",
-   "en": ""
+   "en": "Roppongi Hills"
   }
  ]
 }

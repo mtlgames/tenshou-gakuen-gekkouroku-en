@@ -6,104 +6,104 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん？[n]どうした[c:611000]、[n]",
-   "en": ""
+   "en": "Hm? What is it, [c:611000]?[n]"
   },
   {
    "id": "000047",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "さっそくインスピレーションでも[n]湧いたか？[n]",
-   "en": ""
+   "en": "Has inspiration struck you already?[n]"
   },
   {
    "id": "000088",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なに、違う？[n]じゃあ、なんの用だ？[n]",
-   "en": ""
+   "en": "What, it hasn't? Then what brings you here?[n]"
   },
   {
    "id": "0000c1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "用事などない、だと？[n]",
-   "en": ""
+   "en": "Nothing at all, you say?[n]"
   },
   {
    "id": "0000ed",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なるほど・・・・・[n]",
-   "en": ""
+   "en": "I see...[n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "どうやらおれが見込んだ以上の男の[n]ようだな、お前は。[n]",
-   "en": ""
+   "en": "It would seem you are an even greater man[n]than I took you for.[n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "予測のつかない行動は[n]予測のつかない展開を引き起こす。[n]",
-   "en": ""
+   "en": "Unpredictable actions give rise to[n]unpredictable developments![n]"
   },
   {
    "id": "0001af",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "観客はお前の物語の[r:1:とりこ]虜に[n]なるだろう。[n]",
-   "en": ""
+   "en": "The audience will be captivated by your story.[n]"
   },
   {
    "id": "0001f7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "期待しているぞ、[c:611000]。[n]",
-   "en": ""
+   "en": "I expect great things of you,[n][c:611000].[n]"
   },
   {
    "id": "000227",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんならいまからここで[n]",
-   "en": ""
+   "en": "Why, we could even hold it here and now.[n]"
   },
   {
    "id": "000255",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "オールナイト名作上映会でも[n]開催するか？[n]",
-   "en": ""
+   "en": "An all-night screening of the great[n]masterpieces! What do you say?[n]"
   },
   {
    "id": "000294",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おれはいっこうに構わないが・・[n]",
-   "en": ""
+   "en": "I, for one, would not mind in the least...[n]"
   },
   {
    "id": "0002ca",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そうか、急ぎの用事があるのか。[n]",
-   "en": ""
+   "en": "I see, you have urgent business.[n]"
   },
   {
    "id": "000300",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なら仕方がない。[n]あぁ、また来いよ。じゃあな。[n]",
-   "en": ""
+   "en": "Then there's nothing for it. Yes, come again.[n]Farewell.[n]"
   },
   {
    "id": "00036e",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   }
  ]
 }

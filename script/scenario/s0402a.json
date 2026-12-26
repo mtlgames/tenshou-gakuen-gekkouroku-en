@@ -6,231 +6,231 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここも相変わらずだな。[n]時間が止まってるみたいだ。[n]",
-   "en": ""
+   "en": "This place never changes either. It's like time[n]just stopped.[n]"
   },
   {
    "id": "000063",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "天照郷は世間と隔絶していなければ[n]なりませんから。[n]",
-   "en": ""
+   "en": "Tenshou Village has to stay cut off from the[n]rest of the world, you see.[n]"
   },
   {
    "id": "0000ac",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "時の[r:2:すいい]推移はゆるやかです。[n]",
-   "en": ""
+   "en": "Time passes gently here.[n]"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あの、[c:610a00]、[n]",
-   "en": ""
+   "en": "Um, [c:610a00]?[n]"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "東京の人には、[n]天照郷って変に見えるんですか？[n]",
-   "en": ""
+   "en": "Does Tenshou Village seem weird to people[n]from Tokyo?[n]"
   },
   {
    "id": "000154",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "僕はここが普通だと[n]思うんですけど。[n]",
-   "en": ""
+   "en": "To me, this is what's normal, though.[n]"
   },
   {
    "id": "00018f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "な、なんですか先輩！[n]",
-   "en": ""
+   "en": "Wh-What are you saying, senpai!?[n]"
   },
   {
    "id": "0001bb",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "へ、変な冗談やめてください！[n]びっくりするじゃないですか。[n]",
-   "en": ""
+   "en": "P-Please don't make weird jokes like that![n]You really startled me![n]"
   },
   {
    "id": "00020c",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "えぇ、はい、[n]",
-   "en": ""
+   "en": "Um, yes, okay.[n]"
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "先輩もここが好きなのは[n]わかりましたから・・[n]",
-   "en": ""
+   "en": "I get it, you love this place too, senpai...[n]"
   },
   {
    "id": "000273",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょっと口調と目線が[n]気になっただけです。[n]",
-   "en": ""
+   "en": "It was just the way you said it, and that look[n]in your eyes...[n]"
   },
   {
    "id": "0002b4",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そうですよね。[n]ここ、いいとこですよね。[n]",
-   "en": ""
+   "en": "It really is, isn't it? This is such a nice place![n]"
   },
   {
    "id": "0002f3",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ですよね。僕もこういう、[n]のどかなところにいるの好きです。[n]",
-   "en": ""
+   "en": "I know, right? I love being somewhere[n]peaceful like this, too![n]"
   },
   {
    "id": "000344",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そうですよね。[n]ここ、いいとこですよね。[n]",
-   "en": ""
+   "en": "It really is, isn't it? This is such a nice place![n]"
   },
   {
    "id": "000383",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "わ、な、なんですか突然！[n]",
-   "en": ""
+   "en": "Waah! Wh-What's this all of a sudden!?[n]"
   },
   {
    "id": "0003b3",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そ、そんなおかしな[n]質問しました？[n]",
-   "en": ""
+   "en": "W-Was that such a strange question?[n]"
   },
   {
    "id": "0003ec",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "・・・・いえ、うん、そりゃあ、[n]",
-   "en": ""
+   "en": "...No, well, okay, I mean, sure,[n]"
   },
   {
    "id": "000422",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "天照郷は変わってるかも[n]しれないですけど、[n]",
-   "en": ""
+   "en": "maybe Tenshou Village is a bit different,[n]"
   },
   {
    "id": "000463",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "怒らなくても・・・[n]",
-   "en": ""
+   "en": "but you don't have to get maaad...[n]"
   },
   {
    "id": "00048d",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "・・・・そうですか。[n]",
-   "en": ""
+   "en": "...Oh. I see.[n]"
   },
   {
    "id": "0004b9",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[c:610a00]、[n]もう東京の人になっちゃったんですね。[n]",
-   "en": ""
+   "en": "[c:610a00], you've already turned[n]into a Tokyo person, haven't you?[n]"
   },
   {
    "id": "0004fb",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "でも、僕はここが好きです。[n]",
-   "en": ""
+   "en": "But I love it here![n]"
   },
   {
    "id": "00052d",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "え・・・違うんですか？[n]",
-   "en": ""
+   "en": "Huh...? Am I wrong?[n]"
   },
   {
    "id": "00055b",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "・・・・・・そうですか。[n]",
-   "en": ""
+   "en": "......Oh. I see.[n]"
   },
   {
    "id": "00058b",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "でも、僕はここが好きです。[n]ちょっとくらい変わってても・・[n]",
-   "en": ""
+   "en": "But I love it here! Even if it is a little[n]different...[n]"
   },
   {
    "id": "0005dc",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "え・・・そうなんですか？[n]",
-   "en": ""
+   "en": "Huh...? Is that so?[n]"
   },
   {
    "id": "00060c",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "・・・・・でも、[n]僕はここが好きです。[n]",
-   "en": ""
+   "en": "......But I love it here![n]"
   },
   {
    "id": "000649",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょっとくらい変わってても・・[n]",
-   "en": ""
+   "en": "Even if it is a little different...[n]"
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それぞれの場所には、[n]それぞれの特色があります。[n]",
-   "en": ""
+   "en": "Every place has its own character.[n]"
   },
   {
    "id": "0006c6",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そこに優劣はありません。[n]",
-   "en": ""
+   "en": "None of them is better or worse than another.[n]"
   },
   {
    "id": "0006f6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうそう。東京にいると時々、[n]ここの自然が恋しくなるよ、おれも。[n]",
-   "en": ""
+   "en": "Yeah, exactly. When I'm in Tokyo, sometimes[n]I really start missing all the nature here.[n]"
   },
   {
    "id": "00074d",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ですよね、うん。[n]",
-   "en": ""
+   "en": "Right? Yeah![n]"
   },
   {
    "id": "000775",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "普通とか変とか、[n]気にしなくていいですよね。[n]",
-   "en": ""
+   "en": "Normal or weird, there's no need to worry[n]about it, is there?[n]"
   },
   {
    "id": "0007f9",

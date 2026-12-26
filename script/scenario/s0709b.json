@@ -6,137 +6,137 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "最近、ますます[n]お忙しいご様子ですね。[n]",
-   "en": ""
+   "en": "You seem to be busier than ever of late.[n]"
   },
   {
    "id": "000057",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "私に出来ることがありましたら、[n]どうかご遠慮なく申しつけください。[n]",
-   "en": ""
+   "en": "If there is anything at all that I can do, please[n]do not hesitate to ask it of me.[n]"
   },
   {
    "id": "0000b0",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "出来うる限り力になりますので。[n]",
-   "en": ""
+   "en": "I shall be of service to the very best of my[n]ability.[n]"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あ、あの、[n]決してそういう意味では・・[n]",
-   "en": ""
+   "en": "U-Um, I most certainly did not mean it in that[n]sense...[n]"
   },
   {
    "id": "000123",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "はい。お役に立てることが[n]うれしいです。[n]",
-   "en": ""
+   "en": "Yes. It makes me happy to be able to be of use[n]to you.[n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "喜んでいただけますと、[n]私もうれしく思います。[n]",
-   "en": ""
+   "en": "If it pleases you, then I am most pleased as[n]well.[n]"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "はい。お役に立てること、[n]うれしく思います。[n]",
-   "en": ""
+   "en": "Yes. I am most happy to be able to be of use[n]to you.[n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・申し訳ありません。[n]出過ぎた真似をしてしまいました。[n]",
-   "en": ""
+   "en": "...I am most terribly sorry. That was very[n]forward of me.[n]"
   },
   {
    "id": "000239",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・申し訳ありません。[n]出過ぎた真似をしてしまいました。[n]",
-   "en": ""
+   "en": "...I am most terribly sorry. That was very[n]forward of me.[n]"
   },
   {
    "id": "000288",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・申し訳ありません。[n]出過ぎた真似をしてしまいました。[n]",
-   "en": ""
+   "en": "...I am most terribly sorry. That was very[n]forward of me.[n]"
   },
   {
    "id": "0002d7",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・申し訳ありません。[n]出過ぎた真似をしてしまいました。[n]",
-   "en": ""
+   "en": "...I am most terribly sorry. That was very[n]forward of me.[n]"
   },
   {
    "id": "000326",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あの、これ、例の大福・・です。[n]小腹が空いたときなどにどうぞ。[n]",
-   "en": ""
+   "en": "Um, these are... the usual daifuku. Please[n]have them when you feel a little hungry.[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "大福ばかりですみません。[n]私の好みなもので・・[n]",
-   "en": ""
+   "en": "I do apologize that it is always daifuku. They[n]happen to be a favorite of mine...[n]"
   },
   {
    "id": "0003c0",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "はい、ではお気を付けて[n]行ってらっしゃいませ。[n]",
-   "en": ""
+   "en": "Yes, then please take care, and have a safe[n]trip.[n]"
   },
   {
    "id": "000405",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "皆様の無事を[n]お祈りいたしております。[n]",
-   "en": ""
+   "en": "I shall be praying for everyone's safe return.[n]"
   },
   {
    "id": "000442",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "はい。お怪我などなさらないよう、[n]",
-   "en": ""
+   "en": "Yes. I do hope that you will not come to any[n]harm.[n]"
   },
   {
    "id": "00047a",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "どうかお気を付けて[n]行ってらっしゃいませ。[n]",
-   "en": ""
+   "en": "Please do take care, and have a safe trip.[n]"
   },
   {
    "id": "0004d4",
    "kind": "place",
    "jp": "売店",
-   "en": ""
+   "en": "School Store"
   },
   {
    "id": "00053f",
    "kind": "dlg",
    "jp": "いらっしゃいませ。[n]",
-   "en": ""
+   "en": "Welcome.[n]"
   },
   {
    "id": "00071f",
    "kind": "dlg",
    "jp": "ありがとうございました。[n]",
-   "en": ""
+   "en": "Thank you very much.[n]"
   }
  ]
 }

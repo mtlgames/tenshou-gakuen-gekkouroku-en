@@ -6,164 +6,164 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "東京はどう？[n]好きになれそう？[n]",
-   "en": ""
+   "en": "How's Tokyo? Do you think you like it here?[n]"
   },
   {
    "id": "00004d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そう。良かった。[n]わたしも実は田舎の人なの。[n]",
-   "en": ""
+   "en": "Yeah? That's good. I'm actually from the[n]country too, you know.[n]"
   },
   {
    "id": "000090",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "来たばかりの頃は慣れなかったな。[n]",
-   "en": ""
+   "en": "It took me a while to get used to it when I[n]first came.[n]"
   },
   {
    "id": "0000c8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いまはもう大丈夫。[n]",
-   "en": ""
+   "en": "I'm fine now, though.[n]"
   },
   {
    "id": "0000f2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "田舎も好きだし、[n]ここも好きだよ。[n]",
-   "en": ""
+   "en": "I like the country, and I like it here too.[n]"
   },
   {
    "id": "00012b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、[n]周りの人もいい人だし。[n]",
-   "en": ""
+   "en": "Mm-hmm, and the people around me are[n]nice.[n]"
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ほんと、恵まれてるよ、うん。[n]",
-   "en": ""
+   "en": "I've really been lucky. Yeah.[n]"
   },
   {
    "id": "000194",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そう・・・[n]うん、気持ちはわかる。[n]",
-   "en": ""
+   "en": "Oh... Yeah, I know how you feel.[n]"
   },
   {
    "id": "0001cd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしも田舎の人だから。[n]",
-   "en": ""
+   "en": "I'm from the country too, after all.[n]"
   },
   {
    "id": "0001fd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "来たばかりの頃は全然慣れなくて、[n]困ったりしたけど、[n]",
-   "en": ""
+   "en": "When I first came, I couldn't get used to it at[n]all, and I had kind of a hard time,[n]"
   },
   {
    "id": "000248",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いまはもう平気。[n]",
-   "en": ""
+   "en": "but I'm okay now.[n]"
   },
   {
    "id": "000270",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]も[n]早く慣れるといいね・・[n]",
-   "en": ""
+   "en": "I hope you get used to it soon too,[n][c:610f00]...[n]"
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうしたらきっと、[n]ここが好きになれると思う。[n]",
-   "en": ""
+   "en": "Once you do, I'm sure you'll get to like it[n]here.[n]"
   },
   {
    "id": "0002e9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そう・・[n]来たばかりだもんね。[n]",
-   "en": ""
+   "en": "I see... I guess you did only just get here.[n]"
   },
   {
    "id": "00031e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まだよくわかんないよね。[n]",
-   "en": ""
+   "en": "It's too soon to really tell, isn't it?[n]"
   },
   {
    "id": "00034e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そのうち、好きになってくれると[n]うれしいな。[n]",
-   "en": ""
+   "en": "I'd be happy if you came to like it one of these[n]days.[n]"
   },
   {
    "id": "000391",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、わたしも田舎の人だけど、[n]この街も好きになったよ。[n]",
-   "en": ""
+   "en": "Mm-hmm, I'm from the country, but I've come[n]to like this town too.[n]"
   },
   {
    "id": "0003e0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いまじゃ、向うと変わらないくらい[n]好き。[n]",
-   "en": ""
+   "en": "These days I like it about as much as back[n]home.[n]"
   },
   {
    "id": "00041f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "友達もいるしね。[n]",
-   "en": ""
+   "en": "And I've got friends here, you know.[n]"
   },
   {
    "id": "000447",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]も[n]早く慣れてほしいな・・[n]",
-   "en": ""
+   "en": "I hope you get used to it soon too,[n][c:610f00]...[n]"
   },
   {
    "id": "000491",
    "kind": "place",
    "jp": "ねこやカフェ",
-   "en": ""
+   "en": "Nekoya Cafe"
   },
   {
    "id": "000516",
    "kind": "choice",
    "jp": "好き。",
-   "en": ""
+   "en": "Yeah, I do."
   },
   {
    "id": "000522",
    "kind": "choice",
    "jp": "嫌い。",
-   "en": ""
+   "en": "No, I don't."
   },
   {
    "id": "00052e",
    "kind": "choice",
    "jp": "どっちでもない。",
-   "en": ""
+   "en": "Can't say either way."
   }
  ]
 }

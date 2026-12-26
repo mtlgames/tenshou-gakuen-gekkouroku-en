@@ -6,89 +6,89 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、結崎くん。[n]ちゃんと勉強は進んでる？[n]",
-   "en": ""
+   "en": "[c:610f00], Yuuzaki-kun. Are you[n]getting your studying done?[n]"
   },
   {
    "id": "00005a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁねぇ。[n]",
-   "en": ""
+   "en": "Eh, sorta.[n]"
   },
   {
    "id": "00007c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "とりあえず、伊達先輩の勉強会には[n]顔を出そうかなと思ってるけど。[n]",
-   "en": ""
+   "en": "For now, I'm thinking I'll show my face at[n]Date-senpai's study session.[n]"
   },
   {
    "id": "0000d3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、よかった。せっかく伊達先輩が[n]部室を使わせてくれるって言ってたから[n]",
-   "en": ""
+   "en": "Oh, good. Date-senpai went to the trouble of[n]offering us the clubroom, you know?[n]"
   },
   {
    "id": "000130",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしも行こうかと思ってたの。[n]",
-   "en": ""
+   "en": "So I was thinking of going too.[n]"
   },
   {
    "id": "000166",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道文はどうする？[n]",
-   "en": ""
+   "en": "What about you, Michifumi?[n]"
   },
   {
    "id": "00018e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は、図書館へ行く。[n]",
-   "en": ""
+   "en": "I'm going to the library.[n]"
   },
   {
    "id": "0001ba",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光もいっしょ！[n]",
-   "en": ""
+   "en": "Hikaru's going with him![n]"
   },
   {
    "id": "0001e0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "別にいっしょというわけじゃない。[n]",
-   "en": ""
+   "en": "We are not going \"with\" each other.[n]"
   },
   {
    "id": "000218",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーん。おーい、理緒も勉強会へ来いよ。[n]伊達先輩が部室でやるって言ってるヤツ。[n]",
-   "en": ""
+   "en": "Uh-huh. Heeey, Rio, you should come study[n]with us too! Date-senpai's holding a session[n]in the clubroom.[n]"
   },
   {
    "id": "00027d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしはパス。[n]寮の自習室を借りるわ。[n]",
-   "en": ""
+   "en": "I'll pass. I'm borrowing the study room at the[n]dorm.[n]"
   },
   {
    "id": "000355",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "000553",
    "kind": "caption",
    "jp": "学院内・夕",
-   "en": ""
+   "en": "Academy - Evening"
   }
  ]
 }

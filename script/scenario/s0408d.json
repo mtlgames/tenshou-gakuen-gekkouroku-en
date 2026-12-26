@@ -6,20 +6,20 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・誰もいないな。[n]",
-   "en": ""
+   "en": "...Nobody here.[n]"
   },
   {
    "id": "000048",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・しょうがねーな。[n]戻るか。[n]",
-   "en": ""
+   "en": "...Oh well. Let's head back.[n]"
   },
   {
    "id": "0000b9",
    "kind": "place",
    "jp": "湖畔",
-   "en": ""
+   "en": "Lakeside"
   }
  ]
 }

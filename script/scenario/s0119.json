@@ -6,173 +6,173 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "おつかれさま。[n]中はやっぱり天魔の巣だったようだな。[n]",
-   "en": ""
+   "en": "Good work. So it was a tenma nest in there[n]after all.[n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、一応つぶしておいたが[n]なんだか、最近こんなことが多いな。[n]",
-   "en": ""
+   "en": "Yeah. We stamped it out, for what it's worth,[n]but there's been a lot of this lately, huh.[n]"
   },
   {
    "id": "0000ba",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "あぁ。[n]",
-   "en": ""
+   "en": "Indeed.[n]"
   },
   {
    "id": "0000d8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふぁ・・・疲れたぁ・・・・[n]",
-   "en": ""
+   "en": "Fwaaah... I'm so beat...[n]"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんなに働いていたようには[n]見えなかったけどな。[n]",
-   "en": ""
+   "en": "It did not look to me as if you had worked all[n]that hard.[n]"
   },
   {
    "id": "000151",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだってぇ？こっちはお前が[n]ブツブツ呪文をとなえているあいだ[n]",
-   "en": ""
+   "en": "Say what? While you were off mumbling your[n]spells,[n]"
   },
   {
    "id": "0001a6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "必死になって天魔の首根っこ[n]つかまえてなぁ、[n]",
-   "en": ""
+   "en": "I was fighting for my life over here, grabbing[n]those tenma by the neck, and...[n]"
   },
   {
    "id": "0001e9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、でもあいつら首あったかなぁ。[n]",
-   "en": ""
+   "en": "Uh, wait, did those things even have necks?[n]"
   },
   {
    "id": "000221",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なぁ[c:610200]。[n]きみの戦い方、面白いな。[n]",
-   "en": ""
+   "en": "Say, [c:610200]. You have an[n]interesting way of fighting.[n]"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どういった剣法なんだい？[n]",
-   "en": ""
+   "en": "What school of swordsmanship is that?[n]"
   },
   {
    "id": "00028e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:2:おうす]小碓流？あまり聞いたことがないな。[n]",
-   "en": ""
+   "en": "The Ousu style? I can't say I have heard much[n]of it.[n]"
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さて、引き上げるぞ。[n]",
-   "en": ""
+   "en": "All right, let's pack it up.[n]"
   },
   {
    "id": "0002fe",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おまえたちみんな学生寮だったよな、[n]送ってやるよ。[n]",
-   "en": ""
+   "en": "You're all in the student dorm, right? I'll give[n]you a lift.[n]"
   },
   {
    "id": "000347",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それじゃまたな、凛。[n]",
-   "en": ""
+   "en": "See you around, Rin.[n]"
   },
   {
    "id": "000373",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それで、結果は？[n]",
-   "en": ""
+   "en": "So, what's the verdict?[n]"
   },
   {
    "id": "00039b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "やっぱり同じね。[n]魂神の反応はないわ。[n]",
-   "en": ""
+   "en": "Same as before. There's no tamagami[n]reaction.[n]"
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それって天照郷流の考えでは[n]“ありえないこと”なんだろ。[n]",
-   "en": ""
+   "en": "By Tenshou Village's way of thinking, that's[n]supposed to be \"impossible\", right?[n]"
   },
   {
    "id": "000427",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれたちと違ってさ。[n]",
-   "en": ""
+   "en": "Not like with us.[n]"
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そうね。[n]",
-   "en": ""
+   "en": "That's right.[n]"
   },
   {
    "id": "000473",
    "kind": "dlg",
    "speaker": "him",
    "jp": "彼の存在が、『験力』と呼ばれる力の[n]秘密を解くカギになるのかもしれない。[n]",
-   "en": ""
+   "en": "His existence could turn out to be the key to[n]the secret of what we call 'gen power'.[n]"
   },
   {
    "id": "0004d2",
    "kind": "dlg",
    "speaker": "him",
    "jp": "天照郷の長老たちも、そう思って[n]送り込んできたんでしょうね。[n]",
-   "en": ""
+   "en": "I bet the elders of Tenshou Village had the[n]same idea when they sent him to us.[n]"
   },
   {
    "id": "000525",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、そういうむずかしいことは[n]お任せするよ、学長。[n]",
-   "en": ""
+   "en": "Well, I'll leave the tough stuff to you,[n]Headmistress.[n]"
   },
   {
    "id": "000570",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はぁ、あんたといい御神といい[n]お気楽ねぇ・・・[n]",
-   "en": ""
+   "en": "Haah... First Mikami, now you. Must be nice[n]to be so carefree...[n]"
   },
   {
    "id": "00092b",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "000ac4",
    "kind": "caption",
    "jp": "終了",
-   "en": ""
+   "en": "End"
   }
  ]
 }

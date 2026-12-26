@@ -6,77 +6,77 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、まずは・・・[n]",
-   "en": ""
+   "en": "Okay, so first up...[n]"
   },
   {
    "id": "000046",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まずはじゃない。[n]結局、怒られてるじゃないか。[n]",
-   "en": ""
+   "en": "Don't you \"first up\" me. You got yourself[n]scolded after all, didn't you?[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そう言うなって。最初にお前に[n]紹介してやろうと思ってさ。[n]",
-   "en": ""
+   "en": "Aw, don't be like that. I wanted you to be the[n]first one he met.[n]"
   },
   {
    "id": "0000da",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、[n]こっちはおれのツレで親友の館脇。[n]",
-   "en": ""
+   "en": "[c:610100], this is my bud and[n]best friend, Tatewaki.[n]"
   },
   {
    "id": "000118",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道文。こっちが、おれの幼なじみで[n]親友の[c:610100]だ。[n]",
-   "en": ""
+   "en": "Michifumi, this is my childhood friend and[n]best friend, [c:610100].[n]"
   },
   {
    "id": "000161",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え、あぁ。[r:4:たてわきみちふみ]館脇道文だ。[n]",
-   "en": ""
+   "en": "Oh, ah, yes. Michifumi Tatewaki.[n]"
   },
   {
    "id": "0001a6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "天照館高校からの交歓学生の話は[n]前から聞いていたよ。[n]",
-   "en": ""
+   "en": "I had heard that an exchange student was[n]coming from Tenshoukan High School.[n]"
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "同じＳＧコースのメンバーになる。[n]よろしく。[n]",
-   "en": ""
+   "en": "We will be fellow members of the SG course.[n]A pleasure to meet you.[n]"
   },
   {
    "id": "000234",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それから、別に亮とは[n]ツレじゃないから。[n]",
-   "en": ""
+   "en": "Also, for the record, I am not Ryou's \"bud\".[n]"
   },
   {
    "id": "000273",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "つれないねぇ。さぁーてと、[n]まずは校内一周ツアーと参りましょう。[n]",
-   "en": ""
+   "en": "Way to nip me in the bud. Okaaay, now let us[n]begin our grand tour of the school![n]"
   },
   {
    "id": "0002ca",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "レッツ・ゴー[n]",
-   "en": ""
+   "en": "Let's roll![n]"
   },
   {
    "id": "00031a",
@@ -100,7 +100,7 @@
    "id": "00051a",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": ""
+   "en": "On Campus - Day"
   }
  ]
 }

@@ -6,84 +6,84 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん・・・誰かいるぞ。[n]",
-   "en": ""
+   "en": "Hm...? Somebody's there.[n]"
   },
   {
    "id": "000050",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれは・・・[n]若林教官に那須乃教官？[n]",
-   "en": ""
+   "en": "Is that... Instructor Wakabayashi and[n]Instructor Nasuno?[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん・・・誰かいるぞ。[n]",
-   "en": ""
+   "en": "Hm...? Somebody's there.[n]"
   },
   {
    "id": "0000b7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれは・・・[n]若林教官に・・隣は誰だ？[n]",
-   "en": ""
+   "en": "Is that... Instructor Wakabayashi and... who's[n]that next to him?[n]"
   },
   {
    "id": "0000f4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "教官の恋人か？[n]",
-   "en": ""
+   "en": "Is she the instructor's girlfriend?[n]"
   },
   {
    "id": "00011a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・おい、[c:610100]、[n]面白いことになりそうだ。[n]",
-   "en": ""
+   "en": "...Hey, [c:610100], this looks like[n]it's gonna get good.[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "隠れて見ようぜ。[n]",
-   "en": ""
+   "en": "C'mon, let's hide and watch.[n]"
   },
   {
    "id": "000185",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "紫上さんの家では[n]失礼をしました・・[n]",
-   "en": ""
+   "en": "I'm sorry about how I behaved at[n]Shinokami-san's house...[n]"
   },
   {
    "id": "0001c0",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "思わず、つい・・[n]",
-   "en": ""
+   "en": "It just... slipped out before I knew it...[n]"
   },
   {
    "id": "0001e8",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "まったく・・[n]二人のときならいざ知らず、[n]",
-   "en": ""
+   "en": "Honestly... It would be one thing if we were[n]alone,[n]"
   },
   {
    "id": "000227",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "皆の前ではおやめなさいと[n]申してますのに。[n]",
-   "en": ""
+   "en": "but I have told you to refrain from it in front[n]of the others.[n]"
   },
   {
    "id": "000268",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "すみません、[n]あのときは思わず・・[n]",
-   "en": ""
+   "en": "I'm sorry. I just got carried away...[n]"
   },
   {
    "id": "0002a1",
@@ -97,28 +97,28 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "い、いやあ、それにしても、[n]きれいですねえ。[n]",
-   "en": ""
+   "en": "W-Well, anyway, it really is beautiful, isn't it?[n]"
   },
   {
    "id": "000304",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いやあ、きれいですね。[n]",
-   "en": ""
+   "en": "My, it really is beautiful.[n]"
   },
   {
    "id": "000332",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それは景色のお話かしら？[n]",
-   "en": ""
+   "en": "Would that be the scenery you are speaking[n]of?[n]"
   },
   {
    "id": "000362",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "えぇ、もちろん。[n]",
-   "en": ""
+   "en": "Yes, of course.[n]"
   },
   {
    "id": "00038a",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "・・・あ！[n]え、いえ、あの、[n]",
-   "en": ""
+   "en": "...Ah! Er, no, um, I mean,[n]"
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "もちろんその、[n]美しさという点では・・[n]",
-   "en": ""
+   "en": "of course, um, when it comes to beauty...[n]"
   },
   {
    "id": "000422",
@@ -153,21 +153,21 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そ、その・・・・・・・[n]",
-   "en": ""
+   "en": "Th-That is... um...[n]"
   },
   {
    "id": "000474",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "・・・み、美沙紀さんの方が[n]きれいです。[n]",
-   "en": ""
+   "en": "...Y-You're more beautiful, Misaki-san.[n]"
   },
   {
    "id": "0004b3",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・聞こえません。[n]",
-   "en": ""
+   "en": "...I cannot hear you.[n]"
   },
   {
    "id": "0004df",
@@ -181,77 +181,77 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "み、美沙紀さんの方が[n]きれいだッッ！！[n]",
-   "en": ""
+   "en": "Y-You're more beautiful, Misaki-san!![n]"
   },
   {
    "id": "00053e",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "こんな景色なんかよりッ！！[n]",
-   "en": ""
+   "en": "More than any old scenery!![n]"
   },
   {
    "id": "000570",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "美沙紀さんの方がッ！！[n]きれいだーーーーッッ！！[n]",
-   "en": ""
+   "en": "Misaki-san!! You're way more[n]BEAUTIFUUUUL!![n]"
   },
   {
    "id": "0005b7",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あ、あの・・[n]なにもそこまで・・[n]",
-   "en": ""
+   "en": "U-Um... There is no need to go quite that far...[n]"
   },
   {
    "id": "0005ee",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "美沙紀さんが[n]一番きれいだーーーーッッ！！[n]",
-   "en": ""
+   "en": "Misaki-san, you're the most BEAUTIFUUUUL[n]OF AAAALL!![n]"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ちょ、ちょっと、[n]やめて・・・[n]",
-   "en": ""
+   "en": "P-Please, stop that at once...[n]"
   },
   {
    "id": "000664",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "（おい[c:610100]・・・[n]生きてるか？）[n]",
-   "en": ""
+   "en": "(Hey, [c:610100]... You still alive?)[n]"
   },
   {
    "id": "00069d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "（おれは限界だ・・[n]これ・・・・・）[n]",
-   "en": ""
+   "en": "(I'm at my limit, man... This is just...)[n]"
   },
   {
    "id": "0006d8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "（見ている方がダメージをくらう・・）[n]",
-   "en": ""
+   "en": "(We're the ones taking damage from watching[n]this...)[n]"
   },
   {
    "id": "000714",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "行こう、うん・・・[n]そっとしといてやれ・・・[n]",
-   "en": ""
+   "en": "Let's go. Yeah... Let's just leave 'em in peace...[n]"
   },
   {
    "id": "000757",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "二人がいなくなってから、[n]また来ればいいよ。[n]",
-   "en": ""
+   "en": "We can come back once those two are gone.[n]"
   }
  ]
 }

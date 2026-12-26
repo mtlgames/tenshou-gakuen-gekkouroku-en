@@ -5,55 +5,55 @@
    "id": "000009",
    "kind": "table",
    "jp": "文字の表示速度を変更します",
-   "en": ""
+   "en": "Change the text display speed."
   },
   {
    "id": "000031",
    "kind": "table",
    "jp": "ＢＧＭのボリュームを変更します",
-   "en": ""
+   "en": "Change the music volume."
   },
   {
    "id": "00005b",
    "kind": "table",
    "jp": "サウンドの出力方法を変更します",
-   "en": ""
+   "en": "Change the sound output mode."
   },
   {
    "id": "000083",
    "kind": "table",
    "jp": "キャラクターボイスの再生を変更します",
-   "en": ""
+   "en": "Change playback of character voices."
   },
   {
    "id": "0000b3",
    "kind": "table",
    "jp": "コントローラの振動機能を変更します",
-   "en": ""
+   "en": "Change the controller vibration."
   },
   {
    "id": "0000e3",
    "kind": "table",
    "jp": "戦闘時のセリフ再生を変更します",
-   "en": ""
+   "en": "Change playback of lines in battle."
   },
   {
    "id": "00010d",
    "kind": "table",
    "jp": "戦闘時の演出の再生を変更します",
-   "en": ""
+   "en": "Change playback of battle effects."
   },
   {
    "id": "000133",
    "kind": "table",
    "jp": "変更した設定を決定し、記憶します",
-   "en": ""
+   "en": "Confirm and save the changed settings."
   },
   {
    "id": "00015f",
    "kind": "table",
    "jp": "初期設定に戻します",
-   "en": ""
+   "en": "Restore the default settings."
   }
  ]
 }

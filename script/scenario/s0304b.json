@@ -6,153 +6,153 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よう、大勢でどうした。[n]",
-   "en": ""
+   "en": "Hey, what brings the lot of you here?[n]"
   },
   {
    "id": "000048",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いえ、特に。[n]ヒマだから顔出しただけッス。[n]",
-   "en": ""
+   "en": "Nothing special, sir. We had time to kill, so[n]we're just showing our faces.[n]"
   },
   {
    "id": "000089",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "伊達せんぱーーい！[n]ただいまーーっ！[n]",
-   "en": ""
+   "en": "Date-senpaaai! I'm hooome![n]"
   },
   {
    "id": "0000c4",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おぉ、帰ってきたか。[n]で・・・誰だお前？[n]",
-   "en": ""
+   "en": "Ohh, you're back, are you? So... who are you?[n]"
   },
   {
    "id": "000103",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光だよーこのあいだ、[n]お弁当わけてあげたでしょ？[n]",
-   "en": ""
+   "en": "It's Hikaruuu! I shared my lunch with you the[n]other day, remember?[n]"
   },
   {
    "id": "00014a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "忘れないでよーー！！[n]",
-   "en": ""
+   "en": "Don't forget meee!![n]"
   },
   {
    "id": "000176",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おぉ、思い出した。[n]",
-   "en": ""
+   "en": "Ohh, now I remember![n]"
   },
   {
    "id": "0001a0",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うん、お前の佃煮はうまいぞ。[n]お前の顔は忘れても、佃煮は忘れん。[n]",
-   "en": ""
+   "en": "Yes, your simmered kelp is superb. I may[n]forget your face, but never your simmered[n]kelp.[n]"
   },
   {
    "id": "0001f7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、蹴っちゃおうか？[n]",
-   "en": ""
+   "en": "Hey, can I kick him?[n]"
   },
   {
    "id": "000223",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ光、おれにも弁当くれよ。[n]",
-   "en": ""
+   "en": "Aw, Hikaru, c'mon, gimme some of your lunch[n]too.[n]"
   },
   {
    "id": "000259",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "佃煮はもらったんじゃない。[n]奪ったんだ。[n]",
-   "en": ""
+   "en": "I was not given that simmered kelp. I seized[n]it![n]"
   },
   {
    "id": "000298",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そーなの、伊達先輩ってば、[n]",
-   "en": ""
+   "en": "That's right! Date-senpai just went and[n]"
   },
   {
    "id": "0002ca",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いきなり私の弁当箱に[n]お箸つっこんで、[n]",
-   "en": ""
+   "en": "stuck his chopsticks in my lunch box, outta[n]nowhere,[n]"
   },
   {
    "id": "000307",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "佃煮とりあげちゃったの！[n]",
-   "en": ""
+   "en": "and swiped all my simmered kelp![n]"
   },
   {
    "id": "000337",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "先輩、[n]よっぽど腹へってたんだなあ。[n]",
-   "en": ""
+   "en": "Man, you must've been really starving,[n]senpai.[n]"
   },
   {
    "id": "000372",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "いや、[n]そうでもなかった。[n]",
-   "en": ""
+   "en": "No, not especially.[n]"
   },
   {
    "id": "0003a3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ボケが３人そろってるから、[n]会話に収拾がつかないね・・[n]",
-   "en": ""
+   "en": "With three clowns in one room, this[n]conversation is beyond all control...[n]"
   },
   {
    "id": "0003f0",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おい館脇、ボケは言い過ぎだ。[n]光と結崎と[c:611000]に謝れ。[n]",
-   "en": ""
+   "en": "Hey, Tatewaki, \"clowns\" is going too far.[n]Apologize to Hikaru, Yuuzaki and[n][c:611000].[n]"
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（そのうち１人は、[n]あなたなんですけど・・・）[n]",
-   "en": ""
+   "en": "(One of the three was you, actually...)[n]"
   },
   {
    "id": "000482",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え、えぇ、すいません。[n]",
-   "en": ""
+   "en": "Y-Yes, I beg your pardon.[n]"
   },
   {
    "id": "0004b0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "い、行こうか、[c:610200]。[n]旧校舎で教官が待ってるはずだから。[n]",
-   "en": ""
+   "en": "Sh-Shall we go, [c:610200]? The[n]instructors should be waiting for us at the old[n]school building.[n]"
   },
   {
    "id": "000532",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   }
  ]
 }

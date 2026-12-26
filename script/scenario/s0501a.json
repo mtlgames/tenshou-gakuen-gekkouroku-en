@@ -6,263 +6,263 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉ、[c:610100]。[n]部室に行かなくていいのか？[n]",
-   "en": ""
+   "en": "Oh, hey, [c:610100]. Shouldn't you[n]be heading to the clubroom?[n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、おれもすぐ行くよ。[n]",
-   "en": ""
+   "en": "Yeah, I'll be right there too.[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょっと理緒と[n]ディスカッションしてたもんでな。[n]",
-   "en": ""
+   "en": "Rio and I were just in the middle of a little[n]discussion.[n]"
   },
   {
    "id": "0000d2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ理緒、いいだろ？[n]ちょろっとノート見せてくれよ。[n]",
-   "en": ""
+   "en": "C'mon, Rio, please? Just lemme have a teeny[n]peek at your notes.[n]"
   },
   {
    "id": "00011d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "すぐコピーして返すからさ。[n]",
-   "en": ""
+   "en": "I'll copy 'em and give 'em right back.[n]"
   },
   {
    "id": "00014f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それ、ディスカッションって[n]言わないわよ。[n]",
-   "en": ""
+   "en": "That's not what you call a discussion.[n]"
   },
   {
    "id": "000190",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ただのわがままなお願い、[n]って言うの。[n]",
-   "en": ""
+   "en": "That's what you call mooching.[n]"
   },
   {
    "id": "0001cd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んだよ、それ。[n]",
-   "en": ""
+   "en": "Aw, what the heck.[n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "同じＳＧコースのよしみでさ、[n]頼む、助けてくれ。[n]",
-   "en": ""
+   "en": "We're in the SG course together, aren't we?[n]For old times' sake, please, save me![n]"
   },
   {
    "id": "00023a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "絶対イヤ。[n]",
-   "en": ""
+   "en": "No way in hell.[n]"
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉ、[c:610100]、[n]ナイス援護。[n]",
-   "en": ""
+   "en": "Ooh, [c:610100], nice backup![n]"
   },
   {
    "id": "00028d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ理緒、いいだろ、[n]頼む、ちょろっと貸してくれー[n]",
-   "en": ""
+   "en": "So c'mon, Rio, how about it? Pleeease, just[n]lend 'em to me for a sec![n]"
   },
   {
    "id": "0002d6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "きみらのチームワーク見たら、[n]なんか余計頭に来た。[n]",
-   "en": ""
+   "en": "You know, watching your teamwork just made[n]me even madder.[n]"
   },
   {
    "id": "00031f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もう絶対貸さない。[n]",
-   "en": ""
+   "en": "Now I'm definitely not lending them to you.[n]"
   },
   {
    "id": "000349",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あーあ、行っちゃったよ。[n]気まぐれなヤツだよな、ほんと。[n]",
-   "en": ""
+   "en": "Aaand there she goes. Man, talk about[n]moody.[n]"
   },
   {
    "id": "000398",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だが参った。[n]これで本格的にお手上げ状態だ。[n]",
-   "en": ""
+   "en": "This is bad, though. Now I'm seriously out of[n]options.[n]"
   },
   {
    "id": "0003db",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、お前、おれの[n]親友だよな？[n]",
-   "en": ""
+   "en": "[c:610100], you're my best friend,[n]right?[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから補習も一緒に[n]受けてくれるよな？[n]",
-   "en": ""
+   "en": "So you'll take summer classes with me, right?[n]"
   },
   {
    "id": "00044e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ、その[r:2:こわば]強張った笑みは？[n]まさか見捨てはしないよな？[n]",
-   "en": ""
+   "en": "Dude, what's with the frozen smile? You're[n]not gonna abandon me, are you?[n]"
   },
   {
    "id": "0004aa",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーい、おれの話[n]聞いてるかー？[n]",
-   "en": ""
+   "en": "Heeey, are you even listening to me?[n]"
   },
   {
    "id": "0004e1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "相づちくらい打てよ、[n]おーい。[n]",
-   "en": ""
+   "en": "At least say \"uh-huh\" or something. Helloooo?[n]"
   },
   {
    "id": "000516",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、[c:610100]、[n]ひでえ。[n]",
-   "en": ""
+   "en": "Whoa, [c:610100], that's harsh![n]"
   },
   {
    "id": "000545",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "親友を見捨てる気か。[n]",
-   "en": ""
+   "en": "You're gonna abandon your best friend?[n]"
   },
   {
    "id": "000571",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ナイス、[c:610300]。[n]なかなかわかってるじゃない。[n]",
-   "en": ""
+   "en": "Nice one, [c:610300]. So you do[n]get it.[n]"
   },
   {
    "id": "0005b6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だからさぁ、日頃から真面目に[n]やってないから、土壇場で困るんだよ。[n]",
-   "en": ""
+   "en": "Look, you never take things seriously day to[n]day. That's why you're in trouble at the last[n]minute.[n]"
   },
   {
    "id": "00060f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかった？　ちゃんと懲りてる？[n]",
-   "en": ""
+   "en": "Got that? Have you learned your lesson?[n]"
   },
   {
    "id": "000645",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、説教かよオイ。[n]わかった、わかったよ。[n]",
-   "en": ""
+   "en": "What is this, a lecture? Okay, okay, I got it.[n]"
   },
   {
    "id": "00068c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "真面目にするから、今回は頼む。[n]助けてくれ。[n]",
-   "en": ""
+   "en": "I'll get serious, so just this once, please! Help[n]me out![n]"
   },
   {
    "id": "0006cf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "しょーがないなあ。[n]",
-   "en": ""
+   "en": "Honestly, you're hopeless.[n]"
   },
   {
    "id": "0006f9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい、これ、ノート。[n]汚さないでよね。[n]",
-   "en": ""
+   "en": "Here. My notes. Don't get them dirty.[n]"
   },
   {
    "id": "000736",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うお、さんきゅっ！[n]助かったぜ！[n]",
-   "en": ""
+   "en": "Whoa, thanks! You're a lifesaver![n]"
   },
   {
    "id": "00076d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]は大丈夫なの？[n]赤点取らないでよね。[n]",
-   "en": ""
+   "en": "What about you, [c:610300]?[n]You'd better not fail anything.[n]"
   },
   {
    "id": "0007ab",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたが補習になったらＳＧコースの[n]活動にも影響するんだから。[n]",
-   "en": ""
+   "en": "If you end up in summer classes, the whole SG[n]course has to pay for it.[n]"
   },
   {
    "id": "000800",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まあ結崎はもう諦められてるから[n]影響はないけど……[n]",
-   "en": ""
+   "en": "I mean, everyone's already given up on[n]Yuuzaki, so he doesn't affect us...[n]"
   },
   {
    "id": "000849",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "影響ないのかよ！[n]",
-   "en": ""
+   "en": "I don't affect you!?[n]"
   },
   {
    "id": "000893",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "0009e1",
    "kind": "choice",
    "jp": "結崎に味方する。",
-   "en": ""
+   "en": "Side with Yuuzaki."
   },
   {
    "id": "0009f7",
    "kind": "choice",
    "jp": "理緒に味方する。",
-   "en": ""
+   "en": "Side with Rio."
   }
  ]
 }

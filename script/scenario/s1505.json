@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "0004ae",
@@ -446,13 +446,13 @@
    "id": "001113",
    "kind": "place",
    "jp": "ＶＴルーム",
-   "en": ""
+   "en": "VT Room"
   },
   {
    "id": "0015ca",
    "kind": "caption",
    "jp": "ＶＴルーム",
-   "en": ""
+   "en": "VT Room"
   }
  ]
 }

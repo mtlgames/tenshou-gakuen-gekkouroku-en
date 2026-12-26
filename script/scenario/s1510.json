@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "00070f",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "00079e",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしたの？[n]",
-   "en": ""
+   "en": "What's wrong?[n]"
   },
   {
    "id": "000a78",

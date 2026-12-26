@@ -6,35 +6,35 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ・・・今日も朝から重労働で[n]クタクタだよ。[n]",
-   "en": ""
+   "en": "Haaah... Heavy labor since this morning[n]again. I'm beat.[n]"
   },
   {
    "id": "00005f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そのおかげで撮影もほぼ終わったんだし[n]明日は願掛けオリエンテーリングと[n]",
-   "en": ""
+   "en": "Thanks to that, the shooting is all but[n]finished. Tomorrow there is just the[n]Wish-Making Orienteering[n]"
   },
   {
    "id": "0000bc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "花火大会だけだ。[n]",
-   "en": ""
+   "en": "and the fireworks show.[n]"
   },
   {
    "id": "0000e4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ・・・女性陣はみんなで風呂か？[n]",
-   "en": ""
+   "en": "Haaah... So the ladies are all in the bath[n]together?[n]"
   },
   {
    "id": "00011e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そうみたいだね。[n]",
-   "en": ""
+   "en": "So it would seem.[n]"
   },
   {
    "id": "000146",
@@ -48,294 +48,294 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだよ、亮。[n]",
-   "en": ""
+   "en": "What is it, Ryou?[n]"
   },
   {
    "id": "000198",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "忘れたのかよ、[c:610100]、道文。[n]",
-   "en": ""
+   "en": "Did you guys forget? [c:610100]?[n]Michifumi?[n]"
   },
   {
    "id": "0001cc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ！まさか、お前！[n]",
-   "en": ""
+   "en": "Ah! You can't mean...![n]"
   },
   {
    "id": "0001f6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうそう、あの風呂掃除の時の仕掛けが[n]今こそ役に立つ時だ。[n]",
-   "en": ""
+   "en": "That's right. It's time for what we rigged up[n]when we were cleaning the bath to do its job.[n]"
   },
   {
    "id": "000247",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、こら、結崎。[n][c:610200]も！！[n]",
-   "en": ""
+   "en": "Ah, stop right there, Yuuzaki! And you,[n][c:610200]!![n]"
   },
   {
    "id": "00027c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いいか、静かにな・・・静かに。[n]",
-   "en": ""
+   "en": "Okay, nice and quiet... Quiet.[n]"
   },
   {
    "id": "0002b2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "や、やっぱりヤメたほうが・・・[n]",
-   "en": ""
+   "en": "I-I still think we ought to call this off...[n]"
   },
   {
    "id": "0002e8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なに言ってるんだよ・・[n]ここまでついてきて。[n]",
-   "en": ""
+   "en": "C'mon, what're you talking about? You came[n]this far with us...[n]"
   },
   {
    "id": "00032b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おい、[c:610100]。[n]急ぐなよ。[n]",
-   "en": ""
+   "en": "H-Hey, [c:610100]. Don't rush it.[n]"
   },
   {
    "id": "000360",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、気持ち良い！[n]このお風呂だけでも来てよかったかも。[n]",
-   "en": ""
+   "en": "Mmm, this feels great! I guess it was worth[n]coming here just for this bath.[n]"
   },
   {
    "id": "0003b1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（うーん、由紀ちゃんって[n]結構胸あるなぁー）[n]",
-   "en": ""
+   "en": "(Hmmm, Yuki-chan's got a pretty big chest,[n]huh...)[n]"
   },
   {
    "id": "0003f4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（理緒ちゃんも、服着てるとわかんない[n]けど結構あるんだぁ・・・）[n]",
-   "en": ""
+   "en": "(You can't tell when Rio-chan's dressed, but[n]she's got quite a bit too...)[n]"
   },
   {
    "id": "00044b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ、光。[n]",
-   "en": ""
+   "en": "Wh-What, Hikaru?[n]"
   },
   {
    "id": "000473",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（水守先生は・・・まぁ大人だし[n]時間はまだまだある！）[n]",
-   "en": ""
+   "en": "(And Mizumori-sensei is... well, she's a[n]grown-up. I've still got loads and loads of[n]time!)[n]"
   },
   {
    "id": "0004c0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あー流れ星！[n]",
-   "en": ""
+   "en": "Ohhh, a shooting star![n]"
   },
   {
    "id": "0004e4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、どこどこ？[n]",
-   "en": ""
+   "en": "Huh? Where, where?[n]"
   },
   {
    "id": "00050a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "空気がきれいだから、[n]星が良く見えるよねぇ。[n]",
-   "en": ""
+   "en": "The air's so clean here, you can really see the[n]stars, huh?[n]"
   },
   {
    "id": "00054d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、空が高く感じられる。[n]",
-   "en": ""
+   "en": "Yeah. It makes the sky feel higher.[n]"
   },
   {
    "id": "00057f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おい見えた？[n]",
-   "en": ""
+   "en": "H-Hey, can you see 'em?[n]"
   },
   {
    "id": "0005a7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いや、ちょっとメガネが曇って・・・[n]",
-   "en": ""
+   "en": "No, my glasses have fogged up a little...[n]"
   },
   {
    "id": "0005e1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ヤ、ヤバ・・・[n]",
-   "en": ""
+   "en": "Uh-oh...[n]"
   },
   {
    "id": "000607",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、気持ち良い！[n]このお風呂だけでも来てよかったかも。[n]",
-   "en": ""
+   "en": "Mmm, this feels great! I guess it was worth[n]coming here just for this bath.[n]"
   },
   {
    "id": "000658",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（うーん、由紀ちゃんって[n]結構胸あるなぁー）[n]",
-   "en": ""
+   "en": "(Hmmm, Yuki-chan's got a pretty big chest,[n]huh...)[n]"
   },
   {
    "id": "00069b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（理緒ちゃんも、服着てるとわかんない[n]けど結構あるんだぁ・・・）[n]",
-   "en": ""
+   "en": "(You can't tell when Rio-chan's dressed, but[n]she's got quite a bit too...)[n]"
   },
   {
    "id": "0006f2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ、光。[n]",
-   "en": ""
+   "en": "Wh-What, Hikaru?[n]"
   },
   {
    "id": "00071a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "（水守先生は・・・まぁ大人だし[n]時間はまだまだある！）[n]",
-   "en": ""
+   "en": "(And Mizumori-sensei is... well, she's a[n]grown-up. I've still got loads and loads of[n]time!)[n]"
   },
   {
    "id": "000767",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あー流れ星！[n]",
-   "en": ""
+   "en": "Ohhh, a shooting star![n]"
   },
   {
    "id": "00078b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、どこどこ？[n]",
-   "en": ""
+   "en": "Huh? Where, where?[n]"
   },
   {
    "id": "0007b1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "空気がきれいだから、[n]星が良く見えるよねぇ。[n]",
-   "en": ""
+   "en": "The air's so clean here, you can really see the[n]stars, huh?[n]"
   },
   {
    "id": "0007f4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、空が高く感じられる。[n]",
-   "en": ""
+   "en": "Yeah. It makes the sky feel higher.[n]"
   },
   {
    "id": "000826",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おい見えた？[n]",
-   "en": ""
+   "en": "H-Hey, can you see 'em?[n]"
   },
   {
    "id": "00084e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いや、ちょっとメガネが曇って・・・[n]",
-   "en": ""
+   "en": "No, my glasses have fogged up a little...[n]"
   },
   {
    "id": "000888",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ヤ、ヤバ・・・[n]",
-   "en": ""
+   "en": "Uh-oh...[n]"
   },
   {
    "id": "0008ae",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、気持ち良い！[n]このお風呂だけでも来てよかったかも。[n]",
-   "en": ""
+   "en": "Mmm, this feels great! I guess it was worth[n]coming here just for this bath.[n]"
   },
   {
    "id": "0008ff",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ、光。[n]",
-   "en": ""
+   "en": "Wh-What, Hikaru?[n]"
   },
   {
    "id": "000927",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あー流れ星！[n]",
-   "en": ""
+   "en": "Ohhh, a shooting star![n]"
   },
   {
    "id": "00094b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、どこどこ？[n]",
-   "en": ""
+   "en": "Huh? Where, where?[n]"
   },
   {
    "id": "000971",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、なんか話してるぞ。[n]",
-   "en": ""
+   "en": "Oh, they're talking about something.[n]"
   },
   {
    "id": "00099f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お、おい・・・亮、[c:610200]。[n]",
-   "en": ""
+   "en": "H-Hey... Ryou, [c:610200].[n]"
   },
   {
    "id": "0009d1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょ、ちょっと・・・・[n]",
-   "en": ""
+   "en": "W-Wait a sec...[n]"
   },
   {
    "id": "0009ff",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "キャッ！[n]",
-   "en": ""
+   "en": "Eek![n]"
   },
   {
    "id": "000a1f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "な、なに？？？[n]",
-   "en": ""
+   "en": "Wh-What was that???[n]"
   },
   {
    "id": "000a45",
@@ -349,313 +349,313 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "コラァ！[n]エロ猿三匹！！！！！[n]",
-   "en": ""
+   "en": "HEY! You three horny apes!!![n]"
   },
   {
    "id": "000aae",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "や、やべぇ走れ！！[n]",
-   "en": ""
+   "en": "C-Crap, run for it!![n]"
   },
   {
    "id": "000ad8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ぼ、僕は・・・・[n]",
-   "en": ""
+   "en": "I-I was only...[n]"
   },
   {
    "id": "000b00",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわあああああああああああああ。[n]",
-   "en": ""
+   "en": "Whoaaaaaaaaaaaaaaaa![n]"
   },
   {
    "id": "000b38",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんで、僕まで・・・・・[n]",
-   "en": ""
+   "en": "Why me as well...?[n]"
   },
   {
    "id": "000b68",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まったく。掃除している時から[n]怪しいと思っていたんだ。[n]",
-   "en": ""
+   "en": "Honestly. I thought you were up to something[n]back when you were cleaning.[n]"
   },
   {
    "id": "000bb5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん[c:610f00]達、そういう人[n]じゃないと思ったんだけどなぁ。[n]",
-   "en": ""
+   "en": "Hmm, and I didn't think you were that kind of[n]person, [c:610f00]. Or the others.[n]"
   },
   {
    "id": "000c06",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "男ってのはみんな、そういう人なのよ。[n]",
-   "en": ""
+   "en": "Guys are all that kind of person.[n]"
   },
   {
    "id": "000c42",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーのエッチー[n]",
-   "en": ""
+   "en": "Mitchy, you naughtyyy![n]"
   },
   {
    "id": "000c6c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、気持ち良い！[n]このお風呂だけでも来てよかったかも。[n]",
-   "en": ""
+   "en": "Mmm, this feels great! I guess it was worth[n]coming here just for this bath.[n]"
   },
   {
    "id": "000cbd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ、光。[n]",
-   "en": ""
+   "en": "Wh-What, Hikaru?[n]"
   },
   {
    "id": "000ce5",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あー流れ星！[n]",
-   "en": ""
+   "en": "Ohhh, a shooting star![n]"
   },
   {
    "id": "000d09",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、どこどこ？[n]",
-   "en": ""
+   "en": "Huh? Where, where?[n]"
   },
   {
    "id": "000d2f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、なんか話してるぞ。[n]",
-   "en": ""
+   "en": "Oh, they're talking about something.[n]"
   },
   {
    "id": "000d5d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お、おい・・・亮、[c:610200]。[n]",
-   "en": ""
+   "en": "H-Hey... Ryou, [c:610200].[n]"
   },
   {
    "id": "000d8f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょ、ちょっと・・・・[n]",
-   "en": ""
+   "en": "W-Wait a sec...[n]"
   },
   {
    "id": "000dbd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "わああああああああああ。[n]",
-   "en": ""
+   "en": "Waaaaaaaaaaaaaaah![n]"
   },
   {
    "id": "000ded",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これでよしっと。[n]大丈夫？もう傷は痛まない？[n]",
-   "en": ""
+   "en": "There, all done. Are you okay? Does it still[n]hurt?[n]"
   },
   {
    "id": "000e30",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、すまんな。[n]",
-   "en": ""
+   "en": "Nah. Thanks, Yuki-chan.[n]"
   },
   {
    "id": "000e58",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "すいません。[n]",
-   "en": ""
+   "en": "I'm sorry for the trouble.[n]"
   },
   {
    "id": "000e7c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そーれーで、ミッチーたちはあそこで[n]何してたの？[n]",
-   "en": ""
+   "en": "Sooooo, Mitchy, what were you guys doing[n]over there?[n]"
   },
   {
    "id": "000ec3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そ、それは・・・・・[n]",
-   "en": ""
+   "en": "W-Well, that is...[n]"
   },
   {
    "id": "000eef",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "全く・・・男ってのはバカねぇ。[n]",
-   "en": ""
+   "en": "Honestly... Guys are such idiots.[n]"
   },
   {
    "id": "000f25",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はい・・・反論ございません。[n]",
-   "en": ""
+   "en": "Yes, ma'am... No objections, ma'am.[n]"
   },
   {
    "id": "000f59",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、もうすぐだぞ。[n]いいか絶対に見つかるなよ。[n]",
-   "en": ""
+   "en": "Okay, nearly there. Whatever you do, don't[n]get spotted.[n]"
   },
   {
    "id": "000f9e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そーっとな、そーっと。[n]",
-   "en": ""
+   "en": "Niiice and easy. Easy...[n]"
   },
   {
    "id": "000fcc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だから・・・・・[n]",
-   "en": ""
+   "en": "As I have been saying...[n]"
   },
   {
    "id": "000ff4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、行くぞ！[n]",
-   "en": ""
+   "en": "All right, here we go![n]"
   },
   {
    "id": "00101a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "フンフフーン。[n]",
-   "en": ""
+   "en": "Hm-hmm-hmmm![n]"
   },
   {
    "id": "001040",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "このギリシャ彫刻のような肉体に流れる[n][r:2:やしゅ]野趣あふるる湯のほとばしり。[n]",
-   "en": ""
+   "en": "Down this body, like a sculpture of ancient[n]Greece, courses the wild and rustic rush of[n]the waters![n]"
   },
   {
    "id": "0010a6",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ある意味これは芸術だな。[n]",
-   "en": ""
+   "en": "In a sense, this is art.[n]"
   },
   {
    "id": "0010d6",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "フン！ハッ！フン！ハッ！！[n]",
-   "en": ""
+   "en": "Hngh! Hah! Hngh! Hah!![n]"
   },
   {
    "id": "001108",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "フゥゥゥゥゥゥゥ！！！！！[n]",
-   "en": ""
+   "en": "Hoooooooooooo!!![n]"
   },
   {
    "id": "00113a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よーーーしっ！！[n]明日への活力、[r:2:じゅうてん]充填完了！！[n]",
-   "en": ""
+   "en": "Yesssss!! Vigor for tomorrow: fully charged!![n]"
   },
   {
    "id": "00118e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "見えたか？[n]",
-   "en": ""
+   "en": "Did you see 'em?[n]"
   },
   {
    "id": "0011b0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "見たくなかった・・・・[n]",
-   "en": ""
+   "en": "I wish I hadn't...[n]"
   },
   {
    "id": "0011de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ・・・今日も朝から重労働で[n]クタクタだよ。[n]",
-   "en": ""
+   "en": "Haaah... Heavy labor since this morning[n]again. I'm beat.[n]"
   },
   {
    "id": "001223",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そのおかげで撮影もほぼ終わったんだし[n]明日は願掛けオリエンテーリングと[n]",
-   "en": ""
+   "en": "Thanks to that, the shooting is all but[n]finished. Tomorrow there is just the[n]Wish-Making Orienteering[n]"
   },
   {
    "id": "001280",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "花火大会だけだ。[n]",
-   "en": ""
+   "en": "and the fireworks show.[n]"
   },
   {
    "id": "0012a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ・・・女性陣はみんなで風呂か？[n]はやくあがってくれないかなぁ・・・[n]",
-   "en": ""
+   "en": "Haaah... So the ladies are all in the bath[n]together? Wish they'd hurry up and get out...[n]"
   },
   {
    "id": "001305",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕食が待ちきれん。[n]",
-   "en": ""
+   "en": "I can't wait for dinner.[n]"
   },
   {
    "id": "00132f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "静かだな。[n]疲れた身体に、夏の夜風が心地良いよ。[n]",
-   "en": ""
+   "en": "How quiet it is. The summer night breeze[n]feels good on a tired body.[n]"
   },
   {
    "id": "001376",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、だめ・・・・このまま[n]寝てしまいそうだ・・・[n]",
-   "en": ""
+   "en": "Ahh, I'm done for... I'm gonna fall asleep right[n]here...[n]"
   },
   {
    "id": "00147c",
    "kind": "place",
    "jp": "部屋",
-   "en": ""
+   "en": "Room"
   },
   {
    "id": "0022d9",
    "kind": "place",
    "jp": "部屋",
-   "en": ""
+   "en": "Room"
   }
  ]
 }

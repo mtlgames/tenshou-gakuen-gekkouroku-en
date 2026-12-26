@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Right, [c:610100]?[n]"
   },
   {
    "id": "000839",
@@ -404,13 +404,13 @@
    "id": "000f6a",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "0015e8",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": ""
+   "en": "On Campus - Day"
   }
  ]
 }

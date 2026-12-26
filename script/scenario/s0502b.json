@@ -6,83 +6,83 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっほー、[n][c:610600]！[n]",
-   "en": ""
+   "en": "Yoo-hoo, [c:610600]![n]"
   },
   {
    "id": "000045",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やあ、買い物？[n]うん、僕らも参考書を探しに。[n]",
-   "en": ""
+   "en": "Oh, hello. Shopping? Yes, we've come to look[n]for study guides, too.[n]"
   },
   {
    "id": "000088",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光がまともな参考書を[n]持ってないって言うからさ。[n]",
-   "en": ""
+   "en": "Hikaru tells me she doesn't own a decent one,[n]you see.[n]"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "持ってるけど、[n]",
-   "en": ""
+   "en": "I do have some...[n]"
   },
   {
    "id": "0000f5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーが使ってるような、[n]分厚いのは持ってないの。[n]",
-   "en": ""
+   "en": "...just not the super-thick kind that Mitchy[n]uses.[n]"
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "この際だから、光もそういうの[n]買っちゃおうかなー、って思って。[n]",
-   "en": ""
+   "en": "So I figured, why not? Maybe Hikaru should[n]go and buy one of those tooo![n]"
   },
   {
    "id": "000195",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "買うだけで満足しちゃダメだよ。[n]ちゃんと使わなきゃね。[n]",
-   "en": ""
+   "en": "Buying it is not enough, you know. You have[n]to actually use it.[n]"
   },
   {
    "id": "0001e2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わかってるよー[n]ぶー。信用してないなー[n]",
-   "en": ""
+   "en": "I knooow! Booo. You don't trust me at aaall.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光、ちゃんと使うもん。[n]いま、やる気まんまんだから。[n]",
-   "en": ""
+   "en": "Hikaru's gonna use it for real. I'm super[n]motivated right now![n]"
   },
   {
    "id": "00026a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いまはいいけど、[n]光は飽きるのが早いからね・・[n]",
-   "en": ""
+   "en": "Right now, yes. But you do lose interest[n]quickly, Hikaru...[n]"
   },
   {
    "id": "0002af",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だから信用してってばー[n]",
-   "en": ""
+   "en": "I said, trust meee![n]"
   },
   {
    "id": "0002ff",
    "kind": "place",
    "jp": "渋谷",
-   "en": ""
+   "en": "Shibuya"
   }
  ]
 }

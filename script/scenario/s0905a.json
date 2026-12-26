@@ -271,25 +271,25 @@
    "id": "000879",
    "kind": "place",
    "jp": "旧校舎",
-   "en": ""
+   "en": "Old School Building"
   },
   {
    "id": "000a09",
    "kind": "choice",
    "jp": "行く。",
-   "en": ""
+   "en": "Sure, let's go."
   },
   {
    "id": "000a15",
    "kind": "choice",
    "jp": "行かない。",
-   "en": ""
+   "en": "I'll pass."
   },
   {
    "id": "000b15",
    "kind": "place",
    "jp": "旧校舎内",
-   "en": ""
+   "en": "Inside the Old School"
   }
  ]
 }

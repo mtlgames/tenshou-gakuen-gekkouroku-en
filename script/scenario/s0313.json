@@ -6,648 +6,648 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よーし、授業終了。[n]さっそく体育祭にむけて練習だな。[n]",
-   "en": ""
+   "en": "All right, class is over! Time to go practice for[n]the Sports Festival![n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "パン食い競争の何を練習するのかは、[n]疑問だが。[n]",
-   "en": ""
+   "en": "Not that I've got a clue what you practice for[n]a bread-eating race.[n]"
   },
   {
    "id": "0000aa",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチー、由紀ちゃーん、[n][c:600100]ちゃーん[n]",
-   "en": ""
+   "en": "Mitchy! Yuki-chan! [c:600100]-chan![n]"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "練習に行こう！行こう！[n]",
-   "en": ""
+   "en": "Let's go practice! Let's go, let's go![n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "わ、わ、引っ張るなよ。[n]",
-   "en": ""
+   "en": "W-Whoa, don't pull me.[n]"
   },
   {
    "id": "000145",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "張り切ってるね、光。[n]",
-   "en": ""
+   "en": "You're really into this, Hikaru.[n]"
   },
   {
    "id": "000171",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もちろん！体育祭だろうがなんだろうが[n]お祭ってつくのは全部好き！[n]",
-   "en": ""
+   "en": "You bet! Sports Festival or whatever, if it's[n]got \"festival\" in the name, I love it![n]"
   },
   {
    "id": "0001c8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "こういうのって一生懸命やってこそ[n]楽しいの。[n]",
-   "en": ""
+   "en": "And stuff like this is only fun if you go all out![n]"
   },
   {
    "id": "00020b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はい、レッツゴー[n]",
-   "en": ""
+   "en": "Okay, let's gooo![n]"
   },
   {
    "id": "000233",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうだね。[n]それじゃ、いこうか[c:610f00]。[n]",
-   "en": ""
+   "en": "You're right. Shall we go,[n][c:610f00]?[n]"
   },
   {
    "id": "000270",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はい、ちゃんとバンドも借りてきたよー[n]",
-   "en": ""
+   "en": "Ta-daaa! I even borrowed the straps for our[n]legs![n]"
   },
   {
    "id": "0002ac",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いきなり、本番練習？[n]",
-   "en": ""
+   "en": "We're going straight to the real thing?[n]"
   },
   {
    "id": "0002d8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まずは柔軟体操してそれからランニング。[n]身体をほぐしてからにしよう。[n]",
-   "en": ""
+   "en": "First we stretch, and then we run. Let us[n]loosen up before anything else.[n]"
   },
   {
    "id": "000333",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いきなり飛ばしすぎると怪我をする。[n]",
-   "en": ""
+   "en": "If we overdo it from the start, someone will[n]get hurt.[n]"
   },
   {
    "id": "00036d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーー[n]でも、仕方ないか。[n]",
-   "en": ""
+   "en": "Awww. Well, I guess you're right.[n]"
   },
   {
    "id": "00039e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それじゃ、さっそくスタート！[n]いくよ、ミッチー！[c:610600]！[n]",
-   "en": ""
+   "en": "Then let's get started! Here we go, Mitchy![n][c:610600]![n]"
   },
   {
    "id": "0003ed",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はぁはぁはぁはぁ・・・・・・[n]",
-   "en": ""
+   "en": "Haah, haah, haah, haah...[n]"
   },
   {
    "id": "000421",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なーに、ミッチー[n]まだ、本番練習にも入ってないのにぃー[n]",
-   "en": ""
+   "en": "What's this, Mitchy? We haven't even gotten[n]to the real practice yettt.[n]"
   },
   {
    "id": "00046e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕はこういうのは向いてないんだよ。[n]",
-   "en": ""
+   "en": "I am simply not made for this sort of thing.[n]"
   },
   {
    "id": "0004a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さーて、今日も練習に行きますかぁ。[n]",
-   "en": ""
+   "en": "Welp, time to go practice again today.[n]"
   },
   {
    "id": "0004e2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーい、昴生。[n]今日はいっしょに練習しようぜー[n]",
-   "en": ""
+   "en": "Heeey, Kousei! Come practice with me today![n]"
   },
   {
    "id": "000527",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。[n]好きにしろ・・・[n]",
-   "en": ""
+   "en": "Hmph. Do what you like...[n]"
   },
   {
    "id": "000556",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぇっ付き合い悪いなぁ。[n]",
-   "en": ""
+   "en": "Tch. You're no fun, man.[n]"
   },
   {
    "id": "000586",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は、今日はちょっと休み・・・[n]",
-   "en": ""
+   "en": "I believe I'll take today off...[n]"
   },
   {
    "id": "0005bc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だめだよ、ミッチー！今日はちゃんと[n]二人三脚の練習するんだから！[n]",
-   "en": ""
+   "en": "No way, Mitchy! Today we're doing real[n]three-legged race practice![n]"
   },
   {
    "id": "000613",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よしっと、ランニング終了。[n]ミッチー、今日は最後まで走れたね。[n]",
-   "en": ""
+   "en": "Okaaay, running's done! You made it all the[n]way to the end today, Mitchy![n]"
   },
   {
    "id": "000668",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "エライ、エライ。[n]",
-   "en": ""
+   "en": "Good boy, good boy.[n]"
   },
   {
    "id": "000690",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はぁはぁはぁ・・・・・・・・・[n]",
-   "en": ""
+   "en": "Haah, haah, haah...[n]"
   },
   {
    "id": "0006c6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それじゃあ、本格的に二人三脚の練習を[n]してみようね。[n]",
-   "en": ""
+   "en": "Okay, let's try practicing the three-legged[n]race for real now.[n]"
   },
   {
    "id": "000711",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん！[n]はい、ミッチーもこっち来る来る。[n]",
-   "en": ""
+   "en": "Yup! C'mon, Mitchy, over here, over here![n]"
   },
   {
    "id": "000750",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "バンドで結ぶから。[n]",
-   "en": ""
+   "en": "I'm gonna strap our legs together![n]"
   },
   {
    "id": "00077a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "えー、もう次の練習？[n]",
-   "en": ""
+   "en": "What, already on to the next exercise?[n]"
   },
   {
    "id": "0007a6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "文句言わないのー[n]",
-   "en": ""
+   "en": "No complaininggg![n]"
   },
   {
    "id": "0007ce",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]も、こっちに来て。[n]うん、バンドで結んでっと。[n]",
-   "en": ""
+   "en": "You come over here too,[n][c:610f00]. Mm-hmm, and now we[n]tie the strap...[n]"
   },
   {
    "id": "000816",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "こうかな・・・・・アアッ！！[n]",
-   "en": ""
+   "en": "Like this, I guess...? Aaah!![n]"
   },
   {
    "id": "00084a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "大丈夫、由紀ちゃん！[n]",
-   "en": ""
+   "en": "Are you okay, Yuki-chan!?[n]"
   },
   {
    "id": "000876",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だ、大丈夫。ちょっとバランス[n]くずしちゃっただけだから。[n]",
-   "en": ""
+   "en": "I-I'm fine. I just lost my balance a little.[n]"
   },
   {
    "id": "0008c5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと不安になってきちゃった。[n]迷惑かけたらごめんね、[c:610f00]。[n]",
-   "en": ""
+   "en": "Now I'm getting a bit nervous. Sorry in[n]advance if I cause you trouble,[n][c:610f00].[n]"
   },
   {
    "id": "00091c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "大丈夫、大丈夫。[n]",
-   "en": ""
+   "en": "It's fine, it's fine![n]"
   },
   {
    "id": "000944",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]は、そういうの[n]気にする人じゃないよー[n]",
-   "en": ""
+   "en": "[c:610600]'s not the type to worry[n]about stuff like that![n]"
   },
   {
    "id": "000984",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんで、そんなに自信たっぷりに[n]言い切れるんだ？[n]",
-   "en": ""
+   "en": "How can you say that with such confidence?[n]"
   },
   {
    "id": "0009cb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だって、そういう感じのヒトだもん。[n][c:610600]は。[n]",
-   "en": ""
+   "en": "'Cause that's just the kinda person[n][c:610600] is![n]"
   },
   {
    "id": "000a10",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そういうオーラ出てるの。[n]",
-   "en": ""
+   "en": "You can tell from the aura![n]"
   },
   {
    "id": "000a40",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それじゃ、練習スタート！[n]",
-   "en": ""
+   "en": "Okay, practice time! Start![n]"
   },
   {
    "id": "000a70",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はぁはぁはぁ・・・結構むずかしいねぇ。[n]",
-   "en": ""
+   "en": "Haah, haah, haah... This is pretty hard, huh?[n]"
   },
   {
    "id": "000aae",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだろう？[n]もしかして足の長さがちがうとか？[n]",
-   "en": ""
+   "en": "I wonder why. Could it be our legs are[n]different lengths?[n]"
   },
   {
    "id": "000af3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、ちょっと[c:610f00]。[n]何を・・・・[n]",
-   "en": ""
+   "en": "Huh? Hey, [c:610f00]. What are[n]you...[n]"
   },
   {
    "id": "000b2c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと、そんなにくっつかないで。[n]",
-   "en": ""
+   "en": "Hey, don't press up against me like that.[n]"
   },
   {
    "id": "000b66",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？え？え？えぇぇ・・・・・[n]",
-   "en": ""
+   "en": "Huh? Huh? Huh? Whaaat...?[n]"
   },
   {
    "id": "000b9a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ワァーーーーーー！！！！[n]",
-   "en": ""
+   "en": "Waaaaaaaah!!!![n]"
   },
   {
    "id": "000bca",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "って、逃げられない！！[n]",
-   "en": ""
+   "en": "Wait, I can't get away!![n]"
   },
   {
    "id": "000bf8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "キャーーーッ！！！！！！！！[n]",
-   "en": ""
+   "en": "Eeeeeeeek!!!!!!!![n]"
   },
   {
    "id": "000c2c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "さぁ、練習するわよ。[n]マジメに、二人三脚の練習。[n]",
-   "en": ""
+   "en": "Right, back to practice. Serious three-legged[n]race practice.[n]"
   },
   {
    "id": "000c73",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わかったわね。[n]",
-   "en": ""
+   "en": "Have I made myself clear?[n]"
   },
   {
    "id": "000c99",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わからなかったら、もう一回・・・・[n]",
-   "en": ""
+   "en": "Because if I haven't, we can go through it one[n]more time...[n]"
   },
   {
    "id": "000cd3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、わかればよろしい。[n]",
-   "en": ""
+   "en": "Mm-hmm, as long as you understand.[n]"
   },
   {
    "id": "000d03",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？うん。ありがとう。[n]大丈夫、気にしてるわけじゃないわよ。[n]",
-   "en": ""
+   "en": "Huh? Oh, thank you. It's okay, I'm not really[n]worried about it.[n]"
   },
   {
    "id": "000d56",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうだね。[n]",
-   "en": ""
+   "en": "You're right.[n]"
   },
   {
    "id": "000d78",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "時間はまだまだあるから、[n]練習積めばいいよね。[n]",
-   "en": ""
+   "en": "We still have lots of time, so we just need to[n]put in the practice.[n]"
   },
   {
    "id": "000dbd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "努力は身長差も克服できるわ。[n]",
-   "en": ""
+   "en": "Hard work can beat a height difference![n]"
   },
   {
    "id": "000df1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだか、うれしそうだね、[n][c:610f00]。[n]",
-   "en": ""
+   "en": "You look kind of happy,[n][c:610f00].[n]"
   },
   {
    "id": "000e2c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って足速いから[n]こういうの得意そうだもんねぇ。[n]",
-   "en": ""
+   "en": "You're a fast runner, [c:610f00],[n]so I guess this is your kind of thing.[n]"
   },
   {
    "id": "000e74",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、大切なのはチームワーク。[n]",
-   "en": ""
+   "en": "But what really matters is teamwork.[n]"
   },
   {
    "id": "000eaa",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "呼吸をぴったり合わせられるかが[n]鍵だよ。[n]",
-   "en": ""
+   "en": "The key is whether we can get perfectly in[n]step with each other.[n]"
   },
   {
    "id": "000ee9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、なに？[n]",
-   "en": ""
+   "en": "Huh, what is it?[n]"
   },
   {
    "id": "000f0b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もうちょっと、しっかり[n]肩組んだほうが良い？[n]",
-   "en": ""
+   "en": "You think we should hold on to each other's[n]shoulders a bit tighter?[n]"
   },
   {
    "id": "000f4e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あー、うれしそうな顔してたのって[n]そういうこと？[n]",
-   "en": ""
+   "en": "Ohhh, so that's what that happy face was[n]about?[n]"
   },
   {
    "id": "000f95",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "嘘、嘘。冗談。[n]さぁ、練習を続けようよ。[n]",
-   "en": ""
+   "en": "Just kidding, just kidding. Come on, let's keep[n]practicing.[n]"
   },
   {
    "id": "000fd4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あっ、ひっどーい。[n]どうせわたしは足短いですよー[n]",
-   "en": ""
+   "en": "Hey, that's so mean! Fine, so I've got short[n]legs![n]"
   },
   {
    "id": "00101b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、足速いから[n]ついて行こうと頑張ってるのにぃ。[n]",
-   "en": ""
+   "en": "And here I am trying so hard to keep up,[n]because you're so fast, [c:610f00].[n]"
   },
   {
    "id": "001063",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、まぁいいや。[n]もうちょっと練習しよう。[n]",
-   "en": ""
+   "en": "Heehee, oh well. Let's practice a little more.[n]"
   },
   {
    "id": "0010a6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ち、ちがうよぉ。[n][c:610f00]の方が足長いって話だよ。[n]",
-   "en": ""
+   "en": "N-No! I meant that your legs are longer than[n]mine, [c:610f00]![n]"
   },
   {
    "id": "0010ed",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、怒りっぽいなぁ。[n]",
-   "en": ""
+   "en": "Honestly, you get mad so easily.[n]"
   },
   {
    "id": "00111b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ほら、練習の続き、続き。[n]",
-   "en": ""
+   "en": "Come on, back to practice, back to practice.[n]"
   },
   {
    "id": "00114b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これでビリになったら、[n]もっと怒られちゃいそうだもん。[n]",
-   "en": ""
+   "en": "If we came in last after this, I bet you'd get[n]even madder at me.[n]"
   },
   {
    "id": "001198",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばろうっと。[n]",
-   "en": ""
+   "en": "I'd better do my best.[n]"
   },
   {
    "id": "0011c0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うっ……[n]そう冷静に言われると、傷ついちゃう…[n]",
-   "en": ""
+   "en": "Ugh... When you say it that calmly, it kind of[n]hurts...[n]"
   },
   {
    "id": "001205",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばれ由紀ちゃん。[n]足の長さじゃない。[n]",
-   "en": ""
+   "en": "Hang in there, Yuki-chan. It's not about leg[n]length.[n]"
   },
   {
    "id": "001244",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これは身長差、身長差。[n]",
-   "en": ""
+   "en": "It's just the height difference. The height[n]difference.[n]"
   },
   {
    "id": "001272",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "さぁ練習の続きよ。[n]ハンデを克服よ。[n]",
-   "en": ""
+   "en": "Okay, back to practice. Time to overcome our[n]handicap![n]"
   },
   {
    "id": "0012ad",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ち、ちがうよぉ[n][c:610f00]のことじゃなくって[n]",
-   "en": ""
+   "en": "N-No, I didn't mean you,[n][c:610f00].[n]"
   },
   {
    "id": "0012ec",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしの方が足が短いから・・・[n]って自分で言っても傷つくかも・・・[n]",
-   "en": ""
+   "en": "I meant my legs are the short ones...[n]Although that kind of hurts even when I say[n]it myself...[n]"
   },
   {
    "id": "001345",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、違う違う。[n]これは身長差よ！うん。[n]",
-   "en": ""
+   "en": "Mm-hmm, no, no. It's just the height[n]difference! That's it.[n]"
   },
   {
    "id": "001384",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "さぁ、がんばろう。[n]まだ時間はあるからね。[n]",
-   "en": ""
+   "en": "Okay, let's do our best. We still have time.[n]"
   },
   {
    "id": "0013c5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、冗談だって。[n]そんな顔されると不安になっちゃうよ。[n]",
-   "en": ""
+   "en": "Come on, I was only joking. You're making me[n]nervous with that face.[n]"
   },
   {
    "id": "001414",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もしかして、わたしスタイル悪い？[n]",
-   "en": ""
+   "en": "Wait, is it me? Do I have bad proportions?[n]"
   },
   {
    "id": "00144c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、もう冗談だって。[n]",
-   "en": ""
+   "en": "Heehee, that was a joke too.[n]"
   },
   {
    "id": "00147a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]ってマジメだね。[n]",
-   "en": ""
+   "en": "You're so serious, [c:610f00].[n]"
   },
   {
    "id": "0014a5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そういうの嫌いじゃないよ。[n]",
-   "en": ""
+   "en": "Oh, I don't dislike that, you know.[n]"
   },
   {
    "id": "0014db",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。そのマジメさを、練習に生かそう。[n]さぁ、続き続き！[n]",
-   "en": ""
+   "en": "Mm-hmm. Let's put that seriousness to use in[n]practice. Okay, back to it![n]"
   },
   {
    "id": "00181e",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   },
   {
    "id": "001af1",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "001ca2",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   }
  ]
 }

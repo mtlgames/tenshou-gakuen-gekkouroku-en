@@ -6,589 +6,589 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "このラーメン屋、はじめて入った。[n]",
-   "en": ""
+   "en": "I've never been in this ramen shop before.[n]"
   },
   {
    "id": "000052",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕もはじめて。[n]",
-   "en": ""
+   "en": "It is my first time as well.[n]"
   },
   {
    "id": "000078",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "私、部活帰りに[n]けっこー寄ってるよ！[n]",
-   "en": ""
+   "en": "I drop by here lots on my way home from my[n]club![n]"
   },
   {
    "id": "0000b3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私、二回目・・[n]",
-   "en": ""
+   "en": "It's my second time...[n]"
   },
   {
    "id": "0000d9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、[c:610f00]と[n]一緒に食べた。[n]",
-   "en": ""
+   "en": "Mm-hmm, I ate here with[n][c:610f00].[n]"
   },
   {
    "id": "00010e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう二度と食べない、[n]って誓ったんだけどなあ。[n]",
-   "en": ""
+   "en": "I swore I'd never eat it again, you know...[n]"
   },
   {
    "id": "000153",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここのラーメンは三回食べないと[n]",
-   "en": ""
+   "en": "Until you've had the ramen here three times,[n]"
   },
   {
    "id": "000189",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その[r:2:しんずい]真髄がわからない、[n]ってのが定説なのよ。[n]",
-   "en": ""
+   "en": "you can't grasp its true essence. That's, like,[n]an established theory.[n]"
   },
   {
    "id": "0001db",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今度は前よりうまく感じるはずだぜ。[n]",
-   "en": ""
+   "en": "It's gonna taste better than last time, you'll[n]see.[n]"
   },
   {
    "id": "000215",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そういうものなの？[n]",
-   "en": ""
+   "en": "Is that how it works?[n]"
   },
   {
    "id": "00023f",
    "kind": "dlg",
    "speaker": "tei",
    "jp": "おまちっ。[n]",
-   "en": ""
+   "en": "Here ya go![n]"
   },
   {
    "id": "000261",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うわ、にんにく臭いっ。[n]",
-   "en": ""
+   "en": "Ugh, it reeks of garlic.[n]"
   },
   {
    "id": "00028f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これは・・・強烈だね。[n]",
-   "en": ""
+   "en": "This is... rather overpowering.[n]"
   },
   {
    "id": "0002bd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いただきまーーす！[n]・・・・うんめーーっ！[n]",
-   "en": ""
+   "en": "Let's eaaat! ...Mmm, so gooood![n]"
   },
   {
    "id": "0002fe",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いっただきまーーす！[n]・・・おいしいっ！[n]",
-   "en": ""
+   "en": "Time to diiig in! ...Yummy![n]"
   },
   {
    "id": "00033d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いただきます。[n]・・・くっさーーーい。[n]",
-   "en": ""
+   "en": "Here goes. ...It stiiinks.[n]"
   },
   {
    "id": "00037a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いただきます・・・[n]",
-   "en": ""
+   "en": "Thank you for the meal...[n]"
   },
   {
    "id": "0003a4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・げ、げほっ！[n]ごほごほごほっ！！[n]",
-   "en": ""
+   "en": "...Gh, kaff! Cough, cough, cough!![n]"
   },
   {
    "id": "0003e3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "い、いただきます・・・[n]",
-   "en": ""
+   "en": "H-Here I go...[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・[n]・・・・・・・・あ、あれ？[n]",
-   "en": ""
+   "en": ".....[n]........H-Huh?[n]"
   },
   {
    "id": "00044e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・前より平気になった。[n]もしかして・・・おいしいかも。[n]",
-   "en": ""
+   "en": "...It doesn't bother me like it did before.[n]Maybe... it's actually good.[n]"
   },
   {
    "id": "0004a1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと由紀、本気？[n]",
-   "en": ""
+   "en": "Hey, Yuki, are you serious?[n]"
   },
   {
    "id": "0004cd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それって舌が[n]マヒしてるんじゃないの？[n]",
-   "en": ""
+   "en": "Are you sure your tongue hasn't gone numb?[n]"
   },
   {
    "id": "00050a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "う、ううん。[n]なんか・・・ほんとにおいしい。[n]",
-   "en": ""
+   "en": "N-No, it's not that. It's just... it's really good.[n]"
   },
   {
    "id": "00054d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私、このラーメン[n]平気になった！[n]",
-   "en": ""
+   "en": "I'm okay with this ramen now![n]"
   },
   {
    "id": "000584",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、えぇっと・・・[n]なんか困っちゃうな、それ。[n]",
-   "en": ""
+   "en": "U-Ummm... I don't really know what to say to[n]that.[n]"
   },
   {
    "id": "0005c9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・[c:610300]って[n]やっぱり結崎の親友だね。[n]",
-   "en": ""
+   "en": "...You really are Yuuzaki's best friend,[n][c:610300].[n]"
   },
   {
    "id": "00060c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、なんだか不思議。[n]",
-   "en": ""
+   "en": "Yeah, it's kind of strange.[n]"
   },
   {
    "id": "00063a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ラーメンってすごいね。[n]奥が深いんだね。[n]",
-   "en": ""
+   "en": "Ramen's amazing, isn't it? There's so much[n]depth to it.[n]"
   },
   {
    "id": "000679",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、私もなんだかうれしい。[n]",
-   "en": ""
+   "en": "Mm-hmm, I'm kind of happy too.[n]"
   },
   {
    "id": "0006ad",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ラーメンってすごいね。[n]奥が深いんだね。[n]",
-   "en": ""
+   "en": "Ramen's amazing, isn't it? There's so much[n]depth to it.[n]"
   },
   {
    "id": "0006ec",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、なんだか不思議。[n]",
-   "en": ""
+   "en": "Yeah, it's kind of strange.[n]"
   },
   {
    "id": "00071a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ラーメンってすごいね。[n]奥が深いんだね。[n]",
-   "en": ""
+   "en": "Ramen's amazing, isn't it? There's so much[n]depth to it.[n]"
   },
   {
    "id": "000759",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そ、そんな怒らなくても・・・[n]",
-   "en": ""
+   "en": "Y-You don't have to get so mad...[n]"
   },
   {
    "id": "00078d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だって、[n]正直な気持ちなんだもん・・[n]",
-   "en": ""
+   "en": "I'm only telling you how I honestly feel...[n]"
   },
   {
    "id": "0007c8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・いいじゃない。[n]おいしいと思ったんだから・・・[n]",
-   "en": ""
+   "en": "...What's wrong with that? I thought it was[n]good, so...[n]"
   },
   {
    "id": "000813",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "な、なんで悲しそうなの・・？[n]",
-   "en": ""
+   "en": "Wh-Why do you look so sad...?[n]"
   },
   {
    "id": "000847",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "女の子がにんにく食べちゃ[n]ダメってこと？[n]",
-   "en": ""
+   "en": "Are you saying girls aren't allowed to eat[n]garlic?[n]"
   },
   {
    "id": "000886",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、私もちょっと複雑な気分。[n]",
-   "en": ""
+   "en": "Yeah, I've got kind of mixed feelings about it[n]too.[n]"
   },
   {
    "id": "0008bc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でもいいじゃない、[n]おいしいんだから。[n]",
-   "en": ""
+   "en": "But who cares? It's good.[n]"
   },
   {
    "id": "0008f9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "目覚めたねー、由紀ちゃん。[n]",
-   "en": ""
+   "en": "You've seen the light, Yuki-chan![n]"
   },
   {
    "id": "00092b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もう一回食えば完璧にはまるぞ。[n]満腹ラーメン中毒になる。[n]",
-   "en": ""
+   "en": "One more bowl and you'll be totally hooked.[n]A full-blown Manpuku Ramen addict.[n]"
   },
   {
    "id": "00097a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それ、ちょっと怖いけど・・・[n]でもおいしいなあ。[n]",
-   "en": ""
+   "en": "That's a little scary... but it really is good.[n]"
   },
   {
    "id": "0009c1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "信じられない・・[n]",
-   "en": ""
+   "en": "I don't believe this...[n]"
   },
   {
    "id": "0009e9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "由紀がこんなもん[n]食べて喜ぶなんて・・[n]",
-   "en": ""
+   "en": "Yuki, happily eating this kind of stuff...[n]"
   },
   {
    "id": "000a26",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こんなもん、ってなんだ。[n]お前ももう一回食えばわかる。[n]",
-   "en": ""
+   "en": "Whaddaya mean, \"this kind of stuff\"? One[n]more bowl and you'll get it too.[n]"
   },
   {
    "id": "000a73",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・わかりたくないなあ。[n]カロリー高すぎだよ、これ・・[n]",
-   "en": ""
+   "en": "...I don't want to get it. Do you know how[n]many calories are in this...?[n]"
   },
   {
    "id": "000ac2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まあまあ、とりあえず[n]目覚めたんだからいいじゃん。[n]",
-   "en": ""
+   "en": "C'mon, c'mon, she's seen the light, so it's all[n]good.[n]"
   },
   {
    "id": "000b0b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もう一回食えば完璧にはまるぞ。[n]満腹ラーメン中毒になる。[n]",
-   "en": ""
+   "en": "One more bowl and you'll be totally hooked.[n]A full-blown Manpuku Ramen addict.[n]"
   },
   {
    "id": "000b5a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それ、ちょっと怖いけど・・・[n]でもおいしいなあ。[n]",
-   "en": ""
+   "en": "That's a little scary... but it really is good.[n]"
   },
   {
    "id": "000ba1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "信じられない・・[n]",
-   "en": ""
+   "en": "I don't believe this...[n]"
   },
   {
    "id": "000bc9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "由紀がこんなもん[n]食べて喜ぶなんて・・[n]",
-   "en": ""
+   "en": "Yuki, happily eating this kind of stuff...[n]"
   },
   {
    "id": "000c06",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こんなもん、ってなんだ。[n]お前ももう一回食えばわかる。[n]",
-   "en": ""
+   "en": "Whaddaya mean, \"this kind of stuff\"? One[n]more bowl and you'll get it too.[n]"
   },
   {
    "id": "000c53",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・わかりたくないなあ。[n]カロリー高すぎだよ、これ・・[n]",
-   "en": ""
+   "en": "...I don't want to get it. Do you know how[n]many calories are in this...?[n]"
   },
   {
    "id": "000ca2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "このラーメン屋、[n]はじめて入った。[n]",
-   "en": ""
+   "en": "I've never been in this ramen shop before.[n]"
   },
   {
    "id": "000cdb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕もはじめて。[n]",
-   "en": ""
+   "en": "It is my first time as well.[n]"
   },
   {
    "id": "000d01",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "私、部活の帰りに[n]けっこー寄ってるよ！[n]",
-   "en": ""
+   "en": "I drop by here lots on my way home from my[n]club![n]"
   },
   {
    "id": "000d3e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私もはじめて・・・[n]",
-   "en": ""
+   "en": "It's my first time too...[n]"
   },
   {
    "id": "000d68",
    "kind": "dlg",
    "speaker": "tei",
    "jp": "おまちっ。[n]",
-   "en": ""
+   "en": "Here ya go![n]"
   },
   {
    "id": "000d8a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うわ、にんにく臭いっ。[n]",
-   "en": ""
+   "en": "Ugh, it reeks of garlic.[n]"
   },
   {
    "id": "000db8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これは・・・強烈だね。[n]",
-   "en": ""
+   "en": "This is... rather overpowering.[n]"
   },
   {
    "id": "000de6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いただきまーーす！[n]・・・・うんめーーっ！[n]",
-   "en": ""
+   "en": "Let's eaaat! ...Mmm, so gooood![n]"
   },
   {
    "id": "000e27",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いっただきまーーす！[n]・・・おいしいっ！[n]",
-   "en": ""
+   "en": "Time to diiig in! ...Yummy![n]"
   },
   {
    "id": "000e66",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いただきます。[n]・・・・・くっさーーーい。[n]",
-   "en": ""
+   "en": "Here goes. ...It stiiinks.[n]"
   },
   {
    "id": "000ea7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いただきます・・・[n]",
-   "en": ""
+   "en": "Thank you for the meal...[n]"
   },
   {
    "id": "000ed1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・げ、げほっ！[n]ごほごほごほっ！！[n]",
-   "en": ""
+   "en": "...Gh, kaff! Cough, cough, cough!![n]"
   },
   {
    "id": "000f10",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "い、いただきます・・・[n]",
-   "en": ""
+   "en": "H-Here I go...[n]"
   },
   {
    "id": "000f3e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・・[n]・・・・残してもいい？[n]",
-   "en": ""
+   "en": "......[n]...Is it okay if I leave some?[n]"
   },
   {
    "id": "000f77",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・[c:610f00]、[n]私の分まで食べない？[n]",
-   "en": ""
+   "en": "...[c:610f00], wouldn't you like to[n]eat mine too?[n]"
   },
   {
    "id": "000fb0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私、もうおなかいっぱい・・[n]",
-   "en": ""
+   "en": "I'm already full...[n]"
   },
   {
    "id": "000fe2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、それ、おれが食う！[n]",
-   "en": ""
+   "en": "Ooh, I'll eat that![n]"
   },
   {
    "id": "001010",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、いいよ・・[n]お行儀悪いけど、どうぞ。[n]",
-   "en": ""
+   "en": "Sure, okay... It's not very good manners, but[n]go ahead.[n]"
   },
   {
    "id": "001051",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ひゃっほーーっ！[n]・・・・うんめーーーっ！[n]",
-   "en": ""
+   "en": "Woo-hoooo! ...Mmm, so gooood![n]"
   },
   {
    "id": "001092",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "私の分もあげる・・・・[n]",
-   "en": ""
+   "en": "You can have mine too...[n]"
   },
   {
    "id": "0010c0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん・・・[n]ちょっと私には無理、これ。[n]",
-   "en": ""
+   "en": "Yeah... I don't think I can manage this one.[n]"
   },
   {
    "id": "0010fd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、それ、おれが食う！[n]",
-   "en": ""
+   "en": "Ooh, I'll eat that![n]"
   },
   {
    "id": "00112b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、いいよ・・[n]お行儀悪いけど、どうぞ。[n]",
-   "en": ""
+   "en": "Sure, okay... It's not very good manners, but[n]go ahead.[n]"
   },
   {
    "id": "00116c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ひゃっほーーっ！[n]・・・・・うんめーーーっ！[n]",
-   "en": ""
+   "en": "Woo-hoooo! ...Mmm, so gooood![n]"
   },
   {
    "id": "0011af",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "私の分もあげる・・・・[n]",
-   "en": ""
+   "en": "You can have mine too...[n]"
   },
   {
    "id": "00122e",
    "kind": "place",
    "jp": "満腹ラーメン",
-   "en": ""
+   "en": "Manpuku Ramen"
   },
   {
    "id": "0013d6",
    "kind": "name",
    "jp": "店員",
-   "en": ""
+   "en": "Shop Staff"
   },
   {
    "id": "0018a3",
    "kind": "place",
    "jp": "満腹ラーメン",
-   "en": ""
+   "en": "Manpuku Ramen"
   },
   {
    "id": "0019b0",
    "kind": "name",
    "jp": "店員",
-   "en": ""
+   "en": "Shop Staff"
   },
   {
    "id": "001b28",
    "kind": "choice",
    "jp": "残しちゃダメ。",
-   "en": ""
+   "en": "No, finish your food."
   },
   {
    "id": "001b3c",
    "kind": "choice",
    "jp": "残してもいい。",
-   "en": ""
+   "en": "Sure, leave it."
   }
  ]
 }

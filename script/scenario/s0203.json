@@ -6,40 +6,40 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お、おい、おいってば。[n]まったく仕方のない・・・[n]",
-   "en": ""
+   "en": "H-Hey. I said, hey! Honestly, you two are[n]hopeless...[n]"
   },
   {
    "id": "000061",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どっちだった？[n]",
-   "en": ""
+   "en": "Which way was it?[n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もっと奥かな。だけど、ここ暗くって。[n]",
-   "en": ""
+   "en": "Further in, perhaps. It's so dark in here,[n]though.[n]"
   },
   {
    "id": "0000c3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "マズいことになったのかもしれない。[n]",
-   "en": ""
+   "en": "We may have got ourselves into trouble.[n]"
   },
   {
    "id": "00021b",
    "kind": "place",
    "jp": "建物内",
-   "en": ""
+   "en": "Inside the Building"
   },
   {
    "id": "000344",
    "kind": "caption",
    "jp": "廃墟・建物内",
-   "en": ""
+   "en": "Ruins - Interior"
   }
  ]
 }

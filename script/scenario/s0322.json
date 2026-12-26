@@ -6,61 +6,61 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーす、[c:610100]。[n]",
-   "en": ""
+   "en": "Yo, [c:610100]![n]"
   },
   {
    "id": "000042",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ、おまえやっぱり[n]一人で練習してるの？[n]",
-   "en": ""
+   "en": "What, you're practicing all by yourself after[n]all?[n]"
   },
   {
    "id": "000085",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "意地はらないで理緒と一緒に[n]練習すればいいのに。[n]",
-   "en": ""
+   "en": "Quit being stubborn, dude, and just practice[n]with Rio.[n]"
   },
   {
    "id": "0000cc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]あぁ、そうそう。[n]",
-   "en": ""
+   "en": "Hm? Oh yeah, that's right.[n]"
   },
   {
    "id": "0000f9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "みんなで、この後ちょっと[n]どっか行こうって話になってな。[n]",
-   "en": ""
+   "en": "We were all talking about hanging out[n]somewhere after this.[n]"
   },
   {
    "id": "000148",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "毎日練習じゃヘバっちゃうからさ。[n]",
-   "en": ""
+   "en": "We'll drop dead if we practice every single[n]day, y'know?[n]"
   },
   {
    "id": "000180",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "練習は早めに切り上げて[n]校門のところに集合な。[n]",
-   "en": ""
+   "en": "So finish up early, and let's meet at the school[n]gate.[n]"
   },
   {
    "id": "00021c",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   },
   {
    "id": "00034f",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": ""
+   "en": "Off Campus - Dusk"
   }
  ]
 }

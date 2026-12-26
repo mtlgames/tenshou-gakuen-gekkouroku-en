@@ -6,34 +6,34 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここが旧校舎。いまは使ってない。[n]",
-   "en": ""
+   "en": "This is the old school building. Nobody uses it[n]now.[n]"
   },
   {
    "id": "000052",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そのうち壊されるらしいが、[n]いつになるんだか。[n]",
-   "en": ""
+   "en": "They say it's gonna get torn down one of[n]these days, but who knows when that'll be.[n]"
   },
   {
    "id": "000097",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "気味が悪いから[n]一般の生徒もあまり近づかない。[n]",
-   "en": ""
+   "en": "It's an eerie place, so the regular students[n]seldom come near it.[n]"
   },
   {
    "id": "0000dc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "一人になりたいときは便利な場所だね。[n]",
-   "en": ""
+   "en": "It is rather convenient when one wishes to be[n]alone, however.[n]"
   },
   {
    "id": "00013a",
    "kind": "place",
    "jp": "旧校舎",
-   "en": ""
+   "en": "Old School Building"
   }
  ]
 }

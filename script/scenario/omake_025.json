@@ -6,595 +6,595 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、来たかお主ら。[n]",
-   "en": ""
+   "en": "Ah, there ye are, lads.[n]"
   },
   {
    "id": "000050",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ちょうどいま客が[n]来ておったところだ。[n]",
-   "en": ""
+   "en": "I've a guest here just now, as it happens.[n]"
   },
   {
    "id": "00008d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主らも一緒に[n]タヌキ汁でも食っていけ。[n]",
-   "en": ""
+   "en": "Stay and have some tanuki stew with us, the[n]both of ye.[n]"
   },
   {
    "id": "0000cc",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "んん？[n]なんじゃ、お主ら・・・[n]",
-   "en": ""
+   "en": "Hmm? What's this? You lads are...[n]"
   },
   {
    "id": "000101",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・・いや、お前は・・・[n]",
-   "en": ""
+   "en": "...No, wait, you are...[n]"
   },
   {
    "id": "000133",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、結崎じゃないか！[n]しばらく見ぬうちにでかくなったなあ！[n]",
-   "en": ""
+   "en": "Oho, if it isn't Yuuzaki! I don't see ye for a[n]while, and look how big ye've grown![n]"
   },
   {
    "id": "000186",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "最後に会ったとき、[n]お主はまだこのくらいの・・[n]",
-   "en": ""
+   "en": "Last time I saw ye, lad, ye were still only[n]about this high...[n]"
   },
   {
    "id": "0001cb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しばらくぶりです。[n]",
-   "en": ""
+   "en": "It's been a while, sir.[n]"
   },
   {
    "id": "0001f5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "宝蔵院先輩には小学校のとき、[n]よくしごかれましたね。[n]",
-   "en": ""
+   "en": "You sure put me through the wringer back in[n]grade school, Houzouin-senpai.[n]"
   },
   {
    "id": "000240",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、覚えておるぞ。[n]元気のよいガキだった。[n]",
-   "en": ""
+   "en": "Aye, I remember it well. A lively little brat, ye[n]were.[n]"
   },
   {
    "id": "000283",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "いまもそれは変わらんようだな。[n]",
-   "en": ""
+   "en": "And I see that hasn't changed one bit.[n]"
   },
   {
    "id": "0002b9",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・で、お主は・・・[n]",
-   "en": ""
+   "en": "...And you, lad, would be...[n]"
   },
   {
    "id": "0002e7",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、[c:600000]ではないか！[n]よく結崎にくっついて遊びに来ていた。[n]",
-   "en": ""
+   "en": "Oho, if it isn't [c:600000]! Ye were always[n]tagging along behind Yuuzaki when he came[n]to play.[n]"
   },
   {
    "id": "00033c",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主もでかくなったなあ！[n]",
-   "en": ""
+   "en": "You've grown big too, lad![n]"
   },
   {
    "id": "00036c",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ワシだ、[r:4:ほうぞういんかなえ]宝蔵院鼎だ。[n]この道場の師範をやっておる。[n]",
-   "en": ""
+   "en": "It's me, Kanae Houzouin! I'm the master of[n]this dojo now.[n]"
   },
   {
    "id": "0003ce",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ん、どうした？[n]わからんか？[n]",
-   "en": ""
+   "en": "Hm, what's wrong? Don't ye know me?[n]"
   },
   {
    "id": "000401",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "最近、ちとイメージチェンジで[n]髪型を変えてみたからのぉ。[n]",
-   "en": ""
+   "en": "Well, I did change my hair a wee bit of late.[n]Fancied myself a new image, ye see.[n]"
   },
   {
    "id": "000450",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょっと？[n]",
-   "en": ""
+   "en": "A wee bit?[n]"
   },
   {
    "id": "000472",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "そうだ、ちょうど別件で[n]客が来ておった。[n]",
-   "en": ""
+   "en": "Oh, aye, I've a guest here just now, on[n]another matter.[n]"
   },
   {
    "id": "0004b1",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "よかったらお主らもタヌキ汁を[n]食っていけ。[n]",
-   "en": ""
+   "en": "Stay and have some tanuki stew, lads, if ye[n]like.[n]"
   },
   {
    "id": "0004f2",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "とりあえず、お主らに[n]こいつを紹介して・・[n]",
-   "en": ""
+   "en": "First off, let me introduce ye to this one...[n]"
   },
   {
    "id": "000533",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うぃっす！[n]琴なのだっ！[n]",
-   "en": ""
+   "en": "Hiya! Koto is Kotooo![n]"
   },
   {
    "id": "000562",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おりょ、[n]琴姉ちゃんもいたんだ？[n]",
-   "en": ""
+   "en": "Whoa, Koto-neechan, you're here too?[n]"
   },
   {
    "id": "000599",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うんっ。[n]かなえちゃんと遊んでたのだっ。[n]",
-   "en": ""
+   "en": "Uh-huh! Koto was playing with Kanae-chan![n]"
   },
   {
    "id": "0005d8",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "その呼び方をやめろと[n]言っておるに・・・[n]",
-   "en": ""
+   "en": "I keep telling ye not to call me that...[n]"
   },
   {
    "id": "000617",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "まあいい座れ。[n]そろそろ鍋が出来上がる頃だ。[n]",
-   "en": ""
+   "en": "Ah, never mind. Sit yourselves down. The pot[n]should be about ready.[n]"
   },
   {
    "id": "00065a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ありゃ、琴姉ちゃん？[n]",
-   "en": ""
+   "en": "Whoa, Koto-neechan?[n]"
   },
   {
    "id": "000686",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わ、亮くんっ！[n][c:600100]くんもいるっ。[n]",
-   "en": ""
+   "en": "Waah, it's Ryou-kun! And[n][c:600100]-kun's here too![n]"
   },
   {
    "id": "0006c1",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "おひさー[n]琴音だよ、[r:4:さなだことね]真田琴音っ！[n]",
-   "en": ""
+   "en": "Long time no seeee! It's Kotone! Kotone[n]Sanada![n]"
   },
   {
    "id": "00070b",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "忘れたわけじゃないよねーっ！[n]",
-   "en": ""
+   "en": "You didn't forget Koto, did youuu!?[n]"
   },
   {
    "id": "00073f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほら[c:610100]。[n]",
-   "en": ""
+   "en": "C'mon, [c:610100].[n]"
   },
   {
    "id": "000763",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "琴姉ちゃんには小学生の頃、[n]よく遊んでもらったじゃん。[n]",
-   "en": ""
+   "en": "Koto-neechan used to play with us all the[n]time in elementary school, remember?[n]"
   },
   {
    "id": "0007b0",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "にゃははっ[n]遊んだっ！遊んだっ！[n]",
-   "en": ""
+   "en": "Nyahaha! We played! We played lots![n]"
   },
   {
    "id": "0007e7",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "どちらが遊んでもらっていたのやら。[n]",
-   "en": ""
+   "en": "I do wonder who was minding whom.[n]"
   },
   {
    "id": "000821",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "にしても、相変わらずだねえ。[n]うん、相変わらずだ。[n]",
-   "en": ""
+   "en": "Still, you haven't changed a bit, huh? Nope,[n]not one bit.[n]"
   },
   {
    "id": "00086a",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴は変わんないよっ。[n]琴は琴だもんっ。[n]",
-   "en": ""
+   "en": "Koto doesn't change! 'Cause Koto is Koto![n]"
   },
   {
    "id": "0008a7",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴ね、いま、とうきょうで、[n]だいがくせいなんだっ！[n]",
-   "en": ""
+   "en": "Guess what? Koto's a you-nee-ver-sity student[n]in Tokyo now![n]"
   },
   {
    "id": "0008f0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、マジ？知らなかったな。[n]琴姉ちゃんが東京で大学生かよ。[n]",
-   "en": ""
+   "en": "Whoa, for real? I had no idea. Koto-neechan,[n]a college student in Tokyo?[n]"
   },
   {
    "id": "000941",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へぇーーーー・・・・[n]",
-   "en": ""
+   "en": "Huhhh...[n]"
   },
   {
    "id": "00096d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "なにはともあれ座れ。[n]そろそろタヌキ汁の完成じゃ。[n]",
-   "en": ""
+   "en": "Anyhow, sit yourselves down. The tanuki[n]stew's all but done.[n]"
   },
   {
    "id": "0009b6",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わーーい、わーーい、[n]たぬきじるーーーっ！[n]",
-   "en": ""
+   "en": "Yaaay, yaaay! Tanuki stewww![n]"
   },
   {
    "id": "0009f7",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ぼーぼーいんの[n]たぬきじるーーーっ！[n]",
-   "en": ""
+   "en": "Bozo-in's tanuki stewww![n]"
   },
   {
    "id": "000a32",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "宝蔵院じゃ、宝蔵院。[n]",
-   "en": ""
+   "en": "It's Houzouin! Houzouin, I tell ye.[n]"
   },
   {
    "id": "000a5e",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ねーねー、ぼーぼーいん、[n]アルはーー？？？[n]",
-   "en": ""
+   "en": "Hey, hey, Bozo-in, where's Aaal???[n]"
   },
   {
    "id": "000a9f",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "アルはどこー？[n]",
-   "en": ""
+   "en": "Where is Aaal?[n]"
   },
   {
    "id": "000ac5",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うぬ・・・[n]そ、そこらにいないか？[n]",
-   "en": ""
+   "en": "Urk... I-Isn't he around here somewhere?[n]"
   },
   {
    "id": "000afe",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "いないよーー[n]",
-   "en": ""
+   "en": "Nooope, he's not![n]"
   },
   {
    "id": "000b22",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴、まだアルに会ってないよー[n]",
-   "en": ""
+   "en": "Koto hasn't seen Al at aaall yet![n]"
   },
   {
    "id": "000b56",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ねぇ、どこーー？？？[n]",
-   "en": ""
+   "en": "Hey, where is heee???[n]"
   },
   {
    "id": "000b82",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "アル・・・？[n]",
-   "en": ""
+   "en": "Al...?[n]"
   },
   {
    "id": "000ba6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、琴姉ちゃんの飼い犬か。[n]",
-   "en": ""
+   "en": "Oh, right, Koto-neechan's dog.[n]"
   },
   {
    "id": "000bda",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "宝蔵院先輩が[n]預かってるんですか？[n]",
-   "en": ""
+   "en": "Are you looking after him, Houzouin-senpai?[n]"
   },
   {
    "id": "000c13",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "う、うぬ。[n]",
-   "en": ""
+   "en": "A-Aye.[n]"
   },
   {
    "id": "000c35",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "琴音が東京にいっておるあいだ、[n]預かる約束での。[n]",
-   "en": ""
+   "en": "I promised to mind him while Kotone's off in[n]Tokyo.[n]"
   },
   {
    "id": "000c7c",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "み、見当たらんか？[n]おかしいのう。[n]",
-   "en": ""
+   "en": "Y-Ye can't find him? How very odd.[n]"
   },
   {
    "id": "000cb5",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "どれ、わしも捜しにいくか。[n]",
-   "en": ""
+   "en": "Right, I'd best go and look for him too.[n]"
   },
   {
    "id": "000ce7",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "アル、どこ・・・？[n]早く会いたいよぅ。[n]",
-   "en": ""
+   "en": "Al, where are you...? Koto wants to see you[n]sooon.[n]"
   },
   {
    "id": "000d24",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ぐすん・・・[n]",
-   "en": ""
+   "en": "*Sniffle*...[n]"
   },
   {
    "id": "000d48",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい[c:610100]、[n]おれらも捜そうぜ。[n]",
-   "en": ""
+   "en": "Hey, [c:610100], let's go look for[n]him too.[n]"
   },
   {
    "id": "000d7f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "たぶん道場のどこかにいると[n]思うが・・[n]",
-   "en": ""
+   "en": "I bet he's somewhere in the dojo...[n]"
   },
   {
    "id": "000dbc",
    "kind": "dlg",
    "speaker": "aru",
    "jp": "わん、わん。[n]",
-   "en": ""
+   "en": "Woof, woof.[n]"
   },
   {
    "id": "000de0",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わ、アルいたーーーーーっ！[n]",
-   "en": ""
+   "en": "Waah, it's Aaaaal![n]"
   },
   {
    "id": "000e12",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい・・・[n]",
-   "en": ""
+   "en": "Whoa, whoa...[n]"
   },
   {
    "id": "000e38",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "アル、[n]ものすごい育ってんなあ・・・[n]",
-   "en": ""
+   "en": "Al, dude, you got HUGE...[n]"
   },
   {
    "id": "000e73",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴もびっくりーー！！[n]",
-   "en": ""
+   "en": "Koto's surprised tooo!![n]"
   },
   {
    "id": "000e9f",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴がとうきょうにいくときは、[n]まだすごーーくちっちゃかったんだよ！[n]",
-   "en": ""
+   "en": "When Koto went to Tokyo, he was still[n]teeeny-tiny![n]"
   },
   {
    "id": "000ef8",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "アル、すごいねーー！[n]おっきくなったねーー！！[n]",
-   "en": ""
+   "en": "Al, you're amaaazing! You got so biiig!![n]"
   },
   {
    "id": "000f3d",
    "kind": "dlg",
    "speaker": "aru",
    "jp": "わん、わん。[n]",
-   "en": ""
+   "en": "Woof, woof.[n]"
   },
   {
    "id": "000f61",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "タヌキ汁、そろそろ完成じゃないか？[n]宝蔵院先輩はどこ行ったんだ？[n]",
-   "en": ""
+   "en": "Isn't the tanuki stew about done? Where'd[n]Houzouin-senpai go?[n]"
   },
   {
    "id": "000fb8",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "あれーー？[n]",
-   "en": ""
+   "en": "Huhhh?[n]"
   },
   {
    "id": "000fda",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ほんとだ、[n]ぼーぼーいんがいなーい。[n]",
-   "en": ""
+   "en": "You're right, Bozo-in's not heeere.[n]"
   },
   {
    "id": "001015",
    "kind": "dlg",
    "speaker": "aru",
    "jp": "わん、わん。[n]",
-   "en": ""
+   "en": "Woof, woof.[n]"
   },
   {
    "id": "001039",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わ、どこ行くのだアルーー！[n]",
-   "en": ""
+   "en": "Waah, where are you going, Aaal!?[n]"
   },
   {
    "id": "00106b",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "どうした、どうした。[n]アルは見つかったか？[n]",
-   "en": ""
+   "en": "What's all this, what's all this? Did ye find Al?[n]"
   },
   {
    "id": "0010ac",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "見つかったけど、[n]またどっか行ったのだーー[n]",
-   "en": ""
+   "en": "Koto found him, but he ran off somewhere[n]agaaain![n]"
   },
   {
    "id": "0010ed",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "まあ犬のやることだ、[n]そのうち戻ってくるじゃろ。[n]",
-   "en": ""
+   "en": "Ah well, that's dogs for ye. He'll be back[n]before long.[n]"
   },
   {
    "id": "001134",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "よし、ではそろそろ[n]いただくかのう。[n]",
-   "en": ""
+   "en": "Right, then, what say we tuck in?[n]"
   },
   {
    "id": "00116f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うおーー！[n]うまそーーー！！[n]",
-   "en": ""
+   "en": "Whoaaa! That looks so gooood!![n]"
   },
   {
    "id": "0011a2",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "いっただきまーーす！！[n]うあーーい、おいしーーーっ。[n]",
-   "en": ""
+   "en": "Let's eeeat!! Mmmm, it's yummyyy![n]"
   },
   {
    "id": "0011ed",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれらも食おうぜ、[n][c:610100]。[n]",
-   "en": ""
+   "en": "Let's dig in too, [c:610100].[n]"
   },
   {
    "id": "001220",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・うは、やっぱうめーー！[n]",
-   "en": ""
+   "en": "...Mmph, oh man, still as good as ever![n]"
   },
   {
    "id": "001254",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ。腹いっぱい食え。[n]",
-   "en": ""
+   "en": "Aye. Eat till ye burst.[n]"
   },
   {
    "id": "001282",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主らはまだまだ[n]育ち盛りじゃからのう。[n]",
-   "en": ""
+   "en": "Ye're still growing lads, after all.[n]"
   },
   {
    "id": "0012c1",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "アルーー？[n]アルどこだーー？？[n]",
-   "en": ""
+   "en": "Aaal? Where are you, Aaal??[n]"
   },
   {
    "id": "0012f6",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "いっしょに食べるぞーーっ。[n]",
-   "en": ""
+   "en": "Come and eat with Kotooo![n]"
   },
   {
    "id": "001328",
@@ -608,42 +608,42 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "おかしいなーー？？？[n]",
-   "en": ""
+   "en": "That's funnyyy???[n]"
   },
   {
    "id": "001378",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "アル、呼べばすぐ[n]とんでくるのにーー？？？[n]",
-   "en": ""
+   "en": "Al always comes zooming when Koto calls[n]him???[n]"
   },
   {
    "id": "0013b9",
    "kind": "dlg",
    "speaker": "aru",
    "jp": "わん、わん！[n]",
-   "en": ""
+   "en": "Woof, woof![n]"
   },
   {
    "id": "0013dd",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わ、アルーー！！[n]いっしょにたべるのだーーっ！[n]",
-   "en": ""
+   "en": "Waah, Aaal!! Come eat with Kotooo![n]"
   },
   {
    "id": "001422",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "よし、この熱々をあげるのだっ！[n]えんりょせずにたべるのだっ！[n]",
-   "en": ""
+   "en": "Okay, you can have this piping hot one! Eat[n]up, don't be shyyy![n]"
   },
   {
    "id": "001475",
    "kind": "dlg",
    "speaker": "aru",
    "jp": "あ、あちっ！！[n]あちちちちっ！！[n]",
-   "en": ""
+   "en": "H-Hot!! Hothothothot!![n]"
   },
   {
    "id": "0014ac",
@@ -657,86 +657,86 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わ、ごめん、アル！！[n]あつかったか！？[n]",
-   "en": ""
+   "en": "Waah, sorry, Al!! Was it too hot!?[n]"
   },
   {
    "id": "001515",
    "kind": "dlg",
    "speaker": "aru",
    "jp": "くーん、くーん。[n]",
-   "en": ""
+   "en": "Whine, whine.[n]"
   },
   {
    "id": "00153d",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "どこへ行くのだアルーー！？[n]",
-   "en": ""
+   "en": "Where are you going, Aaal!?[n]"
   },
   {
    "id": "00156f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いま、アル、[n]喋らなかったか？[n]",
-   "en": ""
+   "en": "Hey, did Al just... talk?[n]"
   },
   {
    "id": "0015a4",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "はぁ、はぁ・・・・[n]さて、食事をつづけるかのう。[n]",
-   "en": ""
+   "en": "*Huff*, *huff*... Now then, back to our meal.[n]"
   },
   {
    "id": "0015eb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "宝蔵院先輩・・声がアルと同・・[n]",
-   "en": ""
+   "en": "Houzouin-senpai... Your voice sounds just like[n]Al's...[n]"
   },
   {
    "id": "001621",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・いや、[n]なにも言わないことにします・・[n]",
-   "en": ""
+   "en": "...Never mind. I'm not gonna say a thing...[n]"
   },
   {
    "id": "001662",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『月光コイン』１枚手に入れた[n]",
-   "en": ""
+   "en": "Obtained 1 Moonlight Coin.[n]"
   },
   {
    "id": "001787",
    "kind": "name",
    "jp": "アル？",
-   "en": ""
+   "en": "Al?"
   },
   {
    "id": "0017bc",
    "kind": "name",
    "jp": "アル？",
-   "en": ""
+   "en": "Al?"
   },
   {
    "id": "0019b8",
    "kind": "name",
    "jp": "アル？",
-   "en": ""
+   "en": "Al?"
   },
   {
    "id": "0019e4",
    "kind": "name",
    "jp": "アル？",
-   "en": ""
+   "en": "Al?"
   },
   {
    "id": "001a1f",
    "kind": "name",
    "jp": "アル？",
-   "en": ""
+   "en": "Al?"
   }
  ]
 }

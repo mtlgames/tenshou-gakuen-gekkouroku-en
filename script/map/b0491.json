@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "邪悪な力（天照郷・藍碧台）",
-   "en": ""
+   "en": "An Evil Power (Tenshou,Ranpeki Heights)"
   },
   {
    "id": "0001a5",
    "kind": "goal",
    "jp": "少年の浄化",
-   "en": ""
+   "en": "Purify the boy"
   },
   {
    "id": "0001b8",
    "kind": "goal",
    "jp": "%sの戦闘不能",
-   "en": ""
+   "en": "%s is down"
   }
  ]
 }

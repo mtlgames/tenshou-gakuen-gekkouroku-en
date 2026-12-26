@@ -6,469 +6,469 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすがは、おれが見込んだ男だぜ。[n]この調子なら、優勝間違いナシだ。[n]",
-   "en": ""
+   "en": "That's my boy! I knew you had it in you! At[n]this rate, the championship's in the bag![n]"
   },
   {
    "id": "000073",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、優勝とかあるのかって？[n]",
-   "en": ""
+   "en": "Huh? Is there even a championship?[n]"
   },
   {
    "id": "0000a5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "知らん。[n]",
-   "en": ""
+   "en": "No clue.[n]"
   },
   {
    "id": "0000c5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ダメだ！ダメだ！[n]こんな成績じゃ、勝てないぞ。[n]",
-   "en": ""
+   "en": "No good! No good! We'll never win with a[n]score like that![n]"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わかってるのか[c:610100]。[n]今日から猛特訓だ。[n]",
-   "en": ""
+   "en": "You hear me, [c:610100]? Starting[n]today, it's hardcore special training![n]"
   },
   {
    "id": "00014b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "早朝練習に、居残り練習、[n]昼休みにもつきあってもらうぞ。[n]",
-   "en": ""
+   "en": "Early morning practice, staying after school,[n]and I'm taking your lunch breaks too![n]"
   },
   {
    "id": "00019a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーい、今日も練習の時間になりました[n]行くよミッチー！[n]",
-   "en": ""
+   "en": "Okaaay, it's practice time again today! Let's[n]go, Mitchy![n]"
   },
   {
    "id": "0001e7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "目指せ、一等賞！[n]",
-   "en": ""
+   "en": "We're going for first prize![n]"
   },
   {
    "id": "00020f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "無理だって・・・[n]",
-   "en": ""
+   "en": "We haven't a hope...[n]"
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "光、がんばってるな。[n]剣持くん、わたしたちもがんばろうね。[n]",
-   "en": ""
+   "en": "Hikaru's working so hard. Let's do our best[n]too, Kenmochi-kun.[n]"
   },
   {
    "id": "000288",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Hm?[n]"
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あ、あぁ・・・・[n]",
-   "en": ""
+   "en": "R-Right...[n]"
   },
   {
    "id": "0002cc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、剣持くんは[n]もうちょっとやる気をみせようよ。[n]",
-   "en": ""
+   "en": "Hmm, you could show a little more[n]enthusiasm, Kenmochi-kun.[n]"
   },
   {
    "id": "000317",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そういうのは・・・苦手だ。[n]",
-   "en": ""
+   "en": "Not... my thing.[n]"
   },
   {
    "id": "000349",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーい、[c:610100]。[n]",
-   "en": ""
+   "en": "Heeey, [c:610100]![n]"
   },
   {
    "id": "000371",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれたちも、練習いくぞー[n]",
-   "en": ""
+   "en": "Time for us to go practice tooo![n]"
   },
   {
    "id": "0003a1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーん、やっぱりパンに飛びつくときの[n]タイミングが問題だな。[n]",
-   "en": ""
+   "en": "Hmm, so the problem's gotta be the timing[n]when we jump for the bread.[n]"
   },
   {
    "id": "0003f4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それとあとは作戦だ。他のやつらを[n]邪魔しつつ自分だけパンを…[n]",
-   "en": ""
+   "en": "And then there's strategy. Like, block the[n]other guys while we grab all the bread...[n]"
   },
   {
    "id": "000447",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000463",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]なに、ボーッとしてるんだ？[n]",
-   "en": ""
+   "en": "Hey, [c:610100]. Why're you[n]spacing out on me?[n]"
   },
   {
    "id": "0004a4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ、他のやつらの練習見てたのか。[n]",
-   "en": ""
+   "en": "Oh, you were watching the others practice.[n]"
   },
   {
    "id": "0004e0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おうおう、道文と光はああ言ってて[n]結構息があってきてるんじゃないか。[n]",
-   "en": ""
+   "en": "Heh, check it out. They bicker, but Michifumi[n]and Hikaru are getting pretty in sync, huh?[n]"
   },
   {
    "id": "00053b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょっと足の長さがちがうから、[n]大変そうだけどな。[n]",
-   "en": ""
+   "en": "Their legs aren't the same length, though, so[n]it looks kinda rough.[n]"
   },
   {
    "id": "000584",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、理緒も走ってるじゃん。[n]やっぱり足速いよなぁ。[n]",
-   "en": ""
+   "en": "Oh, hey, Rio's running too. Man, she really is[n]fast.[n]"
   },
   {
    "id": "0005cd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それに・・・良い足してるし・・ンンッ[n]",
-   "en": ""
+   "en": "And... she's got some nice legs on her...[n]Ahem![n]"
   },
   {
    "id": "000609",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "イ、イヤなんでもないぞ。[n]",
-   "en": ""
+   "en": "N-No, I didn't say anything.[n]"
   },
   {
    "id": "000639",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？あそこにいるのは由紀ちゃんか？[n]",
-   "en": ""
+   "en": "Hm? Is that Yuki-chan over there?[n]"
   },
   {
    "id": "000673",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "誰か捜しているみたいだけど、[n]昴生に逃げられたか？[n]",
-   "en": ""
+   "en": "Looks like she's searching for someone. Did[n]Kousei run out on her?[n]"
   },
   {
    "id": "0006bc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、[c:610100]さぁ。[n]お前、こっち来てからもう一ヶ月だけど[n]",
-   "en": ""
+   "en": "Hey, so, [c:610100]. You've been[n]here a month now, right?[n]"
   },
   {
    "id": "00070b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "誰か好きな[r:1:こ]娘できた？[n]",
-   "en": ""
+   "en": "Got a girl you like yet?[n]"
   },
   {
    "id": "000740",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁなぁ、教えろよ。[n]いいだろ？[n]",
-   "en": ""
+   "en": "C'mon, c'mon, tell me! Please?[n]"
   },
   {
    "id": "000775",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、マジで？[n]",
-   "en": ""
+   "en": "Whoa, for real?[n]"
   },
   {
    "id": "000799",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっかぁ、由紀ちゃん優しいしなぁ。[n]",
-   "en": ""
+   "en": "Yeah, I get it. Yuki-chan's really sweet.[n]"
   },
   {
    "id": "0007d3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、おれに任せておけ。[n]",
-   "en": ""
+   "en": "Okay, leave it to me![n]"
   },
   {
    "id": "000803",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーい、由紀ちゃーん！！[n][c:610100]が・・・・[n]",
-   "en": ""
+   "en": "Heeey, Yuki-chan!! [c:610100][n]says he...[n]"
   },
   {
    "id": "000844",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、マジで？[n]",
-   "en": ""
+   "en": "Whoa, for real?[n]"
   },
   {
    "id": "000868",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "確かに、性格はキツイけど[n]けっこうカワイイしな。[n]",
-   "en": ""
+   "en": "I mean, yeah, she's got a sharp tongue, but[n]she's pretty cute.[n]"
   },
   {
    "id": "0008af",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、おれに任せておけ。[n]",
-   "en": ""
+   "en": "Okay, leave it to me![n]"
   },
   {
    "id": "0008df",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーい、理緒ー！！[n][c:610100]が・・・・[n]",
-   "en": ""
+   "en": "Heeey, Rio!! [c:610100] says he...[n]"
   },
   {
    "id": "00091a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、マジで？[n]",
-   "en": ""
+   "en": "Whoa, for real?[n]"
   },
   {
    "id": "00093e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ確かに、元気だし[n]わりとカワイイからなぁ。[n]",
-   "en": ""
+   "en": "I mean, yeah, she's full of energy and she's[n]pretty cute.[n]"
   },
   {
    "id": "000983",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道文とは幼なじみだけど、[n]つきあってるわけじゃないみたいだし。[n]",
-   "en": ""
+   "en": "She and Michifumi grew up together, but I[n]don't think they're going out.[n]"
   },
   {
    "id": "0009d8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、おれに任せておけ。[n]",
-   "en": ""
+   "en": "Okay, leave it to me![n]"
   },
   {
    "id": "000a08",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーい、光ー！！[n][c:610100]が・・・・[n]",
-   "en": ""
+   "en": "Heeey, Hikaru!! [c:610100] says[n]he...[n]"
   },
   {
    "id": "000a41",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、マジで？[n]",
-   "en": ""
+   "en": "Whoa, for real?[n]"
   },
   {
    "id": "000a65",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へぇ、お前って年上趣味なんだ。[n]",
-   "en": ""
+   "en": "Huh, so you're into older women.[n]"
   },
   {
    "id": "000a9b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でもカナちゃんとつきあうのは[n]大変そうだけどな。[n]",
-   "en": ""
+   "en": "Going out with Kana-chan sounds rough,[n]though.[n]"
   },
   {
    "id": "000ae2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "生徒と先生っていうよりも・・・[n]あのペースについていけるかどうかだ。[n]",
-   "en": ""
+   "en": "Not so much 'cause she's a teacher... It's more[n]like, could you ever keep up with her pace?[n]"
   },
   {
    "id": "000b3d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あー大丈夫、大丈夫。[n]ちゃんと秘密にするって。[n]",
-   "en": ""
+   "en": "Aw, it's cool, it's cool. I'll keep it a secret.[n]"
   },
   {
    "id": "000b82",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、おれ？[n]",
-   "en": ""
+   "en": "Huh, me?[n]"
   },
   {
    "id": "000ba4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あーおれはこの世の女性全てを[n]愛してるんだ。[n]",
-   "en": ""
+   "en": "Me, I love every woman in the whole world,[n]man.[n]"
   },
   {
    "id": "000be7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから、誰か一人ってのは・・・[n]",
-   "en": ""
+   "en": "So picking just one is kinda...[n]"
   },
   {
    "id": "000c1d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えーマジで？[n]",
-   "en": ""
+   "en": "Whaaat, for real?[n]"
   },
   {
    "id": "000c41",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁなぁ、秘密にするなよー[n]",
-   "en": ""
+   "en": "C'mon, dude, don't keep secrets![n]"
   },
   {
    "id": "000c73",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "本当はいるんだろう？[n]",
-   "en": ""
+   "en": "There's totally someone, right?[n]"
   },
   {
    "id": "000c9f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この学院はさぁ、[n]結構女の子レベル高いからさぁ[n]",
-   "en": ""
+   "en": "I mean, the girls at this school are seriously[n]top class.[n]"
   },
   {
    "id": "000ce4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "他の学校から狙われてる位なんだぜ。[n]それなのに、一人も？[n]",
-   "en": ""
+   "en": "Guys from other schools are after them and[n]everything. And you don't like even one?[n]"
   },
   {
    "id": "000d33",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "秘密にするなって。[n]",
-   "en": ""
+   "en": "C'mon, no secrets![n]"
   },
   {
    "id": "000d5d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、まさか[c:610100]。[n]女に興味がないとかじゃ・・・[n]",
-   "en": ""
+   "en": "Dude, [c:610100], don't tell me[n]you're not into girls at all...[n]"
   },
   {
    "id": "000da6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぇっ、何も殴らなくても。[n]",
-   "en": ""
+   "en": "Tch. You didn't have to hit me.[n]"
   },
   {
    "id": "000dd8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おーい、亮、[c:610200]。[n]調子はどうだ？[n]",
-   "en": ""
+   "en": "Hello there, Ryou, [c:610200].[n]How are you getting on?[n]"
   },
   {
    "id": "000e13",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、バッチリ、バッチリ。[n]",
-   "en": ""
+   "en": "Oh yeah, we're nailing it, man.[n]"
   },
   {
    "id": "000e45",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？何か用か？[n]",
-   "en": ""
+   "en": "Hm? You need something?[n]"
   },
   {
    "id": "000e6b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、それでさ光が今日はみんなで[n]どこかに行かないかって言ってるんだ。[n]",
-   "en": ""
+   "en": "Yes. Hikaru would like to know if we might[n]all go somewhere today.[n]"
   },
   {
    "id": "000ec8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "骨休めも必要だって。[n]",
-   "en": ""
+   "en": "She says rest is important too.[n]"
   },
   {
    "id": "000ef4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、いいな。じゃあ今日は[n]練習を早めに切り上げるか。[n]",
-   "en": ""
+   "en": "Yeah, sounds good. Let's finish practice early[n]today, then.[n]"
   },
   {
    "id": "000f41",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ありがたいよ。[n]",
-   "en": ""
+   "en": "I'm much obliged.[n]"
   }
  ]
 }

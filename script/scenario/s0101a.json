@@ -6,272 +6,272 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "見てのとおり、ただの図書館だ。[n]ちなみにおれもはじめて入った。[n]",
-   "en": ""
+   "en": "As you can see, it's just a library. First time[n]I've ever been in here too, by the way.[n]"
   },
   {
    "id": "00006f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、おれたちには[n]あまり関係ない場所だ。[n]",
-   "en": ""
+   "en": "I mean, it's not like guys like us have much[n]use for it.[n]"
   },
   {
    "id": "0000b0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お前と一緒にするなよ。[n]",
-   "en": ""
+   "en": "Kindly speak for yourself.[n]"
   },
   {
    "id": "0000de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "苦手なんだよ。この雰囲気、[n]静かすぎて。[n]",
-   "en": ""
+   "en": "I can't deal with the vibe in here, man. It's[n]too quiet.[n]"
   },
   {
    "id": "00011d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うるさくないと[n]落ち着かないんだよね。[n]",
-   "en": ""
+   "en": "I just can't relax without some noise, y'know?[n]"
   },
   {
    "id": "00015a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あきれたね。[n]",
-   "en": ""
+   "en": "I despair of you.[n]"
   },
   {
    "id": "00017e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、[n]図書館は好きかい？[n]",
-   "en": ""
+   "en": "[c:610200], are you fond of[n]libraries?[n]"
   },
   {
    "id": "0001ae",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、な、な・・・！？[n]",
-   "en": ""
+   "en": "Wh-Wh-Wh...!?[n]"
   },
   {
    "id": "0001da",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・勘弁してくれないかな。[n]",
-   "en": ""
+   "en": "...Spare me, if you don't mind.[n]"
   },
   {
    "id": "00020c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は亮とちがって、[n]そういう冗談は苦手なんだよ。[n]",
-   "en": ""
+   "en": "Unlike Ryou, I have no talent for jokes of that[n]sort.[n]"
   },
   {
    "id": "000253",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どういう意味だ？そりゃ。[n]",
-   "en": ""
+   "en": "Hey, what's that supposed to mean?[n]"
   },
   {
    "id": "000283",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "よかった。[n]きみとは気が合いそうだね。[n]",
-   "en": ""
+   "en": "I'm glad. I believe you and I will get along.[n]"
   },
   {
    "id": "0002c0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "本が好きなようだね。[n]よかった。[n]",
-   "en": ""
+   "en": "You seem to be fond of books. I'm glad.[n]"
   },
   {
    "id": "0002f7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そう。よかった。[n]",
-   "en": ""
+   "en": "I see. I'm glad to hear it.[n]"
   },
   {
    "id": "00031f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、なんで怒るわけ・・・！？[n]",
-   "en": ""
+   "en": "Wh-Why would that make you angry...!?[n]"
   },
   {
    "id": "000353",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]はおれ以上に[n]図書館嫌い、ってことだな。[n]",
-   "en": ""
+   "en": "Guess [c:610100] hates libraries[n]even more than I do.[n]"
   },
   {
    "id": "000395",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "で、でも、それにしても、[n]怒ることないと思うけど・・・[n]",
-   "en": ""
+   "en": "E-Even so, I fail to see why one would get[n]angry about it...[n]"
   },
   {
    "id": "0003e2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・そう。残念だね。[n]",
-   "en": ""
+   "en": "...I see. That's a pity.[n]"
   },
   {
    "id": "000410",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすがおれの親友。[n]気が合うねえ。[n]",
-   "en": ""
+   "en": "That's my best friend for ya! We're so in sync,[n]dude.[n]"
   },
   {
    "id": "000449",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "たぶん亮の図書館嫌いほどじゃないと[n]思うけど。[n]",
-   "en": ""
+   "en": "I suspect his dislike of libraries falls[n]somewhat short of yours, Ryou.[n]"
   },
   {
    "id": "00048e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ・・ごめん。[n]",
-   "en": ""
+   "en": "Ah... I'm sorry.[n]"
   },
   {
    "id": "0004b4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・なにか、[n]図書館にイヤな思い出でもある？[n]",
-   "en": ""
+   "en": "...Do you have some unpleasant memory of[n]libraries, by any chance?[n]"
   },
   {
    "id": "0004fb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれが図書館と聞いただけで[n]逃げ出したくなるように、[n]",
-   "en": ""
+   "en": "Y'know how I just hear the word \"library\" and[n]wanna run for it?[n]"
   },
   {
    "id": "000546",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]は[n]泣きたくなるわけだな。[n]",
-   "en": ""
+   "en": "Well, [c:610100] hears it and[n]wants to cry. Same deal.[n]"
   },
   {
    "id": "00057a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・問題あると思うよ、それ。[n]",
-   "en": ""
+   "en": "...I would call that a problem, you know.[n]"
   },
   {
    "id": "0005b0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは、さすがおれの親友。[n]意見が合うな。[n]",
-   "en": ""
+   "en": "Ha ha ha, that's my best friend for ya! We[n]totally agree.[n]"
   },
   {
    "id": "0005f1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "別に嫌いなわけでもないだろ。[n]亮の図書館嫌いほどではないよ。[n]",
-   "en": ""
+   "en": "He never said he disliked them. Not the way[n]you dislike libraries, Ryou.[n]"
   },
   {
    "id": "000644",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ごめん、僕、[n]ちょっと気分が悪くなってきた・・[n]",
-   "en": ""
+   "en": "I'm sorry, I... I seem to be feeling a little[n]unwell...[n]"
   },
   {
    "id": "000689",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・出ようか。[n]",
-   "en": ""
+   "en": "...Shall we leave?[n]"
   },
   {
    "id": "0006af",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前、ほんと打たれ弱いよな。[n]",
-   "en": ""
+   "en": "Dude, you seriously can't take a hit.[n]"
   },
   {
    "id": "0006e3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この図書館、なかなか蔵書も多いし、[n]厳選されてる。[n]",
-   "en": ""
+   "en": "This library has a rather large collection, and[n]a carefully chosen one.[n]"
   },
   {
    "id": "00072c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕はよく利用するんだ。[n]",
-   "en": ""
+   "en": "I make frequent use of it.[n]"
   },
   {
    "id": "00075a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こんなカビくさいとこで勉強かぁ。[n]青春の浪費だねぇ。[n]",
-   "en": ""
+   "en": "Studying in a moldy old place like this? What[n]a waste of your youth, man.[n]"
   },
   {
    "id": "0007a5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕にはきみの方が浪費しているように[n]見えるけど・・まあいいや。[n]",
-   "en": ""
+   "en": "It seems to me that you are the one wasting[n]his... Well, never mind.[n]"
   },
   {
    "id": "0007fa",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "他のところに行こうか。[n]",
-   "en": ""
+   "en": "Shall we move on to somewhere else?[n]"
   },
   {
    "id": "000828",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだっていいさ。とにかく、[n]こんなとこには居たくない、[n]",
-   "en": ""
+   "en": "I'm good with anywhere. Point is, I don't[n]wanna be in here,[n]"
   },
   {
    "id": "000877",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ってことで。行こうぜ。[n]",
-   "en": ""
+   "en": "so c'mon, let's go![n]"
   },
   {
    "id": "0008a5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まったく……[n]",
-   "en": ""
+   "en": "Honestly...[n]"
   },
   {
    "id": "0008eb",
    "kind": "place",
    "jp": "図書館",
-   "en": ""
+   "en": "Library"
   }
  ]
 }

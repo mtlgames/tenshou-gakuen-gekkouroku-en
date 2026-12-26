@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここもお花見のお客さんがいるね。[n]",
-   "en": ""
+   "en": "There are people here for the blossoms, too.[n]"
   },
   {
    "id": "000052",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "桜の木、少ないのに。[n]要するに飲めればいいのかな。[n]",
-   "en": ""
+   "en": "Even though there's hardly a cherry tree[n]around. So any place will do as long as they[n]can drink?[n]"
   },
   {
    "id": "00009b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "屋台が出てるから、[n]なにか買っていこうか。[n]",
-   "en": ""
+   "en": "There are some food stalls, so why don't we[n]buy something to take along?[n]"
   },
   {
    "id": "0000dc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そうだね。[n]出来合いのものが安心だよ。[n]",
-   "en": ""
+   "en": "Good idea. One feels safer with something[n]ready-made.[n]"
   },
   {
    "id": "000119",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれとしては由紀ちゃんの手料理[n]希望なんだけど。[n]",
-   "en": ""
+   "en": "Personally, I was hopin' for Yuki-chan's home[n]cooking.[n]"
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたも、酔ってるんじゃないの？[n]",
-   "en": ""
+   "en": "Are you drunk too or something?[n]"
   },
   {
    "id": "000198",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あのなあ。[n]",
-   "en": ""
+   "en": "Now look here.[n]"
   },
   {
    "id": "0001ba",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは健康な高校生男子なら[n]ふつーに抱くであろう気持ちを[n]",
-   "en": ""
+   "en": "I was just being totally honest about the[n]feelings[n]"
   },
   {
    "id": "000209",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "率直に言ったまでだ。[n]",
-   "en": ""
+   "en": "any normal, healthy high school guy would[n]have.[n]"
   },
   {
    "id": "000235",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なあ[c:610100]。お前だって[n]由紀ちゃんの手料理食いたいよな？[n]",
-   "en": ""
+   "en": "Right, [c:610100]? You wanna eat[n]Yuki-chan's home cooking too, don't ya?[n]"
   },
   {
    "id": "000284",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、[n]きょーれつなリアクション。[n]",
-   "en": ""
+   "en": "Whoa, now that's an intense reaction.[n]"
   },
   {
    "id": "0002bd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮がもう一人増えたみたいだ・・[n]",
-   "en": ""
+   "en": "It's as though we had a second Ryou on our[n]hands...[n]"
   },
   {
    "id": "0002f3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "動物たちも繁殖の季節だからね。[n]",
-   "en": ""
+   "en": "Well, it is mating season for the animals, too.[n]"
   },
   {
    "id": "000329",
@@ -104,252 +104,252 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "健康的な高校生ってのは普通こうだろ。[n]お前ら、冷めすぎ。元気が足りない。[n]",
-   "en": ""
+   "en": "This is how a healthy high schooler's[n]supposed to be. You guys are too jaded.[n]Where's your energy?[n]"
   },
   {
    "id": "0003b2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うんうん、なにも言うな[c:610100]、[n]今後は全ておれに任せてくれ。[n]",
-   "en": ""
+   "en": "Yep, yep, don't say another word,[n][c:610100]. From here on, just[n]leave it all to me.[n]"
   },
   {
    "id": "000405",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "悪いようにはしないから。[n]",
-   "en": ""
+   "en": "I'll take good care of you.[n]"
   },
   {
    "id": "000435",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だよなー、うんうん。[n]さすがおれの親友。[n]",
-   "en": ""
+   "en": "Right!? Yep, yep. That's my best friend for ya.[n]"
   },
   {
    "id": "000474",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "率直なリアクションだ。[n]",
-   "en": ""
+   "en": "Now that's an honest reaction.[n]"
   },
   {
    "id": "0004a2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、お料理かあ。[n]あんまり自信ないなあ。[n]",
-   "en": ""
+   "en": "Hmmm, cooking, huh. I'm not very sure of[n]myself there.[n]"
   },
   {
    "id": "0004e7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んなこと言っても、確実に[n]理緒よりはうまいだろ。[n]",
-   "en": ""
+   "en": "Aw, c'mon, you've gotta be better at it than[n]Rio, for sure.[n]"
   },
   {
    "id": "00052e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと、どういう意味よ、[n]それ。[n]",
-   "en": ""
+   "en": "Hey, what's that supposed to mean?[n]"
   },
   {
    "id": "000567",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・当たってるけど。[n]",
-   "en": ""
+   "en": "...It's true, though.[n]"
   },
   {
    "id": "000595",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもなんか結崎に言われると[n]頭に来る。[n]",
-   "en": ""
+   "en": "But it ticks me off when Yuuzaki says it.[n]"
   },
   {
    "id": "0005d2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん、ケンカしないで。[n]とりあえず用事をすまそうよ・・[n]",
-   "en": ""
+   "en": "Y-Yes, well, no fighting, please. Let's just get[n]our errands done...[n]"
   },
   {
    "id": "000623",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うお、めちゃくちゃ食べたそう。[n]",
-   "en": ""
+   "en": "Whoa, dude, you look like you're starvin' for[n]it.[n]"
   },
   {
    "id": "000659",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすがおれの親友、[n]素直すぎるリアクションだ。[n]",
-   "en": ""
+   "en": "That's my best friend for ya. Couldn't get a[n]more honest reaction than that.[n]"
   },
   {
    "id": "00069e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、お料理かあ。[n]あんまり自信ないなあ。[n]",
-   "en": ""
+   "en": "Hmmm, cooking, huh. I'm not very sure of[n]myself there.[n]"
   },
   {
    "id": "0006e3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んなこと言っても、確実に[n]理緒よりはうまいだろ。[n]",
-   "en": ""
+   "en": "Aw, c'mon, you've gotta be better at it than[n]Rio, for sure.[n]"
   },
   {
    "id": "00072a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと、どういう意味よ、[n]それ。[n]",
-   "en": ""
+   "en": "Hey, what's that supposed to mean?[n]"
   },
   {
    "id": "000763",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・当たってるけど。[n]",
-   "en": ""
+   "en": "...It's true, though.[n]"
   },
   {
    "id": "000791",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもなんか結崎に言われると[n]頭に来る。[n]",
-   "en": ""
+   "en": "But it ticks me off when Yuuzaki says it.[n]"
   },
   {
    "id": "0007ce",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん、ケンカしないで。[n]とりあえず用事をすまそうよ・・[n]",
-   "en": ""
+   "en": "Y-Yes, well, no fighting, please. Let's just get[n]our errands done...[n]"
   },
   {
    "id": "00081f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だよなー！[n]",
-   "en": ""
+   "en": "Riiight!?[n]"
   },
   {
    "id": "000841",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、お料理かあ。[n]あんまり自信ないなあ。[n]",
-   "en": ""
+   "en": "Hmmm, cooking, huh. I'm not very sure of[n]myself there.[n]"
   },
   {
    "id": "000886",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んなこと言っても、確実に[n]理緒よりはうまいだろ。[n]",
-   "en": ""
+   "en": "Aw, c'mon, you've gotta be better at it than[n]Rio, for sure.[n]"
   },
   {
    "id": "0008cd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと、どういう意味よ、[n]それ。[n]",
-   "en": ""
+   "en": "Hey, what's that supposed to mean?[n]"
   },
   {
    "id": "000906",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・当たってるけど。[n]",
-   "en": ""
+   "en": "...It's true, though.[n]"
   },
   {
    "id": "000934",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもなんか結崎に言われると[n]頭に来る。[n]",
-   "en": ""
+   "en": "But it ticks me off when Yuuzaki says it.[n]"
   },
   {
    "id": "000971",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん、ケンカしないで。[n]とりあえず用事をすまそうよ・・[n]",
-   "en": ""
+   "en": "Y-Yes, well, no fighting, please. Let's just get[n]our errands done...[n]"
   },
   {
    "id": "0009c2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "な、なんだよ。[n]怒ることないだろ。[n]",
-   "en": ""
+   "en": "Wh-What? No need to get mad about it.[n]"
   },
   {
    "id": "0009fb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんまりバカなことばっかり[n]言ってるからだよ。[n]",
-   "en": ""
+   "en": "That's what you get for talking nonsense all[n]the time.[n]"
   },
   {
    "id": "000a40",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "付き合う方も大変なんだから。[n]",
-   "en": ""
+   "en": "It's hard work putting up with you, you know.[n]"
   },
   {
    "id": "000a74",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、まあ、ケンカはやめとこう。[n]早く用事をすまさなきゃ・・[n]",
-   "en": ""
+   "en": "Yes, well, let us refrain from fighting. We[n]have errands to finish, and soon...[n]"
   },
   {
    "id": "000ac7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、ノリわりー・・[n]",
-   "en": ""
+   "en": "Ugh, what a wet blanket...[n]"
   },
   {
    "id": "000af3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんまりバカなことばっかり[n]言ってるからだよ。[n]",
-   "en": ""
+   "en": "That's what you get for talking nonsense all[n]the time.[n]"
   },
   {
    "id": "000b38",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "付き合う方も大変なんだから。[n]",
-   "en": ""
+   "en": "It's hard work putting up with you, you know.[n]"
   },
   {
    "id": "000b6c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、まあ、ケンカはやめとこう。[n]早く用事をすまさなきゃ・・[n]",
-   "en": ""
+   "en": "Yes, well, let us refrain from fighting. We[n]have errands to finish, and soon...[n]"
   },
   {
    "id": "000bbf",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "な、なんだ。[n]",
-   "en": ""
+   "en": "Wh-What's this?[n]"
   },
   {
    "id": "000be3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "由紀ちゃんの手料理が[n]そんなにイヤなのか？[n]",
-   "en": ""
+   "en": "You hate the idea of Yuki-chan's home[n]cooking that much?[n]"
   },
   {
    "id": "000c24",
@@ -363,90 +363,90 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いちいち変な方にとらないで。[n]",
-   "en": ""
+   "en": "Don't twist everything into something weird.[n]"
   },
   {
    "id": "000c84",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうせ深い意味ないんでしょ、[n][c:610300]？[n]",
-   "en": ""
+   "en": "You didn't mean anything deep by it anyway,[n]did you, [c:610300]?[n]"
   },
   {
    "id": "000cc1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎もバカなこと聞かないでよね。[n]",
-   "en": ""
+   "en": "And you, Yuuzaki, don't ask idiotic questions.[n]"
   },
   {
    "id": "000cf9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、まあ、ケンカはやめよう。[n]早く用事をすまさなきゃ・・[n]",
-   "en": ""
+   "en": "Yes, well, let us not fight. We have errands to[n]finish, and soon...[n]"
   },
   {
    "id": "000d4a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "悩むようなことか？[n]",
-   "en": ""
+   "en": "Is that somethin' you gotta think about?[n]"
   },
   {
    "id": "000d74",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "素直に食いたい、って[n]言えばいいんだ。[n]",
-   "en": ""
+   "en": "Just be honest and say you wanna eat it, dude.[n]"
   },
   {
    "id": "000db1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、お料理かあ。[n]あんまり自信ないなあ。[n]",
-   "en": ""
+   "en": "Hmmm, cooking, huh. I'm not very sure of[n]myself there.[n]"
   },
   {
    "id": "000df6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んなこと言っても、確実に[n]理緒よりはうまいだろ。[n]",
-   "en": ""
+   "en": "Aw, c'mon, you've gotta be better at it than[n]Rio, for sure.[n]"
   },
   {
    "id": "000e3d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと、どういう意味よ、[n]それ。[n]",
-   "en": ""
+   "en": "Hey, what's that supposed to mean?[n]"
   },
   {
    "id": "000e76",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・当たってるけど。[n]",
-   "en": ""
+   "en": "...It's true, though.[n]"
   },
   {
    "id": "000ea4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもなんか結崎に言われると[n]頭に来る。[n]",
-   "en": ""
+   "en": "But it ticks me off when Yuuzaki says it.[n]"
   },
   {
    "id": "000ee1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん、ケンカしないで。[n]とりあえず用事をすまそうよ・・[n]",
-   "en": ""
+   "en": "Y-Yes, well, no fighting, please. Let's just get[n]our errands done...[n]"
   },
   {
    "id": "000fcd",
    "kind": "place",
    "jp": "赤坂神社",
-   "en": ""
+   "en": "Akasaka Shrine"
   }
  ]
 }

@@ -6,27 +6,27 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここも花見客ばっかだな。[n]おれらも早くバカ騒ぎしたいね。[n]",
-   "en": ""
+   "en": "Nothin' but blossom viewers here too. Man, I[n]wanna hurry up and get rowdy like them.[n]"
   },
   {
    "id": "000069",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ついでだから屋台のものでも[n]買っていこう。[n]",
-   "en": ""
+   "en": "While we're here, let us buy something from[n]the food stalls.[n]"
   },
   {
    "id": "0000aa",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ツマミの足しにはなるよ。[n]",
-   "en": ""
+   "en": "It will help to fill out the snacks.[n]"
   },
   {
    "id": "000133",
    "kind": "place",
    "jp": "麻布公園",
-   "en": ""
+   "en": "Azabu Park"
   }
  ]
 }

@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:600000][c:600100]くんね。[n]うん、良い名前じゃない。[n]",
-   "en": ""
+   "en": "[c:600100] [c:600000]-kun, huh? Mm,[n]now that's a good name.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "him",
    "jp": "じゃあ、次は誕生日と血液型ね。[n]",
-   "en": ""
+   "en": "Okay, next up: your birthday and blood type.[n]"
   }
  ]
 }

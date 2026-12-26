@@ -6,119 +6,119 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "状況を。[n]",
-   "en": ""
+   "en": "Report.[n]"
   },
   {
    "id": "00003a",
    "kind": "dlg",
    "speaker": "age",
    "jp": "道路封鎖はあと１５分で終了します。[n]",
-   "en": ""
+   "en": "The roads will be fully closed off in fifteen[n]minutes.[n]"
   },
   {
    "id": "000074",
    "kind": "dlg",
    "speaker": "age",
    "jp": "近隣のビル街にはガス漏れ事故として[n]避難誘導を行っています。[n]",
-   "en": ""
+   "en": "We're evacuating the office buildings nearby.[n]The story is a gas leak.[n]"
   },
   {
    "id": "0000c7",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "１５分はかかりすぎだ。[n]５分でやらせろ。報道の方は？[n]",
-   "en": ""
+   "en": "Fifteen minutes is too long. Have it done in[n]five. What about the press?[n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "age",
    "jp": "大きな事故ではないので[n]ヘリを出すところもないでしょうが[n]",
-   "en": ""
+   "en": "It isn't a major accident, so I doubt anyone[n]will bother sending a helicopter.[n]"
   },
   {
    "id": "000161",
    "kind": "dlg",
    "speaker": "age",
    "jp": "飛行規制はかけています。[n]",
-   "en": ""
+   "en": "We've restricted the airspace all the same.[n]"
   },
   {
    "id": "000191",
    "kind": "dlg",
    "speaker": "age",
    "jp": "今日は他に事件もありませんし、[n]時間がかかりすぎると多少厄介です。[n]",
-   "en": ""
+   "en": "There's no other big news today, though. If[n]this drags on, it could get a little awkward.[n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "あとは、“彼ら”の到着を待つだけだな。[n]",
-   "en": ""
+   "en": "Then all that remains is to wait for \"them\" to[n]arrive.[n]"
   },
   {
    "id": "000228",
    "kind": "dlg",
    "speaker": "pol",
    "jp": "おい、ここは一般人の立ち入り禁止だ。[n]",
-   "en": ""
+   "en": "Hey, this area's closed to the public.[n]"
   },
   {
    "id": "000264",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、大丈夫、大丈夫。[n]おれたち特別だから。[n]",
-   "en": ""
+   "en": "Aw, it's cool, it's cool. We're special.[n]"
   },
   {
    "id": "0002a7",
    "kind": "dlg",
    "speaker": "pol",
    "jp": "お、おい、勝手に中に入るな。[n]",
-   "en": ""
+   "en": "H-Hey, you can't just walk in there![n]"
   },
   {
    "id": "0002db",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[r:7:つくよみがくいんたいまはん]月詠学院退魔班です。[n]",
-   "en": ""
+   "en": "We're the Exorcism Squad from Tsukuyomi[n]Academy.[n]"
   },
   {
    "id": "000325",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "許可は出ているはずですので[n]確認をお願いします。[n]",
-   "en": ""
+   "en": "We should already have clearance. Please[n]check.[n]"
   },
   {
    "id": "00036c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうそう、急いで頼むよ。[n]",
-   "en": ""
+   "en": "Yeah, and make it quick, 'kay?[n]"
   },
   {
    "id": "00039c",
    "kind": "dlg",
    "speaker": "pol",
    "jp": "え、なに？タイマ？？[n]ちょ、ちょっと待ってろ・・・えっと、[n]",
-   "en": ""
+   "en": "Huh, what? Exercise squad?? H-Hold on a[n]second... Let's see...[n]"
   },
   {
    "id": "0003ed",
    "kind": "dlg",
    "speaker": "pol",
    "jp": "はい、学生が二人。[n]許可は出ているので確認しろと・・え？[n]",
-   "en": ""
+   "en": "Yes, two students. They say they've got[n]clearance and I should check with... huh?[n]"
   },
   {
    "id": "00043c",
    "kind": "dlg",
    "speaker": "pol",
    "jp": "は！はい！わかりました。[n]",
-   "en": ""
+   "en": "Y-Yes! Yes, sir! Understood![n]"
   },
   {
    "id": "00046c",
@@ -132,265 +132,265 @@
    "kind": "dlg",
    "speaker": "pol",
    "jp": "えっと・・・タイマって？？[n]",
-   "en": ""
+   "en": "Um... What do they need to exercise for??[n]"
   },
   {
    "id": "0004bc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "許可が出たのなら、入らせてもらうわ。[n]",
-   "en": ""
+   "en": "If we've got clearance, we're going in.[n]"
   },
   {
    "id": "0004f8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それじゃ。[n]",
-   "en": ""
+   "en": "See ya![n]"
   },
   {
    "id": "00051a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "失礼。[n]",
-   "en": ""
+   "en": "Excuse us.[n]"
   },
   {
    "id": "000538",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よいしょっと、陣は描けたよ。[n]ねぇねぇ、ミッチーこれでＯＫ？[n]",
-   "en": ""
+   "en": "Upsy-daisy! There, the formation's all drawn.[n]Hey, hey, Mitchy, is this okay?[n]"
   },
   {
    "id": "00058b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いいだろう。[n][r:2:りお]理緒と[r:1:みさお]操さんの方の状況を聞いてみる。[n]",
-   "en": ""
+   "en": "It will do. I'll ask how Rio and Misao-san are[n]getting on.[n]"
   },
   {
    "id": "0005ec",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でもさぁ、こういうのって[n]ミッチーの方がうまいと思うんだよねぇ[n]",
-   "en": ""
+   "en": "But y'knooow, I really think you're way better[n]at this stuff, Mitchy.[n]"
   },
   {
    "id": "000641",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕が全部やっていたら、[n]いつまでたっても上達しないだろう。[n]",
-   "en": ""
+   "en": "If I did everything for you, you would never[n]improve, would you?[n]"
   },
   {
    "id": "000692",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それから、ミッチーと呼ぶのは[n]やめてくれないか。[n]",
-   "en": ""
+   "en": "Also, would you kindly stop calling me[n]Mitchy?[n]"
   },
   {
    "id": "0006d9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ええええーーーー[n]",
-   "en": ""
+   "en": "Whaaaaaat!?[n]"
   },
   {
    "id": "000701",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だってミッチーはミッチーじゃない。[n]",
-   "en": ""
+   "en": "But Mitchy's Mitchy![n]"
   },
   {
    "id": "00073b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[r:4:たてわきみちふみ]館脇道文なんてより、[n]ミッチーの方がかわいいよ絶対。[n]",
-   "en": ""
+   "en": "And Mitchy's waaay cuter than Michifumi[n]Tatewaki. No contest![n]"
   },
   {
    "id": "00079a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ウン。賛成。[n]",
-   "en": ""
+   "en": "Yup! Hikaru votes yes![n]"
   },
   {
    "id": "0007be",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は反対だ。[n]",
-   "en": ""
+   "en": "I vote no.[n]"
   },
   {
    "id": "0007e2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操よ。[n]",
-   "en": ""
+   "en": "Misao here.[n]"
   },
   {
    "id": "000800",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、こっちは終わってるわよ。[n]",
-   "en": ""
+   "en": "Oh, we're already done on this side.[n]"
   },
   {
    "id": "000836",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "理緒たちの方もさっき連絡があったから[n]あとは丑寅を[r:2:こうせい]昴生が閉じれば完成ね。[n]",
-   "en": ""
+   "en": "Rio's group just checked in too, so once[n]Kousei closes off the northeast, it's complete.[n]"
   },
   {
    "id": "0008a4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[r:4:しかくしきよう]四角四境の陣。[n]大抵の天魔ならはい出すことは無理よ。[n]",
-   "en": ""
+   "en": "The Four Corners Formation. Hardly any[n]tenma could crawl out of that.[n]"
   },
   {
    "id": "000901",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それじゃあ儀式を始めるわ。[n]",
-   "en": ""
+   "en": "Well then, I'll begin the ritual.[n]"
   },
   {
    "id": "000933",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それから、わたしもミッチーに賛成だよ。[n]",
-   "en": ""
+   "en": "Oh, and I vote for Mitchy too.[n]"
   },
   {
    "id": "000971",
    "kind": "dlg",
    "speaker": "age",
    "jp": "今年に入って、もう三度目ですか。[n]多いですね。[n]",
-   "en": ""
+   "en": "That makes three already this year. It's a lot.[n]"
   },
   {
    "id": "0009b6",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "[r:2:てんま]天魔の出現は、そう珍しいことではない。[n]",
-   "en": ""
+   "en": "The appearance of tenma is not all that rare.[n]"
   },
   {
    "id": "0009fe",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "幽霊、[r:1:たた]祟り、不可解な事件、[n]時には奇跡的な説話。[n]",
-   "en": ""
+   "en": "Ghosts, curses, unexplained incidents. At[n]times, tales of miracles.[n]"
   },
   {
    "id": "000a50",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "大抵は、そんな風にとらえられて[n]終わってしまう。[n]",
-   "en": ""
+   "en": "In most cases, people take them for[n]something of the sort and that is the end of[n]it.[n]"
   },
   {
    "id": "000a97",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "だが、凶悪化し直接人を襲うような[n]事例が増えたのは最近のことだな。[n]",
-   "en": ""
+   "en": "However, it is only recently that we have seen[n]more of them turn vicious and attack people[n]directly.[n]"
   },
   {
    "id": "000af0",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そこで、おれたちに[n]お声がかかるのも増えたということね。[n]",
-   "en": ""
+   "en": "And that's why our phone won't stop ringing,[n]huh?[n]"
   },
   {
    "id": "000b3f",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "京羅樹。[n]",
-   "en": ""
+   "en": "Kyouragi.[n]"
   },
   {
    "id": "000b5f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "へロー。月詠学院退魔班[n]お呼びによりただ今参上。[n]",
-   "en": ""
+   "en": "Hellooo. Tsukuyomi Academy Exorcism[n]Squad, here by popular request.[n]"
   },
   {
    "id": "000ba6",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "相変わらずだな。[n]早速で悪いんだが…[n]",
-   "en": ""
+   "en": "You never change. I'm sorry to rush you, but...[n]"
   },
   {
    "id": "000be1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "配置には、もう着いてるぜ。[n]うちの可愛い生徒たちは優秀なんでね。[n]",
-   "en": ""
+   "en": "Already in position. What can I say? Those[n]adorable students of mine are good.[n]"
   },
   {
    "id": "000c38",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "京羅樹教官、[n]四角四境の陣の展開終わりました。[n]",
-   "en": ""
+   "en": "Instructor Kyouragi. Four Corners Formation[n]deployed.[n]"
   },
   {
    "id": "000c7d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "オーケー。それじゃ、突入してくれ。[n]もう三度目だが、気を抜くなよ。[n]",
-   "en": ""
+   "en": "Okay. Head on in, then. It may be the third[n]time, but don't let your guard down.[n]"
   },
   {
    "id": "000cd6",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "000cf4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "じゃ、行ってくるわ。[n]",
-   "en": ""
+   "en": "Well, I'm off.[n]"
   },
   {
    "id": "000d20",
    "kind": "dlg",
    "speaker": "age",
    "jp": "今の学生が例のニューエイジですか？[n]",
-   "en": ""
+   "en": "Was that student one of the \"New Age\" we've[n]heard about?[n]"
   },
   {
    "id": "000d5a",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "月詠学院の新退魔班だな。[n]",
-   "en": ""
+   "en": "Tsukuyomi Academy's new Exorcism Squad,[n]yes.[n]"
   },
   {
    "id": "000d8a",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "この先、天魔の活動が増えるようなら、[n]彼らに頼ることになるだろうな。[n]",
-   "en": ""
+   "en": "If tenma activity continues to increase, we[n]will likely have to rely on them.[n]"
   },
   {
    "id": "0010ff",
    "kind": "place",
    "jp": "ビル街",
-   "en": ""
+   "en": "Office District"
   }
  ]
 }

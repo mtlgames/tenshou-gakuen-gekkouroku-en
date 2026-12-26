@@ -84,7 +84,8 @@ def replace(data, es):
             dts, pts = (zero + round(x * 90000 * rate[1] / rate[0]) for x in (n, pics[n][2] + 1))
             head, flags = (stamp(2, pts), 0x80) if pts == dts else (stamp(3, pts) + stamp(1, dts), 0xC0)
         out[a + 7] = flags | extension
-        out[a + 9:b] = (head + tail).ljust(b - a - 9, b"\xff")
+        if data[a + 7] != out[a + 7] or data[a + 9:a + 9 + len(head + tail)] != head + tail:  # else keep it: two have junk as filler
+            out[a + 9:b] = (head + tail).ljust(b - a - 9, b"\xff")
         at += size
         while n < len(pics) and pics[n][0] < at:
             n += 1

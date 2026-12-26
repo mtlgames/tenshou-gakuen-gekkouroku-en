@@ -6,55 +6,55 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おぉ、[c:611000]。[n]",
-   "en": ""
+   "en": "Ohh, [c:611000]![n]"
   },
   {
    "id": "000040",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ちょうどオリジナルソングを[n]思いついたところだ。[n]",
-   "en": ""
+   "en": "An original song has just come to me.[n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "心ゆくまで聴いていけ。[n]",
-   "en": ""
+   "en": "Stay and listen to your heart's content.[n]"
   },
   {
    "id": "0000b5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "♪　走れ　おれたち　♪[n]♪　止まるな　おれたち　♪[n]",
-   "en": ""
+   "en": "♪ Run, all of us, run ♪[n]♪ Never stop, all of us ♪[n]"
   },
   {
    "id": "0000fe",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "♪　ナイフを握りしめて　♪[n]♪　走れ　おれたち　♪[n]",
-   "en": ""
+   "en": "♪ Knives clutched in our hands ♪[n]♪ Run, all of us, run ♪[n]"
   },
   {
    "id": "000147",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんだ、おい、[c:611000]、[n]これからサビだぞ。[n]",
-   "en": ""
+   "en": "What's this? Hey, [c:611000], I'm[n]just getting to the chorus![n]"
   },
   {
    "id": "000188",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "どこにいくんだ、[n]おーーい・・・[n]",
-   "en": ""
+   "en": "Where are you going? Heyyy...[n]"
   },
   {
    "id": "0001d8",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   }
  ]
 }

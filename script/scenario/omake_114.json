@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふふ。[n]",
-   "en": ""
+   "en": "Hehehe.[n]"
   },
   {
    "id": "0002cc",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははははは。[n]",
-   "en": ""
+   "en": "Ha ha ha ha ha![n]"
   },
   {
    "id": "000470",
@@ -383,7 +383,7 @@
    "id": "000ca1",
    "kind": "place",
    "jp": "花見会場",
-   "en": ""
+   "en": "Blossom Viewing"
   }
  ]
 }

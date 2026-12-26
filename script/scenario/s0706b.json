@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・またお前か。[n]",
-   "en": ""
+   "en": "...You again.[n]"
   },
   {
    "id": "000044",
@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・何の用だ。[n]",
-   "en": ""
+   "en": "...What do you want?[n]"
   },
   {
    "id": "000090",
@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・必要ない。[n]",
-   "en": ""
+   "en": "......Not necessary.[n]"
   },
   {
    "id": "0000e2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・用件を聞いている。[n]",
-   "en": ""
+   "en": "...I asked you what you want.[n]"
   },
   {
    "id": "000112",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・ふん。[n]",
-   "en": ""
+   "en": "......Hmph.[n]"
   },
   {
    "id": "00015a",
@@ -69,21 +69,21 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・女々しい。[n]",
-   "en": ""
+   "en": "......Spineless.[n]"
   },
   {
    "id": "0001a4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・用事はないのか？[n]",
-   "en": ""
+   "en": "...So you want nothing?[n]"
   },
   {
    "id": "0001d2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・もうすぐ出番だ。[n]準備くらいしておけ。[n]",
-   "en": ""
+   "en": "...We're up soon. At least get yourself ready.[n]"
   },
   {
    "id": "000215",
@@ -97,20 +97,20 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・お前か。[n]",
-   "en": ""
+   "en": "...You.[n]"
   },
   {
    "id": "000261",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・ふん。[n]",
-   "en": ""
+   "en": ".........Hmph.[n]"
   },
   {
    "id": "0002b5",
    "kind": "place",
    "jp": "旧校舎",
-   "en": ""
+   "en": "Old School Building"
   }
  ]
 }

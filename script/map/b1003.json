@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "隠されていた力（アクアライン・風の塔地下）",
-   "en": ""
+   "en": "Hidden Power (Aqua-Line, Beneath the Tower of Wind)"
   },
   {
    "id": "0001b5",
    "kind": "goal",
    "jp": "鬼王・白面の浄化",
-   "en": ""
+   "en": "Purify Demon King Byakumen"
   },
   {
    "id": "0001ce",
    "kind": "goal",
    "jp": "%sの戦闘不能",
-   "en": ""
+   "en": "%s is down"
   }
  ]
 }

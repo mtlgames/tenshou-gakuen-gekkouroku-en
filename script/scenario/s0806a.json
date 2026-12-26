@@ -6,416 +6,416 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あら、なによあんた。[n]結崎たちと一緒じゃないの？[n]",
-   "en": ""
+   "en": "Oh, what are you doing here? Aren't you with[n]Yuuzaki and the others?[n]"
   },
   {
    "id": "000061",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "はぐれたんか？[n]ようある話やなぁ。[n]",
-   "en": ""
+   "en": "Got yourself lost, huh? Happens to the best of[n]us.[n]"
   },
   {
    "id": "00009a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "これから動物園に行くんです。[n]",
-   "en": ""
+   "en": "We're off to the zoo nooow.[n]"
   },
   {
    "id": "0000ce",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]も一緒に[n]行きましょうか？[n]",
-   "en": ""
+   "en": "Would you like to come along with us,[n][c:611700]?[n]"
   },
   {
    "id": "000102",
    "kind": "dlg",
    "speaker": "him",
    "jp": "御神だけじゃ頼りないし、[n]ボディガード頼むわ。[n]",
-   "en": ""
+   "en": "Mikami alone isn't much to rely on, so you're[n]my bodyguard. Got it?[n]"
   },
   {
    "id": "000147",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "せやな、頼むで[c:611300]。[n]",
-   "en": ""
+   "en": "Yep, we're countin' on ya,[n][c:611300].[n]"
   },
   {
    "id": "000175",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "周りの人間を[n]ヒメからガードしてや。[n]",
-   "en": ""
+   "en": "Guard all the folks around here from Hime,[n]will ya?[n]"
   },
   {
    "id": "0001b0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "いまなんか言った？[n]",
-   "en": ""
+   "en": "Did you just say something?[n]"
   },
   {
    "id": "0001da",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんも言うてません。[n]",
-   "en": ""
+   "en": "Didn't say a thing, ma'am.[n]"
   },
   {
    "id": "000206",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わーー[n]コアラ、かわいいですねえ。[n]",
-   "en": ""
+   "en": "Waaah, the koalas are so cuuute![n]"
   },
   {
    "id": "00023f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "お気楽な顔してるわよねえ。[n]",
-   "en": ""
+   "en": "They sure look like they don't have a care in[n]the world.[n]"
   },
   {
    "id": "000271",
    "kind": "dlg",
    "speaker": "him",
    "jp": "生まれてから死ぬまで[n]木にしがみついて[n]",
-   "en": ""
+   "en": "From the day they're born till the day they[n]die, they just cling to a tree[n]"
   },
   {
    "id": "0002ae",
    "kind": "dlg",
    "speaker": "him",
    "jp": "葉っぱ食べてるだけで[n]いいんだもんねえ。[n]",
-   "en": ""
+   "en": "and munch on leaves. Must be nice.[n]"
   },
   {
    "id": "0002ed",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "わいなあ、コアラ怖いねん。[n]",
-   "en": ""
+   "en": "Y'know, me, I'm scared of koalas.[n]"
   },
   {
    "id": "00031f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "どうしてですかー？[n]",
-   "en": ""
+   "en": "Whyyy is that?[n]"
   },
   {
    "id": "000349",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "冷静に、この生き物をよう見てみ？[n]",
-   "en": ""
+   "en": "Just calm down andtake a good look at this[n]critter, will ya?[n]"
   },
   {
    "id": "000381",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おかしいで、これ。[n]こんな姿、ありえへんやろ？[n]",
-   "en": ""
+   "en": "There's somethin' wrong with it. Nothin'[n]oughta be shaped like that, right?[n]"
   },
   {
    "id": "0003c6",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "かわいいと思いますけど・・[n]",
-   "en": ""
+   "en": "I think they're cute, though...[n]"
   },
   {
    "id": "0003f8",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それは、すり込みや。[n]",
-   "en": ""
+   "en": "That's just imprintin'.[n]"
   },
   {
    "id": "000424",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "コアラはかわいい、[n]と思いこまされてんねん。[n]",
-   "en": ""
+   "en": "They've got ya believin' that koalas are cute.[n]"
   },
   {
    "id": "000467",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ぬいぐるみとか、お菓子のデザインとか、[n]マスコットとか、[n]",
-   "en": ""
+   "en": "Stuffed toys, cookie designs, mascots, ya name[n]it.[n]"
   },
   {
    "id": "0004b6",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "コアラをかわいくデフォルメ[n]しとるから[n]",
-   "en": ""
+   "en": "They all draw the koala up nice andcute,[n]"
   },
   {
    "id": "0004f3",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "かわいいと思ってまうねんけど・・[n]",
-   "en": ""
+   "en": "so ya end up thinkin' it's cute, but...[n]"
   },
   {
    "id": "00052b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それは洗脳やねん。[n]",
-   "en": ""
+   "en": "Folks, that's brainwashin'.[n]"
   },
   {
    "id": "000555",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "そういう概念を外して、[n]もう一回、よう見てみ？[n]",
-   "en": ""
+   "en": "Now throw out all them notions andtake[n]another good look at it.[n]"
   },
   {
    "id": "00059a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "怖いやろ、この生き物。[n]",
-   "en": ""
+   "en": "Scary, ain't it, this critter?[n]"
   },
   {
    "id": "0005c8",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "じーーーー・・・・[n]",
-   "en": ""
+   "en": "Staaaaare....[n]"
   },
   {
    "id": "0005f2",
    "kind": "dlg",
    "speaker": "him",
    "jp": "言われてみると・・・・[n]おかしいわね。[n]",
-   "en": ""
+   "en": "Now that you mention it.... It is weird.[n]"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あ・・・・・目つき悪い。[n]",
-   "en": ""
+   "en": "Oh..... It has mean eyes.[n]"
   },
   {
    "id": "00065f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "やだ。白目がない。[n]",
-   "en": ""
+   "en": "Eww. There's no white in them.[n]"
   },
   {
    "id": "000689",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "つ、爪が尖ってます！[n]",
-   "en": ""
+   "en": "I-Its claws are all pointy![n]"
   },
   {
    "id": "0006b5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "鼻が変！[n]",
-   "en": ""
+   "en": "Its nose is weird![n]"
   },
   {
    "id": "0006d5",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "こっち睨んでます！[n]",
-   "en": ""
+   "en": "It's glaring at us![n]"
   },
   {
    "id": "0006ff",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "こっち睨みながら[n]葉っぱ食べてます！[n]",
-   "en": ""
+   "en": "It's glaring at us while it eats its leaves![n]"
   },
   {
    "id": "00073a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "しかもな、ユーカリの葉て、[n]毒物やねん。[n]",
-   "en": ""
+   "en": "Andwhat's more, them eucalyptus leaves are[n]poison.[n]"
   },
   {
    "id": "000779",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "こいつら、[n]毒食うて生きてんねん。[n]",
-   "en": ""
+   "en": "These fellas live on eatin' poison.[n]"
   },
   {
    "id": "0007b2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "いやーーー[n]",
-   "en": ""
+   "en": "Nooooo![n]"
   },
   {
    "id": "0007d4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "怖いわ、うん。[n]",
-   "en": ""
+   "en": "Okay, yeah, that's scary.[n]"
   },
   {
    "id": "0007fa",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "どうや[c:611300]。[n]コアラ、怖いやろ。[n]",
-   "en": ""
+   "en": "Well, [c:611300]? Koalas are[n]scary, ain't they?[n]"
   },
   {
    "id": "000831",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "よっしゃ。[n]",
-   "en": ""
+   "en": "All right![n]"
   },
   {
    "id": "000853",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "また一人、罪もない人間を[n]コアラの呪縛から解き放ったでー[n]",
-   "en": ""
+   "en": "One more innocent soul set free from the[n]curse of the koalaaa![n]"
   },
   {
    "id": "0008a2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたしも、もうコアラのお菓子[n]食べれそうにないですー[n]",
-   "en": ""
+   "en": "I don't think I can eat koala cookies anymore,[n]eitherrr.[n]"
   },
   {
    "id": "0008ed",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "しくしく・・・[n]",
-   "en": ""
+   "en": "Sniffle, sniffle...[n]"
   },
   {
    "id": "000913",
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:611400]は、この旅を通じて・・・[n]",
-   "en": ""
+   "en": "So what [c:611400] got out of this[n]trip is...[n]"
   },
   {
    "id": "000946",
    "kind": "dlg",
    "speaker": "him",
    "jp": "コアラは怖い。[n]",
-   "en": ""
+   "en": "Koalas are scary.[n]"
   },
   {
    "id": "00096c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・ということを学んだわけね。[n]",
-   "en": ""
+   "en": "...That's the big lesson, huh.[n]"
   },
   {
    "id": "0009a4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "不毛だわ・・・[n]我ながら不毛な教育成果だわ・・[n]",
-   "en": ""
+   "en": "How pointless... As an educational[n]achievement, that's pointless, even for me...[n]"
   },
   {
    "id": "0009e9",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あちゃーー[n]ダメやったか。[n]",
-   "en": ""
+   "en": "Aw, shoooot. No good, huh?[n]"
   },
   {
    "id": "000a1a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "一人でも多くの人間をコアラの呪縛から[n]解き放つのがワイの使命やねんけどなぁ[n]",
-   "en": ""
+   "en": "Andhere it's my mission to set as many folks[n]as I can free from the curse of the koala...[n]"
   },
   {
    "id": "000a7b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "難しいなあ。[n]",
-   "en": ""
+   "en": "It ain't easy.[n]"
   },
   {
    "id": "000a9f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "大丈夫です、御神先生。[n]",
-   "en": ""
+   "en": "It's all right, Mikami-sensei.[n]"
   },
   {
    "id": "000acd",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたし、もうコアラのお菓子[n]食べれそうにないです。[n]",
-   "en": ""
+   "en": "I don't think I can eat koala cookies anymore.[n]"
   },
   {
    "id": "000b16",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おぉ、カナちゃん、[n]よかったなぁ。[n]",
-   "en": ""
+   "en": "Ohh, Kana-chan, ain't that great![n]"
   },
   {
    "id": "000b4f",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "わいも頑張って活動するから、[n]応援してやー[n]",
-   "en": ""
+   "en": "I'm gonna keep up the good work, so root for[n]me, y'hear?[n]"
   },
   {
    "id": "000b90",
    "kind": "dlg",
    "speaker": "him",
    "jp": "しょーもないことばっかり[n]してないで、[n]",
-   "en": ""
+   "en": "Quit wasting your time on nonsense[n]"
   },
   {
    "id": "000bcd",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まともな活動もしなさいよ、[n]あんたは・・[n]",
-   "en": ""
+   "en": "and do some proper work for once, would[n]you...?[n]"
   },
   {
    "id": "000c5d",
    "kind": "place",
    "jp": "街中",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "000dd5",
    "kind": "place",
    "jp": "動物園",
-   "en": ""
+   "en": "Zoo"
   },
   {
    "id": "00103b",
    "kind": "choice",
    "jp": "コアラ怖い。",
-   "en": ""
+   "en": "Koalas are scary."
   },
   {
    "id": "00104d",
    "kind": "choice",
    "jp": "怖くない。",
-   "en": ""
+   "en": "They're not scary."
   }
  ]
 }

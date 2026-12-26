@@ -6,133 +6,133 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よーし、到着だ。映画研究部御用達の[n]撮影ポイント、[r:3:でんまうら]伝馬浦。[n]",
-   "en": ""
+   "en": "Riiight, we've arrived! The Film Club's[n]favorite shooting location: Denmaura![n]"
   },
   {
    "id": "00007c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "海も近く山裾が張り出していて、少し[n]歩けば山間の絶景を得ることができる。[n]",
-   "en": ""
+   "en": "The sea is close by, the foothills come right[n]down to it, and a short walk takes you to a[n]superb view of the mountains.[n]"
   },
   {
    "id": "0000db",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "つまり、海で泳いで山歩きもできると！[n]",
-   "en": ""
+   "en": "So we get to swim in the sea AND go hiking![n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "すてきですねーー[n]",
-   "en": ""
+   "en": "How lovelyyy![n]"
   },
   {
    "id": "00013f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "その代わり駅から一時間歩いたけどね…[n]迎えぐらい来てくれないの？[n]",
-   "en": ""
+   "en": "In exchange for an hour's walk from the[n]station... Couldn't they at least have picked us[n]up?[n]"
   },
   {
    "id": "000196",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そんなものはない。[n]",
-   "en": ""
+   "en": "There is no such service.[n]"
   },
   {
    "id": "0001c0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それで、宿ってのはどこなんですか？[n]",
-   "en": ""
+   "en": "So, where might this inn of ours be?[n]"
   },
   {
    "id": "0001fa",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん？あぁ、あれだ！[n]",
-   "en": ""
+   "en": "Hm? Ah, that's the one![n]"
   },
   {
    "id": "000224",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こ、これ？[n]",
-   "en": ""
+   "en": "Th-This?[n]"
   },
   {
    "id": "000246",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "や、宿で、肝試しができそうね。[n]",
-   "en": ""
+   "en": "L-Looks like we could do our test of courage[n]right at the inn, huh?[n]"
   },
   {
    "id": "00027c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんだか、中に誰も[n]いないみたいですけど？[n]",
-   "en": ""
+   "en": "Um, it kinda looks like there's nobody inside?[n]"
   },
   {
    "id": "0002bd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ元々は夏期のみの旅館だったんだが[n]今は閉鎖されてるのを、昔からのコネで[n]",
-   "en": ""
+   "en": "Ah, it used to be an inn that only opened for[n]the summer. It's closed down now, but thanks[n]to an old connection of mine,[n]"
   },
   {
    "id": "00031e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "この時期だけ貸してもらえることに[n]なってるんだ。[n]",
-   "en": ""
+   "en": "they let us have the place at this time of year,[n]and only then.[n]"
   },
   {
    "id": "000365",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ、掃除とか食事とかは・・・[n]",
-   "en": ""
+   "en": "Then the cleaning and the meals and all[n]that...[n]"
   },
   {
    "id": "00039d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、オールセルフサービスだ。[n]",
-   "en": ""
+   "en": "Ah, that's all self-service.[n]"
   },
   {
    "id": "0003d3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どうりで、キャンプなみに食材を[n]買い込んでるわけだ・・・[n]",
-   "en": ""
+   "en": "No wonder we bought enough food for a[n]camping trip...[n]"
   },
   {
    "id": "000422",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "どうだ、[c:611000]。[n]",
-   "en": ""
+   "en": "What do you say, [c:611000]?[n]"
   },
   {
    "id": "00044a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "こういうワイルドなのも、いいと[n]思わんか？[n]",
-   "en": ""
+   "en": "Roughing it in the wild like this has its[n]charm, don't you think?[n]"
   },
   {
    "id": "00048b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おうおう、わかってるじゃないか。[n]カワイイやつだ。[n]",
-   "en": ""
+   "en": "Oho, you understand! What an adorable[n]fellow you are.[n]"
   },
   {
    "id": "0004d4",
@@ -146,392 +146,392 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "オッケー、マイフレンド。[n]",
-   "en": ""
+   "en": "Okay, my friend![n]"
   },
   {
    "id": "000536",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "バカ友達ね。[n]",
-   "en": ""
+   "en": "Friends in idiocy.[n]"
   },
   {
    "id": "00055a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし。[c:611000]も段々わかってきた[n]みたいだな。[n]",
-   "en": ""
+   "en": "Good! You're finally starting to get it,[n][c:611000].[n]"
   },
   {
    "id": "00059d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "二人で好きにしてていいけど[n]巻き込まないでほしいわ。[n]",
-   "en": ""
+   "en": "You two can do whatever you like. Just don't[n]drag me into it.[n]"
   },
   {
    "id": "0005e8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おいおい、こういうのが良いんだって。[n]さぁさぁ入った、入った。[n]",
-   "en": ""
+   "en": "Come, come, this is the beauty of it! Now, in[n]you go, in you go![n]"
   },
   {
    "id": "00063d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんだ、感動で言葉もないのか？[n]",
-   "en": ""
+   "en": "What's this? So moved that words fail you?[n]"
   },
   {
    "id": "000673",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ははは。[c:611000]には、[n]まだこの良さはわからんか。[n]",
-   "en": ""
+   "en": "Hahaha! So [c:611000] can't[n]appreciate the beauty of it yet.[n]"
   },
   {
    "id": "0006ba",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "とりあえず、中に入ってみま・・・・[n]",
-   "en": ""
+   "en": "Anyway, why don't we take a look insi--[n]"
   },
   {
    "id": "0006f4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "キャーーーーーー！！！！！！[n]",
-   "en": ""
+   "en": "EEEEEEEEEEK!!![n]"
   },
   {
    "id": "000728",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どうした！[n]",
-   "en": ""
+   "en": "What happened!?[n]"
   },
   {
    "id": "00074a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん？あぁ、蜘蛛の巣だな。[n]",
-   "en": ""
+   "en": "Hm? Ah, just a cobweb.[n]"
   },
   {
    "id": "00077a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "去年は別の宿だったから、[n]二年分の大作ができあがってる。[n]",
-   "en": ""
+   "en": "We stayed at a different inn last year, so that[n]is a masterpiece two years in the making.[n]"
   },
   {
    "id": "0007c9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁぁ・・・・・・[n]",
-   "en": ""
+   "en": "Haaah...[n]"
   },
   {
    "id": "0007f3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "玄関には驚かされたけど[n]中はわりとまともじゃない。[n]",
-   "en": ""
+   "en": "The entrance gave me a shock, but it's[n]actually pretty decent inside.[n]"
   },
   {
    "id": "00083c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっとほこり溜まってるから、[n]お掃除は必要そうね。[n]",
-   "en": ""
+   "en": "It's a little dusty, though. I guess we'll have to[n]do some cleaning.[n]"
   },
   {
    "id": "000887",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よおし、みんな荷物おいたら[n]まずは一仕事してもらうぞ。[n]",
-   "en": ""
+   "en": "All right! Once you've dropped your bags,[n]everyone, I'm putting you to work![n]"
   },
   {
    "id": "0008d4",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "部屋の掃除、露天風呂の掃除、[n]台所の整理と夕食準備、[n]",
-   "en": ""
+   "en": "Cleaning the rooms, cleaning the open-air[n]bath, tidying the kitchen and making dinner,[n]"
   },
   {
    "id": "00091f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それから追加の買い出しだ。[n]",
-   "en": ""
+   "en": "and one more trip for supplies.[n]"
   },
   {
    "id": "000951",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "買い出しは、店を知ってるのが[n]おれだから、おれが行く。[n]",
-   "en": ""
+   "en": "I'm the one who knows where the shop is, so[n]the shopping is mine.[n]"
   },
   {
    "id": "00099e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あとはやりたい仕事を選んでいいぞ。[n]",
-   "en": ""
+   "en": "As for the rest, you may pick whichever job[n]you like.[n]"
   },
   {
    "id": "0009d8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お掃除！！[n]",
-   "en": ""
+   "en": "Cleaning!![n]"
   },
   {
    "id": "0009fa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ、わたしも。[n]",
-   "en": ""
+   "en": "I'll do that too, then.[n]"
   },
   {
    "id": "000a24",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあ、台所はわたしがやるね。[n]",
-   "en": ""
+   "en": "Then I'll take the kitchen, okay?[n]"
   },
   {
    "id": "000a5a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーーい、先生も腕によりをかけて[n]おいしい料理を作っちゃうわよーー[n]",
-   "en": ""
+   "en": "Okaaay! Teacher's going to give it her very[n]best and cook you something yummyyy![n]"
   },
   {
    "id": "000ab3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "じゃ、おれも台所・・・[n]",
-   "en": ""
+   "en": "Then I'm on kitchen duty too...[n]"
   },
   {
    "id": "000ae1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おまえと、館脇は露天風呂の掃除な。[n]あれは力仕事だ。[n]",
-   "en": ""
+   "en": "You and Tatewaki are cleaning the open-air[n]bath. That one takes muscle.[n]"
   },
   {
    "id": "000b2c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "好きな仕事って言ったのに・・・[n]",
-   "en": ""
+   "en": "And yet he said we could pick the job we[n]liked...[n]"
   },
   {
    "id": "000b62",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "文句でもあるのか？[n]",
-   "en": ""
+   "en": "Any complaints?[n]"
   },
   {
    "id": "000b8c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いえ。[n]",
-   "en": ""
+   "en": "None.[n]"
   },
   {
    "id": "000baa",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "[c:611000]、おまえはどうする？[n]",
-   "en": ""
+   "en": "[c:611000], what about you?[n]"
   },
   {
    "id": "000bd7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Hmm.[n]"
   },
   {
    "id": "000bf7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "多少、ほこりは積もってるけど[n]作りは悪くないわね。[n]",
-   "en": ""
+   "en": "There's some dust lying around, but it's not[n]badly built.[n]"
   },
   {
    "id": "000c40",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "チリを払って、掃き掃除で大丈夫かな。[n]",
-   "en": ""
+   "en": "Dust it off, give it a sweep, and that should[n]do.[n]"
   },
   {
    "id": "000c7c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "テーブルとかは拭いておいたほうが[n]良いだろうけど。[n]",
-   "en": ""
+   "en": "We'd better wipe down the tables and things,[n]though.[n]"
   },
   {
    "id": "000cc5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、光は掃除道具とってくる。[n][c:610600]は水くんできてねー[n]",
-   "en": ""
+   "en": "Okay, Hikaru's gonna go get the cleaning[n]stuff! [c:610600], you go fetch[n]some water![n]"
   },
   {
    "id": "000d16",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ、わたしは雨戸あけとくわ。[n]",
-   "en": ""
+   "en": "Then I'll open up the shutters.[n]"
   },
   {
    "id": "000d4e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "パータパタパタパタお掃除パター[n]はたきでパタパタ、お掃除パタパター[n]",
-   "en": ""
+   "en": "Dusty-dust-dust, dust the room, dusty-duuust![n]Flap it with a duster, dusty-dust-duuust![n]"
   },
   {
    "id": "000da7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ほこりをパタパタパタパタパター[n]みんなでお掃除パタパタパター[n]",
-   "en": ""
+   "en": "Dusty-dust the dust away, dusty-dust-duuust![n]Everybody clean it up, dusty-dust-duuust![n]"
   },
   {
    "id": "000dfa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほこり舞ってるから、マスクするか[n]あんまり吸わない方がいいわよ。[n]",
-   "en": ""
+   "en": "There's dust flying everywhere, so wear a[n]mask or try not to breathe too much of it in.[n]"
   },
   {
    "id": "000e51",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーい！[n]パータパタパタパタパータパタ。[n]",
-   "en": ""
+   "en": "Okaaay! Dusty-dust-dust, dusty-dusty-dust![n]"
   },
   {
    "id": "000e90",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "サーッササッササッサお掃除サッサー[n][r:1:ほうき]箒でサッササッサ、お掃除サッサーー[n]",
-   "en": ""
+   "en": "Sweepy-sweep-sweep, sweep the room,[n]sweepy-sweep! Swish it with a broom now,[n]sweepy-sweep-sweeeep![n]"
   },
   {
    "id": "000efa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だいぶ、綺麗になってきたわ。[n]これなら十分気持ちよく過ごせそうね。[n]",
-   "en": ""
+   "en": "It's getting pretty clean. We should be[n]comfortable enough in here.[n]"
   },
   {
    "id": "000f53",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あぁ、そうだ[c:610300]。[n]そこの雨戸開けてくれない？[n]",
-   "en": ""
+   "en": "Oh, right. [c:610300], could you[n]open that shutter over there?[n]"
   },
   {
    "id": "000f9a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そこだけ、固くて開かなかったの。[n]",
-   "en": ""
+   "en": "It's the only one that was too stiff to open.[n]"
   },
   {
    "id": "000fd2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はいはい、バカなこと言ってないで[n]働いて。[n]",
-   "en": ""
+   "en": "Yeah, yeah. Quit talking nonsense and get to[n]work.[n]"
   },
   {
    "id": "001013",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "力仕事ぐらいは良いところ見せてね。[n]",
-   "en": ""
+   "en": "Show me your good side when it comes to[n]muscle work, at least.[n]"
   },
   {
    "id": "00104d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、良い返事。[n]お願いね。[n]",
-   "en": ""
+   "en": "Mm, good answer. It's all yours.[n]"
   },
   {
    "id": "001080",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしくー[n]",
-   "en": ""
+   "en": "Thaaanks.[n]"
   },
   {
    "id": "0010a2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ？それぐらい[n]働いてくれても良いでしょう。[n]",
-   "en": ""
+   "en": "What? You could at least do that much work[n]around here.[n]"
   },
   {
    "id": "0010e9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いいわよ、わたしがやる。[n]",
-   "en": ""
+   "en": "Fine, I'll do it.[n]"
   },
   {
    "id": "001119",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ。それぐらい、[n]素直にやってくれてもいいでしょう？[n]",
-   "en": ""
+   "en": "What? Would it kill you to just do that much[n]without a fuss?[n]"
   },
   {
    "id": "001168",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁ・・・[n]いいわよ。わたしがやるわよ。[n]",
-   "en": ""
+   "en": "Haaah... Fine. I'll do it myself.[n]"
   },
   {
    "id": "0011a7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたは、そこで休んでいればいいわ。[n]",
-   "en": ""
+   "en": "You can just sit there and rest.[n]"
   },
   {
    "id": "0011e3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あのねぇ。[n]わたしより力弱いわけないでしょう。[n]",
-   "en": ""
+   "en": "Oh, come on. There's no way you're weaker[n]than I am.[n]"
   },
   {
    "id": "001228",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さっさとやる。[n]",
-   "en": ""
+   "en": "Get on with it.[n]"
   },
   {
    "id": "00124e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うわぁ！[n]な、な、なに？？[n]",
-   "en": ""
+   "en": "Whoaaa! Wh-Wh-What's that??[n]"
   },
   {
    "id": "00127f",
@@ -545,287 +545,287 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うわあ、スゴーイ。[n]色とりどりの虫さんが、イッパーイ！[n]",
-   "en": ""
+   "en": "Whoaaa, amaaazing! There's a whole bunch[n]of buggies in all sorts of colors![n]"
   },
   {
    "id": "001302",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、この隙間が虫さんたちの[n]秘密基地になっていたんだね。[n]",
-   "en": ""
+   "en": "Hmmm, so this gap here was the buggies'[n]secret base![n]"
   },
   {
    "id": "001355",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんだか、見たことない虫さんが[n]いっぱいだよ。[n]",
-   "en": ""
+   "en": "There's tons of buggies I've never even seen[n]before![n]"
   },
   {
    "id": "00139a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、スゴイねぇ。[n]こんなの東京じゃ絶対見れないよ。[n]",
-   "en": ""
+   "en": "Isn't it amazing? You'd never, ever see this in[n]Tokyo![n]"
   },
   {
    "id": "0013e3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、理緒ちゃん。[n]",
-   "en": ""
+   "en": "Right, Rio-chan?[n]"
   },
   {
    "id": "00140b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃん？[n]",
-   "en": ""
+   "en": "Rio-chan?[n]"
   },
   {
    "id": "00142f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃーーーん！[n]",
-   "en": ""
+   "en": "Rio-chaaaan![n]"
   },
   {
    "id": "001459",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いい。わたしは絶対に窓際に座らないし[n]窓際では絶対寝ない。[n]",
-   "en": ""
+   "en": "Listen. I am never sitting by the window, and[n]I am never, ever sleeping by the window.[n]"
   },
   {
    "id": "0014aa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "絶対だからね！[n]",
-   "en": ""
+   "en": "And I mean never![n]"
   },
   {
    "id": "0014d0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わかったよー理緒ちゃん。[n]",
-   "en": ""
+   "en": "Okaaay, Rio-chan.[n]"
   },
   {
    "id": "001500",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふぅ。[n]冷蔵庫が大きくて助かったね。[n]",
-   "en": ""
+   "en": "Phew. Good thing the fridge is so big, huh?[n]"
   },
   {
    "id": "00153b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "食材買い込みすぎかと思ったけど、[n]全部おさまったよ。[n]",
-   "en": ""
+   "en": "I thought we'd bought way too much food, but[n]it all fit.[n]"
   },
   {
    "id": "001586",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、このロケーションだから、スイカ[n]とかは外で冷やせそうな所あるかもね。[n]",
-   "en": ""
+   "en": "With a place like this, though, there might be[n]somewhere outside to chill a watermelon and[n]things, you know?[n]"
   },
   {
    "id": "0015e7",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃー[n]さっそく、夕食準備にはいりましょうー[n]",
-   "en": ""
+   "en": "Well then, let's get started on dinner right[n]awaaay![n]"
   },
   {
    "id": "00162e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "宿について、すぐに働いてるから[n]みんなお腹へっちゃうと思うー[n]",
-   "en": ""
+   "en": "Everyone went straight to work the moment[n]we got here, so they'll all be hungryyy.[n]"
   },
   {
    "id": "001681",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうですね。[n]",
-   "en": ""
+   "en": "I guess they will.[n]"
   },
   {
    "id": "0016a5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "メニューは・・やっぱり、こういう時は[n]カレーでしょう。[n]",
-   "en": ""
+   "en": "For the menu... At a time like this, it's just got[n]to be curry![n]"
   },
   {
    "id": "0016f2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "明日の朝もそれでいけるから楽だし。[n]",
-   "en": ""
+   "en": "It'll do for tomorrow's breakfast too, so that[n]makes it easy.[n]"
   },
   {
    "id": "00172c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "じゃーさっそくスタート！[n]",
-   "en": ""
+   "en": "Then ready, set, gooo![n]"
   },
   {
    "id": "00175c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あれぇ・・・お芋、こんなに[n]小さくなっちゃったぁー[n]",
-   "en": ""
+   "en": "Oh deeear... The potatoes got all teeny-tiny.[n]"
   },
   {
    "id": "0017a5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これ・・・サイコロみたいに[n]なっちゃってますよ。[n]",
-   "en": ""
+   "en": "Um... They've turned into little dice.[n]"
   },
   {
    "id": "0017ec",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "変ねぇ・・・[n]",
-   "en": ""
+   "en": "How strange...[n]"
   },
   {
    "id": "001810",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "先生は、これ使ってください。[n]皮剥き器です。[n]",
-   "en": ""
+   "en": "Please use this, Mizumori-sensei. It's a peeler.[n]"
   },
   {
    "id": "001853",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わー便利ー[n]",
-   "en": ""
+   "en": "Ooooh, how handyyy![n]"
   },
   {
    "id": "001875",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、包丁でニンジン[n]お願いね。[n]",
-   "en": ""
+   "en": "[c:610f00], could you do the[n]carrots with the knife?[n]"
   },
   {
    "id": "0018ad",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わーダメダメダメ！[n]ダメです、先生！[n]",
-   "en": ""
+   "en": "Waaah, no, no, no! You can't do that,[n]Mizumori-sensei![n]"
   },
   {
    "id": "0018e8",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ん？どうしてー？[n]",
-   "en": ""
+   "en": "Hmm? Why nooot?[n]"
   },
   {
    "id": "001910",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "何してるんですか？[n]",
-   "en": ""
+   "en": "What are you doing?[n]"
   },
   {
    "id": "00193a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "お米洗おうと思ってー[n]",
-   "en": ""
+   "en": "I thought I'd wash the riiice.[n]"
   },
   {
    "id": "001966",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあ、こっちの手にもってる洗剤は？[n]",
-   "en": ""
+   "en": "Then what's that dish soap in your other[n]hand?[n]"
   },
   {
    "id": "0019a2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え？[n]使わないの？[n]",
-   "en": ""
+   "en": "Huh? We don't use it?[n]"
   },
   {
    "id": "0019cb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "使いません・・・[n]",
-   "en": ""
+   "en": "We do not...[n]"
   },
   {
    "id": "0019f3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よしよし、火通ってきたねー[n]",
-   "en": ""
+   "en": "There we gooo, it's cooking nicely nowww.[n]"
   },
   {
    "id": "001a25",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "こっちのお肉も準備できました。[n]",
-   "en": ""
+   "en": "The meat's ready over here too.[n]"
   },
   {
    "id": "001a5b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よーっし！[n][c:611700]、ソース取ってー[n]",
-   "en": ""
+   "en": "All riiight! [c:611700], pass me[n]the Worcester saaauce![n]"
   },
   {
    "id": "001a94",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わーーダメーーーー！！[n]",
-   "en": ""
+   "en": "Waaah, nooooo!![n]"
   },
   {
    "id": "001ac2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、味はなんとかカレーっぽく[n]なってきたけど・・・[n]",
-   "en": ""
+   "en": "Hmm, it's sort of starting to taste like curry,[n]but...[n]"
   },
   {
    "id": "001b0f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "やっぱりカレールーちょっと[n]足りないなぁ。[n]",
-   "en": ""
+   "en": "I guess we really are a little short on curry[n]roux.[n]"
   },
   {
    "id": "001b50",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "仕方ない買ってくる。[n]",
-   "en": ""
+   "en": "Nothing for it, I'll go buy some.[n]"
   },
   {
    "id": "001b7c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーい、お鍋は先生と[c:611700]で[n]見張ってますねー[n]",
-   "en": ""
+   "en": "Okaaay! [c:611700] and Teacher[n]will keep watch over the pot![n]"
   },
   {
    "id": "001bc1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お、お願いします。[n]",
-   "en": ""
+   "en": "P-Please do.[n]"
   },
   {
    "id": "001beb",
@@ -839,119 +839,119 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "水守先生のこと見張っておいてね。[n]お願いよ。夕食の危機なんだから。[n]",
-   "en": ""
+   "en": "Keep an eye on Mizumori-sensei, okay?[n]Please. Our dinner's in danger.[n]"
   },
   {
    "id": "001c61",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うーん、七瀬さん遅いね。[n]鍋は良い感じになってきたのにー[n]",
-   "en": ""
+   "en": "Hmmm, Nanase-san's taking a while. And the[n]pot's coming along so nicelyyy.[n]"
   },
   {
    "id": "001cb0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ちょっと味見してみようか。[n]",
-   "en": ""
+   "en": "Let's have a little taste, shall we?[n]"
   },
   {
    "id": "001ce2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うーん。ちょっと味薄いかなぁ。[n]",
-   "en": ""
+   "en": "Hmmm. Is it a bit blaaand, I wonder?[n]"
   },
   {
    "id": "001d18",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "少し調味料足した方が良いと思うん[n]だけど、どう？[c:611700]。[n]",
-   "en": ""
+   "en": "I think we should add a teeny bit more[n]seasoning. What do you say,[n][c:611700]?[n]"
   },
   {
    "id": "001d67",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うーん、やっぱり[c:611700]も[n]そう思う？[n]",
-   "en": ""
+   "en": "Hmmm, so you think so too,[n][c:611700]?[n]"
   },
   {
    "id": "001da2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "やっぱり良いお嫁さんは料理の腕も[n]良くないとねー[n]",
-   "en": ""
+   "en": "A good bride has to be a good cook tooo, after[n]all.[n]"
   },
   {
    "id": "001de9",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うん、やっぱりそうだよねー[n]",
-   "en": ""
+   "en": "Mm-hm, I thought sooo![n]"
   },
   {
    "id": "001e1b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えー七瀬さん帰ってくるまで待つの？[n]しかたないなぁー[n]",
-   "en": ""
+   "en": "Awww, wait until Nanase-san gets back? Oh,[n]all riiight.[n]"
   },
   {
    "id": "001e66",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "大丈夫、大丈夫。[n]先生にまかせておきなさいってー[n]",
-   "en": ""
+   "en": "It's fine, it's fine! Just leeeave it to Teacher![n]"
   },
   {
    "id": "001ead",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うーん。やっぱり味薄い気がするなぁー[n]ねぇねぇ[c:611700]もそう思うよね？[n]",
-   "en": ""
+   "en": "Hmmm. It really does seem a bit blaaand.[n]Hey, hey, you think so too, don't you,[n][c:611700]?[n]"
   },
   {
    "id": "001f08",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ね？[n]",
-   "en": ""
+   "en": "Don't you?[n]"
   },
   {
    "id": "001f24",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "もー[c:611700]、かわいい。[n]よーし、先生がんばっちゃうよー[n]",
-   "en": ""
+   "en": "Ohhh, [c:611700], you're so cute![n]Okaaay, Teacher's going to give it her aaall![n]"
   },
   {
    "id": "001f71",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うんうん。[n]そうそう。[n]",
-   "en": ""
+   "en": "Mm-hm, mm-hm. That's right, that's right.[n]"
   },
   {
    "id": "001f9e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そっかなぁ・・・[n]薄いと思うんだけどなぁ・・・・[n]",
-   "en": ""
+   "en": "You think sooo...? But it does taste bland to[n]meee...[n]"
   },
   {
    "id": "001fe5",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "やらずに悩むより、やって悩む！[n]",
-   "en": ""
+   "en": "Better to do it and fret than to fret and not do[n]it![n]"
   },
   {
    "id": "00201b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うーん、匂いは良い感じだねぇ。[n]じゃ、また味見。[n]",
-   "en": ""
+   "en": "Hmmm, it smells lovelyyy. Well then, another[n]little taste![n]"
   },
   {
    "id": "002062",
@@ -965,182 +965,182 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ね、[c:611700]？[n]",
-   "en": ""
+   "en": "Right, [c:611700]?[n]"
   },
   {
    "id": "0020b8",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よーし、このカレーは[n][c:611700]と先生の愛の結晶だね。[n]",
-   "en": ""
+   "en": "Okaaay! This curry is the fruit of the love[n]between [c:611700] and Teacher![n]"
   },
   {
    "id": "002101",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そう？やっぱり[c:611700]とは[n]フィーリングが合うねー[n]",
-   "en": ""
+   "en": "Really? [c:611700] and I are sooo[n]on the same wavelength![n]"
   },
   {
    "id": "002148",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うーん。ウズウズするよぉー[n]ウズウズ。[n]",
-   "en": ""
+   "en": "Hmmm. I'm iiitching to do it! Itch, itch![n]"
   },
   {
    "id": "002185",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "（よーし、よそ見してるうちに・・・）。[n]",
-   "en": ""
+   "en": "(Okaaay, now, while nobody's looking...)[n]"
   },
   {
    "id": "0021c3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "エイッ！[n]",
-   "en": ""
+   "en": "Hi-yah![n]"
   },
   {
    "id": "0021e3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "露天風呂まであるのか。[n]ずいぶんいたれりつくせりなのに、[n]",
-   "en": ""
+   "en": "There's even an open-air bath? The place[n]wants for nothing,[n]"
   },
   {
    "id": "002232",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どうしてこの宿は、[n]閉鎖してしまったんだ？[n]",
-   "en": ""
+   "en": "so why on earth did this inn close down?[n]"
   },
   {
    "id": "002273",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわぁ、こりゃ大変だぁ。[n]二年分の枯れ葉がたまってるぞ。[n]",
-   "en": ""
+   "en": "Whoa, man, this is gonna be rough. There's[n]two years' worth of dead leaves in here.[n]"
   },
   {
    "id": "0022c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それを取り除いて汚れを流して、[n]最後に湯を引き入れる。[n]",
-   "en": ""
+   "en": "We clear those out, wash off the grime, and[n]run in the hot water at the end.[n]"
   },
   {
    "id": "00230f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これは大仕事だな。[n]",
-   "en": ""
+   "en": "This is no small job.[n]"
   },
   {
    "id": "002339",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "これは一番湯をもらわないとな。[n]",
-   "en": ""
+   "en": "Dude, we've totally gotta get the first bath for[n]this.[n]"
   },
   {
    "id": "00236f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "露天風呂にそれは意味あるのかな・・・[n]",
-   "en": ""
+   "en": "I fail to see what difference that makes in an[n]open-air bath...[n]"
   },
   {
    "id": "0023ab",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "0023c7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、ちょっとこっち来てみろよ[n][c:610100]。[n]",
-   "en": ""
+   "en": "Oh, hey, c'mere and look at this,[n][c:610100].[n]"
   },
   {
    "id": "002404",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここの生け垣のところ、壊れてるなぁ。[n]",
-   "en": ""
+   "en": "This bit of the hedge here is busted.[n]"
   },
   {
    "id": "002440",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ・・・[c:610100]。[n]ここに細工をしておいて・・・・・[n]",
-   "en": ""
+   "en": "Y'know what, [c:610100]... If we[n]rig this spot up a little...[n]"
   },
   {
    "id": "00248b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おい、亮。[n]",
-   "en": ""
+   "en": "Now look here, Ryou.[n]"
   },
   {
    "id": "0024ad",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、何やってんだよ。[n]",
-   "en": ""
+   "en": "Ah, what do you think you're doing?[n]"
   },
   {
    "id": "0024d9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "シーーッ！静かにしろ、道文ッ！[n]秘密作戦が・・・[n]",
-   "en": ""
+   "en": "Shhh! Keep it down, Michifumi! You'll blow[n]our secret operation...[n]"
   },
   {
    "id": "002520",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "何が作戦だよ、そんなこと見つかったら。[n]",
-   "en": ""
+   "en": "Operation, my foot. If they find out about[n]this...[n]"
   },
   {
    "id": "00255e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大丈夫、大丈夫。[n]こういうのは合宿の基本だって。[n]",
-   "en": ""
+   "en": "It's cool, it's cool. This is, like, Camp 101.[n]"
   },
   {
    "id": "0025a5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それに、お前だって・・・[n]",
-   "en": ""
+   "en": "Besides, you wanna too...[n]"
   },
   {
    "id": "0025d5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "誰が・・・[n]",
-   "en": ""
+   "en": "I most certainly...[n]"
   },
   {
    "id": "0025f7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おーい、ミッチー！[n]調子どう？[n]",
-   "en": ""
+   "en": "Heeey, Mitchy! How's it going?[n]"
   },
   {
    "id": "00262c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "わぁ！！[n]ひ、ひ、光！？[n]",
-   "en": ""
+   "en": "Waaah!! H-H-Hikaru!?[n]"
   },
   {
    "id": "00265b",
@@ -1154,238 +1154,238 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "順調、順調。終わったら、[n]すぐにお湯流し始めるよ。[n]",
-   "en": ""
+   "en": "Goin' great, goin' great. Once we're done,[n]we'll start running the hot water right away.[n]"
   },
   {
    "id": "0026be",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、なにしに来たんだ！？[n]",
-   "en": ""
+   "en": "Wh-What are you doing here!?[n]"
   },
   {
    "id": "0026ee",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ん？[n]様子見に行こうって、理緒ちゃんが。[n]",
-   "en": ""
+   "en": "Hm? Rio-chan said we should go see how[n]you're doing.[n]"
   },
   {
    "id": "00272d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "一応、変なことしてないか監視して[n]おこうとおもって。[n]",
-   "en": ""
+   "en": "Just figured I'd make sure you weren't up to[n]anything weird.[n]"
   },
   {
    "id": "002778",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "してない、してないって、[n]なぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Us? No way, no way. Right,[n][c:610100]?[n]"
   },
   {
    "id": "0027b7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "0027d3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、ちょっとこっち来てみろよ[n][c:610100]。[n]",
-   "en": ""
+   "en": "Oh, hey, c'mere and look at this,[n][c:610100].[n]"
   },
   {
    "id": "002810",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここの生け垣のところ、壊れてるなぁ。[n]",
-   "en": ""
+   "en": "This bit of the hedge here is busted.[n]"
   },
   {
    "id": "00284c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ・・・[c:610100]。[n]ここに細工をしておいて・・・・・[n]",
-   "en": ""
+   "en": "Y'know what, [c:610100]... If we[n]rig this spot up a little...[n]"
   },
   {
    "id": "002897",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おい、亮。[n]",
-   "en": ""
+   "en": "Now look here, Ryou.[n]"
   },
   {
    "id": "0028b9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、何やってんだよ。[n]",
-   "en": ""
+   "en": "Ah, what do you think you're doing?[n]"
   },
   {
    "id": "0028e5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "シーーッ！静かにしろ、道文ッ！[n]秘密作戦が・・・[n]",
-   "en": ""
+   "en": "Shhh! Keep it down, Michifumi! You'll blow[n]our secret operation...[n]"
   },
   {
    "id": "00292c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "何が作戦だよ、そんなこと見つかったら。[n]",
-   "en": ""
+   "en": "Operation, my foot. If they find out about[n]this...[n]"
   },
   {
    "id": "00296a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大丈夫、大丈夫。[n]こういうのは合宿の基本だって。[n]",
-   "en": ""
+   "en": "It's cool, it's cool. This is, like, Camp 101.[n]"
   },
   {
    "id": "0029b1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Right, [c:610100]?[n]"
   },
   {
    "id": "0029d7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだろ、そうだろ。[n]さすがに話がわかる。[n]",
-   "en": ""
+   "en": "Right? Right? I knew you'd get it.[n]"
   },
   {
    "id": "002a18",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やめとけって、バレたら・・・[n]",
-   "en": ""
+   "en": "Give it up. If this comes out...[n]"
   },
   {
    "id": "002a4c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だーいじょうぶ。[n]ちゃんと、お前も誘ってやるからさ。[n]",
-   "en": ""
+   "en": "It's coooool. We'll totally invite you along[n]too.[n]"
   },
   {
    "id": "002a97",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。はやいとこ[n]隠れられるように細工しておけ。[n]",
-   "en": ""
+   "en": "Hey, [c:610100]. Hurry up and fix[n]this so we've got somewhere to hide.[n]"
   },
   {
    "id": "002ae6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、ここか。盲点かもしれないな。[n]おまえって、こういう時は周到だよな。[n]",
-   "en": ""
+   "en": "Ooh, right here? Yeah, they might never[n]think to look. You're real thorough at times[n]like this, huh?[n]"
   },
   {
    "id": "002b45",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、ここか？大丈夫かなぁ、[n]よく見えないんじゃないか？[n]",
-   "en": ""
+   "en": "Oh, here? You sure, dude? Won't it be kinda[n]hard to see?[n]"
   },
   {
    "id": "002b92",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あー、そんなところに穴あけて！[n]",
-   "en": ""
+   "en": "Ahh, don't go making a hole in a place like[n]that![n]"
   },
   {
    "id": "002bc8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だいじょーぶ、だいじょーぶ。[n]",
-   "en": ""
+   "en": "It's coool, it's coool.[n]"
   },
   {
    "id": "002bfc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おい・・・[c:610100]。[n]ここは近すぎないか・・・[n]",
-   "en": ""
+   "en": "H-Hey... [c:610100]. Isn't this a[n]little too close...?[n]"
   },
   {
    "id": "002c43",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "大胆だな・・・[n]",
-   "en": ""
+   "en": "How daring...[n]"
   },
   {
    "id": "002c69",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うんうん、これなら大丈夫かな。[n]",
-   "en": ""
+   "en": "Yep, yep, I think this'll be okay.[n]"
   },
   {
    "id": "002c9f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なにが大丈夫なんだよ。[n]",
-   "en": ""
+   "en": "What, pray tell, is okay about it?[n]"
   },
   {
    "id": "002ccd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここちょっと掘っておいて・・・[n]",
-   "en": ""
+   "en": "We just dig this bit out a little...[n]"
   },
   {
    "id": "002d03",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こういうのには熱心だな。[n]",
-   "en": ""
+   "en": "You certainly are diligent when it comes to[n]this.[n]"
   },
   {
    "id": "002d33",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？なんだ、こりゃ？[n]",
-   "en": ""
+   "en": "Huh? What the heck's this?[n]"
   },
   {
    "id": "002d5f",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『朱砂の欠片』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Cinnabar Shard.[n]"
   },
   {
    "id": "002d93",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]露天風呂ってこんな感じなんだ。[n]",
-   "en": ""
+   "en": "Hmm. So this is what the open-air bath looks[n]like.[n]"
   },
   {
    "id": "002dd2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわぁ！！理緒！！！[n]",
-   "en": ""
+   "en": "Whoaaa!! Rio!!![n]"
   },
   {
    "id": "002dfe",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ！いや、その・・・[n]",
-   "en": ""
+   "en": "Ah! No, um, this is...[n]"
   },
   {
    "id": "002e2a",
@@ -1399,328 +1399,328 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうかした？[n]",
-   "en": ""
+   "en": "Something wrong?[n]"
   },
   {
    "id": "002e68",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "い、いや。いま掃除中だからよ、[n]泥とかハネるから中にいた方が良いぞ。[n]",
-   "en": ""
+   "en": "N-No! It's just, we're cleaning right now, and[n]there's mud flying around, so you'd better[n]stay inside![n]"
   },
   {
    "id": "002ec3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Hmm.[n]"
   },
   {
    "id": "002ee3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁはぁ・・・ビックリしたぁ。[n]",
-   "en": ""
+   "en": "Hah, hah... Man, that scared the heck outta[n]me.[n]"
   },
   {
    "id": "002f19",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんで、僕までドキドキしないと[n]いけないんだ・・・[n]",
-   "en": ""
+   "en": "Why must my heart be put through this as[n]well...?[n]"
   },
   {
    "id": "002f62",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだろ、そうだろ。[n]さすがに話がわかる。[n]",
-   "en": ""
+   "en": "Right? Right? I knew you'd get it.[n]"
   },
   {
    "id": "002fa3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ダメだって！[n]そんなのバレたら・・・[n]",
-   "en": ""
+   "en": "I said no! If something like that comes out...[n]"
   },
   {
    "id": "002fde",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だーいじょうぶ。[n]なぁ・・・・・[n]",
-   "en": ""
+   "en": "It's coooool. Right...?[n]"
   },
   {
    "id": "003015",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なにが大丈夫なの？[n]",
-   "en": ""
+   "en": "What's cool?[n]"
   },
   {
    "id": "00303f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、あ・・・・[n]",
-   "en": ""
+   "en": "Uh, ah...[n]"
   },
   {
    "id": "003065",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なーにーがー大丈夫なの？[n]",
-   "en": ""
+   "en": "What. Exactly. Is cool?[n]"
   },
   {
    "id": "003095",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そ、そのだなぁ・・・ここの泥をだなぁ。[n]",
-   "en": ""
+   "en": "Th-The thing is... This mud here, y'see...[n]"
   },
   {
    "id": "0030d3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ホ、ホースで下まで流しちゃって[n]いいかどうかって話で、[n]",
-   "en": ""
+   "en": "W-We were discussing whether it would be[n]all right to wash it all down the hill with the[n]hose,[n]"
   },
   {
    "id": "003120",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "途中で詰まったらマズイからって話で…[n]",
-   "en": ""
+   "en": "since it would be a problem if it got clogged[n]up on the way...[n]"
   },
   {
    "id": "00315c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Hmm.[n]"
   },
   {
    "id": "00317c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふぅ・・・・・・[n]",
-   "en": ""
+   "en": "Whew...[n]"
   },
   {
    "id": "0031a4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "変なことしてたら、許さないわよ。[n]",
-   "en": ""
+   "en": "If you're up to anything weird, you're dead.[n]"
   },
   {
    "id": "0031dc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "は、はい。[n]",
-   "en": ""
+   "en": "Y-Yes, ma'am.[n]"
   },
   {
    "id": "0031fe",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ほら、[c:610200]だって[n]ダメだって・・・[n]",
-   "en": ""
+   "en": "You see? Even [c:610200] says[n]no...[n]"
   },
   {
    "id": "003239",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Aw, c'mon, [c:610100]![n]"
   },
   {
    "id": "003263",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえなら、男のロマンを[n]わかってくれると思ったのに。[n]",
-   "en": ""
+   "en": "And here I thought you'd understand a man's[n]dream.[n]"
   },
   {
    "id": "0032b0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ダメだったら、ダメだ。[n]",
-   "en": ""
+   "en": "No means no.[n]"
   },
   {
    "id": "0032de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "チェッ・・・・・[n]",
-   "en": ""
+   "en": "Tch...[n]"
   },
   {
    "id": "003306",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチー、調子どうー！？[n]",
-   "en": ""
+   "en": "Mitchy, how's it goiiing!?[n]"
   },
   {
    "id": "003336",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ん？光か。[n]もうすぐ終わるよ。[n]",
-   "en": ""
+   "en": "Hm? Oh, Hikaru. We're nearly finished.[n]"
   },
   {
    "id": "00336b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "すぐに湯を入れ始めれば、[n]夕食の後には入れるんじゃないかな。[n]",
-   "en": ""
+   "en": "If we start running the hot water right away,[n]we should be able to use it after dinner.[n]"
   },
   {
    "id": "0033be",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "マジメにやってるようね。[n]感心感心。[n]",
-   "en": ""
+   "en": "Looks like you're taking it seriously. I'm[n]impressed.[n]"
   },
   {
    "id": "0033f9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "つまりだな、映像は台詞よりも雄弁で[n]サウンドは映像よりも更に雄弁なんだ。[n]",
-   "en": ""
+   "en": "In other words, the image is more eloquent[n]than dialogue, and sound is more eloquent[n]still than the image![n]"
   },
   {
    "id": "003458",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "物事を表現するのに、台詞で長々と[n]説明をするなんてのは[r:2:げさく]下策だ。[n]",
-   "en": ""
+   "en": "To express a thing by explaining it at length[n]in dialogue is the work of an amateur.[n]"
   },
   {
    "id": "0034ba",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そんなものは観客の耳の右から左へと[n]抜けていくだけだ。[n]",
-   "en": ""
+   "en": "It simply goes in one ear of the audience and[n]out the other![n]"
   },
   {
    "id": "003507",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それよりも濃密な情報を詰め込んだ[n]一瞬のカットで全てを語る。[n]",
-   "en": ""
+   "en": "Instead, you tell everything in a single[n]instant, in one cut packed with dense[n]information![n]"
   },
   {
    "id": "00355a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それが映像に関わる者の責務だ。[n]",
-   "en": ""
+   "en": "That is the duty of all who work with the[n]moving image.[n]"
   },
   {
    "id": "003590",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん、おい聞いてるか？[c:611000]。[n]",
-   "en": ""
+   "en": "Hm? Hey, are you listening,[n][c:611000]?[n]"
   },
   {
    "id": "0035c4",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よしよし。[n]宿まではまだ３０分はあるから、[n]",
-   "en": ""
+   "en": "Good, good. It's another thirty minutes back[n]to the inn,[n]"
   },
   {
    "id": "003605",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "話の１／３ぐらいまではできる。[n]残りはそうだな・・[n]",
-   "en": ""
+   "en": "so I can get through about a third of my talk.[n]As for the rest...[n]"
   },
   {
    "id": "00364e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "夜にでもみっちり聞かせてやる。[n]楽しみにしていていいぞ。[n]",
-   "en": ""
+   "en": "I'll give you the full treatment tonight or so.[n]You may look forward to it![n]"
   },
   {
    "id": "00369d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "えっと、それでどこまで話した？[n]",
-   "en": ""
+   "en": "Now then, how far had I got?[n]"
   },
   {
    "id": "0036d3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、映像に関わる者の責務の話か。[n]",
-   "en": ""
+   "en": "Ah, the duty of all who work with the moving[n]image.[n]"
   },
   {
    "id": "00370d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それで、つまりだなぁ・・・[n]",
-   "en": ""
+   "en": "So, in other words, you see...[n]"
   },
   {
    "id": "00373f",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『月光コイン』１枚手に入れた[n]",
-   "en": ""
+   "en": "Obtained 1 Moonlight Coin.[n]"
   },
   {
    "id": "00384c",
    "kind": "place",
    "jp": "伝馬浦",
-   "en": ""
+   "en": "Denmaura"
   },
   {
    "id": "003e52",
    "kind": "place",
    "jp": "部屋",
-   "en": ""
+   "en": "Room"
   },
   {
    "id": "004084",
    "kind": "choice",
    "jp": "部屋の掃除",
-   "en": ""
+   "en": "Clean the rooms"
   },
   {
    "id": "004094",
    "kind": "choice",
    "jp": "夕食準備",
-   "en": ""
+   "en": "Make dinner"
   },
   {
    "id": "0040a2",
    "kind": "choice",
    "jp": "風呂掃除",
-   "en": ""
+   "en": "Clean the bath"
   },
   {
    "id": "0040b0",
    "kind": "choice",
    "jp": "買い出し",
-   "en": ""
+   "en": "Go shopping"
   },
   {
    "id": "00488c",
    "kind": "place",
    "jp": "台所",
-   "en": ""
+   "en": "Kitchen"
   },
   {
    "id": "005595",
    "kind": "place",
    "jp": "露天風呂",
-   "en": ""
+   "en": "Open-Air Bath"
   }
  ]
 }

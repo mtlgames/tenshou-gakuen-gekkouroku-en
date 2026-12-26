@@ -6,1190 +6,1190 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "旧校舎の幽霊ねぇ。[n]確かめてみる価値はあるかな。[n]",
-   "en": ""
+   "en": "A ghost in the old school building, eh? Might[n]be worth checking out.[n]"
   },
   {
    "id": "00006b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あそこって、何があったんですか？[n]",
-   "en": ""
+   "en": "What happened in that place, anyway?[n]"
   },
   {
    "id": "0000a3",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、前学院長、[r:4:もりじゅんいちろう]森准一郎という男が[n]あの地下で遺伝子操作研究をしていた。[n]",
-   "en": ""
+   "en": "Ah. The former headmaster, a man named[n]Jun'ichirou Mori, did genetic manipulation[n]research in that basement.[n]"
   },
   {
    "id": "00011b",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "六年前に起こった、[n]月詠、天照郷を巻き込んだ大きな戦いの[n]",
-   "en": ""
+   "en": "Six years ago there was a big war that dragged[n]in both Tsukuyomi and Tenshou Village,[n]"
   },
   {
    "id": "00016a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "原因の一つになったのが、[n]それだったんだ。[n]",
-   "en": ""
+   "en": "and that research was one of the things that[n]set it off.[n]"
   },
   {
    "id": "0001ab",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:6:こうしんてんまのへん]庚申天魔の変ですね。[n]",
-   "en": ""
+   "en": "The Koushin Tenma Incident, I take it.[n]"
   },
   {
    "id": "0001ef",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あそこは、五年前の建て替えのときに[n]すっかり片づけたはずなんだけどねぇ。[n]",
-   "en": ""
+   "en": "We were supposed to have cleaned that place[n]out completely when we rebuilt five years[n]ago.[n]"
   },
   {
    "id": "00024e",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんやぁー昔話に花が咲いてるんかぁ？[n]",
-   "en": ""
+   "en": "Well, now, y'all swappin' tales of the good old[n]days?[n]"
   },
   {
    "id": "00028a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おう、戻ってたのか、御神。[n]",
-   "en": ""
+   "en": "Hey, so you're back, Mikami.[n]"
   },
   {
    "id": "0002bc",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "御神晃、全国、御封地行脚の旅を[n]終えて無事、戻ってまいりましたぁ。[n]",
-   "en": ""
+   "en": "Kou Mikami, back safe and sound from his[n]grand pilgrimage to the Seal Sites of the[n]nation![n]"
   },
   {
    "id": "000315",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "いやぁー今回はマジで辛かったでぇー[n]",
-   "en": ""
+   "en": "Hoo boy, this time was downright rough, I tell[n]ya.[n]"
   },
   {
    "id": "00034f",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "旅から旅への日々、目的地はどこも[n]人里はなれた山奥や、[n]",
-   "en": ""
+   "en": "Day after day on the road, and every last stop[n]was way up in the mountains, miles from[n]anybody,[n]"
   },
   {
    "id": "00039c",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "森をぬう獣道をたどってしか[n]たどり着けない[r:1:ほこら]祠とか、[n]",
-   "en": ""
+   "en": "or some little shrine ya can't even get to[n]without followin' animal trails through the[n]woods.[n]"
   },
   {
    "id": "0003f2",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "名所旧跡とは無縁の場所ばっかり。[n]",
-   "en": ""
+   "en": "Not one famous sight in the whole bunch.[n]"
   },
   {
    "id": "00042a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "さすがのワイも、少々ヘコんだわ。[n]",
-   "en": ""
+   "en": "Even a fella like me got a tad down in the[n]dumps.[n]"
   },
   {
    "id": "000462",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ご苦労さま。[n]紹介するわね、[c:611400]。[n]",
-   "en": ""
+   "en": "Good work out there. Let me introduce you,[n][c:611400].[n]"
   },
   {
    "id": "00049d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "こっちのバカが、[r:2:みかみ]御神教官。[n]",
-   "en": ""
+   "en": "This idiot here is Instructor Mikami.[n]"
   },
   {
    "id": "0004dc",
    "kind": "dlg",
    "speaker": "him",
    "jp": "京羅樹教官と同じくＳＧコースの[n]教官をやってもらっているわ。[n]",
-   "en": ""
+   "en": "He's an instructor for the SG course, the same[n]as Instructor Kyouragi.[n]"
   },
   {
    "id": "00052f",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "お、あんさんが天照郷の交歓学生やな。[n]",
-   "en": ""
+   "en": "Oh, so you're the exchange student from[n]Tenshou Village.[n]"
   },
   {
    "id": "00056b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイは[r:3:みかみこう]御神晃や。[n]",
-   "en": ""
+   "en": "Name's Kou Mikami.[n]"
   },
   {
    "id": "0005a4",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ラギーとは、同じ教官やけど、[n]ラギーが陣頭指揮を執るのに対して[n]",
-   "en": ""
+   "en": "Me and Raggy are both instructors, but while[n]Raggy's out front callin' the shots,[n]"
   },
   {
    "id": "0005f9",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイはどっちかっちゅうと後方支援が[n]多いんや。[n]",
-   "en": ""
+   "en": "I'm mostly the fella backin' y'all up from the[n]rear.[n]"
   },
   {
    "id": "00063e",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ま、今回みたいに別行動のときは[n]話が別やけどな。[n]",
-   "en": ""
+   "en": "'Course, it's a different story when we split[n]up, like this time.[n]"
   },
   {
    "id": "000685",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "まぁ、よろしゅうな。[n]",
-   "en": ""
+   "en": "Well, pleased to meet ya.[n]"
   },
   {
    "id": "0006b1",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "お、お、おい。[n]なんや、なにするんや。[n]",
-   "en": ""
+   "en": "Wh-Whoa, hey! What's this? What're ya[n]doin'?[n]"
   },
   {
    "id": "0006ee",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "気色悪いな。おい、ラギー。[n]お前か、こいつに変なこと教えたんは。[n]",
-   "en": ""
+   "en": "That's plain creepy. Hey, Raggy! You the one[n]teachin' this kid weird stuff?[n]"
   },
   {
    "id": "000745",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "馬鹿なことを言うなよ。[n]なつかれてるんだ、喜べよ。[n]",
-   "en": ""
+   "en": "Don't be stupid. He's taken a shine to you. Be[n]happy about it.[n]"
   },
   {
    "id": "00078e",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なつかれてるんかぁ？[n]なんか、ずいぶんベタベタしてくるが…[n]",
-   "en": ""
+   "en": "Taken a shine to me? He's gettin' awful[n]touchy-feely, if ya ask me...[n]"
   },
   {
    "id": "0007df",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "天照郷ってそんな風習でもあったか？[n]",
-   "en": ""
+   "en": "They got some kinda custom like that in[n]Tenshou Village?[n]"
   },
   {
    "id": "000819",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さぁ。[n]",
-   "en": ""
+   "en": "Beats me.[n]"
   },
   {
    "id": "000837",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おう、よろしゅうな。[n]",
-   "en": ""
+   "en": "Yessir, pleased to meet ya.[n]"
   },
   {
    "id": "000863",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんや、ええ子やないかい。[n]",
-   "en": ""
+   "en": "Well, shoot, ain't you a good kid.[n]"
   },
   {
    "id": "000895",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんなら、ワイのことはコウ教官って[n]呼んでもええで。[n]",
-   "en": ""
+   "en": "Heck, ya can call me Instructor Kou if ya like.[n]"
   },
   {
    "id": "0008e0",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんや？[n]ずいぶんと、喜んどるなぁ。[n]",
-   "en": ""
+   "en": "What's this? You're lookin' mighty happy[n]there.[n]"
   },
   {
    "id": "00091b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんぞ、めずらしいことでも[n]あったんか？[n]",
-   "en": ""
+   "en": "Somethin' special happen to ya?[n]"
   },
   {
    "id": "00095a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ナマの大阪人を見たのが初めてで[n]嬉しいんじゃないのか？[n]",
-   "en": ""
+   "en": "Maybe he's thrilled to see his first real live[n]Osakan?[n]"
   },
   {
    "id": "0009a7",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、お前はエセ大阪人だけどな。[n]",
-   "en": ""
+   "en": "Well, you're a phony Osakan, though.[n]"
   },
   {
    "id": "0009df",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ナマってなんやぁ。[n]人を珍しい生き物みたいに言うなや。[n]",
-   "en": ""
+   "en": "Whaddaya mean, \"live\"? Don't talk about[n]folks like they're some kinda rare critter.[n]"
   },
   {
    "id": "000a2c",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それ以前に、エセ大阪人ってどういう[n]こっちゃ。[n]",
-   "en": ""
+   "en": "And before that, what in tarnation's a \"phony[n]Osakan\"?[n]"
   },
   {
    "id": "000a71",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そういうこっちゃ。[n]",
-   "en": ""
+   "en": "Just what it sounds like, I reckon.[n]"
   },
   {
    "id": "000a9b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おう。[n]天照郷育ちってことか？[n]",
-   "en": ""
+   "en": "Yessir. So you were raised in Tenshou Village,[n]huh?[n]"
   },
   {
    "id": "000ad0",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイがあちこち連れてったるから[n]楽しみにしとけ。[n]",
-   "en": ""
+   "en": "I'm gonna take ya all over the place, so you[n]just look forward to it.[n]"
   },
   {
    "id": "000b17",
    "kind": "dlg",
    "speaker": "him",
    "jp": "変な遊び、教えるんじゃないわよ。[n]あんたといい、タカといい、不安だわ。[n]",
-   "en": ""
+   "en": "Don't you go teaching him any funny games.[n]Between you and Taka, I'm worried sick.[n]"
   },
   {
    "id": "000b74",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おっと、なんやぁ？[n]ワイがなんかしたんか？[n]",
-   "en": ""
+   "en": "Whoa there, what's this? Did I do somethin'?[n]"
   },
   {
    "id": "000bb5",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ラギー、教育がなってないんと[n]ちゃうか？[n]",
-   "en": ""
+   "en": "Raggy, ain't ya been teachin' this boy any[n]manners?[n]"
   },
   {
    "id": "000bf4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれのせいじゃないと思うがね。[n]",
-   "en": ""
+   "en": "I don't think that one's my fault.[n]"
   },
   {
    "id": "000c2a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "そしたらなんや、ワイのせいって[n]言いたいんか？[n]",
-   "en": ""
+   "en": "So what, you sayin' it's my fault?[n]"
   },
   {
    "id": "000c6f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "わかってるじゃないか。[n]",
-   "en": ""
+   "en": "See? You do understand.[n]"
   },
   {
    "id": "000c9d",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おうおう、なんやぁ？[n]ノリわるいんちゃうか？[n]",
-   "en": ""
+   "en": "Hey, hey, what's this? Ain't you a bit of a wet[n]blanket?[n]"
   },
   {
    "id": "000ce0",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "まぁ、そういう雰囲気のやつも[n]よう知ってるから慣れてるけどな。[n]",
-   "en": ""
+   "en": "Well, I know plenty of folks with that kinda[n]air about 'em, so I'm used to it.[n]"
   },
   {
    "id": "000d35",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "そういうスカしたやつが、[n]",
-   "en": ""
+   "en": "Watchin' a cool customer like that[n]"
   },
   {
    "id": "000d65",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "笑いこらえて口元ひくひくさせとんの[n]見るのも芸人の楽しみの一つや。[n]",
-   "en": ""
+   "en": "hold in a laugh till his lips start twitchin' is[n]one of the joys of bein' a comedian.[n]"
   },
   {
    "id": "000dbe",
    "kind": "dlg",
    "speaker": "him",
    "jp": "いつから芸人になったのよ。[n]",
-   "en": ""
+   "en": "Since when are you a comedian?[n]"
   },
   {
    "id": "000df0",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あー、関西人は人間であるまえに[n]芸人なんや。[n]",
-   "en": ""
+   "en": "Aw, Osaka folks are comedians first and[n]human bein's second.[n]"
   },
   {
    "id": "000e33",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "生まれついてのな。[n]",
-   "en": ""
+   "en": "Born that way, every last one.[n]"
   },
   {
    "id": "000e5d",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おいおい、なんやぁ？[n]なんで、そんな顔してるんや？[n]",
-   "en": ""
+   "en": "Hey, hey, what's this? Why the long face?[n]"
   },
   {
    "id": "000ea6",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "めずらしい生き物を見て、[n]混乱してるんだろ。[n]",
-   "en": ""
+   "en": "He's seen a rare creature, and now he's all[n]confused.[n]"
   },
   {
    "id": "000ee9",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なるほど・・・そりゃ、しゃーない。[n]",
-   "en": ""
+   "en": "Ah, I see... Well, can't blame him for that.[n]"
   },
   {
    "id": "000f23",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "って、どういう意味や。[n]だれが、めずらしい生き物じゃ！[n]",
-   "en": ""
+   "en": "Hey, what's that supposed to mean? Who're[n]ya callin' a rare creature!?[n]"
   },
   {
    "id": "000f70",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おいおい、なんやぁ？[n]そんな悩むことあらへんやろ。[n]",
-   "en": ""
+   "en": "Hey, hey, what's this? Ain't nothin' to fret[n]over like that.[n]"
   },
   {
    "id": "000fb9",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ほら、握手や。[n]",
-   "en": ""
+   "en": "C'mon, let's shake on it.[n]"
   },
   {
    "id": "000fdf",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "安心しいや。[n]",
-   "en": ""
+   "en": "Don't you worry.[n]"
   },
   {
    "id": "001003",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "トイレいったあともちゃんと[n]手洗ってきてるって。信用せい。[n]",
-   "en": ""
+   "en": "I wash my hands proper after goin' to the[n]john, too. Have a little faith.[n]"
   },
   {
    "id": "001054",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんた、ホントに？[n]",
-   "en": ""
+   "en": "You do? Really?[n]"
   },
   {
    "id": "00107e",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "どういう意味や。[n]それぐらい、ちゃんとやっとるわい。[n]",
-   "en": ""
+   "en": "What's that supposed to mean? I do that[n]much, thank ya kindly.[n]"
   },
   {
    "id": "0010c9",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "どうも、信用されてないみたいだぞ。[n]",
-   "en": ""
+   "en": "Looks like he doesn't trust you.[n]"
   },
   {
    "id": "001103",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんでそうなるんやぁ。[n]",
-   "en": ""
+   "en": "Now how'd it come to that?[n]"
   },
   {
    "id": "001131",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それで、[r:2:こうせい]昴生と光は？[n]",
-   "en": ""
+   "en": "So, where are Kousei and Hikaru?[n]"
   },
   {
    "id": "00116c",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あぁ昴生は、先にＢＩＴルームの方へ[n]行っとる。光は・・・[n]",
-   "en": ""
+   "en": "Ah, Kousei went on ahead to the BIT Room.[n]And Hikaru's...[n]"
   },
   {
    "id": "0011bb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ただいまミッチー！！[n]",
-   "en": ""
+   "en": "I'm hooome, Mitchy!![n]"
   },
   {
    "id": "0011e7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "001203",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いきなり、なにをするんだよ光。[n]",
-   "en": ""
+   "en": "What do you think you are doing all of a[n]sudden, Hikaru?[n]"
   },
   {
    "id": "001239",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えー、二週間もミッチーと離ればなれで[n]全っ然しゃべってくれない昴生ちゃんと[n]",
-   "en": ""
+   "en": "Awww, but I was away from you for two[n]whole weeks, Mitchy, stuck with Kousei-chan,[n]who never says a word,[n]"
   },
   {
    "id": "00129a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ずーっと自分のことばかりしゃべってる[n]御神教官といっしょだったんだよ。[n]",
-   "en": ""
+   "en": "and Instructor Mikami, who just talks and[n]talks and taaalks about himself![n]"
   },
   {
    "id": "0012f7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "何かの罰ゲームなのかと思っちゃったよ。[n]光が何か悪いことしたのかなって。[n]",
-   "en": ""
+   "en": "I thought it was some kinda penalty game![n]Like, did Hikaru do something bad?[n]"
   },
   {
    "id": "001356",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "相変わらず、仲の良いことだねぇ。[n]",
-   "en": ""
+   "en": "Lovey-dovey as ever, you two.[n]"
   },
   {
    "id": "00138e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あ、ちがうぞ[c:610200]。[n]光とは幼なじみっていうだけで、[n]",
-   "en": ""
+   "en": "Ah, n-no, you have it wrong,[n][c:610200]. Hikaru and I are[n]merely childhood friends,[n]"
   },
   {
    "id": "0013dd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、それからミッチーってのは・・・[n]",
-   "en": ""
+   "en": "and furthermore, this \"Mitchy\" business is...[n]"
   },
   {
    "id": "001417",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーはミッチーの愛称！[n]",
-   "en": ""
+   "en": "Mitchy is Mitchy's pet name![n]"
   },
   {
    "id": "001449",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "違うって！[n]",
-   "en": ""
+   "en": "It is not![n]"
   },
   {
    "id": "00146b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あれ、ミッチー。[n]この人は？めずらしい制服着てるね。[n]",
-   "en": ""
+   "en": "Huh? Hey, Mitchy, who's this? That's an[n]unusual uniform he's got on.[n]"
   },
   {
    "id": "0014b6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、彼は[c:600000][c:600100]くん。[n]天照館高校から来た交歓学生で・・・[n]",
-   "en": ""
+   "en": "Ah, this is [c:600100] [c:600000]-kun.[n]He is an exchange student from Tenshoukan[n]High School...[n]"
   },
   {
    "id": "00150a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "つまり新しい仲間ってことだね！[n]",
-   "en": ""
+   "en": "So he's a new teammate![n]"
   },
   {
    "id": "001540",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、自己紹介！[n]わたし、[r:4:みやまぎひかる]深山木光。よろしくね！[n]",
-   "en": ""
+   "en": "Then it's introduction time! I'm Hikaru[n]Miyamagi. Nice to meet you![n]"
   },
   {
    "id": "00159e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え？すっごいなぁ[c:610600]って[n]情熱的なんだぁ。[n]",
-   "en": ""
+   "en": "Huh? Wooow, [c:610600], you're[n]so passionate![n]"
   },
   {
    "id": "0015e1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それとも、光の魅力に一発で[n]ノックダウンってやつ？[n]",
-   "en": ""
+   "en": "Or did Hikaru's charms knock you out with a[n]single punch?[n]"
   },
   {
    "id": "00162a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんなわけあるか、なぁ[c:610200]。[n]",
-   "en": ""
+   "en": "Certainly not. Right, [c:610200]?[n]"
   },
   {
    "id": "001660",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふっふっふ、わかってないなぁ[n]ミッチーは。光の実力を。[n]",
-   "en": ""
+   "en": "Heh heh heh, you just don't get it, Mitchy.[n]You don't know Hikaru's true power.[n]"
   },
   {
    "id": "0016ad",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そっかぁ、いきなりメロメロかぁ。[n]でも、ダメだよ[c:610600]。[n]",
-   "en": ""
+   "en": "I seeee, so you're head over heels already! But[n]that's no good, [c:610600].[n]"
   },
   {
    "id": "0016fc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "愛っていうのは、時間をかけて育てて[n]いくものなの。[n]",
-   "en": ""
+   "en": "Love is something you've gotta take your time[n]and raise, see?[n]"
   },
   {
    "id": "001745",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "一目惚れはうまくいかないもんなのよ。[n]",
-   "en": ""
+   "en": "Love at first sight never works out.[n]"
   },
   {
    "id": "001781",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "恋愛については、光がいろいろと教えて[n]あげるよ。[n]",
-   "en": ""
+   "en": "Hikaru will teach you all sorts of things about[n]love![n]"
   },
   {
    "id": "0017c8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まさか、[c:610200]も[n]本気じゃないだろ？[n]",
-   "en": ""
+   "en": "Surely you aren't serious either,[n][c:610200]?[n]"
   },
   {
    "id": "001803",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "気をつけなよ、光。[n]",
-   "en": ""
+   "en": "Watch out, Hikaru.[n]"
   },
   {
    "id": "00182d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そいつ、わたしと会ったときも、[n]そんなこと言ってたよ。[n]",
-   "en": ""
+   "en": "He said the same kind of thing when he met[n]me.[n]"
   },
   {
    "id": "00187a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーー？[n][c:610600]って、何？[n]",
-   "en": ""
+   "en": "Whaaat? [c:610600], what's this[n]about?[n]"
   },
   {
    "id": "0018ab",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふたまた？ダメだよー[n]そういうのはダメ！[n]",
-   "en": ""
+   "en": "Two-timing? No, no, nooo! You can't do that![n]"
   },
   {
    "id": "0018ea",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うんうん。よろしくー！[n]これで、光と[c:610600]とは[n]",
-   "en": ""
+   "en": "Yeah, yeah! Nice to meet youuu! So now[n]Hikaru and [c:610600] are[n]"
   },
   {
    "id": "00192f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "友達、フレンド、メイト、だね。[n]",
-   "en": ""
+   "en": "friends, buddies, and mates![n]"
   },
   {
    "id": "001965",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えっと、クラスは２－Ｂだけど、[n]あ、一緒なんだ。[n]",
-   "en": ""
+   "en": "Um, my class is 2-B, and... oh, we're in the[n]same one![n]"
   },
   {
    "id": "0019ac",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、クラスメートだしぃ、[n]あとは何？[n]",
-   "en": ""
+   "en": "So we're classmates tooo, and what else?[n]"
   },
   {
    "id": "0019eb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ＳＧコースの同じチームメイトでも[n]あるな。[n]",
-   "en": ""
+   "en": "We are also teammates in the SG course.[n]"
   },
   {
    "id": "001a2c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なるほど、さすがミッチー。[n]あったまいいー！[n]",
-   "en": ""
+   "en": "Ooh, that's Mitchy for you. You're sooo smart![n]"
   },
   {
    "id": "001a6f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "関係ないだろ。[n]",
-   "en": ""
+   "en": "That has nothing to do with it.[n]"
   },
   {
    "id": "001a95",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、そのチームメイトでぇ、[n]あとはなに？[n]",
-   "en": ""
+   "en": "Okay, so we're teammaaates, and what else?[n]"
   },
   {
    "id": "001ad8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "親友とかぁ、戦友とかぁ？[n]",
-   "en": ""
+   "en": "Best friends, maybeee? Or brothers-in-arms?[n]"
   },
   {
    "id": "001b08",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "とりあえず、よろしくー！[n]",
-   "en": ""
+   "en": "Anyway, nice to meet youuu![n]"
   },
   {
    "id": "001b38",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、そんなに喜んじゃって。[n]",
-   "en": ""
+   "en": "Aw, look how happy you are![n]"
   },
   {
    "id": "001b6a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "かわいいとこあるじゃん、[n][c:610600]って。[n]",
-   "en": ""
+   "en": "You've got a cute side, [c:610600]![n]"
   },
   {
    "id": "001ba7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "まぁ気持ちはわかるけどね。[n]",
-   "en": ""
+   "en": "Well, I can't blame you.[n]"
   },
   {
    "id": "001bd9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "こんなカワイイ女の子と、お友達に[n]なれるんだからね。[n]",
-   "en": ""
+   "en": "You get to be friends with a girl as cute as me,[n]after all.[n]"
   },
   {
    "id": "001c24",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "関係ないだろ。[n]",
-   "en": ""
+   "en": "That has nothing to do with it.[n]"
   },
   {
    "id": "001c4a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーー！！[n]関係なくないよぉ。[n]",
-   "en": ""
+   "en": "Whaaat!? It does too![n]"
   },
   {
    "id": "001c7f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ねぇ、[c:610600]。[n]",
-   "en": ""
+   "en": "Hey, [c:610600]?[n]"
   },
   {
    "id": "001ca5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光がカワイイから、お友達になれて[n]うれしいんだよね？[n]",
-   "en": ""
+   "en": "You're happy to be friends with Hikaru[n]because she's cute, right?[n]"
   },
   {
    "id": "001cee",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ほら、やっぱり。[n]",
-   "en": ""
+   "en": "See? I knew it![n]"
   },
   {
    "id": "001d16",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、ミッチー、[n]ほら、ほら、ほら、ほら。[n]",
-   "en": ""
+   "en": "Hey, Mitchy, see? See, see, see?[n]"
   },
   {
    "id": "001d55",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたしがカワイイから嬉しいって、[n][c:610600]も言ってるよ。[n]",
-   "en": ""
+   "en": "Even [c:610600] says he's happy[n]because I'm cute![n]"
   },
   {
    "id": "001da2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "本気か、[c:610200]。[n]",
-   "en": ""
+   "en": "Are you serious, [c:610200]?[n]"
   },
   {
    "id": "001dca",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ようし、良いコの[c:610600]には[n]これをあげよう。[n]",
-   "en": ""
+   "en": "Okaaay, [c:610600], you're such a[n]good boy that I'm gonna give you this![n]"
   },
   {
    "id": "001e0d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "遠征のお土産。[n]ミッチーのぶんだったけどあげちゃう。[n]",
-   "en": ""
+   "en": "It's a souvenir from our trip. It was gonna be[n]Mitchy's, but you can have it.[n]"
   },
   {
    "id": "001e58",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『悪運の根付』を入手した。[n]",
-   "en": ""
+   "en": "Obtained the Devil's Luck Netsuke.[n]"
   },
   {
    "id": "001e8a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えー、そんなぁー嘘でしょー？[n]",
-   "en": ""
+   "en": "Whaaat, no waaay, you're lying, right?[n]"
   },
   {
    "id": "001ebe",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "嘘だと言ってよ、[c:610600]。[n]",
-   "en": ""
+   "en": "Say you're lying, [c:610600]![n]"
   },
   {
    "id": "001eee",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光と[c:610600]の仲じゃない、[n]ちゃんと正直に言っていいんだよ。[n]",
-   "en": ""
+   "en": "We go way back, [c:610600], you[n]and Hikaru! You can be honest with me.[n]"
   },
   {
    "id": "001f3f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今、会ったばかりだろ。[n]",
-   "en": ""
+   "en": "You met just now.[n]"
   },
   {
    "id": "001f6d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、よろしくー！[n]",
-   "en": ""
+   "en": "Yeah, nice to meet youuu![n]"
   },
   {
    "id": "001f97",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光のことは、光って呼んでいいよ。[n][c:610600]は[c:610600]でいい？[n]",
-   "en": ""
+   "en": "You can call Hikaru just Hikaru. Is it okay if I[n]call you [c:610600]?[n]"
   },
   {
    "id": "001fe6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "って、もう呼んでるじゃないか。[n]",
-   "en": ""
+   "en": "You are already calling him that.[n]"
   },
   {
    "id": "00201c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "まぁ、そうなんだけどね。[n]うん、それじゃよろしくー！[n]",
-   "en": ""
+   "en": "Well, yeah, I guess I am. Okay, then, nice to[n]meet youuu![n]"
   },
   {
    "id": "002067",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なぁに、[c:610600]。[n]どうしたの？[n]",
-   "en": ""
+   "en": "What is it, [c:610600]? What's[n]wrong?[n]"
   },
   {
    "id": "00209c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ！わかったぁ、ミッチーのことで[n]嫉妬してるんだね。[n]",
-   "en": ""
+   "en": "Oh! I get iiit, you're jealous because of[n]Mitchy![n]"
   },
   {
    "id": "0020e7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もう、仕方ないなぁ。[n]",
-   "en": ""
+   "en": "Geez, what am I gonna do with you?[n]"
   },
   {
    "id": "002113",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ちがうだろ。[n]",
-   "en": ""
+   "en": "That isn't it.[n]"
   },
   {
    "id": "002137",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]の気持ちは良くわかるよ。[n]",
-   "en": ""
+   "en": "I know just how you feel,[n][c:610600].[n]"
   },
   {
    "id": "00216a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、でもねぇ、まだこれからだよ。[n]",
-   "en": ""
+   "en": "Yeah, but you know, it's only just beginning.[n]"
   },
   {
    "id": "0021a4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光は、ガッツのある男の子が好きだから[n]がんばってね。[n]",
-   "en": ""
+   "en": "Hikaru likes boys with guts, so do your best,[n]okay?[n]"
   },
   {
    "id": "0021ef",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "何をがんばるんだよ。[n]",
-   "en": ""
+   "en": "His best at what, exactly?[n]"
   },
   {
    "id": "00221b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ん？ん？ん？[n]どうしたの？[c:610600]。[n]",
-   "en": ""
+   "en": "Hm? Hm? Hmmm? What's the matter,[n][c:610600]?[n]"
   },
   {
    "id": "002254",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あーー、テレてるなぁ。[n]うんうん、わかるわかる。[n]",
-   "en": ""
+   "en": "Ohhh, you're being shy! Yeah, yeah, I get it, I[n]get it.[n]"
   },
   {
    "id": "00229b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]ってテレ屋さんなんだから。[n]",
-   "en": ""
+   "en": "You're such a shy guy, [c:610600]![n]"
   },
   {
    "id": "0022d0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もしかして、[n]昴生ちゃんと同じタイプの人？[n]",
-   "en": ""
+   "en": "Are you maybe the same type as Kousei-chan?[n]"
   },
   {
    "id": "002311",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "多分、テレてるんじゃないと思うぞ。[n]",
-   "en": ""
+   "en": "I rather doubt that he is being shy.[n]"
   },
   {
    "id": "00234b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え？ちがうの？[n]んーーもしかして、光にラヴとか？[n]",
-   "en": ""
+   "en": "Huh? He's not? Hmmm, then maybe he's in[n]looove with Hikaru?[n]"
   },
   {
    "id": "002392",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それは、困っちゃうなぁ。[n]",
-   "en": ""
+   "en": "Ooh, now that's a problem.[n]"
   },
   {
    "id": "0023c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それも違うと思う・・・[n]",
-   "en": ""
+   "en": "I don't believe that is it, either...[n]"
   },
   {
    "id": "0023f0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あーん、どうしたの、[c:610600]。[n]",
-   "en": ""
+   "en": "Awww, what's wrong, [c:610600]?[n]"
   },
   {
    "id": "002424",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、もしかしてぇ、光とミッチーが[n]仲良しだから悲しいの？[n]",
-   "en": ""
+   "en": "Oh, are you maybeee sad because Hikaru and[n]Mitchy are such good friends?[n]"
   },
   {
    "id": "002473",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんなわけないだろ。[n]",
-   "en": ""
+   "en": "Of course he isn't.[n]"
   },
   {
    "id": "00249f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もう、ヤキモチ焼きなんだからぁ、[n][c:610600]は。[n]",
-   "en": ""
+   "en": "Geez, [c:610600], you're such a[n]jealous guy![n]"
   },
   {
    "id": "0024e2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "会ったばかりで、[n]ヤキモチも何もないだろ。[n]",
-   "en": ""
+   "en": "You have only just met. How could he[n]possibly be jealous?[n]"
   },
   {
    "id": "002523",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ん？どうしたの？[n]",
-   "en": ""
+   "en": "Hm? What's wrong?[n]"
   },
   {
    "id": "00254b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんで、そんな顔してるの？[n]",
-   "en": ""
+   "en": "Why are you making that face?[n]"
   },
   {
    "id": "00257d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光と友達になるべきかどうか[n]悩んでるんだろ。[n]",
-   "en": ""
+   "en": "He is debating whether he ought to be friends[n]with you, Hikaru.[n]"
   },
   {
    "id": "0025c0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーー、なんでぇーーー？[n]こんなにカワイイのにぃ？[n]",
-   "en": ""
+   "en": "Whaaat, but whyyy? When I'm this cuuute?[n]"
   },
   {
    "id": "002609",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "どうして悩んでるのぉ？[n]光、ショックだよぉーーーー！[n]",
-   "en": ""
+   "en": "Why would you have to debate it? Hikaru's in[n]shoooock![n]"
   },
   {
    "id": "002654",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "カワイイはちがうだろ。[n]",
-   "en": ""
+   "en": "\"Cute\" is hardly the word.[n]"
   },
   {
    "id": "002682",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "悲しいよぉーーミッチーなぐさめてー！[n]",
-   "en": ""
+   "en": "I'm so saaad! Comfort me, Mitchyyy![n]"
   },
   {
    "id": "0026be",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だから、僕は関係ないって。[n]",
-   "en": ""
+   "en": "As I said, I have nothing to do with this.[n]"
   },
   {
    "id": "0026f0",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それで、旧校舎の件はどうする？[n]",
-   "en": ""
+   "en": "So, what do we do about the old school[n]building?[n]"
   },
   {
    "id": "002726",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あかん、あかん。[n]ワイは長旅から戻ったばっかりや。[n]",
-   "en": ""
+   "en": "Nope, no way. I only just got back from a long[n]haul.[n]"
   },
   {
    "id": "00276f",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "今日は帰って、風呂にでも入って[n]疲れをいやして…[n]",
-   "en": ""
+   "en": "Today I'm goin' home, gonna have me a nice[n]bath, soak away all that weariness...[n]"
   },
   {
    "id": "0027b6",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "そうやなぁ、[n]一週間ほどゆっくりしてからでどうや？[n]",
-   "en": ""
+   "en": "Lemme see, how about we do it after I've[n]taken it easy for a week or so?[n]"
   },
   {
    "id": "0027ff",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんたねぇ、お給料払ってるんだから[n]ちゃんとその分働きなさいよ。[n]",
-   "en": ""
+   "en": "Listen, you. I'm paying you a salary, so do the[n]work to earn it.[n]"
   },
   {
    "id": "002856",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "そんな怖い顔せんといてやぁ。[n]",
-   "en": ""
+   "en": "Aw, don't gimme that scary face.[n]"
   },
   {
    "id": "00288a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あらそう。[n]",
-   "en": ""
+   "en": "Oh, really?[n]"
   },
   {
    "id": "0028ac",
    "kind": "dlg",
    "speaker": "him",
    "jp": "御神、京羅樹、両教官は二ヶ月減給[n]ということでよろしいかしらね。[n]",
-   "en": ""
+   "en": "Then a two-month pay cut for both[n]instructors, Mikami and Kyouragi. That's all[n]right with you, I trust?[n]"
   },
   {
    "id": "002903",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "え、ちょっとまってぇなぁ。[n]",
-   "en": ""
+   "en": "Hey, now, hold your horses![n]"
   },
   {
    "id": "002935",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なんで、おれまで！[n]",
-   "en": ""
+   "en": "Why me too!?[n]"
   },
   {
    "id": "00295f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "じゃあ、キビキビ働く！[n]",
-   "en": ""
+   "en": "Then get moving, on the double![n]"
   },
   {
    "id": "0029e6",

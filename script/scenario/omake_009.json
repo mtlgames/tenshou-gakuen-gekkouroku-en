@@ -6,21 +6,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちわーーっす。[n]総代さん、います？[n]",
-   "en": ""
+   "en": "Heyyy, afternoon! Is President-san in?[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "いらっしゃい、[c:610900]、結崎くん。[n]",
-   "en": ""
+   "en": "Welcome, [c:610900],[n]Yuuzaki-kun.[n]"
   },
   {
    "id": "000095",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "昨日の一件、どうなりました？[n]",
-   "en": ""
+   "en": "So what happened with that business[n]yesterday?[n]"
   },
   {
    "id": "0000c9",
@@ -34,567 +34,567 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "今のところ情報はありません。[n]",
-   "en": ""
+   "en": "but as of now, we have no information.[n]"
   },
   {
    "id": "00014a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なるほどねぇ。[n]いやぁ、まいりましたよ。[n]",
-   "en": ""
+   "en": "Gotcha. Man, I'm telling you, it's been rough.[n]"
   },
   {
    "id": "000189",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "昨日のこと、学院に報告しておこうと[n]思ったんですが、この郷って[n]",
-   "en": ""
+   "en": "I was gonna report yesterday's stuff to the[n]academy, but, uh, this village...[n]"
   },
   {
    "id": "0001de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "携帯の電波、入らないんですね。[n]",
-   "en": ""
+   "en": "There's no cell phone signal here, is there?[n]"
   },
   {
    "id": "000214",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "必要ありませんから。[n]",
-   "en": ""
+   "en": "We have no need of one.[n]"
   },
   {
    "id": "000240",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、まぁ・・そうっすね。[n]ところで、あの小さいのどこにいます？[n]",
-   "en": ""
+   "en": "Oh, well... I guess not, yeah. By the way,[n]where's the little guy?[n]"
   },
   {
    "id": "000295",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "本家の叔父さんから、[n]仁科家の子が怪我をしたならって[n]",
-   "en": ""
+   "en": "My uncle from the main family heard the[n]Nishina kid got hurt,[n]"
   },
   {
    "id": "0002e0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "見舞い品もたされたんですよ。[n]",
-   "en": ""
+   "en": "so he loaded me up with a get-well gift.[n]"
   },
   {
    "id": "000314",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう大丈夫なようですが、めまいがする[n]とかで先ほど、保健室に行きました。[n]",
-   "en": ""
+   "en": "He seems to be fine now, but he complained[n]of dizziness and went to the infirmary a[n]moment ago.[n]"
   },
   {
    "id": "000373",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうっすか。じゃあ、行ってみますわ。[n]",
-   "en": ""
+   "en": "Oh yeah? Guess I'll go check on him, then.[n]"
   },
   {
    "id": "0003af",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ふう。[n]",
-   "en": ""
+   "en": "Whew.[n]"
   },
   {
    "id": "0003cd",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "[c:610900]。東京の暮らしは[n]どうですか？[n]",
-   "en": ""
+   "en": "[c:610900]. How are you finding[n]life in Tokyo?[n]"
   },
   {
    "id": "000405",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたと知り合って・・・[n]あなたの験力の発現に居合わせてから[n]",
-   "en": ""
+   "en": "Since we met... since I was there to see your[n]gen power awaken,[n]"
   },
   {
    "id": "000458",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう４ヶ月も経つのに、ゆっくり[n]話をしたことがありませんでしたね。[n]",
-   "en": ""
+   "en": "four whole months have passed, and yet we[n]have never had a proper talk, have we?[n]"
   },
   {
    "id": "0004b1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あの日・・・天魔を鎮める杜に[n]あなたが出くわしたのは[n]",
-   "en": ""
+   "en": "That day, when you stumbled into the grove[n]where tenma are quelled...[n]"
   },
   {
    "id": "0004fc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "偶然ではなかったような気がします。[n]",
-   "en": ""
+   "en": "Somehow, I feel that it was no coincidence.[n]"
   },
   {
    "id": "000536",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたし自身が験力を得たのは[n]小学生の頃でした。[n]",
-   "en": ""
+   "en": "I myself came into my gen power when I was[n]in elementary school.[n]"
   },
   {
    "id": "00057b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "その頃はまだ幼くて、[n]その力の意味を知らずに[n]",
-   "en": ""
+   "en": "I was still so young then. Without knowing[n]what that power meant,[n]"
   },
   {
    "id": "0005be",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ただただ、恐れだけに押しつぶされ[n]そうになりました。[n]",
-   "en": ""
+   "en": "I was very nearly crushed by sheer fear.[n]"
   },
   {
    "id": "000609",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "しかし、理事長や鎮守人の方々から、[n]その力の使い方を習い覚えるうちに[n]",
-   "en": ""
+   "en": "But as the Chairman and the shizumori taught[n]me how to use it,[n]"
   },
   {
    "id": "000664",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この力の意味がわずかながら[n]わかってきた気がします。[n]",
-   "en": ""
+   "en": "I feel I came to understand, if only a little,[n]what this power means.[n]"
   },
   {
    "id": "0006af",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天魔を祓い鎮める力、“験力”。[n]それがあなたやわたしに宿ったのには、[n]",
-   "en": ""
+   "en": "Gen power, the power to exorcise and quell[n]tenma. That it came to dwell in you and in me[n]"
   },
   {
    "id": "00070a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "意味があることなのだと思います。[n]",
-   "en": ""
+   "en": "is not without meaning, I believe.[n]"
   },
   {
    "id": "000742",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたが、その力をどのように[n]振るうかは自由です。[n]",
-   "en": ""
+   "en": "How you choose to wield that power is up to[n]you.[n]"
   },
   {
    "id": "00078b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "しかし、力を持つ者は、望む望まないに[n]かかわらず大きな責務をおわされます。[n]",
-   "en": ""
+   "en": "However, those who have power bear a great[n]responsibility, whether they wish it or not.[n]"
   },
   {
    "id": "0007ec",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そのこと・・・忘れないでください。[n]",
-   "en": ""
+   "en": "Please... do not forget that.[n]"
   },
   {
    "id": "000826",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたしは、あなたが強い人だと[n]信じていますから。[n]",
-   "en": ""
+   "en": "Because I believe that you are a strong[n]person.[n]"
   },
   {
    "id": "00086d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "さてと。あともう一つ、[n]お願いしたいことがあるのだけど、[n]",
-   "en": ""
+   "en": "Now then. There is one other thing I'd like to[n]ask of you...[n]"
   },
   {
    "id": "0008bc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "いいかな？[n]",
-   "en": ""
+   "en": "Would that be all right?[n]"
   },
   {
    "id": "0008de",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "0008fa",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "なに言ってるのよ。[n]もう都会に染まったのかしら？[n]",
-   "en": ""
+   "en": "What are you saying? Has the big city rubbed[n]off on you already?[n]"
   },
   {
    "id": "000941",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "でも、それってＯＫって意味にとって[n]いいのよね。[n]",
-   "en": ""
+   "en": "But I can take that to mean it's okay, can't I?[n]"
   },
   {
    "id": "000988",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ちょっと、待っててね。[n]",
-   "en": ""
+   "en": "Wait right there, okay?[n]"
   },
   {
    "id": "0009b6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": ""
+   "en": "Do you see the article in this magazine?[n]"
   },
   {
    "id": "0009ea",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えっと・・・このお店のチョコ、[n]",
-   "en": ""
+   "en": "Um... The chocolate from this shop...[n]"
   },
   {
    "id": "000a20",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "次に帰ってくるときに買ってきて[n]もらえないかな？[n]",
-   "en": ""
+   "en": "Could you maybe buy me some, the next time[n]you come home?[n]"
   },
   {
    "id": "000a67",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、もちろんお金は払うわよ。[n]どうしても食べてみたいんだけど、[n]",
-   "en": ""
+   "en": "Oh, I'll pay you for it, of course! It's just that[n]I'm dying to try it,[n]"
   },
   {
    "id": "000abc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お店で買うしかないのよね。[n]いい？[n]",
-   "en": ""
+   "en": "and the only way to get it is at the shop itself.[n]Please?[n]"
   },
   {
    "id": "000af5",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、この雑誌もっていっても[n]いいから・・・[n]",
-   "en": ""
+   "en": "Oh, and you can take the magazine with you...[n]"
   },
   {
    "id": "000b36",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "本当？[n]ありがとう、[c:610900]。[n]",
-   "en": ""
+   "en": "Really? Thank you, [c:610900]![n]"
   },
   {
    "id": "000b69",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うんうん、[c:610900]を執行部に[n]入れて正解だったわ。[n]",
-   "en": ""
+   "en": "Yes, yes, bringing [c:610900] into[n]the Committee was the right decision.[n]"
   },
   {
    "id": "000bb0",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "じゃ、ちょっと待ってて。[n]",
-   "en": ""
+   "en": "Wait here just a moment, then.[n]"
   },
   {
    "id": "000be0",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": ""
+   "en": "Do you see the article in this magazine?[n]"
   },
   {
    "id": "000c14",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えっと・・・このお店のチョコ、[n]",
-   "en": ""
+   "en": "Um... The chocolate from this shop...[n]"
   },
   {
    "id": "000c4a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "次に帰ってくるときに買ってきて[n]もらえないかな？[n]",
-   "en": ""
+   "en": "Could you maybe buy me some, the next time[n]you come home?[n]"
   },
   {
    "id": "000c91",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、もちろんお金は払うわよ。[n]どうしても食べてみたいんだけど、[n]",
-   "en": ""
+   "en": "Oh, I'll pay you for it, of course! It's just that[n]I'm dying to try it,[n]"
   },
   {
    "id": "000ce6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お店で買うしかないのよね。[n]いい？[n]",
-   "en": ""
+   "en": "and the only way to get it is at the shop itself.[n]Please?[n]"
   },
   {
    "id": "000d1f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、この雑誌もっていっても[n]いいから・・・[n]",
-   "en": ""
+   "en": "Oh, and you can take the magazine with you...[n]"
   },
   {
    "id": "000d60",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、そんな風に言われちゃうと[n]ちょっと気が引けちゃうなぁ。[n]",
-   "en": ""
+   "en": "Oh, when you put it like that, I feel a little[n]bad about asking.[n]"
   },
   {
    "id": "000db1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "でも、お願いしちゃおうっと。[n]",
-   "en": ""
+   "en": "But I'm going to ask anyway![n]"
   },
   {
    "id": "000de5",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ちょっと待っててね。[n]",
-   "en": ""
+   "en": "Wait here a moment, okay?[n]"
   },
   {
    "id": "000e11",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": ""
+   "en": "Do you see the article in this magazine?[n]"
   },
   {
    "id": "000e45",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えっと・・・このお店のチョコ、[n]",
-   "en": ""
+   "en": "Um... The chocolate from this shop...[n]"
   },
   {
    "id": "000e7b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "次に帰ってくるときに買ってきて[n]もらえないかな？[n]",
-   "en": ""
+   "en": "Could you maybe buy me some, the next time[n]you come home?[n]"
   },
   {
    "id": "000ec2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、もちろんお金は払うわよ。[n]どうしても食べてみたいんだけど、[n]",
-   "en": ""
+   "en": "Oh, I'll pay you for it, of course! It's just that[n]I'm dying to try it,[n]"
   },
   {
    "id": "000f17",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お店で買うしかないのよね。[n]いい？[n]",
-   "en": ""
+   "en": "and the only way to get it is at the shop itself.[n]Please?[n]"
   },
   {
    "id": "000f50",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、この雑誌もっていっても[n]いいから・・・[n]",
-   "en": ""
+   "en": "Oh, and you can take the magazine with you...[n]"
   },
   {
    "id": "000f91",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "本当に？[n]",
-   "en": ""
+   "en": "Do you mean it?[n]"
   },
   {
    "id": "000fb1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えっとね・・・[n]ちょ、ちょっと待っててね。[n]",
-   "en": ""
+   "en": "Okay, um... J-Just wait here a moment, all[n]right?[n]"
   },
   {
    "id": "000ff2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": ""
+   "en": "Do you see the article in this magazine?[n]"
   },
   {
    "id": "001026",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えっと・・・このお店のチョコ、[n]",
-   "en": ""
+   "en": "Um... The chocolate from this shop...[n]"
   },
   {
    "id": "00105c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "次に帰ってくるときに買ってきて[n]もらえないかな？[n]",
-   "en": ""
+   "en": "Could you maybe buy me some, the next time[n]you come home?[n]"
   },
   {
    "id": "0010a3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、もちろんお金は払うわよ。[n]どうしても食べてみたいんだけど、[n]",
-   "en": ""
+   "en": "Oh, I'll pay you for it, of course! It's just that[n]I'm dying to try it,[n]"
   },
   {
    "id": "0010f8",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お店で買うしかないのよね。[n]いい？[n]",
-   "en": ""
+   "en": "and the only way to get it is at the shop itself.[n]Please?[n]"
   },
   {
    "id": "001131",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、この雑誌もっていっても[n]いいから・・・[n]",
-   "en": ""
+   "en": "Oh, and you can take the magazine with you...[n]"
   },
   {
    "id": "001172",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そっかぁ、残念。[n]",
-   "en": ""
+   "en": "Oh... That's too bad.[n]"
   },
   {
    "id": "00119a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うーん、じゃあいいわ。[n]",
-   "en": ""
+   "en": "Hmm, never mind, then.[n]"
   },
   {
    "id": "0011c8",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、やっぱりいいわよ。[n]迷惑みたいだし。[n]",
-   "en": ""
+   "en": "Oh, never mind after all. It looks like I'd be[n]imposing.[n]"
   },
   {
    "id": "001207",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、やっぱりいいわよ。[n]そんなに大した用じゃないもの。[n]",
-   "en": ""
+   "en": "Oh, never mind after all. It wasn't anything[n]that important.[n]"
   },
   {
    "id": "001254",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ういーーっす。あのチビ、[n]元気だねぇ。もう修行だってさ。[n]",
-   "en": ""
+   "en": "Yooo, I'm back. That little runt's full of beans,[n]man. He's already back at his training.[n]"
   },
   {
    "id": "0012a3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "んっ、んん・・・そういうわけですから[n]この秘密任務の件、お願いします。[n]",
-   "en": ""
+   "en": "Ahem! ...And that is the situation. I am[n]counting on you for this secret mission.[n]"
   },
   {
    "id": "001300",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "他言なきように。[n]",
-   "en": ""
+   "en": "Not a word to anyone, if you would.[n]"
   },
   {
    "id": "001328",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？秘密任務？[n]",
-   "en": ""
+   "en": "Huh? Secret mission?[n]"
   },
   {
    "id": "00134e",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "執行部のことですから。[n]",
-   "en": ""
+   "en": "It is a Committee matter.[n]"
   },
   {
    "id": "00137c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーーん。それで、[n]用事の方はもういいのかい？総代さん。[n]",
-   "en": ""
+   "en": "Hmmm. So, are you done with him now,[n]President-san?[n]"
   },
   {
    "id": "0013cb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ういーーっす。あのチビ、[n]元気だねぇ。もう修行だってさ。[n]",
-   "en": ""
+   "en": "Yooo, I'm back. That little runt's full of beans,[n]man. He's already back at his training.[n]"
   },
   {
    "id": "00141a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "たいしたことがなくて、[n]本当によかったわ。[n]",
-   "en": ""
+   "en": "I am so glad that it was nothing serious.[n]"
   },
   {
    "id": "00145b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだな。それで、[n]用事の方はもういいのかい？総代さん。[n]",
-   "en": ""
+   "en": "Yeah, same here. So, are you done with him[n]now, President-san?[n]"
   },
   {
    "id": "0014aa",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えぇ。昨日の件も、しばらく様子見の[n]ようですから。ご苦労様です。[n]",
-   "en": ""
+   "en": "Yes. As for yesterday's incident, it seems we[n]are to wait and see for now. Thank you for[n]your trouble.[n]"
   },
   {
    "id": "001501",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっかぁ、じゃあ街に出てみようぜ、[n][c:610100]。[n]",
-   "en": ""
+   "en": "Cool. Then let's go check out the town,[n][c:610100].[n]"
   },
   {
    "id": "001544",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "じゃ、お願いね、[c:610900]。[n]",
-   "en": ""
+   "en": "I'm counting on you, then,[n][c:610900].[n]"
   }
  ]
 }

@@ -573,7 +573,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Hm?[n]"
   },
   {
    "id": "0011e9",
@@ -867,7 +867,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "001bf7",
@@ -1063,7 +1063,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。[n]",
-   "en": ""
+   "en": "Yes, let's see...[n]"
   },
   {
    "id": "002265",
@@ -1399,7 +1399,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "御神教官。[n]",
-   "en": ""
+   "en": "Instructor Mikami.[n]"
   },
   {
    "id": "002d27",

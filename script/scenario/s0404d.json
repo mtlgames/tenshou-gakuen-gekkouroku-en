@@ -6,112 +6,112 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "おいーーっす。[n]また来たね。[n]",
-   "en": ""
+   "en": "Yo! Back again, huh?[n]"
   },
   {
    "id": "00004d",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うんうん、どぞ、見てって。[n]",
-   "en": ""
+   "en": "Yep, yep, c'mon, have a look around.[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そっか。[n]明日、帰っちゃうんだ。[n]",
-   "en": ""
+   "en": "Oh, right. You're going home tomorrow.[n]"
   },
   {
    "id": "0000b6",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "結奈に何回も会ってくれたね。[n]ありがとう。[n]",
-   "en": ""
+   "en": "You went to see Yuina a whole bunch of[n]times. Thanks.[n]"
   },
   {
    "id": "0000f7",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "結奈、とっても喜んでたよ。[n]",
-   "en": ""
+   "en": "Yuina was really happy about it, you know.[n]"
   },
   {
    "id": "000129",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "見守ることしか出来ないけど・・[n]きっといい結果が待ってるよね。[n]",
-   "en": ""
+   "en": "All we can do is watch over her... but I bet[n]there's a happy ending waiting for her, right?[n]"
   },
   {
    "id": "00017e",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "つまんないな。[n]もっと遊びたかったのに。[n]",
-   "en": ""
+   "en": "What a bummer. I wanted to hang out with[n]you guys more.[n]"
   },
   {
    "id": "0001bd",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "また来ることがあったら[n]こっちにも寄ってよ。[n]",
-   "en": ""
+   "en": "If you ever come back, drop by here too,[n]okay?[n]"
   },
   {
    "id": "000200",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "待ってるから。[n]",
-   "en": ""
+   "en": "I'll be waiting![n]"
   },
   {
    "id": "000226",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、じゃーねー[n]",
-   "en": ""
+   "en": "Okay, see ya![n]"
   },
   {
    "id": "00024e",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "いらっしゃーーい！[n]・・って、あれ？[n]",
-   "en": ""
+   "en": "Heeey, welcome! ...Wait, huh?[n]"
   },
   {
    "id": "000289",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "[c:600100]くん！[n]東京行ったんじゃなかったっけ？[n]",
-   "en": ""
+   "en": "[c:600100]-kun! Didn't you go off to[n]Tokyo?[n]"
   },
   {
    "id": "0002c9",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "まさかもう逃げ帰ってきたの！？[n]あはははは、根性なし！！[n]",
-   "en": ""
+   "en": "Don't tell me you came running home[n]already!? Ahahahaha, what a wimp!![n]"
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、こちらはどなた・・？[n]",
-   "en": ""
+   "en": "[c:610100], who's this lady...?[n]"
   },
   {
    "id": "000349",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしは[r:5:いちのせかづき]一之瀬伽月！[n]この菊宮堂の代理店長兼店員。[n]",
-   "en": ""
+   "en": "I'm Kazuki Ichinose! Acting manager and[n]shop staff here at Kikumiya-dou![n]"
   },
   {
    "id": "0003a7",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "その制服、月詠だよね。[n]",
-   "en": ""
+   "en": "That uniform's from Tsukuyomi, right?[n]"
   },
   {
    "id": "0003d5",
@@ -125,105 +125,105 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あぁ、大丈夫、大丈夫。[n]",
-   "en": ""
+   "en": "Aw, it's okay, it's okay![n]"
   },
   {
    "id": "00041d",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしも昔は天照の裏執行部で活躍[n]してたもん。[n]",
-   "en": ""
+   "en": "I used to kick butt in Tenshou's shadow[n]Committee myself, back in the day.[n]"
   },
   {
    "id": "000462",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "その辺のことはわかってるって！[n]",
-   "en": ""
+   "en": "So I know all about that stuff![n]"
   },
   {
    "id": "000498",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "この菊宮堂も本当のところは、[n]",
-   "en": ""
+   "en": "And Kikumiya-dou here? Truth is,[n]"
   },
   {
    "id": "0004cc",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "退魔に使う武器や道具を、[n]取り扱ってる店なんだ。[n]",
-   "en": ""
+   "en": "it's a shop that deals in weapons and tools for[n]exorcism.[n]"
   },
   {
    "id": "000513",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "さ、入って！入って！[n][c:600100]くんに、そっちの子も！[n]",
-   "en": ""
+   "en": "C'mon, get in here! Get in here! You too,[n][c:600100]-kun, and your friend there![n]"
   },
   {
    "id": "00055c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "結崎です。[n]",
-   "en": ""
+   "en": "It's Yuuzaki.[n]"
   },
   {
    "id": "00057e",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "なんでも良いから[n]ほら買い物して行きなよ！[n]",
-   "en": ""
+   "en": "Anything's fine, just c'mon and buy[n]something![n]"
   },
   {
    "id": "0005bf",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "代理店長だから、あんまり[n]値下げできないけどね！[n]",
-   "en": ""
+   "en": "I'm only the acting manager, though, so I[n]can't knock much off the price![n]"
   },
   {
    "id": "000606",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "え、明日もう帰るの？[n]",
-   "en": ""
+   "en": "Huh? You're going home tomorrow already?[n]"
   },
   {
    "id": "000632",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そっかー[n]",
-   "en": ""
+   "en": "Awww.[n]"
   },
   {
    "id": "000652",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "もう少し早く来てくれたら[n]",
-   "en": ""
+   "en": "If you'd come just a little sooner,[n]"
   },
   {
    "id": "000682",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "いろいろお願いが[n]あったんだけどな。[n]",
-   "en": ""
+   "en": "I had a whole bunch of favors to ask you.[n]"
   },
   {
    "id": "0006bd",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "ま、しょうがないか。[n]",
-   "en": ""
+   "en": "Oh well, that's life.[n]"
   },
   {
    "id": "0006e9",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、じゃあ、[n]また帰省したら寄ってね。[n]",
-   "en": ""
+   "en": "Okay, then drop by again next time you're[n]home, got it?[n]"
   },
   {
    "id": "00076d",
@@ -241,19 +241,19 @@
    "id": "0008c8",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "0008f1",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "000941",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "000b28",
@@ -265,13 +265,13 @@
    "id": "000b7b",
    "kind": "dlg",
    "jp": "いらっしゃーい！[n]",
-   "en": ""
+   "en": "Heeey, welcome![n]"
   },
   {
    "id": "000b9f",
    "kind": "dlg",
    "jp": "ありがとねー！[n]",
-   "en": ""
+   "en": "Thanks a bunch![n]"
   }
  ]
 }

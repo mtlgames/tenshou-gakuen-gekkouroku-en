@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "天魔の罠（都内・廃墟）",
-   "en": ""
+   "en": "The Tenma's Trap (Tokyo, Ruins)"
   },
   {
    "id": "0001a1",
    "kind": "goal",
    "jp": "全天魔の排除",
-   "en": ""
+   "en": "Eliminate all tenma"
   },
   {
    "id": "0001b6",
    "kind": "goal",
    "jp": "%sの戦闘不能",
-   "en": ""
+   "en": "%s is down"
   }
  ]
 }

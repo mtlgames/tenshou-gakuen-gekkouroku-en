@@ -6,208 +6,208 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "放置されてたから、しかたないけど[n]中は結構、暗いわね。[n]",
-   "en": ""
+   "en": "The place was left to rot, so I shouldn't be[n]surprised, but it's pretty dark in here.[n]"
   },
   {
    "id": "000067",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、それなら大丈夫。[n]ちょっと待ってくれるか。[n]",
-   "en": ""
+   "en": "Ah, that won't be a problem. Would you wait[n]just a moment?[n]"
   },
   {
    "id": "0000ae",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "オプターレ　アドレスケレ[n]　ナスキー　ウンブラ[n]",
-   "en": ""
+   "en": "Optare, adolescere,[n]nasci, umbra.[n]"
   },
   {
    "id": "0000f3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "これは？[n]",
-   "en": ""
+   "en": "What's this?[n]"
   },
   {
    "id": "000113",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース。[n]力の弱い低級使い魔だが、[n]",
-   "en": ""
+   "en": "Volare Lemures. They are low-ranking[n]familiars with little power,[n]"
   },
   {
    "id": "00015c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "人のものならぬ存在を見つけ出すのには[n]十分なんだ。[n]",
-   "en": ""
+   "en": "but quite sufficient for seeking out beings[n]that are not of the human world.[n]"
   },
   {
    "id": "0001a5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "西洋魔術ね。[n]",
-   "en": ""
+   "en": "Western magic, huh.[n]"
   },
   {
    "id": "0001c9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "前から聞いてみたかったんだけど、[n]そういうのって、どこで習ったの？[n]",
-   "en": ""
+   "en": "I've been meaning to ask. Where did you[n]learn that stuff?[n]"
   },
   {
    "id": "000222",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "験力が[r:2:はつげん]発現してから覚えたわけ？[n]",
-   "en": ""
+   "en": "Did you pick it up after your gen power[n]awakened?[n]"
   },
   {
    "id": "000267",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "験力の発現があってから、力の使い方が[n]はっきりとわかるようになって、[n]",
-   "en": ""
+   "en": "Once my gen power awakened, I came to see[n]clearly how to use it,[n]"
   },
   {
    "id": "0002c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こういう術、西洋魔術の意味もよく[n]わかるようになって[n]",
-   "en": ""
+   "en": "I came to understand the meaning of these[n]arts, of Western magic,[n]"
   },
   {
    "id": "00030d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "力を振るうことができるように[n]なったけど[n]",
-   "en": ""
+   "en": "and I became able to wield them.[n]"
   },
   {
    "id": "00034c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もともと、そういうのに[n]興味はあったんだ。[n]",
-   "en": ""
+   "en": "But I was always interested in that sort of[n]thing.[n]"
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Hmm.[n]"
   },
   {
    "id": "0003ad",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "変かな？[n]",
-   "en": ""
+   "en": "Is that strange?[n]"
   },
   {
    "id": "0003cd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "オタク。[n]",
-   "en": ""
+   "en": "Geek.[n]"
   },
   {
    "id": "0003ed",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも便利ね。[n]先、行きましょう。[n]",
-   "en": ""
+   "en": "Handy, though. Come on, let's keep going.[n]"
   },
   {
    "id": "000424",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うーん、何もみつからないわね。[n]気配も感じないし・・・[n]",
-   "en": ""
+   "en": "Hmm. We're not finding anything. I'm not[n]sensing anything, either...[n]"
   },
   {
    "id": "000471",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こちらの存在に気が付いて[n]逃げているのかもしれないな。[n]",
-   "en": ""
+   "en": "It may have noticed us and be keeping out of[n]our way.[n]"
   },
   {
    "id": "0004be",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうするの？[n]",
-   "en": ""
+   "en": "So what do we do?[n]"
   },
   {
    "id": "0004e2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "使い魔を飛ばして探らせる。[n]",
-   "en": ""
+   "en": "I'll send out familiars to search for it.[n]"
   },
   {
    "id": "000514",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース[n]　レギオー　プローティヌス[n]",
-   "en": ""
+   "en": "Volare Lemures... Legio, Protinus![n]"
   },
   {
    "id": "00055d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "反応があった？[n]",
-   "en": ""
+   "en": "Did they find something?[n]"
   },
   {
    "id": "000583",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース[n]　ポシティオー　ケントルム[n]",
-   "en": ""
+   "en": "Volare Lemures,[n]positio, centrum.[n]"
   },
   {
    "id": "0005cc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そうみたいだ。[n]",
-   "en": ""
+   "en": "So it would seem.[n]"
   },
   {
    "id": "0005f2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース[n]　コンフィマーティオー[n]",
-   "en": ""
+   "en": "Volare Lemures,[n]confirmatio.[n]"
   },
   {
    "id": "000637",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "これって・・・[n]",
-   "en": ""
+   "en": "Is this...[n]"
   },
   {
    "id": "00065d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "来るぞ、[c:610200]、理緒。[n]すぐ近くだ！[n]",
-   "en": ""
+   "en": "Here it comes, [c:610200], Rio. It's[n]very close![n]"
   },
   {
    "id": "0006db",
    "kind": "place",
    "jp": "旧校舎内",
-   "en": ""
+   "en": "Inside the Old School"
   },
   {
    "id": "000bc9",
    "kind": "caption",
    "jp": "旧校舎内",
-   "en": ""
+   "en": "Inside Old School"
   }
  ]
 }

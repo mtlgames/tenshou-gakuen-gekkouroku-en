@@ -6,139 +6,139 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "や、[c:610600]っ！[n]元気ー？[n]",
-   "en": ""
+   "en": "Hey, [c:610600]! Feeling peppyyy?[n]"
   },
   {
    "id": "000049",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]、[n]元気ですかー？[n]",
-   "en": ""
+   "en": "[c:611700], are you feeling[n]peppyyy?[n]"
   },
   {
    "id": "000075",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光もアイラヴユー！[n]",
-   "en": ""
+   "en": "Hikaru loves you toooo![n]"
   },
   {
    "id": "00009f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生もアイラヴユー！[n]",
-   "en": ""
+   "en": "Teacher loves you toooo![n]"
   },
   {
    "id": "0000cb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ノリノリだねっ、[n][c:610600]！[n]",
-   "en": ""
+   "en": "You're really in the groove,[n][c:610600]![n]"
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いえーい！[n]みんな元気だぜー！[n]",
-   "en": ""
+   "en": "Yeaaah! Everybody's full of pep![n]"
   },
   {
    "id": "000131",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "元気なのはいいことですー[n]",
-   "en": ""
+   "en": "Being full of pep is a good thiiing.[n]"
   },
   {
    "id": "000161",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あはは！[n]どったの[c:610600]ー？[n]",
-   "en": ""
+   "en": "Ahaha! What's the matter,[n][c:610600]?[n]"
   },
   {
    "id": "000194",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ひょっとして[n]いやなことでもあったー？[n]",
-   "en": ""
+   "en": "Did something bad happen, maybeee?[n]"
   },
   {
    "id": "0001d1",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]、[n]元気出していきましょーっ。[n]",
-   "en": ""
+   "en": "[c:611700], let's put some pep in[n]our steeep![n]"
   },
   {
    "id": "000209",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え？[n]なんかテンション高い？[n]",
-   "en": ""
+   "en": "Huh? Do I seem kinda hyper?[n]"
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、いつもより高め！[n]",
-   "en": ""
+   "en": "Yup, hyper-er than usual![n]"
   },
   {
    "id": "00026a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だって試験前だもん、[n]油断すると落ち込んじゃうからさー[n]",
-   "en": ""
+   "en": "I mean, exams are coming! If I let my guard[n]down, I'll end up all gloomy.[n]"
   },
   {
    "id": "0002b7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "せっかくお天気もいいし、[n]先生と一緒に元気出してたのっ！[n]",
-   "en": ""
+   "en": "And the weather's so nice, so Teacher and I[n]were getting our pep up together![n]"
   },
   {
    "id": "000306",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "出してましたー♪[n]",
-   "en": ""
+   "en": "Up, up it weeent! ♪[n]"
   },
   {
    "id": "00032e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よし、[c:610600]も一緒に[n]元気出していこーっ！[n]",
-   "en": ""
+   "en": "Okay! [c:610600], you get your[n]pep up with us tooo![n]"
   },
   {
    "id": "00036f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "期末試験なんかに負けるなーっ！[n]",
-   "en": ""
+   "en": "Don't let those final exams beat youuu![n]"
   },
   {
    "id": "0003a5",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そーだ、負けるなー[n]",
-   "en": ""
+   "en": "That's riiight, don't let them beat youuu![n]"
   },
   {
    "id": "0003cf",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えいえいおー！[n]えいえいおー！[n]",
-   "en": ""
+   "en": "Rah, rah, raaah! Rah, rah, raaah![n]"
   },
   {
    "id": "000426",
    "kind": "place",
    "jp": "時計塔・前",
-   "en": ""
+   "en": "Clock Tower - Front"
   }
  ]
 }

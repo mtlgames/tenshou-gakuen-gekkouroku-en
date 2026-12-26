@@ -6,55 +6,55 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁーー・・・・[n]気持ちいいなあ。[n]",
-   "en": ""
+   "en": "Haaah... This feels so good.[n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "きれいだよね、この公園。[n]",
-   "en": ""
+   "en": "It's pretty, isn't it? This park.[n]"
   },
   {
    "id": "000083",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "早朝ここに来ると[n]リフレッシュ出来るよ。[n]",
-   "en": ""
+   "en": "Coming here early in the morning is quite[n]refreshing.[n]"
   },
   {
    "id": "0000c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "空気が澄んでいて、[n]朝日が木々の間から差し込んで、[n]",
-   "en": ""
+   "en": "The air is clear, the morning sun slants in[n]between the trees,[n]"
   },
   {
    "id": "00010b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ヒバリの声が聞こえるんだ。[n]",
-   "en": ""
+   "en": "and one can hear the skylarks sing.[n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチー、なんか言うことが[n]おじいさんみたい！[n]",
-   "en": ""
+   "en": "Mitchy, you kinda sound like a grandpa![n]"
   },
   {
    "id": "000182",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そ、そんなことないだろ。[n]普通だよ、普通・・[n]",
-   "en": ""
+   "en": "I-I do not. It's perfectly normal. Normal, I tell[n]you...[n]"
   },
   {
    "id": "000223",
    "kind": "place",
    "jp": "麻布公園",
-   "en": ""
+   "en": "Azabu Park"
   }
  ]
 }

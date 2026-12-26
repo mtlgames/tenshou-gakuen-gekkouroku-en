@@ -6,312 +6,312 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "昴生！今のはどういうことだ！[n]",
-   "en": ""
+   "en": "Kousei! What was the meaning of that!?[n]"
   },
   {
    "id": "00004e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "一歩間違えば[c:610200]を[n]巻き込むところだったぞ！[n]",
-   "en": ""
+   "en": "One wrong step and you would have hit[n][c:610200] too![n]"
   },
   {
    "id": "000093",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だが、当たらなかったぜ。[n]",
-   "en": ""
+   "en": "But I didn't, did I?[n]"
   },
   {
    "id": "0000c3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そういう問題じゃない。[n]",
-   "en": ""
+   "en": "That is not the point.[n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "仲間を危険な目に遭わせるなんて、[n]どういうことだ。[n]",
-   "en": ""
+   "en": "What possessed you to put one of your own[n]teammates in danger?[n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは、そいつを仲間と認めた[n]わけじゃない。[n]",
-   "en": ""
+   "en": "I don't remember accepting him as a[n]teammate.[n]"
   },
   {
    "id": "00017d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それに、仲間を危険な目に遭わせて[n]いたのは、そいつの方だぜ。[n]",
-   "en": ""
+   "en": "Besides, the one putting his teammates in[n]danger was him.[n]"
   },
   {
    "id": "0001d0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どういう意味だ？[n]",
-   "en": ""
+   "en": "What do you mean by that?[n]"
   },
   {
    "id": "0001f8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おい、天照館の。[n]",
-   "en": ""
+   "en": "Hey. Tenshoukan.[n]"
   },
   {
    "id": "000220",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おまえ、あの天魔にトドメをさすときに[n][r:2:ちゅうちょ]躊躇したな。[n]",
-   "en": ""
+   "en": "When it was time to finish that tenma off,[n]you hesitated.[n]"
   },
   {
    "id": "00027a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "まさか化け物相手に、情け心を出した[n]なんて言うんじゃないだろうな。[n]",
-   "en": ""
+   "en": "Don't tell me you took pity on a monster.[n]"
   },
   {
    "id": "0002d1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "じゃあ、どういうつもりだったんだ？[n]",
-   "en": ""
+   "en": "Then what were you trying to do?[n]"
   },
   {
    "id": "00030b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "トドメをさせるときに、トドメをさす。[n]",
-   "en": ""
+   "en": "When you can finish it, you finish it.[n]"
   },
   {
    "id": "000347",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それが、天魔を討つ月詠のやり方だ。[n]",
-   "en": ""
+   "en": "That's how Tsukuyomi destroys tenma.[n]"
   },
   {
    "id": "000381",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "鎮守人の血統や古い伝統なんて[n]言ってはいるが[n]",
-   "en": ""
+   "en": "You people go on about shizumori bloodlines[n]and ancient traditions,[n]"
   },
   {
    "id": "0003c4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "結界の中でぬくぬくと暮らし[n]",
-   "en": ""
+   "en": "but you live snug and warm inside your[n]barrier,[n]"
   },
   {
    "id": "0003f6",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照の連中とはちがうんだよ。[n]",
-   "en": ""
+   "en": "babbling about \"quelling\" tenma in your[n]sleep. We're not like you Tenshou lot.[n]"
   },
   {
    "id": "00044f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おい、言い過ぎだぞ昴生。[n]",
-   "en": ""
+   "en": "Hey, that's going too far, Kousei.[n]"
   },
   {
    "id": "00047f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "言い過ぎなら、どうすると言うんだ館脇。[n]",
-   "en": ""
+   "en": "And if it is, what are you going to do about it,[n]Tatewaki?[n]"
   },
   {
    "id": "0004bd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕が相手になろう。[n]",
-   "en": ""
+   "en": "You will have me to deal with.[n]"
   },
   {
    "id": "0004e7",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。聞いていたとおり、[n]天照郷ってのは甘い考えの連中らしい。[n]",
-   "en": ""
+   "en": "Hmph. It's just as I heard. Tenshou Village is[n]full of soft-headed fools.[n]"
   },
   {
    "id": "00053c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "鎮守人の血統や古い伝統なんて[n]言ってはいるが[n]",
-   "en": ""
+   "en": "You people go on about shizumori bloodlines[n]and ancient traditions,[n]"
   },
   {
    "id": "00057f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "結界の中で、[n]ぬくぬくと暮らしているんだろう。[n]",
-   "en": ""
+   "en": "Living snug and warm inside your barrier.[n]"
   },
   {
    "id": "0005c4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を討つのが、月詠のやり方だ。[n]",
-   "en": ""
+   "en": "Tsukuyomi's way is to destroy tenma.[n]"
   },
   {
    "id": "0005fc",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照とはちがうんだよ。[n]",
-   "en": ""
+   "en": "We're not like Tenshou, babbling about[n]\"quelling\" tenma in your sleep.[n]"
   },
   {
    "id": "00064f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おい、言い過ぎだぞ昴生。[n]",
-   "en": ""
+   "en": "Hey, that's going too far, Kousei.[n]"
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "言い過ぎなら、どうすると言うんだ館脇。[n]",
-   "en": ""
+   "en": "And if it is, what are you going to do about it,[n]Tatewaki?[n]"
   },
   {
    "id": "0006bd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕が相手になろう。[n]",
-   "en": ""
+   "en": "You will have me to deal with.[n]"
   },
   {
    "id": "0006e7",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。言い返すこともできないか？[n]",
-   "en": ""
+   "en": "Hmph. Can't even talk back?[n]"
   },
   {
    "id": "00071f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "聞いていたとおり、天照郷ってのは[n]甘い考えの連中らしい。[n]",
-   "en": ""
+   "en": "It's just as I heard. Tenshou Village is full of[n]soft-headed fools.[n]"
   },
   {
    "id": "00076e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "鎮守人の血統や、古い伝統なんて[n]言ってはいるが[n]",
-   "en": ""
+   "en": "You go on about shizumori bloodlines and[n]ancient traditions,[n]"
   },
   {
    "id": "0007b3",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "結界の中でぬくぬくと暮らしているだけ[n]なんだろう。[n]",
-   "en": ""
+   "en": "but all you really do is live snug and warm[n]inside your barrier.[n]"
   },
   {
    "id": "0007fc",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を討つのが月詠のやり方だ。[n]",
-   "en": ""
+   "en": "Tsukuyomi's way is to destroy tenma.[n]"
   },
   {
    "id": "000832",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照とはちがうんだよ。[n]",
-   "en": ""
+   "en": "We're not like Tenshou, babbling about[n]\"quelling\" tenma in your sleep.[n]"
   },
   {
    "id": "000885",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おい、言い過ぎだぞ昴生。[n]",
-   "en": ""
+   "en": "Hey, that's going too far, Kousei.[n]"
   },
   {
    "id": "0008b5",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "言い過ぎなら、どうすると言うんだ館脇。[n]",
-   "en": ""
+   "en": "And if it is, what are you going to do about it,[n]Tatewaki?[n]"
   },
   {
    "id": "0008f3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕が相手になろう。[n]",
-   "en": ""
+   "en": "You will have me to deal with.[n]"
   },
   {
    "id": "00091d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、いたいた。光！こっちだ。[n]なんだ、もう終わったのか？[n]",
-   "en": ""
+   "en": "Oh, there they are! Hikaru! Over here! What,[n]you guys finished already?[n]"
   },
   {
    "id": "00096c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いくら見つけやすいからって、[n]それぞれ単独で探索は・・・[n]",
-   "en": ""
+   "en": "I know it's easy to spot, but c'mon, searching[n]all on your own is...[n]"
   },
   {
    "id": "0009bb",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。しとめ損なったが手傷は負わせた。[n]しばらく姿は現さないだろう。[n]",
-   "en": ""
+   "en": "Hmph. I didn't finish it, but I wounded it. It[n]won't show itself for a while.[n]"
   },
   {
    "id": "000a16",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "任務は終了だ。[n]",
-   "en": ""
+   "en": "Mission over.[n]"
   },
   {
    "id": "000a3c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ。[n]",
-   "en": ""
+   "en": "Right.[n]"
   },
   {
    "id": "000ad3",
    "kind": "place",
    "jp": "旧校舎内",
-   "en": ""
+   "en": "Inside the Old School"
   },
   {
    "id": "000c1b",
    "kind": "choice",
    "jp": "そういうつもりじゃない。",
-   "en": ""
+   "en": "That's not what I was doing."
   },
   {
    "id": "000c39",
    "kind": "choice",
    "jp": "だけど、あの天魔は・・・",
-   "en": ""
+   "en": "But that tenma was..."
   },
   {
    "id": "000c57",

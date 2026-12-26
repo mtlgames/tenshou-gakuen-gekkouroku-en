@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あら、どうしたの？[n]さっそく問題でもあった？[n]",
-   "en": ""
+   "en": "Oh, what's the matter? Got a problem[n]already?[n]"
   },
   {
    "id": "00005d",
@@ -20,419 +20,419 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "きみ、すごいわね。[n]",
-   "en": ""
+   "en": "Kid, you're something else.[n]"
   },
   {
    "id": "0000ab",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なかなかいないわよ、[n]学長室に押し掛けてきて[n]",
-   "en": ""
+   "en": "You don't get many students who barge into[n]the headmistress's office[n]"
   },
   {
    "id": "0000ee",
    "kind": "dlg",
    "speaker": "him",
    "jp": "愛の告白を[r:2:かんこう]敢行する生徒って。[n]",
-   "en": ""
+   "en": "and go right ahead with a confession of love.[n]"
   },
   {
    "id": "000131",
    "kind": "dlg",
    "speaker": "him",
    "jp": "その勇気は買うけど、[n]冗談に付き合ってるヒマもないの。[n]",
-   "en": ""
+   "en": "I'll give you points for guts, but I've got no[n]time to play along with jokes.[n]"
   },
   {
    "id": "00017e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ごめんね、ボクちゃん。[n]また今度遊びましょうね。[n]",
-   "en": ""
+   "en": "Sorry, sonny boy. We'll play some other time,[n]okay?[n]"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、まあ、いいけどさ。[n]",
-   "en": ""
+   "en": "Yeah, well, that's fine and all.[n]"
   },
   {
    "id": "0001f5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "でもね、わたしってほら、[n]これでも忙しいからさ。[n]",
-   "en": ""
+   "en": "But look, believe it or not, I'm a busy woman.[n]"
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、ヒマだったら遊んであげても[n]いいけど、いまはダーメ。[n]",
-   "en": ""
+   "en": "Yeah, if I had time on my hands I might play[n]with you, but right now, nooope.[n]"
   },
   {
    "id": "00028d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ね？[n]",
-   "en": ""
+   "en": "Got it?[n]"
   },
   {
    "id": "0002a9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "てなわけで、くるりと回って[n]帰りなさい。[n]",
-   "en": ""
+   "en": "So with that, turn right around and head on[n]home.[n]"
   },
   {
    "id": "0002e8",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、じゃあね。[n]",
-   "en": ""
+   "en": "Yeah, bye now.[n]"
   },
   {
    "id": "000310",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ノーテンキねえ。[n]なんかあんた、御神に似てない？[n]",
-   "en": ""
+   "en": "Well, aren't you carefree. You know, you're[n]kind of like Mikami.[n]"
   },
   {
    "id": "000357",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あ、御神のこと知らないか。[n]まあいいや。[n]",
-   "en": ""
+   "en": "Oh, right, you don't know Mikami. Ah,[n]whatever.[n]"
   },
   {
    "id": "000396",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、ヒマだったら遊んであげても[n]いいけど、いまはダメ。[n]",
-   "en": ""
+   "en": "Yeah, if I had time on my hands I might play[n]with you, but right now, no.[n]"
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ね？[n]",
-   "en": ""
+   "en": "Got it?[n]"
   },
   {
    "id": "000401",
    "kind": "dlg",
    "speaker": "him",
    "jp": "てなわけで、くるりと回って[n]帰りなさい。[n]",
-   "en": ""
+   "en": "So with that, turn right around and head on[n]home.[n]"
   },
   {
    "id": "000440",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、じゃあね。[n]",
-   "en": ""
+   "en": "Yeah, bye now.[n]"
   },
   {
    "id": "000468",
    "kind": "dlg",
    "speaker": "him",
    "jp": "映画研究部に入部した？[n]",
-   "en": ""
+   "en": "You joined the Film Club?[n]"
   },
   {
    "id": "000496",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あぁ、伊達がやってるとこね。[n]",
-   "en": ""
+   "en": "Oh, that thing Date runs.[n]"
   },
   {
    "id": "0004ca",
    "kind": "dlg",
    "speaker": "him",
    "jp": "遊んでないで[n]いいかげんに卒業しなさい、[n]",
-   "en": ""
+   "en": "\"Quit goofing off and graduate already.\"[n]"
   },
   {
    "id": "000509",
    "kind": "dlg",
    "speaker": "him",
    "jp": "って伊達に言っておいて。[n]",
-   "en": ""
+   "en": "Tell Date that from me.[n]"
   },
   {
    "id": "000539",
    "kind": "dlg",
    "speaker": "him",
    "jp": "悪いけど、わたし、忙しいの。[n]",
-   "en": ""
+   "en": "Sorry, but I'm a busy woman.[n]"
   },
   {
    "id": "00056d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そうよ、えぇ、くるりと回って[n]出て行きなさい。じゃあね。[n]",
-   "en": ""
+   "en": "That's right, yes, turn right around and out[n]you go. Bye now.[n]"
   },
   {
    "id": "0005bc",
    "kind": "dlg",
    "speaker": "him",
    "jp": "え、なに？[n]",
-   "en": ""
+   "en": "Huh, what?[n]"
   },
   {
    "id": "0005de",
    "kind": "dlg",
    "speaker": "him",
    "jp": "意味わかんないんだけど。[n]",
-   "en": ""
+   "en": "You're not making any sense.[n]"
   },
   {
    "id": "00060e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なんであんたにわたしが[n]怒鳴られなきゃなんないわけ？[n]",
-   "en": ""
+   "en": "Give me a break. Why do I have to get yelled[n]at by you?[n]"
   },
   {
    "id": "000659",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ねえ？[n]",
-   "en": ""
+   "en": "Well?[n]"
   },
   {
    "id": "000677",
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・あんた、[n]ひょっとしてアレ？[n]",
-   "en": ""
+   "en": "...Say, are you one of those, by any chance?[n]"
   },
   {
    "id": "0006b0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "アホ？[n]",
-   "en": ""
+   "en": "A moron?[n]"
   },
   {
    "id": "0006ce",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、アホでもいいけど、[n]手加減はしてね。[n]",
-   "en": ""
+   "en": "Yeah, moron's fine by me, but go easy on me.[n]"
   },
   {
    "id": "00070f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わたし、そんなにきめ細かく[n]ツッコミとかしない人だから。[n]",
-   "en": ""
+   "en": "I'm not the kind of person who hands out[n]finely tuned comebacks.[n]"
   },
   {
    "id": "00075e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "どっちかというと放っておく人だから。[n]",
-   "en": ""
+   "en": "If anything, I'm the kind who leaves you[n]hanging.[n]"
   },
   {
    "id": "00079a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、今後、[n]ボケるときは気をつけてね。[n]",
-   "en": ""
+   "en": "So yeah, from now on, watch yourself when[n]you play the fool.[n]"
   },
   {
    "id": "0007d9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "フォローなしで[n]置き去りにしちゃうから、ね？[n]",
-   "en": ""
+   "en": "I'll walk off and leave you there with no[n]rescue. Got it?[n]"
   },
   {
    "id": "00081c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "てなわけで、悪いけど、[n]わたし、忙しいの。[n]",
-   "en": ""
+   "en": "So with that, sorry, but I'm a busy woman.[n]"
   },
   {
    "id": "00085d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そうよ、えぇ、くるりと回って[n]出て行きなさい。じゃあね。[n]",
-   "en": ""
+   "en": "That's right, yes, turn right around and out[n]you go. Bye now.[n]"
   },
   {
    "id": "0008ac",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なに、その態度。[n]",
-   "en": ""
+   "en": "What's with the attitude?[n]"
   },
   {
    "id": "0008d4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "自分からここに押し掛けてきたくせに[n]どうしてクールな[r:1:たたず]佇まいしてるの？[n]",
-   "en": ""
+   "en": "You're the one who barged in here, so why[n]are you standing around looking all cool?[n]"
   },
   {
    "id": "00093c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "意味わかんない。[n]",
-   "en": ""
+   "en": "Makes no sense.[n]"
   },
   {
    "id": "000964",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、あんまりややこしいボケに[n]ツッコミとか出来ないから。[n]",
-   "en": ""
+   "en": "Yeah, I can't do comebacks when the gag's[n]that complicated.[n]"
   },
   {
    "id": "0009b5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、手加減してね、よろしく。[n]",
-   "en": ""
+   "en": "So yeah, go easy on me. Thanks.[n]"
   },
   {
    "id": "0009eb",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そういうわけで、さっさと[n]出ていきなさい。[n]",
-   "en": ""
+   "en": "And with that, out you go, on the double.[n]"
   },
   {
    "id": "000a2c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "じゃあね。[n]",
-   "en": ""
+   "en": "Bye now.[n]"
   },
   {
    "id": "000a4e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なんで泣きそうな顔してるの？[n]意味わかんない。[n]",
-   "en": ""
+   "en": "Why do you look like you're about to cry?[n]Makes no sense.[n]"
   },
   {
    "id": "000a93",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、わたし、[n]",
-   "en": ""
+   "en": "Yeah, listen, me,[n]"
   },
   {
    "id": "000ab9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんまりややこしいボケに[n]ツッコミとか出来ないから。[n]",
-   "en": ""
+   "en": "I can't do comebacks when the gag's that[n]complicated.[n]"
   },
   {
    "id": "000b04",
    "kind": "dlg",
    "speaker": "him",
    "jp": "手加減してね、よろしく。[n]",
-   "en": ""
+   "en": "Go easy on me. Thanks.[n]"
   },
   {
    "id": "000b34",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そういうわけで、さっさと[n]出ていきなさい。[n]",
-   "en": ""
+   "en": "And with that, out you go, on the double.[n]"
   },
   {
    "id": "000b75",
    "kind": "dlg",
    "speaker": "him",
    "jp": "じゃあね。[n]",
-   "en": ""
+   "en": "Bye now.[n]"
   },
   {
    "id": "000b97",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかりやすい困り顔ね。[n]",
-   "en": ""
+   "en": "Now there's a face with \"trouble\" written all[n]over it.[n]"
   },
   {
    "id": "000bc5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000be1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "映画研究部に[n]無理矢理入部させられた？[n]",
-   "en": ""
+   "en": "You got forced to join the Film Club?[n]"
   },
   {
    "id": "000c1e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あぁ、伊達がいるところね。[n]",
-   "en": ""
+   "en": "Oh, the place where Date is.[n]"
   },
   {
    "id": "000c50",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それは災難だったわね。[n]",
-   "en": ""
+   "en": "Well, that's rotten luck.[n]"
   },
   {
    "id": "000c7e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "でもまあ、あんたと伊達って[n]案外気が合うんじゃない？[n]",
-   "en": ""
+   "en": "Then again, you and Date might get along[n]better than you'd think.[n]"
   },
   {
    "id": "000cc9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、もちろん根拠なんて[n]ないけど。なんとなく。[n]",
-   "en": ""
+   "en": "Yeah, I've got nothing to base that on, of[n]course. Just a hunch.[n]"
   },
   {
    "id": "000d10",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ところで、悪いけどわたし、[n]忙しいの。[n]",
-   "en": ""
+   "en": "Anyway, sorry, but I'm a busy woman.[n]"
   },
   {
    "id": "000d4d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、くるりと回って出ていって[n]もらえると助かるわ。[n]",
-   "en": ""
+   "en": "Yeah, it'd be a big help if you'd turn right[n]around and head out.[n]"
   },
   {
    "id": "000d98",
    "kind": "dlg",
    "speaker": "him",
    "jp": "えぇ、それじゃあね。[n]",
-   "en": ""
+   "en": "Right, bye now.[n]"
   },
   {
    "id": "000ded",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   }
  ]
 }

@@ -6,448 +6,448 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]。おかえりー[n]",
-   "en": ""
+   "en": "Oh, [c:610f00]. Welcome baaack.[n]"
   },
   {
    "id": "000048",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へっへっへー[n]これから、三人で秘密特訓ー[n]",
-   "en": ""
+   "en": "Heh heh heh! The three of us are off to do[n]some secret traininggg![n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、きみは種目決めたの？[n]",
-   "en": ""
+   "en": "[c:610300], have you picked your[n]event?[n]"
   },
   {
    "id": "0000b8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "前も言ったけど、そういう冗談は[n]好きじゃないの。[n]",
-   "en": ""
+   "en": "I told you before. I don't like jokes like that.[n]"
   },
   {
    "id": "0000ff",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういう冗談やるんだ。[n]",
-   "en": ""
+   "en": "So you do make jokes like that.[n]"
   },
   {
    "id": "00012d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？[n]わたしは、まだ決めてないけど・・・[n]",
-   "en": ""
+   "en": "Hm? I haven't decided yet, but...[n]"
   },
   {
    "id": "00016c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "変なヤツ。[n]",
-   "en": ""
+   "en": "Weirdo.[n]"
   },
   {
    "id": "00018e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "種目を聞いただけで何を喜んでるの？[n]",
-   "en": ""
+   "en": "All I did was ask about your event. What's[n]there to be happy about?[n]"
   },
   {
    "id": "0001c8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？悪かったわね。[n]次からは話しかけないことにする。[n]",
-   "en": ""
+   "en": "Hm? Well, excuse me. Next time I won't[n]bother talking to you.[n]"
   },
   {
    "id": "000213",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "くだらない。[n]",
-   "en": ""
+   "en": "Give me a break.[n]"
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなこと、隠す必要ないでしょう。[n]こっちだって、たいして興味ないわ。[n]",
-   "en": ""
+   "en": "It's nothing you need to hide. Not that I care[n]much anyway.[n]"
   },
   {
    "id": "000294",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Hmm.[n]"
   },
   {
    "id": "0002b4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういう、決断力のないヤツは[n]好きじゃない。[n]",
-   "en": ""
+   "en": "I don't like guys who can't make up their[n]minds.[n]"
   },
   {
    "id": "0002f7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まだ種目決定じゃないけど、[n]まずはランニングってことで[n]",
-   "en": ""
+   "en": "We haven't settled on our events yet, but we[n]figured we'd start with some running,[n]"
   },
   {
    "id": "000344",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "区立体育館にでも行ってみようって[n]話になったの。[n]",
-   "en": ""
+   "en": "so we decided to go check out the ward gym.[n]"
   },
   {
    "id": "00038b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それに・・・ちょっとダイエットに[n]なるかもって思って。[n]",
-   "en": ""
+   "en": "And, well... I thought it might help me lose a[n]little weight, too.[n]"
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。それ重要。[n]じゃ、しゅっぱーつ。[n]",
-   "en": ""
+   "en": "Yup. That's important! Okay, let's gooo![n]"
   },
   {
    "id": "000415",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それじゃ。[n]",
-   "en": ""
+   "en": "See you.[n]"
   },
   {
    "id": "000437",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、おはよう。[n]",
-   "en": ""
+   "en": "Good morning, [c:610f00].[n]"
   },
   {
    "id": "00045e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ねぇ、聞いてよ。[n]昨日ね、体育館に三人で行ったんだけど[n]",
-   "en": ""
+   "en": "Hey, hey, listen! So yesterday, the three of us[n]went to the gym,[n]"
   },
   {
    "id": "0004ab",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "すごいんだよー[n]理緒ちゃんね、すっごい足速いの。[n]",
-   "en": ""
+   "en": "and it was amaaazing! Rio-chan's suuuper[n]fast![n]"
   },
   {
    "id": "0004f2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "昔から、走るのは得意だから。[n]",
-   "en": ""
+   "en": "I've always been good at running.[n]"
   },
   {
    "id": "000526",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "絶対、リレーに出るべきだよ。[n]",
-   "en": ""
+   "en": "You've absolutely gotta do the relay![n]"
   },
   {
    "id": "00055a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いや、わたしはそういうのは・・・[n]",
-   "en": ""
+   "en": "No, that kind of thing isn't really...[n]"
   },
   {
    "id": "000592",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いや、リレーに決まり。[n]よし、用紙に書いちゃえ。[n]",
-   "en": ""
+   "en": "Nope, it's the relay for you! Okay, writing it[n]on your form![n]"
   },
   {
    "id": "0005d9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、だめだって・・・[n]",
-   "en": ""
+   "en": "Hey, I said no...[n]"
   },
   {
    "id": "000605",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ。[n]ねぇ、[c:610f00]は種目決めてきた？[n]",
-   "en": ""
+   "en": "Heehee. So, [c:610f00], did you[n]pick an event?[n]"
   },
   {
    "id": "000640",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ホントに？[n]",
-   "en": ""
+   "en": "Really?[n]"
   },
   {
    "id": "000662",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしも、結局二人三脚にしたんだ。[n]光に説得されてね。[n]",
-   "en": ""
+   "en": "I ended up going with the three-legged race[n]too. Hikaru talked me into it.[n]"
   },
   {
    "id": "0006af",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ペアになったら、よろしくね。[n]",
-   "en": ""
+   "en": "If we end up as a pair, I'm counting on you,[n]okay?[n]"
   },
   {
    "id": "0006e3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そろそろチャイムから５分たつから[n]水守先生が来るね。[n]",
-   "en": ""
+   "en": "Oh, it's been about five minutes since the[n]bell. Mizumori-sensei should be here soon.[n]"
   },
   {
    "id": "000732",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？パン食い競争？[n]もしかして、得意種目？[n]",
-   "en": ""
+   "en": "Huh? The bread-eating race? Is that a[n]specialty of yours or something?[n]"
   },
   {
    "id": "000773",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なーんてね[n]",
-   "en": ""
+   "en": "Just kidding.[n]"
   },
   {
    "id": "000795",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "とにかく、勝利に向けてがんばろうね。[n]",
-   "en": ""
+   "en": "Anyway, let's both do our best to win, okay?[n]"
   },
   {
    "id": "0007d1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そろそろチャイムから５分たつから[n]水守先生が来るね。[n]",
-   "en": ""
+   "en": "Oh, it's been about five minutes since the[n]bell. Mizumori-sensei should be here soon.[n]"
   },
   {
    "id": "000820",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "リレーかぁ、走るの得意なんだねぇ。[n]最終競技だから、責任重大だよ。[n]",
-   "en": ""
+   "en": "The relay, huh? You must be a good runner.[n]It's the last event, so it's a big responsibility.[n]"
   },
   {
    "id": "000879",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばってね。[n]",
-   "en": ""
+   "en": "Good luck![n]"
   },
   {
    "id": "00089f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そろそろチャイムから５分たつから[n]水守先生が来るね。[n]",
-   "en": ""
+   "en": "Oh, it's been about five minutes since the[n]bell. Mizumori-sensei should be here soon.[n]"
   },
   {
    "id": "0008ee",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーーい、それじゃあみなさん、[n]ちゃんと種目を決めてきましたねーー[n]",
-   "en": ""
+   "en": "Okaaay, has everyone picked their event like[n]good little studentsss?[n]"
   },
   {
    "id": "000947",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃあ用紙を集めまーーす。[n]",
-   "en": ""
+   "en": "Then Teacher's going to collect your formsss.[n]"
   },
   {
    "id": "00097d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "集めおわったら、みなさんの希望とーー[n]わたしの希望を合わせた上でーー[n]",
-   "en": ""
+   "en": "Once they're all in, we'll take what you want,[n]and what Teacher wantsss,[n]"
   },
   {
    "id": "0009d8",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みなさんの種目を決めますねーー[n]",
-   "en": ""
+   "en": "put them together, and decide who does[n]whaaat.[n]"
   },
   {
    "id": "000a0e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "カナちゃーん。[n]わたしの希望ってなんだよー[n]",
-   "en": ""
+   "en": "Kana-chaaan! What's \"what Teacher wants\"[n]supposed to mean?[n]"
   },
   {
    "id": "000a4f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたしが、それぞれの種目に[n]出てほしい人でーす。[n]",
-   "en": ""
+   "en": "It means the people Teacher wants to see in[n]each eventtt.[n]"
   },
   {
    "id": "000a96",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ・・・それ・・・[n]",
-   "en": ""
+   "en": "What the heck... is that...?[n]"
   },
   {
    "id": "000ac6",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みなさんの希望とーわたしの希望とー[n]わたしの一人あみだくじによって、[n]",
-   "en": ""
+   "en": "And so, thanks to what you want, what[n]Teacher wants, and Teacher's own[n]one-woman lottery,[n]"
   },
   {
    "id": "000b21",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "無事に各種目に出る人が決まりましたー[n]",
-   "en": ""
+   "en": "we've safely decided who's in every eventtt![n]"
   },
   {
    "id": "000b5d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "発表しまーす。[n]",
-   "en": ""
+   "en": "Here come the resultsss.[n]"
   },
   {
    "id": "000b83",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "一人あみだくじ・・・[n]",
-   "en": ""
+   "en": "A one-woman lottery...[n]"
   },
   {
    "id": "000baf",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "まず、二人三脚ーー。出場選手はー、[n]館脇くーん、深山木さーん。[n]",
-   "en": ""
+   "en": "First, the three-legged raaace. Our runners[n]are Tatewaki-kuuun and Miyamagi-saaan.[n]"
   },
   {
    "id": "000c04",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わーい、がんばろうねミッチー！[n]",
-   "en": ""
+   "en": "Yaaay! Let's do our best, Mitchy![n]"
   },
   {
    "id": "000c3a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "わかった、わかったよ。[n]",
-   "en": ""
+   "en": "All right, all right.[n]"
   },
   {
    "id": "000c68",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あと、七瀬さーん。[n]",
-   "en": ""
+   "en": "And Nanase-saaan.[n]"
   },
   {
    "id": "000c92",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はい、がんばります。[n]",
-   "en": ""
+   "en": "Yes, ma'am. I'll do my best.[n]"
   },
   {
    "id": "000cbe",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それからーー[c:611700]。[n]",
-   "en": ""
+   "en": "And theeen... [c:611700].[n]"
   },
   {
    "id": "000cea",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よかったぁ、[n][c:610f00]も選ばれたんだね。[n]",
-   "en": ""
+   "en": "Oh, good! You got picked too,[n][c:610f00].[n]"
   },
   {
    "id": "000d27",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばろうね。[n]",
-   "en": ""
+   "en": "Let's give it our best![n]"
   },
   {
    "id": "000d4d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "次はパン食い競争ー[n]",
-   "en": ""
+   "en": "Next is the bread-eating raaace.[n]"
   },
   {
    "id": "000d77",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "これには、結崎くんとー剣持くんが[n]出ることになってまーす。[n]",
-   "en": ""
+   "en": "For this one, we'll have Yuuzaki-kun and[n]Kenmochi-kunnn.[n]"
   },
   {
    "id": "000dc8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、ちょっと待ってよカナちゃん[n]なんで、おれがパン食い競争なのよ。[n]",
-   "en": ""
+   "en": "Whoa, whoa, hold on, Kana-chan! Why am I[n]in the bread-eating race?[n]"
   },
   {
    "id": "000e27",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "文句はあみだくじの神さまに[n]言ってくださーい。[n]",
-   "en": ""
+   "en": "Please take any complaints to the god of[n]lotteriesss.[n]"
   },
   {
    "id": "000e6c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは、そんなのに出るなんて[n]言ってない・・・[n]",
-   "en": ""
+   "en": "I never said I'd enter anything like that...[n]"
   },
   {
    "id": "000eb1",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "剣持くんはー要望出してなかったのでー[n]先生が決めちゃいましたー[n]",
-   "en": ""
+   "en": "Kenmochi-kun didn't hand in a request, so[n]Teacher went ahead and decided for himmm.[n]"
   },
   {
    "id": "000f06",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってくださいねー[n]",
-   "en": ""
+   "en": "Do your best, okaaay?[n]"
   },
   {
    "id": "000f34",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ダメだこりゃ。[n]がんばろうぜ、昴生。[n]",
-   "en": ""
+   "en": "Yeah, this is hopeless. Let's give it our best[n]shot, Kousei.[n]"
   },
   {
    "id": "000f91",
@@ -475,182 +475,182 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それから、リレーは各クラスから[n]代表選手が出ることになってますがー[n]",
-   "en": ""
+   "en": "And for the relay, each class sends its own[n]runners, sooo...[n]"
   },
   {
    "id": "00101c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うちのクラスからはー、[n]天草さんが出ることになりましたー[n]",
-   "en": ""
+   "en": "From our class, it's going to be[n]Amakusa-sannn![n]"
   },
   {
    "id": "00106b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってくださいねー[n]",
-   "en": ""
+   "en": "Do your best, okaaay?[n]"
   },
   {
    "id": "001099",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "は、はい。[n]",
-   "en": ""
+   "en": "Y-Yes, ma'am.[n]"
   },
   {
    "id": "0010bb",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃあ、みなさーん。[n]体育祭まで一週間ですー[n]",
-   "en": ""
+   "en": "All right, everyyyone. It's one week until the[n]Sports Festivalll.[n]"
   },
   {
    "id": "001102",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "体育の時間での合同トレーニングも[n]ありますけどー[n]",
-   "en": ""
+   "en": "We'll be training together in P.E. class too,[n]but...[n]"
   },
   {
    "id": "001149",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "グラウンドや体育館は、[n]開放されてますので、[n]",
-   "en": ""
+   "en": "the sports field and the gym are open to you[n]as well,[n]"
   },
   {
    "id": "00118c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "個別トレーニングしたい人は、[n]つかっていいですよー[n]",
-   "en": ""
+   "en": "so if you want to train on your own, go right[n]ahead and use themmm.[n]"
   },
   {
    "id": "0011d5",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃー、わたしたち紅組の[n]勝利をめざしてー、がんばりましょー！[n]",
-   "en": ""
+   "en": "Now then, let's all do our best and win it for[n]our Red Teammm![n]"
   },
   {
    "id": "00122e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁぁ・・・マジでおれ、[n]パン食い競争なの？[n]",
-   "en": ""
+   "en": "Haaah... I'm seriously in the bread-eating[n]race?[n]"
   },
   {
    "id": "001271",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お似合いじゃないのか？[n]",
-   "en": ""
+   "en": "Doesn't it suit you perfectly?[n]"
   },
   {
    "id": "00129f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよそりゃあ・・・[n]",
-   "en": ""
+   "en": "What's that supposed to mean...?[n]"
   },
   {
    "id": "0012cd",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "由紀ちゃん、[c:610600]も[n]二人三脚だよね。[n]",
-   "en": ""
+   "en": "So Yuki-chan and [c:610600] are[n]in the three-legged race too, right?[n]"
   },
   {
    "id": "00130a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いっしょに練習しようねー[n]",
-   "en": ""
+   "en": "Let's all practice togetherrr![n]"
   },
   {
    "id": "00133a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、そうだね。[n]",
-   "en": ""
+   "en": "Mm-hmm, let's.[n]"
   },
   {
    "id": "001362",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "まず、二人三脚ーー。出場選手はー、[n]館脇くーん、深山木さーん。[n]",
-   "en": ""
+   "en": "First, the three-legged raaace. Our runners[n]are Tatewaki-kuuun and Miyamagi-saaan.[n]"
   },
   {
    "id": "0013b7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わーい、がんばろうねミッチー！[n]",
-   "en": ""
+   "en": "Yaaay! Let's do our best, Mitchy![n]"
   },
   {
    "id": "0013ed",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "わかった、わかったよ。[n]",
-   "en": ""
+   "en": "All right, all right.[n]"
   },
   {
    "id": "00141b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あと、七瀬さーん。[n]",
-   "en": ""
+   "en": "And Nanase-saaan.[n]"
   },
   {
    "id": "001445",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はい、がんばります。[n]",
-   "en": ""
+   "en": "Yes, ma'am. I'll do my best.[n]"
   },
   {
    "id": "001471",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それからーー剣持くーん。[n]",
-   "en": ""
+   "en": "And theeen... Kenmochi-kuuun.[n]"
   },
   {
    "id": "0014a1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれが、二人三脚？[n]",
-   "en": ""
+   "en": "Me? In a three-legged race?[n]"
   },
   {
    "id": "0014cb",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "誰がそんなことやりたいって・・・[n]",
-   "en": ""
+   "en": "Who said I wanted to do something like[n]that...?[n]"
   },
   {
    "id": "001503",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "剣持くんはー要望出してなかったのでー[n]先生が決めちゃいましたー[n]",
-   "en": ""
+   "en": "Kenmochi-kun didn't hand in a request, so[n]Teacher went ahead and decided for himmm.[n]"
   },
   {
    "id": "001558",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってくださいねー[n]",
-   "en": ""
+   "en": "Do your best, okaaay?[n]"
   },
   {
    "id": "001586",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よろしくね、剣持くん。[n]",
-   "en": ""
+   "en": "I'm counting on you, Kenmochi-kun.[n]"
   },
   {
    "id": "0015b4",
@@ -664,400 +664,400 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あ、あぁ・・・[n]",
-   "en": ""
+   "en": "R-Right...[n]"
   },
   {
    "id": "0015fa",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "次はパン食い競争ー[n]",
-   "en": ""
+   "en": "Next is the bread-eating raaace.[n]"
   },
   {
    "id": "001624",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "これには、結崎くんとー[c:611700]が[n]出ることになってまーす。[n]",
-   "en": ""
+   "en": "For this one, we'll have Yuuzaki-kun and[n][c:611700].[n]"
   },
   {
    "id": "001673",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、ちょっと待ってよカナちゃん。[n]なんで、おれがパン食い競争なのよ。[n]",
-   "en": ""
+   "en": "Whoa, whoa, hold on, Kana-chan! Why am I[n]in the bread-eating race?[n]"
   },
   {
    "id": "0016d4",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "文句はあみだくじの神さまに[n]言ってくださーい。[n]",
-   "en": ""
+   "en": "Please take any complaints to the god of[n]lotteriesss.[n]"
   },
   {
    "id": "001719",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぇっ・・・仕方ない、[n]がんばるか[c:610100]。[n]",
-   "en": ""
+   "en": "Tch... Oh well. Guess we'd better give it our[n]best, [c:610100].[n]"
   },
   {
    "id": "00175a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それから、リレーは各クラスから[n]代表選手が出ることになってますがー[n]",
-   "en": ""
+   "en": "And for the relay, each class sends its own[n]runners, sooo...[n]"
   },
   {
    "id": "0017b3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うちのクラスからはー、[n]天草さんが出ることになりましたー[n]",
-   "en": ""
+   "en": "From our class, it's going to be[n]Amakusa-sannn![n]"
   },
   {
    "id": "001802",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってくださいねー[n]",
-   "en": ""
+   "en": "Do your best, okaaay?[n]"
   },
   {
    "id": "001830",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "は、はい。[n]",
-   "en": ""
+   "en": "Y-Yes, ma'am.[n]"
   },
   {
    "id": "001852",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃあ、みなさーん。[n]体育祭まで一週間ですー[n]",
-   "en": ""
+   "en": "All right, everyyyone. It's one week until the[n]Sports Festivalll.[n]"
   },
   {
    "id": "001899",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "体育の時間での合同トレーニングも[n]ありますけどー[n]",
-   "en": ""
+   "en": "We'll be training together in P.E. class too,[n]but...[n]"
   },
   {
    "id": "0018e0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "グラウンドや体育館は、[n]開放されてますので、[n]",
-   "en": ""
+   "en": "the sports field and the gym are open to you[n]as well,[n]"
   },
   {
    "id": "001923",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "個別トレーニングしたい人は、[n]つかっていいですよー[n]",
-   "en": ""
+   "en": "so if you want to train on your own, go right[n]ahead and use themmm.[n]"
   },
   {
    "id": "00196c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃー、わたしたち紅組の[n]勝利をめざしてー、がんばりましょー！[n]",
-   "en": ""
+   "en": "Now then, let's all do our best and win it for[n]our Red Teammm![n]"
   },
   {
    "id": "0019c5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁぁ・・・マジでおれ、[n]パン食い競争なの？[n]",
-   "en": ""
+   "en": "Haaah... I'm seriously in the bread-eating[n]race?[n]"
   },
   {
    "id": "001a08",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お似合いじゃないのか？[n]",
-   "en": ""
+   "en": "Doesn't it suit you perfectly?[n]"
   },
   {
    "id": "001a36",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよそりゃあ・・・[n]",
-   "en": ""
+   "en": "What's that supposed to mean...?[n]"
   },
   {
    "id": "001a64",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]は、やる気マンマン[n]みたいだよ。[n]",
-   "en": ""
+   "en": "Looks like [c:610600]'s totally[n]fired up for it![n]"
   },
   {
    "id": "001a9e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "マジか、[c:610100]？[n]",
-   "en": ""
+   "en": "For real, [c:610100]?[n]"
   },
   {
    "id": "001ac6",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "まず、二人三脚ーー。出場選手はー、[n]館脇くーん、深山木さーん。[n]",
-   "en": ""
+   "en": "First, the three-legged raaace. Our runners[n]are Tatewaki-kuuun and Miyamagi-saaan.[n]"
   },
   {
    "id": "001b1b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わーい、がんばろうねミッチー！[n]",
-   "en": ""
+   "en": "Yaaay! Let's do our best, Mitchy![n]"
   },
   {
    "id": "001b51",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "わかった、わかったよ。[n]",
-   "en": ""
+   "en": "All right, all right.[n]"
   },
   {
    "id": "001b7f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あと、七瀬さーん。[n]",
-   "en": ""
+   "en": "And Nanase-saaan.[n]"
   },
   {
    "id": "001ba9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はい、がんばります。[n]",
-   "en": ""
+   "en": "Yes, ma'am. I'll do my best.[n]"
   },
   {
    "id": "001bd5",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それからーー剣持くーん。[n]",
-   "en": ""
+   "en": "And theeen... Kenmochi-kuuun.[n]"
   },
   {
    "id": "001c05",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれが、二人三脚？[n]",
-   "en": ""
+   "en": "Me? In a three-legged race?[n]"
   },
   {
    "id": "001c2f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "誰がそんなことやりたいって・・・[n]",
-   "en": ""
+   "en": "Who said I wanted to do something like[n]that...?[n]"
   },
   {
    "id": "001c67",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "剣持くんはー要望出してなかったのでー[n]先生が決めちゃいましたー[n]",
-   "en": ""
+   "en": "Kenmochi-kun didn't hand in a request, so[n]Teacher went ahead and decided for himmm.[n]"
   },
   {
    "id": "001cbc",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってくださいねー[n]",
-   "en": ""
+   "en": "Do your best, okaaay?[n]"
   },
   {
    "id": "001cea",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よろしくね、剣持くん。[n]",
-   "en": ""
+   "en": "I'm counting on you, Kenmochi-kun.[n]"
   },
   {
    "id": "001d18",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あ、あぁ・・・[n]",
-   "en": ""
+   "en": "R-Right...[n]"
   },
   {
    "id": "001d3e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "次はパン食い競争ー[n]",
-   "en": ""
+   "en": "Next is the bread-eating raaace.[n]"
   },
   {
    "id": "001d68",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "これには、結崎くんが出ることに[n]なってまーす。[n]",
-   "en": ""
+   "en": "For this one, we'll have Yuuzaki-kunnn.[n]"
   },
   {
    "id": "001dad",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、ちょっと待ってよカナちゃん。[n]なんで、おれがパン食い競争なのよ。[n]",
-   "en": ""
+   "en": "Whoa, whoa, hold on, Kana-chan! Why am I[n]in the bread-eating race?[n]"
   },
   {
    "id": "001e0e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "文句はあみだくじの神さまに[n]言ってくださーい。[n]",
-   "en": ""
+   "en": "Please take any complaints to the god of[n]lotteriesss.[n]"
   },
   {
    "id": "001e53",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぇっ・・・仕方ない、がんばるか。[n]",
-   "en": ""
+   "en": "Tch... Oh well. Guess I'd better give it my[n]best.[n]"
   },
   {
    "id": "001e8d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それから、リレーは各クラスから[n]代表選手が出ることになってますがー[n]",
-   "en": ""
+   "en": "And for the relay, each class sends its own[n]runners, sooo...[n]"
   },
   {
    "id": "001ee6",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うちのクラスからはー、[c:611700]と[n]天草さんが出ることになりましたー[n]",
-   "en": ""
+   "en": "From our class, it's going to be[n][c:611700] and Amakusa-sannn![n]"
   },
   {
    "id": "001f3d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってくださいねー[n]",
-   "en": ""
+   "en": "Do your best, okaaay?[n]"
   },
   {
    "id": "001f6b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "は、はい。[n]",
-   "en": ""
+   "en": "Y-Yes, ma'am.[n]"
   },
   {
    "id": "001f8d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃあ、みなさーん。[n]体育祭まで一週間ですー[n]",
-   "en": ""
+   "en": "All right, everyyyone. It's one week until the[n]Sports Festivalll.[n]"
   },
   {
    "id": "001fd4",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "体育の時間での合同トレーニングも[n]ありますけどー[n]",
-   "en": ""
+   "en": "We'll be training together in P.E. class too,[n]but...[n]"
   },
   {
    "id": "00201b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "グラウンドや体育館は、[n]開放されてますので、[n]",
-   "en": ""
+   "en": "the sports field and the gym are open to you[n]as well,[n]"
   },
   {
    "id": "00205e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "個別トレーニングしたい人は、[n]つかっていいですよー[n]",
-   "en": ""
+   "en": "so if you want to train on your own, go right[n]ahead and use themmm.[n]"
   },
   {
    "id": "0020a7",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃー、わたしたち紅組の[n]勝利をめざしてー、がんばりましょー！[n]",
-   "en": ""
+   "en": "Now then, let's all do our best and win it for[n]our Red Teammm![n]"
   },
   {
    "id": "002100",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁぁ・・・マジでおれ、[n]パン食い競争なの？[n]",
-   "en": ""
+   "en": "Haaah... I'm seriously in the bread-eating[n]race?[n]"
   },
   {
    "id": "002143",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お似合いじゃないのか？[n]",
-   "en": ""
+   "en": "Doesn't it suit you perfectly?[n]"
   },
   {
    "id": "002171",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよそりゃあ・・・[n]",
-   "en": ""
+   "en": "What's that supposed to mean...?[n]"
   },
   {
    "id": "00219f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃんと[c:610600]はリレーだね。[n]",
-   "en": ""
+   "en": "So Rio-chan and [c:610600] are in[n]the relay![n]"
   },
   {
    "id": "0021d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "最後だから、責任重大だよ。[n]がんばってね。[n]",
-   "en": ""
+   "en": "It's the last event, so it's a big responsibility![n]Good luck![n]"
   },
   {
    "id": "002218",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え、う、うん。[n]",
-   "en": ""
+   "en": "Huh? Y-Yeah.[n]"
   },
   {
    "id": "00227f",
    "kind": "place",
    "jp": "寮・共同スペース",
-   "en": ""
+   "en": "Dorm - Lounge"
   },
   {
    "id": "00263f",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "002777",
    "kind": "choice",
    "jp": "二人三脚。",
-   "en": ""
+   "en": "The three-legged race."
   },
   {
    "id": "002787",
    "kind": "choice",
    "jp": "パン食い競争。",
-   "en": ""
+   "en": "The bread-eating race."
   },
   {
    "id": "00279b",
    "kind": "choice",
    "jp": "リレー。",
-   "en": ""
+   "en": "The relay."
   },
   {
    "id": "0028f5",
    "kind": "dlg",
    "jp": "＃「リレー」[n]",
-   "en": ""
+   "en": "# \"Relay\"[n]"
   }
  ]
 }

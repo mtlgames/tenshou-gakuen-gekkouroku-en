@@ -6,20 +6,20 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ここで遊んでると[n]花見が終わっちゃうから・・[n]",
-   "en": ""
+   "en": "If we stay here amusing ourselves, the[n]blossom viewing will be over...[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "寄り道してないで、[n]早く行きましょ。[n]",
-   "en": ""
+   "en": "Enough detours. Let's get going.[n]"
   },
   {
    "id": "0000eb",
    "kind": "place",
    "jp": "月島マリンパーク",
-   "en": ""
+   "en": "Marine Park"
   }
  ]
 }

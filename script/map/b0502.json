@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "暗夜疾駆（山中・獣道）",
-   "en": ""
+   "en": "Dash Through the Dark (Mountains, Animal Trail)"
   },
   {
    "id": "0001a1",
    "kind": "goal",
    "jp": "全味方の獣道出口到達",
-   "en": ""
+   "en": "All allies exit the animal trail"
   },
   {
    "id": "0001be",
    "kind": "goal",
    "jp": "剣持の戦闘不能",
-   "en": ""
+   "en": "Kenmochi is down"
   }
  ]
 }

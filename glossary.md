@@ -204,6 +204,54 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | 朱砂 | cinnabar | | 朱砂の欠片 "Cinnabar Shard" | |
 | 焔爆連鎖 | flame-burst chain | | | |
 | 龍穴 | dragon's lair* | | | |
+| 部隊長 | squad leader / leader | | 部隊長効果 "Leader Effect" | captain |
+| 感応力 | Sense* | | stat; 瞬発力 "Speed", 攻撃力 "Attack", 防御力 "Defense" | |
+| 修練度 | Training* | | skill experience | |
+| 状態異常 | status ailment* | | | |
+| 遺伝子操作 | gene manipulation / genetic manipulation | | 遺伝子操作実験 "genetic manipulation experiments" | |
+| 長老連 | Elders | | | |
+| 極意五点 | Five Secret Points | | of the Ganryuu | |
+| ウォラーレ・レムレース | Volare Lemures | | Latin spells of Michifumi stay Latin: レギオー "Legio", プローティヌス "Protinus" | |
+| 体育祭 | Sports Festival | | | Athletic Festival, Sports Day |
+| 視聴覚室 | AV Room* | | 第二視聴覚室 "AV Room 2" | |
+| ホラーハウス | Horror House | | at Wonder Park | Haunted House |
+| ネズミーアイ | Nezumi Eye | | the park's Ferris wheel | |
+| エアーズロック | Ayers Rock | | the locals' own name ウルル "Uluru" comes up once | |
+| 森准一郎 | Jun'ichirou Mori* | | | |
+| 代理店長 | acting manager* | | | |
+| 相克 | advantage / weak | | one element beats another: "the elements have advantages over one another", shown over an enemy's head: "Advantage"; 相克属性 "Weak Element" | conflict |
+| 属性 | element* | | 木 Wood, 火 Fire, 土 Earth, 金 Metal, 水 Water, 無 None | attribute |
+| ビル街 | Office District* | | | |
+| 学長室 | Headmistress's Office* | | | |
+| 時計塔・前 | Clock Tower - Front | | so 時計塔・屋上 "Clock Tower - Roof" | |
+| グラウンド | Sports Field* | | place plate; "field" in speech | |
+| 店員 | Shop Staff* | | name plate | |
+| ニューエイジ | New Age | | the new Exorcism Squad's nickname | |
+| ヒメさま | Hime-sama | | | |
+| 第１話 | Episode 1 | | every 第N話 "Episode N", 次の話 "next episode" | Chapter |
+| 学院内・昼 | Campus - Day* | | chapter plates (18 letters): 学院内 "Campus", 学院外 "Town", 天照郷 "Tenshou"; 昼 "Day", 夕 "Evening", 夜 "Night", 朝 "Morning" | |
+| 部室 | clubroom* | | plate "Film Club Room", "Club Room" | |
+| 寮長 | dorm manager* | | | |
+| 合宿 | training camp* | | | |
+| 学年主任 | head of the year* | | Mizumori: "head of our year" | |
+| 補習 | summer classes* | | in chapter 5 | |
+| 通信端末 | communicator* | | | |
+| 遠征 | expedition* | | the squad's trips to fight elsewhere | |
+| 分家 | branch family* | | 九条宗家 "the main house of the Kujou" | |
+| 占い師 | fortune teller | | Australia; a woman | |
+| 帰らずの森 | Forest of No Return | | | |
+| 胆力の行 | Trial of Courage | | | |
+| 裏執行部 | shadow Committee | | | |
+| 結界防衛都市 | barrier-defended city* | | | |
+| 依代 | host* | | | |
+| 上級天魔 | high tenma* | | | |
+| 使者 | Envoy* | | name plate and card; also 諜報員 "Agent", 警官 "Policeman", 村長 "Village Chief", 占い師 "Fortune Teller" | |
+| 相陣連技 | Combo Skill | | attack of several allies; menus | |
+| 鬼人化 | Oni Form | | | |
+| 花見 | blossom viewing* | | | |
+| 高知 | Kochi | | 土佐 "Tosa" | |
+| 八百万の神 | eight million gods | | | |
+| 精霊 | spirit* | | | |
 | ＬＴ値 | LT value* | | | |
 | 小碓流 | Ousu style | | the hero's sword school | |
 | 剣持流 | Kenmochi style | | | |
@@ -235,7 +283,7 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | シルバーホーク | Silver Hawk | | | |
 | 竜王布 | Dragon King Cloth | | | |
 | ダークムーンカード | Dark Moon Card | | | |
-| 象形寓意図叢書 | Book of Hieroglyphic Figures | | | |
+| 象形寓意図叢書 | Book of Hieroglyphic Figures / Hieroglyphic Figures | | | |
 | 千川集湖 | Senkawa Shuuko | | parody of the ninja manual Bansenshuukai | |
 | 白鳥 | Shiratori* | | 神使　白鳥 "Divine Messenger Shiratori"; else "swan" | |
 | 炎虎 | Enko | | 天獣　炎虎 "Heavenly Beast Enko" | |

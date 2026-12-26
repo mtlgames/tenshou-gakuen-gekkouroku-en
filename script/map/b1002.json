@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "逆鱗（アクアライン・風の塔内部）",
-   "en": ""
+   "en": "Fury (Aqua-Line, In the Tower of Wind)"
   },
   {
    "id": "0001ab",
    "kind": "goal",
    "jp": "剣持の制止",
-   "en": ""
+   "en": "Stop Kenmochi"
   },
   {
    "id": "0001be",
    "kind": "goal",
    "jp": "%s、夕、剣持の戦闘不能",
-   "en": ""
+   "en": "%s/Yuu/Kenmochi KO"
   }
  ]
 }

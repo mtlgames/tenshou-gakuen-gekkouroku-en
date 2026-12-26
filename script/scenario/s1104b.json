@@ -432,13 +432,13 @@
    "id": "000e79",
    "kind": "place",
    "jp": "時計塔・前",
-   "en": ""
+   "en": "Clock Tower - Front"
   },
   {
    "id": "001163",
    "kind": "choice",
    "jp": "上らない。",
-   "en": ""
+   "en": "Don't climb it."
   },
   {
    "id": "001173",
@@ -450,7 +450,7 @@
    "id": "0012af",
    "kind": "place",
    "jp": "時計塔・屋上",
-   "en": ""
+   "en": "Clock Tower - Roof"
   },
   {
    "id": "001334",
@@ -468,13 +468,13 @@
    "id": "00144c",
    "kind": "place",
    "jp": "時計塔・前",
-   "en": ""
+   "en": "Clock Tower - Front"
   },
   {
    "id": "001661",
    "kind": "place",
    "jp": "時計塔・前",
-   "en": ""
+   "en": "Clock Tower - Front"
   }
  ]
 }

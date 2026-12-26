@@ -6,182 +6,182 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "タイムは？[n]",
-   "en": ""
+   "en": "What's our time?[n]"
   },
   {
    "id": "00003c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし！わたしたちの勝ちね！[n]",
-   "en": ""
+   "en": "Yes! We win![n]"
   },
   {
    "id": "00006e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えー、ダメじゃないミッチー。[n]もっとがんばらないと。[n]",
-   "en": ""
+   "en": "Awww, Mitchy, that's no good! You've gotta[n]try harder![n]"
   },
   {
    "id": "0000b9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕だけがんばっても仕方ないだろう？[n]",
-   "en": ""
+   "en": "It hardly helps if I am the only one trying,[n]does it?[n]"
   },
   {
    "id": "0000f3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "へっへー[n]",
-   "en": ""
+   "en": "Heh heh.[n]"
   },
   {
    "id": "000113",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "約束忘れないでよ、アイスおごり。[n]",
-   "en": ""
+   "en": "Don't forget your promise. The ice cream's on[n]you.[n]"
   },
   {
    "id": "00014b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーー[n]",
-   "en": ""
+   "en": "Uuugh...[n]"
   },
   {
    "id": "000169",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチー、罰として買ってきて。[n]",
-   "en": ""
+   "en": "Mitchy, you go buy it! That's your[n]punishment.[n]"
   },
   {
    "id": "00019f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんで、僕が・・・[n]",
-   "en": ""
+   "en": "Why should I have to...[n]"
   },
   {
    "id": "0001c9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "仕方ないなぁ、じゃあ光が行ってくる！[n]",
-   "en": ""
+   "en": "Oh, fiiine. Then Hikaru will go![n]"
   },
   {
    "id": "000205",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、でもお金はミッチー持ちね。[n]",
-   "en": ""
+   "en": "Oh, but Mitchy's paying![n]"
   },
   {
    "id": "00023b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ふぅ・・・それならいいよ。[n]",
-   "en": ""
+   "en": "*Sigh*... I can live with that.[n]"
   },
   {
    "id": "00026d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よーし、[c:610f00]。[n]明日もこの調子でいこうね。[n]",
-   "en": ""
+   "en": "All right, [c:610f00]. Let's keep it[n]up tomorrow too.[n]"
   },
   {
    "id": "0002b0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やったー光たちの勝ちだー[n]",
-   "en": ""
+   "en": "Yaaay! Hikaru's team winsss![n]"
   },
   {
    "id": "0002e0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、本当に？[n]",
-   "en": ""
+   "en": "Huh, really?[n]"
   },
   {
    "id": "000304",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "タイムは？[n]あー・・・負けた。[n]",
-   "en": ""
+   "en": "What's our time? Ohhh... We lost.[n]"
   },
   {
    "id": "000339",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うんうん、ミッチーと光の[n]チームワークの勝利だよ。[n]",
-   "en": ""
+   "en": "Yup, yup, it's a victory for Mitchy and[n]Hikaru's teamwork![n]"
   },
   {
    "id": "000382",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "チームワークぅ？？？[n]",
-   "en": ""
+   "en": "Teamwork???[n]"
   },
   {
    "id": "0003ae",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ま、負けた・・・[n]",
-   "en": ""
+   "en": "W-We lost...[n]"
   },
   {
    "id": "0003d6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだか、七瀬さん[n]ショック受けてるみたい。[n]",
-   "en": ""
+   "en": "Nanase-san appears to be in shock.[n]"
   },
   {
    "id": "000419",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "由紀ちゃんってああ見えて、[n]負けず嫌いだからなぁー[n]",
-   "en": ""
+   "en": "You wouldn't know it to look at her, but[n]Yuki-chan's a real sore loserrr.[n]"
   },
   {
    "id": "000462",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、約束は約束。[n]アイスおごり忘れないでねーー[n]",
-   "en": ""
+   "en": "But a promise is a promise! Don't forget our[n]ice creammm![n]"
   },
   {
    "id": "0004a9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わかってるわよぉ。[n]それじゃ、買いに行ってくる。[n]",
-   "en": ""
+   "en": "I know, I know. Okay, I'll go buy it.[n]"
   },
   {
    "id": "0004f0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それじゃあ、その間[c:610f00]は[n]しっかり練習してるんだよ。[n]",
-   "en": ""
+   "en": "And while I'm gone, [c:610f00],[n]you make sure to practice hard.[n]"
   },
   {
    "id": "00053d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "しっかりね。わかったね。[n]",
-   "en": ""
+   "en": "Really hard. Got that?[n]"
   },
   {
    "id": "00056d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、明日負けたら[n]大変なことになりそうだぞ。[n]",
-   "en": ""
+   "en": "[c:610200], I fear something[n]terrible will happen if you lose tomorrow.[n]"
   }
  ]
 }

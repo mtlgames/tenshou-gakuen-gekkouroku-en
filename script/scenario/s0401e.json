@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれ・・・・？[n]あそこにいるのは・・・[n]",
-   "en": ""
+   "en": "Huh...? Is that who I think it is...?[n]"
   },
   {
    "id": "000057",
@@ -20,56 +20,56 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "紫上さーーんっ！[n]お久しぶりです、結崎でーーす！[n]",
-   "en": ""
+   "en": "Shinokami-saaan! Long time no see! It's me,[n]Yuuzakiii![n]"
   },
   {
    "id": "0000c4",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "え・・・・？[n]",
-   "en": ""
+   "en": "Oh...?[n]"
   },
   {
    "id": "0000e8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あの、おれのこと、[n]覚えてます？[n]",
-   "en": ""
+   "en": "Um, uh, do you remember me?[n]"
   },
   {
    "id": "000123",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "小学生の頃、宝蔵院先輩の道場で[n]何度かお会いしたんですけど・・[n]",
-   "en": ""
+   "en": "We met a few times at Houzouin-senpai's[n]dojo, back when I was in grade school...[n]"
   },
   {
    "id": "000178",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "えぇっと・・[n]結崎亮くんかな、たしか。[n]",
-   "en": ""
+   "en": "Let me see... You are Ryou Yuuzaki-kun, I[n]believe?[n]"
   },
   {
    "id": "0001b5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、覚えててくれたんですね。[n]うれしーー[n]",
-   "en": ""
+   "en": "Whoa, you remembered me! I'm so happyyy![n]"
   },
   {
    "id": "0001f6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "紫上さんが天照館の総代やってた頃、[n]おれ、めちゃくちゃ憧れてました！[n]",
-   "en": ""
+   "en": "Back when you were President at[n]Tenshoukan, Shinokami-san, I was, like, your[n]biggest fan![n]"
   },
   {
    "id": "000251",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道場通ったのも紫上さん[n]目当てっていうか・・[n]",
-   "en": ""
+   "en": "I kinda only went to the dojo to see you,[n]Shinokami-san...[n]"
   },
   {
    "id": "000294",
@@ -83,63 +83,63 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "その制服・・[n]いまは月詠学院生なの？[n]",
-   "en": ""
+   "en": "That uniform... Are you a student at[n]Tsukuyomi Academy now?[n]"
   },
   {
    "id": "0002ef",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え？あ、はい、[n]５年前に東京に引っ越しました。[n]",
-   "en": ""
+   "en": "Huh? Oh, yes, ma'am! I moved to Tokyo five[n]years ago.[n]"
   },
   {
    "id": "000334",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "そう。だから見かけなかったのね。[n]そちらは？[n]",
-   "en": ""
+   "en": "I see. So that is why I never saw you around.[n]And who is this?[n]"
   },
   {
    "id": "000377",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、こっちはおれの親友の[c:600000][c:600100]。[n]今は交歓学生で月詠に来てるんッスけど[n]",
-   "en": ""
+   "en": "Oh, this is my best friend, [c:600100][n][c:600000]. He's at Tsukuyomi as an[n]exchange student right now,[n]"
   },
   {
    "id": "0003d7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "帰省で戻ってね。[n]んで、おれもそれにくっついて。[n]",
-   "en": ""
+   "en": "but he's back home for a visit. And I kinda[n]tagged along.[n]"
   },
   {
    "id": "00041e",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "交歓学生。[n]そうですか、なつかしいですね。[n]",
-   "en": ""
+   "en": "An exchange student. I see. That brings back[n]memories.[n]"
   },
   {
    "id": "00045f",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "初めまして、[r:4:しのかみゆいな]紫上結奈と申します。[n]よろしくね。[n]",
-   "en": ""
+   "en": "How do you do? My name is Yuina Shinokami.[n]I am pleased to meet you.[n]"
   },
   {
    "id": "0004b9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、この人は[n]執行部で総代まで務めた人なんだぜ。[n]",
-   "en": ""
+   "en": "[c:610100], this lady made it all[n]the way to President of the Committee![n]"
   },
   {
    "id": "000501",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの有名だった九条さんの後を継いで…[n]",
-   "en": ""
+   "en": "She took over from Kujou-san, who was, like,[n]super famous, and...[n]"
   },
   {
    "id": "00053d",
@@ -153,28 +153,28 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、すいません。[n]",
-   "en": ""
+   "en": "Oh, sorry.[n]"
   },
   {
    "id": "000595",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "つい・・・・[n]",
-   "en": ""
+   "en": "It just kinda slipped out...[n]"
   },
   {
    "id": "0005b9",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "いえ、気にしなくて結構ですよ。[n]",
-   "en": ""
+   "en": "No, please do not let it trouble you.[n]"
   },
   {
    "id": "0005ef",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "[c:611100]、東京はどう？[n]もう慣れた？[n]",
-   "en": ""
+   "en": "[c:611100], how is Tokyo? Are you[n]used to it by now?[n]"
   },
   {
    "id": "000625",
@@ -188,621 +188,621 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]も場が読めないよなー、[n]ほんと。[n]",
-   "en": ""
+   "en": "Man, [c:610100], you seriously[n]can't read the room.[n]"
   },
   {
    "id": "000687",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気にしないでください、[n]紫上さん。[n]",
-   "en": ""
+   "en": "Don't pay any attention to him,[n]Shinokami-san.[n]"
   },
   {
    "id": "0006c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "冗談です、冗談。[n]",
-   "en": ""
+   "en": "He's kidding, just kidding.[n]"
   },
   {
    "id": "0006e8",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "えぇ、わかってる。[n]でも、お手柔らかにね。[n]",
-   "en": ""
+   "en": "Yes, I know. But do go easy on me.[n]"
   },
   {
    "id": "000729",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "そうそう、月詠学院には京羅樹くんと[n]御神くんがいるのよね？[n]",
-   "en": ""
+   "en": "Oh, that reminds me. Kyouragi-kun and[n]Mikami-kun are at Tsukuyomi Academy, are[n]they not?[n]"
   },
   {
    "id": "00077a",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "二人とも元気？[n]",
-   "en": ""
+   "en": "Are they both well?[n]"
   },
   {
    "id": "0007a0",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "そう、良かった。[n]",
-   "en": ""
+   "en": "I see. I am glad.[n]"
   },
   {
    "id": "0007c8",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "いまのＳＧコースは大変だろうけど[n]無理はしないでね。[n]",
-   "en": ""
+   "en": "The SG course must be hard work these days,[n]but please do not overdo it.[n]"
   },
   {
    "id": "000813",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "困ったときは、京羅樹くんや[n]御神くんに相談するといいわ。[n]",
-   "en": ""
+   "en": "If you are ever in trouble, you should talk to[n]Kyouragi-kun or Mikami-kun.[n]"
   },
   {
    "id": "000862",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "きっとぶつぶつ言いながら[n]力になってくれるはずだから。[n]",
-   "en": ""
+   "en": "They will grumble about it, but I am sure they[n]will help you.[n]"
   },
   {
    "id": "0008af",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "楽しくやっているみたいね。[n]",
-   "en": ""
+   "en": "It sounds as though you are having fun there.[n]"
   },
   {
    "id": "0008e1",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "いまのＳＧコースは大変だろうけど、[n]無理はしないでね。[n]",
-   "en": ""
+   "en": "The SG course must be hard work these days,[n]but please do not push yourself too far.[n]"
   },
   {
    "id": "00092e",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "困ったときは、京羅樹くんや[n]御神くんに相談するといいわ。[n]",
-   "en": ""
+   "en": "If you are ever in trouble, you should talk to[n]Kyouragi-kun or Mikami-kun.[n]"
   },
   {
    "id": "00097d",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "きっとぶつぶつ言いながら[n]力になってくれるはずだから。[n]",
-   "en": ""
+   "en": "They will grumble about it, but I am sure they[n]will help you.[n]"
   },
   {
    "id": "0009ca",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "そう、良かった。[n]",
-   "en": ""
+   "en": "I see. I am glad.[n]"
   },
   {
    "id": "0009f2",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "いまのＳＧコースは大変だろうけど、[n]無理はしないでね。[n]",
-   "en": ""
+   "en": "The SG course must be hard work these days,[n]but please do not push yourself too far.[n]"
   },
   {
    "id": "000a3f",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "困ったときは、京羅樹くんや[n]御神くんに相談するといいわ。[n]",
-   "en": ""
+   "en": "If you are ever in trouble, you should talk to[n]Kyouragi-kun or Mikami-kun.[n]"
   },
   {
    "id": "000a8e",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "きっとぶつぶつ言いながら[n]力になってくれるはずだから。[n]",
-   "en": ""
+   "en": "They will grumble about it, but I am sure they[n]will help you.[n]"
   },
   {
    "id": "000adb",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "え・・・・・・？[n]",
-   "en": ""
+   "en": "Oh......?[n]"
   },
   {
    "id": "000b03",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、こいつ時々、[n]突然怒るんです。[n]",
-   "en": ""
+   "en": "Ah, he just kinda blows up sometimes, out of[n]nowhere.[n]"
   },
   {
    "id": "000b3c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気にしないでください。[n]冗談です、冗談。[n]",
-   "en": ""
+   "en": "Don't let it bug you. He's kidding, just[n]kidding.[n]"
   },
   {
    "id": "000b7b",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・そう。お手柔らかにね。[n]",
-   "en": ""
+   "en": "...I see. Do go easy on me.[n]"
   },
   {
    "id": "000baf",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "月詠学院には、京羅樹くんと[n]御神くんがいるのよね？[n]",
-   "en": ""
+   "en": "Kyouragi-kun and Mikami-kun are at[n]Tsukuyomi Academy, are they not?[n]"
   },
   {
    "id": "000bf8",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "二人とも元気？[n]",
-   "en": ""
+   "en": "Are they both well?[n]"
   },
   {
    "id": "000c1e",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・・そう。[n]",
-   "en": ""
+   "en": "...I see.[n]"
   },
   {
    "id": "000c44",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーーい、[c:610100]。[n]態度わりーぞ。[n]",
-   "en": ""
+   "en": "Heeey, [c:610100]. That's pretty[n]rude, dude.[n]"
   },
   {
    "id": "000c7d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こいつ時々、突然こうなるんです。[n]",
-   "en": ""
+   "en": "He just gets like this sometimes, out of[n]nowhere.[n]"
   },
   {
    "id": "000cb5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気にしないでください。[n]冗談です、冗談。[n]",
-   "en": ""
+   "en": "Don't let it bug you. He's kidding, just[n]kidding.[n]"
   },
   {
    "id": "000cf4",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・そう。お手柔らかにね。[n]",
-   "en": ""
+   "en": "...I see. Well, do go easy on me.[n]"
   },
   {
    "id": "000d26",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "月詠学院には、京羅樹くんと[n]御神くんがいるのよね？[n]",
-   "en": ""
+   "en": "Kyouragi-kun and Mikami-kun are at[n]Tsukuyomi Academy, are they not?[n]"
   },
   {
    "id": "000d6f",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "二人とも元気？[n]",
-   "en": ""
+   "en": "Are they both well?[n]"
   },
   {
    "id": "000d95",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・大変なようね。[n]",
-   "en": ""
+   "en": "...It sounds as though you are having a hard[n]time.[n]"
   },
   {
    "id": "000dc1",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "困ったときは、京羅樹くんや[n]御神くんに相談するといいわ。[n]",
-   "en": ""
+   "en": "If you are ever in trouble, you should talk to[n]Kyouragi-kun or Mikami-kun.[n]"
   },
   {
    "id": "000e10",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "きっとぶつぶつ言いながら[n]力になってくれるはずだから。[n]",
-   "en": ""
+   "en": "They will grumble about it, but I am sure they[n]will help you.[n]"
   },
   {
    "id": "000e5d",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・大変なようね。[n]",
-   "en": ""
+   "en": "...It sounds as though you are having a hard[n]time.[n]"
   },
   {
    "id": "000e89",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "困ったときは、京羅樹くんや[n]御神くんに相談するといいわ。[n]",
-   "en": ""
+   "en": "If you are ever in trouble, you should talk to[n]Kyouragi-kun or Mikami-kun.[n]"
   },
   {
    "id": "000ed8",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "きっとぶつぶつ言いながら[n]力になってくれるはずだから。[n]",
-   "en": ""
+   "en": "They will grumble about it, but I am sure they[n]will help you.[n]"
   },
   {
    "id": "000f25",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "京羅樹教官、きびしーッスよ。[n]人使い荒すぎ。[n]",
-   "en": ""
+   "en": "Instructor Kyouragi's brutal, ma'am. The guy's[n]a total slave driver.[n]"
   },
   {
    "id": "000f68",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれら、アゴで使われてます。[n]",
-   "en": ""
+   "en": "He's got us running around at his beck and[n]call.[n]"
   },
   {
    "id": "000f9c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "御神教官は鎮守人の後方支援で、[n]ニッポン中を飛び回ってます。[n]",
-   "en": ""
+   "en": "Instructor Mikami does rear support for the[n]shizumori, so he's flying all over Japan.[n]"
   },
   {
    "id": "000fef",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おかしな関西弁で[n]グチばっか言ってますよ。[n]",
-   "en": ""
+   "en": "He never stops griping, in that goofy Kansai[n]accent of his.[n]"
   },
   {
    "id": "001030",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "ふふ・・[n]目に浮かぶなあ。姫宮さんは元気？[n]",
-   "en": ""
+   "en": "Hehe... I can just picture it. Is Himemiya-san[n]well?[n]"
   },
   {
    "id": "001071",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "元気っていうか、横暴です。[n]",
-   "en": ""
+   "en": "Well? More like a tyrant.[n]"
   },
   {
    "id": "0010a3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "学長室を自分好みに作り替えるわ、[n]学食のメニューを自分好みに変えるわ、[n]",
-   "en": ""
+   "en": "She redid the Headmistress's Office to suit her[n]taste, she changed the cafeteria menu to suit[n]her taste...[n]"
   },
   {
    "id": "001100",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "やりたい放題です。[n]",
-   "en": ""
+   "en": "She does whatever the heck she wants.[n]"
   },
   {
    "id": "00112a",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "あはは・・・彼女らしいね。[n]鳳翔さんには会った？[n]",
-   "en": ""
+   "en": "Ahaha... That is just like her. Have you met[n]Houshou-san?[n]"
   },
   {
    "id": "001171",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えぇ、退魔のときに何回か。[n]",
-   "en": ""
+   "en": "Yeah, a few times, out on exorcism jobs.[n]"
   },
   {
    "id": "0011a3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "神祇庁でばりばり仕事してますよ。[n]かっこいいっすよねー、あの人。[n]",
-   "en": ""
+   "en": "She's kicking butt over at the Divine Affairs[n]Agency. Man, she's so cool.[n]"
   },
   {
    "id": "0011fa",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "うん、素敵な人。[n]",
-   "en": ""
+   "en": "Yes, she is a wonderful person.[n]"
   },
   {
    "id": "001222",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "なつかしいな・・・[n]みんな頑張ってるのね。[n]",
-   "en": ""
+   "en": "How it all comes back to me... So everyone is[n]doing their best.[n]"
   },
   {
    "id": "001263",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの・・紫上さんは、[n]いまなにを？[n]",
-   "en": ""
+   "en": "Um... Shinokami-san, what are you up to[n]these days?[n]"
   },
   {
    "id": "00129c",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "私？[n]私は・・・謹慎中。[n]",
-   "en": ""
+   "en": "Me? I am... confined to my home.[n]"
   },
   {
    "id": "0012cb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "0012e7",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "九条宗家とケンカしちゃったの。[n]",
-   "en": ""
+   "en": "I had a quarrel with the main house of the[n]Kujou, you see.[n]"
   },
   {
    "id": "00131d",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "ほら、紫上家は九条の分家だから、[n]逆らえなくて。[n]",
-   "en": ""
+   "en": "The Shinokami are a branch family of the[n]Kujou, so we cannot defy them.[n]"
   },
   {
    "id": "001364",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "それで謹慎中なの。[n]すごく退屈よ。[n]",
-   "en": ""
+   "en": "And so I am confined here. It is terribly[n]boring.[n]"
   },
   {
    "id": "00139d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それって・・[n]いつまで謹慎なんですか？[n]",
-   "en": ""
+   "en": "Wait... How long are you gonna be stuck[n]here?[n]"
   },
   {
    "id": "0013da",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "さぁ、いつまでかなあ。[n]",
-   "en": ""
+   "en": "Who can say? I wonder.[n]"
   },
   {
    "id": "001408",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "もう５年も謹慎してるから、[n]まだまだずっと謹慎してるかもね。[n]",
-   "en": ""
+   "en": "It has already been five years, so perhaps I[n]shall be here for a good while yet.[n]"
   },
   {
    "id": "00145b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ご、５年！？[n]",
-   "en": ""
+   "en": "F-Five years!?[n]"
   },
   {
    "id": "00147f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そ、それってつまり、[n]えーーっと・・・[n]",
-   "en": ""
+   "en": "S-So that means, uh, lemme see...[n]"
   },
   {
    "id": "0014bc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "高校出て以来ずっとって[n]ことですか！？[n]",
-   "en": ""
+   "en": "You've been stuck here ever since you[n]finished high school!?[n]"
   },
   {
    "id": "0014f9",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "そうだね。長いね。[n]",
-   "en": ""
+   "en": "Yes. It has been a long time, hasn't it?[n]"
   },
   {
    "id": "001523",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "あ、これから人に会わなければ[n]ならないの。[n]",
-   "en": ""
+   "en": "Oh, I have to go and meet someone now.[n]"
   },
   {
    "id": "001564",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "長話に付き合わせて、ごめんね。[n]",
-   "en": ""
+   "en": "I am sorry for keeping you so long with my[n]talk.[n]"
   },
   {
    "id": "00159a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、いえいえそんな。[n]",
-   "en": ""
+   "en": "Oh, no, no, not at all![n]"
   },
   {
    "id": "0015c6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こっちこそ[n]突然お邪魔しちゃって・・[n]",
-   "en": ""
+   "en": "We're the ones who just barged in on you...[n]"
   },
   {
    "id": "001601",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "よかったらまた来てね。[n]それじゃあ・・[n]",
-   "en": ""
+   "en": "Please come again, if you like. Goodbye for[n]now...[n]"
   },
   {
    "id": "00163e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "行っちゃったよ、おい・・[n]",
-   "en": ""
+   "en": "Aw, man, she's gone...[n]"
   },
   {
    "id": "00166e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どういうことだ？[n]なんで紫上さんがそんな目に？[n]",
-   "en": ""
+   "en": "What's going on here? Why's Shinokami-san[n]gotta go through that?[n]"
   },
   {
    "id": "0016b3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？あぁ・・・・[n]",
-   "en": ""
+   "en": "Huh? Oh, right...[n]"
   },
   {
    "id": "0016db",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "九条さんって言うのは、[n]紫上さんの前代の執行部総代だ。[n]",
-   "en": ""
+   "en": "Kujou-san was President of the Committee[n]right before Shinokami-san.[n]"
   },
   {
    "id": "001728",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "優秀な人だったらしくてな[n][r:2:みこ]神子なんじゃないかって噂もあった。[n]",
-   "en": ""
+   "en": "They say he was brilliant. There was even a[n]rumor that he was a Divine Child.[n]"
   },
   {
    "id": "001786",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ガキだったおれでも話聞いてたし。[n]",
-   "en": ""
+   "en": "Even I'd heard about him, and I was just a kid.[n]"
   },
   {
    "id": "0017be",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だけど、その人は天魔との戦いの中で[n]命を落としたらしい。[n]",
-   "en": ""
+   "en": "But then he lost his life fighting tenma, from[n]what I heard.[n]"
   },
   {
    "id": "00180d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "詳しいことは秘密にされていたんで、[n]わからないけどな。[n]",
-   "en": ""
+   "en": "They kept the details secret, though, so I[n]dunno much about it.[n]"
   },
   {
    "id": "00185a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それで、その後を紫上さんが[n]継いだんだけどさ・・・[n]",
-   "en": ""
+   "en": "So then Shinokami-san took over from him,[n]right? But here's the thing...[n]"
   },
   {
    "id": "0018a3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "紫上さんと九条さんってのは、[n]恋人同士だったみたいなんだな。[n]",
-   "en": ""
+   "en": "Turns out Shinokami-san and Kujou-san were,[n]y'know, a couple.[n]"
   },
   {
    "id": "0018f6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれも後から知ったんだけどな。[n]",
-   "en": ""
+   "en": "I only found out later myself.[n]"
   },
   {
    "id": "00192c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大事な人を失っていながら、[n]その遺志を継いだってのに[n]",
-   "en": ""
+   "en": "She lost someone that precious to her, and[n]she still carried on what he'd left behind.[n]"
   },
   {
    "id": "001977",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今はその人の家の人間から謹慎を[n]強いられてるってのは・・・[n]",
-   "en": ""
+   "en": "And now it's his own family that's keeping[n]her locked up? That's just...[n]"
   },
   {
    "id": "001a6f",
    "kind": "place",
    "jp": "湖畔",
-   "en": ""
+   "en": "Lakeside"
   },
   {
    "id": "001b79",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001be7",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001c29",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001caf",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001cd9",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001cfb",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001d66",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "001d87",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   }
  ]
 }

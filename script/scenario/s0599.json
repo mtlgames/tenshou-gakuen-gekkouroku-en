@@ -6,424 +6,424 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よーし、みんな集まったな。[n]",
-   "en": ""
+   "en": "Excellent! You are all assembled![n]"
   },
   {
    "id": "00004c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんですか伊達先輩。[n]重要な連絡って。[n]",
-   "en": ""
+   "en": "What's up, Date-senpai? What's this[n]important announcement?[n]"
   },
   {
    "id": "000089",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "また、いきなり宴会じゃないですよね。[n]",
-   "en": ""
+   "en": "It's not another party out of nowhere, is it?[n]"
   },
   {
    "id": "0000c5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あーちがう、ちがう。[n]夏休みの合宿についてだ。[n]",
-   "en": ""
+   "en": "No, no, no! This concerns our summer[n]training camp![n]"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "合宿！[n]",
-   "en": ""
+   "en": "Training camp![n]"
   },
   {
    "id": "000128",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それはいいや、海ですか？山ですか？[n]",
-   "en": ""
+   "en": "Now you're talking! Is it the sea? The[n]mountains?[n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、なんならどこか近くの女子校と[n]合同合宿って手も・・・[n]",
-   "en": ""
+   "en": "Oh, or hey, how about a joint camp with some[n]girls' school around here...?[n]"
   },
   {
    "id": "0001b1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "映画研究部の合同合宿って何だよ。[n]",
-   "en": ""
+   "en": "What on earth would a film club do at a joint[n]training camp?[n]"
   },
   {
    "id": "0001e9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、ロケーションは決めてある。[n]それにこの合宿は撮影旅行でもある。[n]",
-   "en": ""
+   "en": "Ah, the location has already been decided![n]For this camp is also a shooting trip![n]"
   },
   {
    "id": "000244",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "学院祭用の作品の撮影をそこでやるから[n]結構いそがしいが、[n]",
-   "en": ""
+   "en": "We shall be filming our work for the school[n]festival there, so you will be kept rather[n]busy...[n]"
   },
   {
    "id": "000293",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ちゃんと海も山もある場所だから、[n]安心しろ。[n]",
-   "en": ""
+   "en": "...but the place has both sea and mountains,[n]so set your minds at rest![n]"
   },
   {
    "id": "0002d6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "参加人数はわたしたち５人と、[n]水守先生ですか？[n]",
-   "en": ""
+   "en": "So the people going are the five of us, plus[n]Mizumori-sensei?[n]"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それじゃあ、役者が足りなくなりそう[n]だからな。[n]",
-   "en": ""
+   "en": "With that, I fear we would run short of actors.[n]"
   },
   {
    "id": "000360",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おい、結崎。[n]",
-   "en": ""
+   "en": "You there, Yuuzaki![n]"
   },
   {
    "id": "000384",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あの、いつも不機嫌そうなのと、[n]館脇にくっついてるウルサイのも、[n]",
-   "en": ""
+   "en": "The one who always looks to be in a foul[n]mood, and the noisy one who sticks to[n]Tatewaki...[n]"
   },
   {
    "id": "0003db",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "連れて行くから、連絡よろしくな。[n]",
-   "en": ""
+   "en": "...are coming with us. See that they are told![n]"
   },
   {
    "id": "000413",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒と光のことッスか？[n]",
-   "en": ""
+   "en": "You mean Rio and Hikaru, senpai?[n]"
   },
   {
    "id": "000441",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、頼む。[n]",
-   "en": ""
+   "en": "Yes. I leave it to you![n]"
   },
   {
    "id": "000465",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "また勝手に決めて。[n]",
-   "en": ""
+   "en": "There he goes, deciding things on his own[n]again.[n]"
   },
   {
    "id": "00048f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、女の子がわたし一人だけってのは[n]心配だから・・・[n]",
-   "en": ""
+   "en": "But I was kind of worried about being the[n]only girl there...[n]"
   },
   {
    "id": "0004dc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "一緒に行ってくれたらうれしいな。[n]",
-   "en": ""
+   "en": "So I'd be really happy if they came along.[n]"
   },
   {
    "id": "000514",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "光はミッチーから言えばＯＫだろうし、[n]",
-   "en": ""
+   "en": "Hikaru's a sure thing if Mitchy asks her...[n]"
   },
   {
    "id": "000550",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒はあれで、頼まれたら弱いとこも[n]あるから大丈夫かなぁ。[n]",
-   "en": ""
+   "en": "...and Rio's got a soft spot when somebody[n]begs her, believe it or not, so she'll prob'ly be[n]fine.[n]"
   },
   {
    "id": "0005a1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だれがミッチーだよ。[n]",
-   "en": ""
+   "en": "Who are you calling Mitchy?[n]"
   },
   {
    "id": "0005cd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あーあとな、結崎。補習になったら[n]合宿には行けないことになってる。[n]",
-   "en": ""
+   "en": "Ah, one more thing, Yuuzaki. Anyone who[n]lands in summer classes is barred from the[n]camp.[n]"
   },
   {
    "id": "000626",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "期末テスト、赤点とるのは禁止だからな。[n]",
-   "en": ""
+   "en": "Failing your finals is hereby forbidden![n]"
   },
   {
    "id": "000664",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなぁー[n]",
-   "en": ""
+   "en": "Aw, c'mooon![n]"
   },
   {
    "id": "000686",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "禁止って言われて、取らないように[n]できるなら苦労はしないですよ。[n]",
-   "en": ""
+   "en": "If I could pass just 'cause somebody forbids me[n]to fail, I wouldn't have a problem![n]"
   },
   {
    "id": "0006dd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、任せておけ。[n]おれの指導で勉強会を開いてやるから。[n]",
-   "en": ""
+   "en": "Ah, leave that to me! I shall hold a study[n]session under my personal direction![n]"
   },
   {
    "id": "00072c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "明日の放課後から部室に集合な。[n][c:611000]、お前も参加するか？[n]",
-   "en": ""
+   "en": "Assemble in the clubroom after school,[n]starting tomorrow! [c:611000],[n]will you take part as well?[n]"
   },
   {
    "id": "00077d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そうか、そうか。[n]そんなに喜ぶなって。[n]",
-   "en": ""
+   "en": "I see, I see! Come now, contain your joy![n]"
   },
   {
    "id": "0007ba",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まぁ、おれに任せておけ。[n]これでも成績は良いんだぜ。[n]",
-   "en": ""
+   "en": "Just leave it all to me. I'll have you know my[n]grades are good![n]"
   },
   {
    "id": "000805",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "心配するなって、[n]おれはこれでも成績は良いんだぜ。[n]",
-   "en": ""
+   "en": "Have no fear! I'll have you know my grades[n]are good![n]"
   },
   {
    "id": "00084e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それが信じられないんだよなぁ。[n]",
-   "en": ""
+   "en": "That is the part I find so hard to believe.[n]"
   },
   {
    "id": "000884",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いっつも映画のことしか[n]言ってないのに。[n]",
-   "en": ""
+   "en": "When all he ever talks about is films.[n]"
   },
   {
    "id": "0008c3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "才能ってヤツだな。[n]",
-   "en": ""
+   "en": "It is what they call talent![n]"
   },
   {
    "id": "0008ed",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "納得いかない。[n]",
-   "en": ""
+   "en": "I refuse to accept it.[n]"
   },
   {
    "id": "000913",
    "kind": "dlg",
    "speaker": "him",
    "jp": "この調査結果。間違いはないの？[n]",
-   "en": ""
+   "en": "These findings. You're sure there's no[n]mistake?[n]"
   },
   {
    "id": "000949",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "残念やけど、ホンモノや。[n]１３箇所の御封地のうち[n]",
-   "en": ""
+   "en": "Sorry to say, they're the real deal. There's[n]thirteen Seal Sites, see...[n]"
   },
   {
    "id": "000990",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "調査した８箇所。[n]そのうちの一つが破られとった[n]",
-   "en": ""
+   "en": "...and we checked eight of 'em. One of those[n]had been broken.[n]"
   },
   {
    "id": "0009d5",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイの割り当て分は問題なしやったけど[n]操の方の一つが破られてたんや。[n]",
-   "en": ""
+   "en": "The ones in my share were all fine, but one of[n]Misao's had been busted open.[n]"
   },
   {
    "id": "000a30",
    "kind": "dlg",
    "speaker": "him",
    "jp": "冗談じゃないわよ。[n]天照郷の方は動いてるの？[n]",
-   "en": ""
+   "en": "Give me a break. Is Tenshou Village doing[n]anything about it?[n]"
   },
   {
    "id": "000a73",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あー、探りをいれてきたんやけどなぁ。[n]",
-   "en": ""
+   "en": "Weeell, I went and did some pokin' around...[n]"
   },
   {
    "id": "000aaf",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "二週間前から警備を強化している[n]ところを見ると知っとったんやろなぁ。[n]",
-   "en": ""
+   "en": "They've been beefin' up security since two[n]weeks back, so I reckon they knew.[n]"
   },
   {
    "id": "000b0a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "凛からは？[n]",
-   "en": ""
+   "en": "Anything from Rin?[n]"
   },
   {
    "id": "000b2c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "凛ちゃんもお仕事だからねぇ、[n]何でも教えてくれるわけじゃないから。[n]",
-   "en": ""
+   "en": "Rin-chan's got her job to do, too, you know.[n]She can't tell us everything.[n]"
   },
   {
    "id": "000b85",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "しかし御封地の封印を破壊するとなると[n]人間離れした力の持ち主か・・・[n]",
-   "en": ""
+   "en": "Still, breaking the seal on a Seal Site... That'd[n]take somebody with inhuman strength...[n]"
   },
   {
    "id": "000be0",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あるいは、人間やないかもしれんな。[n]",
-   "en": ""
+   "en": "Or could be it ain't a human at all.[n]"
   },
   {
    "id": "000c1a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "縁起でもないこと言わないで頂戴。[n]",
-   "en": ""
+   "en": "Don't say things like that. You'll jinx us.[n]"
   },
   {
    "id": "000c52",
    "kind": "dlg",
    "speaker": "him",
    "jp": "とりあえず、この件はまだ[n]あの子たちには知らせなくていいわ。[n]",
-   "en": ""
+   "en": "For now, there's no need to let those kids[n]know about this.[n]"
   },
   {
    "id": "000ca5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ。[n]",
-   "en": ""
+   "en": "Yeah.[n]"
   },
   {
    "id": "000cc3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そ・れ・か・ら、御神先生は[n]期末試験の問題作成を忘れないように。[n]",
-   "en": ""
+   "en": "And. One. More. Thing. Mikami-sensei,[n]kindly don't forget to write your final exam[n]questions.[n]"
   },
   {
    "id": "000d1a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "え？ワイ、出張やったから・・・[n]",
-   "en": ""
+   "en": "Huh? But I was away on business...[n]"
   },
   {
    "id": "000d50",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ですから、時間がないと思いますので。[n]",
-   "en": ""
+   "en": "Which is precisely why I imagine you have no[n]time to lose.[n]"
   },
   {
    "id": "000d8c",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ん？ラギーは？[n]",
-   "en": ""
+   "en": "Hm? What about Raggy?[n]"
   },
   {
    "id": "000db2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれは、ＳＧコース専任だからな。[n]",
-   "en": ""
+   "en": "Me? I only teach the SG course.[n]"
   },
   {
    "id": "000dea",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "くっそーー、なんでワイだけ。[n]",
-   "en": ""
+   "en": "Dang iiit! Why's it gotta be just me?[n]"
   },
   {
    "id": "000e1e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "がんばれよ、御神先生。[n]",
-   "en": ""
+   "en": "Good luck, Mikami-sensei.[n]"
   },
   {
    "id": "000ea0",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   },
   {
    "id": "00130f",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "001635",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": ""
+   "en": "Off Campus - Dusk"
   }
  ]
 }

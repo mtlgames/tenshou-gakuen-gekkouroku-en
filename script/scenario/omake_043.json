@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・何の用だ。[n]",
-   "en": ""
+   "en": "...What do you want?[n]"
   },
   {
    "id": "000076",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・なにがうれしい。[n]",
-   "en": ""
+   "en": "...What are you so happy about?[n]"
   },
   {
    "id": "0000ec",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・ふん。[n]",
-   "en": ""
+   "en": "......Hmph.[n]"
   },
   {
    "id": "000152",
@@ -76,301 +76,301 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・勘違いするな。[n]",
-   "en": ""
+   "en": "...Don't get the wrong idea.[n]"
   },
   {
    "id": "0001bc",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれはあの学長に脅されて[n]ここに来ているだけだ。[n]",
-   "en": ""
+   "en": "I'm only here because that headmistress[n]threatened me.[n]"
   },
   {
    "id": "000203",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "まったく・・[n]旅行に同行しなければ、[n]",
-   "en": ""
+   "en": "Unbelievable... Unless I came along on this[n]trip,[n]"
   },
   {
    "id": "00023e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "三年への進級を認めない。[n]というのは、どういう理屈だ。[n]",
-   "en": ""
+   "en": "she wouldn't let me move up to third year.[n]What kind of logic is that?[n]"
   },
   {
    "id": "00028b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "くそっ・・・ばかばかしい。[n]",
-   "en": ""
+   "en": "Damn it... Ridiculous.[n]"
   },
   {
    "id": "0002bd",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・なぜおれが旅行に[n]来ているのか、だと？[n]",
-   "en": ""
+   "en": "...Why am I on this trip, you ask?[n]"
   },
   {
    "id": "000300",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・知るか。[n]理由はあの学長にでも聞けばいい。[n]",
-   "en": ""
+   "en": "...How should I know? Ask that headmistress[n]for the reason.[n]"
   },
   {
    "id": "000347",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれだってこんなばかばかしい[n]行事に付き合いたくはないさ。[n]",
-   "en": ""
+   "en": "It's not as if I want any part of this ridiculous[n]event.[n]"
   },
   {
    "id": "000398",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "くそっ・・・[n]",
-   "en": ""
+   "en": "Damn it...[n]"
   },
   {
    "id": "0003bc",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・うん？[n]",
-   "en": ""
+   "en": ".....Hm?[n]"
   },
   {
    "id": "0003e4",
    "kind": "dlg",
    "speaker": "man",
    "jp": "ハーイ。ニッポン人、オモイデ、[n]イパーーイよ。[n]",
-   "en": ""
+   "en": "Haaai! Nippon people! Memories, maaany[n]many![n]"
   },
   {
    "id": "000429",
    "kind": "dlg",
    "speaker": "man",
    "jp": "シャシンをトルよ。[n]",
-   "en": ""
+   "en": "I take photo![n]"
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・なんだこいつは。[n]追い払え、[c:610400]。[n]",
-   "en": ""
+   "en": "...Who is this? Get rid of him,[n][c:610400].[n]"
   },
   {
    "id": "000494",
    "kind": "dlg",
    "speaker": "man",
    "jp": "ダイジョブねー[n]",
-   "en": ""
+   "en": "No problem, no problem![n]"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "man",
    "jp": "コアラとイッショに[n]シャシンをトルよー[n]",
-   "en": ""
+   "en": "Together with koala, I take photo![n]"
   },
   {
    "id": "0004f7",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "な、なんだそれは？[n]",
-   "en": ""
+   "en": "Wh-What is that?[n]"
   },
   {
    "id": "000521",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・コアラ？[n]・・まさか本物か？[n]",
-   "en": ""
+   "en": "...A koala? ...It can't be a real one?[n]"
   },
   {
    "id": "00055a",
    "kind": "dlg",
    "speaker": "man",
    "jp": "ホラホラ、コアラ、[n]カワイイねー[n]",
-   "en": ""
+   "en": "Look, look, koala! So cuuute, yes?[n]"
   },
   {
    "id": "000591",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "な、なにをする！[n]",
-   "en": ""
+   "en": "Wh-What are you doing!?[n]"
   },
   {
    "id": "0005b9",
    "kind": "dlg",
    "speaker": "man",
    "jp": "ワーオ。[n]",
-   "en": ""
+   "en": "Wooow![n]"
   },
   {
    "id": "0005d9",
    "kind": "dlg",
    "speaker": "man",
    "jp": "トテモ　ヨク　ニアウよ。[n]シャシンをトルよ。[n]",
-   "en": ""
+   "en": "Very much suit you! I take photo![n]"
   },
   {
    "id": "00061c",
    "kind": "dlg",
    "speaker": "man",
    "jp": "ヨイ　シャシン　トレタよ。[n]グッドメモリー　デキタよ。[n]",
-   "en": ""
+   "en": "Good photo, I take! Good memory, all done![n]"
   },
   {
    "id": "000669",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "このうっとうしい生き物を[n]おれの腕からはずせ！[n]",
-   "en": ""
+   "en": "Get this irritating creature off my arm![n]"
   },
   {
    "id": "0006ae",
    "kind": "dlg",
    "speaker": "man",
    "jp": "グッドメモリー　[n]１００ドルよ。[n]",
-   "en": ""
+   "en": "Good memory, one hundred dollars![n]"
   },
   {
    "id": "0006e5",
    "kind": "dlg",
    "speaker": "man",
    "jp": "１００ドル　クダサイよ。[n]",
-   "en": ""
+   "en": "One hundred dollars, please![n]"
   },
   {
    "id": "000715",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふざけるな！[n]",
-   "en": ""
+   "en": "Don't mess with me![n]"
   },
   {
    "id": "000739",
    "kind": "dlg",
    "speaker": "man",
    "jp": "１００ドル　クレナイト[n]コアラ　ハナレナイよ。[n]",
-   "en": ""
+   "en": "No give one hundred dollars, koala no let go![n]"
   },
   {
    "id": "00077e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "わけがわからん。[n][c:610400]、[n]",
-   "en": ""
+   "en": "This makes no sense. [c:610400]![n]"
   },
   {
    "id": "0007af",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "なんとかしろ・・！[n]",
-   "en": ""
+   "en": "Do something...![n]"
   },
   {
    "id": "0007d9",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "はぁ、はぁ・・・[n]なんなんだ、今のは。[n]",
-   "en": ""
+   "en": "Hah, hah... What the hell was that?[n]"
   },
   {
    "id": "000816",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "観光客狙いの[r:2:さぎ]詐欺？[n]",
-   "en": ""
+   "en": "A tourist scam?[n]"
   },
   {
    "id": "00084b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "くそっ・・[n]不意をつかれた。[n]",
-   "en": ""
+   "en": "Damn it... He caught me off guard.[n]"
   },
   {
    "id": "00087e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前、金を払ったのか？[n]",
-   "en": ""
+   "en": "You. Did you pay him?[n]"
   },
   {
    "id": "0008ac",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "なに？[n]５ドルにまけてもらった、だと？[n]",
-   "en": ""
+   "en": "What? You talked him down to five dollars?[n]"
   },
   {
    "id": "0008e9",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・なんだその写真は。[n]・・・・見せろ。[n]",
-   "en": ""
+   "en": "...What's that photo? ....Show me.[n]"
   },
   {
    "id": "000928",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前・・こんなものを[n]５ドルで買ったのか・・・[n]",
-   "en": ""
+   "en": "You... You paid five dollars for this thing...?[n]"
   },
   {
    "id": "00096d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その写真を捨てろ。[n]誰にも見せるな。[n]",
-   "en": ""
+   "en": "Throw that photo away. Don't show it to[n]anyone.[n]"
   },
   {
    "id": "0009a8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "屈辱だ。耐えきれん。[n]",
-   "en": ""
+   "en": "The humiliation. I can't stand it.[n]"
   },
   {
    "id": "0009d4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・捨てろと言っているだろうが！[n]くそっ・・・！[n]",
-   "en": ""
+   "en": "...I said throw it away! Damn it...![n]"
   },
   {
    "id": "000a1b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おい[c:610400]、おれは本気だ。[n]",
-   "en": ""
+   "en": "Hey, [c:610400], I'm serious.[n]"
   },
   {
    "id": "000a4d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おい、捨てろ！[n]持ち歩くな！[n]",
-   "en": ""
+   "en": "Hey, get rid of it! Don't carry it around![n]"
   },
   {
    "id": "000a80",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おい、こら、聞いてるのか[n][c:610400]。[n]",
-   "en": ""
+   "en": "Hey! You! Are you listening,[n][c:610400]?[n]"
   },
   {
    "id": "000ab9",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その写真、[n]破り捨ててやるからおれに渡せ！[n]",
-   "en": ""
+   "en": "Hand over that photo so I can rip it to shreds![n]"
   },
   {
    "id": "000b69",

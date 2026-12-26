@@ -5,61 +5,61 @@
    "id": "000020",
    "kind": "name",
    "jp": "時計塔",
-   "en": ""
+   "en": "Clock Tower"
   },
   {
    "id": "000028",
    "kind": "table",
    "jp": "(rubi@とけいとう@3)時計塔[n][n]月詠学院新校舎のシンボルとして[n]建てられたもの。[n]屋上は通常は開放されていないが、[n]生徒たちが忍びこんでいることも多い。[n]校舎には不釣り合いな高さなため、[n][n]ただの時計塔として以外の役目が[n]あるのではないかと噂されている。",
-   "en": ""
+   "en": "Clock Tower[n][n]Built as the symbol of Tsukuyomi Academy's[n]new school building. The roof is normally[n]closed, but students often sneak in. It is too[n]tall for the school building, so rumor has it[n]that it has some purpose other than being a[n]mere clock tower."
   },
   {
    "id": "000122",
    "kind": "name",
    "jp": "赤坂神社",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "00012c",
    "kind": "table",
    "jp": "(rubi@あかさかじんじゃ@4)赤坂神社[n][n]一見、普通の神社だがそこには……。",
-   "en": ""
+   "en": "Akasaka Shrine[n][n]At first glance an ordinary shrine, but..."
   },
   {
    "id": "000179",
    "kind": "name",
    "jp": "月島マリンパーク",
-   "en": ""
+   "en": "Tsukishima Marine Park"
   },
   {
    "id": "00018b",
    "kind": "table",
    "jp": "(rubi@つきしままりんぱーく@8)月島マリンパーク[n][n]水族館。[n][n]月詠学院生にとっては[n]定番のデートスポット。",
-   "en": ""
+   "en": "Tsukishima Marine Park[n][n]An aquarium. For students of Tsukuyomi[n]Academy, it is the standard spot for a date."
   },
   {
    "id": "0001f7",
    "kind": "name",
    "jp": "ねこやカフェ",
-   "en": ""
+   "en": "Nekoya Cafe"
   },
   {
    "id": "000205",
    "kind": "table",
    "jp": "(rubi@ねこやかふぇ@6)ねこやカフェ[n][n]スィーツのおいしい人気カフェ。[n][n]月詠学院から近いため、[n]学院生の姿を見かけることも多い。",
-   "en": ""
+   "en": "Nekoya Cafe[n][n]A popular cafe with delicious sweets. As it is[n]close to Tsukuyomi Academy, its students are[n]often seen here."
   },
   {
    "id": "000287",
    "kind": "name",
    "jp": "満腹ラーメン",
-   "en": ""
+   "en": "Manpuku Ramen"
   },
   {
    "id": "000295",
    "kind": "table",
    "jp": "(rubi@まんぷくらーめん@6)満腹ラーメン[n][n]月詠学院の、特に男子生徒御用達の[n]ラーメン屋。[n]にんにくたっぷりのラーメンは[n]スタミナ満点だが、[n]女子からはやや敬遠されている。",
-   "en": ""
+   "en": "Manpuku Ramen[n][n]A ramen shop favored by the students of[n]Tsukuyomi Academy, the boys above all. Its[n]ramen, loaded with garlic, is packed with[n]energy, but the girls tend to keep their[n]distance."
   },
   {
    "id": "000340",
@@ -71,31 +71,31 @@
    "id": "000346",
    "kind": "table",
    "jp": "(rubi@ほうげん@2)法眼[n][n]前作、転生學園幻蒼録にて登場。[n]前学院長・(rubi@もりじゅんいちろう@4)森准一郎の推し進めた、[n]ネオゲノム計画で生み出された、[n]エターナル・ジーンによるクローン。[n]その魂は、(rubi@はんごん@2)反魂の術で呼び出された[n](rubi@おにおう@2)鬼王の物であった。",
-   "en": ""
+   "en": "Hougen[n][n]Appeared in the previous game, Tenshou[n]Gakuen Gensouroku. An Eternal Gene clone,[n]born of the Neo Genome Project that former[n]headmaster Jun'ichirou Mori pushed forward.[n]His soul was that of a Demon King, called up[n]with the soul-recall art."
   },
   {
    "id": "000457",
    "kind": "name",
    "jp": "風間康胤",
-   "en": ""
+   "en": "Yasutane Kazama"
   },
   {
    "id": "000461",
    "kind": "table",
    "jp": "(rubi@かざまやすたね@4)風間康胤[n][n]前作、転生學園幻蒼録にて登場。[n][n]天照郷の重鎮であったが、月詠学院の[n]前学院長・森准一郎と結び暗躍、[n]最期は黄泉の力をも得ようとするも、[n](rubi@い@1)伊(rubi@なみ@1)波(rubi@あす@1)飛(rubi@か@1)鳥らにより阻止された。",
-   "en": ""
+   "en": "Yasutane Kazama[n][n]Appeared in the previous game, Tenshou[n]Gakuen Gensouroku. A leading figure of[n]Tenshou Village, he plotted with former[n]Tsukuyomi headmaster Jun'ichirou Mori. In[n]the end he sought even the power of Yomi,[n]but was stopped by Asuka Inami and others."
   },
   {
    "id": "00055b",
    "kind": "name",
    "jp": "森准一郎",
-   "en": ""
+   "en": "Jun'ichirou Mori"
   },
   {
    "id": "000565",
    "kind": "table",
    "jp": "(rubi@もりじゅんいちろう@4)森准一郎[n][n]前作、転生學園幻蒼録にて登場。[n]月詠学院の前学院長。[n]ネオゲノム計画を(rubi@かくさく@2)画策し、[n](rubi@しんせい@2)真世(rubi@き@1)紀の王となる野望を持つが、[n]伊波飛鳥らの活躍により[n]その野望は(rubi@つい@1)潰える。",
-   "en": ""
+   "en": "Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou[n]Gakuen Gensouroku. Former headmaster of[n]Tsukuyomi Academy. He schemed up the Neo[n]Genome Project with the ambition of[n]becoming king of the True Century, but Asuka[n]Inami and his friends put an end to it."
   },
   {
    "id": "000661",
@@ -107,7 +107,7 @@
    "id": "000669",
    "kind": "table",
    "jp": "(rubi@らんぺきだい@3)藍碧台[n][n]天照郷を一望できる丘。[n]景色が良く、[n]子供達の遊び場であったり、[n]物思いにふける者が[n]散策を楽しんだりしている。",
-   "en": ""
+   "en": "Ranpeki Heights[n][n]A hill overlooking the whole of Tenshou[n]Village. The view is fine; children play here,[n]and those lost in thought enjoy a stroll."
   },
   {
    "id": "0006fa",
@@ -119,7 +119,7 @@
    "id": "000706",
    "kind": "table",
    "jp": "(rubi@ほうぞういんどうじょう@5)宝蔵院道場[n][n](rubi@ほうぞういんかなえ@4)宝蔵院鼎が師範を務める道場。[n]武芸全般を教え、[n]そのシゴキのきつさは有名だが、[n]その成果も有名で門下生は多い。[n]結崎亮も、天照郷在住中は通っていた。",
-   "en": ""
+   "en": "Houzouin Dojo[n][n]The dojo where Kanae Houzouin is Master. It[n]teaches all the martial arts. It is known for[n]brutal training, but also for its results, and has[n]many pupils. Ryou Yuuzaki went there too[n]when he lived in Tenshou Village."
   },
   {
    "id": "0007e5",
@@ -131,7 +131,7 @@
    "id": "0007ed",
    "kind": "table",
    "jp": "(rubi@けいせつりょう@3)蛍雪寮[n][n]天照館高等学校付属の男子学生寮。",
-   "en": ""
+   "en": "Keisetsu Dorm[n][n]Boys' dormitory of Tenshoukan High School."
   },
   {
    "id": "000835",
@@ -143,7 +143,7 @@
    "id": "00083d",
    "kind": "table",
    "jp": "(rubi@きくみやどう@3)菊宮堂[n][n]表向きは骨董屋だが、[n][n]退魔用のアイテム・武器等を[n]販売している鎮守人御用達の店。[n]店長は(rubi@きくみやあや@3)菊宮彩(rubi@め@1)女だが、不在がちで、[n](rubi@いち@1)一(rubi@の@1)之(rubi@せ@1)瀬(rubi@か@1)伽(rubi@づき@1)月が代理店長を務めている。",
-   "en": ""
+   "en": "Kikumiya-dou[n][n]On the surface an antique shop, but it sells[n]items and weapons for exorcism, and[n]shizumori are its regulars. Its owner is Ayame[n]Kikumiya, but she is often away, and Kazuki[n]Ichinose is acting manager."
   },
   {
    "id": "000951",
@@ -155,7 +155,7 @@
    "id": "000959",
    "kind": "table",
    "jp": "(rubi@あじさい@3)紫陽花[n][n]天照館高等学校の生徒たちがよく[n]集まっているファミリーレストラン。",
-   "en": ""
+   "en": "Ajisai[n][n]A family restaurant where Tenshoukan High[n]School students often gather."
   },
   {
    "id": "0009bd",
@@ -167,7 +167,7 @@
    "id": "0009c7",
    "kind": "table",
    "jp": "(rubi@おきつこうじ@4)奥津小路[n][n]天照郷の目抜き通り。[n][n]様々な店が軒を並べており、[n]紫陽花もこの一角にある。",
-   "en": ""
+   "en": "Okutsu Lane[n][n]Tenshou Village's main street. It is lined with[n]all kinds of shops, and Ajisai stands here, too."
   },
   {
    "id": "000a39",
@@ -179,127 +179,127 @@
    "id": "000a41",
    "kind": "table",
    "jp": "(rubi@こうわえん@3)興和苑[n][n]様々に様式を集めた日本庭園。[n]天照郷内での行事でよく使われている。",
-   "en": ""
+   "en": "Kouwaen[n][n]A Japanese garden in a mix of styles, often[n]used for events in Tenshou Village."
   },
   {
    "id": "000aa7",
    "kind": "name",
    "jp": "明神館",
-   "en": ""
+   "en": "Myoujinkan"
   },
   {
    "id": "000aaf",
    "kind": "table",
    "jp": "(rubi@みょうじんかん@3)明神館[n][n]験力発現の素質を持った苗子と呼ばれる[n]子供たちを育てるために建てられた施設。[n]その多くが鎮守人によって日本各地から[n]集められた孤児たちであり、[n]幼児から学生まで[n]様々の年頃の少年少女が住んでいる。",
-   "en": ""
+   "en": "Myoujinkan[n][n]A home built to raise the children called[n]naeko, who have the gift to awaken gen[n]power. Most are orphans gathered from all[n]over Japan by the shizumori, and boys and[n]girls of all ages live here, from infants to[n]students."
   },
   {
    "id": "000b97",
    "kind": "name",
    "jp": "タケさん",
-   "en": ""
+   "en": "Take-san"
   },
   {
    "id": "000ba1",
    "kind": "table",
    "jp": "(rubi@たけさん@4)タケさん[n][n]苗子を育てる目的で建てられた、[n]明神館の世話と切り盛りするオバさん。",
-   "en": ""
+   "en": "Take-san[n][n]The lady who looks after and runs[n]Myoujinkan, the home built to raise naeko."
   },
   {
    "id": "000c09",
    "kind": "name",
    "jp": "伝馬浦",
-   "en": ""
+   "en": "Denmaura"
   },
   {
    "id": "000c11",
    "kind": "table",
    "jp": "(rubi@でんまうら@3)伝馬浦[n][n]映画研究部が夏合宿を行った場所。[n][n]山が海の近くまでせり出しており、[n]景色の良い場所が多い。",
-   "en": ""
+   "en": "Denmaura[n][n]Where the Film Club held its summer camp.[n]The mountains reach almost to the sea, and[n]there are many spots with fine views."
   },
   {
    "id": "000c8f",
    "kind": "name",
    "jp": "蒼鷹山",
-   "en": ""
+   "en": "Mt. Souyou"
   },
   {
    "id": "000c97",
    "kind": "table",
    "jp": "(rubi@そうようさん@3)蒼鷹山[n][n]夏合宿のオリエンテーリングで[n]登った山。",
-   "en": ""
+   "en": "Mt. Souyou[n][n]The mountain climbed in the orienteering at[n]the summer camp."
   },
   {
    "id": "000ce5",
    "kind": "name",
    "jp": "清水ワンダーパーク",
-   "en": ""
+   "en": "Shimizu Wonder Park"
   },
   {
    "id": "000cf9",
    "kind": "table",
    "jp": "(rubi@しみずわんだーぱーく@9)清水ワンダーパーク[n][n]月詠学院退魔班が[n]退魔任務で訪れた廃棄テーマパーク。[n]ここで尤と出会う。",
-   "en": ""
+   "en": "Shimizu Wonder Park[n][n]An abandoned theme park that Tsukuyomi's[n]Exorcism Squad visited on a mission. Here[n]they meet Yuu."
   },
   {
    "id": "000d7a",
    "kind": "name",
    "jp": "風の塔",
-   "en": ""
+   "en": "Tower of Wind"
   },
   {
    "id": "000d82",
    "kind": "table",
    "jp": "(rubi@かぜのとう@3)風の塔[n][n]神奈川県川崎市と千葉県木更津市を繋ぐ、[n]東京湾アクアラインに付設して[n]川崎市浮島の沖合約５キロに作られた[n]人工島。直径約１００メートル。[n]トンネル内の送排気を行う[n]ダクトの機能を果たしている。[n](rubi@こうしんてん@3)庚申天(rubi@ま@1)魔の(rubi@へん@1)変で、[n][n]十三連座が崩壊しかけたことに[n]危機感をもった神祇庁の協力により、[n]その最深部には鬼王・大嶽丸を封じた[n]十三連座の一つを構成する御封石が[n]密かに移築されていた。",
-   "en": ""
+   "en": "Tower of Wind[n][n]An artificial island about 100 meters across,[n]some 5 km off Ukishima in Kawasaki. It was[n]built as part of the Tokyo Bay Aqua-Line,[n]which links Kawasaki in Kanagawa with[n]Kisarazu in Chiba, and serves as a duct to[n]ventilate the tunnel. When the Koushin[n]Tenma Incident nearly brought down the[n]Thirteen Linked Seals, the Divine Affairs[n]Agency saw the danger and helped to move a[n]Seal Stone, the part of the Linked Seals that[n]held the Demon King Ootakemaru, in secret to[n]its deepest level."
   },
   {
    "id": "000f3c",
    "kind": "name",
    "jp": "シズナ",
-   "en": ""
+   "en": "Shizuna"
   },
   {
    "id": "000f44",
    "kind": "table",
    "jp": "(rubi@しずな@3)シズナ[n][n]かつて、八鬼王を鎮めるために[n]天照の柱としてその身を捧げた人物。",
-   "en": ""
+   "en": "Shizuna[n][n]She who once gave herself as the pillar of[n]Tenshou to quell the Eight Demon Kings."
   },
   {
    "id": "000fa4",
    "kind": "name",
    "jp": "白虎門",
-   "en": ""
+   "en": "Byakko Gate"
   },
   {
    "id": "000fac",
    "kind": "table",
    "jp": "(rubi@びゃっこもん@3)白虎門[n][n]天照郷の西方に当たる門。",
-   "en": ""
+   "en": "Byakko Gate[n][n]The gate to the west of Tenshou Village."
   },
   {
    "id": "000feb",
    "kind": "name",
    "jp": "青龍門",
-   "en": ""
+   "en": "Seiryuu Gate"
   },
   {
    "id": "000ff3",
    "kind": "table",
    "jp": "(rubi@せいりゅうもん@3)青龍門[n][n]天照郷の東方に当たる門。[n][n]もともとは朱雀大門の[n]名称だけがあったが、[n]それに対応する形で東方の門を[n]青龍門と呼ぶようになった。[n]その先に藍碧台などがある。",
-   "en": ""
+   "en": "Seiryuu Gate[n][n]The gate to the east of Tenshou Village.[n]Originally only Suzaku Gate had a name; to[n]match it, the eastern gate came to be called[n]Seiryuu Gate. Beyond it lie Ranpeki Heights[n]and other places."
   },
   {
    "id": "0010b2",
    "kind": "name",
    "jp": "ネズミーランド",
-   "en": ""
+   "en": "Nezumi Land"
   },
   {
    "id": "0010c2",
    "kind": "table",
    "jp": "(rubi@ねずみーらんど@7)ネズミーランド[n][n]たのしい所。",
-   "en": ""
+   "en": "Nezumi Land[n][n]A fun place."
   }
  ]
 }

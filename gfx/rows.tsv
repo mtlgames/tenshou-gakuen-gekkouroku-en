@@ -155,12 +155,12 @@ number	file	offset	picture	width	height	group	keep
 2867	scr/img/pack_res.pck	0x38800	0	88	64	orbs	
 2868	scr/img/pack_res.pck	0x3a800	0	88	64	orbs	
 2869	scr/img/pack_res.pck	0x3c800	0	88	64	orbs	
-2870	scr/img/pack_res.pck	0x3e800	0	88	64	orbs	
-2871	scr/img/pack_res.pck	0x40800	0	144	144	orbs	
-2872	scr/img/pack_res.pck	0x43800	0	144	144	orbs	
-2873	scr/img/pack_res.pck	0x46800	0	96	96	orbs	
-2874	scr/img/pack_res.pck	0x48000	0	88	64	orbs	
-2875	scr/img/pack_res.pck	0x49000	0	80	72	orbs	
+2870	scr/img/pack_res.pck	0x3e800	0	88	64	orbs	blank orb
+2871	scr/img/pack_res.pck	0x40800	0	144	144	orbs	ring or glow, no writing
+2872	scr/img/pack_res.pck	0x43800	0	144	144	orbs	ring or glow, no writing
+2873	scr/img/pack_res.pck	0x46800	0	96	96	orbs	ring or glow, no writing
+2874	scr/img/pack_res.pck	0x48000	0	88	64	orbs	ring or glow, no writing
+2875	scr/img/pack_res.pck	0x49000	0	80	72	orbs	ring or glow, no writing
 2876	scr/img/pack_res.pck	0x4a000	0	88	64	orbs	
 2877	scr/img/pack_res.pck	0x4c000	0	88	64	orbs	
 2878	scr/img/pack_res.pck	0x4e000	0	88	64	orbs	
@@ -204,11 +204,11 @@ number	file	offset	picture	width	height	group	keep
 2968	scr/img/input/month.tm2	0x0	0	72	24	save	
 2969	scr/img/input/name.tm2	0x0	0	640	448	save	
 2999	scr/map/etc/end.tm2	0x0	0	224	40	map	
-3000	scr/map/etc/icon.tm2	0x0	0	480	24	map	
-3001	scr/map/etc/line_b.tm2	0x0	0	168	4	map	
-3002	scr/map/etc/line_e.tm2	0x0	0	168	4	map	
+3000	scr/map/etc/icon.tm2	0x0	0	480	24	map	face icons and numbers
+3001	scr/map/etc/line_b.tm2	0x0	0	168	4	map	bare bar
+3002	scr/map/etc/line_e.tm2	0x0	0	168	4	map	bare bar
 3003	scr/map/etc/load.tm2	0x0	0	224	40	map	
-3004	scr/map/etc/mentu.tm2	0x0	0	263	40	map	
+3004	scr/map/etc/mentu.tm2	0x0	0	263	40	map	bare bar
 3005	scr/map/etc/next.tm2	0x0	0	224	40	map	
 3006	scr/map/etc/next2.tm2	0x0	0	224	40	map	
 3007	scr/map/etc/option.tm2	0x0	0	224	40	map	
@@ -224,25 +224,25 @@ number	file	offset	picture	width	height	group	keep
 3025	scr/map/m00/name_08.tm2	0x0	0	64	32	map	
 3026	scr/map/m00/name_09.tm2	0x0	0	64	32	map	
 3027	scr/map/m00/name_10.tm2	0x0	0	96	32	map	
-3028	scr/map/m00/0/bg.tm2	0x0	0	656	448	map	
-3029	scr/map/m00/0/place_00.tm2	0x0	0	32	128	map	
-3030	scr/map/m00/0/place_01.tm2	0x0	0	248	176	map	
-3031	scr/map/m00/0/place_05.tm2	0x0	0	160	128	map	
-3032	scr/map/m00/0/place_06.tm2	0x0	0	272	144	map	
-3033	scr/map/m00/0/place_07.tm2	0x0	0	144	88	map	
-3034	scr/map/m00/0/place_08.tm2	0x0	0	72	32	map	
-3035	scr/map/m00/0/place_09.tm2	0x0	0	72	32	map	
-3036	scr/map/m00/0/place_10.tm2	0x0	0	192	128	map	
-3037	scr/map/m00/1/bg.tm2	0x0	0	656	448	map	
-3038	scr/map/m00/1/place_00.tm2	0x0	0	32	128	map	
-3039	scr/map/m00/1/place_01.tm2	0x0	0	248	176	map	
-3040	scr/map/m00/1/place_05.tm2	0x0	0	160	128	map	
-3041	scr/map/m00/1/place_06.tm2	0x0	0	272	144	map	
-3042	scr/map/m00/1/place_07.tm2	0x0	0	144	88	map	
-3043	scr/map/m00/1/place_08.tm2	0x0	0	72	32	map	
-3044	scr/map/m00/1/place_09.tm2	0x0	0	72	32	map	
-3045	scr/map/m00/1/place_10.tm2	0x0	0	192	128	map	
-3046	scr/map/m00/2/bg.tm2	0x0	0	656	448	map	
+3028	scr/map/m00/0/bg.tm2	0x0	0	656	448	map	map art, no writing
+3029	scr/map/m00/0/place_00.tm2	0x0	0	32	128	map	map art, no writing
+3030	scr/map/m00/0/place_01.tm2	0x0	0	248	176	map	map art, no writing
+3031	scr/map/m00/0/place_05.tm2	0x0	0	160	128	map	map art, no writing
+3032	scr/map/m00/0/place_06.tm2	0x0	0	272	144	map	map art, no writing
+3033	scr/map/m00/0/place_07.tm2	0x0	0	144	88	map	map art, no writing
+3034	scr/map/m00/0/place_08.tm2	0x0	0	72	32	map	map art, no writing
+3035	scr/map/m00/0/place_09.tm2	0x0	0	72	32	map	map art, no writing
+3036	scr/map/m00/0/place_10.tm2	0x0	0	192	128	map	map art, no writing
+3037	scr/map/m00/1/bg.tm2	0x0	0	656	448	map	map art, no writing
+3038	scr/map/m00/1/place_00.tm2	0x0	0	32	128	map	map art, no writing
+3039	scr/map/m00/1/place_01.tm2	0x0	0	248	176	map	map art, no writing
+3040	scr/map/m00/1/place_05.tm2	0x0	0	160	128	map	map art, no writing
+3041	scr/map/m00/1/place_06.tm2	0x0	0	272	144	map	map art, no writing
+3042	scr/map/m00/1/place_07.tm2	0x0	0	144	88	map	map art, no writing
+3043	scr/map/m00/1/place_08.tm2	0x0	0	72	32	map	map art, no writing
+3044	scr/map/m00/1/place_09.tm2	0x0	0	72	32	map	map art, no writing
+3045	scr/map/m00/1/place_10.tm2	0x0	0	192	128	map	map art, no writing
+3046	scr/map/m00/2/bg.tm2	0x0	0	656	448	map	map art, no writing
 3047	scr/map/m01/name_00.tm2	0x0	0	144	32	map	
 3048	scr/map/m01/name_01.tm2	0x0	0	144	64	map	
 3049	scr/map/m01/name_02.tm2	0x0	0	112	32	map	
@@ -252,33 +252,33 @@ number	file	offset	picture	width	height	group	keep
 3053	scr/map/m01/name_06.tm2	0x0	0	64	32	map	
 3054	scr/map/m01/name_07.tm2	0x0	0	160	32	map	
 3055	scr/map/m01/name_08.tm2	0x0	0	144	32	map	
-3056	scr/map/m01/0/bg.tm2	0x0	0	656	448	map	
-3057	scr/map/m01/0/place_00.tm2	0x0	0	64	48	map	
-3058	scr/map/m01/0/place_01.tm2	0x0	0	208	96	map	
-3059	scr/map/m01/0/place_02.tm2	0x0	0	144	48	map	
-3060	scr/map/m01/0/place_03.tm2	0x0	0	160	80	map	
-3061	scr/map/m01/0/place_04.tm2	0x0	0	96	32	map	
-3062	scr/map/m01/0/place_06.tm2	0x0	0	128	48	map	
-3063	scr/map/m01/0/place_07.tm2	0x0	0	48	32	map	
-3064	scr/map/m01/0/place_08.tm2	0x0	0	64	48	map	
-3065	scr/map/m01/1/bg.tm2	0x0	0	656	448	map	
-3066	scr/map/m01/1/place_00.tm2	0x0	0	64	48	map	
-3067	scr/map/m01/1/place_01.tm2	0x0	0	208	96	map	
-3068	scr/map/m01/1/place_02.tm2	0x0	0	144	48	map	
-3069	scr/map/m01/1/place_03.tm2	0x0	0	160	80	map	
-3070	scr/map/m01/1/place_04.tm2	0x0	0	96	32	map	
-3071	scr/map/m01/1/place_06.tm2	0x0	0	128	48	map	
-3072	scr/map/m01/1/place_07.tm2	0x0	0	48	31	map	
-3073	scr/map/m01/1/place_08.tm2	0x0	0	64	48	map	
-3074	scr/map/m01/2/bg.tm2	0x0	0	656	448	map	
-3075	scr/map/m01/2/place_00.tm2	0x0	0	64	48	map	
-3076	scr/map/m01/2/place_01.tm2	0x0	0	208	96	map	
-3077	scr/map/m01/2/place_02.tm2	0x0	0	144	48	map	
-3078	scr/map/m01/2/place_03.tm2	0x0	0	160	80	map	
-3079	scr/map/m01/2/place_04.tm2	0x0	0	96	32	map	
-3080	scr/map/m01/2/place_06.tm2	0x0	0	128	48	map	
-3081	scr/map/m01/2/place_07.tm2	0x0	0	48	32	map	
-3082	scr/map/m01/2/place_08.tm2	0x0	0	64	48	map	
+3056	scr/map/m01/0/bg.tm2	0x0	0	656	448	map	map art, no writing
+3057	scr/map/m01/0/place_00.tm2	0x0	0	64	48	map	map art, no writing
+3058	scr/map/m01/0/place_01.tm2	0x0	0	208	96	map	map art, no writing
+3059	scr/map/m01/0/place_02.tm2	0x0	0	144	48	map	map art, no writing
+3060	scr/map/m01/0/place_03.tm2	0x0	0	160	80	map	map art, no writing
+3061	scr/map/m01/0/place_04.tm2	0x0	0	96	32	map	map art, no writing
+3062	scr/map/m01/0/place_06.tm2	0x0	0	128	48	map	map art, no writing
+3063	scr/map/m01/0/place_07.tm2	0x0	0	48	32	map	map art, no writing
+3064	scr/map/m01/0/place_08.tm2	0x0	0	64	48	map	map art, no writing
+3065	scr/map/m01/1/bg.tm2	0x0	0	656	448	map	map art, no writing
+3066	scr/map/m01/1/place_00.tm2	0x0	0	64	48	map	map art, no writing
+3067	scr/map/m01/1/place_01.tm2	0x0	0	208	96	map	map art, no writing
+3068	scr/map/m01/1/place_02.tm2	0x0	0	144	48	map	map art, no writing
+3069	scr/map/m01/1/place_03.tm2	0x0	0	160	80	map	map art, no writing
+3070	scr/map/m01/1/place_04.tm2	0x0	0	96	32	map	map art, no writing
+3071	scr/map/m01/1/place_06.tm2	0x0	0	128	48	map	map art, no writing
+3072	scr/map/m01/1/place_07.tm2	0x0	0	48	31	map	map art, no writing
+3073	scr/map/m01/1/place_08.tm2	0x0	0	64	48	map	map art, no writing
+3074	scr/map/m01/2/bg.tm2	0x0	0	656	448	map	map art, no writing
+3075	scr/map/m01/2/place_00.tm2	0x0	0	64	48	map	map art, no writing
+3076	scr/map/m01/2/place_01.tm2	0x0	0	208	96	map	map art, no writing
+3077	scr/map/m01/2/place_02.tm2	0x0	0	144	48	map	map art, no writing
+3078	scr/map/m01/2/place_03.tm2	0x0	0	160	80	map	map art, no writing
+3079	scr/map/m01/2/place_04.tm2	0x0	0	96	32	map	map art, no writing
+3080	scr/map/m01/2/place_06.tm2	0x0	0	128	48	map	map art, no writing
+3081	scr/map/m01/2/place_07.tm2	0x0	0	48	32	map	map art, no writing
+3082	scr/map/m01/2/place_08.tm2	0x0	0	64	48	map	map art, no writing
 3083	scr/map/m02/name_00.tm2	0x0	0	128	32	map	
 3084	scr/map/m02/name_01.tm2	0x0	0	128	32	map	
 3085	scr/map/m02/name_02.tm2	0x0	0	128	32	map	

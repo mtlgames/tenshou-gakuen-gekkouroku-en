@@ -5,49 +5,49 @@
    "id": "002260",
    "kind": "item",
    "jp": "選択",
-   "en": ""
+   "en": "Select"
   },
   {
    "id": "002265",
    "kind": "item",
    "jp": "草凪",
-   "en": ""
+   "en": "Kusanagi"
   },
   {
    "id": "00226a",
    "kind": "item",
    "jp": "結崎",
-   "en": ""
+   "en": "Yuuzaki"
   },
   {
    "id": "00226f",
    "kind": "item",
    "jp": "館脇",
-   "en": ""
+   "en": "Tatewaki"
   },
   {
    "id": "002274",
    "kind": "item",
    "jp": "天草",
-   "en": ""
+   "en": "Amakusa"
   },
   {
    "id": "002279",
    "kind": "item",
    "jp": "剣持",
-   "en": ""
+   "en": "Kenmochi"
   },
   {
    "id": "00227e",
    "kind": "item",
    "jp": "舞坂",
-   "en": ""
+   "en": "Maisaka"
   },
   {
    "id": "002283",
    "kind": "item",
    "jp": "深山木",
-   "en": ""
+   "en": "Miyamagi"
   },
   {
    "id": "00228a",
@@ -59,37 +59,37 @@
    "id": "002291",
    "kind": "item",
    "jp": "夕",
-   "en": ""
+   "en": "Yuu"
   },
   {
    "id": "002294",
    "kind": "item",
    "jp": "南宮",
-   "en": ""
+   "en": "Nanguu"
   },
   {
    "id": "002299",
    "kind": "item",
    "jp": "仁科",
-   "en": ""
+   "en": "Nishina"
   },
   {
    "id": "00229e",
    "kind": "item",
    "jp": "水間谷",
-   "en": ""
+   "en": "Mimatani"
   },
   {
    "id": "0022a5",
    "kind": "item",
    "jp": "若林",
-   "en": ""
+   "en": "Wakabayashi"
   },
   {
    "id": "0022aa",
    "kind": "item",
    "jp": "鷹取",
-   "en": ""
+   "en": "Takatori"
   },
   {
    "id": "0022af",
@@ -101,61 +101,61 @@
    "id": "0022b4",
    "kind": "item",
    "jp": "七瀬",
-   "en": ""
+   "en": "Nanase"
   },
   {
    "id": "0022ba",
    "kind": "item",
    "jp": "オブ１",
-   "en": ""
+   "en": "Object 1"
   },
   {
    "id": "0022c1",
    "kind": "item",
    "jp": "オブ２",
-   "en": ""
+   "en": "Object 2"
   },
   {
    "id": "0022c8",
    "kind": "item",
    "jp": "オブ３",
-   "en": ""
+   "en": "Object 3"
   },
   {
    "id": "0022cf",
    "kind": "item",
    "jp": "オブ４",
-   "en": ""
+   "en": "Object 4"
   },
   {
    "id": "0022d6",
    "kind": "item",
    "jp": "オブ５",
-   "en": ""
+   "en": "Object 5"
   },
   {
    "id": "0022e2",
    "kind": "item",
    "jp": "大嶽丸",
-   "en": ""
+   "en": "Ootakemaru"
   },
   {
    "id": "0022e9",
    "kind": "item",
    "jp": "羅生",
-   "en": ""
+   "en": "Rashou"
   },
   {
    "id": "0022ee",
    "kind": "item",
    "jp": "白面",
-   "en": ""
+   "en": "Byakumen"
   },
   {
    "id": "0022f3",
    "kind": "item",
    "jp": "呉羽",
-   "en": ""
+   "en": "Kureha"
   },
   {
    "id": "0022f8",
@@ -167,61 +167,61 @@
    "id": "0022fd",
    "kind": "item",
    "jp": "帝",
-   "en": ""
+   "en": "Mikado"
   },
   {
    "id": "002301",
    "kind": "item",
    "jp": "水守",
-   "en": ""
+   "en": "Mizumori"
   },
   {
    "id": "002308",
    "kind": "item",
    "jp": "天草",
-   "en": ""
+   "en": "Amakusa"
   },
   {
    "id": "00230d",
    "kind": "item",
    "jp": "尤",
-   "en": ""
+   "en": "Yuu"
   },
   {
    "id": "002310",
    "kind": "item",
    "jp": "舞坂",
-   "en": ""
+   "en": "Maisaka"
   },
   {
    "id": "002315",
    "kind": "item",
    "jp": "深山木",
-   "en": ""
+   "en": "Miyamagi"
   },
   {
    "id": "00231c",
    "kind": "item",
    "jp": "夕",
-   "en": ""
+   "en": "Yuu"
   },
   {
    "id": "00231f",
    "kind": "item",
    "jp": "南宮",
-   "en": ""
+   "en": "Nanguu"
   },
   {
    "id": "002324",
    "kind": "item",
    "jp": "水間谷",
-   "en": ""
+   "en": "Mimatani"
   },
   {
    "id": "00232b",
    "kind": "item",
    "jp": "鎮守人",
-   "en": ""
+   "en": "Shizumori"
   },
   {
    "id": "002333",
@@ -233,43 +233,43 @@
    "id": "00233a",
    "kind": "item",
    "jp": "投影鬼",
-   "en": ""
+   "en": "Cast Shade"
   },
   {
    "id": "002341",
    "kind": "item",
    "jp": "土影鬼",
-   "en": ""
+   "en": "Earth Shade"
   },
   {
    "id": "002348",
    "kind": "item",
    "jp": "金影鬼",
-   "en": ""
+   "en": "Metal Shade"
   },
   {
    "id": "00234f",
    "kind": "item",
    "jp": "呪木鬼",
-   "en": ""
+   "en": "Wood Hexer"
   },
   {
    "id": "002356",
    "kind": "item",
    "jp": "呪水鬼",
-   "en": ""
+   "en": "Water Hexer"
   },
   {
    "id": "00235d",
    "kind": "item",
    "jp": "呪壌鬼",
-   "en": ""
+   "en": "Earth Hexer"
   },
   {
    "id": "002364",
    "kind": "item",
    "jp": "異金鬼",
-   "en": ""
+   "en": "Metal Ogre"
   },
   {
    "id": "00236b",
@@ -281,67 +281,67 @@
    "id": "002372",
    "kind": "item",
    "jp": "異木鬼",
-   "en": ""
+   "en": "Wood Ogre"
   },
   {
    "id": "002379",
    "kind": "item",
    "jp": "亜水蛟",
-   "en": ""
+   "en": "Water Wyrm"
   },
   {
    "id": "002380",
    "kind": "item",
    "jp": "亜金蛟",
-   "en": ""
+   "en": "Metal Wyrm"
   },
   {
    "id": "002387",
    "kind": "item",
    "jp": "亜木蛟",
-   "en": ""
+   "en": "Wood Wyrm"
   },
   {
    "id": "00238e",
    "kind": "item",
    "jp": "水狗賓",
-   "en": ""
+   "en": "Water Guhin"
   },
   {
    "id": "002395",
    "kind": "item",
    "jp": "西洋犬",
-   "en": ""
+   "en": "Western Dog"
   },
   {
    "id": "00239c",
    "kind": "item",
    "jp": "金狗賓",
-   "en": ""
+   "en": "Metal Guhin"
   },
   {
    "id": "0023a3",
    "kind": "item",
    "jp": "火狐",
-   "en": ""
+   "en": "Fire Fox"
   },
   {
    "id": "0023a8",
    "kind": "item",
    "jp": "水狐",
-   "en": ""
+   "en": "Water Fox"
   },
   {
    "id": "0023ad",
    "kind": "item",
    "jp": "木狐",
-   "en": ""
+   "en": "Wood Fox"
   },
   {
    "id": "0023b2",
    "kind": "item",
    "jp": "金髏",
-   "en": ""
+   "en": "Metal Skull"
   },
   {
    "id": "0023b7",
@@ -353,91 +353,91 @@
    "id": "0023bc",
    "kind": "item",
    "jp": "水髏",
-   "en": ""
+   "en": "Water Skull"
   },
   {
    "id": "0023c1",
    "kind": "item",
    "jp": "狙狩土",
-   "en": ""
+   "en": "Earth Sniper"
   },
   {
    "id": "0023c8",
    "kind": "item",
    "jp": "狙狩火",
-   "en": ""
+   "en": "Fire Sniper"
   },
   {
    "id": "0023cf",
    "kind": "item",
    "jp": "狙狩木",
-   "en": ""
+   "en": "Wood Sniper"
   },
   {
    "id": "0023d6",
    "kind": "item",
    "jp": "水傀儡",
-   "en": ""
+   "en": "Water Doll"
   },
   {
    "id": "0023dd",
    "kind": "item",
    "jp": "木傀儡",
-   "en": ""
+   "en": "Wood Doll"
   },
   {
    "id": "0023e4",
    "kind": "item",
    "jp": "金傀儡",
-   "en": ""
+   "en": "Metal Doll"
   },
   {
    "id": "0023eb",
    "kind": "item",
    "jp": "木洛神",
-   "en": ""
+   "en": "Wood Naiad"
   },
   {
    "id": "0023f2",
    "kind": "item",
    "jp": "土洛神",
-   "en": ""
+   "en": "Earth Naiad"
   },
   {
    "id": "0023f9",
    "kind": "item",
    "jp": "火洛神",
-   "en": ""
+   "en": "Fire Naiad"
   },
   {
    "id": "002400",
    "kind": "item",
    "jp": "金彷落",
-   "en": ""
+   "en": "Metal Drifter"
   },
   {
    "id": "002407",
    "kind": "item",
    "jp": "樹彷落",
-   "en": ""
+   "en": "Tree Drifter"
   },
   {
    "id": "00240e",
    "kind": "item",
    "jp": "壌彷落",
-   "en": ""
+   "en": "Earth Drifter"
   },
   {
    "id": "002415",
    "kind": "item",
    "jp": "紅",
-   "en": ""
+   "en": "Kurenai"
   },
   {
    "id": "002418",
    "kind": "item",
    "jp": "霞",
-   "en": ""
+   "en": "Kasumi"
   },
   {
    "id": "00241b",
@@ -449,73 +449,73 @@
    "id": "00241e",
    "kind": "item",
    "jp": "曼土羅",
-   "en": ""
+   "en": "Earth Lotus"
   },
   {
    "id": "002425",
    "kind": "item",
    "jp": "曼樹羅",
-   "en": ""
+   "en": "Tree Lotus"
   },
   {
    "id": "00242c",
    "kind": "item",
    "jp": "曼水羅",
-   "en": ""
+   "en": "Water Lotus"
   },
   {
    "id": "002433",
    "kind": "item",
    "jp": "摩訶",
-   "en": ""
+   "en": "Maha"
   },
   {
    "id": "002438",
    "kind": "item",
    "jp": "炎摩訶",
-   "en": ""
+   "en": "Flame Maha"
   },
   {
    "id": "00243f",
    "kind": "item",
    "jp": "雷摩訶",
-   "en": ""
+   "en": "Bolt Maha"
   },
   {
    "id": "002446",
    "kind": "item",
    "jp": "獄焔鬼",
-   "en": ""
+   "en": "Hellfire Oni"
   },
   {
    "id": "00244d",
    "kind": "item",
    "jp": "獄凍鬼",
-   "en": ""
+   "en": "Hellfrost Oni"
   },
   {
    "id": "002454",
    "kind": "item",
    "jp": "獄泥鬼",
-   "en": ""
+   "en": "Hellmire Oni"
   },
   {
    "id": "00245b",
    "kind": "item",
    "jp": "呉羽",
-   "en": ""
+   "en": "Kureha"
   },
   {
    "id": "002460",
    "kind": "item",
    "jp": "天魔石",
-   "en": ""
+   "en": "Tenma Rock"
   },
   {
    "id": "002469",
    "kind": "item",
    "jp": "大嶽丸",
-   "en": ""
+   "en": "Ootakemaru"
   }
  ]
 }

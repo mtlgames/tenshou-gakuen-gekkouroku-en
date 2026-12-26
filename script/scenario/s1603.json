@@ -783,7 +783,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "0018c5",
@@ -915,7 +915,7 @@
    "id": "001d43",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "0020a0",
@@ -927,7 +927,7 @@
    "id": "00220d",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "002920",

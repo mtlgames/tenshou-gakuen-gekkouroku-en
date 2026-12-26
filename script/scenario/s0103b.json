@@ -6,122 +6,122 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "このラーメン屋さん、[n]男の子に人気なの。[n]",
-   "en": ""
+   "en": "This ramen place is really popular with the[n]boys.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、女の子一人じゃ入りにくいかな。[n]実は私も、今日はじめて来たんだ。[n]",
-   "en": ""
+   "en": "But it's kind of hard for a girl to go in by[n]herself, you know? So it's actually my first[n]time too.[n]"
   },
   {
    "id": "0000b6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "安くて量がおおくてにんにく臭い、[n]って評判だよ。[n]",
-   "en": ""
+   "en": "It's famous for being cheap, having huge[n]portions, and reeking of garlic.[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "tei",
    "jp": "おまちっ。[n]",
-   "en": ""
+   "en": "Here ya go![n]"
   },
   {
    "id": "00011f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うわ、ほんとだ、量がおおい。[n]・・いただきまーす。[n]",
-   "en": ""
+   "en": "Wow, they weren't kidding, this is huge.[n]...Okay, let's eat![n]"
   },
   {
    "id": "000168",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "濃厚だねこれ・・[n]コレステロールのかたまりみたい。[n]",
-   "en": ""
+   "en": "This is so rich... It's like one big lump of[n]cholesterol.[n]"
   },
   {
    "id": "0001b1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "おいしい？[n]",
-   "en": ""
+   "en": "Is it good?[n]"
   },
   {
    "id": "0001d1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "男の子ってやっぱりこういうの[n]好きなんだね。[n]",
-   "en": ""
+   "en": "I guess boys really do like this kind of thing.[n]"
   },
   {
    "id": "000214",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・ごちそうさまでした。[n]結構、にんにくキツイね。[n]",
-   "en": ""
+   "en": "...Mm, that was filling. That's some pretty[n]strong garlic, huh?[n]"
   },
   {
    "id": "00025d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ガム噛もう。[n]いる？[n]",
-   "en": ""
+   "en": "I'm going to chew some gum. Want a piece?[n]"
   },
   {
    "id": "000288",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、私もそう思う。[n]もうちょっとあっさりしてるといいな。[n]",
-   "en": ""
+   "en": "Yeah, I think so too. I wish it was a little[n]lighter.[n]"
   },
   {
    "id": "0002d9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "残すと悪いから、麺はがんばって[n]食べよう。[n]",
-   "en": ""
+   "en": "It'd be a shame to leave it, so let's try our best[n]and at least finish the noodles.[n]"
   },
   {
    "id": "00031a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・ごちそうさまでした。[n]おなかいっぱい。[n]",
-   "en": ""
+   "en": "...Phew, all done. I'm stuffed.[n]"
   },
   {
    "id": "00035b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "寮の夕食は遠慮しようっと。[n]",
-   "en": ""
+   "en": "I think I'll pass on dinner at the dorm.[n]"
   },
   {
    "id": "0003a8",
    "kind": "place",
    "jp": "満腹ラーメン",
-   "en": ""
+   "en": "Manpuku Ramen"
   },
   {
    "id": "000421",
    "kind": "name",
    "jp": "店員",
-   "en": ""
+   "en": "Shop Staff"
   },
   {
    "id": "00048b",
    "kind": "choice",
    "jp": "おいしい。",
-   "en": ""
+   "en": "Yeah, it's good."
   },
   {
    "id": "00049b",
    "kind": "choice",
    "jp": "おいしくない。",
-   "en": ""
+   "en": "Not really."
   }
  ]
 }

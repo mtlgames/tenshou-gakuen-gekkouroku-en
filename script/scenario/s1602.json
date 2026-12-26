@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ！[n]",
-   "en": ""
+   "en": "Ah![n]"
   },
   {
    "id": "001d89",
@@ -930,7 +930,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ？[n]",
-   "en": ""
+   "en": "What?[n]"
   },
   {
    "id": "001f2a",
@@ -1668,13 +1668,13 @@
    "id": "004126",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "004e66",
    "kind": "place",
    "jp": "時計塔・屋上",
-   "en": ""
+   "en": "Clock Tower - Roof"
   },
   {
    "id": "004f3d",
@@ -1698,25 +1698,25 @@
    "id": "00595a",
    "kind": "place",
    "jp": "寮・自室",
-   "en": ""
+   "en": "Dorm - Your Room"
   },
   {
    "id": "005d95",
    "kind": "place",
    "jp": "寮・自室",
-   "en": ""
+   "en": "Dorm - Your Room"
   },
   {
    "id": "005e99",
    "kind": "place",
    "jp": "寮・共同スペース",
-   "en": ""
+   "en": "Dorm - Lounge"
   },
   {
    "id": "0060ad",
    "kind": "place",
    "jp": "寮・自室",
-   "en": ""
+   "en": "Dorm - Your Room"
   }
  ]
 }

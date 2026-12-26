@@ -6,34 +6,34 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "見てのとーり、[n]ただのグラウンドだ。[n]",
-   "en": ""
+   "en": "As you can seee, it's just a sports field.[n]"
   },
   {
    "id": "000055",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "天照館と比べると[n]だいぶ狭いだろ？[n]",
-   "en": ""
+   "en": "Way tinier than Tenshoukan's, right?[n]"
   },
   {
    "id": "00008e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "六本木だからね。[n]",
-   "en": ""
+   "en": "This is Roppongi, after all.[n]"
   },
   {
    "id": "0000b6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "グラウンドがあるだけでも[n]すごいことだよ。[n]",
-   "en": ""
+   "en": "It's remarkable that we have a field in the[n]first place.[n]"
   },
   {
    "id": "000119",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   }
  ]
 }

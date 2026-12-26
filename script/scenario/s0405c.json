@@ -6,140 +6,140 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれ・・・お前？[n]",
-   "en": ""
+   "en": "Huh...? Is that you?[n]"
   },
   {
    "id": "000042",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "ゆ、結崎っ！？[n]それに[c:600000]！？[n]",
-   "en": ""
+   "en": "Y-Yuuzaki!? And [c:600000]!?[n]"
   },
   {
    "id": "000079",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "な、なんだお前ら、[n]なんでここに！？[n]",
-   "en": ""
+   "en": "Wh-What's with you two? What are you doing[n]here!?[n]"
   },
   {
    "id": "0000b4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それはこっちのセリフだ。[n]お前がなんでここにいる？[n]",
-   "en": ""
+   "en": "Dude, that's my line. What are YOU doing[n]here?[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000119",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あ、いや、ほら、一度行って[n]みたかったんだ、天照館高校。[n]",
-   "en": ""
+   "en": "Oh, uh, you know, I always wanted to pay a[n]visit. To Tenshoukan High, I mean.[n]"
   },
   {
    "id": "000168",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕の報道魂が騒ぐもんでな。[n]そんで、休みを利用してここに・・・[n]",
-   "en": ""
+   "en": "My reporter's soul just won't sit still, see? So I[n]figured I'd use the holidays and...[n]"
   },
   {
    "id": "0001bd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うん、あのな、気持ちはわかるが、[n]やめとけ。[n]",
-   "en": ""
+   "en": "Yeah, uh, look. I get how you feel, but don't.[n]"
   },
   {
    "id": "000200",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へたなことしない方がいいぜ。[n]",
-   "en": ""
+   "en": "You really don't wanna go poking around[n]here.[n]"
   },
   {
    "id": "000234",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "いや、任せろ。[n]とんでもないスクープの匂いがする。[n]",
-   "en": ""
+   "en": "Nah, trust me, pal. I smell one hell of a scoop.[n]"
   },
   {
    "id": "00027d",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "究極のワンショットが手に入りそうな、[n]そんな気配なんだ。[n]",
-   "en": ""
+   "en": "The ultimate shot is right there for the[n]taking. I can feel it.[n]"
   },
   {
    "id": "0002cc",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "頼む、止めないでくれ。[n]",
-   "en": ""
+   "en": "I'm begging you, don't try to stop me.[n]"
   },
   {
    "id": "0002fa",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そしたら、今度、[n]ここで撮った写真見せてやるから。[n]",
-   "en": ""
+   "en": "Tell you what, I'll show you the photos I take[n]here sometime.[n]"
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "おぉ、さすが話がわかる。[n]",
-   "en": ""
+   "en": "Ooh, now you're talking my language, pal.[n]"
   },
   {
    "id": "000371",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "楽しみにしててくれ、[n]最高の報道写真を撮ってやるぜ！[n]",
-   "en": ""
+   "en": "Just you wait. I'm gonna shoot the greatest[n]news photo ever taken![n]"
   },
   {
    "id": "0003bc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前のは報道写真というより[n]女の子の隠し撮り写真だと思うが・・[n]",
-   "en": ""
+   "en": "I'd say your stuff's less \"news photos\" and[n]more \"sneaky pics of girls,\" but...[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まあ、楽しみにしてるよ。[n]",
-   "en": ""
+   "en": "Well, looking forward to it, man.[n]"
   },
   {
    "id": "000441",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "くっ・・・！[n]頭のかたいやつだな、お前。[n]",
-   "en": ""
+   "en": "Ngh...! Man, you're such a stick-in-the-mud.[n]"
   },
   {
    "id": "000480",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前のは報道写真というより、[n]女の子の隠し撮り写真だからな。[n]",
-   "en": ""
+   "en": "'Cause your stuff's less \"news photos\" and[n]more \"sneaky pics of girls,\" dude.[n]"
   },
   {
    "id": "0004d3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほどほどにしとけよ。じゃな。[n]",
-   "en": ""
+   "en": "Don't go overboard, okay? See ya.[n]"
   },
   {
    "id": "00053c",
@@ -151,13 +151,13 @@
    "id": "0006ae",
    "kind": "choice",
    "jp": "ぜひ見たい。",
-   "en": ""
+   "en": "I'd love to see them."
   },
   {
    "id": "0006c0",
    "kind": "choice",
    "jp": "いらない。",
-   "en": ""
+   "en": "No, thanks."
   }
  ]
 }

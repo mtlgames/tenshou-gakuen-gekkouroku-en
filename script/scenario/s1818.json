@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "000222",
@@ -291,7 +291,7 @@
    "id": "000cbe",
    "kind": "place",
    "jp": "渋谷",
-   "en": ""
+   "en": "Shibuya"
   },
   {
    "id": "0010eb",

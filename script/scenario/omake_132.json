@@ -6,458 +6,458 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おはよう諸君。[n]昨日はよく眠れたかな。[n]",
-   "en": ""
+   "en": "Good morning, cast and crew! Did you sleep[n]well last night?[n]"
   },
   {
    "id": "000061",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "熟睡だったー！[n]",
-   "en": ""
+   "en": "Like a looog![n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ、いつのまに寝たのかも[n]覚えてないッス。[n]",
-   "en": ""
+   "en": "I don't even remember falling asleep, sir.[n]"
   },
   {
    "id": "0000ca",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "たくさん眠って、[n]おいしい朝の空気を吸って、[n]",
-   "en": ""
+   "en": "With lots and lots of sleep and this yummy[n]morning air,[n]"
   },
   {
    "id": "00010d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みんな元気もりもりですー[n]",
-   "en": ""
+   "en": "everyone's bursting with energyyy![n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うむ、万全の状態だな。[n]",
-   "en": ""
+   "en": "Mm! Then we are in perfect condition.[n]"
   },
   {
    "id": "00016b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ではさっそく張り切って[n]撮影といこう。[n]",
-   "en": ""
+   "en": "Let us throw ourselves into the shooting at[n]once![n]"
   },
   {
    "id": "0001a8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まずは今回撮影するシーンの[n]脚本に目を通してくれ。[n]",
-   "en": ""
+   "en": "First, look over the script for the scene we're[n]shooting this time.[n]"
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "内容は読めばわかるとおり、[n]シリアスなホラーものだ。[n]",
-   "en": ""
+   "en": "As you will see when you read it, this is a[n]serious work of horror.[n]"
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "だが、ただのホラーでは芸がない。[n]ミステリー要素もいれてある。[n]",
-   "en": ""
+   "en": "But mere horror would show no artistry. I[n]have put in elements of mystery as well![n]"
   },
   {
    "id": "000291",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "今回この山で撮影するのは、客の[n]度肝を抜くどんでん返しのシーンだ。[n]",
-   "en": ""
+   "en": "What we're about to shoot on this mountain[n]is the great twist that will scare the audience[n]out of its wits![n]"
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、なんだかすごそう！[n]",
-   "en": ""
+   "en": "Wow, it sounds kinda amazing![n]"
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これが脚本か。[n]どれどれ・・・[n]",
-   "en": ""
+   "en": "So this is the script. Let me see...[n]"
   },
   {
    "id": "00033e",
    "kind": "dlg",
    "jp": "【タイトル】[n]『聖なる闇にささやくものの侵入』[n]",
-   "en": ""
+   "en": "Title:[n]Invasion of the Whisperer in Holy Darkness[n]"
   },
   {
    "id": "000374",
    "kind": "dlg",
    "jp": "【登場人物】[n]洋一　よういち　１７才[n]",
-   "en": ""
+   "en": "Characters:[n]Youichi, age 17[n]"
   },
   {
    "id": "0003a0",
    "kind": "dlg",
    "jp": "　主人公。ピンク色の怪光線を発する[n]　カニ星人に追われている。[n]",
-   "en": ""
+   "en": "The hero. He is being chased by a Crab Alien[n]that emits a mysterious pink ray.[n]"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "jp": "　蟹三郎　かにさぶろう　１７才[n]　洋一の親友。[n]",
-   "en": ""
+   "en": "Kanizaburou (\"kani\" as in \"crab\"), age 17[n]Youichi's best friend.[n]"
   },
   {
    "id": "00041c",
    "kind": "dlg",
    "jp": "　蟹子　かにこ　１７才[n]　洋一の恋人。[n]",
-   "en": ""
+   "en": "Kaniko (\"kani\" as in \"crab\"), age 17[n]Youichi's girlfriend.[n]"
   },
   {
    "id": "00044a",
    "kind": "dlg",
    "jp": "【概要】[n]",
-   "en": ""
+   "en": "Synopsis:[n]"
   },
   {
    "id": "00045b",
    "kind": "dlg",
    "jp": "　洋一はある日、ピンク色の[n]　怪光線を発するカニ星人に襲われ、[n]",
-   "en": ""
+   "en": "One day, Youichi is attacked by a Crab Alien[n]that emits a mysterious pink ray,[n]"
   },
   {
    "id": "0004a1",
    "kind": "dlg",
    "jp": "　命からがら名も知れぬ山奥へと[n]　逃げ込む。[n]",
-   "en": ""
+   "en": "and he barely escapes with his life, deep into[n]some nameless mountains.[n]"
   },
   {
    "id": "0004d5",
    "kind": "dlg",
    "jp": "　なぜ自分が狙われるのか[n]　理解出来ない洋一のところへ[n]",
-   "en": ""
+   "en": "Youichi cannot understand why he is being[n]hunted. Then, to his aid,[n]"
   },
   {
    "id": "000513",
    "kind": "dlg",
    "jp": "　親友・蟹三郎と恋人・蟹子が[n]　助けにくる。[n]",
-   "en": ""
+   "en": "come his best friend Kanizaburou and his[n]girlfriend Kaniko.[n]"
   },
   {
    "id": "000547",
    "kind": "dlg",
    "jp": "【脚本】[n]○山道[n]",
-   "en": ""
+   "en": "Script:[n]Scene: A mountain path[n]"
   },
   {
    "id": "00056e",
    "kind": "dlg",
    "speaker": "you",
    "jp": "か、蟹子！[n]それに蟹三郎も！[n]",
-   "en": ""
+   "en": "K-Kaniko! And you too, Kanizaburou![n]"
   },
   {
    "id": "0005a1",
    "kind": "dlg",
    "speaker": "you",
    "jp": "どうしてここがわかったんだ！？[n]",
-   "en": ""
+   "en": "How ever did you know I was here!?[n]"
   },
   {
    "id": "0005d7",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことなら[n]なんでもお見通しよっ！[n]",
-   "en": ""
+   "en": "When it comes to you, I see through[n]everything![n]"
   },
   {
    "id": "000616",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "だってわたしたち、[n]愛しあっているのですもの！[n]",
-   "en": ""
+   "en": "For are we two not in love![n]"
   },
   {
    "id": "00065b",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "おれだって同じさ！[n]",
-   "en": ""
+   "en": "And the same goes for me![n]"
   },
   {
    "id": "000685",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "お前がピンチのときにはいつでも[n]駆けつけるぜ！[n]",
-   "en": ""
+   "en": "Whenever you're in a pinch, I'll come[n]running![n]"
   },
   {
    "id": "0006ca",
    "kind": "dlg",
    "speaker": "you",
    "jp": "お、お前ら・・・[n]なんて頼りになるんだっ！[n]",
-   "en": ""
+   "en": "Y-You two... How very dependable you are![n]"
   },
   {
    "id": "00070b",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは感動したぞ！[n]",
-   "en": ""
+   "en": "I am moved! Deeply moved![n]"
   },
   {
    "id": "000735",
    "kind": "dlg",
    "speaker": "you",
    "jp": "うわーーん、うわーーん。[n]",
-   "en": ""
+   "en": "Waaaaah! Waaaaah![n]"
   },
   {
    "id": "000765",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "はっはっは。[n]泣くなよ、こいつぅ。[n]",
-   "en": ""
+   "en": "Ha ha ha! Don't cry, you rascal, you![n]"
   },
   {
    "id": "00079e",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "泣かないで、[n]マイ・スイート。[n]",
-   "en": ""
+   "en": "Do not cry, my sweet.[n]"
   },
   {
    "id": "0007d3",
    "kind": "dlg",
    "speaker": "you",
    "jp": "聞いてくれよ、お前ら。[n]",
-   "en": ""
+   "en": "Listen to me, you two![n]"
   },
   {
    "id": "000801",
    "kind": "dlg",
    "speaker": "you",
    "jp": "実はおれ、とんでもない事件に[n]巻き込まれてしまったんだ。[n]",
-   "en": ""
+   "en": "The truth is, I've been dragged into a most[n]outrageous affair![n]"
   },
   {
    "id": "000850",
    "kind": "dlg",
    "speaker": "you",
    "jp": "昨夜、部活が終わって[n]家路を急いでいたら、[n]",
-   "en": ""
+   "en": "Last night, as I was hurrying home after club[n]practice,[n]"
   },
   {
    "id": "000891",
    "kind": "dlg",
    "speaker": "you",
    "jp": "なんとピンク色の怪光線を発する[n]カニ星人が現れたんだよっ！[n]",
-   "en": ""
+   "en": "there appeared, of all things, a Crab Alien[n]that emits a mysterious pink ray![n]"
   },
   {
    "id": "0008e2",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "なんだってー[n]それは恐ろしい話だ。[n]",
-   "en": ""
+   "en": "What did you saaay!? What a terrifying tale![n]"
   },
   {
    "id": "00091b",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "怖いわ、怖いわー[n]",
-   "en": ""
+   "en": "I'm scared! Oh, I'm so scared![n]"
   },
   {
    "id": "000943",
    "kind": "dlg",
    "speaker": "you",
    "jp": "カニ星人は両腕のハサミを[n]チョキチョキしながら、[n]",
-   "en": ""
+   "en": "The Crab Alien went snip-snip with the claws[n]on both its arms,[n]"
   },
   {
    "id": "00098a",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれに向かってこう言った。[n]",
-   "en": ""
+   "en": "and this is what it said to me.[n]"
   },
   {
    "id": "0009bc",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“食うぞ、うらー！！！”[n]",
-   "en": ""
+   "en": "\"I'll eat ya, raaah!!!\"[n]"
   },
   {
    "id": "0009ec",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは恐怖のあまり絶叫した！[n]",
-   "en": ""
+   "en": "In my terror, I screamed![n]"
   },
   {
    "id": "000a20",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“食われてたまるかーー！！[n]うおーー！！”[n]",
-   "en": ""
+   "en": "\"Like hell you'll eat meeee!! Uoooooh!!\"[n]"
   },
   {
    "id": "000a61",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれはたまらなく恐ろしかったので[n]うしろをむいて逃げ出したっ！[n]",
-   "en": ""
+   "en": "I was so unbearably afraid that I turned my[n]back and ran![n]"
   },
   {
    "id": "000ab6",
    "kind": "dlg",
    "speaker": "you",
    "jp": "だが背中越しに、[n]カニ星人の怒鳴り声が聞こえた！！[n]",
-   "en": ""
+   "en": "But from behind me, I heard the Crab Alien's[n]bellow!![n]"
   },
   {
    "id": "000aff",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“逃げるなーーー！[n]うらーーー！！！”[n]",
-   "en": ""
+   "en": "\"Don't run awaaaay! Raaaaah!!!\"[n]"
   },
   {
    "id": "000b3c",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは逃げた！[n]",
-   "en": ""
+   "en": "I ran![n]"
   },
   {
    "id": "000b62",
    "kind": "dlg",
    "speaker": "you",
    "jp": "逃げて逃げて逃げまくって・・[n]一晩中逃げて、ここに辿り着いた。[n]",
-   "en": ""
+   "en": "I ran and ran and ran some more... I ran all[n]night long, and I ended up here.[n]"
   },
   {
    "id": "000bb7",
    "kind": "dlg",
    "speaker": "you",
    "jp": "というわけだ。[n]",
-   "en": ""
+   "en": "And there you have it.[n]"
   },
   {
    "id": "000bdd",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "大変だったのねー[n]",
-   "en": ""
+   "en": "How awful it must have beeeen![n]"
   },
   {
    "id": "000c05",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "もう安心だ。[n]おれたちがいるからな。[n]",
-   "en": ""
+   "en": "You're safe now. For we are here![n]"
   },
   {
    "id": "000c40",
    "kind": "dlg",
    "speaker": "you",
    "jp": "ありがとうお前ら・・・[n]おれはお前らのことが大好きだぜ。[n]",
-   "en": ""
+   "en": "Thank you, you two... I love you both![n]"
   },
   {
    "id": "000c8f",
    "kind": "dlg",
    "speaker": "you",
    "jp": "だが、待てよ、なんだか変だぞ？[n]",
-   "en": ""
+   "en": "But wait. Something is strange here![n]"
   },
   {
    "id": "000cc5",
    "kind": "dlg",
    "speaker": "you",
    "jp": "お前らの名前は蟹三郎と蟹子。[n]",
-   "en": ""
+   "en": "Your names are Kanizaburou and Kaniko.[n]\"Kani,\" as in \"crab.\"[n]"
   },
   {
    "id": "000cf9",
    "kind": "dlg",
    "speaker": "you",
    "jp": "そしておれを襲ったのはカニ星人。[n]",
-   "en": ""
+   "en": "And what attacked me was a Crab Alien.[n]"
   },
   {
    "id": "000d31",
    "kind": "dlg",
    "speaker": "you",
    "jp": "はっ！？[n]",
-   "en": ""
+   "en": "Hah!?[n]"
   },
   {
    "id": "000d51",
    "kind": "dlg",
    "speaker": "you",
    "jp": "もしかしてお前ら・・[n]正体はカニ星人じゃないのか！？[n]",
-   "en": ""
+   "en": "Could it be that you two... are really Crab[n]Aliens!?[n]"
   },
   {
    "id": "000d9c",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "よく気づいたわね！[n]",
-   "en": ""
+   "en": "I'm impressed that you noticed![n]"
   },
   {
    "id": "000dc6",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "くそう、あとひといきだったのに。[n]さすがにお前は頭がいいなー[n]",
-   "en": ""
+   "en": "Curses, and we were so close! You really are[n]smart, aren't youuu?[n]"
   },
   {
    "id": "000e19",
    "kind": "dlg",
    "speaker": "you",
    "jp": "うおお、危うく[n]だまされるところだったー！[n]",
-   "en": ""
+   "en": "Uoooh, I was nearly fooled![n]"
   },
   {
    "id": "000e5a",
    "kind": "dlg",
    "speaker": "you",
    "jp": "頭が良くてよかったぜー！[n]",
-   "en": ""
+   "en": "Thank goodness I'm so smart![n]"
   },
   {
    "id": "000e8a",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "食うぞ、うらーー！！！[n]",
-   "en": ""
+   "en": "I'll eat ya, raaaah!!![n]"
   },
   {
    "id": "000eb8",
    "kind": "dlg",
    "speaker": "you",
    "jp": "食われてたまるかーー！[n]うおーー！[n]",
-   "en": ""
+   "en": "Like hell you'll eat meeee! Uoooooh![n]"
   },
   {
    "id": "000ef1",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "逃げるなーーー！！！[n]うらーー！！[n]",
-   "en": ""
+   "en": "Don't run awaaaay!!! Raaaah!![n]"
   },
   {
    "id": "000f2a",
@@ -478,799 +478,799 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・・[n]・・これ、シリアスなホラー？[n]",
-   "en": ""
+   "en": "............ This is serious horror?[n]"
   },
   {
    "id": "001001",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それ以外のなにに見える。[n]",
-   "en": ""
+   "en": "What else could it possibly look like?[n]"
   },
   {
    "id": "001031",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ミステリー要素って・・[n]",
-   "en": ""
+   "en": "And the elements of mystery...?[n]"
   },
   {
    "id": "00105f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "名前に[r:1:かに]蟹が付いてるからカニ星人、[n]ってあたりですか？[n]",
-   "en": ""
+   "en": "Would that be the part where they turn out to[n]be Crab Aliens because they have \"crab\" in[n]their names?[n]"
   },
   {
    "id": "0010b5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ。度肝を抜かれたか。[n]",
-   "en": ""
+   "en": "Ah, yes. Did it scare you out of your wits?[n]"
   },
   {
    "id": "0010e5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "（これは・・ホラーじゃなくて[n]コメディだと思う・・・）[n]",
-   "en": ""
+   "en": "(I think this is... a comedy, not horror...)[n]"
   },
   {
    "id": "001132",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（むしろコメディとして撮った方が[n]正解な気が・・）[n]",
-   "en": ""
+   "en": "(If anything, I feel the right answer would be[n]to shoot it as a comedy...)[n]"
   },
   {
    "id": "00117b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "伊達くん、すごいねー[n]",
-   "en": ""
+   "en": "Date-kun, that's amaaazing![n]"
   },
   {
    "id": "0011a7",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "これならきっと、おもしろい[n]コメディが撮れますよー[n]",
-   "en": ""
+   "en": "I'm sure this will make a really funny[n]comedyyy![n]"
   },
   {
    "id": "0011f0",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "どこがコメディだ！！[n]これはホラー映画だ！！[n]",
-   "en": ""
+   "en": "WHAT part of it is a comedy!? This is a[n]HORROR film!![n]"
   },
   {
    "id": "001233",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "すげえ。撮影初日から[n]迷走してる。[n]",
-   "en": ""
+   "en": "Dude. It's the first day of shooting and we've[n]already lost the plot.[n]"
   },
   {
    "id": "00126c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まったく・・まあいい。[n]万人に理解される芸術などないからな。[n]",
-   "en": ""
+   "en": "Honestly... Ah, well. No art is understood by[n]all.[n]"
   },
   {
    "id": "0012bf",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "さて、まずは配役を決めなければ。[n]",
-   "en": ""
+   "en": "Now, first we must decide on the cast.[n]"
   },
   {
    "id": "0012f7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おい[c:611000]、[n]洋一役は誰が適任だと思う？[n]",
-   "en": ""
+   "en": "You there, [c:611000]. Who do[n]you think is best suited to play Youichi?[n]"
   },
   {
    "id": "001334",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ふむ。結崎が主役か。[n]",
-   "en": ""
+   "en": "Hmm. Yuuzaki in the leading role.[n]"
   },
   {
    "id": "001360",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この脚本の主役かあ。[n]",
-   "en": ""
+   "en": "The lead in this script, huh...[n]"
   },
   {
    "id": "00138c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれにはハイブリッドすぎて[n]ムズカシーっすね。[n]",
-   "en": ""
+   "en": "It's kinda too hybrid for a guy like me. Real[n]tricky stuff, sir.[n]"
   },
   {
    "id": "0013d1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "確かに、洋一役には繊細な感受性と[n]明晰な頭脳が要求されるからな・・[n]",
-   "en": ""
+   "en": "Indeed, the part of Youichi demands a[n]delicate sensibility and a brilliant mind...[n]"
   },
   {
    "id": "00142a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そ、そうなんですか？[n]",
-   "en": ""
+   "en": "I-It does?[n]"
   },
   {
    "id": "001456",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、そうだ。[n]だが、ここは結崎でいこう。[n]",
-   "en": ""
+   "en": "It does indeed. Nevertheless, let's go with[n]Yuuzaki.[n]"
   },
   {
    "id": "001497",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おれのイメージとは異なるが、[n]意外性のある演技も期待出来る。[n]",
-   "en": ""
+   "en": "He's not how I pictured the part, but we can[n]hope for a performance full of surprises.[n]"
   },
   {
    "id": "0014ea",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちなみにアドリブはＯＫっすか？[n]",
-   "en": ""
+   "en": "By the way, is it okay to ad-lib, sir?[n]"
   },
   {
    "id": "001520",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "歓迎だ。脚本を越えていくのは[n]役者の個性だからな。[n]",
-   "en": ""
+   "en": "You're welcome to! It is an actor's[n]individuality that takes him beyond the[n]script.[n]"
   },
   {
    "id": "001569",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お前自身のアレンジを見せてくれ。[n]",
-   "en": ""
+   "en": "Show me your very own interpretation![n]"
   },
   {
    "id": "0015a1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "了解ッス。[n]それならなんとかやれるかな・・[n]",
-   "en": ""
+   "en": "Yessir. Then I guess I might just manage it...[n]"
   },
   {
    "id": "0015e2",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "館脇か・・・[n]",
-   "en": ""
+   "en": "Tatewaki, eh...?[n]"
   },
   {
    "id": "001606",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あのね[c:610200]、[n]僕にそんな大役は無理・・・[n]",
-   "en": ""
+   "en": "N-Now look, [c:610200], I couldn't[n]possibly take on such a major part...[n]"
   },
   {
    "id": "00164b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "いや、役柄のイメージには近い。[n]",
-   "en": ""
+   "en": "No, he's close to how I pictured the role.[n]"
   },
   {
    "id": "001681",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "館脇からただようヘタレオーラは[n]洋一役にぴったりだ。[n]",
-   "en": ""
+   "en": "That aura of wimpiness drifting from[n]Tatewaki is perfect for Youichi![n]"
   },
   {
    "id": "0016cc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ヘタレオーラ・・[n]",
-   "en": ""
+   "en": "An aura of wimpiness...[n]"
   },
   {
    "id": "0016f4",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、主役は館脇で決まりだ！[n]頼んだぞ、館脇。[n]",
-   "en": ""
+   "en": "Good! The lead goes to Tatewaki! I'm[n]counting on you, Tatewaki.[n]"
   },
   {
    "id": "001739",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "この映画の成否は[n]お前にかかっているからな。[n]",
-   "en": ""
+   "en": "The success or failure of this film rests on[n]your shoulders![n]"
   },
   {
    "id": "00177c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、僕まだやるとは・・[n]",
-   "en": ""
+   "en": "Um, excuse me, I haven't yet said that I[n]would...[n]"
   },
   {
    "id": "0017b0",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ちなみにアドリブは歓迎だ。[n]脚本を越えた演技を期待しているぞ。[n]",
-   "en": ""
+   "en": "Ad-libbing is welcome, by the way. I expect a[n]performance that goes beyond the script![n]"
   },
   {
    "id": "001805",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "がんばれミッチー！[n]光も応援してるよー！[n]",
-   "en": ""
+   "en": "Go for it, Mitchy! Hikaru's cheering for you[n]tooo![n]"
   },
   {
    "id": "001844",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "館脇くんなら出来るよ、[n]うんうん。[n]",
-   "en": ""
+   "en": "You can do it, Tatewaki-kun. Mm-hmm![n]"
   },
   {
    "id": "00187d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・こうやっていつも[n]巻き込まれるんだよなあ、僕・・[n]",
-   "en": ""
+   "en": "...And this is how I always end up getting[n]dragged into things...[n]"
   },
   {
    "id": "0018c8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ほう。[n]おれに主役をやれというのか。[n]",
-   "en": ""
+   "en": "Oho. You're telling me to play the lead?[n]"
   },
   {
    "id": "001903",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "主演と脚本の二足のわらじ[n]ということですねー[n]",
-   "en": ""
+   "en": "So you'd be wearing twooo hats, the star's and[n]the screenwriter's![n]"
   },
   {
    "id": "001946",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うんうん、おもしろいと[n]思いますよー[n]",
-   "en": ""
+   "en": "Mm-hm, I think that would be looots of fun![n]"
   },
   {
    "id": "001981",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "・・・よかろう。[n]本物の演技を教えてやる。[n]",
-   "en": ""
+   "en": "...Very well. I shall teach you what real acting[n]is![n]"
   },
   {
    "id": "0019c2",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ちなみにおれの演技はほとんど[n]アドリブだ。[n]",
-   "en": ""
+   "en": "Be warned: my performances are almost[n]entirely ad-libbed.[n]"
   },
   {
    "id": "001a03",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "脚本など素材にすぎん。[n]",
-   "en": ""
+   "en": "A script is nothing but raw material![n]"
   },
   {
    "id": "001a31",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "役者が脚本を越えてこそはじめて[n]傑作が生まれるのだ。[n]",
-   "en": ""
+   "en": "Only when the actor surpasses the script is a[n]masterpiece born![n]"
   },
   {
    "id": "001a7c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わっ、なんだかすごそうだよ！[n]",
-   "en": ""
+   "en": "Wow, this sounds kinda amazing![n]"
   },
   {
    "id": "001ab0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "伊達先輩の演技、[n]期待してますね！[n]",
-   "en": ""
+   "en": "I'm looking forward to your performance,[n]Date-senpai![n]"
   },
   {
    "id": "001ae9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うむ。洋一役は決まったな。[n]それでは、蟹三郎役は誰にする？[n]",
-   "en": ""
+   "en": "Mm! That settles Youichi. Now then, who[n]shall play Kanizaburou?[n]"
   },
   {
    "id": "001b38",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "結崎か・・[n]蟹三郎のイメージには近いな。[n]",
-   "en": ""
+   "en": "Yuuzaki, eh...? He is close to how I pictured[n]Kanizaburou.[n]"
   },
   {
    "id": "001b77",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どんなイメージなのか[n]おれにはさっぱりッス。[n]",
-   "en": ""
+   "en": "I've got no clue how you pictured him, sir.[n]"
   },
   {
    "id": "001bba",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うむ、いや、お前は細かいことは[n]気にするな。[n]",
-   "en": ""
+   "en": "Mm, well, don't you worry about the details.[n]"
   },
   {
    "id": "001bfd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "自由に演じてよし。[n]",
-   "en": ""
+   "en": "You may play it as freely as you please![n]"
   },
   {
    "id": "001c27",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "了解ッス。[n]おれなりにやりますよ。[n]",
-   "en": ""
+   "en": "Yessir. I'll do it my own way, then.[n]"
   },
   {
    "id": "001c60",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ぼ、僕！？[n]",
-   "en": ""
+   "en": "M-Me!?[n]"
   },
   {
    "id": "001c82",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "館脇か・・役柄のイメージとは[n]やや離れるが・・面白いかもしれん。[n]",
-   "en": ""
+   "en": "Tatewaki... He's a little removed from how I[n]pictured the role, but... it could be[n]interesting.[n]"
   },
   {
    "id": "001cd9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "蟹三郎役は頼んだぞ、館脇。[n]",
-   "en": ""
+   "en": "Kanizaburou is in your hands, Tatewaki.[n]"
   },
   {
    "id": "001d0b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "がんばれミッチー！[n]",
-   "en": ""
+   "en": "Go for it, Mitchy![n]"
   },
   {
    "id": "001d35",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "館脇くん、ファイトー[n]",
-   "en": ""
+   "en": "You can dooo it, Tatewaki-kun![n]"
   },
   {
    "id": "001d61",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、またこうやって[n]巻き込まれていくのか・・[n]",
-   "en": ""
+   "en": "Ahh, and so I get dragged into things yet[n]again...[n]"
   },
   {
    "id": "001da6",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おれか・・[n]いいだろう。[n]",
-   "en": ""
+   "en": "Me...? Very well.[n]"
   },
   {
    "id": "001dd5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "本物の演技をお前達に教えてやるぜ。[n]",
-   "en": ""
+   "en": "I'll teach you all what real acting is![n]"
   },
   {
    "id": "001e0f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、なんだかすごそう！[n]",
-   "en": ""
+   "en": "Wow, it sounds kinda amazing![n]"
   },
   {
    "id": "001e3d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "伊達くんの演技、[n]たのしみですねー[n]",
-   "en": ""
+   "en": "I can't waaait to see you act, Date-kun![n]"
   },
   {
    "id": "001e76",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "では蟹子役は誰にする？[n]",
-   "en": ""
+   "en": "Then who shall play Kaniko?[n]"
   },
   {
    "id": "001ea2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、わたし！？[n]",
-   "en": ""
+   "en": "Huh, me!?[n]"
   },
   {
    "id": "001ec8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "由紀か。妥当な線だな。[n]蟹子役にはぴったりだ。[n]",
-   "en": ""
+   "en": "Yuki? A sound choice. You're perfect for[n]Kaniko.[n]"
   },
   {
    "id": "001f0d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そ、そ、そうなんですか？[n]",
-   "en": ""
+   "en": "A-A-Am I?[n]"
   },
   {
    "id": "001f3d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・よくわからないけど・・[n]がんばって演じます。[n]",
-   "en": ""
+   "en": "...I don't really get it, but... I'll do my best[n]with the part.[n]"
   },
   {
    "id": "001f84",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし？[n]",
-   "en": ""
+   "en": "Me?[n]"
   },
   {
    "id": "001fa4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やだ。[n]こんな変な映画に出たくない。[n]",
-   "en": ""
+   "en": "No way. I don't want to be in a weird film like[n]this.[n]"
   },
   {
    "id": "001fdf",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "もう一度言ってみろ！！[n]",
-   "en": ""
+   "en": "Say that again, I DARE you!![n]"
   },
   {
    "id": "00200d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だって変だもん！[n]",
-   "en": ""
+   "en": "Well, it IS weird![n]"
   },
   {
    "id": "002035",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あーあー、待て待て。[n]いいか、よく聞け理緒。[n]",
-   "en": ""
+   "en": "Whoa, whoa, hold it, hold it. Okay, Rio, listen[n]up.[n]"
   },
   {
    "id": "002078",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前の好きに演じればいいんだ。[n]",
-   "en": ""
+   "en": "You can just play it however you like.[n]"
   },
   {
    "id": "0020ae",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "セリフは自分なりに[n]言いやすいように変えて、[n]",
-   "en": ""
+   "en": "Change the lines so they're easy for you to[n]say,[n]"
   },
   {
    "id": "0020f1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "自然な流れになるように心がければ[n]なんとかなるかもしれないだろ？[n]",
-   "en": ""
+   "en": "and try and make it all flow naturally. Then[n]maybe it'll work out somehow, right?[n]"
   },
   {
    "id": "002148",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そうそう！[n]",
-   "en": ""
+   "en": "Yeah, yeah![n]"
   },
   {
    "id": "00216a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "せっかく撮影でこんなとこまで[n]来たんだから、[n]",
-   "en": ""
+   "en": "We came all the way out here to shoot it,[n]after all,[n]"
   },
   {
    "id": "0021ad",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "楽しもうよ、ね？[n]",
-   "en": ""
+   "en": "so let's have fun with it, okay?[n]"
   },
   {
    "id": "0021d5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん。理緒なら出来ると思うよ。[n]",
-   "en": ""
+   "en": "Yes. I'm sure you can do it, Rio.[n]"
   },
   {
    "id": "00220b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・なんか釈然としないけど・・[n]",
-   "en": ""
+   "en": "...I'm still not convinced, but...[n]"
   },
   {
    "id": "002241",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生も、[n]ぴったりの配役だと思いますー[n]",
-   "en": ""
+   "en": "Teacher thinks you're just perfect for the part[n]tooo![n]"
   },
   {
    "id": "00227e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "天草さんに決定ー！[n]ぱちぱちぱちー[n]",
-   "en": ""
+   "en": "Then Amakusa-san it iiis![n]Clap-clap-clap-claaap![n]"
   },
   {
    "id": "0022b7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・しょうがないなあ。[n]",
-   "en": ""
+   "en": "...Oh, fine.[n]"
   },
   {
    "id": "0022e5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、光がやっていいの！？[n]",
-   "en": ""
+   "en": "Huh, Hikaru gets to do it!?[n]"
   },
   {
    "id": "002315",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わーい、やるやるー[n]光、がんばって演じるよー！[n]",
-   "en": ""
+   "en": "Yaaay, I'll do it, I'll do it! Hikaru's gonna act[n]her heart out![n]"
   },
   {
    "id": "00235a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あまり意気込みすぎるなよ。[n]自然な演技を心がけてくれ。[n]",
-   "en": ""
+   "en": "Don't get too carried away. Aim for a natural[n]performance.[n]"
   },
   {
    "id": "0023a7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "りょーかーーい。[n]まっかせといてー[n]",
-   "en": ""
+   "en": "Rooooger! Leave it to meee![n]"
   },
   {
    "id": "0023e0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだか不安だなあ・・・[n]",
-   "en": ""
+   "en": "Somehow I have a bad feeling about this...[n]"
   },
   {
    "id": "002410",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えー？[n]先生ですかー？[n]",
-   "en": ""
+   "en": "Whaaat? You mean Teacher?[n]"
   },
   {
    "id": "00243d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "蟹子は１７才という[n]設定なのだが・・[n]",
-   "en": ""
+   "en": "Kaniko is supposed to be seventeen, but...[n]"
   },
   {
    "id": "002478",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "カナちゃんは[n]１７才でも通用するよー[n]",
-   "en": ""
+   "en": "Kana-chan could totally pass for seventeen![n]"
   },
   {
    "id": "0024b3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あはは、そうですかー？[n]照れるなあ。[n]",
-   "en": ""
+   "en": "Ahaha, do you think sooo? You're making me[n]blush.[n]"
   },
   {
    "id": "0024ee",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "・・いいだろう。[n]では蟹子役は先生に任せた。[n]",
-   "en": ""
+   "en": "...Very well. Then the part of Kaniko is yours,[n]Sensei.[n]"
   },
   {
    "id": "002531",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よーし、先生、[n]がんばっちゃいますねー[n]",
-   "en": ""
+   "en": "Okaaay! Teacher's going to do her veeery[n]best![n]"
   },
   {
    "id": "00256e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "・・これで全ての配役が決まったな。[n]それでは撮影に入る。[n]",
-   "en": ""
+   "en": "...And with that, the cast is complete. Let the[n]shooting begin![n]"
   },
   {
    "id": "0025bd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "みな、気合いを入れていくぞ！[n]",
-   "en": ""
+   "en": "Everyone, give it all the spirit you've got![n]"
   },
   {
    "id": "0025f1",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ファイトですよー[n]",
-   "en": ""
+   "en": "You can dooo it![n]"
   },
   {
    "id": "00270a",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002726",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "00273d",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "002756",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "0027d3",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "0027ee",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "002802",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "00281f",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "002835",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0028ac",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "0028d7",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002957",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "002970",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "002986",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "0029a9",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0029bd",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "002a28",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002a44",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "002a58",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002a6c",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   }
  ]
 }

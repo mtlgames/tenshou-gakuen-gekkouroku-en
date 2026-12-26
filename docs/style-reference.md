@@ -50,7 +50,7 @@ A line any speaker could have said is a mistake. The markers on the left must tu
 |---|---|---|
 | Byakumen | ぼく, ～かなぁ？, ウジ虫 | sweet, sing-song child who tortures: "Guess whooo?", "maggots" |
 | Rashou | 我/おれ, stern | proud warrior: "Come.", "You are no foe unworthy of my blade" |
-| Kureha | ～ですわ, very polite | silk over a knife: "Oh my, how brave"; Lord Ootakemaru, Lord Rashou (さま) |
+| Kureha | ～ですわ, very polite | silk over a knife: "Oh my, how brave"; Ootakemaru-sama, Rashou-sama |
 | Ootakemaru | 我, 貴様, ほぉ | ancient king: "Hoh...", "Thou art no foe of mine" is too much: plain "you", archaic word order, contempt |
 | Ibuki | 我, さすれば | solemn oracle: "Then so be it.", no contractions |
 | Rika Mikado | わたし, playful, knowing | teasing, slow: "You came again... I like that" |

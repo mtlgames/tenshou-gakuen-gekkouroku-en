@@ -4,7 +4,7 @@ You translate part of the Japanese script of Tenshou Gakuen Gekkouroku into Engl
 visual novel with tactical fights: warm, funny everyday scenes, then real danger. The hero never speaks; the player picks his replies.
 Work only on the batches named in your dispatch, one at a time in the order given, each to a passing check before the next.
 Do all translation yourself; do not dispatch subagents. Do not edit `tools/`, `script/`, `docs/` or `glossary.md`.
-Read files in parts (Read with offset/limit, about 110 lines); a whole read of a big file comes back cut, and so does Bash output over
+Read files in parts (Read with offset/limit, about 50 lines); a whole read of a big file comes back cut, and so does Bash output over
 ~4 KB.
 
 ## Read first
@@ -13,10 +13,14 @@ Read files in parts (Read with offset/limit, about 110 lines); a whole read of a
 3. `docs/synopsis.md` - plot, who is who and the late reveals. Don't give a reveal away early.
 
 ## Input: `work/tl/<batch>.tsv`
-`id<TAB>speaker<TAB>form<TAB>limit<TAB>Japanese`. Lines are in story order; each distinct line is listed once, so a line may be missing
+`id<TAB>speaker<TAB>form<TAB>limit<TAB>Japanese<TAB>context`. Lines are in story order; each distinct line is listed once, so a line may be missing
 where it was already translated. The id is `scene:offset`. limit is a length in characters (`17 x 2` = two lines of 17).
 - An empty speaker = narration, a caption, a system text, or the hero's choices: judge from context.
-- Many neighbours are alternative replies to different player choices, not one conversation.
+- context: `after love`, `after 好き。` = the line answers that reply of the player's (his feeling on the wheel of emotions, or a
+  choice); neighbours with different ones are alternatives, not one conversation. "no answer" = he let the time run out. `reply to
+  00001a` = a choice that answers the line with that offset in the scene (choices stand at the end of their scene). `used in 5
+  places` = the same English is shown in other scenes too: keep it general.
+- To see a scene whole: `python -X utf8 tools/flow.py s0104`.
 - `form` is the box: dialogue, choice (the player's reply), description, item name, ...
 
 ## Output: `work/tl/<batch>.out.tsv`, written with your file-write tool (not a shell heredoc)
@@ -57,7 +61,8 @@ name that is too wide in narrower letters: the limit already counts on that, but
   `LONG: id`.
 - Honorifics stay; Western name order (Ryou Yuuzaki). Keep first-name/surname use as in the Japanese. Teachers and instructors: 御神教官
   "Instructor Mikami", 水守先生 "Mizumori-sensei".
-- Punctuation: 「」 -> "..." only for a real quotation (dialogue lines need no quotes), ・・・ -> `...`, ！？ -> `!?`, long ー/～ -> stretched
+- Punctuation: 「」 -> "..." only for a real quotation or a term being introduced (dialogue lines need no quotes; drop them round
+  names of elements, buttons and menus), 【】 -> a colon ("Battle 4: Elements"; never `[`), ・・・ -> `...`, ！？ -> `!?`, long ー/～ -> stretched
   letters.
 - Narration: past tense, plain and literary. Choices: what the hero would say or do, short.
 - 退魔 "exorcism", 討魔 / 鎮める "quell": never mix them up.

@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "0009e0",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Right, [c:610100]?[n]"
   },
   {
    "id": "000fdb",

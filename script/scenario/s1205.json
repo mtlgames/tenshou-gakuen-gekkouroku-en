@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははははは。[n]",
-   "en": ""
+   "en": "Ha ha ha ha ha![n]"
   },
   {
    "id": "001024",
@@ -712,25 +712,25 @@
    "id": "0018b4",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   },
   {
    "id": "001e50",
    "kind": "place",
    "jp": "時計塔・屋上",
-   "en": ""
+   "en": "Clock Tower - Roof"
   },
   {
    "id": "002713",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "0029a5",
    "kind": "caption",
    "jp": "終了",
-   "en": ""
+   "en": "End"
   }
  ]
 }

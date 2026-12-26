@@ -1,0 +1,30 @@
+{
+  "styles": {
+    "card": {"font": "KaushanScript-Regular.ttf", "size": 28, "leading": 36, "color": [16, 60, 112], "color2": [32, 110, 194], "outline": [255, 255, 255, 3], "glow": [16, 55, 105, 2], "narrow": 0.75},
+    "logo": {"font": "KaushanScript-Regular.ttf", "size": 14, "leading": 15, "color": [235, 238, 240], "shadow": [0, 0, 0, 1, 1], "narrow": 0.7},
+    "gensou": {"font": "KaushanScript-Regular.ttf", "size": 28, "leading": 36, "color": [235, 235, 235], "shadow": [0, 0, 0, 3, 3]}
+  },
+  "pictures": {
+    "3260": [{"replace": "After\nSchool...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3261": [{"replace": "Lunch\nBreak...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3262": [{"replace": "The Next\nDay...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3263": [{"replace": "A Few Days\nLater...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3264": [{"replace": "A Few Hours\nLater...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3265": [{"replace": "The Day of\nthe Sports\nFestival...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3266": [{"replace": "The Day of\nthe Tsukuyomi\nFestival...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3267": [{"replace": "New Year's\nEve...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3268": [{"replace": "February\n14th...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3269": [{"replace": "Three Days\nLater...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3270": [{"replace": "A Few Hours\nEarlier...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3271": [{"replace": "Training Camp,\nSecond Day\nNight...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3272": [{"replace": "Training Camp,\nThird Day\nNoon...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3273": [{"replace": "Training Camp,\nFourth Day\nNight...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3274": [{"replace": "Last Day of\nTraining Camp...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3275": [{"replace": "The Day Before\nthe Tsukuyomi\nFestival...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3276": [{"replace": "December\n24th...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3277": [{"replace": "Training Camp,\nFourth Day\nNoon...", "style": "card", "box": [0, 124, 160, 200]}],
+    "3278": [{"replace": "The End", "font": "KaushanScript-Regular.ttf", "size": 44, "color": [255, 0, 0], "box": [0, 0, 128, 64]}],
+    "3279": [{"patch": [8, 12, 172, 88], "from": [182, 4], "tile": [60, 66]}, {"text": "Tenshou Gakuen\nGensouroku", "box": [10, 14, 200, 80], "style": "gensou"}],
+    "3282": [{"inpaint": [32, 390, 40, 46]}, {"text": "Tenshou Gakuen\nGekkouroku", "box": [18, 395, 70, 36], "style": "logo"}]
+  }
+}

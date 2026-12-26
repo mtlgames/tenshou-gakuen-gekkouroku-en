@@ -359,13 +359,13 @@
    "id": "001235",
    "kind": "place",
    "jp": "時計塔・前",
-   "en": ""
+   "en": "Clock Tower - Front"
   },
   {
    "id": "00134c",
    "kind": "choice",
    "jp": "上らない。",
-   "en": ""
+   "en": "Don't climb it."
   },
   {
    "id": "00135c",
@@ -383,7 +383,7 @@
    "id": "0016b4",
    "kind": "choice",
    "jp": "起こさない。",
-   "en": ""
+   "en": "Let her sleep."
   }
  ]
 }

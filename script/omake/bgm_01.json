@@ -5,61 +5,61 @@
    "id": "000019",
    "kind": "table",
    "jp": "ブリーフィング画面",
-   "en": ""
+   "en": "Briefing Screen"
   },
   {
    "id": "000032",
    "kind": "table",
    "jp": "ゲームオーバー",
-   "en": ""
+   "en": "Game Over"
   },
   {
    "id": "000047",
    "kind": "table",
    "jp": "戦闘評価画面",
-   "en": ""
+   "en": "Battle Rating Screen"
   },
   {
    "id": "00005a",
    "kind": "table",
    "jp": "行",
-   "en": ""
+   "en": "Going"
   },
   {
    "id": "000063",
    "kind": "table",
    "jp": "通常戦闘１",
-   "en": ""
+   "en": "Normal Battle 1"
   },
   {
    "id": "000074",
    "kind": "table",
    "jp": "通常戦闘２",
-   "en": ""
+   "en": "Normal Battle 2"
   },
   {
    "id": "000085",
    "kind": "table",
    "jp": "大嶽丸との戦い",
-   "en": ""
+   "en": "Battle with Ootakemaru"
   },
   {
    "id": "00009a",
    "kind": "table",
    "jp": "羅生との戦い",
-   "en": ""
+   "en": "Battle with Rashou"
   },
   {
    "id": "0000ad",
    "kind": "table",
    "jp": "白面との戦い",
-   "en": ""
+   "en": "Battle with Byakumen"
   },
   {
    "id": "0000c0",
    "kind": "table",
    "jp": "最後の戦い",
-   "en": ""
+   "en": "The Final Battle"
   }
  ]
 }

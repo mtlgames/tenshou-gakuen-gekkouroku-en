@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "試金石（天照郷・二つつくり洞）",
-   "en": ""
+   "en": "Touchstone (Tenshou,Futatsutsukuri Cave)"
   },
   {
    "id": "0001a9",
    "kind": "goal",
    "jp": "全天魔の排除",
-   "en": ""
+   "en": "Eliminate all tenma"
   },
   {
    "id": "0001be",
    "kind": "goal",
    "jp": "%sの戦闘不能",
-   "en": ""
+   "en": "%s is down"
   }
  ]
 }

@@ -77,151 +77,151 @@
    "id": "0d8428",
    "kind": "menu",
    "jp": "移動[n]攻撃[n]技[n]道具[n]相陣連技[n]待機",
-   "en": ""
+   "en": "Move[n]Attack[n]Skill[n]Item[n]Combo Skill[n]Wait"
   },
   {
    "id": "0d8608",
    "kind": "menu",
    "jp": "この部隊の行動を終了しますか？",
-   "en": ""
+   "en": "End this squad's turn?"
   },
   {
    "id": "0da458",
    "kind": "menu",
    "jp": "■%sは技を封印されました",
-   "en": ""
+   "en": "%s's skills were sealed."
   },
   {
    "id": "0da478",
    "kind": "menu",
    "jp": "■%sは技が使えるようになりました",
-   "en": ""
+   "en": "%s can use skills again."
   },
   {
    "id": "0da4a0",
    "kind": "menu",
    "jp": "■%sの属性が変化しました",
-   "en": ""
+   "en": "%s's element changed."
   },
   {
    "id": "0da4c0",
    "kind": "menu",
    "jp": "■%sの属性が元に戻りました",
-   "en": ""
+   "en": "%s's element returned to normal."
   },
   {
    "id": "0da4e0",
    "kind": "menu",
    "jp": "■%sは毒におかされました",
-   "en": ""
+   "en": "%s was poisoned."
   },
   {
    "id": "0da500",
    "kind": "menu",
    "jp": "■%sは毒から回復しました",
-   "en": ""
+   "en": "%s recovered from poison."
   },
   {
    "id": "0da520",
    "kind": "menu",
    "jp": "■%sは麻痺になりました",
-   "en": ""
+   "en": "%s was paralyzed."
   },
   {
    "id": "0da538",
    "kind": "menu",
    "jp": "■%sは麻痺から回復しました",
-   "en": ""
+   "en": "%s recovered from paralysis."
   },
   {
    "id": "0da558",
    "kind": "menu",
    "jp": "■%sは眠りに落ちました",
-   "en": ""
+   "en": "%s fell asleep."
   },
   {
    "id": "0da570",
    "kind": "menu",
    "jp": "■%sは目覚めました",
-   "en": ""
+   "en": "%s woke up."
   },
   {
    "id": "0da588",
    "kind": "menu",
    "jp": "■%sは混乱しました",
-   "en": ""
+   "en": "%s became confused."
   },
   {
    "id": "0da5a0",
    "kind": "menu",
    "jp": "■%sは正常に戻りました",
-   "en": ""
+   "en": "%s came back to normal."
   },
   {
    "id": "0da600",
    "kind": "menu",
    "jp": "元に戻りました",
-   "en": ""
+   "en": "returned to normal."
   },
   {
    "id": "0da610",
    "kind": "menu",
    "jp": "上がりました",
-   "en": ""
+   "en": "rose."
   },
   {
    "id": "0da620",
    "kind": "menu",
    "jp": "下がりました",
-   "en": ""
+   "en": "fell."
   },
   {
    "id": "0da630",
    "kind": "menu",
    "jp": "%sのレベルが%dになった",
-   "en": ""
+   "en": "%s reached level %d."
   },
   {
    "id": "0da648",
    "kind": "menu",
    "jp": "%sを取得した",
-   "en": ""
+   "en": "Obtained %s."
   },
   {
    "id": "0da658",
    "kind": "menu",
    "jp": "金%d 取得",
-   "en": ""
+   "en": "Obtained %d yen."
   },
   {
    "id": "0da668",
    "kind": "menu",
    "jp": "%sが%sを覚えた",
-   "en": ""
+   "en": "%s learned %s."
   },
   {
    "id": "0da678",
    "kind": "menu",
    "jp": "■%sは弱気になりました",
-   "en": ""
+   "en": "%s became timid."
   },
   {
    "id": "0da690",
    "kind": "menu",
    "jp": "■%sは強気になりました",
-   "en": ""
+   "en": "%s became bold."
   },
   {
    "id": "0da6a8",
    "kind": "menu",
    "jp": "%sは%dの修練度を手に入れた",
-   "en": ""
+   "en": "%s gained %d training."
   },
   {
    "id": "0da6c8",
    "kind": "menu",
    "jp": "%sは鬼人化になりました",
-   "en": ""
+   "en": "%s took on Oni Form."
   },
   {
    "id": "0da6e0",
@@ -239,61 +239,61 @@
    "id": "0da958",
    "kind": "menu",
    "jp": "行を終了し、地上に戻りますか？",
-   "en": ""
+   "en": "End training and return to the surface?"
   },
   {
    "id": "0dc640",
    "kind": "menu",
    "jp": "ゲームを終了してタイトルに戻りますか？",
-   "en": ""
+   "en": "Quit the game and return to the title?"
   },
   {
    "id": "0dc678",
    "kind": "menu",
    "jp": "データをセーブします",
-   "en": ""
+   "en": "Save your data."
   },
   {
    "id": "0dc690",
    "kind": "menu",
    "jp": "データをロードします",
-   "en": ""
+   "en": "Load your data."
   },
   {
    "id": "0dc6a8",
    "kind": "menu",
    "jp": "次の話へ進みます",
-   "en": ""
+   "en": "Go on to the next episode."
   },
   {
    "id": "0dc6c0",
    "kind": "menu",
    "jp": "ゲームを終了し、タイトル画面へ戻ります",
-   "en": ""
+   "en": "Quit the game and return to the title screen."
   },
   {
    "id": "0dc6f8",
    "kind": "menu",
    "jp": "物語の続きを始めます",
-   "en": ""
+   "en": "Continue the story."
   },
   {
    "id": "0dd8b0",
    "kind": "menu",
    "jp": "お気に入り",
-   "en": ""
+   "en": "Favorite"
   },
   {
    "id": "0dd8c0",
    "kind": "menu",
    "jp": "装備不可",
-   "en": ""
+   "en": "Can't Equip"
   },
   {
    "id": "0dd8d0",
    "kind": "menu",
    "jp": "売り切れ",
-   "en": ""
+   "en": "Sold Out"
   },
   {
    "id": "0dd8e0",
@@ -305,31 +305,31 @@
    "id": "0ddea0",
    "kind": "menu",
    "jp": "ゲームを終了してタイトルに戻りますか？",
-   "en": ""
+   "en": "Quit the game and return to the title?"
   },
   {
    "id": "0dded8",
    "kind": "menu",
    "jp": "データをセーブします",
-   "en": ""
+   "en": "Save your data."
   },
   {
    "id": "0ddef0",
    "kind": "menu",
    "jp": "データをロードします",
-   "en": ""
+   "en": "Load your data."
   },
   {
    "id": "0ddf08",
    "kind": "menu",
    "jp": "さまざまな環境を設定します",
-   "en": ""
+   "en": "Adjust various settings."
   },
   {
    "id": "0ddf28",
    "kind": "menu",
    "jp": "ゲームを終了し、タイトル画面へ戻ります",
-   "en": ""
+   "en": "Quit the game and return to the title screen."
   },
   {
    "id": "0ddfd8",
@@ -341,67 +341,67 @@
    "id": "0ddfe8",
    "kind": "menu",
    "jp": "ＶＴルーム",
-   "en": ""
+   "en": "VT Room"
   },
   {
    "id": "0ddff8",
    "kind": "menu",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "0de008",
    "kind": "menu",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   },
   {
    "id": "0de018",
    "kind": "menu",
    "jp": "月詠学院寮",
-   "en": ""
+   "en": "Tsukuyomi Dorm"
   },
   {
    "id": "0de028",
    "kind": "menu",
    "jp": "月島マリンパーク",
-   "en": ""
+   "en": "Marine Park"
   },
   {
    "id": "0de040",
    "kind": "menu",
    "jp": "麻布公園",
-   "en": ""
+   "en": "Azabu Park"
   },
   {
    "id": "0de050",
    "kind": "menu",
    "jp": "ＴＯＨＯシネマズ",
-   "en": ""
+   "en": "TOHO Cinemas"
   },
   {
    "id": "0de068",
    "kind": "menu",
    "jp": "赤坂神社",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "0de078",
    "kind": "menu",
    "jp": "六本木ヒルズ",
-   "en": ""
+   "en": "Roppongi Hills"
   },
   {
    "id": "0de088",
    "kind": "menu",
    "jp": "満腹ラーメン",
-   "en": ""
+   "en": "Manpuku Ramen"
   },
   {
    "id": "0de098",
    "kind": "menu",
    "jp": "ねこやカフェ",
-   "en": ""
+   "en": "Nekoya Cafe"
   },
   {
    "id": "0de0a8",
@@ -431,31 +431,31 @@
    "id": "0de0e8",
    "kind": "menu",
    "jp": "紫上家・別邸",
-   "en": ""
+   "en": "Shinokami Villa"
   },
   {
    "id": "0de250",
    "kind": "menu",
    "jp": "これでよろしいですか？",
-   "en": ""
+   "en": "Is this all right?"
   },
   {
    "id": "0de268",
    "kind": "menu",
    "jp": "あだ名　",
-   "en": ""
+   "en": "Nickname "
   },
   {
    "id": "0de278",
    "kind": "menu",
    "jp": "%s%s%sを入力して下さい",
-   "en": ""
+   "en": "Please enter: %s%s%s"
   },
   {
    "id": "0de290",
    "kind": "menu",
    "jp": "%s%s%sに文字を入力して下さい",
-   "en": ""
+   "en": "Please fill in: %s%s%s"
   },
   {
    "id": "0de348",
@@ -653,7 +653,7 @@
    "id": "0de880",
    "kind": "menu",
    "jp": "メッセージ速度テスト",
-   "en": ""
+   "en": "Message speed test"
   },
   {
    "id": "0dece0",
@@ -725,493 +725,493 @@
    "id": "0df3d0",
    "kind": "menu",
    "jp": "勝利条件：%s",
-   "en": ""
+   "en": "Victory: %s"
   },
   {
    "id": "0df3e0",
    "kind": "menu",
    "jp": "敗北条件：%s",
-   "en": ""
+   "en": "Defeat: %s"
   },
   {
    "id": "0df3f0",
    "kind": "menu",
    "jp": "この部隊で出撃しますか？",
-   "en": ""
+   "en": "Head into battle with this squad?"
   },
   {
    "id": "0df410",
    "kind": "menu",
    "jp": "はい[n]いいえ",
-   "en": ""
+   "en": "Yes[n]No"
   },
   {
    "id": "0df420",
    "kind": "menu",
    "jp": "出撃条件を満たしていません",
-   "en": ""
+   "en": "You do not meet the conditions to deploy."
   },
   {
    "id": "0df8a8",
    "kind": "menu",
    "jp": "編成[n]情報[n]装備[n]技[n]魂神[n]相性[n]セーブ",
-   "en": ""
+   "en": "Setup[n]Info[n]Equip[n]Skill[n]Tamagami[n]Affinity[n]Save"
   },
   {
    "id": "0df8d0",
    "kind": "menu",
    "jp": "装備[n]技[n]魂神[n]相性",
-   "en": ""
+   "en": "Equip[n]Skill[n]Tamagami[n]Affinity"
   },
   {
    "id": "0df8e8",
    "kind": "menu",
    "jp": "発動条件",
-   "en": ""
+   "en": "Trigger Condition"
   },
   {
    "id": "0df8f8",
    "kind": "menu",
    "jp": "%d％くらい好き",
-   "en": ""
+   "en": "about %d％"
   },
   {
    "id": "0df908",
    "kind": "menu",
    "jp": "部隊情報",
-   "en": ""
+   "en": "Squad Info"
   },
   {
    "id": "0df918",
    "kind": "menu",
    "jp": "%6s×%2d体",
-   "en": ""
+   "en": "%6s x %2d"
   },
   {
    "id": "0df990",
    "kind": "menu",
    "jp": "勝利条件[n]",
-   "en": ""
+   "en": "Victory Condition[n]"
   },
   {
    "id": "0df9a0",
    "kind": "menu",
    "jp": "敗北条件[n]",
-   "en": ""
+   "en": "Defeat Condition[n]"
   },
   {
    "id": "0df9b0",
    "kind": "menu",
    "jp": "情報[n]技[n]装備[n]魂神",
-   "en": ""
+   "en": "Info[n]Skill[n]Equip[n]Tamagami"
   },
   {
    "id": "0df9d8",
    "kind": "menu",
    "jp": "装備品を試着することができます[n]試着したまま購入することもできます",
-   "en": ""
+   "en": "You can try on equipment here,[n]and buy it while you have it on."
   },
   {
    "id": "0dfa20",
    "kind": "menu",
    "jp": "アイテムを購入することができます[n]まとめて購入することもできます",
-   "en": ""
+   "en": "You can buy items here,[n]one at a time or in bulk."
   },
   {
    "id": "0dfa60",
    "kind": "menu",
    "jp": "装備品や所持品を売ることができます[n]ただし装備中の武器は売却できません",
-   "en": ""
+   "en": "You can sell equipment and items here,[n]but not a weapon that is equipped."
   },
   {
    "id": "0dfaa8",
    "kind": "menu",
    "jp": "お持ちの朱砂の欠片とアイテムを[n]交換することができます",
-   "en": ""
+   "en": "You can exchange your Cinnabar Shards[n]for items."
   },
   {
    "id": "0dfae0",
    "kind": "menu",
    "jp": "売店から出ます",
-   "en": ""
+   "en": "Leave the school store."
   },
   {
    "id": "0dfaf0",
    "kind": "menu",
    "jp": "これでよろしいですか？",
-   "en": ""
+   "en": "Is this all right?"
   },
   {
    "id": "0dfb08",
    "kind": "menu",
    "jp": "どちらをお売りになりますか？",
-   "en": ""
+   "en": "Which would you like to sell?"
   },
   {
    "id": "0dfb28",
    "kind": "menu",
    "jp": "売店を出てよろしいですか？",
-   "en": ""
+   "en": "Do you want to leave the school store?"
   },
   {
    "id": "0dfb48",
    "kind": "menu",
    "jp": "ここで装備しますか？",
-   "en": ""
+   "en": "Do you want to equip it now?"
   },
   {
    "id": "0dfb60",
    "kind": "menu",
    "jp": "では、所持品に追加します",
-   "en": ""
+   "en": "Then it will be added to your inventory."
   },
   {
    "id": "0dfb80",
    "kind": "menu",
    "jp": "菊宮堂から出ます",
-   "en": ""
+   "en": "Leave Kikumiya-dou."
   },
   {
    "id": "0dfb98",
    "kind": "menu",
    "jp": "菊宮堂を出てよろしいですか？",
-   "en": ""
+   "en": "Do you want to leave Kikumiya-dou?"
   },
   {
    "id": "0e01f8",
    "kind": "menu",
    "jp": "何らかの原因で[n]メモリーカード(PS2)のチェックに[n]失敗しました。",
-   "en": ""
+   "en": "For some reason,[n]the memory card (PS2)[n]could not be checked."
   },
   {
    "id": "0e0238",
    "kind": "menu",
    "jp": "%sのメモリーカ－ド(PS2)を調べています。[n]メモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": ""
+   "en": "Checking the memory card (PS2)[n]in MEMORY CARD %s.[n]Do not remove the memory card (PS2)."
   },
   {
    "id": "0e0298",
    "kind": "menu",
    "jp": "メモリーカード(PS2)が未接続です。[n]%sに、[n]メモリーカード(PS2)を接続してください。",
-   "en": ""
+   "en": "No memory card (PS2) is inserted.[n]Please insert a memory card (PS2)[n]into MEMORY CARD %s."
   },
   {
    "id": "0e02f0",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)が[n]フォーマットされていません。",
-   "en": ""
+   "en": "The memory card (PS2)[n]in MEMORY CARD %s is not formatted."
   },
   {
    "id": "0e0328",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)をフォーマット[n]しています。%sのメモリーカード(PS2)[n]を抜き差ししないでください。",
-   "en": ""
+   "en": "Formatting the memory card (PS2) in[n]MEMORY CARD %s. Do not remove the[n]memory card (PS2) in MEMORY CARD %s."
   },
   {
    "id": "0e0390",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)の[n]フォーマットが終了しました。",
-   "en": ""
+   "en": "The memory card (PS2)[n]in MEMORY CARD %s has been formatted."
   },
   {
    "id": "0e03c8",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)の[n]フォーマットに失敗しました。",
-   "en": ""
+   "en": "The memory card (PS2) in[n]MEMORY CARD %s could not be formatted."
   },
   {
    "id": "0e0400",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)の[n]フォーマットを中断しました。",
-   "en": ""
+   "en": "Formatting of the memory card (PS2)[n]in MEMORY CARD %s was canceled."
   },
   {
    "id": "0e0438",
    "kind": "menu",
    "jp": "ゲームデータが壊れています。",
-   "en": ""
+   "en": "The game data is corrupted."
   },
   {
    "id": "0e0458",
    "kind": "menu",
    "jp": "ゲームデータを作成中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": ""
+   "en": "Creating game data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e04a8",
    "kind": "menu",
    "jp": "ゲームデータの作成が[n]完了しました。",
-   "en": ""
+   "en": "The game data[n]has been created."
   },
   {
    "id": "0e04d0",
    "kind": "menu",
    "jp": "ゲームデータの作成に[n]失敗しました。",
-   "en": ""
+   "en": "The game data[n]could not be created."
   },
   {
    "id": "0e04f8",
    "kind": "menu",
    "jp": "ゲームデータの作成を[n]中断しました。",
-   "en": ""
+   "en": "Creation of the game data[n]was canceled."
   },
   {
    "id": "0e0520",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)内に、[n]空き容量が足りません。セーブするには[n]１７０ＫＢ以上の空き容量が必要です。",
-   "en": ""
+   "en": "There is not enough free space on the[n]memory card (PS2) in MEMORY CARD %s.[n]At least 170 KB of free space is needed to save."
   },
   {
    "id": "0e0588",
    "kind": "menu",
    "jp": "ゲームデータをロードしています。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": ""
+   "en": "Loading game data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e05e0",
    "kind": "menu",
    "jp": "ゲームデータのロードが[n]終了しました。",
-   "en": ""
+   "en": "The game data[n]has been loaded."
   },
   {
    "id": "0e0608",
    "kind": "menu",
    "jp": "ゲームデータのロードに[n]失敗しました。",
-   "en": ""
+   "en": "The game data[n]could not be loaded."
   },
   {
    "id": "0e0630",
    "kind": "menu",
    "jp": "ゲームデータのロードを[n]中断しました。",
-   "en": ""
+   "en": "Loading of the game data[n]was canceled."
   },
   {
    "id": "0e0658",
    "kind": "menu",
    "jp": "ロードするデータを選択してください。",
-   "en": ""
+   "en": "Please select the data to load."
   },
   {
    "id": "0e0680",
    "kind": "menu",
    "jp": "ロードするデータがありません",
-   "en": ""
+   "en": "There is no data to load."
   },
   {
    "id": "0e06a0",
    "kind": "menu",
    "jp": "%sのメモリーカード（PS2）に[n]「転生學園月光録」のデータが有りません。",
-   "en": ""
+   "en": "There is no Tenshou Gakuen Gekkouroku data on the[n]memory card (PS2) in MEMORY CARD %s."
   },
   {
    "id": "0e06e8",
    "kind": "menu",
    "jp": "ゲームデータのセーブを中断しました。",
-   "en": ""
+   "en": "Saving of the game data was canceled."
   },
   {
    "id": "0e0710",
    "kind": "menu",
    "jp": "ゲームデータをセーブする場所を選択してください。",
-   "en": ""
+   "en": "Please select where to save the game data."
   },
   {
    "id": "0e0748",
    "kind": "menu",
    "jp": "ゲームデータをセーブ中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": ""
+   "en": "Saving game data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e07a0",
    "kind": "menu",
    "jp": "ゲームデータのセーブに失敗しました。",
-   "en": ""
+   "en": "The game data could not be saved."
   },
   {
    "id": "0e07c8",
    "kind": "menu",
    "jp": "ゲームデータのセーブが完了しました。",
-   "en": ""
+   "en": "The game data has been saved."
   },
   {
    "id": "0e07f0",
    "kind": "menu",
    "jp": "%sのメモリーカード(PS2)の[n]空き容量が不足しています。[n]「転生學園月光録」をセーブするには、[n]１７０ＫＢ以上の空き容量が必要です。",
-   "en": ""
+   "en": "There is not enough free space on the[n]memory card (PS2) in MEMORY CARD %s.[n]At least 170 KB of free space is needed[n]to save Tenshou Gakuen Gekkouroku."
   },
   {
    "id": "0e0870",
    "kind": "menu",
    "jp": "前作「転生學園幻蒼録」の[n]データを発見しました。",
-   "en": ""
+   "en": "Data from the previous game,[n]Tenshou Gakuen Gensouroku, was found."
   },
   {
    "id": "0e08a0",
    "kind": "menu",
    "jp": "セーブを中断しました。",
-   "en": ""
+   "en": "Saving was canceled."
   },
   {
    "id": "0e08b8",
    "kind": "menu",
    "jp": "セーブ中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": ""
+   "en": "Saving.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e0900",
    "kind": "menu",
    "jp": "セーブに失敗しました。",
-   "en": ""
+   "en": "Saving failed."
   },
   {
    "id": "0e0918",
    "kind": "menu",
    "jp": "セーブが終了しました。",
-   "en": ""
+   "en": "Saving is complete."
   },
   {
    "id": "0e0930",
    "kind": "menu",
    "jp": "戦闘中断データのロードに失敗しました。",
-   "en": ""
+   "en": "The suspended battle data could not be loaded."
   },
   {
    "id": "0e0958",
    "kind": "menu",
    "jp": "戦闘中断データの削除に失敗しました。",
-   "en": ""
+   "en": "The suspended battle data could not be deleted."
   },
   {
    "id": "0e0980",
    "kind": "menu",
    "jp": "戦闘中断データのロード中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": ""
+   "en": "Loading suspended battle data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e09d8",
    "kind": "menu",
    "jp": "戦闘中断データのロードと削除が終了しました。",
-   "en": ""
+   "en": "The suspended battle data was loaded and deleted."
   },
   {
    "id": "0e0a08",
    "kind": "menu",
    "jp": "戦闘中断データの削除中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": ""
+   "en": "Deleting suspended battle data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e0a60",
    "kind": "menu",
    "jp": "おまけデータをセーブ中です。[n]%sのメモリーカード(PS2)を[n]抜き差ししないでください。",
-   "en": ""
+   "en": "Saving extras data.[n]Do not remove the memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e0ab8",
    "kind": "menu",
    "jp": "おまけデータのセーブが終了しました。",
-   "en": ""
+   "en": "The extras data has been saved."
   },
   {
    "id": "0e0ae0",
    "kind": "menu",
    "jp": "おまけデータのセーブに失敗しました。",
-   "en": ""
+   "en": "The extras data could not be saved."
   },
   {
    "id": "0e0b08",
    "kind": "menu",
    "jp": "フォーマットしてもよろしいですか？",
-   "en": ""
+   "en": "Do you want to format it?"
   },
   {
    "id": "0e0b30",
    "kind": "menu",
    "jp": "ゲームデータを作成しますか？",
-   "en": ""
+   "en": "Do you want to create game data?"
   },
   {
    "id": "0e0b50",
    "kind": "menu",
    "jp": "ゲームデータをロードしても[n]よろしいですか？",
-   "en": ""
+   "en": "Do you want to load[n]the game data?"
   },
   {
    "id": "0e0b80",
    "kind": "menu",
    "jp": "ゲームデータをセーブしても[n]よろしいですか？",
-   "en": ""
+   "en": "Do you want to save[n]the game data?"
   },
   {
    "id": "0e0bb0",
    "kind": "menu",
    "jp": "上書きになりますがよろしいですか？",
-   "en": ""
+   "en": "This will overwrite the old data. Is that all right?"
   },
   {
    "id": "0e0bd8",
    "kind": "menu",
    "jp": "セーブを終了してもよろしいですか？",
-   "en": ""
+   "en": "Do you want to stop saving?"
   },
   {
    "id": "0e0c00",
    "kind": "menu",
    "jp": "ロードを終了してもよろしいですか？",
-   "en": ""
+   "en": "Do you want to stop loading?"
   },
   {
    "id": "0e0c28",
    "kind": "menu",
    "jp": "「転生學園月光録」をセーブするには、[n]１７０ＫＢ以上の空き容量が必要です。[n]このままゲームを開始しますか？",
-   "en": ""
+   "en": "At least 170 KB of free space is needed[n]to save Tenshou Gakuen Gekkouroku.[n]Start the game anyway?"
   },
   {
    "id": "0e0c98",
    "kind": "menu",
    "jp": "戦闘中断データをセーブしますか？",
-   "en": ""
+   "en": "Do you want to save suspended battle data?"
   },
   {
    "id": "0e0cc0",
    "kind": "menu",
    "jp": "戦闘中断データを[n]セーブしてもよろしいですか？",
-   "en": ""
+   "en": "Is it all right to save[n]the suspended battle data?"
   },
   {
    "id": "0e0cf0",
    "kind": "menu",
    "jp": "前作「転生學園幻蒼録」の[n]データを有効にして[n]新規データを作成しますか？",
-   "en": ""
+   "en": "Do you want to create new data[n]that makes use of the data from the previous game,[n]Tenshou Gakuen Gensouroku?"
   },
   {
    "id": "0e0d38",
    "kind": "menu",
    "jp": "戦闘中断データをロードし削除しても[n]よろしいですか？",
-   "en": ""
+   "en": "Is it all right to load the suspended battle data[n]and then delete it?"
   },
   {
    "id": "0e0d70",
    "kind": "menu",
    "jp": "戦闘中断データのロードを終了してもよろしいですか？",
-   "en": ""
+   "en": "Do you want to stop loading suspended battle data?"
   },
   {
    "id": "0e0da8",
    "kind": "menu",
    "jp": "ゲームの途中経過を保存できない状況で[n]ゲームを開始しますか？",
-   "en": ""
+   "en": "Your game progress cannot be saved.[n]Start the game anyway?"
   },
   {
    "id": "0e0de8",
    "kind": "menu",
    "jp": "おまけデータをセーブしてもよろしいですか？[n]環境設定も上書きされます。",
-   "en": ""
+   "en": "Is it all right to save the extras data?[n]The settings will be overwritten too."
   },
   {
    "id": "0e0e30",
    "kind": "menu",
    "jp": "おまけデータのセーブを[n]終了してもよろしいですか？",
-   "en": ""
+   "en": "Do you want to stop saving[n]the extras data?"
   },
   {
    "id": "0e0eb0",
@@ -1223,7 +1223,7 @@
    "id": "0e0f30",
    "kind": "menu",
    "jp": "はい[n]いいえ",
-   "en": ""
+   "en": "Yes[n]No"
   },
   {
    "id": "0e0f40",
@@ -1247,43 +1247,43 @@
    "id": "0e0fe0",
    "kind": "menu",
    "jp": "スロット１及びスロット２の[n]メモリーカード(PS2)をチェックしています。",
-   "en": ""
+   "en": "Checking the memory cards (PS2)[n]in MEMORY CARD slot 1 and slot 2."
   },
   {
    "id": "0e1028",
    "kind": "menu",
    "jp": "スロット１及びスロット２の[n]メモリーカード(PS2)の空き容量が不足しています。",
-   "en": ""
+   "en": "There is not enough free space on the memory cards[n](PS2) in MEMORY CARD slot 1 and slot 2."
   },
   {
    "id": "0e1078",
    "kind": "menu",
    "jp": "スロット１の[n]メモリーカード(PS2)の空き容量が不足しています。",
-   "en": ""
+   "en": "There is not enough free space on the[n]memory card (PS2) in MEMORY CARD slot 1."
   },
   {
    "id": "0e10b8",
    "kind": "menu",
    "jp": "スロット２の[n]メモリーカード(PS2)の空き容量が不足しています。",
-   "en": ""
+   "en": "There is not enough free space on the[n]memory card (PS2) in MEMORY CARD slot 2."
   },
   {
    "id": "0e10f8",
    "kind": "menu",
    "jp": "スロット１及びスロット２に[n]メモリーカード(PS2)がさされていません。",
-   "en": ""
+   "en": "There is no memory card (PS2)[n]in MEMORY CARD slot 1 or slot 2."
   },
   {
    "id": "0e1158",
    "kind": "menu",
    "jp": "ゲームの途中経過を保存するには[n]空き容量170KB以上のメモリーカード(PS2)が必要です。",
-   "en": ""
+   "en": "To save your progress, you need a memory card (PS2)[n]with at least 170 KB of free space."
   },
   {
    "id": "0e11b0",
    "kind": "menu",
    "jp": "このまま開始してよろしいですか？",
-   "en": ""
+   "en": "Start the game anyway?"
   },
   {
    "id": "0e1320",
@@ -1295,49 +1295,49 @@
    "id": "0e1338",
    "kind": "menu",
    "jp": "レベル%d",
-   "en": ""
+   "en": "Level %d"
   },
   {
    "id": "0e1410",
    "kind": "menu",
    "jp": "はい[n]いいえ",
-   "en": ""
+   "en": "Yes[n]No"
   },
   {
    "id": "0e14b0",
    "kind": "menu",
    "jp": "スロットを選択して下さい",
-   "en": ""
+   "en": "Please select a slot."
   },
   {
    "id": "0e1628",
    "kind": "menu",
    "jp": "物語を最初から始めます",
-   "en": ""
+   "en": "Start the story from the beginning."
   },
   {
    "id": "0e1640",
    "kind": "menu",
    "jp": "記録したところから始めます",
-   "en": ""
+   "en": "Start from where you saved."
   },
   {
    "id": "0e1660",
    "kind": "menu",
    "jp": "戦闘中に中断したところから始めます",
-   "en": ""
+   "en": "Start from where you suspended a battle."
   },
   {
    "id": "0e1688",
    "kind": "menu",
    "jp": "各種おまけモードを遊ぶことができます",
-   "en": ""
+   "en": "Enjoy the various extras."
   },
   {
    "id": "0e16b0",
    "kind": "menu",
    "jp": "各種設定を変更します",
-   "en": ""
+   "en": "Change various settings."
   },
   {
    "id": "0e16c8",
@@ -1355,7 +1355,7 @@
    "id": "0e16e8",
    "kind": "menu",
    "jp": "%sに[n]メモリーカード(PS2)が[n]差さっていません。",
-   "en": ""
+   "en": "There is no[n]memory card (PS2)[n]in MEMORY CARD %s."
   },
   {
    "id": "0e1e30",
@@ -1367,187 +1367,187 @@
    "id": "0e1e58",
    "kind": "menu",
    "jp": "撃破数　×　%2d",
-   "en": ""
+   "en": "Defeated x %2d"
   },
   {
    "id": "0e1e68",
    "kind": "menu",
    "jp": "功労者特典を選択してください",
-   "en": ""
+   "en": "Please choose the MVP's bonus."
   },
   {
    "id": "0e1f30",
    "kind": "menu",
    "jp": "功労者特典",
-   "en": ""
+   "en": "MVP Bonus"
   },
   {
    "id": "0e1f40",
    "kind": "menu",
    "jp": "修練度 %3d 獲得",
-   "en": ""
+   "en": "Gained %3d training"
   },
   {
    "id": "0e1f80",
    "kind": "menu",
    "jp": "戦闘へ[n]タイトルへ",
-   "en": ""
+   "en": "To Battle[n]To Title"
   },
   {
    "id": "0e1f98",
    "kind": "menu",
    "jp": "編成画面へ[n]戦闘へ[n]タイトルへ",
-   "en": ""
+   "en": "To Setup[n]To Battle[n]To Title"
   },
   {
    "id": "0e2060",
    "kind": "menu",
    "jp": "今までに見たイベントシーンを見ることができます",
-   "en": ""
+   "en": "Watch the event scenes you have seen so far."
   },
   {
    "id": "0e2090",
    "kind": "menu",
    "jp": "今までに登場した人物の情報を見ることができます",
-   "en": ""
+   "en": "Read about the people who have appeared so far."
   },
   {
    "id": "0e20c0",
    "kind": "menu",
    "jp": "今までに登場した用語の解説を見ることできます",
-   "en": ""
+   "en": "Read about the terms that have come up so far."
   },
   {
    "id": "0e20f0",
    "kind": "menu",
    "jp": "今までに流れたＢＧＭを聴くことができます",
-   "en": ""
+   "en": "Listen to the music that has played so far."
   },
   {
    "id": "0e2120",
    "kind": "menu",
    "jp": "ＳＥ（効果音）を聴くことができます",
-   "en": ""
+   "en": "Listen to the sound effects."
   },
   {
    "id": "0e2148",
    "kind": "menu",
    "jp": "ミニゲームをプレイすることができます",
-   "en": ""
+   "en": "Play the minigames."
   },
   {
    "id": "0e2170",
    "kind": "menu",
    "jp": "アルバム",
-   "en": ""
+   "en": "Album"
   },
   {
    "id": "0e2180",
    "kind": "menu",
    "jp": "人物辞典",
-   "en": ""
+   "en": "Characters"
   },
   {
    "id": "0e2190",
    "kind": "menu",
    "jp": "用語辞典",
-   "en": ""
+   "en": "Terms"
   },
   {
    "id": "0e21a0",
    "kind": "menu",
    "jp": "ＢＧＭ鑑賞",
-   "en": ""
+   "en": "Music"
   },
   {
    "id": "0e21b0",
    "kind": "menu",
    "jp": "ＳＥ鑑賞",
-   "en": ""
+   "en": "Sounds"
   },
   {
    "id": "0e21c0",
    "kind": "menu",
    "jp": "ミニゲーム",
-   "en": ""
+   "en": "Minigames"
   },
   {
    "id": "0e21f0",
    "kind": "menu",
    "jp": "第１０話",
-   "en": ""
+   "en": "Episode 10"
   },
   {
    "id": "0e2200",
    "kind": "menu",
    "jp": "第１１話",
-   "en": ""
+   "en": "Episode 11"
   },
   {
    "id": "0e2210",
    "kind": "menu",
    "jp": "第１２話",
-   "en": ""
+   "en": "Episode 12"
   },
   {
    "id": "0e2220",
    "kind": "menu",
    "jp": "第１３話",
-   "en": ""
+   "en": "Episode 13"
   },
   {
    "id": "0e2230",
    "kind": "menu",
    "jp": "第１４話",
-   "en": ""
+   "en": "Episode 14"
   },
   {
    "id": "0e2240",
    "kind": "menu",
    "jp": "第１５話",
-   "en": ""
+   "en": "Episode 15"
   },
   {
    "id": "0e2250",
    "kind": "menu",
    "jp": "第１６話",
-   "en": ""
+   "en": "Episode 16"
   },
   {
    "id": "0e2260",
    "kind": "menu",
    "jp": "第１７話",
-   "en": ""
+   "en": "Episode 17"
   },
   {
    "id": "0e2270",
    "kind": "menu",
    "jp": "第１８話",
-   "en": ""
+   "en": "Episode 18"
   },
   {
    "id": "0e22e0",
    "kind": "menu",
    "jp": "基本設定",
-   "en": ""
+   "en": "Basics"
   },
   {
    "id": "0e22f0",
    "kind": "menu",
    "jp": "固有名詞",
-   "en": ""
+   "en": "Key Terms"
   },
   {
    "id": "0e2300",
    "kind": "menu",
    "jp": "人名・地名",
-   "en": ""
+   "en": "Names/Sites"
   },
   {
    "id": "0e2320",
    "kind": "menu",
    "jp": "ランキング",
-   "en": ""
+   "en": "Rankings"
   },
   {
    "id": "0e2330",
@@ -1625,13 +1625,13 @@
    "id": "0e26a0",
    "kind": "menu",
    "jp": "まだ見れません",
-   "en": ""
+   "en": "Can't be viewed yet"
   },
   {
    "id": "0e2d08",
    "kind": "menu",
    "jp": "リタイアしますか？",
-   "en": ""
+   "en": "Do you want to give up?"
   },
   {
    "id": "0e3040",
@@ -1697,7 +1697,7 @@
    "id": "0e66c8",
    "kind": "menu",
    "jp": "防衛力",
-   "en": ""
+   "en": "Defense"
   },
   {
    "id": "0e66d0",
@@ -1709,49 +1709,49 @@
    "id": "0e66d8",
    "kind": "menu",
    "jp": "運",
-   "en": ""
+   "en": "Luck"
   },
   {
    "id": "0e66e0",
    "kind": "menu",
    "jp": "全能力",
-   "en": ""
+   "en": "All Stats"
   },
   {
    "id": "0e66e8",
    "kind": "menu",
    "jp": "■%sの",
-   "en": ""
+   "en": "%s's "
   },
   {
    "id": "0e66f0",
    "kind": "menu",
    "jp": "%sが",
-   "en": ""
+   "en": "%s "
   },
   {
    "id": "0e6870",
    "kind": "menu",
    "jp": "主人公",
-   "en": ""
+   "en": "Hero"
   },
   {
    "id": "0e6878",
    "kind": "menu",
    "jp": "結崎",
-   "en": ""
+   "en": "Yuuzaki"
   },
   {
    "id": "0e6880",
    "kind": "menu",
    "jp": "館脇",
-   "en": ""
+   "en": "Tatewaki"
   },
   {
    "id": "0e6888",
    "kind": "menu",
    "jp": "天草",
-   "en": ""
+   "en": "Amakusa"
   },
   {
    "id": "0e6890",
@@ -1763,13 +1763,13 @@
    "id": "0e6898",
    "kind": "menu",
    "jp": "舞坂",
-   "en": ""
+   "en": "Maisaka"
   },
   {
    "id": "0e68a0",
    "kind": "menu",
    "jp": "深山木",
-   "en": ""
+   "en": "Miyamagi"
   },
   {
    "id": "0e68a8",
@@ -1781,37 +1781,37 @@
    "id": "0e68b0",
    "kind": "menu",
    "jp": "夕",
-   "en": ""
+   "en": "Yuu"
   },
   {
    "id": "0e68b8",
    "kind": "menu",
    "jp": "南宮",
-   "en": ""
+   "en": "Nanguu"
   },
   {
    "id": "0e68c0",
    "kind": "menu",
    "jp": "仁科",
-   "en": ""
+   "en": "Nishina"
   },
   {
    "id": "0e68c8",
    "kind": "menu",
    "jp": "水間谷",
-   "en": ""
+   "en": "Mimatani"
   },
   {
    "id": "0e68d0",
    "kind": "menu",
    "jp": "若林",
-   "en": ""
+   "en": "Wakabayashi"
   },
   {
    "id": "0e68d8",
    "kind": "menu",
    "jp": "鷹取",
-   "en": ""
+   "en": "Takatori"
   },
   {
    "id": "0e68e0",
@@ -1823,13 +1823,13 @@
    "id": "0e68e8",
    "kind": "menu",
    "jp": "七瀬",
-   "en": ""
+   "en": "Nanase"
   },
   {
    "id": "0e68f0",
    "kind": "menu",
    "jp": "伊達",
-   "en": ""
+   "en": "Date"
   },
   {
    "id": "0e68f8",
@@ -1895,49 +1895,49 @@
    "id": "0e6948",
    "kind": "menu",
    "jp": "大嶽丸",
-   "en": ""
+   "en": "Ootakemaru"
   },
   {
    "id": "0e6950",
    "kind": "menu",
    "jp": "羅生",
-   "en": ""
+   "en": "Rashou"
   },
   {
    "id": "0e6958",
    "kind": "menu",
    "jp": "白面",
-   "en": ""
+   "en": "Byakumen"
   },
   {
    "id": "0e6960",
    "kind": "menu",
    "jp": "呉羽",
-   "en": ""
+   "en": "Kureha"
   },
   {
    "id": "0e6968",
    "kind": "menu",
    "jp": "木ノ下",
-   "en": ""
+   "en": "Kinoshita"
   },
   {
    "id": "0e6970",
    "kind": "menu",
    "jp": "帝",
-   "en": ""
+   "en": "Mikado"
   },
   {
    "id": "0e6978",
    "kind": "menu",
    "jp": "伊地知",
-   "en": ""
+   "en": "Ijichi"
   },
   {
    "id": "0e6980",
    "kind": "menu",
    "jp": "水守",
-   "en": ""
+   "en": "Mizumori"
   },
   {
    "id": "0e6988",
@@ -1961,13 +1961,13 @@
    "id": "0e69a0",
    "kind": "menu",
    "jp": "尤",
-   "en": ""
+   "en": "Yuu"
   },
   {
    "id": "0e69a8",
    "kind": "menu",
    "jp": "使者",
-   "en": ""
+   "en": "Envoy"
   },
   {
    "id": "0e69b0",
@@ -1979,31 +1979,31 @@
    "id": "0e69b8",
    "kind": "menu",
    "jp": "村長",
-   "en": ""
+   "en": "Village Chief"
   },
   {
    "id": "0e69c0",
    "kind": "menu",
    "jp": "諜報員",
-   "en": ""
+   "en": "Agent"
   },
   {
    "id": "0e69c8",
    "kind": "menu",
    "jp": "警官",
-   "en": ""
+   "en": "Policeman"
   },
   {
    "id": "0e69d0",
    "kind": "menu",
    "jp": "鎮守人",
-   "en": ""
+   "en": "Shizumori"
   },
   {
    "id": "0e69d8",
    "kind": "menu",
    "jp": "伊吹",
-   "en": ""
+   "en": "Ibuki"
   },
   {
    "id": "0e69e0",
@@ -2021,7 +2021,7 @@
    "id": "0e6a00",
    "kind": "menu",
    "jp": "階数",
-   "en": ""
+   "en": "Floor"
   },
   {
    "id": "0e6dbe",
@@ -2045,49 +2045,49 @@
    "id": "0e7200",
    "kind": "menu",
    "jp": "時計塔",
-   "en": ""
+   "en": "Clock Tower"
   },
   {
    "id": "0e7208",
    "kind": "menu",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "0e7210",
    "kind": "menu",
    "jp": "中庭",
-   "en": ""
+   "en": "Courtyard"
   },
   {
    "id": "0e7218",
    "kind": "menu",
    "jp": "図書館",
-   "en": ""
+   "en": "Library"
   },
   {
    "id": "0e7220",
    "kind": "menu",
    "jp": "売店",
-   "en": ""
+   "en": "School Store"
   },
   {
    "id": "0e7228",
    "kind": "menu",
    "jp": "部室",
-   "en": ""
+   "en": "Club Room"
   },
   {
    "id": "0e7230",
    "kind": "menu",
    "jp": "旧校舎",
-   "en": ""
+   "en": "Old School Building"
   },
   {
    "id": "0e7238",
    "kind": "menu",
    "jp": "渋谷",
-   "en": ""
+   "en": "Shibuya"
   },
   {
    "id": "0e7240",
@@ -2351,7 +2351,7 @@
    "id": "0e7468",
    "kind": "menu",
    "jp": "戻る",
-   "en": ""
+   "en": "Back"
   },
   {
    "id": "0e7470",
@@ -2375,49 +2375,49 @@
    "id": "0e7498",
    "kind": "menu",
    "jp": "姓　",
-   "en": ""
+   "en": "Surname "
   },
   {
    "id": "0e74a0",
    "kind": "menu",
    "jp": "名　",
-   "en": ""
+   "en": "Name "
   },
   {
    "id": "0e74a8",
    "kind": "menu",
    "jp": "英数",
-   "en": ""
+   "en": "ABC"
   },
   {
    "id": "0e74b0",
    "kind": "menu",
    "jp": "終了",
-   "en": ""
+   "en": "End"
   },
   {
    "id": "0e74b8",
    "kind": "menu",
    "jp": "記号",
-   "en": ""
+   "en": "Sign"
   },
   {
    "id": "0e74c0",
    "kind": "menu",
    "jp": "空欄",
-   "en": ""
+   "en": "Gap"
   },
   {
    "id": "0e74c8",
    "kind": "menu",
    "jp": "削除",
-   "en": ""
+   "en": "Del"
   },
   {
    "id": "0e74d0",
    "kind": "menu",
    "jp": "進む",
-   "en": ""
+   "en": "Next"
   },
   {
    "id": "0e74e0",
@@ -2675,7 +2675,7 @@
    "id": "0e7778",
    "kind": "menu",
    "jp": "%sを",
-   "en": ""
+   "en": "Likes %s"
   },
   {
    "id": "0e7800",
@@ -2693,13 +2693,13 @@
    "id": "0e7810",
    "kind": "menu",
    "jp": "装備品",
-   "en": ""
+   "en": "Gear"
   },
   {
    "id": "0e7818",
    "kind": "menu",
    "jp": "所持品",
-   "en": ""
+   "en": "Inventory"
   },
   {
    "id": "0e789f",
@@ -2717,7 +2717,7 @@
    "id": "0e78c0",
    "kind": "menu",
    "jp": "第%s話",
-   "en": ""
+   "en": "Episode %s"
   },
   {
    "id": "0e7970",
@@ -2729,7 +2729,7 @@
    "id": "0e7988",
    "kind": "menu",
    "jp": "道　具",
-   "en": ""
+   "en": "Items"
   },
   {
    "id": "0e7998",
@@ -2741,13 +2741,13 @@
    "id": "0e79a8",
    "kind": "menu",
    "jp": "装備品[n]",
-   "en": ""
+   "en": "Gear[n]"
   },
   {
    "id": "0e79b0",
    "kind": "menu",
    "jp": "修練度",
-   "en": ""
+   "en": "Training"
   },
   {
    "id": "0e79b8",
@@ -2759,73 +2759,73 @@
    "id": "0e79d8",
    "kind": "menu",
    "jp": "第１話",
-   "en": ""
+   "en": "Episode 1"
   },
   {
    "id": "0e79e0",
    "kind": "menu",
    "jp": "第２話",
-   "en": ""
+   "en": "Episode 2"
   },
   {
    "id": "0e79e8",
    "kind": "menu",
    "jp": "第３話",
-   "en": ""
+   "en": "Episode 3"
   },
   {
    "id": "0e79f0",
    "kind": "menu",
    "jp": "第４話",
-   "en": ""
+   "en": "Episode 4"
   },
   {
    "id": "0e79f8",
    "kind": "menu",
    "jp": "第５話",
-   "en": ""
+   "en": "Episode 5"
   },
   {
    "id": "0e7a00",
    "kind": "menu",
    "jp": "第６話",
-   "en": ""
+   "en": "Episode 6"
   },
   {
    "id": "0e7a08",
    "kind": "menu",
    "jp": "第７話",
-   "en": ""
+   "en": "Episode 7"
   },
   {
    "id": "0e7a10",
    "kind": "menu",
    "jp": "第８話",
-   "en": ""
+   "en": "Episode 8"
   },
   {
    "id": "0e7a18",
    "kind": "menu",
    "jp": "第９話",
-   "en": ""
+   "en": "Episode 9"
   },
   {
    "id": "0e7a20",
    "kind": "menu",
    "jp": "おまけ",
-   "en": ""
+   "en": "Extras"
   },
   {
    "id": "0e7a28",
    "kind": "menu",
    "jp": "メイン",
-   "en": ""
+   "en": "Main"
   },
   {
    "id": "0e7a30",
    "kind": "menu",
    "jp": "サブ",
-   "en": ""
+   "en": "Sub"
   },
   {
    "id": "0e7a38",
@@ -2837,55 +2837,55 @@
    "id": "0e7a40",
    "kind": "menu",
    "jp": "鬼王",
-   "en": ""
+   "en": "Demon King"
   },
   {
    "id": "0e7a48",
    "kind": "menu",
    "jp": "その他",
-   "en": ""
+   "en": "Other"
   },
   {
    "id": "0e7a50",
    "kind": "menu",
    "jp": "物語",
-   "en": ""
+   "en": "Story"
   },
   {
    "id": "0e7a58",
    "kind": "menu",
    "jp": "戦闘",
-   "en": ""
+   "en": "Battle"
   },
   {
    "id": "0e7a70",
    "kind": "menu",
    "jp": "パズル",
-   "en": ""
+   "en": "Puzzle"
   },
   {
    "id": "0e7a78",
    "kind": "menu",
    "jp": "Ｇ★Ｇ",
-   "en": ""
+   "en": "G★G"
   },
   {
    "id": "0e7a88",
    "kind": "menu",
    "jp": "プレイ",
-   "en": ""
+   "en": "Play"
   },
   {
    "id": "0e7a98",
    "kind": "menu",
    "jp": "鑑賞",
-   "en": ""
+   "en": "View"
   },
   {
    "id": "0e7b68",
    "kind": "menu",
    "jp": "未獲得",
-   "en": ""
+   "en": "Not obtained"
   },
   {
    "id": "0e7c00",

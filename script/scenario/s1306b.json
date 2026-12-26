@@ -83,21 +83,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、こちらはどなた・・？[n]",
-   "en": ""
+   "en": "[c:610100], who's this lady...?[n]"
   },
   {
    "id": "0002f1",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしは[r:5:いちのせかづき]一之瀬伽月！[n]この[r:3:きくみやどう]菊宮堂の代理店長兼店員。[n]",
-   "en": ""
+   "en": "I'm Kazuki Ichinose! Acting manager and[n]shop staff at Kikumiya-dou here![n]"
   },
   {
    "id": "000362",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "その制服、月詠だよね。[n]",
-   "en": ""
+   "en": "That uniform's from Tsukuyomi, right?[n]"
   },
   {
    "id": "000390",
@@ -111,35 +111,35 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あぁ、大丈夫、大丈夫。[n]",
-   "en": ""
+   "en": "Aw, it's okay, it's okay![n]"
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしも昔は天照の裏執行部で活躍[n]してたもん。[n]",
-   "en": ""
+   "en": "I used to kick butt in Tenshou's shadow[n]Committee myself, back in the day.[n]"
   },
   {
    "id": "00041d",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "その辺のことはわかってるって！[n]",
-   "en": ""
+   "en": "So I know all about that stuff![n]"
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "この菊宮堂も本当のところは、[n]",
-   "en": ""
+   "en": "And Kikumiya-dou here? Truth is,[n]"
   },
   {
    "id": "000487",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "退魔に使う武器や道具を、[n]取り扱ってる店なんだ。[n]",
-   "en": ""
+   "en": "it's a shop that deals in weapons and tools for[n]exorcism.[n]"
   },
   {
    "id": "0004ce",
@@ -221,25 +221,25 @@
    "id": "00083d",
    "kind": "name",
    "jp": "女",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "000861",
    "kind": "name",
    "jp": "女",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "000880",
    "kind": "name",
    "jp": "女",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "00089f",
    "kind": "name",
    "jp": "女",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "000960",

@@ -6,168 +6,168 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "麒一の様子、どうでした？[n]",
-   "en": ""
+   "en": "How was Kiichi?[n]"
   },
   {
    "id": "00004a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "保健室で眠っています。[n]大量の邪気にあてられていますが、[n]",
-   "en": ""
+   "en": "He's asleep in the nurse's office. He was[n]exposed to a great deal of evil energy,[n]"
   },
   {
    "id": "000099",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "外傷の方はたいしたことがない[n]ということです。[n]",
-   "en": ""
+   "en": "but I'm told his external injuries are nothing[n]serious.[n]"
   },
   {
    "id": "0000de",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "よかった・・・[n]",
-   "en": ""
+   "en": "Thank goodness...[n]"
   },
   {
    "id": "000104",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、確かに外傷っていうほど[n]外傷ってのはないが、[n]",
-   "en": ""
+   "en": "Yeah, it's not like you get hurt on the outside,[n]not so you'd really notice,[n]"
   },
   {
    "id": "00014d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "くらった途端、身体中から[n]力が抜けていくような感じだったぜ。[n]",
-   "en": ""
+   "en": "but the second it hit me, it felt like all the[n]strength was draining outta my body.[n]"
   },
   {
    "id": "0001a0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気を抜かれるっていう感じだな。[n]",
-   "en": ""
+   "en": "Like it was sucking the life right outta me.[n]"
   },
   {
    "id": "0001d6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたは大丈夫みたいね。[n]",
-   "en": ""
+   "en": "You seem to be all right, at least.[n]"
   },
   {
    "id": "000206",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あの少年のことは、理事長を通じて[n]後を追ってもらうことになりました。[n]",
-   "en": ""
+   "en": "As for that boy, the Chairman is arranging for[n]him to be tracked.[n]"
   },
   {
    "id": "000261",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "[c:610900]、結崎くん。[n]今日はありがとうございました。[n]",
-   "en": ""
+   "en": "[c:610900], Yuuzaki-kun. Thank[n]you for everything today.[n]"
   },
   {
    "id": "0002a7",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "戻っていただいてもいいですよ。[n]",
-   "en": ""
+   "en": "You may go home now, if you like.[n]"
   },
   {
    "id": "0002dd",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "明日は午後にでも執行部に顔を出して[n]もらえると助かるわ。[n]",
-   "en": ""
+   "en": "It would be a help if you could look in at the[n]Committee tomorrow, in the afternoon[n]perhaps.[n]"
   },
   {
    "id": "00032c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、そうだな。[n]まだ、なんか指先とか痺れているし、[n]",
-   "en": ""
+   "en": "Yeah, good idea. My fingertips and stuff are[n]still kinda numb,[n]"
   },
   {
    "id": "000377",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "先に引き上げさせてもらうわ。[n]行こうぜ、[c:610100]。[n]",
-   "en": ""
+   "en": "so I'm gonna call it a day. C'mon,[n][c:610100], let's go.[n]"
   },
   {
    "id": "0003be",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ふぅ・・・自信喪失です。[n]部員をあんな目にあわせるようでは…[n]",
-   "en": ""
+   "en": "Haah... My confidence is in tatters. To let a[n]member of my Committee come to such[n]harm...[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いえ、そんなことはありません。[n]妥当な判断だったと思います。[n]",
-   "en": ""
+   "en": "No, you mustn't think that. I believe you[n]made a reasonable decision.[n]"
   },
   {
    "id": "000464",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "相手が悪かったということでしょう。[n]",
-   "en": ""
+   "en": "You were simply up against the wrong[n]opponent.[n]"
   },
   {
    "id": "00049e",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "しかし・・・あの少年。[n]",
-   "en": ""
+   "en": "Even so... That boy.[n]"
   },
   {
    "id": "0004cc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それ以上に、あの最後の瞬間に現れた男。[n]",
-   "en": ""
+   "en": "And, more than him, the man who appeared[n]at the very last moment.[n]"
   },
   {
    "id": "00050a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "気が付いていましたか。[n]さすがですね。[n]",
-   "en": ""
+   "en": "So you noticed him. That's just like you,[n]Nanguu-kun.[n]"
   },
   {
    "id": "000547",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "教官は知っているのですか？[n]",
-   "en": ""
+   "en": "Do you know him, Instructor?[n]"
   },
   {
    "id": "000579",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "えぇ。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "000597",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いえ・・・多分、知っていると思います。[n]しかし、あの人は・・・まさか・・・[n]",
-   "en": ""
+   "en": "No, I mean... I think I probably do. But he... It[n]couldn't be...[n]"
   },
   {
    "id": "0005f8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さーてと。[n]ちょいとブラブラしていくかねぇ。[n]",
-   "en": ""
+   "en": "All righty, then. Guess I'll wander around a[n]bit on the way.[n]"
   },
   {
    "id": "0006f1",
@@ -185,7 +185,7 @@
    "id": "000bac",
    "kind": "caption",
    "jp": "天照郷・夕",
-   "en": ""
+   "en": "Tenshou - Evening"
   }
  ]
 }

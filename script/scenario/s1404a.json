@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "aru",
    "jp": "わん、わん。[n]",
-   "en": ""
+   "en": "Woof, woof.[n]"
   },
   {
    "id": "00053a",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "aru",
    "jp": "わん、わん。[n]",
-   "en": ""
+   "en": "Woof, woof.[n]"
   },
   {
    "id": "000599",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "aru",
    "jp": "くーん、くーん。[n]",
-   "en": ""
+   "en": "Whine, whine.[n]"
   },
   {
    "id": "000675",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『月光コイン』１枚手に入れた[n]",
-   "en": ""
+   "en": "Obtained 1 Moonlight Coin.[n]"
   },
   {
    "id": "0009e4",

@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・そうですか。[n]",
-   "en": ""
+   "en": "...Is that so?[n]"
   },
   {
    "id": "000c0d",
@@ -411,19 +411,19 @@
    "id": "000e6c",
    "kind": "place",
    "jp": "売店",
-   "en": ""
+   "en": "School Store"
   },
   {
    "id": "000fbf",
    "kind": "place",
    "jp": "売店・地下",
-   "en": ""
+   "en": "Store - Basement"
   },
   {
    "id": "0013d4",
    "kind": "place",
    "jp": "売店",
-   "en": ""
+   "en": "School Store"
   },
   {
    "id": "00151b",

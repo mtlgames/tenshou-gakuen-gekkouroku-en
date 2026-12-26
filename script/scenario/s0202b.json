@@ -6,34 +6,34 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすがにここじゃ、[n]ツマミは買えねーよな。[n]",
-   "en": ""
+   "en": "Guess we're not gonna find any snacks here,[n]huh.[n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "たまにはまともなことも[n]言えるんだね。[n]",
-   "en": ""
+   "en": "So you are capable of talking sense once in a[n]while.[n]"
   },
   {
    "id": "000098",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれはいつもまともだ。[n]",
-   "en": ""
+   "en": "I always talk sense.[n]"
   },
   {
    "id": "0000c6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はいはい、ケンカしないで。[n]ほかのとこに行きましょ。[n]",
-   "en": ""
+   "en": "Okay, okay, no fighting. Let's try somewhere[n]else.[n]"
   },
   {
    "id": "00017f",
    "kind": "place",
    "jp": "六本木ヒルズ",
-   "en": ""
+   "en": "Roppongi Hills"
   }
  ]
 }

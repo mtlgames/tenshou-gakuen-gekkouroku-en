@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "なんだ？[n]",
-   "en": ""
+   "en": "What?[n]"
   },
   {
    "id": "0000c8",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。[n]",
-   "en": ""
+   "en": "Hmph.[n]"
   },
   {
    "id": "000122",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。[n]",
-   "en": ""
+   "en": "Hmph.[n]"
   },
   {
    "id": "000731",
@@ -313,13 +313,13 @@
    "id": "000a66",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "000c37",
    "kind": "place",
    "jp": "ビル街",
-   "en": ""
+   "en": "Office District"
   }
  ]
 }

@@ -6,41 +6,41 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここが中庭。[n]",
-   "en": ""
+   "en": "This is the courtyard.[n]"
   },
   {
    "id": "00003e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "授業ブチって[n]ここでひなたぼっこすると[n]",
-   "en": ""
+   "en": "Ditch class and soak up some sun out here,[n]"
   },
   {
    "id": "00007b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "幸せな気分になれる。[n]",
-   "en": ""
+   "en": "and you're in heaven, dude.[n]"
   },
   {
    "id": "0000a7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみはそうかもしれないけど・・[n]",
-   "en": ""
+   "en": "That may well be true for you...[n]"
   },
   {
    "id": "0000dd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]は[n]真似しなくていいから。[n]",
-   "en": ""
+   "en": "There is no need to follow his example,[n][c:610200].[n]"
   },
   {
    "id": "000133",
    "kind": "place",
    "jp": "中庭",
-   "en": ""
+   "en": "Courtyard"
   }
  ]
 }

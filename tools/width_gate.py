@@ -53,7 +53,7 @@ def wrapped(text, width):
     return lines
 
 
-CONDENSED = {"speaker name", "character name", "item name", "skill name", "dictionary name"}
+CONDENSED = {"speaker name", "character name", "item name", "skill name", "dictionary name", "extras name", "prize name", "map place"}
 
 
 def fitted(stem, e):

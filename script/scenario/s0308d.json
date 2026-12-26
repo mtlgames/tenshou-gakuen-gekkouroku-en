@@ -6,440 +6,440 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、このたこやき、[n]おいしいでしょ？[n]",
-   "en": ""
+   "en": "So? Isn't this takoyaki yummy?[n]"
   },
   {
    "id": "000055",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。外はかりかり、[n]中はとろん。おいしい。[n]",
-   "en": ""
+   "en": "Mm-hmm. Crispy on the outside, gooey on[n]the inside. It's delicious.[n]"
   },
   {
    "id": "000098",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あとねーー、あっちにおいしい[n]あんみつ屋があるの。[n]",
-   "en": ""
+   "en": "And theeen, over that way there's a shop with[n]really good anmitsu![n]"
   },
   {
    "id": "0000e1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あとで食べようよ。[n]",
-   "en": ""
+   "en": "Let's go have some later![n]"
   },
   {
    "id": "00010b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光、食べてばっかりだよ。[n]",
-   "en": ""
+   "en": "Hikaru, you have done nothing but eat.[n]"
   },
   {
    "id": "00013b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "育ち盛りだもん。[n]食べて当然。[n]",
-   "en": ""
+   "en": "I'm a growing girl! Of course I eat![n]"
   },
   {
    "id": "000170",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・・ってあれ？[n]あ・・あれ？あれれ？[n]",
-   "en": ""
+   "en": "...Wait, huh? H-Huh? Huh, huh?[n]"
   },
   {
    "id": "0001ad",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うあ・・・[n]光、お財布落としちゃった！[n]",
-   "en": ""
+   "en": "Uwah... Hikaru dropped her wallet![n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うそ！？[n]",
-   "en": ""
+   "en": "You're kidding![n]"
   },
   {
    "id": "00020a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ほんと！[n]うわ、ピンチ！どうしよう！[n]",
-   "en": ""
+   "en": "I'm not! Waaah, this is bad! What do I do!?[n]"
   },
   {
    "id": "000245",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "たこ焼き屋まではあったんだよね？[n]だったらこの近辺に落ちてるはずだよ。[n]",
-   "en": ""
+   "en": "You still had it at the takoyaki stand, didn't[n]you? Then it must be somewhere around[n]here.[n]"
   },
   {
    "id": "0002a2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "すぐ探せば見つかるかも。[n]",
-   "en": ""
+   "en": "If we look right away, we may find it.[n]"
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、わたし達も[n]探しましょう。[n]",
-   "en": ""
+   "en": "[c:610f00], let's help look too.[n]"
   },
   {
    "id": "000308",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ちょ、ちょっと、[n][c:610600]！[n]",
-   "en": ""
+   "en": "H-Hey, wait, [c:610600]![n]"
   },
   {
    "id": "000339",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "セクハラだよそれーー！[n]",
-   "en": ""
+   "en": "That's sexual harassmeeent![n]"
   },
   {
    "id": "000367",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "落としたんだってば。[n]ほんとに持ってないの。[n]",
-   "en": ""
+   "en": "I told you, I dropped it! I really don't have it[n]on me![n]"
   },
   {
    "id": "0003aa",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "痛い痛い痛い！[n]どこ引っ張ってるのー！[n]",
-   "en": ""
+   "en": "Ow, ow, ow! What are you pulling onnn!?[n]"
   },
   {
    "id": "0003e7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だーかーらー、[n]お財布落としたの！[n]",
-   "en": ""
+   "en": "I keep telling youuu, I dropped my wallet![n]"
   },
   {
    "id": "000420",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光は持ってないの！[n]",
-   "en": ""
+   "en": "Hikaru doesn't have it![n]"
   },
   {
    "id": "00044a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うんうん、[n]グー、グー、[n]",
-   "en": ""
+   "en": "Yeah, yeah. Grrrumble, grrrumble...[n]"
   },
   {
    "id": "000479",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あぁ、お腹すいたぁ・・・[n]",
-   "en": ""
+   "en": "Aaah, I'm so hungry...[n]"
   },
   {
    "id": "0004a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・って違うでしょ！[n]光のお腹さわってもしょうがないの！[n]",
-   "en": ""
+   "en": "...Wait, no! There's no point poking Hikaru's[n]tummy![n]"
   },
   {
    "id": "0004f8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お財布探そうよ、お財布・・[n]",
-   "en": ""
+   "en": "Look for the wallet! The wallet...[n]"
   },
   {
    "id": "00052a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "きゃーーーーーっ！！[n]",
-   "en": ""
+   "en": "Eeeeeeeek!![n]"
   },
   {
    "id": "000556",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、あったあった！！[n]助かったーー！[n]",
-   "en": ""
+   "en": "Ooh, there it is, there it is!! I'm saaaved![n]"
   },
   {
    "id": "000591",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "良かったね。[n]財布無くしちゃうと大変だから。[n]",
-   "en": ""
+   "en": "Good for you. Losing your wallet's no joke.[n]"
   },
   {
    "id": "0005d4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "以後、気をつけること。[n]",
-   "en": ""
+   "en": "Kindly be more careful from now on.[n]"
   },
   {
    "id": "000602",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はい、[n][c:610200]にお礼を言って。[n]",
-   "en": ""
+   "en": "Now then, say thank you to[n][c:610200].[n]"
   },
   {
    "id": "000637",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん！[n]ありがと、[c:610600]！[n]",
-   "en": ""
+   "en": "Okay! Thanks, [c:610600]![n]"
   },
   {
    "id": "000668",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お礼にあんみつおごるよっ！[n]",
-   "en": ""
+   "en": "I'll treat you to some anmitsu to say thanks![n]"
   },
   {
    "id": "00069a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まだまだ食べる気・・？[n]",
-   "en": ""
+   "en": "You mean to eat even more...?[n]"
   },
   {
    "id": "0006c8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん！[n]ありがと、[c:610600]！[n]",
-   "en": ""
+   "en": "Okay! Thanks, [c:610600]![n]"
   },
   {
    "id": "0006f9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、関係ないとこに触るのは[n]どうかと思ったよ。[n]",
-   "en": ""
+   "en": "But y'know, I'm not so sure about touching[n]places that had nothing to do with it.[n]"
   },
   {
    "id": "000740",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "制服のどこかに、[n]あるかもしれないからだよね？[n]",
-   "en": ""
+   "en": "That was just in case it was somewhere in[n]your uniform, right?[n]"
   },
   {
    "id": "000785",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうだよね？[n]",
-   "en": ""
+   "en": "That's all it was, right?[n]"
   },
   {
    "id": "0007a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それならよし！[n]",
-   "en": ""
+   "en": "Then it's all good![n]"
   },
   {
    "id": "0007cf",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "んじゃ、気を取り直して[n]あんみつ屋さんにレッツゴー！[n]",
-   "en": ""
+   "en": "Okay, let's shake it off and head for the[n]anmitsu shop! Let's gooo![n]"
   },
   {
    "id": "00081a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まだ食べる気・・？[n]",
-   "en": ""
+   "en": "You still mean to eat...?[n]"
   },
   {
    "id": "000844",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]！？[n]な、な、なにをしているんだ！[n]",
-   "en": ""
+   "en": "[c:610200]!? Wh-Wh-What do you[n]think you're doing!?[n]"
   },
   {
    "id": "000880",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "真っ昼間っから豪快なセクハラね。[n]勇気あるわ。[n]",
-   "en": ""
+   "en": "Groping a girl in broad daylight. Gutsy. I'll[n]give you that.[n]"
   },
   {
    "id": "0008c5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、あ、あの、たぶん、[n]",
-   "en": ""
+   "en": "U-U-Um, I think, maybe,[n]"
   },
   {
    "id": "0008f3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まだ光がお財布持ってる[n]かもしれないからだと思う。[n]",
-   "en": ""
+   "en": "it's because Hikaru might still have her wallet[n]on her.[n]"
   },
   {
    "id": "00093c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でなかったら触らないよ、普通。[n]そうだよね、[c:610f00]？[n]",
-   "en": ""
+   "en": "I mean, nobody would touch her otherwise.[n]Right, [c:610f00]?[n]"
   },
   {
    "id": "000987",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まあ・・そういう解釈もありかな。[n]",
-   "en": ""
+   "en": "Well... I guess you could see it that way.[n]"
   },
   {
    "id": "0009bf",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そそそそうだよね。[n]うん、そうだ。そうに違いない。[n]",
-   "en": ""
+   "en": "Y-Y-Y-Yes, of course. Yes, that's it. That must[n]be it.[n]"
   },
   {
    "id": "000a08",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うぅぅ・・・[n]なんか納得いかないけど・・[n]",
-   "en": ""
+   "en": "Uuugh... I'm still not totally okay with this...[n]"
   },
   {
    "id": "000a47",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・って、おい、[n]財布、これか？[n]",
-   "en": ""
+   "en": "...Uh, hey, is this the wallet?[n]"
   },
   {
    "id": "000a80",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっちの道端に落ちてたぜ。[n]",
-   "en": ""
+   "en": "It was lying on the side of the road over[n]there.[n]"
   },
   {
    "id": "000ab2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、それそれ！[n]さんきゅー、亮ちゃん！[n]",
-   "en": ""
+   "en": "Ooh, that's it, that's it! Thank yooou,[n]Ryou-chan![n]"
   },
   {
    "id": "000aef",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・もう落とさないようにね。[n]心臓に悪いから・・[n]",
-   "en": ""
+   "en": "...Please don't drop it again. My heart can't[n]take it...[n]"
   },
   {
    "id": "000b36",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっぱり見つからないね・・[n]どうしよう・・[n]",
-   "en": ""
+   "en": "We're really not finding it... What do I do...?[n]"
   },
   {
    "id": "000b77",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮がむこうの通りを[n]探しに行ったみたいだけど・・[n]",
-   "en": ""
+   "en": "I believe Ryou went to search the street over[n]there...[n]"
   },
   {
    "id": "000bbe",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・あ、帰ってきた。[n]",
-   "en": ""
+   "en": "...Ah, here he comes.[n]"
   },
   {
    "id": "000bea",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、光の財布、これか？[n]",
-   "en": ""
+   "en": "Hey, Hikaru, is this your wallet?[n]"
   },
   {
    "id": "000c1a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ！わ！わ！[n]それだよっ！！[n]",
-   "en": ""
+   "en": "Wah! Wah! Wah! That's iiit!![n]"
   },
   {
    "id": "000c4d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "亮ちゃんサンキューーーッ！[n]",
-   "en": ""
+   "en": "Thank yooooou, Ryou-chan![n]"
   },
   {
    "id": "000c7f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "落とし物を拾うのは[n]昔から得意なんだ、おれ。[n]",
-   "en": ""
+   "en": "I've always had a knack for picking up stuff[n]people drop.[n]"
   },
   {
    "id": "000cc2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もっと、ほめてくれ。[n]",
-   "en": ""
+   "en": "C'mon, praise me some more.[n]"
   },
   {
    "id": "000cee",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さみしい特技だね、それ・・[n]",
-   "en": ""
+   "en": "That's a pretty sad talent to have...[n]"
   },
   {
    "id": "000d20",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん・・[n]でもなにはともあれ、良かったよ。[n]",
-   "en": ""
+   "en": "Y-Yes... But in any event, I'm glad it was[n]found.[n]"
   },
   {
    "id": "000d65",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "亮ちゃん、[n]今度なんかおごるねー♪[n]",
-   "en": ""
+   "en": "I'll treat you to something sometime,[n]Ryou-chan♪[n]"
   },
   {
    "id": "000d9e",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『月光コイン』１枚手に入れた[n]",
-   "en": ""
+   "en": "Obtained 1 Moonlight Coin.[n]"
   },
   {
    "id": "000e19",
    "kind": "place",
    "jp": "渋谷",
-   "en": ""
+   "en": "Shibuya"
   }
  ]
 }

@@ -6,592 +6,592 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "みんな集まったようだな。[n]神祇庁から緊急連絡があった。[n]",
-   "en": ""
+   "en": "Looks like everybody's here. We've had an[n]emergency call from the Divine Affairs[n]Agency.[n]"
   },
   {
    "id": "000067",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "御封地の一つを守っていた[n]鎮守人からの連絡が途絶え、[n]",
-   "en": ""
+   "en": "We've lost contact with the shizumori who[n]were guarding one of the Seal Sites...[n]"
   },
   {
    "id": "0000b2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "御封地自体も、何者かの結界によって[n]封じられているらしい。[n]",
-   "en": ""
+   "en": "...and the Seal Site itself seems to have been[n]closed off by somebody's barrier.[n]"
   },
   {
    "id": "000103",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "今は神祇庁が監視中だ。[n]今夜、そこに出向くことになる。[n]",
-   "en": ""
+   "en": "The Agency's keeping an eye on it for now.[n]Tonight, we head out there.[n]"
   },
   {
    "id": "000150",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今夜ですか？[n]あのぉ・・・テスト前なんですけど？[n]",
-   "en": ""
+   "en": "Tonight? Um... We do have exams coming up,[n]sir...[n]"
   },
   {
    "id": "000197",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "緊急なんだ。[n]",
-   "en": ""
+   "en": "It's an emergency.[n]"
   },
   {
    "id": "0001bb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、特別に試験は免除とか？[n]",
-   "en": ""
+   "en": "Then do we get, like, specially excused from[n]exams?[n]"
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それはない。[n]",
-   "en": ""
+   "en": "Nope.[n]"
   },
   {
    "id": "000215",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなぁ。[n]",
-   "en": ""
+   "en": "Aw, c'mon![n]"
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ！そういえば、[n]操さんはまだ戻ってきてないけど。[n]",
-   "en": ""
+   "en": "Oh! Now that I think of it, Misao-san's still[n]not back.[n]"
   },
   {
    "id": "000280",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "操は出発前に特別にテスト受けてから[n]出発しとる。[n]",
-   "en": ""
+   "en": "Misao took her exams special, 'fore she[n]headed out.[n]"
   },
   {
    "id": "0002c7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぇっ・・・[n]",
-   "en": ""
+   "en": "Tch...[n]"
   },
   {
    "id": "0002eb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういや、天照郷に戻った時に[n]思ったんだけど、[n]",
-   "en": ""
+   "en": "Y'know, something hit me when I was back in[n]Tenshou Village.[n]"
   },
   {
    "id": "000330",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "天照館に協力してもらえないんすか？[n]",
-   "en": ""
+   "en": "Can't we get Tenshoukan to help us out?[n]"
   },
   {
    "id": "00036a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あそこの執行部も、うちと同じような所[n]みたいですけど。[n]",
-   "en": ""
+   "en": "Their Committee seems to be pretty much the[n]same kinda thing as us.[n]"
   },
   {
    "id": "0003b7",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "もともと天照郷の鎮守人も警備に[n]ついてたみたいなんやけど、[n]",
-   "en": ""
+   "en": "Seems the shizumori from Tenshou Village[n]were standin' guard too, to begin with...[n]"
   },
   {
    "id": "000408",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "今は知らんぷりや。[n]",
-   "en": ""
+   "en": "...but now they're playin' dumb.[n]"
   },
   {
    "id": "000432",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "まぁ、月詠と天照は微妙な関係に[n]あるんやけどな。[n]",
-   "en": ""
+   "en": "Well, Tsukuyomi and Tenshou ain't exactly[n]on easy terms, y'see.[n]"
   },
   {
    "id": "000479",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "微妙な関係？[n]",
-   "en": ""
+   "en": "Not on easy terms?[n]"
   },
   {
    "id": "00049d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "関東大震災は知ってるな。[n]",
-   "en": ""
+   "en": "You boys and girls know about the Great[n]Kanto Earthquake.[n]"
   },
   {
    "id": "0004cd",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あれの原因は、[n][r:7:うしとらあんちゅうきのえき]丑寅暗中鬼の役だと言われている。[n]",
-   "en": ""
+   "en": "They say what caused it was the Ushitora[n]Dark Demon War.[n]"
   },
   {
    "id": "000535",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "この時、天照郷は大規模な天魔の[n]出現に対し、後手後手に回った上に、[n]",
-   "en": ""
+   "en": "Tenma were turning up on a massive scale,[n]and Tenshou Village was one step behind the[n]whole way.[n]"
   },
   {
    "id": "00058e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "郷内部の権力闘争により[n]有効な手を打つことができなかった。[n]",
-   "en": ""
+   "en": "On top of that, a power struggle inside the[n]village kept them from doing anything that[n]worked.[n]"
   },
   {
    "id": "0005df",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "天魔自体は、一部の鎮守人と学生組織が[n]長老衆の命を離れ独断で行動した結果、[n]",
-   "en": ""
+   "en": "In the end, some of the shizumori and a[n]student group broke with the Elders' orders[n]and acted on their own.[n]"
   },
   {
    "id": "000640",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "鎮圧することに成功したが、[n]これが[r:2:かこん]禍根を残した。[n]",
-   "en": ""
+   "en": "They managed to put the tenma down, but it[n]left bad blood behind.[n]"
   },
   {
    "id": "000694",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "一部の者たちは天照郷のやり方に反発。[n]",
-   "en": ""
+   "en": "Some of them turned against the way[n]Tenshou Village did things.[n]"
   },
   {
    "id": "0006d0",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "より近代的、現実に即した方法での[n]退魔を[r:2:はたがしら]旗頭に天照郷を離れ、[n]",
-   "en": ""
+   "en": "They left Tenshou Village under the banner[n]of a more modern, more realistic kind of[n]exorcism...[n]"
   },
   {
    "id": "000734",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その象徴として、[n]東京に設立されたのが月詠学院だ。[n]",
-   "en": ""
+   "en": "...and as the symbol of that, they founded[n]Tsukuyomi Academy in Tokyo.[n]"
   },
   {
    "id": "00077d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "結崎、お前の家のように、その後も[n]天照郷を離れて月詠に付く家もあった。[n]",
-   "en": ""
+   "en": "Yuuzaki, other families left Tenshou Village[n]for Tsukuyomi later on, too. Yours is one of[n]them.[n]"
   },
   {
    "id": "0007da",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それゆえ、天照郷は月詠を[n]分家、一部の反発者として[r:1:さげす]蔑み、[n]",
-   "en": ""
+   "en": "So Tenshou Village looked down on[n]Tsukuyomi as a branch family, a handful of[n]malcontents...[n]"
   },
   {
    "id": "000836",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "月詠は天照郷は古いやり方に固執する[n]旧勢力と反発した。[n]",
-   "en": ""
+   "en": "...and Tsukuyomi hit back that Tenshou[n]Village was an old guard clinging to its old[n]ways.[n]"
   },
   {
    "id": "000883",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それが今でも続いているんだな。[n]",
-   "en": ""
+   "en": "And that's still going on today.[n]"
   },
   {
    "id": "0008b9",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "六年前の事件がきっかけで、今は[n]天照館と月詠の交流は始まっているが、[n]",
-   "en": ""
+   "en": "The incident six years ago got Tenshoukan[n]and Tsukuyomi started on exchanges...[n]"
   },
   {
    "id": "000914",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "天照郷の長老衆の間では、[n]今でもそういう考え方が主流だ。[n]",
-   "en": ""
+   "en": "...but among the Elders of Tenshou Village,[n]most of them still think that way.[n]"
   },
   {
    "id": "000963",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーん。そんなことがねぇ。[n]",
-   "en": ""
+   "en": "Huh. So that's the story.[n]"
   },
   {
    "id": "000995",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、おれが学生時代には[n]まだそんな雰囲気だった。[n]",
-   "en": ""
+   "en": "Well, back in my own student days, that was[n]still the mood.[n]"
   },
   {
    "id": "0009de",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その頃も交歓学生はあったんだが、[n]",
-   "en": ""
+   "en": "We had exchange students then, too...[n]"
   },
   {
    "id": "000a16",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "『落ちこぼれを送りつける制度』なんて[n]噂まであったぐらいだ。[n]",
-   "en": ""
+   "en": "...but rumor had it the whole program was[n]just \"a way to ship off your dropouts.\"[n]"
   },
   {
    "id": "000a69",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "バカバカしい。[n]敵は天魔だというのに・・・[n]",
-   "en": ""
+   "en": "Give me a break. The enemy is the tenma, and[n]they're busy with that...?[n]"
   },
   {
    "id": "000aaa",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、そういうもんさ。[n]敵は外にだけいるわけじゃない。[n]",
-   "en": ""
+   "en": "Well, that's how it goes. Not all your enemies[n]are on the outside.[n]"
   },
   {
    "id": "000af7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ムズかしいなぁ。[n]",
-   "en": ""
+   "en": "That's so complicaaated.[n]"
   },
   {
    "id": "000b1f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さてと。今夜１０時に、[n]寮へ迎えに行くからな。逃げるなよ。[n]",
-   "en": ""
+   "en": "All right. I'll pick you up at the dorm tonight[n]at ten. Don't run off on me.[n]"
   },
   {
    "id": "000b70",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ、まいったなぁ。[n]",
-   "en": ""
+   "en": "Haaah, this sucks.[n]"
   },
   {
    "id": "000b9c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "試験は明後日からっていう[n]この大事な時期、時間は貴重だってのに[n]",
-   "en": ""
+   "en": "Exams start the day after tomorrow! This is a[n]critical time, and time is precious![n]"
   },
   {
    "id": "000bf1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "カンニングペーパーでも作るのか？[n]",
-   "en": ""
+   "en": "What will you be doing with it, making cheat[n]sheets?[n]"
   },
   {
    "id": "000c29",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まさか。[n]",
-   "en": ""
+   "en": "No way.[n]"
   },
   {
    "id": "000c49",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "各教師の性格と過去のデータから、[n]今年の設問の傾向を分析して集中的に…[n]",
-   "en": ""
+   "en": "I take each teacher's personality and the data[n]from past years, analyze what they're likely to[n]ask, and focus on...[n]"
   },
   {
    "id": "000ca6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ヤマを張るってことだな。[n]",
-   "en": ""
+   "en": "You'll be guessing, in other words.[n]"
   },
   {
    "id": "000cd6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、そうとも言う。さーてと、[n][c:610100]、どっかよってくか？[n]",
-   "en": ""
+   "en": "Well, you could call it that. Sooo,[n][c:610100], wanna stop off[n]somewhere?[n]"
   },
   {
    "id": "000d27",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "時間は貴重なんじゃないのか？[n]",
-   "en": ""
+   "en": "I thought time was precious?[n]"
   },
   {
    "id": "000d5b",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おう、集まってるな。[n]",
-   "en": ""
+   "en": "Hey, you're all here.[n]"
   },
   {
    "id": "000d87",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "平安中期の学者、政治家。[n]８９１年、[r:3:くろうどのとう]蔵人頭に就任、[n]",
-   "en": ""
+   "en": "Scholar and statesman of the mid-Heian[n]period. Appointed Head Chamberlain in 891...[n]"
   },
   {
    "id": "000de5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "遣唐使の中止を建議し、中納言さらに[n][r:4:ごんのだいなごん]権大納言へとすすみ・・・[n]",
-   "en": ""
+   "en": "...proposed ending the missions to Tang[n]China, rose to Middle Counselor, then[n]Provisional Major Counselor...[n]"
   },
   {
    "id": "000e4f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ｒｅｖｏｌｕｔｉｏｎａｒｙ　革命的な[n]ｇｌｏｒｉｏｕｓ　喜ばしい[n]",
-   "en": ""
+   "en": "Revolutionary: bringing radical change.[n]Glorious: joyous.[n]"
   },
   {
    "id": "000ea6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ｓｔｉｔｃｈ　縫う　ｃｈｏｒｄ　情緒[n]ｍｏｉｓｔｕｒｅ　湿気・・・[n]",
-   "en": ""
+   "en": "Stitch: to sew. Chord: an emotion. Moisture:[n]dampness...[n]"
   },
   {
    "id": "000eff",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "はっはっは、マジメやなぁ。[n]ワイの学生時代には考えられん光景や。[n]",
-   "en": ""
+   "en": "Hahaha, ain't you a serious bunch! You'd[n]never have seen a sight like this in my[n]student days.[n]"
   },
   {
    "id": "000f56",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "さてと、今日の現場はちょいと[n]遠いからな。さっさと出発するで。[n]",
-   "en": ""
+   "en": "Now then, today's site's a ways off, so let's get[n]goin'.[n]"
   },
   {
    "id": "000fab",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光は、御神教官のくるまーー[n]ミッチーもこっちねーー[n]",
-   "en": ""
+   "en": "Hikaru's riding with Instructor Mikamiii! You[n]come this way too, Mitchyyy![n]"
   },
   {
    "id": "000ff4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしも、流星号はパス。[n]",
-   "en": ""
+   "en": "I'll pass on the Shooting Star, too.[n]"
   },
   {
    "id": "001024",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "じゃ、じゃあ・・・おれも・・・[n]",
-   "en": ""
+   "en": "Th-Then... me too...[n]"
   },
   {
    "id": "00105a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "結崎、それから昴生と[c:610700]は[n]おれの車だ。さっさと乗れ。[n]",
-   "en": ""
+   "en": "Yuuzaki, you're in my car, and so are Kousei[n]and [c:610700]. Hop in, on the[n]double.[n]"
   },
   {
    "id": "0010a9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えーー！！マジで？[n]",
-   "en": ""
+   "en": "Whaaat!? For real!?[n]"
   },
   {
    "id": "0010d3",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そろそろ来る頃だな。[n]",
-   "en": ""
+   "en": "They should be here any moment.[n]"
   },
   {
    "id": "0010ff",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ひぃぃ・・・山道で・・・[n]いつもの５割増しできつかった・・・[n]",
-   "en": ""
+   "en": "Hiiieee... On a mountain road... That was fifty[n]percent worse than usual...[n]"
   },
   {
    "id": "001152",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "よ、状況はどうや？[n]",
-   "en": ""
+   "en": "Hey there, how's it lookin'?[n]"
   },
   {
    "id": "00117c",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "包囲して監視中だ。[n]今は目立った変化はない。[n]",
-   "en": ""
+   "en": "We have it surrounded and under watch. No[n]notable change at present.[n]"
   },
   {
    "id": "0011bf",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "中は強い結界が張られている。[n]",
-   "en": ""
+   "en": "There is a powerful barrier up inside.[n]"
   },
   {
    "id": "0011f3",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "うかつなのが、何人か踏み込んで[n]病院送りになった。[n]",
-   "en": ""
+   "en": "A few careless ones set foot in there and[n]ended up in the hospital.[n]"
   },
   {
    "id": "00123c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "入っただけで、それかよ。[n]陰険だな。中の様子は？[n]",
-   "en": ""
+   "en": "Just from walking in? That's nasty. What's it[n]like inside?[n]"
   },
   {
    "id": "001283",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "境内の奥に御封石を納めた社がある。[n]",
-   "en": ""
+   "en": "At the back of the grounds stands a shrine[n]that houses the Seal Stone.[n]"
   },
   {
    "id": "0012bd",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "入り口は二つ。[n]正面と、裏手に続く細い山道。[n]",
-   "en": ""
+   "en": "There are two entrances. The front, and a[n]narrow mountain path that leads round to the[n]rear.[n]"
   },
   {
    "id": "001300",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "まずは、この御封地を守るのが[n]最大の目的だ。[n]",
-   "en": ""
+   "en": "First and foremost, your objective is to[n]protect this Seal Site.[n]"
   },
   {
    "id": "001343",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "すでに御封地の一つが破られているので、[n]上はピリピリしてる。[n]",
-   "en": ""
+   "en": "One of the Seal Sites has already been[n]broken, so the higher-ups are on edge.[n]"
   },
   {
    "id": "001396",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "中に何が待っているかはわからないが、[n]それを祓うなり討つなりは任せる。[n]",
-   "en": ""
+   "en": "We do not know what is waiting inside.[n]Whether you exorcise it or strike it down, I[n]leave to you.[n]"
   },
   {
    "id": "0013f3",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "個人的な希望を言えば、[n]封じて捕らえてもらえると助かる。[n]",
-   "en": ""
+   "en": "Speaking for myself, it would be a help if you[n]could seal it and take it captive.[n]"
   },
   {
    "id": "001442",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "努力はするさ。[n]よし、正面と裏手の二方向から入ろう。[n]",
-   "en": ""
+   "en": "We'll do what we can. Okay, we go in from[n]two sides, front and rear.[n]"
   },
   {
    "id": "00148d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "正面はおれが率いるとして、[n]裏手は・・・[n]",
-   "en": ""
+   "en": "I'll lead the front team. As for the rear...[n]"
   },
   {
    "id": "0014cc",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイは、外で凛といっしょに[n]バックアップや。[n]",
-   "en": ""
+   "en": "I'll be outside with Rin, runnin' backup.[n]"
   },
   {
    "id": "00150f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "裏手は、昴生。おまえがリーダーだ。[n]",
-   "en": ""
+   "en": "Kousei, the rear's yours. You're the leader.[n]"
   },
   {
    "id": "001549",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "001567",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "正面から先に入るので、人数は多め。[n]",
-   "en": ""
+   "en": "The front team goes in first, so it gets more[n]people.[n]"
   },
   {
    "id": "0015a1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "裏手は少人数で、[n]密かに迅速に通り抜ける。と・・・[n]",
-   "en": ""
+   "en": "The rear team's a small one. You slip through[n]quick and quiet. Now, let's see...[n]"
   },
   {
    "id": "001645",
    "kind": "place",
    "jp": "寮・共同スペース",
-   "en": ""
+   "en": "Dorm - Lounge"
   },
   {
    "id": "001924",
    "kind": "place",
    "jp": "御封地",
-   "en": ""
+   "en": "Seal Site"
   },
   {
    "id": "001c39",
    "kind": "caption",
    "jp": "御封地",
-   "en": ""
+   "en": "Seal Site"
   }
  ]
 }

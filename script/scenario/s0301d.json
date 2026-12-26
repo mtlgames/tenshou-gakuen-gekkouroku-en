@@ -6,97 +6,97 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いやあ、[n]今日はにぎやかだねえ。[n]",
-   "en": ""
+   "en": "Man, it's lively today, huh?[n]"
   },
   {
    "id": "000051",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だねえ。[n]そういえばみんな寮生だね。[n]",
-   "en": ""
+   "en": "Sure is! Hey, come to think of it, we all live in[n]the dorms, don't we?[n]"
   },
   {
    "id": "00008c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、言われてみれば。[n]",
-   "en": ""
+   "en": "Oh, now that you mention it.[n]"
   },
   {
    "id": "0000b8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そうだね。[n]",
-   "en": ""
+   "en": "Yeah, we do.[n]"
   },
   {
    "id": "0000da",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "これから寮もにぎやかになりそうだね！[n]",
-   "en": ""
+   "en": "The dorms are gonna be super lively from[n]now on![n]"
   },
   {
    "id": "000116",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、寮長がうるさいから。[n]",
-   "en": ""
+   "en": "The dorm manager's a real nag, though.[n]"
   },
   {
    "id": "000148",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "大丈夫、あの日があるよ！[n]",
-   "en": ""
+   "en": "It's okay, we've got that day![n]"
   },
   {
    "id": "000178",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの日？[n]",
-   "en": ""
+   "en": "That day?[n]"
   },
   {
    "id": "000198",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ほら、一年に一回[n]寮長がいなくなる日！[n]",
-   "en": ""
+   "en": "You know, the one day a year when the dorm[n]manager's away![n]"
   },
   {
    "id": "0001d5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "その日は、パーティーになるんだよ[n][c:610600]。[n]",
-   "en": ""
+   "en": "That day turns into a party,[n][c:610600]![n]"
   },
   {
    "id": "000216",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そういえば、そういうのあったわね。[n]",
-   "en": ""
+   "en": "Oh yeah, I guess there is a day like that.[n]"
   },
   {
    "id": "000250",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "男子寮女子寮合同パーティーになるから[n]楽しみにしててね[c:610f00]。[n]",
-   "en": ""
+   "en": "The boys' and girls' dorms throw a party[n]together, so look forward to it,[n][c:610f00].[n]"
   },
   {
    "id": "0002a5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へへへーー[n]パーティー、パーティー・・[n]",
-   "en": ""
+   "en": "Eheheee! Party, party...[n]"
   },
   {
    "id": "00035b",
    "kind": "place",
    "jp": "ねこやカフェ",
-   "en": ""
+   "en": "Nekoya Cafe"
   }
  ]
 }

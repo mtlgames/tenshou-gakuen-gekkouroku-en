@@ -6,279 +6,279 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あら、[c:610300]　[n]あんた、勉強会に行ったんじゃないの？[n]",
-   "en": ""
+   "en": "Oh, [c:610300]. Didn't you go to[n]the study session?[n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし？[n]",
-   "en": ""
+   "en": "Me?[n]"
   },
   {
    "id": "000085",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "英単語覚えてる。[n]ここは人が少なくて集中できるからね。[n]",
-   "en": ""
+   "en": "Memorizing English words. There aren't many[n]people here, so I can concentrate.[n]"
   },
   {
    "id": "0000d2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、まだいたの？[n]",
-   "en": ""
+   "en": "What, you're still here?[n]"
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "何か用ってわけじゃないんでしょう。[n]",
-   "en": ""
+   "en": "It's not like you need me for anything, right?[n]"
   },
   {
    "id": "000136",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なに言ってるのよ。[n]",
-   "en": ""
+   "en": "Wh-What are you talking about?[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなこと言ってて、[n]勉強は大丈夫なの？[n]",
-   "en": ""
+   "en": "Is your studying going okay, if you've got time[n]to say stuff like that?[n]"
   },
   {
    "id": "0001a3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎といっしょに補習じゃ[n]格好つかないわよ。[n]",
-   "en": ""
+   "en": "You'll look pretty lame stuck in summer[n]classes with Yuuzaki.[n]"
   },
   {
    "id": "0001e6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ。[n]",
-   "en": ""
+   "en": "What?[n]"
   },
   {
    "id": "000206",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "一緒に勉強するって？[n]わたし、一人で単語帳見てるだけだよ。[n]",
-   "en": ""
+   "en": "You want to study together? I'm just going[n]through my flash cards by myself.[n]"
   },
   {
    "id": "000257",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "一緒にやっても意味ないんじゃない？[n]",
-   "en": ""
+   "en": "Isn't it kind of pointless to do that together?[n]"
   },
   {
    "id": "000291",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん。[n]早めに帰って勉強したほうがいいよ。[n]",
-   "en": ""
+   "en": "Yeah. You should head home early and study.[n]"
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしも、単語帳見終わったら[n]寮に戻って自習室で勉強するつもり。[n]",
-   "en": ""
+   "en": "Once I'm done with these cards, I'm going[n]back to the dorm to use the study room[n]myself.[n]"
   },
   {
    "id": "000329",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ、用がないんでしょう。[n]",
-   "en": ""
+   "en": "What? You don't need anything, right?[n]"
   },
   {
    "id": "00035d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だったら、とっとと帰って勉強した方が[n]いいわよ。[n]",
-   "en": ""
+   "en": "Then you'd be better off getting yourself[n]home and studying.[n]"
   },
   {
    "id": "0003a4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やめてよね、そんな顔するの。[n]",
-   "en": ""
+   "en": "Cut it out. Don't make that face.[n]"
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなことしてるヒマあったら[n]とっとと帰って勉強した方がいいわよ。[n]",
-   "en": ""
+   "en": "If you've got time for that, you'd be better off[n]getting yourself home and studying.[n]"
   },
   {
    "id": "000431",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なに悩んでるのよ。[n]",
-   "en": ""
+   "en": "What's there to think about?[n]"
   },
   {
    "id": "00045b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、まだいたの？[n]",
-   "en": ""
+   "en": "What, you're still here?[n]"
   },
   {
    "id": "000485",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "用がないなら、帰ったら？[n]",
-   "en": ""
+   "en": "If you don't need anything, why not go home?[n]"
   },
   {
    "id": "0004b5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別にここはわたしの場所じゃないんだし、[n]",
-   "en": ""
+   "en": "It's not like this is my place or anything...[n]"
   },
   {
    "id": "0004f3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]がここで勉強するって[n]いうなら自由にしてもいいわよ。[n]",
-   "en": ""
+   "en": "...so if you want to study here,[n][c:610300], go ahead. Suit[n]yourself.[n]"
   },
   {
    "id": "000541",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、邪魔しないでよね。[n]",
-   "en": ""
+   "en": "Just don't get in my way.[n]"
   },
   {
    "id": "000571",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まぁ、[c:610300]の好きにして[n]いいけどね。[n]",
-   "en": ""
+   "en": "Well, do whatever you like,[n][c:610300]. I don't care.[n]"
   },
   {
    "id": "0005ae",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別にここは、わたしの場所じゃないし。[n]",
-   "en": ""
+   "en": "It's not as if I own the place.[n]"
   },
   {
    "id": "0005ea",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、邪魔しないでよね。[n]",
-   "en": ""
+   "en": "Just don't get in my way.[n]"
   },
   {
    "id": "00061a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うーん、ちょっと疲れたかなぁ。[n]",
-   "en": ""
+   "en": "Mmm, I'm getting a little tired.[n]"
   },
   {
    "id": "000650",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ねぇ、[c:610300]。[n]あんたは、どうして月詠に来たの？[n]",
-   "en": ""
+   "en": "Hey, [c:610300]. Why did you[n]come to Tsukuyomi?[n]"
   },
   {
    "id": "000697",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん、験力に目覚めて[n]それで、天照館の執行部に入ったんだ。[n]",
-   "en": ""
+   "en": "Huh. So your gen power awakened, and that's[n]how you got into Tenshoukan's Executive[n]Committee.[n]"
   },
   {
    "id": "0006ea",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ、わたしと同じか。[n]",
-   "en": ""
+   "en": "Then you're the same as me.[n]"
   },
   {
    "id": "00071a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしもね、験力に目覚めたのが先。[n]",
-   "en": ""
+   "en": "With me, too, the gen power came first.[n]"
   },
   {
    "id": "000754",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それで、ここのＳＧコースに[n]スカウトされたような感じ。[n]",
-   "en": ""
+   "en": "After that, I guess you could say I got scouted[n]for the SG course here.[n]"
   },
   {
    "id": "0007a1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "途中からの転入だったし、[n]戸惑うことも多かったけどね。[n]",
-   "en": ""
+   "en": "I transferred in partway through, so there was[n]a lot that threw me.[n]"
   },
   {
    "id": "0007ee",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも今はここに来てよかったと思ってる。[n]",
-   "en": ""
+   "en": "But now I'm glad I came here.[n]"
   },
   {
    "id": "00082c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは、わたしがやるべきことの[n]ためにここにいる。[n]",
-   "en": ""
+   "en": "I'm here for the sake of what I have to do.[n]"
   },
   {
    "id": "000877",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そう信じられているもの。[n]",
-   "en": ""
+   "en": "I can believe that now.[n]"
   },
   {
    "id": "0008a7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さてと、わたしは帰るわ。[n]",
-   "en": ""
+   "en": "Well then, I'm going home.[n]"
   },
   {
    "id": "0008d7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]は、まだ勉強するなら[n]頑張ってね。[n]",
-   "en": ""
+   "en": "If you're going to keep studying,[n][c:610300], good luck.[n]"
   },
   {
    "id": "000913",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それじゃ、お先に。[n]",
-   "en": ""
+   "en": "See you. I'm off.[n]"
   },
   {
    "id": "000971",
    "kind": "place",
    "jp": "時計塔・前",
-   "en": ""
+   "en": "Clock Tower - Front"
   }
  ]
 }

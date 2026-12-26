@@ -6,119 +6,119 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだよ、急ぎの用事って。[n]",
-   "en": ""
+   "en": "So, what is this urgent business of yours?[n]"
   },
   {
    "id": "00004c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "急ぎも急ぎさ。[n]例の[r:4:こうかんがくせい]交歓学生が着くらしいんだ。[n]",
-   "en": ""
+   "en": "It's super urgent, dude! That exchange[n]student's supposed to be getting here.[n]"
   },
   {
    "id": "0000a8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、おまえの幼なじみって[n]言ってたやつか？[n]",
-   "en": ""
+   "en": "Ah. The one you said was your childhood[n]friend?[n]"
   },
   {
    "id": "0000eb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それそれ。だからさ、[n]一番に出迎えてやろうと思って。[n]",
-   "en": ""
+   "en": "That's the guy! So I figured we'd be the first[n]ones out there to meet him.[n]"
   },
   {
    "id": "000136",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それはいいけど、なんで僕まで…[n]",
-   "en": ""
+   "en": "That's all very well, but why must I...[n]"
   },
   {
    "id": "00016c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いいから、いいから。[n]",
-   "en": ""
+   "en": "C'mon, c'mon, don't sweat it.[n]"
   },
   {
    "id": "000198",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "着いたよ。ここが、月詠学院。[n]きみが一年間、お世話になる学校だよ。[n]",
-   "en": ""
+   "en": "Here we are. This is Tsukuyomi Academy, the[n]school that will be looking after you for the[n]next year.[n]"
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ようこそ、月詠学院へ。[n]学院長の[r:4:ひめみやいおり]姫宮伊織です。[n]",
-   "en": ""
+   "en": "Welcome to Tsukuyomi Academy. I am Iori[n]Himemiya, the headmistress.[n]"
   },
   {
    "id": "00024b",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[r:3:てんしょうかん]天照館高等学校執行部顧問、[n][r:3:わかばやしまこと]若林誠です。[n]",
-   "en": ""
+   "en": "I'm Makoto Wakabayashi, adviser to the[n]Executive Committee of Tenshoukan High[n]School.[n]"
   },
   {
    "id": "0002b3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "何よ改まって、知ってるわよ。[n]立ち話も何ですから、中へどうぞ。[n]",
-   "en": ""
+   "en": "What's with the formalities? I know who you[n]are. Well, let's not stand around out here.[n]Come on in.[n]"
   },
   {
    "id": "000308",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "月詠学院に来るのも久しぶりですが、[n]ずいぶんと様子が変わりましたね。[n]",
-   "en": ""
+   "en": "It's been quite a while since I last came to[n]Tsukuyomi Academy. It's really changed,[n]hasn't it?[n]"
   },
   {
    "id": "000363",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "校舎も建て替えられたようですし。[n]",
-   "en": ""
+   "en": "It looks like you've rebuilt the school[n]building, too.[n]"
   },
   {
    "id": "00039b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "大変だったわよ。[n]",
-   "en": ""
+   "en": "It was a nightmare, let me tell you.[n]"
   },
   {
    "id": "0003c3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "森のおっさんが、メチャクチャに[n]してくれてたからね。[n]",
-   "en": ""
+   "en": "That old geezer Mori left the place in a[n]complete shambles.[n]"
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "登記やら、引き継ぎやら、[n]お金の問題やら…[n]",
-   "en": ""
+   "en": "The registration, the handover, the money[n]problems...[n]"
   },
   {
    "id": "00044f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あぁ、ごめんなさい。[n]グチになっちゃうわね。[n]",
-   "en": ""
+   "en": "Ah, sorry. Now I'm just griping.[n]"
   },
   {
    "id": "000492",
    "kind": "dlg",
    "speaker": "him",
    "jp": "さてと、まずは書類の確認を。[n]君の名前は・・・・・[n]",
-   "en": ""
+   "en": "Right, then. Let's start by checking your[n]papers. Your name is...[n]"
   },
   {
    "id": "000555",
@@ -172,25 +172,25 @@
    "id": "000782",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "0007b7",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "000841",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000975",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   }
  ]
 }

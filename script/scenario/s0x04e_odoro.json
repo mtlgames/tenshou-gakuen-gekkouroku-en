@@ -117,31 +117,31 @@
    "id": "000446",
    "kind": "place",
    "jp": "売店",
-   "en": ""
+   "en": "School Store"
   },
   {
    "id": "0004c5",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "000606",
    "kind": "place",
    "jp": "売店・地下",
-   "en": ""
+   "en": "Store - Basement"
   },
   {
    "id": "0006db",
    "kind": "place",
    "jp": "売店・地下",
-   "en": ""
+   "en": "Store - Basement"
   },
   {
    "id": "0007cd",
    "kind": "dlg",
    "jp": "ありがとうございました。[n]",
-   "en": ""
+   "en": "Thank you very much.[n]"
   }
  ]
 }

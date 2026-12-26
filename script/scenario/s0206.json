@@ -6,266 +6,266 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お、おい、おいってば。[n]亮のやつ、後先考えずにつっこんで。[n]",
-   "en": ""
+   "en": "H-Hey. I said, hey! That Ryou, charging in[n]without a thought for what comes next.[n]"
   },
   {
    "id": "00006b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "仕方のない。[n]",
-   "en": ""
+   "en": "He's hopeless.[n]"
   },
   {
    "id": "00008f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、僕が中を確認して[n]亮を連れ戻してくるから、[n]",
-   "en": ""
+   "en": "[c:610200], I'll go and check[n]inside, and bring Ryou back,[n]"
   },
   {
    "id": "0000d5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみはここで教官たちを待っていてくれ。[n]",
-   "en": ""
+   "en": "so you wait here for the instructors, if you[n]don't mind.[n]"
   },
   {
    "id": "000113",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "くれぐれも言っておくけど、[n]勝手に帰らないように。[n]",
-   "en": ""
+   "en": "And let me make this perfectly clear: do not[n]go home on your own.[n]"
   },
   {
    "id": "00015c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "わかってるね。[n]",
-   "en": ""
+   "en": "You do understand, don't you?[n]"
   },
   {
    "id": "000182",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "言い忘れたけど、僕は結崎を[n]連れ戻しに行くんだからね。[n]",
-   "en": ""
+   "en": "I neglected to mention it, but I am only going[n]in to bring Yuuzaki back.[n]"
   },
   {
    "id": "0001cf",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そこ、間違えないでくれよ。[n]それじゃあ、行ってくる。[n]",
-   "en": ""
+   "en": "Kindly don't get that part wrong. Well then,[n]I'm off.[n]"
   },
   {
    "id": "00021a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "待たせたな、[c:610700]。[n]",
-   "en": ""
+   "en": "Sorry to keep you waiting,[n][c:610700].[n]"
   },
   {
    "id": "000246",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "寒かっただろう、缶コーヒーだが[n]暖まるといい。[n]",
-   "en": ""
+   "en": "Must've been cold out here. It's only canned[n]coffee, but warm yourself up.[n]"
   },
   {
    "id": "00028b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610700]？[n]誰？[n]",
-   "en": ""
+   "en": "[c:610700]? Who's that?[n]"
   },
   {
    "id": "0002ad",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、天照館から交歓学生で来てるんだ。[n]",
-   "en": ""
+   "en": "Ah, he's here from Tenshoukan as an[n]exchange student.[n]"
   },
   {
    "id": "0002eb",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "一年間はＳＧコースでいっしょに[n]行動することになる[c:600000][c:600100]だ。[n]",
-   "en": ""
+   "en": "[c:600100] [c:600000]. He'll be[n]working with you in the SG course for a year.[n]"
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Hmm.[n]"
   },
   {
    "id": "000361",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[r:4:あまくさりお]天草理緒よ。[n]",
-   "en": ""
+   "en": "Rio Amakusa.[n]"
   },
   {
    "id": "000395",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "この手はどういう意味？[n]",
-   "en": ""
+   "en": "And what is this hand supposed to mean?[n]"
   },
   {
    "id": "0003c3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わるいけど、わたしそういう[n]冗談キライなの。[n]",
-   "en": ""
+   "en": "Sorry, but I hate that kind of joke.[n]"
   },
   {
    "id": "000406",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ははは、[c:610700]。[n]おまえも懲りないヤツだな。[n]",
-   "en": ""
+   "en": "Ha ha ha, [c:610700]. You just[n]never learn, do you?[n]"
   },
   {
    "id": "000449",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "00046b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、いきなり名前で呼ぶのは[n]ちょっと慣れ慣れしいかな。[n]",
-   "en": ""
+   "en": "But calling me by my first name right off the[n]bat is a little too familiar.[n]"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "0004dc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それから、にやけ顔はあまり[n]ほめられたものじゃないわよ。[n]",
-   "en": ""
+   "en": "Also, that smirk of yours isn't doing you any[n]favors.[n]"
   },
   {
    "id": "00052b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "00054d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうしたの、何か気にさわった？[n]",
-   "en": ""
+   "en": "What's wrong? Did I hit a nerve?[n]"
   },
   {
    "id": "000583",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まぁ、わたしには関係ないけどね。[n]",
-   "en": ""
+   "en": "Well, not that I care.[n]"
   },
   {
    "id": "0005bb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "0005dd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "声かけられたくないみたいだから、[n]次からは気をつけるわね。[n]",
-   "en": ""
+   "en": "You don't seem to want anyone talking to[n]you, so I'll be careful from now on.[n]"
   },
   {
    "id": "00062e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "000650",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなに、おびえなくてもいいわよ。[n]それとも、女の子と話したことない？[n]",
-   "en": ""
+   "en": "You don't have to be so scared. Or have you[n]never talked to a girl before?[n]"
   },
   {
    "id": "0006ad",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "0006cf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それから、うじうじした男って嫌いなの。[n]",
-   "en": ""
+   "en": "Also, I hate guys who can't make up their[n]minds.[n]"
   },
   {
    "id": "00070d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ところで、結崎と館脇はどこへ行った？[n]トイレか？[n]",
-   "en": ""
+   "en": "By the way, where'd Yuuzaki and Tatewaki[n]go? To the john?[n]"
   },
   {
    "id": "000754",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なんだって、勝手に中に入ったって？[n]まったく、あのデコボココンビめ。[n]",
-   "en": ""
+   "en": "What, they went in on their own? Damn that[n]Odd Couple.[n]"
   },
   {
    "id": "0007af",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "戻るまで待てと言ったのに。[n]",
-   "en": ""
+   "en": "And I told 'em to wait till I got back.[n]"
   },
   {
    "id": "0007e1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "命令違反。[n]あの二人らしいわ。[n]",
-   "en": ""
+   "en": "Disobeying orders. That's those two, all right.[n]"
   },
   {
    "id": "000816",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "しかたない、追うぞ。[n]",
-   "en": ""
+   "en": "No choice. We're going after them.[n]"
   },
   {
    "id": "000842",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "000860",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、二人が中に入ったのに[n]一人だけ待ってるって、きみも薄情だね[n]",
-   "en": ""
+   "en": "Still, they both went in and you just stood[n]here waiting? That's pretty cold of you.[n]"
   },
   {
    "id": "000aa4",
@@ -343,7 +343,7 @@
    "id": "001334",
    "kind": "caption",
    "jp": "廃墟・建物内",
-   "en": ""
+   "en": "Ruins - Interior"
   }
  ]
 }

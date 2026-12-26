@@ -6,539 +6,539 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。天魔が[r:2:ばっこ]跋扈しているっていうのに、[n]のんきなもんだ。[n]",
-   "en": ""
+   "en": "Hmph. Tenma are running rampant, and they[n]haven't got a care in the world.[n]"
   },
   {
    "id": "000076",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "昴生！[n]",
-   "en": ""
+   "en": "Kousei![n]"
   },
   {
    "id": "000094",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "なんだ？[n]",
-   "en": ""
+   "en": "What?[n]"
   },
   {
    "id": "0000b4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたが、あんたのやり方を貫くのは[n]構わない。[n]",
-   "en": ""
+   "en": "I don't care if you stick to your own way of[n]doing things.[n]"
   },
   {
    "id": "0000f9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "天魔を倒すのは、わたしたちの使命。[n]それは同じ。[n]",
-   "en": ""
+   "en": "Defeating tenma is our mission. That's the[n]same for all of us.[n]"
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だけど、戦う目的は違うみたいね。[n]",
-   "en": ""
+   "en": "But it looks like we fight for different[n]reasons.[n]"
   },
   {
    "id": "000178",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは、あの声を守るために[n]戦っている。[n]",
-   "en": ""
+   "en": "I fight to protect those voices out there.[n]"
   },
   {
    "id": "0001b9",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。[n]",
-   "en": ""
+   "en": "Hmph.[n]"
   },
   {
    "id": "0001d7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっそいなぁ、[c:610100]と理緒。[n]リレーはじまっちまうぞ。[n]",
-   "en": ""
+   "en": "Man, [c:610100] and Rio are[n]taking forever. The relay's gonna start[n]without 'em.[n]"
   },
   {
    "id": "000224",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "間に合わなかったらどうなるの？[n]",
-   "en": ""
+   "en": "What happens if they don't make it?[n]"
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "棄権になるか、誰かが代理で出ないと[n]ならないかな。[n]",
-   "en": ""
+   "en": "Either we forfeit, or someone must run in[n]their place, I suppose.[n]"
   },
   {
    "id": "0002a3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、そんなのこまりますーーー[n]",
-   "en": ""
+   "en": "Whaaaat? But that would be terribllle![n]"
   },
   {
    "id": "0002dd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、来た来た。[n]こっち、こっちーー！[n]",
-   "en": ""
+   "en": "Oh, there they are! Over here, over heeere![n]"
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "遅れて、ごめん。[n]",
-   "en": ""
+   "en": "Sorry we're late.[n]"
   },
   {
    "id": "000340",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いいって、いいって。[n][c:610100]も、理緒も息を整えて。[n]",
-   "en": ""
+   "en": "It's cool, it's cool. [c:610100], Rio,[n]catch your breath, you guys.[n]"
   },
   {
    "id": "000389",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "スタートはすぐだぞ。[n]",
-   "en": ""
+   "en": "It's about to start![n]"
   },
   {
    "id": "0003b5",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あーー、がんばってーー[n]これで勝ったら優勝よーーー[n]",
-   "en": ""
+   "en": "Aaah, do your bessst! If you win this one,[n]we're the championsss![n]"
   },
   {
    "id": "0003fe",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こりゃあ、勝つしかねぇ！[n]",
-   "en": ""
+   "en": "Then we've just gotta win it![n]"
   },
   {
    "id": "00042e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "スタートだぞ。[n]",
-   "en": ""
+   "en": "They're about to start.[n]"
   },
   {
    "id": "000454",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばってーー[n]",
-   "en": ""
+   "en": "You can do iiit![n]"
   },
   {
    "id": "00047a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "走れ走れ走れーーがんばれーー[n]",
-   "en": ""
+   "en": "Run, run, ruuun! Go, go, gooo![n]"
   },
   {
    "id": "0004ae",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、理緒に渡った。[n]まだ３位だ！勝てるぞ！！！[n]",
-   "en": ""
+   "en": "All right, Rio's got the baton! We're still in[n]third! We can win this!!![n]"
   },
   {
    "id": "0004f5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、ぬいた！[n]",
-   "en": ""
+   "en": "Ooh, she passed one![n]"
   },
   {
    "id": "000519",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "がんばれ、もうすぐアンカーだ！[n]",
-   "en": ""
+   "en": "Keep going! It's almost time for the anchor![n]"
   },
   {
    "id": "00054f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁはぁはぁはぁはぁはぁ・・・[n]たのむわよ、[c:610300]。[n]",
-   "en": ""
+   "en": "Haah, haah, haah, haah... It's up to you,[n][c:610300].[n]"
   },
   {
    "id": "00059a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、最後は[c:610100]だ！[n]任せたぞ！[n]",
-   "en": ""
+   "en": "All right, [c:610100]'s up last![n]We're counting on you, man![n]"
   },
   {
    "id": "0005d3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いけーー[r:3:らんぺきだい]藍碧台でつちかった[n]足腰を見せてやれーー[n]",
-   "en": ""
+   "en": "Gooo! Show 'em those legs you built up at[n]Ranpeki Heights![n]"
   },
   {
    "id": "00062d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ドキドキドキドキ。[n]",
-   "en": ""
+   "en": "Ba-dump, ba-dump, ba-dump![n]"
   },
   {
    "id": "000657",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "追いつけるぞ！[n]",
-   "en": ""
+   "en": "It's possible to catch them![n]"
   },
   {
    "id": "00067d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばって、[c:610f00]。[n]",
-   "en": ""
+   "en": "You can do it, [c:610f00]![n]"
   },
   {
    "id": "0006a9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっそいなぁ、[c:610100]と理緒。[n]リレーはじまっちまうぞ。[n]",
-   "en": ""
+   "en": "Man, [c:610100] and Rio are[n]taking forever. The relay's gonna start[n]without 'em.[n]"
   },
   {
    "id": "0006f6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "間に合わなかったらどうなるの？[n]",
-   "en": ""
+   "en": "What happens if they don't make it?[n]"
   },
   {
    "id": "00072c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "棄権になるか、誰かが代理で出ないと[n]ならないかな。[n]",
-   "en": ""
+   "en": "Either we forfeit, or someone must run in[n]their place, I suppose.[n]"
   },
   {
    "id": "000775",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、そんなのこまりますーーー[n]",
-   "en": ""
+   "en": "Whaaaat? But that would be terribllle![n]"
   },
   {
    "id": "0007af",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "理緒、[c:610f00]・・・[n]",
-   "en": ""
+   "en": "Rio, [c:610f00]...[n]"
   },
   {
    "id": "0007d9",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ど、ど、どうしましょー[n]",
-   "en": ""
+   "en": "Wh-Wh-What do we dooo?[n]"
   },
   {
    "id": "000807",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっそいなぁ、[c:610100]と理緒。[n]リレーはじまっちまうぞ。[n]",
-   "en": ""
+   "en": "Man, [c:610100] and Rio are[n]taking forever. The relay's gonna start[n]without 'em.[n]"
   },
   {
    "id": "000854",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "間に合わなかったらどうなるの？[n]",
-   "en": ""
+   "en": "What happens if they don't make it?[n]"
   },
   {
    "id": "00088a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "棄権になるか、誰かが代理で出ないと[n]ならないかな。[n]",
-   "en": ""
+   "en": "Either we forfeit, or someone must run in[n]their place, I suppose.[n]"
   },
   {
    "id": "0008d3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、そんなのこまりますーーー[n]",
-   "en": ""
+   "en": "Whaaaat? But that would be terribllle![n]"
   },
   {
    "id": "00090d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、来た来た。[n]こっち、こっちーー！[n]",
-   "en": ""
+   "en": "Oh, there they are! Over here, over heeere![n]"
   },
   {
    "id": "000948",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "遅れて、ごめん。[n]",
-   "en": ""
+   "en": "Sorry we're late.[n]"
   },
   {
    "id": "000970",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いいって、いいって。[n]息を整えろよ、理緒。[n]",
-   "en": ""
+   "en": "It's cool, it's cool. Catch your breath, Rio.[n]"
   },
   {
    "id": "0009b1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "スタートはすぐだぞ。[n]",
-   "en": ""
+   "en": "It's about to start![n]"
   },
   {
    "id": "0009dd",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あーー、がんばってーー[n]これで勝ったら優勝よーーー[n]",
-   "en": ""
+   "en": "Aaah, do your bessst! If you win this one,[n]we're the championsss![n]"
   },
   {
    "id": "000a26",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こりゃあ、勝つしかねぇ！[n]",
-   "en": ""
+   "en": "Then we've just gotta win it![n]"
   },
   {
    "id": "000a56",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "スタートだぞ。[n]",
-   "en": ""
+   "en": "They're about to start.[n]"
   },
   {
    "id": "000a7c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばってーー[n]",
-   "en": ""
+   "en": "You can do iiit![n]"
   },
   {
    "id": "000aa2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "走れ走れ走れーーがんばれーー[n]",
-   "en": ""
+   "en": "Run, run, ruuun! Go, go, gooo![n]"
   },
   {
    "id": "000ad6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし。[n]まだ３位だ！勝てるぞ！！！[n]",
-   "en": ""
+   "en": "All right! We're still in third! We can win[n]this!!![n]"
   },
   {
    "id": "000b0f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、ぬいた！[n]",
-   "en": ""
+   "en": "Ooh, she passed one![n]"
   },
   {
    "id": "000b33",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "次が、アンカーの理緒よね。[n]がんばって！[n]",
-   "en": ""
+   "en": "The anchor's next, and that's Rio, right? You[n]can do it![n]"
   },
   {
    "id": "000b72",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、いけーー[n]勝てるぞーー！！！[n]",
-   "en": ""
+   "en": "All right, gooo! We can win thiiis!!![n]"
   },
   {
    "id": "000bab",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ドキドキドキドキ。[n]",
-   "en": ""
+   "en": "Ba-dump, ba-dump, ba-dump![n]"
   },
   {
    "id": "000bd5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "追いつけるぞ！[n]",
-   "en": ""
+   "en": "It's possible to catch them![n]"
   },
   {
    "id": "000bfb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "がんばって、理緒。[n]",
-   "en": ""
+   "en": "You can do it, Rio![n]"
   },
   {
    "id": "000c25",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっそいなぁ、理緒のやつ。[n]リレーはじまっちまうぞ。[n]",
-   "en": ""
+   "en": "Man, Rio's taking forever. The relay's gonna[n]start without her.[n]"
   },
   {
    "id": "000c70",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "間に合わなかったらどうなるの？[n]",
-   "en": ""
+   "en": "What happens if they don't make it?[n]"
   },
   {
    "id": "000ca6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "棄権になるか、誰かが代理で出ないと[n]ならないかな。[n]",
-   "en": ""
+   "en": "Either we forfeit, or someone must run in[n]their place, I suppose.[n]"
   },
   {
    "id": "000cef",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、そんなのこまりますーーー[n]",
-   "en": ""
+   "en": "Whaaaat? But that would be terribllle![n]"
   },
   {
    "id": "000d29",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "理緒・・・[n]",
-   "en": ""
+   "en": "Rio...[n]"
   },
   {
    "id": "000d4b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ど、ど、どうしましょー[n]",
-   "en": ""
+   "en": "Wh-Wh-What do we dooo?[n]"
   },
   {
    "id": "000d79",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーーん、気分爽快！[n]",
-   "en": ""
+   "en": "Maaan, that felt great![n]"
   },
   {
    "id": "000da5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "みんなのがんばりで優勝できたしね。[n]",
-   "en": ""
+   "en": "And we won, thanks to everyone's hard work.[n]"
   },
   {
    "id": "000ddf",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、理緒と[c:610100]の活躍で[n]最後のリレーに勝てたしな。[n]",
-   "en": ""
+   "en": "Yeah, we took the last relay 'cause Rio and[n][c:610100] were awesome![n]"
   },
   {
    "id": "000e2c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、ＭＶＰはパン食い競争キングの[n]おれだけどな。[n]",
-   "en": ""
+   "en": "Though the MVP's gotta be me, the[n]Bread-Eating King.[n]"
   },
   {
    "id": "000e75",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、おう、理緒の活躍で[n]最後のリレーに勝てたしな[n]",
-   "en": ""
+   "en": "Yeah, yeah, we took the last relay 'cause Rio[n]was awesome![n]"
   },
   {
    "id": "000ebe",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、ＭＶＰはパン食い競争キングの[n]おれだけどな。[n]",
-   "en": ""
+   "en": "Though the MVP's gotta be me, the[n]Bread-Eating King.[n]"
   },
   {
    "id": "000f07",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は・・・・・[n]",
-   "en": ""
+   "en": "And I...[n]"
   },
   {
    "id": "000f2d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "大丈夫。[n]ミッチーには、光から努力賞をあげる。[n]",
-   "en": ""
+   "en": "It's okay! Hikaru's giving you the Good Effort[n]Award, Mitchy![n]"
   },
   {
    "id": "000f72",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はは、努力賞か。[n]",
-   "en": ""
+   "en": "Ha ha, the Good Effort Award, is it?[n]"
   },
   {
    "id": "000f9a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、満腹ラーメンに寄っていこうぜ。[n]",
-   "en": ""
+   "en": "All right, let's hit up Manpuku Ramen on the[n]way home![n]"
   },
   {
    "id": "000fd6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん。せっかく、すこし[n]ダイエットできたんだけど。[n]",
-   "en": ""
+   "en": "Hmm. And I'd finally managed to lose a little[n]weight, too.[n]"
   },
   {
    "id": "001021",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、行こうか。[n]",
-   "en": ""
+   "en": "But okay, let's go.[n]"
   },
   {
    "id": "001049",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。行こう行こう。[n]ミッチーに努力賞でメンマあげるよ。[n]",
-   "en": ""
+   "en": "Yup! Let's go, let's go! Mitchy gets my bamboo[n]shoots for his Good Effort Award![n]"
   },
   {
    "id": "001098",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それは、自分が嫌いなだけだろ。[n]",
-   "en": ""
+   "en": "You merely dislike them yourself.[n]"
   },
   {
    "id": "0010ce",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははははは。[n]",
-   "en": ""
+   "en": "Ha ha ha ha ha![n]"
   },
   {
    "id": "0010f2",
@@ -552,196 +552,196 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "昴生の言ったこと、気にすることないよ。[n]",
-   "en": ""
+   "en": "You don't have to let what Kousei said get to[n]you.[n]"
   },
   {
    "id": "00114d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あいつにも、わたしにもそれぞれ[n]理由があって天魔と戦っている。[n]",
-   "en": ""
+   "en": "He has his reasons for fighting tenma, and I[n]have mine.[n]"
   },
   {
    "id": "0011a2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]にも、あるでしょう？[n]そして、それは人それぞれちがう。[n]",
-   "en": ""
+   "en": "You have yours too, right,[n][c:610300]? And they're different[n]for everybody.[n]"
   },
   {
    "id": "0011f2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "昴生の道と、[c:610300]の道は[n]自然とちがう。[n]",
-   "en": ""
+   "en": "So of course Kousei's path and your path[n]aren't the same, [c:610300].[n]"
   },
   {
    "id": "001231",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もちろん、わたしの道も。[n]",
-   "en": ""
+   "en": "And neither is mine.[n]"
   },
   {
    "id": "001261",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから、正解は[n]自分で見いだすしかないと思う。[n]",
-   "en": ""
+   "en": "That's why I think you can only find the right[n]answer for yourself.[n]"
   },
   {
    "id": "0012a6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あと、それから・・・・・[n]",
-   "en": ""
+   "en": "Oh, and one more thing...[n]"
   },
   {
    "id": "0012d6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "えっと・・・あーーー[n]一位になれたからね。[n]",
-   "en": ""
+   "en": "Um... Well... We did come in first, so...[n]"
   },
   {
    "id": "001317",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "その・・・・[n]",
-   "en": ""
+   "en": "What I mean is...[n]"
   },
   {
    "id": "00133b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よくやった。[n]",
-   "en": ""
+   "en": "You did good.[n]"
   },
   {
    "id": "00135f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーーい、何してるんだ[n]早くこいよー[c:610100]、理緒ー[n]",
-   "en": ""
+   "en": "Heeey, what're you guys doing? Hurry uuup,[n][c:610100], Rio![n]"
   },
   {
    "id": "0013a8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかってるわよ。[n]",
-   "en": ""
+   "en": "I know, I know.[n]"
   },
   {
    "id": "0013d0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほら、いこうよ[c:610300]。[n]",
-   "en": ""
+   "en": "Come on, let's go, [c:610300].[n]"
   },
   {
    "id": "0013fe",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーん、優勝のがしたのはちょっと[n]残念だったな。[n]",
-   "en": ""
+   "en": "Man, it kinda sucks that we missed out on the[n]win.[n]"
   },
   {
    "id": "001445",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "みんながんばったんだけどねー[n]あとちょっと点数が足りなかったよ。[n]",
-   "en": ""
+   "en": "Everybody worked so hard, tooo. We were[n]just a few points short![n]"
   },
   {
    "id": "00149c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしがリレーに遅れたせいで・・・[n]ごめん。[n]",
-   "en": ""
+   "en": "It's because I was late for the relay... I'm[n]sorry.[n]"
   },
   {
    "id": "0014df",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、そういう意味じゃないって。[n]気にするなよ、理緒。[n]",
-   "en": ""
+   "en": "Whoa, I didn't mean it like that. Don't sweat[n]it, Rio.[n]"
   },
   {
    "id": "00152c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Right, [c:610100]?[n]"
   },
   {
    "id": "001552",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まぁ、仕方ないよ。[n]",
-   "en": ""
+   "en": "Well, these things happen.[n]"
   },
   {
    "id": "00157c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は無事に終わったんで、[n]ホッとしてるけどね。[n]",
-   "en": ""
+   "en": "For my part, I'm simply relieved it ended[n]without incident.[n]"
   },
   {
    "id": "0015c1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーはがんばったから、[n]光から努力賞をあげよう。[n]",
-   "en": ""
+   "en": "You worked hard, Mitchy, so Hikaru's giving[n]you the Good Effort Award![n]"
   },
   {
    "id": "00160c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "努力賞かぁ・・・・・[n]",
-   "en": ""
+   "en": "The Good Effort Award, hm...[n]"
   },
   {
    "id": "001638",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よし、満腹ラーメンに寄っていこうぜ。[n]",
-   "en": ""
+   "en": "All right, let's hit up Manpuku Ramen on the[n]way home![n]"
   },
   {
    "id": "001674",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん。せっかく、すこし[n]ダイエットできたんだけど。[n]",
-   "en": ""
+   "en": "Hmm. And I'd finally managed to lose a little[n]weight, too.[n]"
   },
   {
    "id": "0016bf",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、行こうか。[n]",
-   "en": ""
+   "en": "But okay, let's go.[n]"
   },
   {
    "id": "0016e7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。行こう行こう。[n]ミッチーに努力賞でメンマあげるよ。[n]",
-   "en": ""
+   "en": "Yup! Let's go, let's go! Mitchy gets my bamboo[n]shoots for his Good Effort Award![n]"
   },
   {
    "id": "001736",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それは、自分が嫌いなだけだろ。[n]",
-   "en": ""
+   "en": "You merely dislike them yourself.[n]"
   },
   {
    "id": "00176c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははははは。[n]",
-   "en": ""
+   "en": "Ha ha ha ha ha![n]"
   },
   {
    "id": "001790",
@@ -755,56 +755,56 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "昴生の言ったこと、気にすることないよ。[n]",
-   "en": ""
+   "en": "You don't have to let what Kousei said get to[n]you.[n]"
   },
   {
    "id": "0017eb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あいつにも、わたしにもそれぞれ[n]理由があって天魔と戦っている。[n]",
-   "en": ""
+   "en": "He has his reasons for fighting tenma, and I[n]have mine.[n]"
   },
   {
    "id": "001840",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]にも、あるでしょう？[n]そして、それは人それぞれちがう。[n]",
-   "en": ""
+   "en": "You have yours too, right,[n][c:610300]? And they're different[n]for everybody.[n]"
   },
   {
    "id": "001890",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "昴生の道と、[c:610300]の道は[n]自然とちがう。[n]",
-   "en": ""
+   "en": "So of course Kousei's path and your path[n]aren't the same, [c:610300].[n]"
   },
   {
    "id": "0018cf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もちろん、わたしの道も。[n]",
-   "en": ""
+   "en": "And neither is mine.[n]"
   },
   {
    "id": "0018ff",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから、正解は[n]自分で見いだすしかないと思う。[n]",
-   "en": ""
+   "en": "That's why I think you can only find the right[n]answer for yourself.[n]"
   },
   {
    "id": "001944",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーーい、何してるんだ[n]早くこいよー[c:610100]、理緒ー[n]",
-   "en": ""
+   "en": "Heeey, what're you guys doing? Hurry uuup,[n][c:610100], Rio![n]"
   },
   {
    "id": "00198d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかってるわよ。[n]",
-   "en": ""
+   "en": "I know, I know.[n]"
   },
   {
    "id": "001a01",
@@ -816,19 +816,19 @@
    "id": "002823",
    "kind": "place",
    "jp": "街中",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "002cc8",
    "kind": "place",
    "jp": "街中",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "00303c",
    "kind": "caption",
    "jp": "終了",
-   "en": ""
+   "en": "End"
   }
  ]
 }

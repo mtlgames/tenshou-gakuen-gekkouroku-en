@@ -6,644 +6,644 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？赤か？[n]なるほどねぇーーー[n]",
-   "en": ""
+   "en": "Huh? Red? Well, well, weeell...[n]"
   },
   {
    "id": "00004f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それじゃ、次はおれが・・・[n]",
-   "en": ""
+   "en": "Then I guess I'll go next...[n]"
   },
   {
    "id": "000081",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、おれはこれっと。ん？黄色か。[n]",
-   "en": ""
+   "en": "Good, I'll take this one. Hm? Yellow.[n]"
   },
   {
    "id": "0000bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、ちょっと待って・・・・[n]",
-   "en": ""
+   "en": "Ah, wait, hang on...[n]"
   },
   {
    "id": "0000ed",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕も引かせてもらうよ。[n]ピンク。水守先生とだね。[n]",
-   "en": ""
+   "en": "Allow me to draw as well. Pink. That puts me[n]with Mizumori-sensei.[n]"
   },
   {
    "id": "000134",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーーー！！！[n]",
-   "en": ""
+   "en": "Whaaaaat!!![n]"
   },
   {
    "id": "00015a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、青です・・・・・[n]",
-   "en": ""
+   "en": "B-Blue, ma'am...[n]"
   },
   {
    "id": "000186",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ、それはどういう意味。[n]不満でもあるの？[n]",
-   "en": ""
+   "en": "What's that supposed to mean? You got a[n]problem with it?[n]"
   },
   {
    "id": "0001cb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ないです。[n]",
-   "en": ""
+   "en": "No, ma'am.[n]"
   },
   {
    "id": "0001ed",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "じゃあ、さっそく出発な。[n]山の新鮮な空気を身体いっぱいに吸い、[n]",
-   "en": ""
+   "en": "Then let us be off at once. Fill your whole[n]body with the fresh mountain air,[n]"
   },
   {
    "id": "000242",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "人里はなれた[r:1:やしろ]社にて、[n][r:1:いにしえ]古の時に思いをはせる[n]",
-   "en": ""
+   "en": "and at shrines far from the dwellings of men,[n]let your thoughts wander to ages past![n]"
   },
   {
    "id": "00029f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "願掛けオリエンテーリングスタートだ。[n]",
-   "en": ""
+   "en": "The Wish-Making Orienteering begins![n]"
   },
   {
    "id": "0002db",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、空気がきれいだなぁ。[n]",
-   "en": ""
+   "en": "Mmm, the air's so clean here.[n]"
   },
   {
    "id": "00030f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ずっと東京にいると気が付かないけど[n]やっぱり、全然ちがうよね。[n]",
-   "en": ""
+   "en": "You don't notice when you're in Tokyo all the[n]time, but it really is totally different, isn't it?[n]"
   },
   {
    "id": "000364",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えっと・・・次が二つ目の神社に[n]なるはずだけどこの道まっすぐで[n]",
-   "en": ""
+   "en": "Let's see... Next should be the second shrine,[n]but I wonder if we just go[n]"
   },
   {
    "id": "0003b9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "良いのかなぁ？伊達先輩と光、[n]スタスタ行っちゃって姿見えないし。[n]",
-   "en": ""
+   "en": "straight down this path. Date-senpai and[n]Hikaru went zooming off, and I can't see them[n]anymore.[n]"
   },
   {
    "id": "000410",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、[c:610f00]って、山歩き[n]慣れてる？[n]",
-   "en": ""
+   "en": "But you know, [c:610f00], are you[n]used to hiking in the mountains?[n]"
   },
   {
    "id": "00044b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "全然、つかれてないみたい。[n]",
-   "en": ""
+   "en": "You don't look tired at all.[n]"
   },
   {
    "id": "00047d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、えっとぉ。[n]",
-   "en": ""
+   "en": "U-Um, let's see...[n]"
   },
   {
    "id": "0004a3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そうそう。[n]",
-   "en": ""
+   "en": "Oh, that's right.[n]"
   },
   {
    "id": "0004c9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の故郷って何て[n]名前だったっけ？[n]",
-   "en": ""
+   "en": "What was your hometown called again,[n][c:610f00]?[n]"
   },
   {
    "id": "000503",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんか、めずらしい名前だったよね。[n]",
-   "en": ""
+   "en": "It had kind of an unusual name, didn't it?[n]"
   },
   {
    "id": "00053d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "てんしょうごう？[n]",
-   "en": ""
+   "en": "Tenshou Village?[n]"
   },
   {
    "id": "000565",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "山道なれてるってことは・・・[n]もしかして、山奥？[n]",
-   "en": ""
+   "en": "If you're used to mountain paths, then... is it[n]maybe way up in the mountains?[n]"
   },
   {
    "id": "0005ac",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、大丈夫。[n]わたしの生まれたとこも田舎だもん。[n]",
-   "en": ""
+   "en": "Hehe, don't worry. The place I was born is the[n]country too.[n]"
   },
   {
    "id": "0005f5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そっかぁ。[n]",
-   "en": ""
+   "en": "Oh, I see.[n]"
   },
   {
    "id": "000617",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の故郷って何て[n]名前だったっけ？[n]",
-   "en": ""
+   "en": "What was your hometown called again,[n][c:610f00]?[n]"
   },
   {
    "id": "000651",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんか、めずらしい名前だったよね。[n]",
-   "en": ""
+   "en": "It had kind of an unusual name, didn't it?[n]"
   },
   {
    "id": "00068b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "てんしょうごう？[n]",
-   "en": ""
+   "en": "Tenshou Village?[n]"
   },
   {
    "id": "0006b3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "山道なれてるってことは・・・[n]もしかして、山奥？[n]",
-   "en": ""
+   "en": "If you're used to mountain paths, then... is it[n]maybe way up in the mountains?[n]"
   },
   {
    "id": "0006fa",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、大丈夫。[n]わたしの生まれたとこも田舎だもん。[n]",
-   "en": ""
+   "en": "Hehe, don't worry. The place I was born is the[n]country too.[n]"
   },
   {
    "id": "000743",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめんなさい。[n]",
-   "en": ""
+   "en": "Oh, I'm sorry.[n]"
   },
   {
    "id": "00076d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ばかにしているツモリじゃ[n]なかったんだけど・・・[n]",
-   "en": ""
+   "en": "I didn't mean to make fun of it or anything...[n]"
   },
   {
    "id": "0007b4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしの生まれたところだって[n]田舎で山のすぐ近くだったもん。[n]",
-   "en": ""
+   "en": "I mean, the place I was born is out in the[n]country too, right by the mountains.[n]"
   },
   {
    "id": "000807",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしたの？[n]",
-   "en": ""
+   "en": "What's wrong?[n]"
   },
   {
    "id": "00082b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の故郷って確か・・・・[n]なんか、めずらしい名前だったよね。[n]",
-   "en": ""
+   "en": "Your hometown is, um... It had kind of an[n]unusual name, didn't it,[n][c:610f00]?[n]"
   },
   {
    "id": "00087f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "てんしょうごう？[n]",
-   "en": ""
+   "en": "Tenshou Village?[n]"
   },
   {
    "id": "0008a7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "山道なれてるってことは・・・[n]もしかして、山奥？[n]",
-   "en": ""
+   "en": "If you're used to mountain paths, then... is it[n]maybe way up in the mountains?[n]"
   },
   {
    "id": "0008ee",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、大丈夫。[n]わたしの生まれたとこも田舎だもん。[n]",
-   "en": ""
+   "en": "Hehe, don't worry. The place I was born is the[n]country too.[n]"
   },
   {
    "id": "000937",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん。結構歩くなぁ。[n]",
-   "en": ""
+   "en": "Hmm. It's a pretty long walk, huh?[n]"
   },
   {
    "id": "000965",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ホントに合ってるか、[n]自信なくなってきちゃった。[n]",
-   "en": ""
+   "en": "I'm starting to lose confidence that we're[n]going the right way.[n]"
   },
   {
    "id": "0009ac",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、大丈夫でしょう。[n]",
-   "en": ""
+   "en": "But I guess we'll be fine.[n]"
   },
   {
    "id": "0009da",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしのカンが、合ってるよ大丈夫だよ[n]って言ってるし。[n]",
-   "en": ""
+   "en": "My intuition's telling me it's the right way,[n]it's okay.[n]"
   },
   {
    "id": "000a27",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "東京に出てきたときも、よく迷子に[n]なったけどそれで切り抜けられたもん。[n]",
-   "en": ""
+   "en": "When I came to Tokyo I got lost a lot too, you[n]know, and that's how I always got through it.[n]"
   },
   {
    "id": "000a84",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？そもそも、迷子になるのが・・・[n]って？[n]",
-   "en": ""
+   "en": "Huh? \"Then how come you got lost in the first[n]place\"...?[n]"
   },
   {
    "id": "000ac5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それは、仕方ないじゃない。[n]大丈夫。道は合ってる。[n]",
-   "en": ""
+   "en": "Well, I couldn't help that! It's okay. This is[n]the right path.[n]"
   },
   {
    "id": "000b0e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それよりも、天気が悪くなってきたのが[n]心配だなぁ・・・[n]",
-   "en": ""
+   "en": "I'm more worried about the weather. It's[n]starting to look bad...[n]"
   },
   {
    "id": "000b5b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うわぁ、降ってきちゃったよ。[n]どこかで、雨やどりできるかなぁ。[n]",
-   "en": ""
+   "en": "Oh no, it's started raining. I wonder if we can[n]take shelter somewhere.[n]"
   },
   {
    "id": "000bb0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "このままじゃあ、ビショビショに[n]なっちゃうよ。[n]",
-   "en": ""
+   "en": "We'll get soaked at this rate.[n]"
   },
   {
    "id": "000bf5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと道をはずれて、木の下で[n]雨やどりしようか。[n]",
-   "en": ""
+   "en": "Why don't we go off the path a little and[n]shelter under a tree?[n]"
   },
   {
    "id": "000c3e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "この木の下ならなんとかなるかな。[n]",
-   "en": ""
+   "en": "I guess we'll manage under this tree.[n]"
   },
   {
    "id": "000c76",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "みんな、大丈夫かなぁ。[n]",
-   "en": ""
+   "en": "I hope everyone's okay.[n]"
   },
   {
    "id": "000ca4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ん？あそこ、見て[c:610f00]。[n]",
-   "en": ""
+   "en": "Hm? [c:610f00], look over there.[n]"
   },
   {
    "id": "000cd4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれって、洞窟じゃない？[n]あそこで雨やどりしよう。[n]",
-   "en": ""
+   "en": "Isn't that a cave? Let's shelter in there.[n]"
   },
   {
    "id": "000d1d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここじゃ、風で雨がふきこんで[n]あんまり雨やどりにならないよ。[n]",
-   "en": ""
+   "en": "The wind blows the rain right in here, so it[n]isn't much of a shelter.[n]"
   },
   {
    "id": "000d70",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よかったぁ・・・ここで、[n]雨が弱くなるのを待とうよ。[n]",
-   "en": ""
+   "en": "Thank goodness... Let's wait here till the rain[n]lets up.[n]"
   },
   {
    "id": "000dbb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと、待ってて。[n]今ね、タオル出すから。[n]",
-   "en": ""
+   "en": "Hold on a second, okay? I'll get a towel out.[n]"
   },
   {
    "id": "000dfe",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はい。使って。[n]",
-   "en": ""
+   "en": "Here. Go ahead and use it.[n]"
   },
   {
    "id": "000e24",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000e40",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。用意しておいてよかった。[n]",
-   "en": ""
+   "en": "Mm-hmm. I'm glad I brought one.[n]"
   },
   {
    "id": "000e76",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし[c:610f00]が拭いた後でいいよ。[n]ひとつしかないから・・・[n]",
-   "en": ""
+   "en": "You dry off first, [c:610f00]. I'll[n]use it after you. There's only the one, so...[n]"
   },
   {
    "id": "000ec7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ダメ。先に使って。[n]",
-   "en": ""
+   "en": "No. You use it first.[n]"
   },
   {
    "id": "000ef1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・・わたしが先に汗とか[n]拭いちゃったら・・・ね。[n]",
-   "en": ""
+   "en": "I mean... if I'd already wiped my sweat and[n]stuff with it... You know.[n]"
   },
   {
    "id": "000f3e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、それじゃあ、ここから半分だけ[n]使ってね。[n]",
-   "en": ""
+   "en": "Oh, then just use this half of it, okay?[n]"
   },
   {
    "id": "000f81",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふっふーん。用意いいでしょう。[n]",
-   "en": ""
+   "en": "Heheeen. I came prepared, didn't I?[n]"
   },
   {
    "id": "000fb7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし[c:610f00]が拭いた後でいいよ。[n]ひとつしかないから・・・[n]",
-   "en": ""
+   "en": "You dry off first, [c:610f00]. I'll[n]use it after you. There's only the one, so...[n]"
   },
   {
    "id": "001008",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ダメ。先に使って。[n]",
-   "en": ""
+   "en": "No. You use it first.[n]"
   },
   {
    "id": "001032",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・・わたしが先に汗とか[n]拭いちゃったら・・・ね。[n]",
-   "en": ""
+   "en": "I mean... if I'd already wiped my sweat and[n]stuff with it... You know.[n]"
   },
   {
    "id": "00107f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、それじゃあ、ここから半分だけ[n]使ってね。[n]",
-   "en": ""
+   "en": "Oh, then just use this half of it, okay?[n]"
   },
   {
    "id": "0010c2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。用意しておいてよかった。[n]",
-   "en": ""
+   "en": "Mm-hmm. I'm glad I brought one.[n]"
   },
   {
    "id": "0010f8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし[c:610f00]が拭いた後でいいよ。[n]ひとつしかないから・・・[n]",
-   "en": ""
+   "en": "You dry off first, [c:610f00]. I'll[n]use it after you. There's only the one, so...[n]"
   },
   {
    "id": "001149",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ダメ。先に使って。[n]",
-   "en": ""
+   "en": "No. You use it first.[n]"
   },
   {
    "id": "001173",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・・わたしが先に汗とか[n]拭いちゃったら・・・ね。[n]",
-   "en": ""
+   "en": "I mean... if I'd already wiped my sweat and[n]stuff with it... You know.[n]"
   },
   {
    "id": "0011c0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、それじゃあ、ここから半分だけ[n]使ってね。[n]",
-   "en": ""
+   "en": "Oh, then just use this half of it, okay?[n]"
   },
   {
    "id": "001203",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だ、大丈夫だよ。[n][c:610f00]の後に拭かせてもらうよ。[n]",
-   "en": ""
+   "en": "I-It's fine. I'll dry off after you,[n][c:610f00].[n]"
   },
   {
    "id": "00124a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ダメ。先に使って。[n]",
-   "en": ""
+   "en": "No. You use it first.[n]"
   },
   {
    "id": "001274",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・・わたしが先に汗とか[n]拭いちゃったら・・・ね。[n]",
-   "en": ""
+   "en": "I mean... if I'd already wiped my sweat and[n]stuff with it... You know.[n]"
   },
   {
    "id": "0012c1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、それじゃあ、ここから半分だけ[n]使ってね。[n]",
-   "en": ""
+   "en": "Oh, then just use this half of it, okay?[n]"
   },
   {
    "id": "001304",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしたの？[n]",
-   "en": ""
+   "en": "What's wrong?[n]"
   },
   {
    "id": "001328",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし[c:610f00]が拭いた後でいいよ。[n]ひとつしかないから・・・[n]",
-   "en": ""
+   "en": "You dry off first, [c:610f00]. I'll[n]use it after you. There's only the one, so...[n]"
   },
   {
    "id": "001379",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ダメ。先に使って。[n]",
-   "en": ""
+   "en": "No. You use it first.[n]"
   },
   {
    "id": "0013a3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・・わたしが先に汗とか[n]拭いちゃったら・・・ね。[n]",
-   "en": ""
+   "en": "I mean... if I'd already wiped my sweat and[n]stuff with it... You know.[n]"
   },
   {
    "id": "0013f0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、それじゃあ、ここから半分だけ[n]使ってね。[n]",
-   "en": ""
+   "en": "Oh, then just use this half of it, okay?[n]"
   },
   {
    "id": "001433",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もうーいいじゃない、[n]恥ずかしがらなくても。[n]",
-   "en": ""
+   "en": "Oh, come on, it's okay. No need to be shy.[n]"
   },
   {
    "id": "001476",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし[c:610f00]が拭いた後でいいよ。[n]ひとつしかないから・・・[n]",
-   "en": ""
+   "en": "You dry off first, [c:610f00]. I'll[n]use it after you. There's only the one, so...[n]"
   },
   {
    "id": "0014c7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ダメ。先に使って。[n]",
-   "en": ""
+   "en": "No. You use it first.[n]"
   },
   {
    "id": "0014f1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・・わたしが先に汗とか[n]拭いちゃったら・・・ね。[n]",
-   "en": ""
+   "en": "I mean... if I'd already wiped my sweat and[n]stuff with it... You know.[n]"
   },
   {
    "id": "00153e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、それじゃあ、ここから半分だけ[n]使ってね。[n]",
-   "en": ""
+   "en": "Oh, then just use this half of it, okay?[n]"
   },
   {
    "id": "001581",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここって、洞窟なのかなぁ。[n]中の方、ところどころ明るいから[n]",
-   "en": ""
+   "en": "I wonder if this is a cave. It's light here and[n]there further in,[n]"
   },
   {
    "id": "0015d2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "洞窟ってよりも、岩の裂け目って[n]感じなのかもね。[n]",
-   "en": ""
+   "en": "so I guess it's more like a crack in the rocks[n]than a cave.[n]"
   },
   {
    "id": "001619",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "雨は入ってこないけど・・・[n]",
-   "en": ""
+   "en": "The rain isn't getting in, though...[n]"
   },
   {
    "id": "00164b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え・・・[n]今のって・・・・[c:610f00]・・・・[n]",
-   "en": ""
+   "en": "Huh...? Was that just now...[n][c:610f00]...[n]"
   },
   {
    "id": "00184a",
@@ -655,7 +655,7 @@
    "id": "001e64",
    "kind": "place",
    "jp": "洞窟",
-   "en": ""
+   "en": "Cave"
   },
   {
    "id": "0023b2",

@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "0006bc",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "0007b4",
@@ -439,7 +439,7 @@
    "id": "000d4f",
    "kind": "place",
    "jp": "ねこやカフェ",
-   "en": ""
+   "en": "Nekoya Cafe"
   },
   {
    "id": "000ed3",

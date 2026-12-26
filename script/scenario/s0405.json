@@ -6,546 +6,546 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さて、おれは叔父さんのところに行くが[n]お前は[r:3:みょうじんかん]明神館にまだ部屋があるんだろ。[n]",
-   "en": ""
+   "en": "Well, I'm off to my uncle's place. You've still[n]got your room at Myoujinkan, right?[n]"
   },
   {
    "id": "000090",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ変な顔して。[n]",
-   "en": ""
+   "en": "Dude, what's with the weird look?[n]"
   },
   {
    "id": "0000bc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "若林教官が言ってた苗子の話が[n]気になるのか？[n]",
-   "en": ""
+   "en": "Is it that naeko stuff Instructor Wakabayashi[n]was talking about? That bugging you?[n]"
   },
   {
    "id": "0000ff",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "バカだなぁ、あそこのオバちゃん。[n]なんて言ったっけ？タケさん？[n]",
-   "en": ""
+   "en": "Don't be dumb, man. That lady who runs the[n]place, what was her name again? Take-san?[n]"
   },
   {
    "id": "000154",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ありゃあ、あそこにいる子供全部を[n]自分の子供みたいに育ててたぜ。[n]",
-   "en": ""
+   "en": "She raised every last kid in there like they[n]were her very own.[n]"
   },
   {
    "id": "0001ab",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ありゃあ本物だ。[n]",
-   "en": ""
+   "en": "That lady's the real deal.[n]"
   },
   {
    "id": "0001d3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "久しぶりなんだしよ。[n]甘えてこいよ。[n]",
-   "en": ""
+   "en": "It's been ages, so go on, let her spoil you a[n]little.[n]"
   },
   {
    "id": "00020e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はははは、それはないか。[n]",
-   "en": ""
+   "en": "Hahaha, nah, guess not.[n]"
   },
   {
    "id": "00023e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それじゃあな。[n]明日はおれが迎えに来るぜ。[n]",
-   "en": ""
+   "en": "Well, see ya. I'll come pick you up tomorrow.[n]"
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大丈夫だって。[n]小学校の時とは違うんだって。[n]",
-   "en": ""
+   "en": "It'll be fine, dude. I'm not like I was back in[n]grade school.[n]"
   },
   {
    "id": "0002c2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それじゃあ、またな。[n]",
-   "en": ""
+   "en": "Okay, catch ya later.[n]"
   },
   {
    "id": "0002ee",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ほう、それではやはり。[n]",
-   "en": ""
+   "en": "Hoh, so it is as we thought.[n]"
   },
   {
    "id": "00031c",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "えぇ、郷司様。前回の報告通り、[n]彼の験力の発現にかかわらず[n]",
-   "en": ""
+   "en": "Yes, Chief-sama. Just as in my last report,[n]even though his gen power has awakened,[n]"
   },
   {
    "id": "00036d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いまだに魂神の出現はありません。[n]",
-   "en": ""
+   "en": "there is still no sign of a tamagami.[n]"
   },
   {
    "id": "0003a5",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ふむ、奇っ怪じゃな。奇っ怪。[n]",
-   "en": ""
+   "en": "Hmm, how very curious. Curious indeed.[n]"
   },
   {
    "id": "0003d9",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "わしの記憶にも天照の長い歴史の中でも[n]そのようなことはなかったことじゃ。[n]",
-   "en": ""
+   "en": "Such a thing has never happened, not in my[n]memory, nor in all the long history of[n]Tenshou.[n]"
   },
   {
    "id": "000438",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "僕は、すこし不思議に思い始めました。[n]",
-   "en": ""
+   "en": "I've begun to wonder about something.[n]"
   },
   {
    "id": "000474",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "験力の発現には、絶対に魂神の出現が[n]必要なのでしょうか？[n]",
-   "en": ""
+   "en": "Is it really necessary for a tamagami to appear[n]in order for gen power to awaken?[n]"
   },
   {
    "id": "0004c3",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "魂神とは、心の力があふれ出したもの、[n]",
-   "en": ""
+   "en": "A tamagami, you see, is the power of the[n]heart brimming over.[n]"
   },
   {
    "id": "0004ff",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "言うならば、[r:2:かみか]神借りしている魂の[n][r:2:しょうさ]証左じゃ。[n]",
-   "en": ""
+   "en": "It is, so to speak, the proof of a soul's[n]god-borrowing.[n]"
   },
   {
    "id": "00055c",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "それなしで、力を振るうなど[n]",
-   "en": ""
+   "en": "To wield the power without one, now...[n]"
   },
   {
    "id": "00058e",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "そうじゃなぁ、[r:1:まき]薪もなく[n]火が燃えるようなものじゃ。[n]",
-   "en": ""
+   "en": "Well, let me see, that would be like a fire[n]burning without any firewood.[n]"
   },
   {
    "id": "0005e2",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "神借り？[n]",
-   "en": ""
+   "en": "God-borrowing?[n]"
   },
   {
    "id": "000602",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ふむ。[n]まぁ、それはいずれな。[n]",
-   "en": ""
+   "en": "Hmm. Well, we shall leave that for another[n]day.[n]"
   },
   {
    "id": "000637",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "さて、那須乃よ。[n]あの少年の行方はどうなった？[n]",
-   "en": ""
+   "en": "Now then, Nasuno. What has become of that[n]boy?[n]"
   },
   {
    "id": "00067c",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "鎮守人が何人か後を追いましたが、[n]煙のように消えてしまいました。[n]",
-   "en": ""
+   "en": "Several shizumori went after him, but he[n]vanished like smoke.[n]"
   },
   {
    "id": "0006d3",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ただ、気がかりなことが・・・[n]",
-   "en": ""
+   "en": "There is one thing that troubles me,[n]however...[n]"
   },
   {
    "id": "000707",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "なんじゃ？[n]",
-   "en": ""
+   "en": "And what might that be?[n]"
   },
   {
    "id": "000729",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "最近、神祇庁と月詠が、十三連座の[n]御封石を調査したようです。[n]",
-   "en": ""
+   "en": "It appears the Divine Affairs Agency and[n]Tsukuyomi have recently surveyed the Seal[n]Stones of the Linked Seals.[n]"
   },
   {
    "id": "00077c",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "その結果を手に入れたのですが、[n]いくつか気になる点があります。[n]",
-   "en": ""
+   "en": "I have obtained the results, and there are[n]several points that concern me.[n]"
   },
   {
    "id": "0007d1",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "まさかのぉ・・・六年前のあの二の舞は[n]避けたいものじゃ。[n]",
-   "en": ""
+   "en": "Surely not... I should not like to see what[n]happened six years ago all over again.[n]"
   },
   {
    "id": "000820",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "那須乃、おぬしはもうしばらく神祇庁と[n]月詠の動きの監視を頼む。[n]",
-   "en": ""
+   "en": "Nasuno, keep your eye on the Agency and[n]Tsukuyomi for a while yet, if you please.[n]"
   },
   {
    "id": "000875",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "あの少年の方は、おぬしにまかせるぞ、[n]若林。[n]",
-   "en": ""
+   "en": "As for the boy, I leave him to you,[n]Wakabayashi.[n]"
   },
   {
    "id": "0008b8",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "えぇ。[n]",
-   "en": ""
+   "en": "Certainly.[n]"
   },
   {
    "id": "0008d6",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "0008f4",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "時におぬしら、まだ祝言はあげぬのか？[n]",
-   "en": ""
+   "en": "By the by, you two, is there still no wedding[n]in sight?[n]"
   },
   {
    "id": "000930",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ご、郷司様・・・[n]",
-   "en": ""
+   "en": "Ch-Chief-sama...[n]"
   },
   {
    "id": "000958",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "どーいう意味ですか！郷司様。[n]",
-   "en": ""
+   "en": "And whaaat is that supposed to mean,[n]Chief-sama!?[n]"
   },
   {
    "id": "00098c",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ほっほっほっほっほ。[n]",
-   "en": ""
+   "en": "Ho ho ho ho ho![n]"
   },
   {
    "id": "0009b8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いやあ、面目ない。しかしさぁ、[n]おまえが朝迎えに来たときさぁ[n]",
-   "en": ""
+   "en": "Maaan, I'm so sorry. But listen, when you[n]showed up to get me this morning,[n]"
   },
   {
    "id": "000a0b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "懐かしさで、おれは泣きそうになったぜ。[n]",
-   "en": ""
+   "en": "it was just like old times, dude. I almost cried.[n]"
   },
   {
    "id": "000a49",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だからさ、許せって。[n]おれやっぱ、朝弱いみたい。[n]",
-   "en": ""
+   "en": "So c'mon, forgive me. Guess I'm still no good[n]with mornings.[n]"
   },
   {
    "id": "000a90",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、おれも愛してるぜ。[n]",
-   "en": ""
+   "en": "Aw, I love you too, man.[n]"
   },
   {
    "id": "000ac0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから、これからもモーニングコール[n]よろしくな。[n]",
-   "en": ""
+   "en": "So keep those wake-up calls coming, 'kay?[n]"
   },
   {
    "id": "000b07",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はははは、冗談だって。[n]",
-   "en": ""
+   "en": "Hahaha, I'm just kidding.[n]"
   },
   {
    "id": "000b35",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、あの総代さんには午後から[n]顔を出してって言われてるから、[n]",
-   "en": ""
+   "en": "Anyway, that President-san told us to show[n]up in the afternoon,[n]"
   },
   {
    "id": "000b8c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではちょっとブラブラするか。[n]昨日は、バタバタしちまったからな。[n]",
-   "en": ""
+   "en": "so let's wander around a bit till then.[n]Yesterday was kinda crazy, after all.[n]"
   },
   {
    "id": "000be9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え？怒ってない？はは、お前って[n]昔っからそういうヤツだもんな。[n]",
-   "en": ""
+   "en": "Huh? You're not mad? Haha, yeah, you've[n]always been like that.[n]"
   },
   {
    "id": "000c3e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うん。でもスマンかった。[n]",
-   "en": ""
+   "en": "Yeah. Still, my bad.[n]"
   },
   {
    "id": "000c6e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、あの総代さんには午後から[n]顔を出してって言われてるから、[n]",
-   "en": ""
+   "en": "Anyway, that President-san told us to show[n]up in the afternoon,[n]"
   },
   {
    "id": "000cc5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではちょっとブラブラするか。[n]昨日は、バタバタしちまったからな。[n]",
-   "en": ""
+   "en": "so let's wander around a bit till then.[n]Yesterday was kinda crazy, after all.[n]"
   },
   {
    "id": "000d22",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？そうか、おまえも昔のこと[n]思いだしたか？[n]",
-   "en": ""
+   "en": "Hm? Oh, did the old days come back to you[n]too?[n]"
   },
   {
    "id": "000d65",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだなぁ、あの頃は何も考えずに、[n]遊び回ってりゃ良かったからなぁ。[n]",
-   "en": ""
+   "en": "Yeah, back then we didn't have to think[n]about anything. Just run around and play all[n]day.[n]"
   },
   {
    "id": "000dc0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、あの総代さんには午後から[n]顔を出してって言われてるから、[n]",
-   "en": ""
+   "en": "Anyway, that President-san told us to show[n]up in the afternoon,[n]"
   },
   {
    "id": "000e17",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではちょっとブラブラするか。[n]昨日は、バタバタしちまったからな。[n]",
-   "en": ""
+   "en": "so let's wander around a bit till then.[n]Yesterday was kinda crazy, after all.[n]"
   },
   {
    "id": "000e74",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はは、おまえのそういう[n]サッパリとしたとこ好きだぜ。[n]",
-   "en": ""
+   "en": "Haha, that's what I like about you, dude. You[n]don't hold a grudge.[n]"
   },
   {
    "id": "000ebf",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しかし、本当に変わってないんだな。[n]",
-   "en": ""
+   "en": "Man, you really haven't changed, huh?[n]"
   },
   {
    "id": "000ef9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "月詠に来たときに、そう思って[n]ちょっと嬉しかったぜ。[n]",
-   "en": ""
+   "en": "I thought so back when you came to[n]Tsukuyomi too. Made me kinda happy.[n]"
   },
   {
    "id": "000f44",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、あの総代さんには午後から[n]顔を出してって言われてるから、[n]",
-   "en": ""
+   "en": "Anyway, that President-san told us to show[n]up in the afternoon,[n]"
   },
   {
    "id": "000f9b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではちょっとブラブラするか。[n]昨日は、バタバタしちまったからな。[n]",
-   "en": ""
+   "en": "so let's wander around a bit till then.[n]Yesterday was kinda crazy, after all.[n]"
   },
   {
    "id": "000ff8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わかった、怒るな、怒るなって。[n]",
-   "en": ""
+   "en": "Okay, okay, don't be mad, don't be mad.[n]"
   },
   {
    "id": "00102e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いいじゃないか昔からそういう仲じゃん。[n]",
-   "en": ""
+   "en": "C'mon, it's cool, right? We've been like this[n]forever.[n]"
   },
   {
    "id": "00106c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、あの総代さんには午後から[n]顔を出してって言われてるから、[n]",
-   "en": ""
+   "en": "Anyway, that President-san told us to show[n]up in the afternoon,[n]"
   },
   {
    "id": "0010c3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではちょっとブラブラするか。[n]昨日は、バタバタしちまったからな。[n]",
-   "en": ""
+   "en": "so let's wander around a bit till then.[n]Yesterday was kinda crazy, after all.[n]"
   },
   {
    "id": "001120",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わかった、スネるなって。[n]",
-   "en": ""
+   "en": "Okay, okay, quit sulking.[n]"
   },
   {
    "id": "001150",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほら、ほっぺたツネるぞ。[n]昔みたいに。[n]",
-   "en": ""
+   "en": "Hey, I'm gonna pinch your cheeks. Just like[n]old times.[n]"
   },
   {
    "id": "00118d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははははは[n]",
-   "en": ""
+   "en": "Hahahahaha![n]"
   },
   {
    "id": "0011af",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、あの総代さんには午後から[n]顔を出してって言われてるから、[n]",
-   "en": ""
+   "en": "Anyway, that President-san told us to show[n]up in the afternoon,[n]"
   },
   {
    "id": "001206",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではちょっとブラブラするか。[n]昨日は、バタバタしちまったからな。[n]",
-   "en": ""
+   "en": "so let's wander around a bit till then.[n]Yesterday was kinda crazy, after all.[n]"
   },
   {
    "id": "001263",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あー、わかってるって。[n]",
-   "en": ""
+   "en": "Yeah, yeah, I know, I know.[n]"
   },
   {
    "id": "001291",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれだって、成長してないなぁ[n]とは思うよ。[n]",
-   "en": ""
+   "en": "Even I think I haven't grown up one bit.[n]"
   },
   {
    "id": "0012d2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でも、どうも朝はダメだなぁ。[n]",
-   "en": ""
+   "en": "But mornings and me just don't get along,[n]man.[n]"
   },
   {
    "id": "001306",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、あの総代さんには午後から[n]顔を出してって言われてるから、[n]",
-   "en": ""
+   "en": "Anyway, that President-san told us to show[n]up in the afternoon,[n]"
   },
   {
    "id": "00135d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではちょっとブラブラするか。[n]昨日は、バタバタしちまったからな。[n]",
-   "en": ""
+   "en": "so let's wander around a bit till then.[n]Yesterday was kinda crazy, after all.[n]"
   },
   {
    "id": "0013ba",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "すまないって。おまえに[n]迷惑かけてんのはわかってるよ。[n]",
-   "en": ""
+   "en": "I said I'm sorry. I know I'm giving you a hard[n]time.[n]"
   },
   {
    "id": "001407",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でも、どうも朝はダメだなぁ。[n]",
-   "en": ""
+   "en": "But mornings and me just don't get along,[n]man.[n]"
   },
   {
    "id": "00143b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さてと、あの総代さんには午後から[n]顔を出してって言われてるから、[n]",
-   "en": ""
+   "en": "Anyway, that President-san told us to show[n]up in the afternoon,[n]"
   },
   {
    "id": "001492",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではちょっとブラブラするか。[n]昨日は、バタバタしちまったからな。[n]",
-   "en": ""
+   "en": "so let's wander around a bit till then.[n]Yesterday was kinda crazy, after all.[n]"
   },
   {
    "id": "001592",
@@ -563,7 +563,7 @@
    "id": "001e81",
    "kind": "caption",
    "jp": "天照郷・昼",
-   "en": ""
+   "en": "Tenshou - Day"
   }
  ]
 }

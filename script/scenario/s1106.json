@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしたの？[n]",
-   "en": ""
+   "en": "What's wrong?[n]"
   },
   {
    "id": "000622",
@@ -278,7 +278,7 @@
    "id": "0009f1",
    "kind": "place",
    "jp": "ＶＴルーム",
-   "en": ""
+   "en": "VT Room"
   },
   {
    "id": "000b18",
@@ -290,13 +290,13 @@
    "id": "000de6",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "001239",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": ""
+   "en": "On Campus - Day"
   }
  ]
 }

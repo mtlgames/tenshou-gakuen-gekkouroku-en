@@ -6,77 +6,77 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、[c:610300]？[n]",
-   "en": ""
+   "en": "Huh? [c:610300]?[n]"
   },
   {
    "id": "000040",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ＢＩＴルーム[n]行かなくていいの？[n]",
-   "en": ""
+   "en": "Shouldn't you be going to the BIT Room?[n]"
   },
   {
    "id": "000077",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし？[n]",
-   "en": ""
+   "en": "Me?[n]"
   },
   {
    "id": "000097",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "行くよ。[n]ちょっと、ぽーっとしてた。[n]",
-   "en": ""
+   "en": "I'm going. I was just spacing out a little.[n]"
   },
   {
    "id": "0000d2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・はぁーーーあ。[n]",
-   "en": ""
+   "en": "...Haaaaah.[n]"
   },
   {
    "id": "0000fe",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんだか今日は[n]体調が良くないのよね。[n]",
-   "en": ""
+   "en": "I'm not feeling so great today, for some[n]reason.[n]"
   },
   {
    "id": "00013b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと、休みたい気分。[n]",
-   "en": ""
+   "en": "I kind of feel like taking a break.[n]"
   },
   {
    "id": "00016b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ねぇ、[c:610300]。[n]一緒にさぼる？[n]",
-   "en": ""
+   "en": "Hey, [c:610300]. Want to skip it[n]with me?[n]"
   },
   {
    "id": "0001a0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、あのねえ・・[n]そんな意味じゃないよ。[n]",
-   "en": ""
+   "en": "L-Look... I didn't mean it like that.[n]"
   },
   {
    "id": "0001df",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほんっとにもう・・[n]",
-   "en": ""
+   "en": "Honestly, you...[n]"
   },
   {
    "id": "000209",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういうこと言ってると、[n]結崎になっちゃうよ？[n]",
-   "en": ""
+   "en": "Keep talking like that and you'll turn into[n]Yuuzaki, you know?[n]"
   },
   {
    "id": "00024e",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やだ、本気にしないでよね。[n]",
-   "en": ""
+   "en": "Oh, come on, don't take me seriously.[n]"
   },
   {
    "id": "0002a4",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やだ、本気にしないでよね。[n]",
-   "en": ""
+   "en": "Oh, come on, don't take me seriously.[n]"
   },
   {
    "id": "0002fa",
@@ -118,90 +118,90 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やだ、本気にしないでよね。[n]",
-   "en": ""
+   "en": "Oh, come on, don't take me seriously.[n]"
   },
   {
    "id": "000350",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ。[n]怒らなくてもいいじゃない。[n]",
-   "en": ""
+   "en": "Wh-What? You don't have to get mad.[n]"
   },
   {
    "id": "00038f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・なによそれ。[n]",
-   "en": ""
+   "en": "...What's that supposed to mean?[n]"
   },
   {
    "id": "0003b7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・ふん、だ。[n]",
-   "en": ""
+   "en": "......Hmph. Fine.[n]"
   },
   {
    "id": "0003e1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あぁ、こらこら、[n]深刻に考えない。[n]",
-   "en": ""
+   "en": "Hey, hey. Don't take it so hard.[n]"
   },
   {
    "id": "00041a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あぁ、こらこら、[n]深刻に考えない。[n]",
-   "en": ""
+   "en": "Hey, hey. Don't take it so hard.[n]"
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかってるでしょ？[n]",
-   "en": ""
+   "en": "You know that, right?[n]"
   },
   {
    "id": "00047d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "冗談よ、冗談。[n]さぼれるわけないのに。[n]",
-   "en": ""
+   "en": "I'm kidding. Just kidding. As if we could ever[n]skip.[n]"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、今日も真面目に[n]お仕事するよ。[n]",
-   "en": ""
+   "en": "Yeah, I'll be a good girl and do my job today[n]too.[n]"
   },
   {
    "id": "0004f5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それじゃあ、あとでね。[n]",
-   "en": ""
+   "en": "Okay, see you later.[n]"
   },
   {
    "id": "000523",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もう、冗談も通じないの？[n]",
-   "en": ""
+   "en": "Jeez, can't you take a joke?[n]"
   },
   {
    "id": "000553",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さぼってるヒマなんかないよね。[n]気合い入れていかないと。[n]",
-   "en": ""
+   "en": "There's no time to be skipping, right? Got to[n]get myself fired up.[n]"
   },
   {
    "id": "0005bb",
    "kind": "place",
    "jp": "時計塔・前",
-   "en": ""
+   "en": "Clock Tower - Front"
   }
  ]
 }

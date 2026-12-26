@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "boy",
    "jp": "ハァハァハァハァ・・・・・・・[n]",
-   "en": ""
+   "en": "Hah, hah, hah, hah.......[n]"
   },
   {
    "id": "00005a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "大丈夫だった？[n]ケガなかった？[n]",
-   "en": ""
+   "en": "Are you all right? Are you hurt?[n]"
   },
   {
    "id": "00008f",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うーん、現地の少年みたいだな・・・[n]英語通じるかな。[n]",
-   "en": ""
+   "en": "Hmm, he appears to be a local boy... I wonder[n]if he understands English.[n]"
   },
   {
    "id": "0000f6",
@@ -55,133 +55,133 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だめか。[n]",
-   "en": ""
+   "en": "No good.[n]"
   },
   {
    "id": "0001bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえの発音が悪いんじゃないのか？[n]",
-   "en": ""
+   "en": "Maybe your pronunciation just sucks?[n]"
   },
   {
    "id": "0001f5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだって。[n]じゃあ、お前がやってみろよ。[n]",
-   "en": ""
+   "en": "I beg your pardon? Then you try it.[n]"
   },
   {
    "id": "000236",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "無理。日本語もあぶない。[n]",
-   "en": ""
+   "en": "No can do. Even my Japanese is iffy.[n]"
   },
   {
    "id": "000266",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "おう、ここにいたか。[n]いきなり走り出したんで心配したぜ。[n]",
-   "en": ""
+   "en": "Oh, there you are. You had me worried,[n]taking off running like that.[n]"
   },
   {
    "id": "0002b5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "伊達先輩こそ、どこまで[n]走って行ってたんですか？[n]",
-   "en": ""
+   "en": "What about you, Date-senpai? How far did[n]you run?[n]"
   },
   {
    "id": "0002fc",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "ん？[n]どうした、少年。ケガでもしてるか？[n]",
-   "en": ""
+   "en": "Hm? What's the matter, kid? You hurt[n]somewhere?[n]"
   },
   {
    "id": "00033b",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "どれ見せてみろ。[n]",
-   "en": ""
+   "en": "C'mon, let me take a look.[n]"
   },
   {
    "id": "000363",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "あぁ、大丈夫だ。ほら、早くしろ。[n]",
-   "en": ""
+   "en": "Yeah, you're okay. Come on, make it quick.[n]"
   },
   {
    "id": "00039b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、戻ってきた。[n]みんな大丈夫だった？[n]",
-   "en": ""
+   "en": "Oh, they're back! Is everyone okay?[n]"
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ、その子は？[n]",
-   "en": ""
+   "en": "Huh? Who's that boy?[n]"
   },
   {
    "id": "000400",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "あぁ、獣に襲われてたんだ。[n]",
-   "en": ""
+   "en": "Yeah, a wild beast was after him.[n]"
   },
   {
    "id": "000432",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "プリティ・リトル・ガールが[n]見つけてくれて助かった。[n]",
-   "en": ""
+   "en": "Good thing this pretty little girl spotted him.[n]"
   },
   {
    "id": "00047d",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "それで、このボーイの村が[n]この近くにあるらしい。[n]",
-   "en": ""
+   "en": "Now, it seems this boy's village is somewhere[n]around here.[n]"
   },
   {
    "id": "0004c4",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "そこまで案内してくれるみたいだから、[n]とりあえずはそこまで移動だな。[n]",
-   "en": ""
+   "en": "He says he'll show us the way, so for now,[n]that's where we're headed.[n]"
   },
   {
    "id": "00051f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんで、通じてるんだろう。[n]ずっと日本語なのに・・・・[n]",
-   "en": ""
+   "en": "How can they possibly understand each[n]other? He has been speaking Japanese the[n]entire time...[n]"
   },
   {
    "id": "00056c",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "はは、おれはこの旅で知ったのさ。[n]",
-   "en": ""
+   "en": "Hah, there's something I learned on this[n]journey.[n]"
   },
   {
    "id": "0005a4",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "人の心と心はな、[n]ソウルでつながっているんだ。[n]",
-   "en": ""
+   "en": "One heart to another, baby, we're all[n]connected by soul.[n]"
   },
   {
    "id": "0005e9",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "ソウルさえあれば、オールオーケー！[n]",
-   "en": ""
+   "en": "Long as you've got soul, it's all okay![n]"
   },
   {
    "id": "000623",
@@ -195,385 +195,385 @@
    "kind": "dlg",
    "speaker": "lin",
    "jp": "とにかく、その子の村まで行くのね。[n]道を教えてもらえると助かるわね。[n]",
-   "en": ""
+   "en": "Anyway, we're off to the boy's village, right?[n]It'd be a big help if they could give us[n]directions.[n]"
   },
   {
    "id": "0006b0",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "帰れるのか・・・？[n]",
-   "en": ""
+   "en": "Will we ever get back...?[n]"
   },
   {
    "id": "0006da",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんで、その子が歩いてきた距離なのに[n]車で２時間もかかるのよ。[n]",
-   "en": ""
+   "en": "That kid walked here, so why does it take us[n]two hours by car!?[n]"
   },
   {
    "id": "00072f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "すっかり暗くなっちゃったね。[n]",
-   "en": ""
+   "en": "It's gotten completely dark, hasn't it?[n]"
   },
   {
    "id": "000763",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "うーん、偶然だったけど[n]ラッキーだったわね。[n]",
-   "en": ""
+   "en": "Mmm, it was pure chance, but weren't we[n]lucky?[n]"
   },
   {
    "id": "0007a6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ラッキー？[n]",
-   "en": ""
+   "en": "Lucky?[n]"
   },
   {
    "id": "0007c8",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "ん？なんでもないわよ。[n]",
-   "en": ""
+   "en": "Hm? Oh, it's nothing.[n]"
   },
   {
    "id": "0007f6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "よくいらっしゃいました。[n]",
-   "en": ""
+   "en": "Welcome. We are glad to have you here.[n]"
   },
   {
    "id": "000826",
    "kind": "dlg",
    "speaker": "son",
    "jp": "日本からのお客さんだと聞いています。[n]",
-   "en": ""
+   "en": "I am told that you are visitors from Japan.[n]"
   },
   {
    "id": "000862",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ！[n]日本語？なんで？[n]",
-   "en": ""
+   "en": "Whoa! Japanese? How come?[n]"
   },
   {
    "id": "00088f",
    "kind": "dlg",
    "speaker": "son",
    "jp": "昔、日本に留学したことがありまして。[n]",
-   "en": ""
+   "en": "I studied in Japan once, a long time ago.[n]"
   },
   {
    "id": "0008cb",
    "kind": "dlg",
    "speaker": "son",
    "jp": "戻ってからもガイドの仕事なども[n]しておりました。[n]",
-   "en": ""
+   "en": "After I returned, I also worked as a guide,[n]among other things.[n]"
   },
   {
    "id": "000912",
    "kind": "dlg",
    "speaker": "son",
    "jp": "今でも通じるようですね。[n]",
-   "en": ""
+   "en": "It seems that I can still make myself[n]understood.[n]"
   },
   {
    "id": "000942",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしたち、エアーズロックに[n]向かってたんですが・・・[n]",
-   "en": ""
+   "en": "We were on our way to Ayers Rock...[n]"
   },
   {
    "id": "00098f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "途中で道に迷ってしまったんです。[n]近くの街への道を教えてもらえますか？[n]",
-   "en": ""
+   "en": "But we got lost along the way. Could you tell[n]us how to get to the nearest town?[n]"
   },
   {
    "id": "0009ec",
    "kind": "dlg",
    "speaker": "son",
    "jp": "エアーズロック、[n]わたしらはウルルと呼んでおりますが[n]",
-   "en": ""
+   "en": "Ayers Rock. We ourselves call it Uluru.[n]"
   },
   {
    "id": "000a37",
    "kind": "dlg",
    "speaker": "son",
    "jp": "ならばここからも近い。[n]",
-   "en": ""
+   "en": "If that is where you are going, it is not far[n]from here.[n]"
   },
   {
    "id": "000a65",
    "kind": "dlg",
    "speaker": "son",
    "jp": "車ならば３０分といった所です。[n]",
-   "en": ""
+   "en": "By car, it is a matter of thirty minutes.[n]"
   },
   {
    "id": "000a9b",
    "kind": "dlg",
    "speaker": "son",
    "jp": "すでに夜も遅いですし、宿と食事を[n]ご用意しましょう。[n]",
-   "en": ""
+   "en": "The hour is already late. Let us prepare a[n]meal and a place for you to sleep.[n]"
   },
   {
    "id": "000ae6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "助けていただいた、お礼です。[n]",
-   "en": ""
+   "en": "It is our thanks to you for helping the boy.[n]"
   },
   {
    "id": "000b1a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ごはん？[n]うんうん、それ賛成！[n]",
-   "en": ""
+   "en": "Food? Yup, yup, I'm all for that![n]"
   },
   {
    "id": "000b4f",
    "kind": "dlg",
    "speaker": "son",
    "jp": "日本の方ですからね、[n]ウメボシもありますよ？[n]",
-   "en": ""
+   "en": "As you are from Japan, we also have pickled[n]plums, if you would like some.[n]"
   },
   {
    "id": "000b92",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、それは苦手だなぁー[n]",
-   "en": ""
+   "en": "Ooh, I'm not so big on those...[n]"
   },
   {
    "id": "000bc0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、満足、満足。[n]あれはオージービーフ？[n]",
-   "en": ""
+   "en": "Mmm, I'm so stuffed! Was that Aussie beef?[n]"
   },
   {
    "id": "000c03",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと量が多すぎて[n]お腹がもたれたかなぁ。[n]",
-   "en": ""
+   "en": "There was a bit too much of it. I guess it's[n]sitting kind of heavy in my stomach.[n]"
   },
   {
    "id": "000c46",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "きっちり全部食べるから。[n]",
-   "en": ""
+   "en": "That's 'cause you ate every last bite.[n]"
   },
   {
    "id": "000c76",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "しかたないでしょ。[n]",
-   "en": ""
+   "en": "Well, I can't help it![n]"
   },
   {
    "id": "000ca0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ご飯、残しちゃいけないって、[n]しつけられちゃってるんだもん。[n]",
-   "en": ""
+   "en": "I was brought up never to leave food on my[n]plate, you know?[n]"
   },
   {
    "id": "000cf3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "残すのってできないの。[n]",
-   "en": ""
+   "en": "I just can't leave any behind.[n]"
   },
   {
    "id": "000d21",
    "kind": "dlg",
    "speaker": "son",
    "jp": "満足いただけたようですね。[n]",
-   "en": ""
+   "en": "It seems that you have eaten well.[n]"
   },
   {
    "id": "000d53",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい、ありがとうございます。[n]いろいろと親切にしていただいて。[n]",
-   "en": ""
+   "en": "Yes, thank you very much. You've been so[n]kind to us.[n]"
   },
   {
    "id": "000da8",
    "kind": "dlg",
    "speaker": "son",
    "jp": "いえいえ。[n]ところで、ここはいかがですか？[n]",
-   "en": ""
+   "en": "Not at all. Tell me, how do you find this[n]place?[n]"
   },
   {
    "id": "000de9",
    "kind": "dlg",
    "speaker": "son",
    "jp": "電気は来てるとはいえ、村の外は[n]人の手の入らぬ場所です。[n]",
-   "en": ""
+   "en": "We do have electricity, but beyond the village[n]lies land untouched by human hands.[n]"
   },
   {
    "id": "000e38",
    "kind": "dlg",
    "speaker": "son",
    "jp": "わたしたちは、そこには多くの精霊が[n]住んでいると考えています。[n]",
-   "en": ""
+   "en": "We believe that a great many spirits make[n]their home out there.[n]"
   },
   {
    "id": "000e8d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:4:アニミズム]精霊信仰ですね。[n]",
-   "en": ""
+   "en": "Animism, in other words.[n]"
   },
   {
    "id": "000ec3",
    "kind": "dlg",
    "speaker": "son",
    "jp": "えぇ、あなた方、日本の方には[n]馴染みある考えではありませんか？[n]",
-   "en": ""
+   "en": "Yes. Is that not a familiar idea to you, who[n]come from Japan?[n]"
   },
   {
    "id": "000f18",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "えぇ、日本でも八百万の神・・[n]",
-   "en": ""
+   "en": "It is. In Japan, too, we speak of the eight[n]million gods...[n]"
   },
   {
    "id": "000f4c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "森羅万象あらゆるものに神が宿る。[n]という考えがあります。[n]",
-   "en": ""
+   "en": "The idea is that a god dwells in each and[n]every thing in creation.[n]"
   },
   {
    "id": "000f9b",
    "kind": "dlg",
    "speaker": "son",
    "jp": "えぇ、あなた方の国にも[n]多くの神が住んでいるように、[n]",
-   "en": ""
+   "en": "Yes. Just as many gods live in your country,[n]"
   },
   {
    "id": "000fe6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "この地には、[n]精霊たちがたくさん住んでいます。[n]",
-   "en": ""
+   "en": "so do a great many spirits live in this land.[n]"
   },
   {
    "id": "00102b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へぇー[n]",
-   "en": ""
+   "en": "Ooooh.[n]"
   },
   {
    "id": "001049",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "静かだから、耳を澄ませたら声が[n]聞こえるかもね。[n]",
-   "en": ""
+   "en": "It's so quiet, maybe we'd hear their voices if[n]we listened reeeal close.[n]"
   },
   {
    "id": "00108e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、[c:610100]。[n]腹ごなしの散歩か？[n]",
-   "en": ""
+   "en": "Hey, [c:610100]! Out walking off[n]your dinner?[n]"
   },
   {
    "id": "0010c7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "村の外へ出ると灯りがないから、[n]危ないぞ。[n]",
-   "en": ""
+   "en": "There's no lights once you leave the village,[n]so watch yourself, dude.[n]"
   },
   {
    "id": "001108",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さっき、村の外を見に行ったら灯りを[n]見失いそうになって危なかったんだ。[n]",
-   "en": ""
+   "en": "I went out for a look just now and nearly lost[n]sight of the lights. That was a close one, man.[n]"
   },
   {
    "id": "001165",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは。[n]",
-   "en": ""
+   "en": "Ha ha ha![n]"
   },
   {
    "id": "001185",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "0011af",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっと、村長さん。[n]ちょっと風に当たっていただけですよ。[n]",
-   "en": ""
+   "en": "Whoa, it's the village chief! We're just out[n]getting some air, sir.[n]"
   },
   {
    "id": "0011fe",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんでしょうか？[n]",
-   "en": ""
+   "en": "What can we do for you?[n]"
   },
   {
    "id": "001226",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "001285",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "0012d4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "占い師？[n]",
-   "en": ""
+   "en": "A fortune teller?[n]"
   },
   {
    "id": "0012f4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょっと面白そうだな。[n]行ってみようぜ、[c:610100]。[n]",
-   "en": ""
+   "en": "Hey, sounds kinda fun. C'mon,[n][c:610100], let's check it out![n]"
   },
   {
    "id": "00133b",
    "kind": "dlg",
    "speaker": "son",
    "jp": "まずは、あなたからです。[n]",
-   "en": ""
+   "en": "We shall begin with you.[n]"
   },
   {
    "id": "00136b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっと、おれか。[n]どれどれ・・・[n]",
-   "en": ""
+   "en": "Whoa, me first? Okay, let's see what we got...[n]"
   },
   {
    "id": "0013a2",
@@ -587,77 +587,77 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、伝統的な舞踊の精霊の守り[n]があると言っています。[n]",
-   "en": ""
+   "en": "She says that you are watched over by a spirit[n]of traditional dance.[n]"
   },
   {
    "id": "00142b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "舞踊かぁ。それっぽいかもね。[n]",
-   "en": ""
+   "en": "Dance, huh? Yeah, I could see that.[n]"
   },
   {
    "id": "00145f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "結崎家も源流は能の出だって聞いたこと[n]あるから当たってるのかなぁ。[n]",
-   "en": ""
+   "en": "I heard the Yuuzaki family started out in Noh[n]theater way back when, so maybe she's onto[n]something.[n]"
   },
   {
    "id": "0014b8",
    "kind": "dlg",
    "speaker": "son",
    "jp": "そして一族の期待を受け、その期待に[n]応えようとして苦難の道を歩んでいる[n]",
-   "en": ""
+   "en": "She also says that you bear the hopes of your[n]family, and that you walk a road of hardship[n]"
   },
   {
    "id": "001515",
    "kind": "dlg",
    "speaker": "son",
    "jp": "とも言っています。[n]",
-   "en": ""
+   "en": "as you strive to live up to them.[n]"
   },
   {
    "id": "00153f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーん。それは違うかなぁ。[n]",
-   "en": ""
+   "en": "Hmmm. Nah, don't think that's me.[n]"
   },
   {
    "id": "001571",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ、期待に応えられるとは[n]思ってないしなぁ。[n]",
-   "en": ""
+   "en": "I mean, I don't figure I can live up to[n]anybody's hopes anyway.[n]"
   },
   {
    "id": "0015b6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "外の期待ではなく、自分のやるべき事を[n]見いだすのが[r:2:かんよう]肝要だそうです。[n]",
-   "en": ""
+   "en": "What is essential, she says, is not what others[n]hope of you, but to find for yourself what you[n]must do.[n]"
   },
   {
    "id": "00161e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・・・そっかぁ。[n]",
-   "en": ""
+   "en": "......Huh. Is that right...[n]"
   },
   {
    "id": "00164c",
    "kind": "dlg",
    "speaker": "son",
    "jp": "次はあなたです。[n]",
-   "en": ""
+   "en": "You are next.[n]"
   },
   {
    "id": "001674",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、楽しみだな[c:610100]。[n]どういう結果だ？[n]",
-   "en": ""
+   "en": "Ooh, can't wait to hear yours,[n][c:610100]! So what's the verdict?[n]"
   },
   {
    "id": "0016b3",
@@ -671,182 +671,182 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょっとわくわくするな。[n]",
-   "en": ""
+   "en": "Man, I'm kinda getting excited here.[n]"
   },
   {
    "id": "00171f",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、非常に強い力をもった[n]精霊が宿っている。[n]",
-   "en": ""
+   "en": "A spirit of tremendous power dwells within[n]you.[n]"
   },
   {
    "id": "00176a",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": ""
+   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
   },
   {
    "id": "0017bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へぇ。[n]どういうやつなんだ？[n]",
-   "en": ""
+   "en": "Whoa. So what kinda guy is it?[n]"
   },
   {
    "id": "0017ee",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの魂は、[n]古い古い英雄のもので・・[n]",
-   "en": ""
+   "en": "Your soul is that of a hero from ancient,[n]ancient times...[n]"
   },
   {
    "id": "00182d",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かつて、精霊がその英雄と戦い、敗れ、[n]今はその英雄に仕えているそうです。[n]",
-   "en": ""
+   "en": "Long ago, the spirit fought that hero and was[n]defeated. Now, she says, it serves him.[n]"
   },
   {
    "id": "00188c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーん。英雄の魂とそれに従う精霊かぁ。[n]",
-   "en": ""
+   "en": "Hmm. The soul of a hero, and a spirit that[n]follows him, huh?[n]"
   },
   {
    "id": "0018ca",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ってことは、[c:610100]の魂神は[n]もったいぶっているってことか？[n]",
-   "en": ""
+   "en": "So, wait, [c:610100] does have a[n]tamagami, and it's just playing hard to get?[n]"
   },
   {
    "id": "00191b",
    "kind": "dlg",
    "speaker": "son",
    "jp": "たまがみ？[n]",
-   "en": ""
+   "en": "Tamagami?[n]"
   },
   {
    "id": "00193d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]あ、あぁ。こっちの話。[n]",
-   "en": ""
+   "en": "Huh? Oh, uh, never mind. Just talking to[n]myself.[n]"
   },
   {
    "id": "001970",
    "kind": "dlg",
    "speaker": "son",
    "jp": "占い師は、あなたは多くの人の運命をも[n]左右する道を進むと言っています。[n]",
-   "en": ""
+   "en": "The fortune teller says that you will walk a[n]path which sways the fates of many people.[n]"
   },
   {
    "id": "0019cd",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは、時に辛い選択だと。[n]",
-   "en": ""
+   "en": "At times, she says, it will mean a painful[n]choice.[n]"
   },
   {
    "id": "0019ff",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": ""
+   "en": "And yet to walk it is the path a hero must[n]take.[n]"
   },
   {
    "id": "001a44",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やぁ、[c:610200]。[n]何してるんだい？[n]",
-   "en": ""
+   "en": "Hello, [c:610200]. What are you[n]up to?[n]"
   },
   {
    "id": "001a7b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、僕は星を見ようと思ってね。[n]",
-   "en": ""
+   "en": "Ah, I thought I would do some stargazing.[n]"
   },
   {
    "id": "001ab3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "周りはまったく灯りがないから、[n]少し離れるととても小さな星まで[n]",
-   "en": ""
+   "en": "There are no lights whatsoever around here,[n]so if you walk just a little way off,[n]"
   },
   {
    "id": "001b08",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "良く見えるよ。[n]",
-   "en": ""
+   "en": "even the very faintest stars are clearly visible.[n]"
   },
   {
    "id": "001b2e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "東京じゃあ、決して見られない光景[n]だからね。[n]",
-   "en": ""
+   "en": "It is a sight one would never see in Tokyo,[n]after all.[n]"
   },
   {
    "id": "001b71",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "001b9b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、村長さん。[n]えぇ、なんでしょうか？[n]",
-   "en": ""
+   "en": "Ah, Chief. Yes, what can we do for you?[n]"
   },
   {
    "id": "001bd8",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "001c37",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "001c86",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "占い師？[n]",
-   "en": ""
+   "en": "A fortune teller?[n]"
   },
   {
    "id": "001ca6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕はそういうのは、ちょっと・・・[n]どうする、[c:610200]？[n]",
-   "en": ""
+   "en": "That sort of thing isn't quite my... What do[n]you think, [c:610200]?[n]"
   },
   {
    "id": "001cf1",
    "kind": "dlg",
    "speaker": "son",
    "jp": "まずは、あなたからです。[n]",
-   "en": ""
+   "en": "We shall begin with you.[n]"
   },
   {
    "id": "001d21",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え、僕は結構です・・・[n]",
-   "en": ""
+   "en": "Er, I'm quite all right, thank you...[n]"
   },
   {
    "id": "001d4f",
@@ -860,28 +860,28 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、古い貴族の精霊の守りが[n]あると言っています。[n]",
-   "en": ""
+   "en": "She says that you are watched over by the[n]spirit of a nobleman of old.[n]"
   },
   {
    "id": "001dd4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（やっぱり。[n]",
-   "en": ""
+   "en": "(I knew it.[n]"
   },
   {
    "id": "001df8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こういうのって、良いこと言うんだよ。[n]王子様とか、芸術家とか。）[n]",
-   "en": ""
+   "en": "They always tell you something flattering.[n]You were a prince, or an artist, and so on.)[n]"
   },
   {
    "id": "001e4f",
    "kind": "dlg",
    "speaker": "son",
    "jp": "その貴族は策略によりその地位を追われ[n]恨みの中で非業の死をとげたそうです。[n]",
-   "en": ""
+   "en": "That nobleman was driven from his position[n]by a plot, and died a cruel death, full of[n]bitterness.[n]"
   },
   {
    "id": "001eb0",
@@ -895,35 +895,35 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたは、自らの力を認められることを[n]強く望んでいますが[n]",
-   "en": ""
+   "en": "You long deeply for your power to be[n]recognized.[n]"
   },
   {
    "id": "001f33",
    "kind": "dlg",
    "speaker": "son",
    "jp": "力を得ることと、それを認められる事を[n]取り違えてはならないと言っています。[n]",
-   "en": ""
+   "en": "But she says you must not confuse gaining[n]power with having it recognized.[n]"
   },
   {
    "id": "001f94",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どうかな。自分の事は自分では[n]分かりにくいからね。[n]",
-   "en": ""
+   "en": "I wonder. One's own self is a difficult thing to[n]understand, after all.[n]"
   },
   {
    "id": "001fdd",
    "kind": "dlg",
    "speaker": "son",
    "jp": "次はあなたです。[n]",
-   "en": ""
+   "en": "You are next.[n]"
   },
   {
    "id": "002005",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]はなんだ？[n]どこぞの王様か？[n]",
-   "en": ""
+   "en": "And what will you be, [c:610200]?[n]The king of some faraway land?[n]"
   },
   {
    "id": "00203b",
@@ -937,175 +937,175 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの魂は古い古い英雄のもの。[n]",
-   "en": ""
+   "en": "Your soul is that of a hero from ancient,[n]ancient times.[n]"
   },
   {
    "id": "0020af",
    "kind": "dlg",
    "speaker": "son",
    "jp": "そして、あなたには、非常に強い力を[n]持った精霊が宿っている。[n]",
-   "en": ""
+   "en": "And within you dwells a spirit of tremendous[n]power.[n]"
   },
   {
    "id": "002102",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、[n]あなた自身の力の源にもなっている。[n]",
-   "en": ""
+   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
   },
   {
    "id": "002153",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "英雄か。大きく出たなぁ。[n]",
-   "en": ""
+   "en": "A hero, is it? She certainly doesn't think[n]small.[n]"
   },
   {
    "id": "002183",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かつて、精霊がその英雄と戦い、敗れ、[n]今はその英雄に仕えているそうです。[n]",
-   "en": ""
+   "en": "Long ago, the spirit fought that hero and was[n]defeated. Now, she says, it serves him.[n]"
   },
   {
    "id": "0021e2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "英雄と怪物の戦いってのは[n]神話の基本モチーフだからね。[n]",
-   "en": ""
+   "en": "A hero battling a monster is one of the basic[n]motifs of mythology, you see.[n]"
   },
   {
    "id": "00222f",
    "kind": "dlg",
    "speaker": "son",
    "jp": "占い師は、あなたは多くの人の運命をも[n]左右する道を進むと言っています。[n]",
-   "en": ""
+   "en": "The fortune teller says that you will walk a[n]path which sways the fates of many people.[n]"
   },
   {
    "id": "00228c",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは、時に辛い選択だと。[n]",
-   "en": ""
+   "en": "At times, she says, it will mean a painful[n]choice.[n]"
   },
   {
    "id": "0022be",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": ""
+   "en": "And yet to walk it is the path a hero must[n]take.[n]"
   },
   {
    "id": "002303",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]。[n]みんなのところにいたんじゃないの？[n]",
-   "en": ""
+   "en": "Oh, [c:610f00]. Weren't you with[n]everyone else?[n]"
   },
   {
    "id": "00234a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし？[n]",
-   "en": ""
+   "en": "Me?[n]"
   },
   {
    "id": "00236a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしは、デジカメで[n]写真撮っておこうと思ったんだけど、[n]",
-   "en": ""
+   "en": "I thought I'd take some pictures with my[n]digital camera, you know,[n]"
   },
   {
    "id": "0023b9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "周り本当に真っ暗だから、[n]ストロボだけでどれだけ写ってるかなぁ。[n]",
-   "en": ""
+   "en": "but it's really pitch-black out here. I wonder[n]how much will show up with just the flash.[n]"
   },
   {
    "id": "002410",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、写真撮るより[n]星空見上げたり、風にあたったり、[n]",
-   "en": ""
+   "en": "But you know, instead of taking pictures,[n]maybe it's nicer to look up at the stars, feel[n]the wind,[n]"
   },
   {
    "id": "00245b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "森の声に耳を傾けたりした方が、[n]良いかもしれないね。[n]",
-   "en": ""
+   "en": "and listen to the voice of the forest.[n]"
   },
   {
    "id": "0024a6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これは写真じゃわからないよ。[n]",
-   "en": ""
+   "en": "You could never get this across in a picture.[n]"
   },
   {
    "id": "0024da",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "002504",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、はい、村長さん。[n]何かご用ですか？[n]",
-   "en": ""
+   "en": "Oh, yes, Chief? Did you need something?[n]"
   },
   {
    "id": "002541",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "0025a0",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "0025ef",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、占い師？[n]面白そう。[n]",
-   "en": ""
+   "en": "Oh, a fortune teller? That sounds fun![n]"
   },
   {
    "id": "00261e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ね、見てもらおうよ[c:610f00]。[n]",
-   "en": ""
+   "en": "Hey, let's have her tell ours,[n][c:610f00]![n]"
   },
   {
    "id": "002650",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだか、本格的な感じね。[n]",
-   "en": ""
+   "en": "Wow, this feels like the real thing, doesn't it?[n]"
   },
   {
    "id": "002682",
    "kind": "dlg",
    "speaker": "son",
    "jp": "まずは、あなたからです。[n]",
-   "en": ""
+   "en": "We shall begin with you.[n]"
   },
   {
    "id": "0026b2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、はい。[n]",
-   "en": ""
+   "en": "Oh, okay.[n]"
   },
   {
    "id": "0026d4",
@@ -1119,56 +1119,56 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、良き妻として夫を支え、[n]",
-   "en": ""
+   "en": "She says that you are watched over by a[n]goddess, who supported her husband as a[n]good wife,[n]"
   },
   {
    "id": "002744",
    "kind": "dlg",
    "speaker": "son",
    "jp": "最後は水に入りて夫を守った、[n]女神の守りがあると言っています。[n]",
-   "en": ""
+   "en": "and who, in the end, went into the water to[n]protect him.[n]"
   },
   {
    "id": "002799",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "女神かぁ…なんか、ちょっと照れるなぁ。[n]でも、最後は入水自殺？[n]",
-   "en": ""
+   "en": "A goddess, huh... That's kind of embarrassing.[n]But wait, she drowned herself in the end?[n]"
   },
   {
    "id": "0027ee",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、多くの人に安らぎを与える[n]道が開けています。[n]",
-   "en": ""
+   "en": "A path lies open to you, one that will bring[n]peace to many people.[n]"
   },
   {
    "id": "00283d",
    "kind": "dlg",
    "speaker": "son",
    "jp": "その道を進む事をためらわぬように。[n]",
-   "en": ""
+   "en": "Do not hesitate to follow it.[n]"
   },
   {
    "id": "002877",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "I won't.[n]"
   },
   {
    "id": "002895",
    "kind": "dlg",
    "speaker": "son",
    "jp": "次はあなたです。[n]",
-   "en": ""
+   "en": "You are next.[n]"
   },
   {
    "id": "0028bd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、どうかな。[n]",
-   "en": ""
+   "en": "I wonder what you'll get,[n][c:610f00].[n]"
   },
   {
    "id": "0028e6",
@@ -1182,203 +1182,203 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、非常に強い力をもった[n]精霊が宿っている。[n]",
-   "en": ""
+   "en": "A spirit of tremendous power dwells within[n]you.[n]"
   },
   {
    "id": "00296d",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": ""
+   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
   },
   {
    "id": "0029be",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わ、なんかすごいねぇ。[n]",
-   "en": ""
+   "en": "Wow, that sounds kind of amazing.[n]"
   },
   {
    "id": "0029ec",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの魂は、[n]古い古い英雄のもので・・[n]",
-   "en": ""
+   "en": "Your soul is that of a hero from ancient,[n]ancient times...[n]"
   },
   {
    "id": "002a2b",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かつて、精霊がその英雄と戦い、敗れ、[n]今はその英雄に仕えているそうです。[n]",
-   "en": ""
+   "en": "Long ago, the spirit fought that hero and was[n]defeated. Now, she says, it serves him.[n]"
   },
   {
    "id": "002a8a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふーん、英雄かぁ。[n]スゴイなぁ。[n]",
-   "en": ""
+   "en": "Hmm, a hero, huh? That's really something.[n]"
   },
   {
    "id": "002ac1",
    "kind": "dlg",
    "speaker": "son",
    "jp": "その英雄とあなたを守る女神は[n]近しい関係にあったと言っています。[n]",
-   "en": ""
+   "en": "She says that this hero and the goddess who[n]watches over you were very close to each[n]other.[n]"
   },
   {
    "id": "002b18",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、ほ、本当に？[n]",
-   "en": ""
+   "en": "Huh? R-Really?[n]"
   },
   {
    "id": "002b40",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "前世の因縁とか、だったりして。[n]",
-   "en": ""
+   "en": "Maybe we've got a bond from a past life or[n]something, you know?[n]"
   },
   {
    "id": "002b76",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かもしれませんね。[n]",
-   "en": ""
+   "en": "Perhaps you do.[n]"
   },
   {
    "id": "002ba0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ま、まさかぁ・・・[n]",
-   "en": ""
+   "en": "N-No, that couldn't be...[n]"
   },
   {
    "id": "002bca",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]の続きをお願いします。[n]",
-   "en": ""
+   "en": "Oh, please go on with the rest for[n][c:610f00].[n]"
   },
   {
    "id": "002c02",
    "kind": "dlg",
    "speaker": "son",
    "jp": "占い師は、あなたは多くの人の運命をも[n]左右する道を進むと言っています。[n]",
-   "en": ""
+   "en": "The fortune teller says that you will walk a[n]path which sways the fates of many people.[n]"
   },
   {
    "id": "002c5f",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは、時に辛い選択だと。[n]",
-   "en": ""
+   "en": "At times, she says, it will mean a painful[n]choice.[n]"
   },
   {
    "id": "002c91",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": ""
+   "en": "And yet to walk it is the path a hero must[n]take.[n]"
   },
   {
    "id": "002cd6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あら、[c:610300]。[n]",
-   "en": ""
+   "en": "Oh. [c:610300].[n]"
   },
   {
    "id": "002cfc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "みんなの所にいたんじゃないの？[n]",
-   "en": ""
+   "en": "Weren't you with the others?[n]"
   },
   {
    "id": "002d32",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは、ちょっと一人になりたくて。[n]",
-   "en": ""
+   "en": "I just wanted to be alone for a bit.[n]"
   },
   {
    "id": "002d6e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ずっとみんなと一緒だったからね。[n]",
-   "en": ""
+   "en": "I've been stuck with everybody this whole[n]time.[n]"
   },
   {
    "id": "002da6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、別にいいわよ。[n]ここにいても。[n]",
-   "en": ""
+   "en": "Oh, I don't mind. You can stay if you want.[n]"
   },
   {
    "id": "002ddf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そのつもりだったんだけど、[n]あんたが来ちゃったからね。[n]",
-   "en": ""
+   "en": "That was the plan, but then you had to show[n]up.[n]"
   },
   {
    "id": "002e2c",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "002e56",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "002e74",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "002ed3",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "002f22",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "占い？[n]",
-   "en": ""
+   "en": "Fortune-telling?[n]"
   },
   {
    "id": "002f40",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしはそういうの興味ないけど[n]どうする、[c:610300]？[n]",
-   "en": ""
+   "en": "I'm not into that stuff. What about you,[n][c:610300]?[n]"
   },
   {
    "id": "002f89",
    "kind": "dlg",
    "speaker": "son",
    "jp": "まずは、あなたからです。[n]",
-   "en": ""
+   "en": "We shall begin with you.[n]"
   },
   {
    "id": "002fb9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え、わたしは付き添いで・・・[n]",
-   "en": ""
+   "en": "Huh? No, I'm just here to keep him company...[n]"
   },
   {
    "id": "002fed",
@@ -1392,84 +1392,84 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、守護者の精霊の守りがある[n]と言っています。[n]",
-   "en": ""
+   "en": "She says that you are watched over by the[n]spirit of a guardian.[n]"
   },
   {
    "id": "003070",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "守護者？[n]",
-   "en": ""
+   "en": "A guardian?[n]"
   },
   {
    "id": "003090",
    "kind": "dlg",
    "speaker": "son",
    "jp": "えぇ、迫害を受けた神を信じる者たちを[n]導き、守った者の魂が宿っていると。[n]",
-   "en": ""
+   "en": "Yes. In you dwells the soul of one who guided[n]and protected believers in a persecuted god.[n]"
   },
   {
    "id": "0030ef",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん・・・・・・・[n]",
-   "en": ""
+   "en": "Hmm.......[n]"
   },
   {
    "id": "00311b",
    "kind": "dlg",
    "speaker": "son",
    "jp": "そういったことに心あたりでも？[n]",
-   "en": ""
+   "en": "Does that call something to mind?[n]"
   },
   {
    "id": "003151",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、ないわよ。[n]",
-   "en": ""
+   "en": "N-No, it doesn't.[n]"
   },
   {
    "id": "003177",
    "kind": "dlg",
    "speaker": "son",
    "jp": "そうですか。あなたは、多くの人々を[n]守る道をたどります。[n]",
-   "en": ""
+   "en": "I see. The path you follow is one of protecting[n]many people.[n]"
   },
   {
    "id": "0031c6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、そのために自らの身をも[n]投げ出すべきではないと言っています。[n]",
-   "en": ""
+   "en": "But she says that you should not throw away[n]your own self for their sake.[n]"
   },
   {
    "id": "003221",
    "kind": "dlg",
    "speaker": "son",
    "jp": "他の人々を想うように、自分自身も[n]大切にすべきだと。[n]",
-   "en": ""
+   "en": "Just as you care for others, you should also[n]treasure yourself.[n]"
   },
   {
    "id": "00326c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういうつもりは、ないけど・・・[n]",
-   "en": ""
+   "en": "It's not like I'm trying to do that...[n]"
   },
   {
    "id": "0032a4",
    "kind": "dlg",
    "speaker": "son",
    "jp": "次はあなたです。[n]",
-   "en": ""
+   "en": "You are next.[n]"
   },
   {
    "id": "0032cc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]はどうかな。[n]",
-   "en": ""
+   "en": "So what's yours, [c:610300]?[n]"
   },
   {
    "id": "0032f3",
@@ -1483,168 +1483,168 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、非常に強い力をもった[n]精霊が宿っている。[n]",
-   "en": ""
+   "en": "A spirit of tremendous power dwells within[n]you.[n]"
   },
   {
    "id": "00337a",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": ""
+   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
   },
   {
    "id": "0033cb",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの魂は、[n]古い古い英雄のもので・・[n]",
-   "en": ""
+   "en": "Your soul is that of a hero from ancient,[n]ancient times...[n]"
   },
   {
    "id": "00340a",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かつて、精霊がその英雄と戦い、敗れ、[n]今はその英雄に仕えているそうです。[n]",
-   "en": ""
+   "en": "Long ago, the spirit fought that hero and was[n]defeated. Now, she says, it serves him.[n]"
   },
   {
    "id": "003469",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん、英雄とそれに従う精霊ねぇ。[n]",
-   "en": ""
+   "en": "Hmm. A hero and the spirit that serves him,[n]huh.[n]"
   },
   {
    "id": "0034a3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そのわりには、魂神は現れないみたい[n]だけど。[n]",
-   "en": ""
+   "en": "For all that, his tamagami sure doesn't seem[n]to be showing up.[n]"
   },
   {
    "id": "0034e6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "たまがみ？[n]",
-   "en": ""
+   "en": "Tamagami?[n]"
   },
   {
    "id": "003508",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え？[n]あ、いえ、なんでもないです。[n]",
-   "en": ""
+   "en": "Huh? Oh, no. It's nothing.[n]"
   },
   {
    "id": "003541",
    "kind": "dlg",
    "speaker": "son",
    "jp": "占い師は、あなたは多くの人の運命をも[n]左右する道を進むと言っています。[n]",
-   "en": ""
+   "en": "The fortune teller says that you will walk a[n]path which sways the fates of many people.[n]"
   },
   {
    "id": "00359e",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは、時に辛い選択だと。[n]",
-   "en": ""
+   "en": "At times, she says, it will mean a painful[n]choice.[n]"
   },
   {
    "id": "0035d0",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": ""
+   "en": "And yet to walk it is the path a hero must[n]take.[n]"
   },
   {
    "id": "003615",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、[c:610600]。[n]どうしたの？[n]",
-   "en": ""
+   "en": "Oh, [c:610600]! What's up?[n]"
   },
   {
    "id": "003646",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光はねぇー虫さんとかの声聞いてたの。[n]ほらほら。[n]",
-   "en": ""
+   "en": "Hikaru's been listening to the voices of all the[n]little bugs! Listen, listen![n]"
   },
   {
    "id": "00368d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、スゴイよねぇ。[n]こんなの聞いたことないよ。[n]",
-   "en": ""
+   "en": "Isn't it amaaazing? I've never heard anything[n]like it![n]"
   },
   {
    "id": "0036d2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]の天照郷じゃこんな感じ？[n]蛙の声でいっぱい？[n]",
-   "en": ""
+   "en": "Hey, [c:610600], is it like this[n]back in Tenshou Village? Frogs croaking all[n]over the place?[n]"
   },
   {
    "id": "003718",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "003742",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーい、なんですか？[n]",
-   "en": ""
+   "en": "Yeees? What is it?[n]"
   },
   {
    "id": "00376e",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "0037cd",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "00381c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、占い？[n]すっごーい、行こう行こう。[n]",
-   "en": ""
+   "en": "Ooh, fortune-telling? That's sooo cool! Let's[n]go, let's go![n]"
   },
   {
    "id": "003859",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、[c:610600]！[n]",
-   "en": ""
+   "en": "Right, [c:610600]?[n]"
   },
   {
    "id": "00387d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わくわくわくわく。[n]",
-   "en": ""
+   "en": "Excited, excited, excited![n]"
   },
   {
    "id": "0038a7",
    "kind": "dlg",
    "speaker": "son",
    "jp": "まずは、あなたからです。[n]",
-   "en": ""
+   "en": "We shall begin with you.[n]"
   },
   {
    "id": "0038d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、は、はい！[n]",
-   "en": ""
+   "en": "Wah! Y-Yes, ma'am![n]"
   },
   {
    "id": "0038fd",
@@ -1658,70 +1658,70 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、弓を持った戦士の精霊の[n]守りがあると言っています。[n]",
-   "en": ""
+   "en": "She says that you are watched over by the[n]spirit of a warrior with a bow.[n]"
   },
   {
    "id": "003988",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "すっごーい、弓を持った戦士か。[n]格好良いかも！[n]",
-   "en": ""
+   "en": "Wooow, a warrior with a bow! That's pretty[n]cool, right?[n]"
   },
   {
    "id": "0039cd",
    "kind": "dlg",
    "speaker": "son",
    "jp": "その戦士は街に現れた怪物を撃ち倒した[n]高名な戦士だそうですよ。[n]",
-   "en": ""
+   "en": "A renowned warrior, it seems, who shot down[n]a monster that had appeared in the city.[n]"
   },
   {
    "id": "003a22",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "本当に？[n]やったぁ！！[n]",
-   "en": ""
+   "en": "Really!? Yaaay!![n]"
   },
   {
    "id": "003a4f",
    "kind": "dlg",
    "speaker": "son",
    "jp": "そして、あなたは仲間思いの人のよう[n]ですね。[n]",
-   "en": ""
+   "en": "And it seems that you care a great deal for[n]your friends.[n]"
   },
   {
    "id": "003a92",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そうだねぇ。[n]だってみんなのこと好きだしー[n]",
-   "en": ""
+   "en": "Yeah, I guess I do! I mean, I looove[n]everybody![n]"
   },
   {
    "id": "003ad3",
    "kind": "dlg",
    "speaker": "son",
    "jp": "ただ、そのために頑張りすぎないように[n]とのことです。[n]",
-   "en": ""
+   "en": "Only, she says that you should take care not[n]to push yourself too hard for their sake.[n]"
   },
   {
    "id": "003b1e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーい、わかりましたー[n]",
-   "en": ""
+   "en": "Okaaay, got iiit![n]"
   },
   {
    "id": "003b4c",
    "kind": "dlg",
    "speaker": "son",
    "jp": "次はあなたです。[n]",
-   "en": ""
+   "en": "You are next.[n]"
   },
   {
    "id": "003b74",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お、[c:610600]の番だ。[n]わくわくわくわく。[n]",
-   "en": ""
+   "en": "Ooh, it's your turn, [c:610600]![n]Excited, excited, excited![n]"
   },
   {
    "id": "003bb1",
@@ -1735,70 +1735,70 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、非常に強い力をもった[n]精霊が宿っている。[n]",
-   "en": ""
+   "en": "A spirit of tremendous power dwells within[n]you.[n]"
   },
   {
    "id": "003c38",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": ""
+   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
   },
   {
    "id": "003c89",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おー、なんかスゴイっぽいよ。[n]",
-   "en": ""
+   "en": "Ooooh, that sounds kinda amazing![n]"
   },
   {
    "id": "003cbd",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの魂は、[n]古い古い英雄のもので・・[n]",
-   "en": ""
+   "en": "Your soul is that of a hero from ancient,[n]ancient times...[n]"
   },
   {
    "id": "003cfc",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かつて、精霊がその英雄と戦い、敗れ、[n]今はその英雄に仕えているそうです。[n]",
-   "en": ""
+   "en": "Long ago, the spirit fought that hero and was[n]defeated. Now, she says, it serves him.[n]"
   },
   {
    "id": "003d5b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "英雄かぁ、格好良いー！[n]いいなぁー[c:610600]。[n]",
-   "en": ""
+   "en": "A hero! That's so cooool! No fair,[n][c:610600], I'm sooo jealous![n]"
   },
   {
    "id": "003d9c",
    "kind": "dlg",
    "speaker": "son",
    "jp": "占い師は、あなたは多くの人の運命をも[n]左右する道を進むと言っています。[n]",
-   "en": ""
+   "en": "The fortune teller says that you will walk a[n]path which sways the fates of many people.[n]"
   },
   {
    "id": "003df9",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは、時に辛い選択だと。[n]",
-   "en": ""
+   "en": "At times, she says, it will mean a painful[n]choice.[n]"
   },
   {
    "id": "003e2b",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": ""
+   "en": "And yet to walk it is the path a hero must[n]take.[n]"
   },
   {
    "id": "003e70",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]か。[n]",
-   "en": ""
+   "en": "[c:610400]. It's you.[n]"
   },
   {
    "id": "003e8f",
@@ -1812,7 +1812,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "何か用か？[n]",
-   "en": ""
+   "en": "You want something?[n]"
   },
   {
    "id": "003ee7",
@@ -1826,77 +1826,77 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "勝手にこんなところまで連れてこられて[n]迷惑だと思っていたが・・・[n]",
-   "en": ""
+   "en": "Dragged all the way out here without a say in[n]it. I thought it was nothing but a nuisance...[n]"
   },
   {
    "id": "003f74",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "悪くなかったかもしれない。[n]星が美しい。[n]",
-   "en": ""
+   "en": "Perhaps it wasn't so bad. The stars are[n]beautiful.[n]"
   },
   {
    "id": "003fb3",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "降るような星空というのは[n]コレを言うのだろう。[n]",
-   "en": ""
+   "en": "A sky raining stars. This must be what they[n]mean by it.[n]"
   },
   {
    "id": "003ff8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こんな風景が見られた事…[n]",
-   "en": ""
+   "en": "That I got to see a sight like this...[n]"
   },
   {
    "id": "004028",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あの二人に感謝することにしよう。[n]",
-   "en": ""
+   "en": "For that, I'll thank those two.[n]"
   },
   {
    "id": "004060",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "00408a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "なにか？[n]",
-   "en": ""
+   "en": "What is it?[n]"
   },
   {
    "id": "0040aa",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "004109",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "004158",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "占い師？[n]",
-   "en": ""
+   "en": "A fortune teller?[n]"
   },
   {
    "id": "004178",
    "kind": "dlg",
    "speaker": "son",
    "jp": "まずは、あなたからです。[n]",
-   "en": ""
+   "en": "We shall begin with you.[n]"
   },
   {
    "id": "0041a8",
@@ -1917,21 +1917,21 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、剣を持った戦士の精霊の[n]守りがあると言っています。[n]",
-   "en": ""
+   "en": "She says that you are watched over by the[n]spirit of a warrior with a sword.[n]"
   },
   {
    "id": "004259",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。[n]",
-   "en": ""
+   "en": "Hmph.[n]"
   },
   {
    "id": "004277",
    "kind": "dlg",
    "speaker": "son",
    "jp": "その戦士は、サムライの魂を持ち、[n]最期は戦いの中で死んだ真の戦士だと。[n]",
-   "en": ""
+   "en": "That warrior had the soul of a samurai. A true[n]warrior, who met his end in battle.[n]"
   },
   {
    "id": "0042d4",
@@ -1945,42 +1945,42 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "そして、あなたの心には大きな闇が[n]宿っていると言っています。[n]",
-   "en": ""
+   "en": "And she says that a great darkness dwells in[n]your heart.[n]"
   },
   {
    "id": "004351",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "闇か。[n]",
-   "en": ""
+   "en": "Darkness.[n]"
   },
   {
    "id": "00436f",
    "kind": "dlg",
    "speaker": "son",
    "jp": "だが、その闇は時にあなたの力にも[n]なっていると。[n]",
-   "en": ""
+   "en": "Yet at times, that darkness also becomes your[n]strength.[n]"
   },
   {
    "id": "0043b6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "ですからその闇と自分自身とのバランス[n]を取ることが[r:2:かんよう]肝要だと言っています。[n]",
-   "en": ""
+   "en": "And so, she says, it is essential that you keep[n]a balance between that darkness and yourself.[n]"
   },
   {
    "id": "004424",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん・・・・覚えておくことにする。[n]",
-   "en": ""
+   "en": "Hmph.... I'll keep it in mind.[n]"
   },
   {
    "id": "00445e",
    "kind": "dlg",
    "speaker": "son",
    "jp": "次はあなたです。[n]",
-   "en": ""
+   "en": "You are next.[n]"
   },
   {
    "id": "004486",
@@ -1994,154 +1994,154 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、非常に強い力をもった[n]精霊が宿っている。[n]",
-   "en": ""
+   "en": "A spirit of tremendous power dwells within[n]you.[n]"
   },
   {
    "id": "00450d",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": ""
+   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
   },
   {
    "id": "00455e",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの魂は、[n]古い古い英雄のもので・・[n]",
-   "en": ""
+   "en": "Your soul is that of a hero from ancient,[n]ancient times...[n]"
   },
   {
    "id": "00459d",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かつて、精霊がその英雄と戦い、敗れ、[n]今はその英雄に仕えているそうです。[n]",
-   "en": ""
+   "en": "Long ago, the spirit fought that hero and was[n]defeated. Now, she says, it serves him.[n]"
   },
   {
    "id": "0045fc",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなた方は、同じく戦いの中に身を[n]置きながら全く別の存在だそうです。[n]",
-   "en": ""
+   "en": "She says that although you both live in the[n]midst of battle, you are entirely different[n]beings.[n]"
   },
   {
    "id": "004657",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だろうな。[n]",
-   "en": ""
+   "en": "I'd imagine so.[n]"
   },
   {
    "id": "004679",
    "kind": "dlg",
    "speaker": "son",
    "jp": "ですが、その存在をお互いに認め合う[n]日がいずれくると。[n]",
-   "en": ""
+   "en": "But the day will come, in time, when each of[n]you accepts what the other is.[n]"
   },
   {
    "id": "0046c6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "そして、それがあなた方をさらに強く[n]すると言っております。[n]",
-   "en": ""
+   "en": "And that, she says, will make you both[n]stronger still.[n]"
   },
   {
    "id": "004717",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、[c:610800]、ですよね。[n]ど・・・どうかしましたか？[n]",
-   "en": ""
+   "en": "Ah, you are [c:610800], is that[n]right? I-Is... Is something the matter?[n]"
   },
   {
    "id": "004760",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・あの・・・・[n]言おうと思ってたんですけど・・・[n]",
-   "en": ""
+   "en": "U-Um... There is something I have been[n]meaning to say...[n]"
   },
   {
    "id": "0047ab",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あの時、助けてくれて[n]ありがとうございました・・・[n]",
-   "en": ""
+   "en": "Thank you very much for saving me that[n]time...[n]"
   },
   {
    "id": "0047f4",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・あの・・・・・・・[n]もし、一人になりたいようでしたら・・[n]",
-   "en": ""
+   "en": "U-Um....... If you would like to be alone...[n]"
   },
   {
    "id": "00484b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・むこうへ行きますけど・・・[n]",
-   "en": ""
+   "en": "I... I can go somewhere else...[n]"
   },
   {
    "id": "004887",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "0048b1",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "きゃ！[n]",
-   "en": ""
+   "en": "Eek![n]"
   },
   {
    "id": "0048cf",
    "kind": "dlg",
    "speaker": "son",
    "jp": "これは失礼。[n]おどかしてしまったようですね。[n]",
-   "en": ""
+   "en": "Do forgive me. It seems that I startled you.[n]"
   },
   {
    "id": "004912",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、ごめんなさい。[n]なんですか？[n]",
-   "en": ""
+   "en": "Oh, I am sorry. What is it?[n]"
   },
   {
    "id": "004949",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "0049a8",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "0049f7",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え？あ、はい。[n]良いですよね、[c:610800]。[n]",
-   "en": ""
+   "en": "Huh? Oh, yes. That would be all right, would[n]it not, [c:610800]?[n]"
   },
   {
    "id": "004a34",
    "kind": "dlg",
    "speaker": "son",
    "jp": "まずは、あなたからです。[n]",
-   "en": ""
+   "en": "We shall begin with you.[n]"
   },
   {
    "id": "004a64",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "は、はい。[n]",
-   "en": ""
+   "en": "Y-Yes.[n]"
   },
   {
    "id": "004a86",
@@ -2155,14 +2155,14 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "占い師が非常に不思議がっています。[n]",
-   "en": ""
+   "en": "The fortune teller finds this most mysterious.[n]"
   },
   {
    "id": "004af6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたはまるで、[n]あなた自身が精霊のようだと。[n]",
-   "en": ""
+   "en": "It is, she says, as though you yourself were a[n]spirit.[n]"
   },
   {
    "id": "004b3b",
@@ -2176,63 +2176,63 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "ですが、その心は非常に人間的であると。[n]",
-   "en": ""
+   "en": "And yet your heart is very human.[n]"
   },
   {
    "id": "004b93",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたは、とてもユニークな存在だと[n]言っています。[n]",
-   "en": ""
+   "en": "She says that you are a most unique being.[n]"
   },
   {
    "id": "004bdc",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "心は・・そ、そうですか。[n]",
-   "en": ""
+   "en": "My heart is... I-I see.[n]"
   },
   {
    "id": "004c0c",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの行く道は、多くの未来に通じて[n]いますが、楽なものではありません。[n]",
-   "en": ""
+   "en": "The path you walk leads to many futures, but[n]it is not an easy one.[n]"
   },
   {
    "id": "004c6b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "004c89",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも、楽な道が必ずしも良い道とは[n]思いません。[n]",
-   "en": ""
+   "en": "But I do not think that an easy path is always[n]a good one.[n]"
   },
   {
    "id": "004cce",
    "kind": "dlg",
    "speaker": "son",
    "jp": "そうですね。[n]すばらしい、心のあり方だと思います。[n]",
-   "en": ""
+   "en": "Indeed. I think that is a wonderful way for a[n]heart to be.[n]"
   },
   {
    "id": "004d17",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "004d35",
    "kind": "dlg",
    "speaker": "son",
    "jp": "次はあなたです。[n]",
-   "en": ""
+   "en": "You are next.[n]"
   },
   {
    "id": "004d5d",
@@ -2246,322 +2246,322 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "なんだか、ちょっとドキドキしますね。[n]",
-   "en": ""
+   "en": "My heart is beating a little fast.[n]"
   },
   {
    "id": "004dd5",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、非常に強い力をもった[n]精霊が宿っている。[n]",
-   "en": ""
+   "en": "A spirit of tremendous power dwells within[n]you.[n]"
   },
   {
    "id": "004e20",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": ""
+   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
   },
   {
    "id": "004e71",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの魂は、[n]古い古い英雄のもので・・[n]",
-   "en": ""
+   "en": "Your soul is that of a hero from ancient,[n]ancient times...[n]"
   },
   {
    "id": "004eb0",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かつて、精霊がその英雄と戦い、敗れ、[n]今はその英雄に仕えているそうです。[n]",
-   "en": ""
+   "en": "Long ago, the spirit fought that hero and was[n]defeated. Now, she says, it serves him.[n]"
   },
   {
    "id": "004f0f",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "なんか、スゴイですね・・・[n]",
-   "en": ""
+   "en": "That is... really amazing...[n]"
   },
   {
    "id": "004f41",
    "kind": "dlg",
    "speaker": "son",
    "jp": "占い師は、あなたは多くの人の運命をも[n]左右する道を進むと言っています。[n]",
-   "en": ""
+   "en": "The fortune teller says that you will walk a[n]path which sways the fates of many people.[n]"
   },
   {
    "id": "004f9e",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは、時に辛い選択だと。[n]",
-   "en": ""
+   "en": "At times, she says, it will mean a painful[n]choice.[n]"
   },
   {
    "id": "004fd0",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": ""
+   "en": "And yet to walk it is the path a hero must[n]take.[n]"
   },
   {
    "id": "005015",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "おう、少年。[n]どうしたぁ？[n]",
-   "en": ""
+   "en": "Hey there, boy. What's uuup?[n]"
   },
   {
    "id": "005046",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "どうだ、来てよかっただろう。[n]",
-   "en": ""
+   "en": "Well? Glad you came, aren't you, baby?[n]"
   },
   {
    "id": "00507a",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "この大自然。[n]夜には満天の星空。[n]",
-   "en": ""
+   "en": "The great outdoors! And at night, a sky[n]chock-full of stars.[n]"
   },
   {
    "id": "0050b1",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "人間が一回り大きくなって帰ることが[n]できるってもんだ。[n]",
-   "en": ""
+   "en": "This is the kind of place a man goes home[n]from one size bigger.[n]"
   },
   {
    "id": "0050fe",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "よし、この星空に向かい[n]いや、未来の自分に向かって[n]",
-   "en": ""
+   "en": "All right! To this starry sky... No! To the men[n]we'll be in the future,[n]"
   },
   {
    "id": "005147",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "エールを送ろうぜ、[n]",
-   "en": ""
+   "en": "let's send out a cheer![n]"
   },
   {
    "id": "005171",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "『未来の伊・・・・[n]",
-   "en": ""
+   "en": "'To the future Da--[n]"
   },
   {
    "id": "00519b",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "0051c5",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "おう、なんだい爺さん？[n]",
-   "en": ""
+   "en": "Yo, what is it, old-timer?[n]"
   },
   {
    "id": "0051f3",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "005252",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "0052a1",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "占い？[n]",
-   "en": ""
+   "en": "Fortune-telling?[n]"
   },
   {
    "id": "0052bf",
    "kind": "dlg",
    "speaker": "son",
    "jp": "えぇ、未来と行くべき道を知る者です。[n]その言葉は貴重だとされています。[n]",
-   "en": ""
+   "en": "Yes. She is one who knows the future and the[n]path to take. Her words are held to be[n]precious.[n]"
   },
   {
    "id": "00531c",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "悪いな、爺さん。[n]",
-   "en": ""
+   "en": "Sorry, old-timer.[n]"
   },
   {
    "id": "005344",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "そういうのは興味ないんだ。[n]",
-   "en": ""
+   "en": "That stuff ain't my bag, baby.[n]"
   },
   {
    "id": "005376",
    "kind": "dlg",
    "speaker": "son",
    "jp": "ですが・・・[n]",
-   "en": ""
+   "en": "But...[n]"
   },
   {
    "id": "00539a",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "おれたちは、自分の道を自分で選び歩く。[n]",
-   "en": ""
+   "en": "We choose our own road, and we walk it[n]ourselves.[n]"
   },
   {
    "id": "0053d8",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "だから知ってるヤツに教えてもらう[n]必要はない。[n]",
-   "en": ""
+   "en": "So we don't need somebody who knows the[n]way to tell us.[n]"
   },
   {
    "id": "00541d",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "そして、未来に怯えて足がすくむような[n]男じゃないんだ。[n]",
-   "en": ""
+   "en": "And we're not the kind of men whose legs[n]freeze up in fear of the future.[n]"
   },
   {
    "id": "00546a",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "なぁ、そうだろミスター。[n]",
-   "en": ""
+   "en": "Ain't that right, Mister?[n]"
   },
   {
    "id": "00549a",
    "kind": "dlg",
    "speaker": "son",
    "jp": "なるほど。[n]それも、一つの答えでしょう。[n]",
-   "en": ""
+   "en": "I see. That, too, is an answer.[n]"
   },
   {
    "id": "0054d9",
    "kind": "dlg",
    "speaker": "son",
    "jp": "強い方々です。[n]",
-   "en": ""
+   "en": "You are strong people.[n]"
   },
   {
    "id": "0054ff",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "もちろんよ。[n]",
-   "en": ""
+   "en": "You bet we are, baby.[n]"
   },
   {
    "id": "005523",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、[c:610500]。[n]楽しんでる？[n]",
-   "en": ""
+   "en": "Oh my, [c:610500]. Enjoying[n]yourself?[n]"
   },
   {
    "id": "005556",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "何しに来たかって？[n]",
-   "en": ""
+   "en": "What did I come here for?[n]"
   },
   {
    "id": "005580",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ちょっと、頼まれて・・・おっと。[n]",
-   "en": ""
+   "en": "Well, I was asked to... Oops.[n]"
   },
   {
    "id": "0055b8",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "あら、どういうことかしら。[n]わたしは旅の女よ。[n]",
-   "en": ""
+   "en": "My, whatever do you mean? I'm just a woman[n]on the road.[n]"
   },
   {
    "id": "0055fd",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "ここに来たのもきまぐれね。[n]",
-   "en": ""
+   "en": "I only came here on a whim.[n]"
   },
   {
    "id": "00562f",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "そんな難しいことばかり言ってないで[n]楽しむといいわよ。[n]",
-   "en": ""
+   "en": "Don't fret over all that complicated stuff,[n]handsome. Just enjoy yourself.[n]"
   },
   {
    "id": "00567c",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "人生は貴重な体験の連続なんだから。[n]それが、なんであってもね。[n]",
-   "en": ""
+   "en": "Life is one precious experience after another,[n]you know. Whatever those may be.[n]"
   },
   {
    "id": "0056d1",
    "kind": "dlg",
    "speaker": "son",
    "jp": "少しよろしいかな？[n]",
-   "en": ""
+   "en": "Might I have a moment?[n]"
   },
   {
    "id": "0056fb",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "はーい、なにかご用？[n]",
-   "en": ""
+   "en": "Hiii! Did you need something?[n]"
   },
   {
    "id": "005727",
    "kind": "dlg",
    "speaker": "son",
    "jp": "村の占い師が村の者の命を助けてくれた[n]礼に、みなさんのことを見ても良いと[n]",
-   "en": ""
+   "en": "You saved the life of one of our people. In[n]thanks, the village fortune teller says she is[n]willing[n]"
   },
   {
    "id": "005786",
    "kind": "dlg",
    "speaker": "son",
    "jp": "言っております。よろしければ、[n]会っていただけませんか？[n]",
-   "en": ""
+   "en": "to look into your futures, all of you. Would[n]you care to meet her?[n]"
   },
   {
    "id": "0057d5",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "楽しそうね。[n]行ってみましょう、ボーイ。[n]",
-   "en": ""
+   "en": "Sounds like fun. Let's go and see, boy.[n]"
   },
   {
    "id": "005814",
    "kind": "dlg",
    "speaker": "son",
    "jp": "まずは、あなたからです。[n]",
-   "en": ""
+   "en": "We shall begin with you.[n]"
   },
   {
    "id": "005844",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "お願いします。[n]",
-   "en": ""
+   "en": "If you please.[n]"
   },
   {
    "id": "00586a",
@@ -2575,56 +2575,56 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたはシントーの家の出ですか？[n]伝統的な宗教の家だと言っています。[n]",
-   "en": ""
+   "en": "Do you come from a Shinto family? She says[n]that yours is a house of traditional religion.[n]"
   },
   {
    "id": "0058fb",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "えっと・・えぇ、そうだった気もするわ。[n]",
-   "en": ""
+   "en": "Um... Yes, now that you mention it, I do seem[n]to recall something like that.[n]"
   },
   {
    "id": "005939",
    "kind": "dlg",
    "speaker": "son",
    "jp": "その家よりも、自由を選んだと言って[n]います。[n]",
-   "en": ""
+   "en": "She says that you chose freedom over that[n]house.[n]"
   },
   {
    "id": "00597c",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "そうね。[n]自由な旅の途中だしね。[n]",
-   "en": ""
+   "en": "That's right. I'm on a journey of freedom,[n]after all.[n]"
   },
   {
    "id": "0059b3",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、舞踊の精霊の守りがついて[n]いるそうです。[n]",
-   "en": ""
+   "en": "She says that you are watched over by a spirit[n]of dance.[n]"
   },
   {
    "id": "0059fe",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "へぇ、そういうのも面白いわね。[n]",
-   "en": ""
+   "en": "Ooh, now that's a fun one.[n]"
   },
   {
    "id": "005a34",
    "kind": "dlg",
    "speaker": "son",
    "jp": "次はあなたです。[n]",
-   "en": ""
+   "en": "You are next.[n]"
   },
   {
    "id": "005a5c",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "さて、ボーイはどうかしら？[n]",
-   "en": ""
+   "en": "Now then, what about you, boy?[n]"
   },
   {
    "id": "005a8e",
@@ -2638,83 +2638,83 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたには、非常に強い力をもった精霊[n]が宿っている。[n]",
-   "en": ""
+   "en": "A spirit of tremendous power dwells within[n]you.[n]"
   },
   {
    "id": "005b15",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": ""
+   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
   },
   {
    "id": "005b66",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "ふーん、興味深いわね。[n]宿った精霊が力の源・・・[n]",
-   "en": ""
+   "en": "Hmm, how intriguing. The spirit inside him is[n]the source of his power...[n]"
   },
   {
    "id": "005bad",
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたの魂は、[n]古い古い英雄のもので・・[n]",
-   "en": ""
+   "en": "Your soul is that of a hero from ancient,[n]ancient times...[n]"
   },
   {
    "id": "005bec",
    "kind": "dlg",
    "speaker": "son",
    "jp": "かつて、精霊がその英雄と戦い、敗れ、[n]今はその英雄に仕えているそうです。[n]",
-   "en": ""
+   "en": "Long ago, the spirit fought that hero and was[n]defeated. Now, she says, it serves him.[n]"
   },
   {
    "id": "005c4b",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "魂神とは、ちょっと違うわね。[n]あれはセルフイメージの具現化だから。[n]",
-   "en": ""
+   "en": "That's not quite the same as a tamagami.[n]Those are one's self-image given form.[n]"
   },
   {
    "id": "005ca4",
    "kind": "dlg",
    "speaker": "son",
    "jp": "たまがみ？[n]",
-   "en": ""
+   "en": "Tamagami?[n]"
   },
   {
    "id": "005cc6",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "いえ、こっちの話ですわ。[n]",
-   "en": ""
+   "en": "Oh, just talking to myself.[n]"
   },
   {
    "id": "005cf6",
    "kind": "dlg",
    "speaker": "son",
    "jp": "占い師は、あなたは多くの人の運命をも[n]左右する道を進むと言っています。[n]",
-   "en": ""
+   "en": "The fortune teller says that you will walk a[n]path which sways the fates of many people.[n]"
   },
   {
    "id": "005d53",
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは、時に辛い選択だと。[n]",
-   "en": ""
+   "en": "At times, she says, it will mean a painful[n]choice.[n]"
   },
   {
    "id": "005d85",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": ""
+   "en": "And yet to walk it is the path a hero must[n]take.[n]"
   },
   {
    "id": "005edc",
    "kind": "choice",
    "jp": "次へ",
-   "en": ""
+   "en": "Next"
   },
   {
    "id": "005ee9",
@@ -2768,151 +2768,151 @@
    "id": "005fc6",
    "kind": "choice",
    "jp": "次へ",
-   "en": ""
+   "en": "Next"
   },
   {
    "id": "006039",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "006102",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "0061d8",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "00629a",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "006351",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "0063e5",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "0064d7",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "0065a3",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "006660",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "006726",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "0067d8",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "00689c",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "00692c",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "0069f6",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "006a86",
    "kind": "name",
    "jp": "リンダ",
-   "en": ""
+   "en": "Linda"
   },
   {
    "id": "006a9c",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "006ae4",
    "kind": "name",
    "jp": "リンダ",
-   "en": ""
+   "en": "Linda"
   },
   {
    "id": "006b08",
    "kind": "name",
    "jp": "リンダ",
-   "en": ""
+   "en": "Linda"
   },
   {
    "id": "006b2c",
    "kind": "name",
    "jp": "リンダ",
-   "en": ""
+   "en": "Linda"
   },
   {
    "id": "006b50",
    "kind": "name",
    "jp": "リンダ",
-   "en": ""
+   "en": "Linda"
   },
   {
    "id": "006b66",
    "kind": "name",
    "jp": "占い師",
-   "en": ""
+   "en": "Fortune Teller"
   },
   {
    "id": "006baa",
    "kind": "name",
    "jp": "リンダ",
-   "en": ""
+   "en": "Linda"
   },
   {
    "id": "006bd1",
    "kind": "name",
    "jp": "リンダ",
-   "en": ""
+   "en": "Linda"
   },
   {
    "id": "006bf5",
    "kind": "name",
    "jp": "リンダ",
-   "en": ""
+   "en": "Linda"
   }
  ]
 }

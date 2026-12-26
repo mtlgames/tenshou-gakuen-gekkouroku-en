@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "傀儡の鎮守人（恵比寿ガーデン）",
-   "en": ""
+   "en": "The Puppet Shizumori (Ebisu Garden)"
   },
   {
    "id": "0001a7",
    "kind": "goal",
    "jp": "鎮守人の浄化",
-   "en": ""
+   "en": "Purify the shizumori"
   },
   {
    "id": "0001bc",
    "kind": "goal",
    "jp": "味方一人の戦闘不能",
-   "en": ""
+   "en": "Any one ally is down"
   }
  ]
 }

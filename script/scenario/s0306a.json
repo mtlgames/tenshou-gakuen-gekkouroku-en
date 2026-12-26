@@ -6,314 +6,314 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やあ、[c:610200]。[n]勉強かい？[n]",
-   "en": ""
+   "en": "Hello, [c:610200]. Are you[n]studying?[n]"
   },
   {
    "id": "00004b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "さっき教官から[n]呼び出しがかかったんだ。[n]",
-   "en": ""
+   "en": "We received a summons from the instructors[n]a moment ago.[n]"
   },
   {
    "id": "00008a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "一段落したら学長室にいこう。[n]たぶんまた[r:2:ミッション]任務だと思う。[n]",
-   "en": ""
+   "en": "Let us go to the Headmistress's Office once[n]you reach a stopping point. I expect it is[n]another mission.[n]"
   },
   {
    "id": "0000e8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "このところ連続だけど、[n]体は平気かい？[n]",
-   "en": ""
+   "en": "We have had one after another lately. Are[n]you holding up all right?[n]"
   },
   {
    "id": "000125",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あのね、[n]僕は亮とは違うんで・・[n]",
-   "en": ""
+   "en": "Er, l-look, I am not Ryou, so...[n]"
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そういう冗談はちょっと[n]対応出来ないというか・・[n]",
-   "en": ""
+   "en": "I'm not really equipped to handle jokes of[n]that sort...[n]"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、ぼ、僕、勉強しなきゃ。[n]うん、じゃあ、またあとで。[n]",
-   "en": ""
+   "en": "Ah, I-I must get back to studying. Yes, well,[n]I'll see you later.[n]"
   },
   {
    "id": "0001f4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ＳＧコースには[n]自己管理も求められるからね。[n]",
-   "en": ""
+   "en": "The SG course also expects us to manage our[n]own health, you see.[n]"
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "体が不十分だと、思わぬ事故を[n]引き起こしたりする。[n]",
-   "en": ""
+   "en": "If you are not in proper condition, you may[n]cause an unexpected accident.[n]"
   },
   {
    "id": "000280",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "気をつけなきゃ。[n]",
-   "en": ""
+   "en": "We must be careful.[n]"
   },
   {
    "id": "0002a8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、じゃあ、またあとで。[n]お互い頑張ろう。[n]",
-   "en": ""
+   "en": "Yes, well, I'll see you later. Let us both do our[n]best.[n]"
   },
   {
    "id": "0002eb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "元気そうでなによりだね。[n]",
-   "en": ""
+   "en": "I'm glad to see you in good spirits.[n]"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "体調が悪いときは、[n]あらかじめ教官に言った方がいいよ。[n]",
-   "en": ""
+   "en": "If you are ever feeling unwell, you should tell[n]the instructors beforehand.[n]"
   },
   {
    "id": "000368",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "思わぬ事故に遭遇しかねないから。[n]",
-   "en": ""
+   "en": "Otherwise, you might run into an unexpected[n]accident.[n]"
   },
   {
    "id": "0003a0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、またあとで。[n]うん、お互い頑張ろう。[n]",
-   "en": ""
+   "en": "Right, I'll see you later. Yes, let us both do[n]our best.[n]"
   },
   {
    "id": "0003e1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみは問題なさそうだね。[n]",
-   "en": ""
+   "en": "You seem to be in fine shape.[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮なんかは寝不足でもＳＧコースの[n]任務に就いたりしてるから、[n]",
-   "en": ""
+   "en": "Ryou, for one, goes out on SG course missions[n]even when he hasn't slept,[n]"
   },
   {
    "id": "000464",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "見ていて危なっかしくてね・・[n]",
-   "en": ""
+   "en": "and it is nerve-racking to watch...[n]"
   },
   {
    "id": "000498",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あいつに言わせれば余計なお節介[n]なんだろうけど、[n]",
-   "en": ""
+   "en": "No doubt he would say I'm being a busybody,[n]"
   },
   {
    "id": "0004df",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "自己管理は必要なんだよね。[n]",
-   "en": ""
+   "en": "but one does need to look after oneself.[n]"
   },
   {
    "id": "000511",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ごめん、グチになっちゃった。[n]",
-   "en": ""
+   "en": "Sorry, I've started grumbling.[n]"
   },
   {
    "id": "000545",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、うん、またあとで。[n]お互い頑張ろう。[n]",
-   "en": ""
+   "en": "Ah, yes, I'll see you later. Let us both do our[n]best.[n]"
   },
   {
    "id": "000586",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ご、ごめん・・[n]",
-   "en": ""
+   "en": "S-Sorry...[n]"
   },
   {
    "id": "0005ac",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、そうだね、[n]問題ないに決まってるよね。[n]",
-   "en": ""
+   "en": "Yes, you're right, of course you are perfectly[n]fine.[n]"
   },
   {
    "id": "0005ef",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・きみ、[n]カルシウム足りてる？[n]",
-   "en": ""
+   "en": "...Say, are you getting enough calcium?[n]"
   },
   {
    "id": "000626",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "小魚とか食べた方がいいよ？[n]",
-   "en": ""
+   "en": "You might try eating small fish, bones and all.[n]"
   },
   {
    "id": "000658",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、ごめん、余計なお節介だね。[n]あぁ、じゃあ、またあとで、うん。[n]",
-   "en": ""
+   "en": "Yes, sorry, I'm being a busybody. Right, well,[n]I'll see you later, yes.[n]"
   },
   {
    "id": "0006b1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "余計なお節介だったようだね。[n]",
-   "en": ""
+   "en": "It seems I was being a busybody.[n]"
   },
   {
    "id": "0006e5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、またあとで。[n]",
-   "en": ""
+   "en": "Right, I'll see you later.[n]"
   },
   {
    "id": "00070f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、もう少しここで勉強してから[n]行くよ。[n]",
-   "en": ""
+   "en": "Yes, I'll study here a little longer before I go.[n]"
   },
   {
    "id": "000750",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え？体調、悪いのかい？[n]",
-   "en": ""
+   "en": "Oh? Are you feeling unwell?[n]"
   },
   {
    "id": "00077e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今日、任務があるとしたら[n]休んだ方がいいのかな・・[n]",
-   "en": ""
+   "en": "If there is a mission today, perhaps you ought[n]to sit it out...[n]"
   },
   {
    "id": "0007c7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そこまで悪くない？[n]ならいいけど。[n]",
-   "en": ""
+   "en": "It isn't that bad? Well, if you say so.[n]"
   },
   {
    "id": "000800",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "でも体には気をつかおうね。[n]ちゃんと自己管理しないと。[n]",
-   "en": ""
+   "en": "But do take care of your health. One must[n]look after oneself properly.[n]"
   },
   {
    "id": "00084d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、余計なお節介かもしれないけど、[n]",
-   "en": ""
+   "en": "Yes, perhaps I'm being a busybody,[n]"
   },
   {
    "id": "000889",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "不十分な状態で、[n]任務に就いてほしくないからさ・・[n]",
-   "en": ""
+   "en": "but I would rather you didn't go on a mission[n]in less than proper condition...[n]"
   },
   {
    "id": "0008d2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、またあとでね。[n]うん、もう少し勉強してから行くよ。[n]",
-   "en": ""
+   "en": "Right, I'll see you later. Yes, I'll study a little[n]longer before I go.[n]"
   },
   {
    "id": "000921",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え？体調、悪いのかい？[n]",
-   "en": ""
+   "en": "Oh? Are you feeling unwell?[n]"
   },
   {
    "id": "00094f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今日、任務があるとしたら[n]休んだ方がいいのかな・・[n]",
-   "en": ""
+   "en": "If there is a mission today, perhaps you ought[n]to sit it out...[n]"
   },
   {
    "id": "000998",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そこまで悪くない？[n]ならいいけど。[n]",
-   "en": ""
+   "en": "It isn't that bad? Well, if you say so.[n]"
   },
   {
    "id": "0009d1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "でも体には気をつかおうね。[n]ちゃんと自己管理しないと。[n]",
-   "en": ""
+   "en": "But do take care of your health. One must[n]look after oneself properly.[n]"
   },
   {
    "id": "000a1e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、余計なお節介かもしれないけど、[n]",
-   "en": ""
+   "en": "Yes, perhaps I'm being a busybody,[n]"
   },
   {
    "id": "000a5a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "不十分な状態で、[n]任務に就いてほしくないからさ・・[n]",
-   "en": ""
+   "en": "but I would rather you didn't go on a mission[n]in less than proper condition...[n]"
   },
   {
    "id": "000aa3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、またあとでね。[n]うん、もう少し勉強してから行くよ。[n]",
-   "en": ""
+   "en": "Right, I'll see you later. Yes, I'll study a little[n]longer before I go.[n]"
   },
   {
    "id": "000b0b",
    "kind": "place",
    "jp": "図書館",
-   "en": ""
+   "en": "Library"
   }
  ]
 }

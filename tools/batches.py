@@ -18,7 +18,7 @@
 
 From the skill's assets/batches.py. script/ holds most lines many times: a batch lists each (box, speaker, Japanese) once,
 under the id of its first place, `file:offset`; merge writes the English to every place, laid out by tools/tlform.py.
-Batch TSV: id, speaker, form, limit, Japanese (tlform's form). Output: work/tl/bNNN.out.tsv, id<TAB>English."""
+Batch TSV: id, speaker, form, limit, Japanese (tlform's form), context (tools/flow.py). Output: work/tl/bNNN.out.tsv, id<TAB>English."""
 import fnmatch
 import hashlib
 import json
@@ -30,6 +30,7 @@ from collections import Counter
 from pathlib import Path
 
 import boxes_px
+import flow
 import font
 import tlform
 import width_gate
@@ -102,6 +103,19 @@ def limit_label(u):
     lines = len(boxes_px.budgets(e, box))
     width = box.width / font.NARROW if box.group in width_gate.CONDENSED else box.width
     return f"{min(room, int(width // 10))}" +(f" x {lines}" if lines > 1 else "")
+
+
+def context(u):
+    """Which reply of the player's the line answers, and whether other places share its English."""
+    stem, e = u["places"][0]
+    notes = [flow.label(stem, e["id"])]
+    if len(u["places"]) > 1:
+        notes.append(f"used in {len(u['places'])} places")
+    return ", ".join(filter(None, notes))
+
+
+def shown(u):
+    return f" | ({note})" if (note := context(u)) else ""
 
 
 def width_problems(u, en):
@@ -250,7 +264,7 @@ def split(size, only="*"):
     terms = glossary()
     for batch in batches:
         n += 1
-        rows = [f"{u['id']}\t{u['speaker']}\t{u['box'].group}\t{limit_label(u)}\t{u['jp']}" for u in batch]
+        rows = [f"{u['id']}\t{u['speaker']}\t{u['box'].group}\t{limit_label(u)}\t{u['jp']}\t{context(u)}" for u in batch]
         (TL / f"b{n:03d}.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
         write_terms(f"b{n:03d}", batch, terms)
         print(f"b{n:03d}: {len(batch)} lines, {sum(len(TOKEN.sub('', u['jp'])) for u in batch)} characters, "
@@ -385,7 +399,7 @@ def pairs(names, out):
             text.append(f"## {stem}")
         elif n != show[j - 1] + 1:
             text.append("   ...")
-        text.append(f"{'>>' if u['id'] in want else '  '} {u['id']} | {u['speaker']} | {u['jp']}")
+        text.append(f"{'>>' if u['id'] in want else '  '} {u['id']} | {u['speaker']} | {u['jp']}{shown(u)}")
         text.append(f"   {english[u['id']]}")
     text.append(f"## END - {len(want)} entries")
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -402,7 +416,7 @@ def chapters(synopsis, out):
     placed, written = set(), set()
     for n, (name, entries) in enumerate(story(synopsis), 1):
         path = out / f"{n:02d}_{re.sub(r'[^a-z0-9]+', '_', name.lower()).strip('_')}.txt"
-        rows = [f">> {u['id']} | {u['speaker']} | {bare(u['jp'])}\n   {bare(u['en'])}\n" for u in entries]
+        rows = [f">> {u['id']} | {u['speaker']} | {bare(u['jp'])}{shown(u)}\n  {bare(u['en'])}\n" for u in entries]
         path.write_text("".join(rows) + f"## END - {len(rows)} entries\n", encoding="utf-8", newline="\n")
         placed |= {u["id"] for u in entries}
         written.add(path.name)
@@ -435,7 +449,7 @@ def terms_missing():
     known = {j for jps, _, _ in glossary() for j in jps}
     seen = {}
     for p in existing():
-        jp = "\n".join(TOKEN.sub("", r[-1]) for r in read_tsv(p))
+        jp = "\n".join(TOKEN.sub("", r[4]) for r in read_tsv(p))
         found = {t.strip("・") for t in re.findall(r"[ァ-ヺ][ァ-ヺー・]{2,}", jp)}
         found |= {a or b for a, b in re.findall(r"『([^』\n]{1,12})』|「([^」。、！？…\n]{1,12})」", jp)}
         for t in found - known:

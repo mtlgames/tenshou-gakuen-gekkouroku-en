@@ -6,322 +6,322 @@
    "kind": "dlg",
    "speaker": "gir",
    "jp": "ヒィッ・・・・やだ・・・いや・・・[n]やめてよ・・・・・・[n]",
-   "en": ""
+   "en": "Eek... No... Don't... Please stop...[n]"
   },
   {
    "id": "000069",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。おれは騙されない。[n]そういう仕草、表情をマネしてみせる…[n]",
-   "en": ""
+   "en": "Hmph. You don't fool me. Mimicking those[n]gestures, those looks...[n]"
   },
   {
    "id": "0000be",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "涙まで流してみせるのか？[n]",
-   "en": ""
+   "en": "And now even tears?[n]"
   },
   {
    "id": "0000ee",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おい、やめろ！[n]その子がもし天魔じゃなかったら、[n]",
-   "en": ""
+   "en": "Hey, stop! What if that girl isn't a tenma?[n]"
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "人間だったら、お前は・・・[n]",
-   "en": ""
+   "en": "If she's human, then you will have...[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前達とちがって、おれは慈悲深い。[n]一瞬で首をはねてやる。[n]",
-   "en": ""
+   "en": "Unlike you people, I'm merciful. I'll take her[n]head off in an instant.[n]"
   },
   {
    "id": "0001b8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ダメ、止めて！！[n]",
-   "en": ""
+   "en": "No, stop him!![n]"
   },
   {
    "id": "0001de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いい加減にしろ、おびえてるぜ。[n]",
-   "en": ""
+   "en": "That's enough, man. Can't you see she's[n]scared?[n]"
   },
   {
    "id": "000214",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]。[n]また同じことを繰り返すのか？[n]",
-   "en": ""
+   "en": "[c:610400]. Are you going to[n]repeat the same mistake?[n]"
   },
   {
    "id": "00024e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それが、お前のやり方なのか？[n]",
-   "en": ""
+   "en": "Is this your way of doing things?[n]"
   },
   {
    "id": "000282",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "結崎も、お前も邪魔をするのか？[n]",
-   "en": ""
+   "en": "Yuuzaki, and you too? You're both getting in[n]my way?[n]"
   },
   {
    "id": "0002b8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天照郷出のやつらは、[n]あまい人間ばかりのようだな。[n]",
-   "en": ""
+   "en": "Everyone who comes out of Tenshou Village[n]is soft, it seems.[n]"
   },
   {
    "id": "000301",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "邪魔？[n]",
-   "en": ""
+   "en": "In your way?[n]"
   },
   {
    "id": "00031f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれはいつでも、かわいい女の子の[n]味方なだけだ。[n]",
-   "en": ""
+   "en": "Dude, I'm just always on the side of cute girls.[n]"
   },
   {
    "id": "000366",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そいつは人の姿形をしているが、[n]さっきお前たちも倒した天魔と同類だ。[n]",
-   "en": ""
+   "en": "That thing may have a human shape, but it's[n]the same as the tenma you people just took[n]down.[n]"
   },
   {
    "id": "0003c1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あいつらを倒し、[n]そいつを守る理由はあるのか？[n]",
-   "en": ""
+   "en": "You take those down and protect this one. Do[n]you have a reason for that?[n]"
   },
   {
    "id": "000406",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "知らねぇよ。[n]",
-   "en": ""
+   "en": "Hell if I know.[n]"
   },
   {
    "id": "00042a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だけど、おれは相手が天魔だからという[n]理由で力をふるってるわけじゃない。[n]",
-   "en": ""
+   "en": "But I don't go swinging my power around just[n]'cause the other guy's a tenma.[n]"
   },
   {
    "id": "000489",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "相手が人に害をなすなら、[n]それはおれの敵だ。[n]",
-   "en": ""
+   "en": "If somebody's out to hurt people, then they're[n]my enemy.[n]"
   },
   {
    "id": "0004cc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だが、こいつはただ怯えているだけだ。[n]",
-   "en": ""
+   "en": "But this girl's just scared, man. That's all.[n]"
   },
   {
    "id": "000508",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そう見せているだけだ。[n]",
-   "en": ""
+   "en": "That's just what it wants you to see.[n]"
   },
   {
    "id": "000536",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もしそうなら、そして[n]人を傷つけるのだとわかったなら、[n]",
-   "en": ""
+   "en": "If that's how it is, and if I find out she's gonna[n]hurt people...[n]"
   },
   {
    "id": "000583",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれの拳を振るうさ。[n]でも、それは今じゃない。[n]",
-   "en": ""
+   "en": "...then I'll use my fists. But that time's not[n]now.[n]"
   },
   {
    "id": "0005c8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・・・・どけ。[n]",
-   "en": ""
+   "en": ".........Move.[n]"
   },
   {
    "id": "0005fa",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "『[r:2:まろう]魔狼　[r:2:ぎんが]銀牙』[n]",
-   "en": ""
+   "en": "Demon Wolf Ginga![n]"
   },
   {
    "id": "00063a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "畜生、本気か？[n]",
-   "en": ""
+   "en": "Damn it, are you for real!?[n]"
   },
   {
    "id": "000660",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いい加減にしろ、おびえてるぜ。[n]",
-   "en": ""
+   "en": "That's enough, man. Can't you see she's[n]scared?[n]"
   },
   {
    "id": "000696",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "邪魔するなよ、結崎。[n]",
-   "en": ""
+   "en": "Stay out of my way, Yuuzaki.[n]"
   },
   {
    "id": "0006c2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天照郷出のやつらは、[n]あまい人間ばかりのようだな。[n]",
-   "en": ""
+   "en": "Everyone who comes out of Tenshou Village[n]is soft, it seems.[n]"
   },
   {
    "id": "00070b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "邪魔？[n]",
-   "en": ""
+   "en": "In your way?[n]"
   },
   {
    "id": "000729",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれはいつでも、かわいい女の子の[n]味方なだけだ。[n]",
-   "en": ""
+   "en": "Dude, I'm just always on the side of cute girls.[n]"
   },
   {
    "id": "000770",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そいつは人の姿形をしているが、[n]さっきお前たちも倒した天魔と同類だ。[n]",
-   "en": ""
+   "en": "That thing may have a human shape, but it's[n]the same as the tenma you people just took[n]down.[n]"
   },
   {
    "id": "0007cb",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あいつらを倒し、[n]そいつを守る理由はあるのか？[n]",
-   "en": ""
+   "en": "You take those down and protect this one. Do[n]you have a reason for that?[n]"
   },
   {
    "id": "000810",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "知らねぇよ。[n]",
-   "en": ""
+   "en": "Hell if I know.[n]"
   },
   {
    "id": "000834",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だけど、おれは相手が天魔だからという[n]理由で力をふるってるわけじゃない。[n]",
-   "en": ""
+   "en": "But I don't go swinging my power around just[n]'cause the other guy's a tenma.[n]"
   },
   {
    "id": "000893",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "相手が人に害をなすなら、[n]それはおれの敵だ。[n]",
-   "en": ""
+   "en": "If somebody's out to hurt people, then they're[n]my enemy.[n]"
   },
   {
    "id": "0008d6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だが、こいつはただ怯えているだけだ。[n]",
-   "en": ""
+   "en": "But this girl's just scared, man. That's all.[n]"
   },
   {
    "id": "000912",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そう見せているだけだ。[n]",
-   "en": ""
+   "en": "That's just what it wants you to see.[n]"
   },
   {
    "id": "000940",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もしそうなら、そして[n]人を傷つけるのだとわかったなら、[n]",
-   "en": ""
+   "en": "If that's how it is, and if I find out she's gonna[n]hurt people...[n]"
   },
   {
    "id": "00098d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれの拳を振るうさ。[n]でも、それは今じゃない。[n]",
-   "en": ""
+   "en": "...then I'll use my fists. But that time's not[n]now.[n]"
   },
   {
    "id": "0009d2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・・・・どけ。[n]",
-   "en": ""
+   "en": ".........Move.[n]"
   },
   {
    "id": "000a04",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "『[r:2:まろう]魔狼　[r:2:ぎんが]銀牙』[n]",
-   "en": ""
+   "en": "Demon Wolf Ginga![n]"
   },
   {
    "id": "000a44",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "畜生、本気か？[n]",
-   "en": ""
+   "en": "Damn it, are you for real!?[n]"
   },
   {
    "id": "000a6a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "『[r:2:あらまい]荒舞』[n]",
-   "en": ""
+   "en": "Wild Dance![n]"
   },
   {
    "id": "000a99",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "クールなあなたらしくないわね、昴生。[n]",
-   "en": ""
+   "en": "This isn't like you, Kousei. What happened to[n]that cool head of yours?[n]"
   },
   {
    "id": "000ad5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それに、その子が天魔だという確信が[n]あるようだけど、どうしてかしら？[n]",
-   "en": ""
+   "en": "And you seem quite certain that this girl is a[n]tenma. Why would that be, I wonder?[n]"
   },
   {
    "id": "000b30",
@@ -335,387 +335,387 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "わたしも、興味がある。[n]",
-   "en": ""
+   "en": "I would like to know that as well.[n]"
   },
   {
    "id": "000b92",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "その子が本当に天魔なら、[n]保護させてもらう。[n]",
-   "en": ""
+   "en": "If the girl truly is a tenma, I will be taking her[n]into protection.[n]"
   },
   {
    "id": "000bd5",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "命令ですか？[n]",
-   "en": ""
+   "en": "Is that an order?[n]"
   },
   {
    "id": "000bf9",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "神祇庁審議官としての要請だ。[n]いいな、御神教官。[n]",
-   "en": ""
+   "en": "It is a request, made as Commissioner of the[n]Divine Affairs Agency. Is that all right,[n]Instructor Mikami?[n]"
   },
   {
    "id": "000c40",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あぁ。なんでもええ。[n]",
-   "en": ""
+   "en": "Yeah, whatever works.[n]"
   },
   {
    "id": "000c6c",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "仲間同士で傷つけ合うなんて[n]バカなことは、やめろお前ら。[n]",
-   "en": ""
+   "en": "Hurtin' your own teammates is plain[n]foolishness. Cut it out, the lot of you.[n]"
   },
   {
    "id": "000cbb",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "撤収や。[n]",
-   "en": ""
+   "en": "We're pullin' out.[n]"
   },
   {
    "id": "000cdb",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それで・・・結局、うちで[n]引き取ることになったんか？[n]",
-   "en": ""
+   "en": "So... in the end, we're the ones takin' her in?[n]"
   },
   {
    "id": "000d26",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なによ。文句あるの？[n]",
-   "en": ""
+   "en": "What? You got a problem with that?[n]"
   },
   {
    "id": "000d52",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ええけど、やっかいごとが増えたなと。[n]",
-   "en": ""
+   "en": "Nah, it's fine. Just thinkin' we got ourselves[n]one more headache.[n]"
   },
   {
    "id": "000d8e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの、姫宮学長。[n]その格好って・・・[n]",
-   "en": ""
+   "en": "Um, Headmistress Himemiya? That outfit[n]she's wearing...[n]"
   },
   {
    "id": "000dc9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "かわいいじゃないの。[n]",
-   "en": ""
+   "en": "It's cute, isn't it?[n]"
   },
   {
    "id": "000df5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うんうん。似合う、似合う。[n]イメージだよ。[n]",
-   "en": ""
+   "en": "Yep, yep. It suits her, it really suits her. Image[n]is everything, you know.[n]"
   },
   {
    "id": "000e36",
    "kind": "dlg",
    "speaker": "him",
    "jp": "来年の生徒募集の[n]モデルにしちゃおうかな。[n]",
-   "en": ""
+   "en": "Maybe I'll make her the model for next year's[n]student recruitment.[n]"
   },
   {
    "id": "000e77",
    "kind": "dlg",
    "speaker": "him",
    "jp": "しばらくは、[n]ここの学生ってことにしてもらうわね。[n]",
-   "en": ""
+   "en": "For the time being, she's going to be a[n]student here.[n]"
   },
   {
    "id": "000ec0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "名前はね、[r:3:ひめみやゆう]姫宮夕。[n]わたしの妹ってことにしてあるわ。[n]",
-   "en": ""
+   "en": "Her name is Yuu Himemiya. The story is that[n]she's my little sister.[n]"
   },
   {
    "id": "000f1e",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "年の離れた姉妹やなぁ。[n]",
-   "en": ""
+   "en": "That's some age gap for a pair of sisters.[n]"
   },
   {
    "id": "000f4c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あ？なんか言った？[n]",
-   "en": ""
+   "en": "Huh? You say something?[n]"
   },
   {
    "id": "000f76",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "学年は？[n]",
-   "en": ""
+   "en": "What year is she in?[n]"
   },
   {
    "id": "000f96",
    "kind": "dlg",
    "speaker": "him",
    "jp": "１年ってことにしてあるわ。[n]",
-   "en": ""
+   "en": "I've put her down as a first-year.[n]"
   },
   {
    "id": "000fc8",
    "kind": "dlg",
    "speaker": "him",
    "jp": "とりあえず、どれだけここにいて[n]もらうかわからないからね。[n]",
-   "en": ""
+   "en": "We've got no idea how long she'll have to[n]stay here, after all.[n]"
   },
   {
    "id": "001019",
    "kind": "dlg",
    "speaker": "him",
    "jp": "後輩だからかわいがってあげてね。[n]",
-   "en": ""
+   "en": "She's your junior, so be nice to her, okay?[n]"
   },
   {
    "id": "001051",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・あの・・・・[n]よろしく・・・おねがいします・・・・[n]",
-   "en": ""
+   "en": "U-Um... It is nice... to meet you...[n]"
   },
   {
    "id": "0010a0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "きゃーーーかわいいーーーー[n]夕ちゃん？わたしの妹になりなよーー[n]",
-   "en": ""
+   "en": "Eeeeek! She's so cuuuuute! It's Yuu-chan,[n]right? C'mon, be my little sisterrr![n]"
   },
   {
    "id": "0010f5",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え？え？え？[n]",
-   "en": ""
+   "en": "Huh? Huh? Huh?[n]"
   },
   {
    "id": "001119",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーい、かわいいからグリグリしちゃえ。[n]グリグリ・・・・[n]",
-   "en": ""
+   "en": "Heeere goes! You're so cute, I'm gonna noogie[n]you! Noogie, noogie...[n]"
   },
   {
    "id": "001168",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え？え？え？え？え？え？え？[n]",
-   "en": ""
+   "en": "Huh? Huh? Huh? Huh? Huh? Huh? Huh?[n]"
   },
   {
    "id": "00119c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんか…天魔ってイメージじゃないな。[n]",
-   "en": ""
+   "en": "Somehow... she hardly fits my image of a[n]tenma.[n]"
   },
   {
    "id": "0011d8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "グリグリグリグリグリグリグリグリ[n]",
-   "en": ""
+   "en": "Noogie noogie noogie noogie noogie noogie![n]"
   },
   {
    "id": "001210",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ふ、ふぁぁぁぁ・・・目が回る・・・[n]ふぁぁぁぁぁぁぁ。[n]",
-   "en": ""
+   "en": "F-Fwaaaah... Everything is spinning...[n]Fwaaaaaaaah.[n]"
   },
   {
    "id": "00125d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "自分のこと、わからないのですか？[n]",
-   "en": ""
+   "en": "You don't know anything about yourself?[n]"
   },
   {
    "id": "001295",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "は・・・はい・・・・[n]ごめんなさい・・・・・・・[n]",
-   "en": ""
+   "en": "N... No... I am sorry...[n]"
   },
   {
    "id": "0012dc",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まぁまぁ、それぐらいにしておきなさい。[n]そのうちわかるでしょう。[n]",
-   "en": ""
+   "en": "All right, all right, let's leave it at that. We'll[n]find out sooner or later.[n]"
   },
   {
    "id": "001333",
    "kind": "dlg",
    "speaker": "him",
    "jp": "寮に部屋も用意しておいたから。[n]",
-   "en": ""
+   "en": "I've had a room made ready for her in the[n]dorm.[n]"
   },
   {
    "id": "001369",
    "kind": "dlg",
    "speaker": "him",
    "jp": "光、案内してあげてよ。[n]",
-   "en": ""
+   "en": "Hikaru, show her the way, will you?[n]"
   },
   {
    "id": "001397",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーーい。[n]それじゃ、夕ちゃんおいで。[n]",
-   "en": ""
+   "en": "Okaaay! C'mon then, Yuu-chan, this way![n]"
   },
   {
    "id": "0013d4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えっと、学生寮だよね。[n]後で、いっしょにお風呂入ろうね。[n]",
-   "en": ""
+   "en": "Umm, the student dorm, right? Let's take a[n]bath together later, okay?[n]"
   },
   {
    "id": "001423",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "寮のお風呂って、すっごい[n]豪華なんだよ。[n]",
-   "en": ""
+   "en": "The bath at the dorm is suuuper fancy,[n]y'know![n]"
   },
   {
    "id": "001462",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "は、はい。[n]",
-   "en": ""
+   "en": "Y-Yes.[n]"
   },
   {
    "id": "001484",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "初耳だな。[n]男風呂は、すごい質素だぞ。[n]",
-   "en": ""
+   "en": "That's news to me. The guys' bath is, like,[n]super plain.[n]"
   },
   {
    "id": "0014c1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はいはい、あんたたちも出た出た。[n]ここは学生の溜まり場じゃないわよ。[n]",
-   "en": ""
+   "en": "Okay, okay, the rest of you, out, out. This isn't[n]a student hangout.[n]"
   },
   {
    "id": "00151c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へーい。[n]",
-   "en": ""
+   "en": "Yes, ma'aaam.[n]"
   },
   {
    "id": "00153c",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そろそろ私も引き上げる。[n]昨日の報告もあるからな。[n]",
-   "en": ""
+   "en": "I will be leaving soon as well. I have[n]yesterday's report to deal with.[n]"
   },
   {
    "id": "001585",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "彼女の検査はお願いする。[n]本当に天魔なのかどうか確証がほしい。[n]",
-   "en": ""
+   "en": "I leave her examination to you. I want proof[n]of whether or not she truly is a tenma.[n]"
   },
   {
    "id": "0015da",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それはいいけど、いいの？[n]",
-   "en": ""
+   "en": "I don't mind, but are you okay with this?[n]"
   },
   {
    "id": "00160a",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "上に知られれば、どういうことに[n]なるかは予想がつく。[n]",
-   "en": ""
+   "en": "If those above me find out, I can well imagine[n]what will happen.[n]"
   },
   {
    "id": "001655",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "せっかくの手がかりをつぶしたくない。[n]",
-   "en": ""
+   "en": "I do not want to see our one precious lead[n]crushed.[n]"
   },
   {
    "id": "001691",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "神祇庁も無能ではないから、[n]いつかはバレると思うが[n]",
-   "en": ""
+   "en": "The Divine Affairs Agency is not[n]incompetent, so I expect it will come out[n]someday.[n]"
   },
   {
    "id": "0016da",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "それまではお願いしたい。[n]迷惑をかける。[n]",
-   "en": ""
+   "en": "Until then, I ask this of you. I am sorry for the[n]trouble.[n]"
   },
   {
    "id": "001719",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それはいいわよ。[n]",
-   "en": ""
+   "en": "Oh, that's no problem.[n]"
   },
   {
    "id": "001741",
    "kind": "dlg",
    "speaker": "him",
    "jp": "その時は、その時だしね。[n]それに、わたしも気になるし。[n]",
-   "en": ""
+   "en": "We'll cross that bridge when we come to it.[n]And besides, she's got me curious too.[n]"
   },
   {
    "id": "001872",
    "kind": "place",
    "jp": "ワンダーパーク内",
-   "en": ""
+   "en": "Inside Wonder Park"
   },
   {
    "id": "001965",
    "kind": "choice",
    "jp": "昴生を止める",
-   "en": ""
+   "en": "Stop Kousei"
   },
   {
    "id": "001977",
    "kind": "choice",
    "jp": "昴生を止めない",
-   "en": ""
+   "en": "Don't stop Kousei"
   },
   {
    "id": "002046",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "002664",
    "kind": "caption",
    "jp": "終了",
-   "en": ""
+   "en": "End"
   }
  ]
 }

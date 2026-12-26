@@ -6,501 +6,501 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よーし、授業終了。[n]さっそく体育祭にむけて練習だな。[n]",
-   "en": ""
+   "en": "All right, class is over! Time to go practice for[n]the Sports Festival![n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "パン食い競争の何を練習するのかは、[n]疑問だが。[n]",
-   "en": ""
+   "en": "Not that I've got a clue what you practice for[n]a bread-eating race.[n]"
   },
   {
    "id": "0000aa",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そう言うなよ。[n]",
-   "en": ""
+   "en": "Come now, don't be like that.[n]"
   },
   {
    "id": "0000d0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]はリレーだったな。[n]理緒といっしょに練習するといい。[n]",
-   "en": ""
+   "en": "You're in the relay, aren't you,[n][c:610200]? You should practice[n]with Rio.[n]"
   },
   {
    "id": "00011e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "何度言ったらわかるの、あんた？[n]",
-   "en": ""
+   "en": "How many times do I have to tell you?[n]"
   },
   {
    "id": "000154",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それじゃ、わたしは一人で練習するから。[n]",
-   "en": ""
+   "en": "Right. I'm going to go practice alone.[n]"
   },
   {
    "id": "000192",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "同じ選手になっただけでしょ。[n]変な勘違いしないでよね。[n]",
-   "en": ""
+   "en": "We just got picked for the same event, that's[n]all. Don't get any weird ideas.[n]"
   },
   {
    "id": "0001df",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それじゃ、わたしは一人で練習するから。[n]",
-   "en": ""
+   "en": "Right. I'm going to go practice alone.[n]"
   },
   {
    "id": "00021d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、[c:610300]も、リレーだった…ね。[n]一応、いっしょに練習したほうがいいか[n]",
-   "en": ""
+   "en": "Oh, right, [c:610300], you're in[n]the relay too... I guess we should probably[n]practice together.[n]"
   },
   {
    "id": "00027a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さてと。まずは・・・[n]",
-   "en": ""
+   "en": "Okay. First off...[n]"
   },
   {
    "id": "0002a6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え？柔軟体操？[n]",
-   "en": ""
+   "en": "Huh? Stretches?[n]"
   },
   {
    "id": "0002cc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そ、そんなの一人でやりなさいよ！[n]わたし、こっちでやるから。[n]",
-   "en": ""
+   "en": "D-Do those by yourself! I'll do mine over[n]here.[n]"
   },
   {
    "id": "00031f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "こんなものかな。[n]それじゃ、わたしランニングするから。[n]",
-   "en": ""
+   "en": "That should do it. Okay, I'm going for a run.[n]"
   },
   {
    "id": "00036c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふぅ…結構サボってたからキツイかなぁ。[n]",
-   "en": ""
+   "en": "Phew... I've been slacking off a lot, so this[n]might be rough.[n]"
   },
   {
    "id": "0003aa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、タイム計ってみたいん[n]だけど、ストップウォッチ持ってない？[n]",
-   "en": ""
+   "en": "[c:610300], I want to time myself.[n]Do you have a stopwatch?[n]"
   },
   {
    "id": "000400",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "持ってないの？[n]使えないわね。[n]",
-   "en": ""
+   "en": "You don't? You're useless.[n]"
   },
   {
    "id": "000435",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ後はダッシュを何本かやって[n]終わりにする。[n]",
-   "en": ""
+   "en": "Then I'll just do a few sprints and call it a day.[n]"
   },
   {
    "id": "00047c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょ、ちょっと。[n]そっちのトラックでやってよ。[n]",
-   "en": ""
+   "en": "H-Hey. Use that track over there.[n]"
   },
   {
    "id": "0004c1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "隣でやる必要ないでしょ。[n]",
-   "en": ""
+   "en": "There's no need to do it right next to me.[n]"
   },
   {
    "id": "0004f1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そうね。[n]",
-   "en": ""
+   "en": "Right.[n]"
   },
   {
    "id": "000511",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別々の方が練習もはかどりそうだし、[n]そうしましょう。[n]",
-   "en": ""
+   "en": "We'll get more done if we practice separately,[n]so let's do that.[n]"
   },
   {
    "id": "00055c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さーて、今日も練習に行きますかぁ。[n]",
-   "en": ""
+   "en": "Welp, time to go practice again today.[n]"
   },
   {
    "id": "000596",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、そうだな。[n]",
-   "en": ""
+   "en": "Yes, I suppose so.[n]"
   },
   {
    "id": "0005be",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もういいわよ、そういうの。[n]あきたし。[n]",
-   "en": ""
+   "en": "Enough of that already. It's getting old.[n]"
   },
   {
    "id": "0005fb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なに勘違いしてるのよ。[n]",
-   "en": ""
+   "en": "Don't get the wrong idea.[n]"
   },
   {
    "id": "000629",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "同じ種目に出るだけなんだから、[n]変なこと考えないでよ。[n]",
-   "en": ""
+   "en": "We're just in the same event, so don't start[n]imagining things.[n]"
   },
   {
    "id": "000676",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え、あ、あぁ。[n]リレーの練習？[n]",
-   "en": ""
+   "en": "Huh? Oh, yeah. Relay practice?[n]"
   },
   {
    "id": "0006ab",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別にいいのよ、一人で先に行っても。[n]",
-   "en": ""
+   "en": "You can go on ahead without me, you know.[n]"
   },
   {
    "id": "0006e5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なに？[n]やっぱり一緒に練習した方が良いって？[n]",
-   "en": ""
+   "en": "What? You think we'd better practice[n]together after all?[n]"
   },
   {
    "id": "000728",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別にいいけど。[n]わたしは、そんな必要ないと思うけど。[n]",
-   "en": ""
+   "en": "Fine by me. Not that I think we need to.[n]"
   },
   {
    "id": "000773",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしも、一緒に練習する気ないから。[n]",
-   "en": ""
+   "en": "I don't feel like practicing together either.[n]"
   },
   {
    "id": "0007af",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、これ。[n]",
-   "en": ""
+   "en": "[c:610300], here.[n]"
   },
   {
    "id": "0007d2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "何？ってストップウォッチよ。[n]",
-   "en": ""
+   "en": "What is it? It's a stopwatch. Obviously.[n]"
   },
   {
    "id": "000806",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "タイム計りたいの。[n]それぐらいできるでしょ？[n]",
-   "en": ""
+   "en": "I want to be timed. You can handle that[n]much, right?[n]"
   },
   {
    "id": "000849",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうだった？１２秒７？[n]ちょっと、ホントにちゃんと計ったの？[n]",
-   "en": ""
+   "en": "How was it? 12.7 seconds? Hey, did you really[n]time that right?[n]"
   },
   {
    "id": "00089c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "１２秒は切ったと思ったんだけどなぁ。[n]",
-   "en": ""
+   "en": "I was sure I'd broken twelve seconds...[n]"
   },
   {
    "id": "0008d8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え？[n]あんたも、タイム計ってほしいの？[n]",
-   "en": ""
+   "en": "Huh? You want me to time you, too?[n]"
   },
   {
    "id": "000915",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別にいいけど。[n]",
-   "en": ""
+   "en": "Fine, whatever.[n]"
   },
   {
    "id": "00093b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい、スタート。[n]",
-   "en": ""
+   "en": "Okay. Go.[n]"
   },
   {
    "id": "000963",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "（う・・・１１秒４・・[n]・・・速いじゃない）[n]",
-   "en": ""
+   "en": "(Ugh... 11.4 seconds... He's fast...)[n]"
   },
   {
    "id": "0009a6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "タイム？[n]",
-   "en": ""
+   "en": "Your time?[n]"
   },
   {
    "id": "0009c6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "計り損ねたから、もう１回走って。[n]",
-   "en": ""
+   "en": "I didn't catch it, so run it again.[n]"
   },
   {
    "id": "0009fe",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほら、文句言わない。[n]",
-   "en": ""
+   "en": "Come on, no complaining.[n]"
   },
   {
    "id": "000a2a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "（このストップウォッチ、[n]壊れてるんじゃないの？）[n]",
-   "en": ""
+   "en": "(Is this stopwatch broken or something?)[n]"
   },
   {
    "id": "000a73",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よーし、今日こそパンの捕まえ方の[n]コツをつかむぞ！[n]",
-   "en": ""
+   "en": "All right! Today's the day I finally get the[n]hang of catching that bread![n]"
   },
   {
    "id": "000abc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "が、がんばってるな。[n]",
-   "en": ""
+   "en": "Y-You're working hard, I see.[n]"
   },
   {
    "id": "000ae8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はいはい。[n]",
-   "en": ""
+   "en": "Yeah, yeah.[n]"
   },
   {
    "id": "000b0a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ、わたし練習に行くから。[n]",
-   "en": ""
+   "en": "I'm going to go practice, then.[n]"
   },
   {
    "id": "000b40",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、ちょっと用事があるんで、[n]先に行っててくれる？[n]",
-   "en": ""
+   "en": "Oh, I've got something to take care of. Could[n]you go on ahead?[n]"
   },
   {
    "id": "000b89",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]一人で練習じゃさびしいってわけ？[n]",
-   "en": ""
+   "en": "Hmmm. So you get lonely practicing all by[n]yourself?[n]"
   },
   {
    "id": "000bca",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まぁ、別にいいけど。[n]",
-   "en": ""
+   "en": "Well, fine, whatever.[n]"
   },
   {
    "id": "000bf6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もちろん、こっちも最初から[n]一緒に練習する気なんてないわよ。[n]",
-   "en": ""
+   "en": "Of course, I never had any intention of[n]practicing with you either.[n]"
   },
   {
    "id": "000c49",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なに？来るまで待ってたわけ？[n]トレーニング始めていれば良いのに。[n]",
-   "en": ""
+   "en": "What, you waited for me to get here? You[n]could've just started training.[n]"
   },
   {
    "id": "000ca0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、これ？[n]バトン借りてきた。[n]",
-   "en": ""
+   "en": "Oh, this? I borrowed a baton.[n]"
   },
   {
    "id": "000cd5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "バトン渡しの練習はしておいた方が[n]良いかと思って。[n]",
-   "en": ""
+   "en": "I figured we'd better practice passing it.[n]"
   },
   {
    "id": "000d1e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "たしか、[c:610300]がアンカーで、[n]わたしがその前だったはずでしょう。[n]",
-   "en": ""
+   "en": "You're the anchor, [c:610300],[n]and I run right before you, right?[n]"
   },
   {
    "id": "000d75",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁはぁ・・・[n]結構、サマになってきたかなぁ。[n]",
-   "en": ""
+   "en": "Haah, haah... I guess we're starting to look[n]pretty decent.[n]"
   },
   {
    "id": "000dba",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]って、[n]陸上でもやってたの？[n]",
-   "en": ""
+   "en": "[c:610300], did you do track or[n]something?[n]"
   },
   {
    "id": "000df0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "山道を走りまわっていた？[n]結崎といっしょに？[n]",
-   "en": ""
+   "en": "You ran around on mountain paths? With[n]Yuuzaki?[n]"
   },
   {
    "id": "000e33",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふふ、想像したら似合いすぎてて笑える。[n]",
-   "en": ""
+   "en": "Heh. I can picture it. It suits you two so well,[n]it's funny.[n]"
   },
   {
    "id": "000e71",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、ちょっと楽しそうかも。[n]",
-   "en": ""
+   "en": "Sounds kind of fun, though.[n]"
   },
   {
    "id": "000ea5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、結構仲良くやってるな。[n]",
-   "en": ""
+   "en": "Hey, looks like you guys are getting along[n]pretty well.[n]"
   },
   {
    "id": "000ed7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎！[n]だ、だれが・・・何しにきたのさ？[n]",
-   "en": ""
+   "en": "Yuuzaki! Wh-Who's... What are you doing[n]here?[n]"
   },
   {
    "id": "000f16",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは、[n]毎日練習じゃヘバっちゃうからさ[n]",
-   "en": ""
+   "en": "Ha ha ha, we'll all drop dead if we practice[n]every single day, y'know?[n]"
   },
   {
    "id": "000f55",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "みんなで、この後ちょっと[n]どっか行こうって話になってさ[n]",
-   "en": ""
+   "en": "So we were all talking about hanging out[n]somewhere after this,[n]"
   },
   {
    "id": "000fa2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "呼びに来たんだ。オジャマだった？[n]",
-   "en": ""
+   "en": "and I came to get you guys. Am I interrupting[n]something?[n]"
   },
   {
    "id": "000fda",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "バカ結崎。[n]そんなわけあるか。[n]",
-   "en": ""
+   "en": "Yuuzaki, you idiot. As if.[n]"
   },
   {
    "id": "00100f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はははは、それじゃあさ。[n]校門とこ集合な。[n]",
-   "en": ""
+   "en": "Ha ha ha ha! Okay then, let's meet up at the[n]school gate.[n]"
   },
   {
    "id": "001050",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まったく・・・[n]",
-   "en": ""
+   "en": "Honestly...[n]"
   },
   {
    "id": "001161",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "0013c0",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   },
   {
    "id": "0016d1",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": ""
+   "en": "Off Campus - Dusk"
   }
  ]
 }

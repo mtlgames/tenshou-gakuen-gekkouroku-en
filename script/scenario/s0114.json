@@ -6,434 +6,434 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あぁーーーこんなところに[n]やっといましたぁ・・・[n]",
-   "en": ""
+   "en": "Aaaaah! There you aaare, I finally found[n]you...[n]"
   },
   {
    "id": "000061",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、ヤバイ。[n]忘れてた。[n]",
-   "en": ""
+   "en": "Oh, crap. I totally forgot.[n]"
   },
   {
    "id": "000090",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "迷子になったのかと思って[n]",
-   "en": ""
+   "en": "I thought you might have gotten lost,[n]"
   },
   {
    "id": "0000c0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あっちこっち、[n]さがしまわっちゃいましたよー[n]",
-   "en": ""
+   "en": "so I went looking here, there and[n]everywheeere![n]"
   },
   {
    "id": "000103",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたしの方が迷子になっちゃいそう[n]でした。[n]",
-   "en": ""
+   "en": "I very nearly got lost myself.[n]"
   },
   {
    "id": "000144",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕まで、結局のせられてしまって[n]忘れていた・・・不覚。[n]",
-   "en": ""
+   "en": "To think that I got swept up in this and forgot[n]as well... How careless of me.[n]"
   },
   {
    "id": "000191",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あなたが、[c:611700]ですね。[n]",
-   "en": ""
+   "en": "You must be [c:611700], then?[n]"
   },
   {
    "id": "0001c1",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたしがあなたのクラスの担任の[n][r:4:みずもりかな]水守香奈です。[n]",
-   "en": ""
+   "en": "I'm Kana Mizumori, your homeroom teacher.[n]"
   },
   {
    "id": "000219",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "これから、よろしくね。[n]",
-   "en": ""
+   "en": "It's lovely to meet you.[n]"
   },
   {
    "id": "000247",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え・・・えぇーー？？？[n]な、な、なんですかぁ？？？？[n]",
-   "en": ""
+   "en": "Huh...? Whaaaat??? Wh-Wh-What are you[n]saaaying????[n]"
   },
   {
    "id": "000292",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、[c:610100]。[n]それぐらいにしとけよ。[n]",
-   "en": ""
+   "en": "Whoa, whoa, [c:610100]. That's[n]enough of that.[n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "カナちゃんは奥手なんだからさ、[n]そういうのは苦手なんだよ。[n]",
-   "en": ""
+   "en": "Kana-chan's a late bloomer, y'know? She can't[n]handle that kinda stuff.[n]"
   },
   {
    "id": "000324",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しかし、おまえ、昔から時々[n]そういうことするのな。[n]",
-   "en": ""
+   "en": "Gotta say, though, you've been pulling that[n]one now and then since way back.[n]"
   },
   {
    "id": "00036d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あ・・・あの・・・・[n]わたしは教師でぇーーー[n]",
-   "en": ""
+   "en": "U-Um... You see, I'm a teacherrr, and...[n]"
   },
   {
    "id": "0003b0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "行きましょう。授業が始まりますよ。[n]",
-   "en": ""
+   "en": "Let us be going. Class is about to begin.[n]"
   },
   {
    "id": "0003ea",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え、あ、はい。[n]",
-   "en": ""
+   "en": "Oh, um, yes.[n]"
   },
   {
    "id": "000410",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははははははははは。[n]さぁ、行こうぜ。[n]",
-   "en": ""
+   "en": "Ha ha ha ha ha ha! C'mon, let's go.[n]"
   },
   {
    "id": "00044d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あら、ありがとうー、うれしいですーー[n]仲良くしてね。[n]",
-   "en": ""
+   "en": "Ohhh, thank youuu! I'm so happyyy! Let's be[n]good friends, okay?[n]"
   },
   {
    "id": "000498",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、ずいぶんとご機嫌だなぁ。[n]先生みたいなのタイプ？[n]",
-   "en": ""
+   "en": "Whoa, somebody's in a good mood. Is Teach[n]your type?[n]"
   },
   {
    "id": "0004e3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "知らなかったなぁ。[n]",
-   "en": ""
+   "en": "Never knew that about you, dude.[n]"
   },
   {
    "id": "00050d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "やだぁーー[n]だめよー[c:611700]。[n]",
-   "en": ""
+   "en": "Oh, stop iiit! You mustn't,[n][c:611700].[n]"
   },
   {
    "id": "000540",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生とー生徒なんだからぁーー[n]",
-   "en": ""
+   "en": "I mean, I'm your teacherrr, and you're my[n]studeeent...[n]"
   },
   {
    "id": "000574",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "冗談だって、カナちゃん。[n]",
-   "en": ""
+   "en": "I'm just kidding, Kana-chan.[n]"
   },
   {
    "id": "0005a4",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えぇ・・・そういうのも、[n]ちょっといいかなって・・・[n]",
-   "en": ""
+   "en": "Awww... And here I was thinking that sort of[n]thing might be kind of nice...[n]"
   },
   {
    "id": "0005ef",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わーー、そんなに喜んでくれるとー[n]先生も嬉しいですーー[n]",
-   "en": ""
+   "en": "Ooooh, you're so happy to meet me, Teacher's[n]happy tooo![n]"
   },
   {
    "id": "00063c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ずいぶんとニヤけてるなぁ、[n][c:610100]。[n]",
-   "en": ""
+   "en": "That's some goofy grin you've got there,[n][c:610100].[n]"
   },
   {
    "id": "000677",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ、もしかして先生の胸見て[n]よろこんでるんじゃ・・・[n]",
-   "en": ""
+   "en": "Dude, don't tell me you're just happy 'cause[n]you're looking at Teach's chest...[n]"
   },
   {
    "id": "0006c6",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーそうなんですかぁ。[n]",
-   "en": ""
+   "en": "Whaaat, is that truuue?[n]"
   },
   {
    "id": "0006f6",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そういうの、男の子だから仕方ない[n]と思うけど、先生いけないと思うなぁ。[n]",
-   "en": ""
+   "en": "You're a boy, so I suppose that's only natural,[n]but Teacher doesn't think it's very niiice.[n]"
   },
   {
    "id": "000751",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そうですよね。[n]",
-   "en": ""
+   "en": "Of course not.[n]"
   },
   {
    "id": "000777",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]は、そんな子じゃないと[n]先生知ってましたー[n]",
-   "en": ""
+   "en": "Teacher knew you weren't that kind of boy,[n][c:611700]![n]"
   },
   {
    "id": "0007bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほんとかぁ？[n]ほんとに、ほんとかぁ？[n]",
-   "en": ""
+   "en": "For real? Like, for real for real?[n]"
   },
   {
    "id": "0007f6",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "結崎くん。[n]",
-   "en": ""
+   "en": "Yuuzaki-kun.[n]"
   },
   {
    "id": "000818",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは、冗談だって、冗談。[n]",
-   "en": ""
+   "en": "Ha ha ha, kidding, just kidding.[n]"
   },
   {
    "id": "00084a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えぇぇぇぇぇ、本当なんですかぁ？[n]",
-   "en": ""
+   "en": "Whaaaaaat, so it's truuue?[n]"
   },
   {
    "id": "000882",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、冗談だったんだけど[n]まさか図星？[n]",
-   "en": ""
+   "en": "Whoa, hey, I was kidding, but did I just hit[n]the bull's-eye?[n]"
   },
   {
    "id": "0008c3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ふぅ、亮、おまえの幼なじみらしいよ。[n]",
-   "en": ""
+   "en": "Haah... Ryou, he is your childhood friend, all[n]right.[n]"
   },
   {
    "id": "0008ff",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そういうの、ゆるしませんよ。[n]",
-   "en": ""
+   "en": "Teacher won't stand for that sort of thing,[n]you know.[n]"
   },
   {
    "id": "000933",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あら、しっかりしてるのねぇ。[n]結崎くんと幼なじみって本当？[n]",
-   "en": ""
+   "en": "Oh, what a responsible young maaan. Are you[n]really Yuuzaki-kun's childhood friend?[n]"
   },
   {
    "id": "000984",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "結崎くんの面倒を見てた、[n]って感じかしらー[n]",
-   "en": ""
+   "en": "I'll bet you were the one looking after[n]Yuuzaki-kun, weren't youuu?[n]"
   },
   {
    "id": "0009c5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんで、そうなるんだよ。[n]",
-   "en": ""
+   "en": "Where'd you get that idea!?[n]"
   },
   {
    "id": "0009f5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はは、確かにありそうだ。[n]",
-   "en": ""
+   "en": "Ha ha, that does sound likely.[n]"
   },
   {
    "id": "000a25",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "きゃっ！ご、ごめんなさい・・・[n]何か悪いことしましたぁ？[n]",
-   "en": ""
+   "en": "Eek! I-I'm sorry... Did I do something[n]wrooong?[n]"
   },
   {
    "id": "000a74",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おい、亮。おまえの幼なじみ、[n]ずいぶんと気難しいな。[n]",
-   "en": ""
+   "en": "I must say, Ryou, this childhood friend of[n]yours is rather hard to please.[n]"
   },
   {
    "id": "000abf",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなヤツじゃなかったん[n]だけどなぁ・・・[n]",
-   "en": ""
+   "en": "He didn't used to be that kinda guy, though...[n]"
   },
   {
    "id": "000b00",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "記憶ちがいかなぁ。[n]",
-   "en": ""
+   "en": "Maybe I'm remembering him wrong.[n]"
   },
   {
    "id": "000b2a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え・・・ごめんなさい、[n]なにか気にさわった？[n]",
-   "en": ""
+   "en": "Oh... I'm sorry, did I say something to upset[n]you?[n]"
   },
   {
    "id": "000b6d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おい、亮。おまえの幼なじみ、[n]ちょっと昴生と似てるな。[n]",
-   "en": ""
+   "en": "You know, Ryou, this childhood friend of[n]yours is a little like Kousei.[n]"
   },
   {
    "id": "000bba",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーん。ちょっと変わったかなぁ。[n]",
-   "en": ""
+   "en": "Hmmm. Maybe he's changed a bit.[n]"
   },
   {
    "id": "000bf2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え？え？え？えぇぇーーーー[n]どうしたんですかぁーー？[n]",
-   "en": ""
+   "en": "Huh? Huh? Huh? Whaaaaat!? What's the[n]matterrr?[n]"
   },
   {
    "id": "000c3d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "なにか、あったんですかぁ？[n]急にさびしくなっちゃったとかぁ？[n]",
-   "en": ""
+   "en": "Did something happeeen? Did you get lonely[n]all of a suddennn?[n]"
   },
   {
    "id": "000c90",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生でよかったら、相談にのるわよ。[n]",
-   "en": ""
+   "en": "You can always talk it over with Teacher, if[n]you'd like.[n]"
   },
   {
    "id": "000cca",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おまえの幼なじみって、[n]ちょっと変わってるな。[n]",
-   "en": ""
+   "en": "This childhood friend of yours is a little[n]peculiar.[n]"
   },
   {
    "id": "000d0f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーん、おれも時々わかんなくなる[n]ことがある。[n]",
-   "en": ""
+   "en": "Yeahhh, sometimes even I can't figure him[n]out.[n]"
   },
   {
    "id": "000d54",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え？え？え？えぇぇーーーー[n]どうしたんですかぁーー？[n]",
-   "en": ""
+   "en": "Huh? Huh? Huh? Whaaaaat!? What's the[n]matterrr?[n]"
   },
   {
    "id": "000d9f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "なにか、あったんですかぁ？[n]",
-   "en": ""
+   "en": "Did something happeeen?[n]"
   },
   {
    "id": "000dd1",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "悩みがあるんだったらぁ、[n]先生でよかったら、相談にのるわよ。[n]",
-   "en": ""
+   "en": "If something's troubling youuu, you can[n]always talk it over with Teacher.[n]"
   },
   {
    "id": "000e24",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "先生のしゃべり方のテンポには[n]なれておいたほうがいいよ。[n]",
-   "en": ""
+   "en": "You had better get used to the tempo at[n]which our teacher speaks.[n]"
   },
   {
    "id": "000e73",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、それってーー[n]どういう意味ですかーーー[n]",
-   "en": ""
+   "en": "Whaaat? What do you meeean by thaaat?[n]"
   },
   {
    "id": "000eba",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大丈夫だって、カナちゃん。[n]気にしない、気にしない。[n]",
-   "en": ""
+   "en": "It's cool, Kana-chan. Never mind, never mind.[n]"
   },
   {
    "id": "000f05",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そうですかぁーー[n]",
-   "en": ""
+   "en": "Is that sooo?[n]"
   },
   {
    "id": "000f2d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "とりあえず、よろしくねー[c:611700]。[n]",
-   "en": ""
+   "en": "Well, anywaaay, it's nice to meet you,[n][c:611700].[n]"
   },
   {
    "id": "000fa3",
@@ -445,37 +445,37 @@
    "id": "000fe6",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "00106a",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "0010a4",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "0010c5",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "0012dd",
    "kind": "choice",
    "jp": "そんなことしてません。",
-   "en": ""
+   "en": "I did no such thing."
   },
   {
    "id": "0012f9",
    "kind": "choice",
    "jp": "ごめんなさい。",
-   "en": ""
+   "en": "I'm sorry."
   }
  ]
 }

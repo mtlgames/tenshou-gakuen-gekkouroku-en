@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あら大勢で。[n]",
-   "en": ""
+   "en": "Oh my, what a crowd.[n]"
   },
   {
    "id": "00003e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "那須乃教官！こんにちは！[n]",
-   "en": ""
+   "en": "Instructor Nasuno! Good day, ma'am![n]"
   },
   {
    "id": "00006e",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "はい、こんにちは。[n]",
-   "en": ""
+   "en": "Yes, good day to you.[n]"
   },
   {
    "id": "000098",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ところであなた・・[n][c:611200]？[n]",
-   "en": ""
+   "en": "By the way, you there...[n][c:611200]?[n]"
   },
   {
    "id": "0000cb",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "月詠に行ったのでは？[n]",
-   "en": ""
+   "en": "Had you not gone to Tsukuyomi?[n]"
   },
   {
    "id": "0000f7",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "里帰りですか。[n]逃げ戻ったわけではありませんのね。[n]",
-   "en": ""
+   "en": "A visit home, is it? So you have not come[n]running back with your tail between your[n]legs.[n]"
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あの・・？[n]",
-   "en": ""
+   "en": "Uh, um...?[n]"
   },
   {
    "id": "000166",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "こちら、天照館高校の[n][r:6:なすのみさき]那須乃美沙紀教官です。[n]",
-   "en": ""
+   "en": "This is Instructor Misaki Nasuno, of[n]Tenshoukan High School.[n]"
   },
   {
    "id": "0001bc",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "美沙紀さん、こちらが[n]月詠学院ＳＧコースの結崎亮くん。[n]",
-   "en": ""
+   "en": "Misaki-san, this is Ryou Yuuzaki-kun, from[n]the SG course at Tsukuyomi Academy.[n]"
   },
   {
    "id": "000209",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "以後、お見知り置きを。[n]",
-   "en": ""
+   "en": "Please remember her from now on.[n]"
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よろしくお願いしまーす。[n]",
-   "en": ""
+   "en": "Nice to meet you, ma'aaam![n]"
   },
   {
    "id": "000267",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・個性的な服装ですこと。[n]",
-   "en": ""
+   "en": "...What very individual attire.[n]"
   },
   {
    "id": "000299",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、え、う・・[n]よく言われます。[n]",
-   "en": ""
+   "en": "Oh, uh, um... I get that a lot.[n]"
   },
   {
    "id": "00032e",
@@ -102,25 +102,25 @@
    "id": "000371",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "0003af",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "0003e9",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   },
   {
    "id": "000421",
    "kind": "name",
    "jp": "女性",
-   "en": ""
+   "en": "Woman"
   }
  ]
 }

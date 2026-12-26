@@ -6,126 +6,126 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "今のって、何？[n]暗くて良く見えなかったけど・・・[n]",
-   "en": ""
+   "en": "What was that just now? It was so dark, I[n]couldn't really see...[n]"
   },
   {
    "id": "000061",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もしかして、私たち動物の[r:2:すみか]住処に[n]オジャマしちゃったのかな？[n]",
-   "en": ""
+   "en": "Do you think maybe we barged into some[n]animals' home?[n]"
   },
   {
    "id": "0000bf",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、[c:610f00]って強いね。[n]みんな逃げちゃったみたいだけど、[n]",
-   "en": ""
+   "en": "You're really strong though, huh,[n][c:610f00]? It looks like they all[n]ran away,[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "峰打ちって感じなの？[n]",
-   "en": ""
+   "en": "so was that, like, hitting them with the flat of[n]the blade?[n]"
   },
   {
    "id": "00013c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしたちが悪いのかも[n]しれなかったんだよね。[n]",
-   "en": ""
+   "en": "I guess we might've been the ones in the[n]wrong, you know?[n]"
   },
   {
    "id": "000181",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "勝手に中に入ってきて・・・[n]",
-   "en": ""
+   "en": "We just walked right in...[n]"
   },
   {
    "id": "0001b3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ちがうの。[n]守ってくれたんだよね。ありがとう。[n]",
-   "en": ""
+   "en": "Oh, that's not what I meant! You were[n]protecting me, weren't you? Thank you.[n]"
   },
   {
    "id": "0001fc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ただ、わたしがここに入ろうなんて[n]言わなかったらと思って・・・[n]",
-   "en": ""
+   "en": "I was just thinking, if only I hadn't said we[n]should come in here...[n]"
   },
   {
    "id": "000251",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、外。[n]雨あがってる。[n]",
-   "en": ""
+   "en": "Oh, look outside. The rain's stopped.[n]"
   },
   {
    "id": "000280",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "行こうよ。あんまり遅れると、[n]みんな心配してるかもしれないから。[n]",
-   "en": ""
+   "en": "Let's go. If we're too late, everybody might be[n]worrying about us.[n]"
   },
   {
    "id": "0002d7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "急ごう。[n]",
-   "en": ""
+   "en": "Let's hurry.[n]"
   },
   {
    "id": "0002f7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、来た来た。[n]おまえらが最後だぞー[n]",
-   "en": ""
+   "en": "Oho, here they come! You two are the last![n]"
   },
   {
    "id": "000334",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ごめんなさい。途中で雨宿り[n]してたんだけど、いろいろあって・・・[n]",
-   "en": ""
+   "en": "I'm sorry. We took shelter from the rain on[n]the way, and then stuff happened...[n]"
   },
   {
    "id": "00038b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いろいろ？[n]",
-   "en": ""
+   "en": "Stuff?[n]"
   },
   {
    "id": "0003ad",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "途中で追い抜いた覚えがないぞ。[n][c:610100]、何があったんだ？[n]",
-   "en": ""
+   "en": "I don't remember passing you guys on the[n]way. [c:610100], what happened?[n]"
   },
   {
    "id": "0003fc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "マジかよぉーー[n]",
-   "en": ""
+   "en": "For reeeal!?[n]"
   },
   {
    "id": "000422",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そ、そんなことないって。[n]途中で雨宿りしてただけだもん。[n]",
-   "en": ""
+   "en": "N-No, it's nothing like that! We were just[n]waiting out the rain![n]"
   },
   {
    "id": "000471",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、意味深だなぁ・・[n]ちょっとこっちに来て詳しく教えろ。[n]",
-   "en": ""
+   "en": "Ooh, sounds juicy... C'mere a sec and gimme[n]all the details.[n]"
   },
   {
    "id": "0004c0",
@@ -139,56 +139,56 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "な、なんだよ。[n]顔真っ赤にして怒るなって。[n]",
-   "en": ""
+   "en": "Wh-Whoa, dude. No need to go all red in the[n]face and get mad.[n]"
   },
   {
    "id": "00052f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなに、怒ることないのにぃ・・・[n]",
-   "en": ""
+   "en": "You don't have to get that mad about it...[n]"
   },
   {
    "id": "000569",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、恥ずかしがるなって。[n]なにかあったの？[n]",
-   "en": ""
+   "en": "C'mon, don't be shy. Did something happen?[n]"
   },
   {
    "id": "0005b0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょ、ちょっと待ってよ結崎くん。[n]",
-   "en": ""
+   "en": "W-Wait a second, Yuuzaki-kun![n]"
   },
   {
    "id": "0005e8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははははは。[n]",
-   "en": ""
+   "en": "Ha ha ha ha ha![n]"
   },
   {
    "id": "00060c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、その顔は？[c:610100]。[n]",
-   "en": ""
+   "en": "What's with that face, [c:610100]?[n]"
   },
   {
    "id": "000640",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まったく、おまえってそういうの[n]奥手だからなぁ。[n]",
-   "en": ""
+   "en": "Jeez, you're so slow when it comes to this[n]stuff.[n]"
   },
   {
    "id": "000687",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "せっかくおれが気を利かせてやったのに[n]チャンスをものにできなかったのかぁ？[n]",
-   "en": ""
+   "en": "I go to all that trouble to set it up for you, and[n]you couldn't even grab your chance?[n]"
   },
   {
    "id": "0006e8",
@@ -201,7 +201,7 @@
    "id": "00077a",
    "kind": "place",
    "jp": "洞窟",
-   "en": ""
+   "en": "Cave"
   },
   {
    "id": "000931",

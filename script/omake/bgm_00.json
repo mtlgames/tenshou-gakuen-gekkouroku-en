@@ -5,37 +5,37 @@
    "id": "000018",
    "kind": "table",
    "jp": "タイトル画面",
-   "en": ""
+   "en": "Title Screen"
   },
   {
    "id": "00002a",
    "kind": "table",
    "jp": "スライドパズル",
-   "en": ""
+   "en": "Sliding Puzzle"
   },
   {
    "id": "00003e",
    "kind": "table",
    "jp": "Ｇ★Ｇマシーン",
-   "en": ""
+   "en": "G★G Machine"
   },
   {
    "id": "000052",
    "kind": "table",
    "jp": "アイキャッチ",
-   "en": ""
+   "en": "Eyecatch"
   },
   {
    "id": "000064",
    "kind": "table",
    "jp": "月光録モード",
-   "en": ""
+   "en": "Gekkouroku Mode"
   },
   {
    "id": "000076",
    "kind": "table",
    "jp": "売店",
-   "en": ""
+   "en": "School Store"
   },
   {
    "id": "000081",
@@ -47,145 +47,145 @@
    "id": "00008e",
    "kind": "table",
    "jp": "月詠学院内・外　春",
-   "en": ""
+   "en": "Tsukuyomi Academy: Spring"
   },
   {
    "id": "0000a7",
    "kind": "table",
    "jp": "月詠学院内・外　夏",
-   "en": ""
+   "en": "Tsukuyomi Academy: Summer"
   },
   {
    "id": "0000c0",
    "kind": "table",
    "jp": "月詠学院内・外　秋",
-   "en": ""
+   "en": "Tsukuyomi Academy: Autumn"
   },
   {
    "id": "0000da",
    "kind": "table",
    "jp": "月詠学院内・外　冬",
-   "en": ""
+   "en": "Tsukuyomi Academy: Winter"
   },
   {
    "id": "0000f4",
    "kind": "table",
    "jp": "月詠学院内　結界の中",
-   "en": ""
+   "en": "Tsukuyomi Inside the Barrier"
   },
   {
    "id": "000110",
    "kind": "table",
    "jp": "天照郷",
-   "en": ""
+   "en": "Tenshou Village"
   },
   {
    "id": "00011e",
    "kind": "table",
    "jp": "月島マリンパーク",
-   "en": ""
+   "en": "Tsukishima Marine Park"
   },
   {
    "id": "000136",
    "kind": "table",
    "jp": "赤坂神社",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000146",
    "kind": "table",
    "jp": "紫上家・別邸",
-   "en": ""
+   "en": "Shinokami Family Villa"
   },
   {
    "id": "00015a",
    "kind": "table",
    "jp": "ＳＧコースのテーマ",
-   "en": ""
+   "en": "SG Course Theme"
   },
   {
    "id": "000174",
    "kind": "table",
    "jp": "執行部のテーマ",
-   "en": ""
+   "en": "Executive Committee Theme"
   },
   {
    "id": "00018a",
    "kind": "table",
    "jp": "旧執行部のテーマ",
-   "en": ""
+   "en": "Former Committee Theme"
   },
   {
    "id": "0001a2",
    "kind": "table",
    "jp": "オーストラリア",
-   "en": ""
+   "en": "Australia"
   },
   {
    "id": "0001b8",
    "kind": "table",
    "jp": "体育祭",
-   "en": ""
+   "en": "Sports Festival"
   },
   {
    "id": "0001c6",
    "kind": "table",
    "jp": "月詠祭",
-   "en": ""
+   "en": "Tsukuyomi Festival"
   },
   {
    "id": "0001d4",
    "kind": "table",
    "jp": "楽しい",
-   "en": ""
+   "en": "Happy"
   },
   {
    "id": "0001e2",
    "kind": "table",
    "jp": "悲しい",
-   "en": ""
+   "en": "Sad"
   },
   {
    "id": "0001f0",
    "kind": "table",
    "jp": "苦しい",
-   "en": ""
+   "en": "Painful"
   },
   {
    "id": "0001fe",
    "kind": "table",
    "jp": "陰謀",
-   "en": ""
+   "en": "Conspiracy"
   },
   {
    "id": "00020a",
    "kind": "table",
    "jp": "仲間",
-   "en": ""
+   "en": "Friends"
   },
   {
    "id": "000216",
    "kind": "table",
    "jp": "恋人",
-   "en": ""
+   "en": "Sweethearts"
   },
   {
    "id": "000222",
    "kind": "table",
    "jp": "男同士",
-   "en": ""
+   "en": "Man to Man"
   },
   {
    "id": "000230",
    "kind": "table",
    "jp": "平和",
-   "en": ""
+   "en": "Peace"
   },
   {
    "id": "00023c",
    "kind": "table",
    "jp": "クリスマス",
-   "en": ""
+   "en": "Christmas"
   },
   {
    "id": "00024e",
@@ -197,25 +197,25 @@
    "id": "00026e",
    "kind": "table",
    "jp": "男たちのフィナーレ",
-   "en": ""
+   "en": "The Men's Finale"
   },
   {
    "id": "000288",
    "kind": "table",
    "jp": "もうひとつの終幕",
-   "en": ""
+   "en": "Another Final Curtain"
   },
   {
    "id": "0002a0",
    "kind": "table",
    "jp": "危機１",
-   "en": ""
+   "en": "Crisis 1"
   },
   {
    "id": "0002ae",
    "kind": "table",
    "jp": "危機２",
-   "en": ""
+   "en": "Crisis 2"
   }
  ]
 }

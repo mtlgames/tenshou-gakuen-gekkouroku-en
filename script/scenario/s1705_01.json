@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "そうね。[n]",
-   "en": ""
+   "en": "That's right.[n]"
   },
   {
    "id": "000a42",
@@ -698,7 +698,7 @@
    "id": "001a7a",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "001eff",
@@ -722,7 +722,7 @@
    "id": "00242e",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": ""
+   "en": "On Campus - Day"
   }
  ]
 }

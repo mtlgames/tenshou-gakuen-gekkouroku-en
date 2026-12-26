@@ -54,19 +54,19 @@
    "id": "0001b5",
    "kind": "place",
    "jp": "売店・地下",
-   "en": ""
+   "en": "Store - Basement"
   },
   {
    "id": "000303",
    "kind": "dlg",
    "jp": "いらっしゃいませ。[n]",
-   "en": ""
+   "en": "Welcome.[n]"
   },
   {
    "id": "000329",
    "kind": "dlg",
    "jp": "ありがとうございました。[n]",
-   "en": ""
+   "en": "Thank you very much.[n]"
   }
  ]
 }

@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。[n]",
-   "en": ""
+   "en": "Hmph.[n]"
   },
   {
    "id": "000ba1",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "000d5c",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "age",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, ma'am.[n]"
   },
   {
    "id": "0012fe",

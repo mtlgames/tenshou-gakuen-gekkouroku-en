@@ -13,55 +13,55 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、昴生。[n]なにしてんだ一人で。[n]",
-   "en": ""
+   "en": "Oh, hey, Kousei. What are you doing here all[n]alone?[n]"
   },
   {
    "id": "000077",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・おれがどこでなにをしようが[n]お前らには関係ない。[n]",
-   "en": ""
+   "en": "...Where I go and what I do is none of your[n]business.[n]"
   },
   {
    "id": "0000c2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "昴生ちゃん、一緒に遊ぼうよ。[n][r:3:ぶっちょうづら]仏頂面してないでさーー[n]",
-   "en": ""
+   "en": "Kousei-chan, come play with us! Don't be[n]such a sourpusssss![n]"
   },
   {
    "id": "000122",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・断る。[n]",
-   "en": ""
+   "en": "...No.[n]"
   },
   {
    "id": "000148",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あーあ、行っちゃったよ。[n]ほんと愛想ないよねえ。[n]",
-   "en": ""
+   "en": "Awww, he left. He's seriously got zero charm.[n]"
   },
   {
    "id": "00018f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、そういうヤツだからな。[n]好きにさせとこう。[n]",
-   "en": ""
+   "en": "Well, that's just how he is. Let's leave him to[n]it.[n]"
   },
   {
    "id": "0001d4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この神社に、昴生の興味を[n]ひくものがあるのかな・・？[n]",
-   "en": ""
+   "en": "I wonder, is there something at this shrine[n]that would interest Kousei...?[n]"
   },
   {
    "id": "000289",
    "kind": "place",
    "jp": "赤坂神社",
-   "en": ""
+   "en": "Akasaka Shrine"
   }
  ]
 }

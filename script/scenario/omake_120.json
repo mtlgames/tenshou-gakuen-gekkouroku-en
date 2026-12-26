@@ -173,13 +173,13 @@
    "id": "000696",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   },
   {
    "id": "000862",
    "kind": "place",
    "jp": "街中",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "000891",
@@ -191,13 +191,13 @@
    "id": "0008d0",
    "kind": "name",
    "jp": "ボギー",
-   "en": ""
+   "en": "Bogey"
   },
   {
    "id": "000903",
    "kind": "name",
    "jp": "ボギー",
-   "en": ""
+   "en": "Bogey"
   }
  ]
 }

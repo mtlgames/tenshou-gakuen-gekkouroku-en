@@ -6,286 +6,286 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[r:6:じゅうにがっしょうのふう]十二月将の封を張ったわ。[n]これでしばらくは入ってこれないはず。[n]",
-   "en": ""
+   "en": "I've put up a Twelve Generals Seal. That[n]should keep them out for a while.[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さて、出ていらっしゃい。[n]近くにいるのはわかってるのよ。[n]",
-   "en": ""
+   "en": "Now, come on out. I know you're somewhere[n]close by.[n]"
   },
   {
    "id": "0000da",
    "kind": "dlg",
    "speaker": "gir",
    "jp": "あなたたち・・・だれ？[n]",
-   "en": ""
+   "en": "You people... Who are you?[n]"
   },
   {
    "id": "000108",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "大丈夫よ。怖かったでしょう。[n]すぐにここから出してあげるからね。[n]",
-   "en": ""
+   "en": "It's all right. You must have been scared.[n]We'll get you out of here right away, okay?[n]"
   },
   {
    "id": "00015f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、どうしてこんなところにいたの？[n]",
-   "en": ""
+   "en": "But what were you doing in a place like this?[n]"
   },
   {
    "id": "00019b",
    "kind": "dlg",
    "speaker": "gir",
    "jp": "わからない・・・[n]気が付いたらここにいて・・・[n]",
-   "en": ""
+   "en": "I don't know... When I came to, I was here...[n]"
   },
   {
    "id": "0001e0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "名前は？[n]",
-   "en": ""
+   "en": "What's your name?[n]"
   },
   {
    "id": "000200",
    "kind": "dlg",
    "speaker": "gir",
    "jp": "わからない・・・いえ・・・[n][r:1:ゆう]尤・・・たしかそう呼ばれていた。[n]",
-   "en": ""
+   "en": "I don't know... No... Yuu... I think that is what[n]I was called.[n]"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ゆう？[n]",
-   "en": ""
+   "en": "Yuu?[n]"
   },
   {
    "id": "00027c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、[c:610100]、理緒。[n]ここにいたのか。[n]",
-   "en": ""
+   "en": "Yo, [c:610100], Rio! So this is[n]where you guys were.[n]"
   },
   {
    "id": "0002b9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "体調はもう大丈夫なのか？[n]",
-   "en": ""
+   "en": "You feeling okay now?[n]"
   },
   {
    "id": "0002e9",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "その子が、さっき連絡のあった少女？[n]",
-   "en": ""
+   "en": "Is that the girl you reported just now?[n]"
   },
   {
    "id": "000323",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、かわいいー[n]でも、どうしてこんなところに？[n]",
-   "en": ""
+   "en": "Wow, she's so cuuute! But what's she doing in[n]a place like this?[n]"
   },
   {
    "id": "000386",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その答えなら知っている。[n]",
-   "en": ""
+   "en": "I know the answer to that.[n]"
   },
   {
    "id": "0003b6",
    "kind": "dlg",
    "speaker": "gir",
    "jp": "キャーーー！[n]",
-   "en": ""
+   "en": "Eeeeeek![n]"
   },
   {
    "id": "0003da",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こいつは、天魔だ。[n]",
-   "en": ""
+   "en": "She's a tenma.[n]"
   },
   {
    "id": "000404",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、何をするつもりだ。[n]",
-   "en": ""
+   "en": "Hey, what do you think you're doing!?[n]"
   },
   {
    "id": "000434",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれたちの任務は、ここに群れている[n]天魔を一掃することのはずだ。[n]",
-   "en": ""
+   "en": "Our mission is to wipe out the tenma[n]swarming here. Or so I was told.[n]"
   },
   {
    "id": "00048b",
    "kind": "dlg",
    "speaker": "gir",
    "jp": "いや・・・・・[n]",
-   "en": ""
+   "en": "No...[n]"
   },
   {
    "id": "0004b1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やめて、昴生。その子、悪意がない。[n]ただおびえてるだけよ。[n]",
-   "en": ""
+   "en": "Stop it, Kousei. There's no malice in her.[n]She's just frightened.[n]"
   },
   {
    "id": "000502",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ここに入ってから聞こえていた[n]孤独の声はその子の声だったのよ。[n]",
-   "en": ""
+   "en": "The lonely voice I've been hearing since we[n]came in here... It was hers.[n]"
   },
   {
    "id": "000557",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。悪意がない？[n]",
-   "en": ""
+   "en": "Hmph. No malice?[n]"
   },
   {
    "id": "000581",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "確かにそうだろうさ。[n]",
-   "en": ""
+   "en": "I'm sure there isn't.[n]"
   },
   {
    "id": "0005ad",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こいつらは、悪意さえなく[n]ただ[r:1:たわむ]戯れに人を殺す。[n]",
-   "en": ""
+   "en": "These things don't even need malice. They[n]kill people for mere sport.[n]"
   },
   {
    "id": "0005ff",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そういう存在だ。[n]",
-   "en": ""
+   "en": "That's what they are.[n]"
   },
   {
    "id": "000627",
    "kind": "dlg",
    "speaker": "gir",
    "jp": "いやだ・・・こないで・・・・・[n]",
-   "en": ""
+   "en": "No... Stay away...[n]"
   },
   {
    "id": "00065d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "くっ、逃がすか！[n]",
-   "en": ""
+   "en": "Tch! You're not getting away![n]"
   },
   {
    "id": "000685",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あかん。通信が切れた。[n]",
-   "en": ""
+   "en": "Ain't no good. We lost the signal.[n]"
   },
   {
    "id": "0006b3",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "少女か・・・[n]",
-   "en": ""
+   "en": "A girl...[n]"
   },
   {
    "id": "0006d7",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "彼が言ってることが本当なら、[n]意志を持った天魔。[n]",
-   "en": ""
+   "en": "If what he says is true, she is a tenma with a[n]will of her own.[n]"
   },
   {
    "id": "00071e",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "上級天魔ということになる。[n]",
-   "en": ""
+   "en": "That would make her a high-ranking tenma.[n]"
   },
   {
    "id": "000750",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "それも、こちらに敵意を一方的に[n]持っているわけでもなさそうだな。[n]",
-   "en": ""
+   "en": "And one that does not seem to bear us any[n]one-sided hostility, at that.[n]"
   },
   {
    "id": "0007a7",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "位置はわかる。[n]中に入るか？[n]",
-   "en": ""
+   "en": "I know where they are. We goin' in?[n]"
   },
   {
    "id": "0007da",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そうしよう。[n]できたら、保護したい。[n]",
-   "en": ""
+   "en": "Let us do so. I would like to take her into[n]protection, if possible.[n]"
   },
   {
    "id": "000815",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "神祇庁のお役人が板についてきたな。[n]",
-   "en": ""
+   "en": "You're gettin' to be a regular Agency[n]bureaucrat, ain't ya?[n]"
   },
   {
    "id": "00084f",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "言うなよ。[n]",
-   "en": ""
+   "en": "Don't say it.[n]"
   },
   {
    "id": "000871",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あーあ、[n]映画には間に合えへんかぁー[n]",
-   "en": ""
+   "en": "Aw, shoot. Guess I ain't gonna make it back[n]for my movie.[n]"
   },
   {
    "id": "0008ac",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "昴生はどっちに？[n]",
-   "en": ""
+   "en": "Which way did Kousei go?[n]"
   },
   {
    "id": "0008d4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "操さん、あそこ！[n]",
-   "en": ""
+   "en": "Misao-san, over there![n]"
   },
   {
    "id": "0009a0",
    "kind": "place",
    "jp": "ワンダーパーク内",
-   "en": ""
+   "en": "Inside Wonder Park"
   },
   {
    "id": "000a5c",
@@ -309,19 +309,19 @@
    "id": "000ece",
    "kind": "place",
    "jp": "ワンダーパーク跡",
-   "en": ""
+   "en": "Wonder Park Ruins"
   },
   {
    "id": "00106b",
    "kind": "place",
    "jp": "ワンダーパーク内",
-   "en": ""
+   "en": "Inside Wonder Park"
   },
   {
    "id": "00114a",
    "kind": "caption",
    "jp": "ワンダーパーク内",
-   "en": ""
+   "en": "Inside Wonder Park"
   }
  ]
 }

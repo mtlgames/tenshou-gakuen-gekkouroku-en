@@ -6,61 +6,61 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、道案内とかって言って[n]寄り道しちゃったね。[n]",
-   "en": ""
+   "en": "Hmm, I said I'd show you the way, and then[n]we went and took a detour, huh?[n]"
   },
   {
    "id": "000063",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ここ、ここ。[n]こっちが女子寮で、そっちが男子寮。[n]",
-   "en": ""
+   "en": "Oh, here, right here. This one's the girls'[n]dorm, and that one's the boys' dorm.[n]"
   },
   {
    "id": "0000ae",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ダメだよ。女子寮は、男子禁制。[n]応接ロビーから奥は、秘密の花園なの。[n]",
-   "en": ""
+   "en": "Oh, no, you can't! No boys allowed in the[n]girls' dorm. Past the reception lobby, it's a[n]secret garden.[n]"
   },
   {
    "id": "00010d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "って言っても、[n]",
-   "en": ""
+   "en": "Although, having said that,[n]"
   },
   {
    "id": "000133",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "内緒で男の子を招き入れちゃってる事も[n]あるみたいだけどね。[n]",
-   "en": ""
+   "en": "it sounds like some of the girls do sneak boys[n]in on the quiet.[n]"
   },
   {
    "id": "000184",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？わたしは、そんなことしないよー[n]",
-   "en": ""
+   "en": "Huh? I'd never do a thing like thaaat![n]"
   },
   {
    "id": "0001be",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、それじゃあ、また明日ね。[n]",
-   "en": ""
+   "en": "Mm-hmm, see you tomorrow, then.[n]"
   },
   {
    "id": "000221",
    "kind": "place",
    "jp": "街中",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "0002cd",
    "kind": "place",
    "jp": "寮・共同スペース",
-   "en": ""
+   "en": "Dorm - Lounge"
   }
  ]
 }

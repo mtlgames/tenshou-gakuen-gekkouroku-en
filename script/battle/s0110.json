@@ -12,7 +12,7 @@
    "id": "0000e5",
    "kind": "dlg",
    "jp": "戦闘操作説明を読みますか？[n]",
-   "en": ""
+   "en": "Read the battle instructions?[n]"
   },
   {
    "id": "000107",
@@ -78,7 +78,7 @@
    "id": "0002ec",
    "kind": "dlg",
    "jp": "ありがとうございました[n]",
-   "en": ""
+   "en": "Thank you for reading.[n]"
   }
  ]
 }

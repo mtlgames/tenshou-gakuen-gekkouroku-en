@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000ced",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やったー[n]",
-   "en": ""
+   "en": "Yaaay![n]"
   },
   {
    "id": "000d84",
@@ -550,13 +550,13 @@
    "id": "0017c5",
    "kind": "place",
    "jp": "ＶＴルーム",
-   "en": ""
+   "en": "VT Room"
   },
   {
    "id": "001c75",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": ""
+   "en": "Off Campus - Dusk"
   }
  ]
 }

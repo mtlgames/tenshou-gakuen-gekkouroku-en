@@ -6,62 +6,62 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、[c:610100]。[n]種目もう決めたか？[n]",
-   "en": ""
+   "en": "Oh, hey, [c:610100]. Picked your[n]event yet?[n]"
   },
   {
    "id": "000051",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれはやっぱりリレーに決めた。[n]目立つし。[n]",
-   "en": ""
+   "en": "I'm going with the relay, no question. You[n]really stand out in that one.[n]"
   },
   {
    "id": "000092",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は汗をかかない競技希望だけど、[n]体育祭だからそんなのないんだよね。[n]",
-   "en": ""
+   "en": "I would prefer an event that involves no[n]sweating, but I suppose a Sports Festival has[n]no such thing.[n]"
   },
   {
    "id": "0000ed",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "めんどーなら休めばいいだろ。[n]",
-   "en": ""
+   "en": "If it's such a pain, just skip it, dude.[n]"
   },
   {
    "id": "000121",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そういうことはしない。[n]きみじゃないんだから。[n]",
-   "en": ""
+   "en": "I don't do that sort of thing. I'm not you.[n]"
   },
   {
    "id": "000166",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "マジメだこと。ま、お前らしいけど。[n][c:610100]も早く決めとけよ。[n]",
-   "en": ""
+   "en": "Mr. Serious, huh? Well, that's you all over.[n]You better pick soon too,[n][c:610100].[n]"
   },
   {
    "id": "0001b9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "練習の積み重ねが[n]本番でものをいうからな。[n]",
-   "en": ""
+   "en": "It's all the practice you put in that pays off on[n]the big day.[n]"
   },
   {
    "id": "0001fa",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おまえらしくないセリフだな・・[n]",
-   "en": ""
+   "en": "That doesn't sound like you at all...[n]"
   },
   {
    "id": "000273",
    "kind": "place",
    "jp": "ねこやカフェ",
-   "en": ""
+   "en": "Nekoya Cafe"
   }
  ]
 }

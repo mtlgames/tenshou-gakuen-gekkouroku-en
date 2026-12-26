@@ -6,146 +6,146 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっほー。お散歩中？[n]このあとＢＩＴルーム行くんだよね？[n]",
-   "en": ""
+   "en": "Yahooo! Out for a walk? You're going to the[n]BIT Room after this, right?[n]"
   },
   {
    "id": "000069",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、私もひなたぼっこしてから行くよ。[n]",
-   "en": ""
+   "en": "Yep, me too, right after I soak up some sun![n]"
   },
   {
    "id": "0000a7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]も一緒に[n]ひなたぼっこする？[n]",
-   "en": ""
+   "en": "Wanna come soak up some sun with me,[n][c:610600]?[n]"
   },
   {
    "id": "0000dd",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あはははっ！[n]冗談ばっかりーー[n]",
-   "en": ""
+   "en": "Ahahaha! You're such a jokerrr![n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]って[n]面白いよねえ。[n]",
-   "en": ""
+   "en": "[c:610600], you're so funny,[n]y'know that?[n]"
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "変な人ーー[n]",
-   "en": ""
+   "en": "You're so weeeird![n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。天気いいもんね。[n]お日様に当たらないと損だよ。[n]",
-   "en": ""
+   "en": "Yep! The weather's so nice! You're missing[n]out if you don't get some sun.[n]"
   },
   {
    "id": "0001ad",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。天気いいもんね。[n]お日様に当たらないと損だよ。[n]",
-   "en": ""
+   "en": "Yep! The weather's so nice! You're missing[n]out if you don't get some sun.[n]"
   },
   {
    "id": "0001f8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。天気いいもんね。[n]お日様に当たらないと損だよ。[n]",
-   "en": ""
+   "en": "Yep! The weather's so nice! You're missing[n]out if you don't get some sun.[n]"
   },
   {
    "id": "000243",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、え、え？[n]私、悪いこと言った？[n]",
-   "en": ""
+   "en": "Huh? Huh? Whaaat? Did I say something bad?[n]"
   },
   {
    "id": "00027c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・・変な人ーー[n]",
-   "en": ""
+   "en": "...You're so weeeird.[n]"
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんで無視するのよう・・・[n]ぶーーー・・・[n]",
-   "en": ""
+   "en": "Why are you ignoring meee...? Boooo...[n]"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーーん。[n]",
-   "en": ""
+   "en": "Hmmmm.[n]"
   },
   {
    "id": "000307",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "私とひなたぼっこするのが[n]そんなに悲しいかなぁ。[n]",
-   "en": ""
+   "en": "Is soaking up the sun with me really that sad?[n]"
   },
   {
    "id": "00034e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "悩むことないと思うよーー[n]せっかく天気いいんだから、ね？[n]",
-   "en": ""
+   "en": "You don't have to think so haaard! The[n]weather's so nice and all, so c'mon, okay?[n]"
   },
   {
    "id": "00039d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よし、じゃあ、[n]芝生に寝っ転がろう！[n]",
-   "en": ""
+   "en": "Okay, then let's go flop down on the grass![n]"
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ごろーーん。ごろーーん。[n]",
-   "en": ""
+   "en": "Rolly-rolllly. Rolly-rolllly.[n]"
   },
   {
    "id": "000408",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あははーー[n]楽しいねーーーー[n]",
-   "en": ""
+   "en": "Ahahaaa! This is so much fuuuuun![n]"
   },
   {
    "id": "00043b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっぱり私、[n]一人でひなたぼっこしてるよ。[n]",
-   "en": ""
+   "en": "I think I'll just soak up the sun all by myself[n]after all.[n]"
   },
   {
    "id": "00047c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、じゃあね。[n]",
-   "en": ""
+   "en": "Yep, see ya.[n]"
   },
   {
    "id": "0004bd",
    "kind": "place",
    "jp": "中庭",
-   "en": ""
+   "en": "Courtyard"
   }
  ]
 }

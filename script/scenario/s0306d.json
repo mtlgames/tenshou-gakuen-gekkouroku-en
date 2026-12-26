@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "海洋テーマパークかあ。[n]来たことないや。[n]",
-   "en": ""
+   "en": "A marine theme park, huh? I've never been to[n]one.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ここ、ジェットコースターが面白いよ。[n]すんごい怖いの。[n]",
-   "en": ""
+   "en": "The roller coaster here's a blast. It's suuuper[n]scary![n]"
   },
   {
    "id": "0000a6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "水族館もあるね。[n]さて、どこに行こうか。[n]",
-   "en": ""
+   "en": "There is an aquarium, too. Now, where shall[n]we go?[n]"
   },
   {
    "id": "0000e3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ、ジェットコースター好き。[n]",
-   "en": ""
+   "en": "Dude, I love roller coasters.[n]"
   },
   {
    "id": "000119",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "子供ねえ・・[n]",
-   "en": ""
+   "en": "What a child...[n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "へぇ、二人乗りなんだ。[n]客席が長いヤツじゃないんだね。[n]",
-   "en": ""
+   "en": "Huh, so it's a two-seater. Not one of those[n]with a long row of cars.[n]"
   },
   {
    "id": "00018a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "小さいけど、すっごい速いよ。[n]",
-   "en": ""
+   "en": "It's little, but it's super fast![n]"
   },
   {
    "id": "0001be",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "私、前に乗ったとき、[n]すっごい叫んじゃった。[n]",
-   "en": ""
+   "en": "I screamed my head off when I rode it before![n]"
   },
   {
    "id": "000201",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それ、誰と乗ったの？[n]",
-   "en": ""
+   "en": "Whom did you ride it with?[n]"
   },
   {
    "id": "00022d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へ？気になる？[n]",
-   "en": ""
+   "en": "Huh? You wanna know?[n]"
   },
   {
    "id": "000253",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "べ、別に・・[n]なんとなく聞いただけだよ。[n]",
-   "en": ""
+   "en": "N-Not particularly... I was merely asking.[n]"
   },
   {
    "id": "000292",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "とにかく、男二人で乗るのは[n]ごめんだな。そんな趣味はない。[n]",
-   "en": ""
+   "en": "Anyway, two guys riding together? No thanks.[n]I don't swing that way.[n]"
   },
   {
    "id": "0002e3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]、[n]誰と乗りたい？[n]",
-   "en": ""
+   "en": "[c:610600], who do you wanna[n]ride with?[n]"
   },
   {
    "id": "00030d",
@@ -111,665 +111,665 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・うん。[n]",
-   "en": ""
+   "en": ".........Okay.[n]"
   },
   {
    "id": "0003a7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まあ、趣味の問題だから[n]口出しはしない。[n]",
-   "en": ""
+   "en": "Well, it's a matter of taste, so I'm staying out[n]of it.[n]"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "て、照れてるんだよね、うん。[n]聞き方が悪いんだよ、うん。[n]",
-   "en": ""
+   "en": "H-He's just embarrassed, yeah. It's the way[n]you asked him, yeah.[n]"
   },
   {
    "id": "000435",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、どっちにする？[n]",
-   "en": ""
+   "en": "So, which one's it gonna be?[n]"
   },
   {
    "id": "000461",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おう[c:610100]。[n]",
-   "en": ""
+   "en": "O-Oh, [c:610100].[n]"
   },
   {
    "id": "000489",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前の気持ちはうれしいが、おれの[n]気持ちはどっちかというと女の子・・・[n]",
-   "en": ""
+   "en": "I'm flattered by your feelings, dude, but if I[n]had to say, my own feelings are more for[n]girls...[n]"
   },
   {
    "id": "0004e6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（あぁ、よかった・・・・）[n]",
-   "en": ""
+   "en": "(Oh, thank goodness...)[n]"
   },
   {
    "id": "000518",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あははははっ！！[n]いいね、最高っ！！[n]",
-   "en": ""
+   "en": "Ahahahaha!! Nice, that's the best!![n]"
   },
   {
    "id": "000553",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "んじゃ、そういうことで決定！[n]",
-   "en": ""
+   "en": "Okaaay, then it's decided![n]"
   },
   {
    "id": "000587",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょっと待てこら！[n]おれは由紀ちゃんと・・・[n]",
-   "en": ""
+   "en": "Hey, wait just a minute! I'm riding with[n]Yuki-chan...[n]"
   },
   {
    "id": "0005ca",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあ私、理緒と乗るね。[n]",
-   "en": ""
+   "en": "Then I'll ride with Rio.[n]"
   },
   {
    "id": "0005fa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "おーけい、べいびー[n]",
-   "en": ""
+   "en": "Oh-kay, bay-bee.[n]"
   },
   {
    "id": "000624",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "人の話を聞けっ！！[n]",
-   "en": ""
+   "en": "Listen to me, will ya!?[n]"
   },
   {
    "id": "00064e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・・ったくよう。[n]なんでお前と一緒にこんな・・・[n]",
-   "en": ""
+   "en": "...Aw, man. Why do I have to be on this thing[n]with you...[n]"
   },
   {
    "id": "00069b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おわ。来た。[n]",
-   "en": ""
+   "en": "Whoa. Here it comes.[n]"
   },
   {
    "id": "0006bf",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ひゃっほーーーーーー！[n]",
-   "en": ""
+   "en": "Yahooooooo![n]"
   },
   {
    "id": "0006ed",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いえーーーーーーーーーい！！[n]",
-   "en": ""
+   "en": "Yeaaaaaaaaah!![n]"
   },
   {
    "id": "000721",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さいこーーーーーーーーっ！！[n]",
-   "en": ""
+   "en": "This is awesoooooome!![n]"
   },
   {
    "id": "000755",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんてこった・・[n]思いっきり楽しんじまった・・[n]",
-   "en": ""
+   "en": "What have I done... I totally had a blast...[n]"
   },
   {
    "id": "00079a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おつかれー[n]亮ちゃん、たのしそーだったねーー[n]",
-   "en": ""
+   "en": "Good jooob! Ryou-chan, you sure looked like[n]you were having fuuun![n]"
   },
   {
    "id": "0007dd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うるさいっ！[n]由紀ちゃんと一緒ならおれはもっと・・[n]",
-   "en": ""
+   "en": "Shut up! If I'd been with Yuki-chan, I[n]would've had way more...[n]"
   },
   {
    "id": "000826",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そのうち、[c:610300]の方が[n]良くなってきたりして。[n]",
-   "en": ""
+   "en": "Who knows, you might start liking[n][c:610300] better before long.[n]"
   },
   {
    "id": "00086b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気色悪いことを真顔で言うなっ！！[n]",
-   "en": ""
+   "en": "Don't say creepy stuff like that with a straight[n]face!![n]"
   },
   {
    "id": "0008a3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はいはい、まあまあ、[n]落ち着いて落ち着いて。[n]",
-   "en": ""
+   "en": "Yes, yes, now, now, calm down, everyone,[n]calm down.[n]"
   },
   {
    "id": "0008e6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "アトラクション、[n]一通り回りたいな。[n]",
-   "en": ""
+   "en": "I'd like to go around all the rides.[n]"
   },
   {
    "id": "000921",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "この組み合わせで。[n]",
-   "en": ""
+   "en": "In these same pairs.[n]"
   },
   {
    "id": "00094b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この組み合わせはやめろっ！[n]",
-   "en": ""
+   "en": "Anything but these pairs![n]"
   },
   {
    "id": "00097d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ちょ、ちょっと待ってくれ。[n]",
-   "en": ""
+   "en": "W-Wait just a moment, please.[n]"
   },
   {
    "id": "0009af",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、[n]冗談はほどほどに・・[n]",
-   "en": ""
+   "en": "[c:610200], kindly keep your jokes[n]within reason...[n]"
   },
   {
    "id": "0009e1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "バカ野郎。[n][c:610100]はいつも本気だ。[n]",
-   "en": ""
+   "en": "Don't be stupid. [c:610100] is[n]always serious.[n]"
   },
   {
    "id": "000a1a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]は本気で[n]お前と乗りたいんだ。[n]",
-   "en": ""
+   "en": "[c:610100] seriously wants to ride[n]with you, dude.[n]"
   },
   {
    "id": "000a52",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おかしな言い方はやめてくれっ！[n]",
-   "en": ""
+   "en": "Would you stop putting it in that peculiar[n]way!?[n]"
   },
   {
    "id": "000a88",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃ、わたし、[n]理緒ちゃんと一緒に乗るね。[n]",
-   "en": ""
+   "en": "Okay, I'm riding with Rio-chan![n]"
   },
   {
    "id": "000ac9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "おーけい、べいびー[n]",
-   "en": ""
+   "en": "Oh-kay, bay-bee.[n]"
   },
   {
    "id": "000af3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "由紀ちゃん、一緒に乗ろーぜ。[n]",
-   "en": ""
+   "en": "Yuki-chan, c'mon, let's ride together![n]"
   },
   {
    "id": "000b27",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "う、うん・・・・[n]",
-   "en": ""
+   "en": "O-Okay...[n]"
   },
   {
    "id": "000b4f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、なんだか[r:2:しゃくぜん]釈然としない・・・[n]",
-   "en": ""
+   "en": "S-Somehow, I am not entirely satisfied with[n]this...[n]"
   },
   {
    "id": "000b96",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あのね、[c:610200]・・[n]",
-   "en": ""
+   "en": "L-Look, [c:610200]...[n]"
   },
   {
    "id": "000bc4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は普通の男子高校生で、[n]あまりその、何ていうか・・・・[n]",
-   "en": ""
+   "en": "I am an ordinary high school boy, and I'm not[n]really, how shall I put it...[n]"
   },
   {
    "id": "000c13",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ。[n]",
-   "en": ""
+   "en": "Ah.[n]"
   },
   {
    "id": "000c2f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ぬっ・・・・・・・！[n]",
-   "en": ""
+   "en": "Ngh...![n]"
   },
   {
    "id": "000c5b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ふぬっ・・・・・・・・・！[n]",
-   "en": ""
+   "en": "Hngh......![n]"
   },
   {
    "id": "000c8d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ふぬぬっ・・・・・・・・・・・！！[n]",
-   "en": ""
+   "en": "Hnnngh.........!![n]"
   },
   {
    "id": "000cc7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・・・終わったか。やれやれ。[n]",
-   "en": ""
+   "en": "......Is it over? Good grief.[n]"
   },
   {
    "id": "000d01",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おつかれー。こっから見てたよー[n]",
-   "en": ""
+   "en": "Good jooob! I was watching from over here![n]"
   },
   {
    "id": "000d37",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチー、すごい無表情だったね。[n]もうちょっと楽しそうにしなよ。[n]",
-   "en": ""
+   "en": "Mitchy, you had zero expression on your face.[n]Try to look like you're having some fun![n]"
   },
   {
    "id": "000d8e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん。[n]いろいろと身構えちゃって・・[n]",
-   "en": ""
+   "en": "Y-Yes, well. I was bracing myself, for a[n]number of reasons...[n]"
   },
   {
    "id": "000dcd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "アトラクション、一通り回りたいな。[n]この組み合わせで。[n]",
-   "en": ""
+   "en": "I'd like to go around all the rides. In these[n]same pairs.[n]"
   },
   {
    "id": "000e1a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "前半の意見には賛成だけど、[n]この組み合わせには違和感があるよ・・[n]",
-   "en": ""
+   "en": "I agree with the first half of that, but[n]something feels wrong about these pairs...[n]"
   },
   {
    "id": "000e71",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "当然だな。[n]",
-   "en": ""
+   "en": "Well, duh.[n]"
   },
   {
    "id": "000e93",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふつーだねっ。[n]",
-   "en": ""
+   "en": "That's sooo normal.[n]"
   },
   {
    "id": "000eb9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "じゃあ、乗る相手を決めようか。[n][c:610200]は誰と乗る？[n]",
-   "en": ""
+   "en": "Then let us decide who rides with whom.[n][c:610200], whom will you ride[n]with?[n]"
   },
   {
    "id": "000f00",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、いいよー[n]",
-   "en": ""
+   "en": "Sure, okay![n]"
   },
   {
    "id": "000f26",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃ、私、ミッチーと乗る。[n]",
-   "en": ""
+   "en": "Then I'm riding with Mitchy![n]"
   },
   {
    "id": "000f58",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "えーーーっ。[n]私、結崎しか残ってないじゃん。[n]",
-   "en": ""
+   "en": "Whaaat? That leaves me with nobody but[n]Yuuzaki.[n]"
   },
   {
    "id": "000f9b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは残りもんか、こら。[n]",
-   "en": ""
+   "en": "Hey! What am I, leftovers?[n]"
   },
   {
    "id": "000fcb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まあまあ、文句言わないで。[n]",
-   "en": ""
+   "en": "Now, now, no complaints, please.[n]"
   },
   {
    "id": "000ffd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それじゃ[c:610200]、[n]お先にどうぞ。[n]",
-   "en": ""
+   "en": "Well then, [c:610200], after you.[n]"
   },
   {
    "id": "001034",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "行ってきまーす。[n]",
-   "en": ""
+   "en": "Off we go![n]"
   },
   {
    "id": "00105c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わくわくわくわく・・・・[n]",
-   "en": ""
+   "en": "Ooh, I'm so excited, so excited...[n]"
   },
   {
    "id": "00108c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "来たっ！！！！[n]",
-   "en": ""
+   "en": "Here it comes!!!![n]"
   },
   {
    "id": "0010b2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "キャーーーー！！！！！[n]",
-   "en": ""
+   "en": "Eeeeeeek!!!!![n]"
   },
   {
    "id": "0010e0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "スゴイ、スゴイ、スゴイ！！！！[n]",
-   "en": ""
+   "en": "Wow, wow, wow!!!![n]"
   },
   {
    "id": "001116",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ウワワワワワワァァァ！！！[n]",
-   "en": ""
+   "en": "Waaaaaaaaah!!![n]"
   },
   {
    "id": "001148",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わぁ、もう終わり？[n]",
-   "en": ""
+   "en": "Aww, it's over already?[n]"
   },
   {
    "id": "001172",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おつかれー[n]",
-   "en": ""
+   "en": "Good jooob![n]"
   },
   {
    "id": "001194",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんだか、由紀ちゃん大騒ぎ[n]してなかった？[n]",
-   "en": ""
+   "en": "Yuki-chan, weren't you making a huge racket[n]up there?[n]"
   },
   {
    "id": "0011d5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "こういうの好き！でも、夢中で[n]景色とか全然見てなかったかも。[n]",
-   "en": ""
+   "en": "I love this kind of thing! But I guess I got so[n]carried away, I didn't see any of the view.[n]"
   },
   {
    "id": "001228",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "楽しいのか、それ？[n]",
-   "en": ""
+   "en": "Is that even fun?[n]"
   },
   {
    "id": "001252",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "他にもアトラクションがあるね。[n]一通り遊んで行こうか。[n]",
-   "en": ""
+   "en": "There are other attractions, too. Shall we try[n]them all before we go?[n]"
   },
   {
    "id": "00129f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。次のも一緒に乗ろうね、[n][c:610f00]。[n]",
-   "en": ""
+   "en": "Mm-hmm. Let's ride the next one together[n]too, [c:610f00].[n]"
   },
   {
    "id": "0012dc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え、私？[n]",
-   "en": ""
+   "en": "Huh, me?[n]"
   },
   {
    "id": "0012fc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・まあ、結崎と乗るよりいいか。[n]",
-   "en": ""
+   "en": "...Well, it beats riding with Yuuzaki.[n]"
   },
   {
    "id": "001334",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どういう意味だ、こら。[n]じゃあおれ、由紀ちゃんと乗るっ。[n]",
-   "en": ""
+   "en": "Hey, what's that supposed to mean? Fine, I'm[n]riding with Yuki-chan![n]"
   },
   {
    "id": "001383",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いいよー[n]",
-   "en": ""
+   "en": "Suuure![n]"
   },
   {
    "id": "0013a3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "私はミッチーと！[n]",
-   "en": ""
+   "en": "I'm with Mitchy![n]"
   },
   {
    "id": "0013cb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん。[n]",
-   "en": ""
+   "en": "Y-Yes, fine.[n]"
   },
   {
    "id": "0013ed",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ、お先に。[n]乗ろ、[c:610300]。[n]",
-   "en": ""
+   "en": "Okay, we're going first. Get on,[n][c:610300].[n]"
   },
   {
    "id": "001424",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "子供だましよね。[n]なんでみんなこんなの好きなんだろ。[n]",
-   "en": ""
+   "en": "This is kid stuff. Why does everybody like it[n]so much?[n]"
   },
   {
    "id": "00146f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・けっこー、高いね。[n]",
-   "en": ""
+   "en": "...It's kind of high, isn't it?[n]"
   },
   {
    "id": "00149d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "きゃーーーーーーーーーっ！[n]",
-   "en": ""
+   "en": "Eeeeeeeeeeek![n]"
   },
   {
    "id": "0014cf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いやーーーーーーーーーっ！[n]",
-   "en": ""
+   "en": "Nooooooooooo![n]"
   },
   {
    "id": "001501",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やめてーーーーーーーーーーっ！[n]",
-   "en": ""
+   "en": "Make it stoooooooop![n]"
   },
   {
    "id": "001537",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・子供だましだった。[n]",
-   "en": ""
+   "en": "...That was kid stuff.[n]"
   },
   {
    "id": "001567",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大口あけてわめいてただろうが！[n]",
-   "en": ""
+   "en": "You were screaming with your mouth wide[n]open![n]"
   },
   {
    "id": "00159d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なに見てるのよ。[n]いいじゃない、ちょっとくらい。[n]",
-   "en": ""
+   "en": "Wh-What are you looking at? I'm allowed to[n]scream a little.[n]"
   },
   {
    "id": "0015e8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃん、こういうの苦手なんだ？[n]",
-   "en": ""
+   "en": "Rio-chan, you're no good with this kinda[n]thing?[n]"
   },
   {
    "id": "001622",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "苦手っていうか・・[n]生まれてはじめて乗ったから。[n]",
-   "en": ""
+   "en": "It's not that... It was my first time ever on[n]one.[n]"
   },
   {
    "id": "001669",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "他にもアトラクションあるから、[n]一通り回ってみようか。[n]",
-   "en": ""
+   "en": "There are other attractions as well, so shall[n]we go around them all?[n]"
   },
   {
    "id": "0016b6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "せっかく来たことだし。[n]",
-   "en": ""
+   "en": "Since we have come all this way.[n]"
   },
   {
    "id": "0016e4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん。[n]もうちょっと激しくないやつがいい。[n]",
-   "en": ""
+   "en": "Yeah. I want something a little less wild.[n]"
   },
   {
    "id": "001725",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "行こ、[c:610300]。[n]",
-   "en": ""
+   "en": "Let's go, [c:610300].[n]"
   },
   {
    "id": "00174b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おっけー[n]",
-   "en": ""
+   "en": "Okaaay![n]"
   },
   {
    "id": "00176b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "じゃ、おれは由紀ちゃんと乗る。[n]",
-   "en": ""
+   "en": "Then I'm riding with Yuki-chan.[n]"
   },
   {
    "id": "0017a1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いいよー[n]",
-   "en": ""
+   "en": "Suuure![n]"
   },
   {
    "id": "0017c1",
@@ -783,513 +783,513 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "館脇、どうかした？[n]顔が引きつってるよ？[n]",
-   "en": ""
+   "en": "Tatewaki, is something wrong? Your face is[n]all stiff.[n]"
   },
   {
    "id": "001828",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え？あ、いや、そんなことないよ。[n]じゃあ僕は理緒と。[n]",
-   "en": ""
+   "en": "Hm? Ah, no, not at all. Then I shall ride with[n]Rio.[n]"
   },
   {
    "id": "001873",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんかきみ、げんなりしてない？[n]",
-   "en": ""
+   "en": "Why do you look so fed up?[n]"
   },
   {
    "id": "0018a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "行ってきまーす。[n]乗ろ、[c:610600]。[n]",
-   "en": ""
+   "en": "Here we gooo! Hop on, [c:610600]![n]"
   },
   {
    "id": "0018e0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "この、上ってるときがいいよねー[n]なんかワクワクしてこない？[n]",
-   "en": ""
+   "en": "This part where you're going up is the best,[n]huh? Doesn't it get you all excited?[n]"
   },
   {
    "id": "001931",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うわー、[n]これからどーなるんだろー、[n]",
-   "en": ""
+   "en": "It's like, \"Oh wow, what's gonna happen to us[n]noooow?\"[n]"
   },
   {
    "id": "00196c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "って感じ。[n]",
-   "en": ""
+   "en": "You know?[n]"
   },
   {
    "id": "00198e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うわっ、来た～～～。[n]",
-   "en": ""
+   "en": "Whoa, here it cooomes![n]"
   },
   {
    "id": "0019ba",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "きゃっほーーーーーー！[n]",
-   "en": ""
+   "en": "Yahooooooo![n]"
   },
   {
    "id": "0019e8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "たーーーまやーーーー！[n]",
-   "en": ""
+   "en": "Taaamayaaaa![n]"
   },
   {
    "id": "001a16",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "かーーーぎやーーーー！[n]",
-   "en": ""
+   "en": "Kaaagiyaaaa![n]"
   },
   {
    "id": "001a44",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あぁ、面白かったあ。[n]え、どしたの[c:610600]？[n]",
-   "en": ""
+   "en": "Ahh, that was fun! Huh, what is it,[n][c:610600]?[n]"
   },
   {
    "id": "001a85",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "たまや、は花火のときの掛け声？[n]",
-   "en": ""
+   "en": "\"Tamaya\" is what you shout at fireworks?[n]"
   },
   {
    "id": "001abb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あはははっ！[n]ツッコミ細かーーーい。[n]",
-   "en": ""
+   "en": "Ahahaha! You're sooo picky![n]"
   },
   {
    "id": "001af6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ちなみに“たまや”と“かぎや”は[n]",
-   "en": ""
+   "en": "Incidentally, \"Tamaya\" and \"Kagiya\" were the[n]names of[n]"
   },
   {
    "id": "001b2e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "江戸期に実在した[n]花火請負業者の名前で・・・[n]",
-   "en": ""
+   "en": "two fireworks makers who actually existed in[n]the Edo period, and...[n]"
   },
   {
    "id": "001b71",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "また、ウンチクがはじまった…[n]",
-   "en": ""
+   "en": "There he goes with the trivia again...[n]"
   },
   {
    "id": "001ba5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "館脇くん、大丈夫？[n]",
-   "en": ""
+   "en": "Tatewaki-kun, are you all right?[n]"
   },
   {
    "id": "001bcf",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだかさっきから[n]様子がおかしいよ？[n]",
-   "en": ""
+   "en": "You've been acting kind of strange for a while[n]now.[n]"
   },
   {
    "id": "001c0c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え？そ、そうかな？[n]僕は冷静だよ。[n]",
-   "en": ""
+   "en": "Hm? H-Have I? I am perfectly calm.[n]"
   },
   {
    "id": "001c45",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "他にもいろいろアトラクションがあるね。[n]一通り回ってみようよ。[n]",
-   "en": ""
+   "en": "There's lots of other attractions. Let's go[n]around them all.[n]"
   },
   {
    "id": "001c9a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "う、うん、そうだね。[n]",
-   "en": ""
+   "en": "Y-Yes, let's.[n]"
   },
   {
    "id": "001cc6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "せっかくみんなで来たんだし・・[n]・・うん。[n]",
-   "en": ""
+   "en": "Since we all came here together... ...Yes.[n]"
   },
   {
    "id": "001d07",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、賛成。[n]イルカが見たい。[n]",
-   "en": ""
+   "en": "Yeah, I'm for that. I want to see the dolphins.[n]"
   },
   {
    "id": "001d3c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ヒグマいるかな。[n]",
-   "en": ""
+   "en": "Think they've got brown bears?[n]"
   },
   {
    "id": "001d64",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "トラいじりたーい。[n]",
-   "en": ""
+   "en": "I wanna play with the tigers![n]"
   },
   {
    "id": "001d8e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ごめん、面倒だから突っ込まない。[n]じゃ、行きましょ。[n]",
-   "en": ""
+   "en": "Sorry, I can't be bothered to correct you two.[n]Come on, let's go.[n]"
   },
   {
    "id": "001dd9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "理緒が仕切ってくれると[n]楽でいいよ・・[n]",
-   "en": ""
+   "en": "It's such a relief to have Rio take charge...[n]"
   },
   {
    "id": "001e16",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わあ、きれいだねー[n]",
-   "en": ""
+   "en": "Wow, it's so pretty![n]"
   },
   {
    "id": "001e40",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "幻想的だね。[n]海底を歩いてるみたいだ。[n]",
-   "en": ""
+   "en": "It's like something out of a dream. As though[n]we were walking on the ocean floor.[n]"
   },
   {
    "id": "001e7d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、あそこ泳いでるのってサバ？[n]アジ？[n]",
-   "en": ""
+   "en": "Hey, what's that swimming over there? A[n]mackerel? A horse mackerel?[n]"
   },
   {
    "id": "001eba",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "顔が間抜けだからサバかなあ。[n]",
-   "en": ""
+   "en": "It has a stupid face, so I'd say mackerel.[n]"
   },
   {
    "id": "001eee",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もうちょいマシな見分け方できねーの？[n]",
-   "en": ""
+   "en": "Don't you have a better way of telling 'em[n]apart?[n]"
   },
   {
    "id": "001f2a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ、じゃあ結崎、[n]",
-   "en": ""
+   "en": "Oh yeah? Then, Yuuzaki,[n]"
   },
   {
    "id": "001f56",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、あの魚の名前[n]言ってみなさいよ。[n]",
-   "en": ""
+   "en": "that one there, tell me what that fish is[n]called.[n]"
   },
   {
    "id": "001f93",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あれはお前・・・[n]カツオだよ、カツオ。[n]",
-   "en": ""
+   "en": "Th-That's a, dude, you know... It's a bonito. A[n]bonito.[n]"
   },
   {
    "id": "001fd4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれはマグロ！[n]",
-   "en": ""
+   "en": "That's a tuna![n]"
   },
   {
    "id": "001ffa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "マグロとカツオの[n]区別くらいつけなさい！[n]",
-   "en": ""
+   "en": "Learn to tell a tuna from a bonito, at least![n]"
   },
   {
    "id": "002039",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まあまあ、うん・・・[n]細かいことでケンカしないで。[n]",
-   "en": ""
+   "en": "Now, now, yes... Let's not fight over trifles.[n]"
   },
   {
    "id": "002082",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "結崎くんと理緒って[n]ほんと仲良しだよねえ。[n]",
-   "en": ""
+   "en": "You and Rio really are good friends, aren't[n]you, Yuuzaki-kun?[n]"
   },
   {
    "id": "0020c3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "良くねーよ！[n]",
-   "en": ""
+   "en": "We are not![n]"
   },
   {
    "id": "0020e7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "良くないよ！[n]",
-   "en": ""
+   "en": "We are not![n]"
   },
   {
    "id": "00210b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "仲良しだよう。[n]ね、[c:610600]？[n]",
-   "en": ""
+   "en": "Are tooo! Right, [c:610600]?[n]"
   },
   {
    "id": "00213c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "見損なったぜ、[n][c:610100]・・[n]",
-   "en": ""
+   "en": "I thought better of you,[n][c:610100]...[n]"
   },
   {
    "id": "00216d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前、いつからそんなやつに[n]なっちまった・・[n]",
-   "en": ""
+   "en": "Dude, since when did you turn into a guy like[n]that...[n]"
   },
   {
    "id": "0021b0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]って、[n]人を見る目がないのね。[n]",
-   "en": ""
+   "en": "[c:610300], you're a terrible judge[n]of people.[n]"
   },
   {
    "id": "0021e8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よくわかった、うん。[n]",
-   "en": ""
+   "en": "Now I know. Yeah.[n]"
   },
   {
    "id": "002214",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "素直じゃないなあ。[n]",
-   "en": ""
+   "en": "You two just can't be honest.[n]"
   },
   {
    "id": "00223e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "素直じゃないねー[n]",
-   "en": ""
+   "en": "They sure can't![n]"
   },
   {
    "id": "002266",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは素直だ！[n]",
-   "en": ""
+   "en": "I'm totally honest![n]"
   },
   {
    "id": "00228c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "私、素直だよ！[n]",
-   "en": ""
+   "en": "I am honest![n]"
   },
   {
    "id": "0022b2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、もういいから、やめてくれ。[n]もうちょっと落ち着いて鑑賞しよう。[n]",
-   "en": ""
+   "en": "Oh, that's quite enough, please stop. Let us[n]enjoy the exhibits a little more calmly.[n]"
   },
   {
    "id": "00230d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あんまり騒ぐと[n]他のお客さんの迷惑だよ・・[n]",
-   "en": ""
+   "en": "If we make too much noise, we'll be a[n]nuisance to the other visitors...[n]"
   },
   {
    "id": "00234e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "結局いつも、[n]最後は館脇くんがまとめるのよね・・[n]",
-   "en": ""
+   "en": "In the end, it's always Tatewaki-kun who gets[n]everyone back in line...[n]"
   },
   {
    "id": "002395",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすが、わかってるねえ。[n]",
-   "en": ""
+   "en": "That's my buddy, you totally get it.[n]"
   },
   {
    "id": "0023c5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "見る目があるわ、[n][c:610300]。[n]",
-   "en": ""
+   "en": "You're a good judge of people,[n][c:610300].[n]"
   },
   {
    "id": "0023f6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほめてあげる。[n]",
-   "en": ""
+   "en": "I'll give you credit for that.[n]"
   },
   {
    "id": "00241c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふーーん・・[n]",
-   "en": ""
+   "en": "Hmmm...[n]"
   },
   {
    "id": "002440",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうかなあ。[n]仲良しだと思うけどなあ。[n]",
-   "en": ""
+   "en": "I don't know. I think you're good friends.[n]"
   },
   {
    "id": "00247d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まあ、仲むつまじくはないけど、[n]憎みあってるわけでもないから[n]",
-   "en": ""
+   "en": "Well, they're not exactly on loving terms, but[n]neither do they hate each other,[n]"
   },
   {
    "id": "0024d0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "良しということで。[n]",
-   "en": ""
+   "en": "so let us call that good enough.[n]"
   },
   {
    "id": "0024fa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いつまでもバカなこと言ってないで、[n]先に進みましょ。[n]",
-   "en": ""
+   "en": "Stop talking nonsense already and let's move[n]on.[n]"
   },
   {
    "id": "002545",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "周りのお客さんに迷惑だよ。[n]",
-   "en": ""
+   "en": "We're bothering the other visitors.[n]"
   },
   {
    "id": "0025dc",
    "kind": "place",
    "jp": "月島マリンパーク",
-   "en": ""
+   "en": "Marine Park"
   },
   {
    "id": "0026c6",
    "kind": "choice",
    "jp": "ジェットコースター",
-   "en": ""
+   "en": "Roller coaster"
   },
   {
    "id": "0026de",
    "kind": "choice",
    "jp": "水族館",
-   "en": ""
+   "en": "Aquarium"
   },
   {
    "id": "002880",
    "kind": "choice",
    "jp": "男の子と乗りたい。",
-   "en": ""
+   "en": "I want to ride with a guy."
   },
   {
    "id": "002898",
    "kind": "choice",
    "jp": "女の子と乗りたい。",
-   "en": ""
+   "en": "I want to ride with a girl."
   },
   {
    "id": "002996",
    "kind": "choice",
    "jp": "結崎。",
-   "en": ""
+   "en": "Yuuzaki."
   },
   {
    "id": "0029a2",
    "kind": "choice",
    "jp": "館脇。",
-   "en": ""
+   "en": "Tatewaki."
   },
   {
    "id": "003029",
    "kind": "choice",
    "jp": "由紀。",
-   "en": ""
+   "en": "Yuki."
   },
   {
    "id": "003035",
    "kind": "choice",
    "jp": "理緒。",
-   "en": ""
+   "en": "Rio."
   },
   {
    "id": "003041",
    "kind": "choice",
    "jp": "光。",
-   "en": ""
+   "en": "Hikaru."
   },
   {
    "id": "003d85",
    "kind": "choice",
    "jp": "仲良しだ。",
-   "en": ""
+   "en": "They're close."
   },
   {
    "id": "003d95",
    "kind": "choice",
    "jp": "そうは見えない。",
-   "en": ""
+   "en": "Doesn't look like it."
   }
  ]
 }

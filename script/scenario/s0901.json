@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えぇ。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "000074",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "それじゃ、よろしくね。[n]",
-   "en": ""
+   "en": "All right, she's all yours.[n]"
   },
   {
    "id": "000f66",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へーい。[n]",
-   "en": ""
+   "en": "Yes, ma'aaam.[n]"
   },
   {
    "id": "0011a1",
@@ -543,19 +543,19 @@
    "id": "001611",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "001b79",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "001cab",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": ""
+   "en": "On Campus - Day"
   }
  ]
 }

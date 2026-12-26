@@ -320,7 +320,7 @@
    "id": "000a6d",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   },
   {
    "id": "000b24",
@@ -344,7 +344,7 @@
    "id": "000cf7",
    "kind": "choice",
    "jp": "なにもしない",
-   "en": ""
+   "en": "Do nothing"
   },
   {
    "id": "000eb3",

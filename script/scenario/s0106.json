@@ -6,19 +6,19 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "要領はわかった？[n]このまま、次のテストに入るわよ。[n]",
-   "en": ""
+   "en": "Got the hang of it? We're going straight into[n]the next test.[n]"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "jp": "戦闘操作説明を読みますか？[n]",
-   "en": ""
+   "en": "Read the battle instructions?[n]"
   },
   {
    "id": "000108",
    "kind": "choice",
    "jp": "【戦闘４／属性】",
-   "en": ""
+   "en": "Battle 4: Elements"
   },
   {
    "id": "00011e",
@@ -30,91 +30,91 @@
    "id": "00012e",
    "kind": "dlg",
    "jp": "ユニットの[n]属性について説明いたします[n]",
-   "en": ""
+   "en": "This section explains the elements of units.[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "jp": "各ユニットには、[n]属性が設定されています[n]",
-   "en": ""
+   "en": "Every unit is assigned an element.[n]"
   },
   {
    "id": "00018e",
    "kind": "dlg",
    "jp": "属性は「[r:1:もく]木／[r:1:か]火／[r:1:ど]土／[r:1:ごん]金／[r:1:すい]水」と[n]いずれにも属さない「無」です[n]",
-   "en": ""
+   "en": "The elements are Wood, Fire, Earth, Metal[n]and Water, plus None, which belongs to none[n]of these.[n]"
   },
   {
    "id": "000206",
    "kind": "dlg",
    "jp": "属性には「相克」関係があります[n]",
-   "en": ""
+   "en": "The elements have \"advantages\" over one[n]another.[n]"
   },
   {
    "id": "00022e",
    "kind": "dlg",
    "jp": "属性の相性と考えれば[n]わかりやすいでしょう[n]",
-   "en": ""
+   "en": "Think of it as how well the elements match[n]up against each other.[n]"
   },
   {
    "id": "000261",
    "kind": "dlg",
    "jp": "各属性の相性は[n]",
-   "en": ""
+   "en": "The match-ups are as follows.[n]"
   },
   {
    "id": "000279",
    "kind": "dlg",
    "jp": "[r:3:もくこくど]木克土（「木」は「土」に強い）[n][r:3:かこくきん]火克金（「火」は「金」に強い）[n]",
-   "en": ""
+   "en": "Wood beats Earth (strong against Earth)[n]Fire beats Metal (strong against Metal)[n]"
   },
   {
    "id": "0002df",
    "kind": "dlg",
    "jp": "[r:3:どこくすい]土克水（「土」は「水」に強い）[n][r:3:きんこくもく]金克木（「金」は「木」に強い）[n]",
-   "en": ""
+   "en": "Earth beats Water (strong against Water)[n]Metal beats Wood (strong against Wood)[n]"
   },
   {
    "id": "000347",
    "kind": "dlg",
    "jp": "[r:3:すいこくか]水克火（「水」は「火」に強い）[n]となります[n]",
-   "en": ""
+   "en": "Water beats Fire (strong against Fire)[n]Those are all the match-ups.[n]"
   },
   {
    "id": "000388",
    "kind": "dlg",
    "jp": "注意！[n]「無」は相克関係の影響を受けません[n]",
-   "en": ""
+   "en": "Note![n]None is not affected by advantages.[n]"
   },
   {
    "id": "0003bb",
    "kind": "dlg",
    "jp": "『転生學園月光録』では[n]この関係の逆も成立しています[n]",
-   "en": ""
+   "en": "In Tenshou Gakuen Gekkouroku, the reverse[n]of these match-ups also holds true.[n]"
   },
   {
    "id": "0003f8",
    "kind": "dlg",
    "jp": "例えば「土」は「木」に、[n]「金」は「火」に弱いのです[n]",
-   "en": ""
+   "en": "For example, Earth is weak against Wood, and[n]Metal is weak against Fire.[n]"
   },
   {
    "id": "000435",
    "kind": "dlg",
    "jp": "「相克」関係は、[n]攻撃や技の効果に影響を与えます[n]",
-   "en": ""
+   "en": "Advantages influence the effect of attacks and[n]skills.[n]"
   },
   {
    "id": "00046e",
    "kind": "dlg",
    "jp": "できるだけ有利な関係で[n]敵を攻撃するようにしましょう[n]",
-   "en": ""
+   "en": "Try to attack enemies with the match-up in[n]your favor whenever you can.[n]"
   },
   {
    "id": "0004b2",
    "kind": "dlg",
    "jp": "ありがとうございました[n]",
-   "en": ""
+   "en": "Thank you for reading.[n]"
   }
  ]
 }

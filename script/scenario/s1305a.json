@@ -48,112 +48,112 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "んん？[n]なんじゃ、お主ら・・・[n]",
-   "en": ""
+   "en": "Hmm? What's this? You lads are...[n]"
   },
   {
    "id": "000193",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・・いや、お前は・・・[n]",
-   "en": ""
+   "en": "...No, wait, you are...[n]"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、結崎じゃないか！[n]",
-   "en": ""
+   "en": "Oho, if it isn't Yuuzaki![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "しばらく見ぬうちに[n]でかくなったなあ！[n]",
-   "en": ""
+   "en": "I don't see ye for a while, and look how big[n]ye've grown![n]"
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "最後に会ったとき、[n]お主はまだこのくらいの・・[n]",
-   "en": ""
+   "en": "Last time I saw ye, lad, ye were still only[n]about this high...[n]"
   },
   {
    "id": "000275",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しばらくぶりです。[n]",
-   "en": ""
+   "en": "It's been a while, sir.[n]"
   },
   {
    "id": "00029f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "宝蔵院先輩には小学校のとき、[n]よくしごかれましたね。[n]",
-   "en": ""
+   "en": "You sure put me through the wringer back in[n]grade school, Houzouin-senpai.[n]"
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、覚えておるぞ。[n]元気のよいガキだった。[n]",
-   "en": ""
+   "en": "Aye, I remember it well. A lively little brat, ye[n]were.[n]"
   },
   {
    "id": "00032d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "いまもそれは変わらんようだな。[n]",
-   "en": ""
+   "en": "And I see that hasn't changed one bit.[n]"
   },
   {
    "id": "000363",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・で、お主は・・・[n]",
-   "en": ""
+   "en": "...And you, lad, would be...[n]"
   },
   {
    "id": "000391",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、[c:600000]ではないか！[n]よく結崎にくっついて遊びに来ていた。[n]",
-   "en": ""
+   "en": "Oho, if it isn't [c:600000]! Ye were always[n]tagging along behind Yuuzaki when he came[n]to play.[n]"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主もでかくなったなあ！[n]",
-   "en": ""
+   "en": "You've grown big too, lad![n]"
   },
   {
    "id": "000416",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ワシだ、[r:4:ほうぞういんかなえ]宝蔵院鼎だ。[n]この道場の師範をやっておる。[n]",
-   "en": ""
+   "en": "It's me, Kanae Houzouin! I'm the master of[n]this dojo now.[n]"
   },
   {
    "id": "000478",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ん、どうした？[n]わからんか？[n]",
-   "en": ""
+   "en": "Hm, what's wrong? Don't ye know me?[n]"
   },
   {
    "id": "0004ab",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "最近、ちとイメージチェンジで[n]髪型を変えてみたからのぉ。[n]",
-   "en": ""
+   "en": "Well, I did change my hair a wee bit of late.[n]Fancied myself a new image, ye see.[n]"
   },
   {
    "id": "0004fa",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょっと？[n]",
-   "en": ""
+   "en": "A wee bit?[n]"
   },
   {
    "id": "00051c",
@@ -270,61 +270,61 @@
    "id": "000a5a",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000a83",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000aa4",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000ac5",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000b30",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000b51",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000b72",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000ba2",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000bc8",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000be9",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   }
  ]
 }

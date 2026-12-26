@@ -6,217 +6,217 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "やあ、[c:600000]くんじゃないか。[n]さっそく休みをつかって帰省かい。[n]",
-   "en": ""
+   "en": "Well, if it isn't [c:600000]-kun. Home for[n]the holidays already, are you?[n]"
   },
   {
    "id": "00006f",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "あら、隣の彼、その制服・・[n]月詠学院の生徒さんかな？[n]",
-   "en": ""
+   "en": "Oh, and the boy next to you, that uniform...[n]Are you a student at Tsukuyomi Academy?[n]"
   },
   {
    "id": "0000ba",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、こんちはーっす。[n]",
-   "en": ""
+   "en": "Oh, hey, afternoon![n]"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "結崎亮、天照郷出身、[n]",
-   "en": ""
+   "en": "Ryou Yuuzaki, born in Tenshou Village,[n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]とは幼なじみ、[n]",
-   "en": ""
+   "en": "childhood friends with [c:610100],[n]"
   },
   {
    "id": "00013b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "月詠のＳＧコース入ってます。[n]",
-   "en": ""
+   "en": "and I'm in the SG course at Tsukuyomi.[n]"
   },
   {
    "id": "00016f",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "ＳＧコースの生徒さんか。[n]優秀なんだね。[n]",
-   "en": ""
+   "en": "A student in the SG course? You must be very[n]gifted.[n]"
   },
   {
    "id": "0001ae",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "天照館で教師やってます、石見です。[n][r:4:いわみはやと]石見隼人。[n]",
-   "en": ""
+   "en": "I'm a teacher here at Tenshoukan. The name[n]is Iwami. Hayato Iwami.[n]"
   },
   {
    "id": "000206",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "同じく教師、[r:4:やまぶきなつこ]山吹夏子よ。[n]",
-   "en": ""
+   "en": "And I'm a teacher too, Natsuko Yamabuki![n]"
   },
   {
    "id": "00024b",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "へぇ、月詠に[c:600000]くんの[n]幼なじみがいたんだ。[n]",
-   "en": ""
+   "en": "Wow, so [c:600000]-kun had a childhood[n]friend at Tsukuyomi![n]"
   },
   {
    "id": "000290",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "京羅樹くんや御神くんは[n]どうしてるかな？[n]",
-   "en": ""
+   "en": "I wonder how Kyouragi-kun and Mikami-kun[n]are getting on?[n]"
   },
   {
    "id": "0002cf",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "ちゃんと真面目に教官やってる？[n]",
-   "en": ""
+   "en": "Are they being good, serious instructors?[n]"
   },
   {
    "id": "000305",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えぇ、真面目かどうかは別にして、[n]",
-   "en": ""
+   "en": "Well, I dunno about \"serious,\"[n]"
   },
   {
    "id": "00033d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "たまに教官っぽいとこ[n]見せたりはします。[n]",
-   "en": ""
+   "en": "but they do act kinda like instructors once in[n]a while.[n]"
   },
   {
    "id": "00037c",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "不安をあおる言い方だねえ・・[n]",
-   "en": ""
+   "en": "Dear me, that does not put one's mind at[n]ease...[n]"
   },
   {
    "id": "0003b0",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "那須乃さんや若林くんも[n]教官だけど、[n]",
-   "en": ""
+   "en": "Nasuno-san and Wakabayashi-kun are[n]instructors too,[n]"
   },
   {
    "id": "0003eb",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "こっちはわりと頼れるのよね。[n]",
-   "en": ""
+   "en": "but ours are actually pretty dependable, you[n]know![n]"
   },
   {
    "id": "00041f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、そうか。若林教官って、[n]京羅樹教官たちと同学年か。[n]",
-   "en": ""
+   "en": "Oh, right. So Instructor Wakabayashi was in[n]the same year as Instructor Kyouragi and[n]those guys?[n]"
   },
   {
    "id": "00046c",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "えぇ。あの学年はわりと[n]有望な子が多くて。[n]",
-   "en": ""
+   "en": "That's right! There were quite a few[n]promising kids in that year.[n]"
   },
   {
    "id": "0004ad",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "有望といえば、[n]",
-   "en": ""
+   "en": "Speaking of promising,[n]"
   },
   {
    "id": "0004d3",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "伊波くんなんかは、[n]いまごろどこでどうしているかな。[n]",
-   "en": ""
+   "en": "I wonder where Inami-kun is now, and what[n]he's doing.[n]"
   },
   {
    "id": "00051e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "伊波さん、ですか？[n]",
-   "en": ""
+   "en": "Inami-san?[n]"
   },
   {
    "id": "000548",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "[r:4:いなみあすか]伊波飛鳥。あの学年の子らの中でも[n]飛び抜けていたわ。[n]",
-   "en": ""
+   "en": "Asuka Inami. Even among the kids of that[n]year, he was head and shoulders above the[n]rest.[n]"
   },
   {
    "id": "0005a3",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "でも、六年前に天照郷を飛び出したきり[n]音沙汰なしなのよね・・[n]",
-   "en": ""
+   "en": "But he up and left Tenshou Village six years[n]ago, and we haven't heard a peep from him[n]since...[n]"
   },
   {
    "id": "0005f6",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "このところ変な事件が続いているから[n]",
-   "en": ""
+   "en": "With all these strange incidents lately,[n]"
   },
   {
    "id": "000630",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "もしかしたら戻ってくるかも[n]しれないが・・希望にすぎないか。[n]",
-   "en": ""
+   "en": "I thought he might perhaps come back... But[n]that's just wishful thinking, I suppose.[n]"
   },
   {
    "id": "000683",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "伊波飛鳥さん、っすね。[n]覚えときます。[n]",
-   "en": ""
+   "en": "Asuka Inami-san, huh? I'll remember that.[n]"
   },
   {
    "id": "0006c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どのくらい強いのか、[n]会って確かめてみたいっすよ。[n]",
-   "en": ""
+   "en": "I'd love to meet him and see for myself how[n]strong he is.[n]"
   },
   {
    "id": "000709",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "うん。もしも会ったら、[n]よろしく伝えてください。[n]",
-   "en": ""
+   "en": "Yes. If you ever do meet him, please give him[n]my regards.[n]"
   },
   {
    "id": "000750",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "私の方からも、よろしく。[n]",
-   "en": ""
+   "en": "And say hello from me, too![n]"
   },
   {
    "id": "000780",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "ずいぶん会ってないなあ、伊波くん。[n]大人になってるんだろうなあ・・[n]",
-   "en": ""
+   "en": "I haven't seen Inami-kun in ages. I bet he's all[n]grown up now...[n]"
   },
   {
    "id": "0008b4",

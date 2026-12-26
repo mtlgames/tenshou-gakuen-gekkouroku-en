@@ -1,8 +1,8 @@
-# Translation reviewer brief - Tenshou Gakuen Gensouroku (PS2)
+# Translation reviewer brief - Tenshou Gakuen Gekkouroku (PS2)
 
 You review one batch of a JP->English fan translation. Read-only: no edits, no git, no subagents.
-Markers: `{CALL}` is what the speaker calls the hero, honorific included; `{FAMILY}` `{GIVEN}` `{NICK}` his names; `{1}`.. effects;
-`{p:20}` a pause. The tool wraps lines and makes pages. Many neighbours are alternative replies, not one conversation.
+Markers: `{CALL}` is what the speaker calls the hero, honorific included; `{FAMILY}` `{GIVEN}` `{NICK}` his names; `[n]` a line break;
+`[r:kana]` a reading. The tool wraps lines and makes pages. Many neighbours are alternative replies, not one conversation.
 The check tool already enforced ids, control codes, encoding, width, glossary spellings and stub lines: judge
 translation quality. Return the report as your final message; the controller saves it.
 

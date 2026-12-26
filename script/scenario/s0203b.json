@@ -6,56 +6,56 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ラーメン食べる気？[n]これからお花見でまた食べるのに？[n]",
-   "en": ""
+   "en": "You want ramen? When we're about to go eat[n]at the blossom viewing?[n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは食えるぞ、[c:610100]。[n]",
-   "en": ""
+   "en": "I could eat, [c:610100].[n]"
   },
   {
    "id": "000095",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は無理。[n]",
-   "en": ""
+   "en": "I could not.[n]"
   },
   {
    "id": "0000b7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "この間、[n]ここのラーメン食べたけど・・[n]",
-   "en": ""
+   "en": "I had the ramen here the other day, but...[n]"
   },
   {
    "id": "0000f4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと私にはきつかった・・[n]",
-   "en": ""
+   "en": "It was kind of a lot for me...[n]"
   },
   {
    "id": "000128",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "へぇ。由紀、[n]ここのラーメン食べたんだ？[n]",
-   "en": ""
+   "en": "Huh. You've eaten the ramen here, Yuki?[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "男子しか食べないと思ってた。[n]",
-   "en": ""
+   "en": "I thought only boys ate here.[n]"
   },
   {
    "id": "00019b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、[n][c:610f00]と一緒だったから・・[n]",
-   "en": ""
+   "en": "Mm-hmm, I was with [c:610f00],[n]so...[n]"
   },
   {
    "id": "0001d4",
@@ -69,138 +69,138 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "見損なったよ。おれに隠れてこそこそ[n]由紀ちゃんとデートとは・・・[n]",
-   "en": ""
+   "en": "I've lost all respect for you, dude. Sneaking off[n]on a date with Yuki-chan behind my back...[n]"
   },
   {
    "id": "00024a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちがうよ、そんなんじゃないよ。[n]この辺りを案内するついでに・・[n]",
-   "en": ""
+   "en": "No, no, it wasn't anything like that. I was just[n]showing him around the area, and...[n]"
   },
   {
    "id": "00029f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んじゃ、今度はおれと一緒に。[n]",
-   "en": ""
+   "en": "Okay, then next time you can go with me.[n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はいはい、お調子者は黙ってて。[n]収拾つかなくなるから。[n]",
-   "en": ""
+   "en": "All right, clowns keep quiet. We'll never get[n]anywhere otherwise.[n]"
   },
   {
    "id": "000320",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "とりあえずラーメンに関しては[n]３対２で却下。[n]",
-   "en": ""
+   "en": "Anyway, the ramen is voted down, three to[n]two.[n]"
   },
   {
    "id": "000363",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "仕切るねぇ。[n]",
-   "en": ""
+   "en": "Look who's runnin' the show.[n]"
   },
   {
    "id": "000387",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "誰かが仕切らなきゃ[n]しょうがないでしょ。[n]",
-   "en": ""
+   "en": "Well, somebody has to run it.[n]"
   },
   {
    "id": "0003c6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まとまりないんだから。[n]さ、ほかのとこ行こう。[n]",
-   "en": ""
+   "en": "You're all over the place. Come on, let's go[n]somewhere else.[n]"
   },
   {
    "id": "00040b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "理緒がいてくれると[n]僕の負担が減って助かるよ・・[n]",
-   "en": ""
+   "en": "Having Rio around takes such a load off my[n]shoulders. It's a great help...[n]"
   },
   {
    "id": "000452",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ラーメン食べる気？[n]これからお花見でまた食べるのに？[n]",
-   "en": ""
+   "en": "You want ramen? When we're about to go eat[n]at the blossom viewing?[n]"
   },
   {
    "id": "00049d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは食えるぞ、[c:610100]。[n]",
-   "en": ""
+   "en": "I could eat, [c:610100].[n]"
   },
   {
    "id": "0004cd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は無理。[n]",
-   "en": ""
+   "en": "I could not.[n]"
   },
   {
    "id": "0004ef",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私も無理・・・[n]",
-   "en": ""
+   "en": "I can't either...[n]"
   },
   {
    "id": "000515",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "３対２で却下。[n]",
-   "en": ""
+   "en": "Voted down, three to two.[n]"
   },
   {
    "id": "00053b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "仕切るねぇ。[n]",
-   "en": ""
+   "en": "Look who's runnin' the show.[n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "誰かが仕切らなきゃ[n]しょうがないでしょ。[n]",
-   "en": ""
+   "en": "Well, somebody has to run it.[n]"
   },
   {
    "id": "00059e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まとまりないんだから。[n]",
-   "en": ""
+   "en": "You're all over the place.[n]"
   },
   {
    "id": "0005cc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さ、ほかのとこ行こう。[n]",
-   "en": ""
+   "en": "Come on, let's go somewhere else.[n]"
   },
   {
    "id": "000695",
    "kind": "place",
    "jp": "街中",
-   "en": ""
+   "en": "Downtown"
   },
   {
    "id": "00090d",
    "kind": "place",
    "jp": "街中",
-   "en": ""
+   "en": "Downtown"
   }
  ]
 }

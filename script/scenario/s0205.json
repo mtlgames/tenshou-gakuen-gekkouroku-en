@@ -6,203 +6,203 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さてと、なんで中にはいったのか[n]聞かせてもらおうか。[n]",
-   "en": ""
+   "en": "Now then, how about you tell me why you[n]went in there?[n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それがさぁ、中から女の悲鳴が[n]聞こえてきてさ、[n]",
-   "en": ""
+   "en": "Well, y'see, we heard a girl screaming from[n]inside,[n]"
   },
   {
    "id": "0000aa",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こりゃ、助けなきゃってんで[n]おれと[c:610100]とで飛び込んで。[n]",
-   "en": ""
+   "en": "and it was like, whoa, we gotta save her! So[n]me and [c:610100] charged on in.[n]"
   },
   {
    "id": "0000f9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "結局、罠でしたけどね。[n]",
-   "en": ""
+   "en": "In the end it was a trap, however.[n]"
   },
   {
    "id": "000127",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "罠？[n]",
-   "en": ""
+   "en": "A trap?[n]"
   },
   {
    "id": "000143",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ねぇ、ところでこの人？[n]",
-   "en": ""
+   "en": "Hey, by the way, is this him?[n]"
   },
   {
    "id": "000171",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、言ってたろ。おれの幼なじみで、[n]交歓学生で来た[c:610100]。[n]",
-   "en": ""
+   "en": "Yeah, I told you, remember? My childhood[n]friend [c:610100], the exchange[n]student.[n]"
   },
   {
    "id": "0001c4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こっちは・・・[n]",
-   "en": ""
+   "en": "And this here's...[n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[r:4:あまくさりお]天草理緒よ。[n]",
-   "en": ""
+   "en": "Rio Amakusa.[n]"
   },
   {
    "id": "00021e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "この手はどういう意味？[n]",
-   "en": ""
+   "en": "And what is this hand supposed to mean?[n]"
   },
   {
    "id": "00024c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わるいけど、わたしそういう[n]冗談キライなの。[n]",
-   "en": ""
+   "en": "Sorry, but I hate that kind of joke.[n]"
   },
   {
    "id": "00028f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは、[c:610100]。[n]みさかいなしか？[n]",
-   "en": ""
+   "en": "Ha ha ha, [c:610100]. Any girl will[n]do, huh?[n]"
   },
   {
    "id": "0002c8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなヤツじゃないと思ったけどなぁ。[n]",
-   "en": ""
+   "en": "Didn't think you were that kinda guy, though.[n]"
   },
   {
    "id": "000304",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "000326",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、いきなり名前で呼ぶのは[n]ちょっと慣れ慣れしいかな。[n]",
-   "en": ""
+   "en": "But calling me by my first name right off the[n]bat is a little too familiar.[n]"
   },
   {
    "id": "000375",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "000397",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それから、にやけ顔はあまり[n]ほめられたものじゃないわよ。[n]",
-   "en": ""
+   "en": "Also, that smirk of yours isn't doing you any[n]favors.[n]"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "000408",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうしたの、何か気にさわった？[n]",
-   "en": ""
+   "en": "What's wrong? Did I hit a nerve?[n]"
   },
   {
    "id": "00043e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まぁ、わたしには関係ないけどね。[n]",
-   "en": ""
+   "en": "Well, not that I care.[n]"
   },
   {
    "id": "000476",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "000498",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "声かけられたくないみたいだから、[n]次からは気をつけるわね。[n]",
-   "en": ""
+   "en": "You don't seem to want anyone talking to[n]you, so I'll be careful from now on.[n]"
   },
   {
    "id": "0004e9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "00050b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなに、おびえなくてもいいわよ。[n]それとも、女の子と話したことない？[n]",
-   "en": ""
+   "en": "You don't have to be so scared. Or have you[n]never talked to a girl before?[n]"
   },
   {
    "id": "000568",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よろしく。[n]",
-   "en": ""
+   "en": "Nice to meet you.[n]"
   },
   {
    "id": "00058a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それから、うじうじした男って嫌いなの。[n]",
-   "en": ""
+   "en": "Also, I hate guys who can't make up their[n]minds.[n]"
   },
   {
    "id": "0005cb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ところで、きみ、さっきの戦いで[n]魂神を使ってなかったけど？[n]",
-   "en": ""
+   "en": "By the way, you. You weren't using a[n]tamagami in that fight just now.[n]"
   },
   {
    "id": "00061c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、それはおれも気になった。[n]なんだ？出し惜しみか？[n]",
-   "en": ""
+   "en": "Oh yeah, I was wondering about that too.[n]What gives? You holding out on us?[n]"
   },
   {
    "id": "000667",
    "kind": "dlg",
    "speaker": "sel",
    "jp": "魂神って？[n]",
-   "en": ""
+   "en": "What's a tamagami?[n]"
   },
   {
    "id": "000689",
@@ -216,755 +216,755 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:2:たまがみ]魂神を知らない？僕達の持つ力。[n]",
-   "en": ""
+   "en": "You don't know what a tamagami is? It is the[n]power we possess.[n]"
   },
   {
    "id": "0006f3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "鎮守人としての役目を果たす[n]『験力』という力の源は[n]",
-   "en": ""
+   "en": "The gen power with which we carry out our[n]duties as shizumori[n]"
   },
   {
    "id": "00073c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "魂神とされている。[n]",
-   "en": ""
+   "en": "is held to have its source in the tamagami.[n]"
   },
   {
    "id": "000766",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "力の象徴とも、[r:6:セルフイメージ]自分自身の姿の[n]反映とも言われてるけど、[n]",
-   "en": ""
+   "en": "Some call it a symbol of that power, others a[n]reflection of one's own self-image, but...[n]"
   },
   {
    "id": "0007c8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみは魂神の覚醒なしに、[n]験力を引き出しているのか？[n]",
-   "en": ""
+   "en": "Are you drawing out gen power without your[n]tamagami ever having awakened?[n]"
   },
   {
    "id": "000813",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それはありえないことと聞いているけど。[n]",
-   "en": ""
+   "en": "I was told that's impossible, though.[n]"
   },
   {
    "id": "000851",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、そんなに問いつめるな。[n]",
-   "en": ""
+   "en": "Hey, now, don't grill him like that.[n]"
   },
   {
    "id": "000885",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "こいつが験力を使えるようになったのは[n]つい最近のことらしくてな。[n]",
-   "en": ""
+   "en": "Seems it's only very recently that this guy[n]became able to use his gen power.[n]"
   },
   {
    "id": "0008dc",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その辺りよくわかってないのさ。[n]交歓学生で来たのも特別でね。[n]",
-   "en": ""
+   "en": "We don't really know the ins and outs of it.[n]His coming here as an exchange student's a[n]special case too.[n]"
   },
   {
    "id": "00092f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それじゃ、帰るぞ。[n]",
-   "en": ""
+   "en": "All right, we're heading home.[n]"
   },
   {
    "id": "000959",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。特別、ね。[n]",
-   "en": ""
+   "en": "Hmm. Special, huh.[n]"
   },
   {
    "id": "000983",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あら、言えない理由でもあるんだ。[n]",
-   "en": ""
+   "en": "Oh? So there's some reason you can't tell us.[n]"
   },
   {
    "id": "0009bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、待てよ理緒。[n]",
-   "en": ""
+   "en": "H-Hold on, Rio.[n]"
   },
   {
    "id": "0009e3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]が験力に目覚めたのは[n]つい最近なんだってさ。[n]",
-   "en": ""
+   "en": "[c:610100]'s gen power only just[n]awakened, like, super recently.[n]"
   },
   {
    "id": "000a29",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから、まだ知らないんだろう。[n]",
-   "en": ""
+   "en": "So he prob'ly just doesn't know yet.[n]"
   },
   {
    "id": "000a5f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:2:たまがみ]魂神を知らない？僕達の持つ力。[n]",
-   "en": ""
+   "en": "You don't know what a tamagami is? It is the[n]power we possess.[n]"
   },
   {
    "id": "000aa1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "鎮守人としての役目を果たす[n]『験力』という力の源は[n]",
-   "en": ""
+   "en": "The gen power with which we carry out our[n]duties as shizumori[n]"
   },
   {
    "id": "000aea",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "魂神とされている。[n]",
-   "en": ""
+   "en": "is held to have its source in the tamagami.[n]"
   },
   {
    "id": "000b14",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "力の象徴とも、[r:6:セルフイメージ]自分自身の姿の[n]反映とも言われているけど[n]",
-   "en": ""
+   "en": "Some call it a symbol of that power, others a[n]reflection of one's own self-image, but...[n]"
   },
   {
    "id": "000b76",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみは魂神の覚醒なしに、[n]験力を引き出しているのか？[n]",
-   "en": ""
+   "en": "Are you drawing out gen power without your[n]tamagami ever having awakened?[n]"
   },
   {
    "id": "000bc1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、そんなに問いつめるな。[n]",
-   "en": ""
+   "en": "Hey, now, don't grill him like that.[n]"
   },
   {
    "id": "000bf5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "[r:2:ミッション]任務は一応、無事終了[n]みたいだし、引き上げるぞ。[n]",
-   "en": ""
+   "en": "Looks like the mission wrapped up okay,[n]more or less, so let's pull out.[n]"
   },
   {
    "id": "000c4a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "缶コーヒー、冷めちまったよ。[n]",
-   "en": ""
+   "en": "My canned coffee's gone cold.[n]"
   },
   {
    "id": "000c7e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふわあああああああ・・・[n]",
-   "en": ""
+   "en": "Yaaaaaaaaawn...[n]"
   },
   {
    "id": "000cae",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なぁに、朝から大あくびで。[n]また、夜更かし？[n]",
-   "en": ""
+   "en": "My, what a big yawn first thing in the[n]morning. Were you up late again?[n]"
   },
   {
    "id": "000cf1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]も、そんな目して。[n]",
-   "en": ""
+   "en": "And just look at your eyes,[n][c:610f00].[n]"
   },
   {
    "id": "000d1e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、え、な・・なに？[n]急にそんなに見つめて。[n]",
-   "en": ""
+   "en": "Huh? Wh-What...? Why are you suddenly[n]staring at me like that?[n]"
   },
   {
    "id": "000d61",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしの顔、なにかついてる？[n]",
-   "en": ""
+   "en": "Is there something on my face?[n]"
   },
   {
    "id": "000d95",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、ちょっとやめてよぉ。[n]はずかしいよぉ。[n]",
-   "en": ""
+   "en": "Oh, come on, stop iiit. You're embarrassing[n]meee.[n]"
   },
   {
    "id": "000dd6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "う、うん。心配だよ。[n]友達だからね。[n]",
-   "en": ""
+   "en": "Y-Yeah, I do worry. We're friends, you know.[n]"
   },
   {
    "id": "000e11",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、本当に寝不足はよくないよ。[n]",
-   "en": ""
+   "en": "But not getting enough sleep really isn't good[n]for you.[n]"
   },
   {
    "id": "000e49",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしは、毎日８時間ちゃんと寝ないと[n]頭うごかなくなっちゃう。[n]",
-   "en": ""
+   "en": "If I don't get my full eight hours every night,[n]my head just stops working.[n]"
   },
   {
    "id": "000e9e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、心配してくれてるのかって？[n]うーん、そう・・・かな？[n]",
-   "en": ""
+   "en": "Huh, am I worried about you? Hmm, I guess...[n]I am?[n]"
   },
   {
    "id": "000eed",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、本当に寝不足はよくないよ。[n]",
-   "en": ""
+   "en": "But not getting enough sleep really isn't good[n]for you.[n]"
   },
   {
    "id": "000f25",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしは、毎日８時間ちゃんと寝ないと[n]頭うごかなくなっちゃう。[n]",
-   "en": ""
+   "en": "If I don't get my full eight hours every night,[n]my head just stops working.[n]"
   },
   {
    "id": "000f7a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、本当に寝不足はよくないよ。[n]",
-   "en": ""
+   "en": "Mm-hmm, not getting enough sleep really[n]isn't good for you.[n]"
   },
   {
    "id": "000fb2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしは、毎日８時間ちゃんと寝ないと[n]頭うごかなくなっちゃう。[n]",
-   "en": ""
+   "en": "If I don't get my full eight hours every night,[n]my head just stops working.[n]"
   },
   {
    "id": "001007",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ご、ごめんなさい。[n]",
-   "en": ""
+   "en": "I-I'm sorry.[n]"
   },
   {
    "id": "001031",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、心配だから言ってるんだよ。[n]それとも寝不足で気が立ってる？[n]",
-   "en": ""
+   "en": "But I'm only saying it because I'm worried. Or[n]are you cranky from lack of sleep?[n]"
   },
   {
    "id": "001088",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ・・・うん・・・・・[n]",
-   "en": ""
+   "en": "Oh... okay...[n]"
   },
   {
    "id": "0010b6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それは、[c:610f00]の[n]勝手かもしれないけどさ・・・[n]",
-   "en": ""
+   "en": "I guess that's up to you,[n][c:610f00], but still...[n]"
   },
   {
    "id": "0010fb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん。[n]事情があるのかもしれないのにね。[n]",
-   "en": ""
+   "en": "Ah, sorry. You might have your reasons, after[n]all.[n]"
   },
   {
    "id": "001140",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、わたしって[n]お節介すぎるのかなぁ。[n]",
-   "en": ""
+   "en": "Hmm, I wonder if I'm too much of a busybody.[n]"
   },
   {
    "id": "001181",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なに？悩み事で、眠れないの？[n]",
-   "en": ""
+   "en": "What is it? Is something on your mind and[n]keeping you up?[n]"
   },
   {
    "id": "0011b5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、どういう悩み事なんだろう…[n]",
-   "en": ""
+   "en": "Hmm, I wonder what it could be...[n]"
   },
   {
    "id": "0011ef",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、わかった。映画研究部！[n]伊達先輩のこと？[n]",
-   "en": ""
+   "en": "Oh, I know. The Film Club! Is it Date-senpai?[n]"
   },
   {
    "id": "001232",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちがうかぁ。[n]",
-   "en": ""
+   "en": "Guess not, huh.[n]"
   },
   {
    "id": "001256",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この僕が、結崎と[c:610200]と[n]いっしょにボンクラ三人組・・・・[n]",
-   "en": ""
+   "en": "That I, of all people, should be lumped in[n]with Yuuzaki and [c:610200] as[n]the Knucklehead Trio...[n]"
   },
   {
    "id": "0012a7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この僕が、結崎といっしょに[n]デコボココンビと呼ばれるとは・・・・[n]",
-   "en": ""
+   "en": "That I, of all people, should be called one half[n]of an Odd Couple with Yuuzaki...[n]"
   },
   {
    "id": "0012fe",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "おはよう。[n]",
-   "en": ""
+   "en": "Morning.[n]"
   },
   {
    "id": "001320",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、理緒。おはよう。[n]研修おわったんだ。[n]",
-   "en": ""
+   "en": "Ah, Rio. Good morning. So your training's[n]over.[n]"
   },
   {
    "id": "00135f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん。昨日まで。光たちは研修場所が[n]別だから戻るのは来週。[n]",
-   "en": ""
+   "en": "Yeah, as of yesterday. Hikaru and the others[n]are training somewhere else, so they're back[n]next week.[n]"
   },
   {
    "id": "0013b0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そっかぁ。[n]",
-   "en": ""
+   "en": "Oh, I see.[n]"
   },
   {
    "id": "0013d2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうそう、彼が理緒がいない間に[n]交歓学生で来た・・・・[n]",
-   "en": ""
+   "en": "Oh, that's right. While you were away, Rio, he[n]came here as an exchange student...[n]"
   },
   {
    "id": "00141f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "知ってる。昨日会った。[n]初対面であんなことするのはサイテーだ[n]",
-   "en": ""
+   "en": "I know. I met him yesterday. Pulling[n]something like that on a first meeting is the[n]absolute lowest.[n]"
   },
   {
    "id": "001472",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え！？あんなことって・・・[n]",
-   "en": ""
+   "en": "Huh!? Something like what...?[n]"
   },
   {
    "id": "0014a4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは・・・[c:610100]、嫌われたな。[n]",
-   "en": ""
+   "en": "Ha ha ha... Looks like she hates you,[n][c:610100].[n]"
   },
   {
    "id": "0014dc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さすがに結崎の幼なじみなだけは[n]あるわね。[n]",
-   "en": ""
+   "en": "Well, he is Yuuzaki's childhood friend. It[n]figures.[n]"
   },
   {
    "id": "00151d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、そりゃどういう意味だ。[n]",
-   "en": ""
+   "en": "Hey, what's that supposed to mean?[n]"
   },
   {
    "id": "001551",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "知ってる。昨日会った。[n]",
-   "en": ""
+   "en": "I know. I met him yesterday.[n]"
   },
   {
    "id": "00157f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そうなんだ。[n]",
-   "en": ""
+   "en": "Oh, you did?[n]"
   },
   {
    "id": "0015a7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "知ってる。昨日会った。[n]",
-   "en": ""
+   "en": "I know. I met him yesterday.[n]"
   },
   {
    "id": "0015d5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうやら、わたしのこと嫌いみたい。[n]",
-   "en": ""
+   "en": "Apparently he doesn't like me.[n]"
   },
   {
    "id": "00160f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、嫌いって・・・どうして？[n]",
-   "en": ""
+   "en": "Huh? Doesn't like you...? Why not?[n]"
   },
   {
    "id": "001643",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "知らない。[n]",
-   "en": ""
+   "en": "Who knows.[n]"
   },
   {
    "id": "001665",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別にいいけどね。[n]",
-   "en": ""
+   "en": "Not that I care.[n]"
   },
   {
    "id": "00168d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ホームルームはじまるぞ。[n]",
-   "en": ""
+   "en": "Homeroom is about to start.[n]"
   },
   {
    "id": "0016bd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "水守先生のことだから、[n]来るのは５分後だと思うけど。[n]",
-   "en": ""
+   "en": "Though knowing Mizumori-sensei, I expect[n]she will turn up five minutes late.[n]"
   },
   {
    "id": "001708",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はあああああ、やっと授業おわり！[n]",
-   "en": ""
+   "en": "Haaaaaah, class is finally over![n]"
   },
   {
    "id": "001740",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう。半分以上、寝ていたんじゃないの。[n]来年も二年生になっても知らないですよ[n]",
-   "en": ""
+   "en": "Honestly. You slept through more than half of[n]it. Don't blame me if you're still a second-year[n]next year.[n]"
   },
   {
    "id": "0017a3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだなぁ、その時は[n]七瀬先輩になるのかなぁ。[n]",
-   "en": ""
+   "en": "Good point. I guess I'd be callin' you[n]Nanase-senpai then.[n]"
   },
   {
    "id": "0017e8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それは、困るなぁ。[n]",
-   "en": ""
+   "en": "Yeah, that'd be a problem.[n]"
   },
   {
    "id": "001812",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "２Ｂの諸君、ちょっと失礼するぞ。[n]",
-   "en": ""
+   "en": "Pardon the intrusion, ladies and gentlemen of[n]Class 2-B![n]"
   },
   {
    "id": "00184a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "えーーっと、お、いたいた。[n][c:611000]！[n]",
-   "en": ""
+   "en": "Let me see... Ah, there you are![n][c:611000]![n]"
   },
   {
    "id": "001885",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "伊達先輩！[n]",
-   "en": ""
+   "en": "Date-senpai![n]"
   },
   {
    "id": "0018a7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、結崎、館脇に由紀も[n]みんな揃ってるな。丁度いい。[n]",
-   "en": ""
+   "en": "Ah, Yuuzaki, Tatewaki, and Yuki too. The[n]gang is all here. Perfect.[n]"
   },
   {
    "id": "0018f4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、なんだか、イヤな予感がしてきた。[n]",
-   "en": ""
+   "en": "Oh dear. I'm beginning to have a bad feeling[n]about this.[n]"
   },
   {
    "id": "001930",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "[c:611000]の歓迎会も兼ねてな、[n]",
-   "en": ""
+   "en": "To serve also as the welcome party for[n][c:611000],[n]"
   },
   {
    "id": "00195f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "映画研究部恒例、花見の会を[n]開催することにした。[n]",
-   "en": ""
+   "en": "I have decided to hold the Film Club's[n]traditional blossom viewing![n]"
   },
   {
    "id": "0019a6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "恒例？？[n]",
-   "en": ""
+   "en": "Traditional??[n]"
   },
   {
    "id": "0019c6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "去年ありましたっけ？[n]",
-   "en": ""
+   "en": "Did we have one last year?[n]"
   },
   {
    "id": "0019f2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ま、また勝手に・・・[n]",
-   "en": ""
+   "en": "Th-There he goes, deciding things on his own[n]again...[n]"
   },
   {
    "id": "001a1e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "大丈夫だ。[n]",
-   "en": ""
+   "en": "Fear not.[n]"
   },
   {
    "id": "001a40",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "今回は顧問の水守先生にも許可を貰って[n]同席してもらうことになっているから。[n]",
-   "en": ""
+   "en": "This time I have the permission of our[n]adviser, Mizumori-sensei, and she is to join us[n]in person.[n]"
   },
   {
    "id": "001aa1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "問題なーし。[n]",
-   "en": ""
+   "en": "There is no problem whatsoeverrr![n]"
   },
   {
    "id": "001ac5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "カナちゃん、丸めこまれたな。[n]",
-   "en": ""
+   "en": "He totally sweet-talked Kana-chan.[n]"
   },
   {
    "id": "001af9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そういうわけで、今日の放課後決行な。[n]",
-   "en": ""
+   "en": "And so, we go into action today after school.[n]"
   },
   {
    "id": "001b35",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今日？？？？？[n]",
-   "en": ""
+   "en": "Today?????[n]"
   },
   {
    "id": "001b5b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんな、急に。[n]",
-   "en": ""
+   "en": "But that's so sudden.[n]"
   },
   {
    "id": "001b81",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "これで、人数は確保と・・・[n]もうちょっと多い方が盛り上がるか？[n]",
-   "en": ""
+   "en": "That settles the head count... Or would a few[n]more make it livelier?[n]"
   },
   {
    "id": "001bd6",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お、そこの子は結崎とかと同じ[n]特別コースの子だよな。[n]",
-   "en": ""
+   "en": "Ah, that girl there. You're in the same special[n]course as Yuuzaki and the rest, are you not?[n]"
   },
   {
    "id": "001c21",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え、わたしのこと？[n]",
-   "en": ""
+   "en": "Huh, you mean me?[n]"
   },
   {
    "id": "001c4b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そうそう。[n]",
-   "en": ""
+   "en": "Yes, yes, you.[n]"
   },
   {
    "id": "001c6d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そこの子じゃなくて、天草理緒です。[n]",
-   "en": ""
+   "en": "I'm not \"that girl there.\" I'm Rio Amakusa.[n]"
   },
   {
    "id": "001ca7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、じゃあ理緒も来いよ。[n]",
-   "en": ""
+   "en": "Very well, then you shall come too, Rio![n]"
   },
   {
    "id": "001cd9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "理緒って・・・どうして、わたしが？[n]",
-   "en": ""
+   "en": "\"Rio\"...? And why would I go?[n]"
   },
   {
    "id": "001d13",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "大丈夫さ。[n]月詠学院映画研究部部長の名にかけて[n]",
-   "en": ""
+   "en": "Fear not! Upon my name as President of the[n]Tsukuyomi Academy Film Club,[n]"
   },
   {
    "id": "001d58",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "部外者はつれていかないなんて、[n]ケチなことは言わないぜ。[n]",
-   "en": ""
+   "en": "I would never be so petty as to say that[n]outsiders can't come along.[n]"
   },
   {
    "id": "001da7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "遠慮は必要なーし。[n]",
-   "en": ""
+   "en": "No need to hold baaack![n]"
   },
   {
    "id": "001dd1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "遠慮してるんじゃなくて！[n]",
-   "en": ""
+   "en": "I am not holding back![n]"
   },
   {
    "id": "001e01",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "無理だよ、理緒。[n]聞く耳もってない人なんだから。[n]",
-   "en": ""
+   "en": "It's no use, Rio. The man simply does not[n]have ears to listen with.[n]"
   },
   {
    "id": "001e48",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それじゃあ諸君。場所と下準備は、[n]この伊達にまかせてもらって結構。[n]",
-   "en": ""
+   "en": "Well then, ladies and gentlemen! You may[n]leave the location and the preparations to[n]me, Date.[n]"
   },
   {
    "id": "001ea1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "結崎、館脇、[c:611000]、[n]ツマミの調達だけ、こいつでたのむ。[n]",
-   "en": ""
+   "en": "Yuuzaki, Tatewaki, [c:611000]. All[n]I ask is that you procure the snacks, with this.[n]"
   },
   {
    "id": "001ef0",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ツリはとっときな。[n]じゃあ、あとは現地でな。[n]",
-   "en": ""
+   "en": "Keep the change. Now then, I shall see you all[n]on location![n]"
   },
   {
    "id": "001f33",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、えっと・・・とりあえず、[n]お買い物行かないといけないみたいね。[n]",
-   "en": ""
+   "en": "U-Um... For now, it looks like we have to go[n]shopping.[n]"
   },
   {
    "id": "001f8c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "由紀、あんたの部活って[n]いつも、こんな調子なの？[n]",
-   "en": ""
+   "en": "Yuki, is that club of yours always like this?[n]"
   },
   {
    "id": "001fd3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え・・・う、うん。[n]",
-   "en": ""
+   "en": "Huh...? Y-Yeah.[n]"
   },
   {
    "id": "002097",
    "kind": "place",
    "jp": "建物内",
-   "en": ""
+   "en": "Inside the Building"
   },
   {
    "id": "002174",

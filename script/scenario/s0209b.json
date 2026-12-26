@@ -6,62 +6,62 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・おつまみ買うのに[n]わざわざ渋谷まで来る人って[n]",
-   "en": ""
+   "en": "...People who come all the way to Shibuya[n]just to buy snacks[n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "珍しいと思う。[n]",
-   "en": ""
+   "en": "are pretty rare, I'd say.[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "イヤミ言うなよぉ。[n]",
-   "en": ""
+   "en": "Aw, don't be sarcastic.[n]"
   },
   {
    "id": "0000b5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]は[n]上京したばっかだから[n]",
-   "en": ""
+   "en": "[c:610100] only just moved to[n]Tokyo,[n]"
   },
   {
    "id": "0000e7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "渋谷に行きたくて[n]しょうがないんだ。[n]",
-   "en": ""
+   "en": "so he's been dyin' to go to Shibuya. He can't[n]help himself.[n]"
   },
   {
    "id": "000122",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それもイヤミだと思うけど・・[n]",
-   "en": ""
+   "en": "I would call that sarcastic as well...[n]"
   },
   {
    "id": "000156",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "せっかく来たんだし、[n]必要なものを買いだして戻ろうか。[n]",
-   "en": ""
+   "en": "Well, since we've come all this way, shall we[n]buy what we need and head back?[n]"
   },
   {
    "id": "0001a3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "早くしないと日が暮れるよ・・[n]",
-   "en": ""
+   "en": "If we don't hurry, it'll get dark...[n]"
   },
   {
    "id": "000270",
    "kind": "place",
    "jp": "渋谷",
-   "en": ""
+   "en": "Shibuya"
   }
  ]
 }

@@ -73,7 +73,8 @@ def layout(en, stem, e):
     box, jp = boxes_px.box(stem, e), e["jp"]
     if box is None or not en:
         return ""
-    en = expand(en.strip().removesuffix("[n]"), jp)
+    # The executable joins some of its strings: a space at their ends counts.
+    en = expand((en if stem == "exe" else en.strip()).removesuffix("[n]"), jp)
     if box.group in WRAPPED:
         room = len(boxes_px.budgets(e, box))
         lines = [line for part in en.split("[n]") for line in fill(part, box.width, box.group)]

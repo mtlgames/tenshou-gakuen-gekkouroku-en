@@ -1,0 +1,29 @@
+{
+  "styles": {
+    "warn": {"font": "PT_Serif-Web-Bold.ttf", "color": [254, 48, 48], "outline": [255, 255, 255, 2]},
+    "logo": {"font": "KaushanScript-Regular.ttf", "color": [245, 245, 248], "color2": [170, 180, 195], "outline": [30, 45, 70, 2], "shadow": [10, 20, 40, 2, 3], "glow": [20, 35, 60, 5], "narrow": 0.8}
+  },
+  "pictures": {
+    "2045": [
+      {"fill": [0, 0, 640, 448], "color": [0, 0, 0, 128]},
+      {"text": "= Warning =", "box": [120, 180, 400, 56], "style": "warn", "size": 40},
+      {"text": "Please do not fire fireworks at people.", "box": [12, 270, 616, 44], "style": "warn", "size": 30}
+    ],
+    "2047": [{"replace": "The End", "style": "logo", "box": [386, 354, 246, 82], "align": "right", "size": 60}],
+    "2219": [
+      {"copy": [262, 322, 360, 120], "picture": "2695"}, {"copy": [552, 224, 60, 100], "picture": "2695"},
+      {"inpaint": [270, 234, 282, 88], "stripes": 4},
+      {"text": "Tenshou Gakuen", "box": [252, 228, 376, 94], "style": "logo", "size": 52},
+      {"text": "Gekkouroku", "box": [252, 298, 376, 96], "style": "logo", "size": 58}
+    ],
+    "2843": [
+      {"fill": [0, 0, 128, 128], "color": [255, 255, 255, 255]},
+      {"text": "Tenshou Gakuen\nGekkouroku", "box": [2, 4, 124, 48], "font": "BarlowCondensed-Bold.ttf", "size": 22, "leading": 22, "color": [0, 0, 0]},
+      {"text": "Logo", "box": [14, 72, 100, 44], "font": "BarlowCondensed-Bold.ttf", "size": 40, "color": [0, 0, 0]}
+    ],
+    "3228": [
+      {"inpaint": [30, 4, 68, 80], "ink": [[20, 20, 20], [28, 28, 28], [36, 36, 36], [48, 48, 48], [60, 60, 60], [72, 72, 72]], "near": 8, "grow": 1},
+      {"text": "Tenshou Gakuen\nGekkouroku", "box": [8, 24, 112, 40], "font": "KaushanScript-Regular.ttf", "size": 16, "leading": 18, "color": [115, 115, 115], "shadow": [0, 0, 0, 1, 1]}
+    ]
+  }
+}

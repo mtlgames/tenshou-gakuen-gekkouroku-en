@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うんうん。[n]",
-   "en": ""
+   "en": "Yup, yup.[n]"
   },
   {
    "id": "000a68",
@@ -411,7 +411,7 @@
    "id": "000cb7",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   },
   {
    "id": "000db8",
@@ -435,7 +435,7 @@
    "id": "001005",
    "kind": "choice",
    "jp": "なにもしない",
-   "en": ""
+   "en": "Do nothing"
   },
   {
    "id": "00121c",

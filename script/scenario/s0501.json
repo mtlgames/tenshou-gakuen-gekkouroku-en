@@ -6,77 +6,77 @@
    "kind": "dlg",
    "speaker": "siz",
    "jp": "鷹取隊長。この警備任務の期限は[n]いつまでなのでしょうか？[n]",
-   "en": ""
+   "en": "Captain Takatori, how long are we going to[n]be on this guard duty?[n]"
   },
   {
    "id": "000069",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "まだわかりませんね。郷からも[n]任務の通達しかありませんから。[n]",
-   "en": ""
+   "en": "I couldn't tell you yet. The village has sent us[n]our orders and nothing more.[n]"
   },
   {
    "id": "0000bc",
    "kind": "dlg",
    "speaker": "siz",
    "jp": "郷では、御封石を狙う勢力がいると[n]判断しているんでしょうか？[n]",
-   "en": ""
+   "en": "Does the village believe there's some group[n]out there that's after the Seal Stones?[n]"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "わかりません。それに、それを考える[n]のは私たちの仕事じゃありませんから。[n]",
-   "en": ""
+   "en": "I don't know. Then again, wondering about[n]that isn't our job.[n]"
   },
   {
    "id": "00016e",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "心配ですか？[n]",
-   "en": ""
+   "en": "Are you worried?[n]"
   },
   {
    "id": "000192",
    "kind": "dlg",
    "speaker": "siz",
    "jp": "いえ・・・ただ、今度うちのヤツが[n]来月、出産なもんで。[n]",
-   "en": ""
+   "en": "No, sir... It's just that my wife's due to have a[n]baby next month.[n]"
   },
   {
    "id": "0001df",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それはおめでたい。[n]",
-   "en": ""
+   "en": "My, congratulations.[n]"
   },
   {
    "id": "000209",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "来月の任務のローテーションは[n]考慮しておきましょう。[n]",
-   "en": ""
+   "en": "I'll bear that in mind when I draw up next[n]month's duty roster.[n]"
   },
   {
    "id": "000254",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それと、お祝いを贈らせてもらいます。[n]",
-   "en": ""
+   "en": "And do allow me to send you a gift.[n]"
   },
   {
    "id": "000290",
    "kind": "dlg",
    "speaker": "siz",
    "jp": "あ、すいません。[n]何か変な話をしてしまって。[n]",
-   "en": ""
+   "en": "Oh, I'm sorry, sir. I didn't mean to go on[n]about myself.[n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "いえいえ・・・しかし・・・・・・・・[n]",
-   "en": ""
+   "en": "Not at all... Still...[n]"
   },
   {
    "id": "00030f",
@@ -90,144 +90,144 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "誰だ！！[n]",
-   "en": ""
+   "en": "Who's there!?[n]"
   },
   {
    "id": "000365",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ・・・[r:2:ゆううつ]憂鬱だよ。[n]",
-   "en": ""
+   "en": "Haaah... I'm so bummed out, man.[n]"
   },
   {
    "id": "0003a0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしたの？[n]もう少しで、夏休みじゃない。[n]",
-   "en": ""
+   "en": "What's wrong? It's almost summer vacation,[n]you know.[n]"
   },
   {
    "id": "0003e1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "その前に、こいつには試練があるからな。[n]期末試験という。[n]",
-   "en": ""
+   "en": "Before that, a trial awaits him. It goes by the[n]name of final exams.[n]"
   },
   {
    "id": "000430",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今年は学年主任が張り切ってて、[n]赤点とったら即補習決定らしいよ。[n]",
-   "en": ""
+   "en": "The head of our year is all fired up this time.[n]Fail one subject and it's straight to summer[n]classes, I hear.[n]"
   },
   {
    "id": "000487",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "マジかよ。おーーい、[c:610100]。[n]補習になったら付合ってくれよなぁ。[n]",
-   "en": ""
+   "en": "For real!? Heeey, [c:610100]. If I[n]get stuck in summer classes, you'll keep me[n]company, right?[n]"
   },
   {
    "id": "0004de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすが[c:610100]。[n]心の友だぜー[n]",
-   "en": ""
+   "en": "That's [c:610100] for ya! My soul[n]brotherrr![n]"
   },
   {
    "id": "000511",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]も、あんまり付き合いが[n]良いのは考えモノだと思うよ。[n]",
-   "en": ""
+   "en": "[c:610200], I do think there is[n]such a thing as being too good a friend.[n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うっさい、おれと[c:610100]の友情に[n]ケチをつけるなよ。[n]",
-   "en": ""
+   "en": "Shaddup. Don't you go knocking the[n]friendship between me and[n][c:610100].[n]"
   },
   {
    "id": "0005a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わ、怒るなよ。[n]ちゃんと勉強するって。[n]",
-   "en": ""
+   "en": "Whoa, don't get mad. I'm gonna study, for[n]real.[n]"
   },
   {
    "id": "0005e5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その上で、もし、万が一、[n]という時ってことでさ。[n]",
-   "en": ""
+   "en": "I just mean, like, if I do all that and the[n]one-in-a-million happens anyway, y'know?[n]"
   },
   {
    "id": "00062c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、ヒドいなぁ。[n]",
-   "en": ""
+   "en": "Dude, c'mon, that's cold.[n]"
   },
   {
    "id": "00065a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いっしょに楽しい補習ライフを[n]エンジョイしようぜ。[n]",
-   "en": ""
+   "en": "Let's enjoy the fun-filled summer class life[n]together![n]"
   },
   {
    "id": "0006a3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "補習決定なのかよ。[n]",
-   "en": ""
+   "en": "So it's already settled that you'll fail?[n]"
   },
   {
    "id": "0006cd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎、[c:610300]、あんたらの部活の[n]例の濃い先輩とすれ違ってさ、[n]",
-   "en": ""
+   "en": "Yuuzaki, [c:610300]. I ran into[n]that senior from your club just now. You[n]know, the over-the-top one.[n]"
   },
   {
    "id": "000720",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "言付け、たのまれたよ。[n]昼休みに部室に来いってさ。[n]",
-   "en": ""
+   "en": "He gave me a message for you. Come to the[n]clubroom at lunch, he says.[n]"
   },
   {
    "id": "000769",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あーーーん、なんだろ？[n]",
-   "en": ""
+   "en": "Huuuh? Wonder what he wants.[n]"
   },
   {
    "id": "000797",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "知らない。[n]",
-   "en": ""
+   "en": "Who knows.[n]"
   },
   {
    "id": "0008b8",
    "kind": "place",
    "jp": "御封地",
-   "en": ""
+   "en": "Seal Site"
   },
   {
    "id": "000ae5",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "000e04",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": ""
+   "en": "On Campus - Day"
   }
  ]
 }

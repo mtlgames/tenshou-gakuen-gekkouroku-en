@@ -1,4 +1,4 @@
-# Story reviewer brief - Tenshou Gakuen Gensouroku (PS2)
+# Story reviewer brief - Tenshou Gakuen Gekkouroku (PS2)
 
 Markers: `{CALL}` is what the speaker calls the hero, honorific included; `{FAMILY}` `{GIVEN}` `{NICK}` his names; `{1}`.. effects.
 Each distinct line is listed once per chapter, and many neighbours are alternative replies to the player's choice or to who is in

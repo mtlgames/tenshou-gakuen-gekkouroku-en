@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "剣戟（天照郷・二つつくり洞）",
-   "en": ""
+   "en": "Clash of Blades (Tenshou,Futatsutsukuri Cave)"
   },
   {
    "id": "0001a7",
    "kind": "goal",
    "jp": "鬼王・羅生の浄化",
-   "en": ""
+   "en": "Purify Demon King Rashou"
   },
   {
    "id": "0001c0",
    "kind": "goal",
    "jp": "%sの戦闘不能",
-   "en": ""
+   "en": "%s is down"
   }
  ]
 }

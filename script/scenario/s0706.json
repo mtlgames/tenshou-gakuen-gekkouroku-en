@@ -6,231 +6,231 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "とりあえず、[n]出迎えの掃除は終わったようやな。[n]",
-   "en": ""
+   "en": "Looks like they've mopped up the welcomin'[n]committee, at any rate.[n]"
   },
   {
    "id": "00005f",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "心配か？[n]",
-   "en": ""
+   "en": "Are you worried?[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "もちろんや。[n]",
-   "en": ""
+   "en": "'Course I am.[n]"
   },
   {
    "id": "0000a3",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ラギーみたいに、直接あいつらを[n]守ってやれればええんやけどな。[n]",
-   "en": ""
+   "en": "I only wish I could be in there protectin' 'em[n]myself, like Raggy does.[n]"
   },
   {
    "id": "0000f8",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "今のワイにはかなわんことや。[n]",
-   "en": ""
+   "en": "But that's more than I can manage these days.[n]"
   },
   {
    "id": "00012c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ホラーハウス内に入りました。[n]中の探索に移ります。[n]",
-   "en": ""
+   "en": "We've entered the Horror House. We'll start[n]searching the inside now.[n]"
   },
   {
    "id": "000175",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "気をつけてな。[n]通信はつないだままにしといてくれ。[n]",
-   "en": ""
+   "en": "You be careful. And keep the line open for[n]me.[n]"
   },
   {
    "id": "0001be",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "操さん！理緒ちゃんが。[n]",
-   "en": ""
+   "en": "Misao-san! Something's wrong with Rio-chan![n]"
   },
   {
    "id": "0001ec",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ダメ・・・・・やっぱり・・・・[n]ここ・・・・・[n]",
-   "en": ""
+   "en": "No... I knew it... This place...[n]"
   },
   {
    "id": "000231",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、大丈夫か・・・[n]",
-   "en": ""
+   "en": "Hey, you okay...?[n]"
   },
   {
    "id": "00025d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "声が・・・・・[n]",
-   "en": ""
+   "en": "The voice...[n]"
   },
   {
    "id": "000283",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "嫌だ・・・・あの声が・・・また・・・[n]",
-   "en": ""
+   "en": "No... That voice... It's back again...[n]"
   },
   {
    "id": "0002bf",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "大丈夫、理緒ちゃん？[n]大丈夫？[n]",
-   "en": ""
+   "en": "Are you okay, Rio-chan? Are you okay?[n]"
   },
   {
    "id": "0002f4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ・・・・わたし・・・・・[n]",
-   "en": ""
+   "en": "Oh... I...[n]"
   },
   {
    "id": "000326",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "声？何か見えたの？[n]",
-   "en": ""
+   "en": "A voice? Did you see something?[n]"
   },
   {
    "id": "000350",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なにか見えたような気もしますが・・[n]よく、わかりません。[n]",
-   "en": ""
+   "en": "I have a feeling I saw something, but... I'm not[n]really sure.[n]"
   },
   {
    "id": "00039f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それに声は別・・・・[n]",
-   "en": ""
+   "en": "And the voice is something else...[n]"
   },
   {
    "id": "0003cb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "大丈夫です。[n]少し休めば落ち着くと思います。[n]",
-   "en": ""
+   "en": "I'm all right. If I rest a little, I'm sure I'll calm[n]down.[n]"
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "御神教官。[n]護衛をつけて、理緒をここに残します。[n]",
-   "en": ""
+   "en": "Instructor Mikami, I'm leaving Rio here with[n]someone to guard her.[n]"
   },
   {
    "id": "000455",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そちらから位置はわかりますか？[n]",
-   "en": ""
+   "en": "Can you make out our position from where[n]you are?[n]"
   },
   {
    "id": "00048b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "了解や。必要やったら、[n]理緒を外へ出してもええで。[n]",
-   "en": ""
+   "en": "Got it. If need be, you can send Rio on outta[n]there.[n]"
   },
   {
    "id": "0004d4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "本人は大丈夫だと言っていますが[n]",
-   "en": ""
+   "en": "She says that she's all right herself, but...[n]"
   },
   {
    "id": "00050a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "記憶の[r:2:こうさ]交叉もしくはフラッシュバックが[n]あるみたいです。[n]",
-   "en": ""
+   "en": "...it seems her memories are getting crossed,[n]or else she's having flashbacks.[n]"
   },
   {
    "id": "000564",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "誰か理緒の護衛をつけておきますが…[n][c:610500]、よろしくね。[n]",
-   "en": ""
+   "en": "I'll have someone stay to guard Rio...[n][c:610500], I'm counting on you.[n]"
   },
   {
    "id": "0005b3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、理緒ちゃんは幸せものね。[n]",
-   "en": ""
+   "en": "My, isn't Rio-chan a lucky girl.[n]"
   },
   {
    "id": "0005e9",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "うん、良いお返事。[n]頼んだわよ。[n]",
-   "en": ""
+   "en": "Mm, that's a good answer. Take care of her.[n]"
   },
   {
    "id": "000620",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そう言わないの。[n]",
-   "en": ""
+   "en": "Now, now, don't say that.[n]"
   },
   {
    "id": "000648",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "少しポイントかせいでいたほうが[n]良いわよ。[n]",
-   "en": ""
+   "en": "It wouldn't hurt you to score a few points[n]with her, you know.[n]"
   },
   {
    "id": "000689",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]が護衛なら安心だね。[n]",
-   "en": ""
+   "en": "If [c:610600]'s guarding her,[n]there's nothing to worry about![n]"
   },
   {
    "id": "0006b8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしなら一人でも・・・[n]",
-   "en": ""
+   "en": "I'd be fine on my own...[n]"
   },
   {
    "id": "0006e8",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そういうわけにはいかないでしょ。[n]一人の所を襲われたら、どうするの？[n]",
-   "en": ""
+   "en": "You know I can't allow that. What would you[n]do if you were attacked while you were[n]alone?[n]"
   },
   {
    "id": "000743",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかりました・・・[n]調子が戻ったら、すぐに追いかけます。[n]",
-   "en": ""
+   "en": "All right... I'll catch up as soon as I'm feeling[n]better.[n]"
   },
   {
    "id": "000792",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "無理するなよ。[n]",
-   "en": ""
+   "en": "Don't push yourself, okay?[n]"
   },
   {
    "id": "0007b8",
@@ -244,49 +244,49 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "こんなんじゃダメだな・・・・・[n]迷惑かけてる・・・・[n]",
-   "en": ""
+   "en": "I can't go on like this... I'm being a burden to[n]everyone...[n]"
   },
   {
    "id": "00083d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・ありがとう。[n]",
-   "en": ""
+   "en": "......Thank you.[n]"
   },
   {
    "id": "00086b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによそれ・・・[n]冗談のつもり？[n]",
-   "en": ""
+   "en": "What's that supposed to be...? A joke?[n]"
   },
   {
    "id": "0008a2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]に言われるようじゃ、[n]いよいよダメだなぁ・・・[n]",
-   "en": ""
+   "en": "If even [c:610300] says so, I really[n]must be hopeless...[n]"
   },
   {
    "id": "0008ea",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・ごめん。[n]",
-   "en": ""
+   "en": ".........Sorry.[n]"
   },
   {
    "id": "00091c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "甘えるつもりじゃなかった。[n]",
-   "en": ""
+   "en": "I didn't mean to lean on you.[n]"
   },
   {
    "id": "00094e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あぁ・・・グチだよね。[n]ごめん。[n]",
-   "en": ""
+   "en": "Oh... I'm just whining, aren't I? Sorry.[n]"
   },
   {
    "id": "000985",
@@ -300,292 +300,292 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしね・・・小さい頃から、[n]声が聞こえたの。[n]",
-   "en": ""
+   "en": "You know... ever since I was little, I've heard[n]voices.[n]"
   },
   {
    "id": "000a00",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "他人の声が・・・・[n]",
-   "en": ""
+   "en": "Other people's voices...[n]"
   },
   {
    "id": "000a2a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それが『験力』の一部だったのか[n]どうかはわからない。[n]",
-   "en": ""
+   "en": "I don't know whether that was part of my gen[n]power or not.[n]"
   },
   {
    "id": "000a75",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それに・・人の心が読めるというのとは[n]違うんだ・・・[n]",
-   "en": ""
+   "en": "And... it's not like I can read people's minds...[n]"
   },
   {
    "id": "000ac0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "誰かが苦しんでいたり、[n]誰かを憎んでいたり、[n]",
-   "en": ""
+   "en": "When somebody is suffering, or when they[n]hate someone...[n]"
   },
   {
    "id": "000b03",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういう悲鳴みたいな感覚だけが[n]伝わってくるの。[n]",
-   "en": ""
+   "en": "...that's all that reaches me. A feeling, like a[n]scream.[n]"
   },
   {
    "id": "000b4a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "意味のある言葉じゃなくて、[n]",
-   "en": ""
+   "en": "They aren't words that mean anything.[n]"
   },
   {
    "id": "000b7c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "感情ののった音みたいな・・・[n]そんな声がね・・・[n]",
-   "en": ""
+   "en": "It's more like a sound with emotions riding[n]on it... That's the kind of voice I hear...[n]"
   },
   {
    "id": "000bc3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "小さい頃にね、母親が病気にかかったの。[n]もう治らない病気って分かってたみたい。[n]",
-   "en": ""
+   "en": "When I was little, my mother got sick. I think[n]she knew that she would never get well.[n]"
   },
   {
    "id": "000c28",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、母はそのことを私に[n]知らせないようにしてたんだと思う。[n]",
-   "en": ""
+   "en": "But she was trying to keep me from finding[n]out, I think.[n]"
   },
   {
    "id": "000c7b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもわたしの耳には、[n]死の恐怖におしつぶされそうな、[n]",
-   "en": ""
+   "en": "Only, my ears could hear it. My mother's[n]voice, crushed by the fear of death...[n]"
   },
   {
    "id": "000cc6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悲鳴のような母の声が聞こえていた。[n]",
-   "en": ""
+   "en": "...a voice like a scream.[n]"
   },
   {
    "id": "000d00",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし、怖くて・・・母の病室に[n]行けなくなった。[n]",
-   "en": ""
+   "en": "I was so scared... I couldn't go to her hospital[n]room anymore.[n]"
   },
   {
    "id": "000d47",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "今でも、後悔している・・・・・[n]",
-   "en": ""
+   "en": "I still regret it, even now...[n]"
   },
   {
    "id": "000d7d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そのころから、声が[r:2:ひんぱん]頻繁に[n]聞こえるようになったの。[n]",
-   "en": ""
+   "en": "It was around then that I started hearing the[n]voices more and more often.[n]"
   },
   {
    "id": "000dd5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "恨みや憎しみや、そういう[n]強い感情の方が感じやすいから・・・[n]",
-   "en": ""
+   "en": "Grudges, hatred... Strong emotions like that[n]are the easiest to feel...[n]"
   },
   {
    "id": "000e28",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは、そういう感情を無視して[n]生きる方法を学んだ。[n]",
-   "en": ""
+   "en": "So I learned how to live by ignoring those[n]emotions.[n]"
   },
   {
    "id": "000e75",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもね・・・今は少しちがうんだ。[n]",
-   "en": ""
+   "en": "But, you know... it's a little different now.[n]"
   },
   {
    "id": "000ead",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "験力がはっきりと私のものになった時、[n]恨みや憎しみのような感情の先に[n]",
-   "en": ""
+   "en": "When my gen power truly became my own,[n]there was something beyond all the grudges[n]and hatred...[n]"
   },
   {
    "id": "000f08",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "かすかに聞こえるようになったものが[n]あるの。[n]",
-   "en": ""
+   "en": "...something I began to hear, very faintly.[n]"
   },
   {
    "id": "000f4b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "人が幸せを感じている時に聞こえる、[n]喜びの声。[n]",
-   "en": ""
+   "en": "Voices of joy, the ones you can hear when[n]people are feeling happy.[n]"
   },
   {
    "id": "000f90",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから、わたしは・・・[n]その声を守るために戦うの。[n]",
-   "en": ""
+   "en": "So that's why I... I fight to protect those[n]voices.[n]"
   },
   {
    "id": "000fd9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "かすかに耳に聞こえる喜びの声が[n]かき消えてしまわないように。[n]",
-   "en": ""
+   "en": "So that the voices of joy I can just barely hear[n]don't get drowned out and disappear.[n]"
   },
   {
    "id": "00102c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それに・・・あの日、あの病室には[n]",
-   "en": ""
+   "en": "And besides... in that hospital room, on that[n]day...[n]"
   },
   {
    "id": "001064",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "母の恐怖の声の他にも、[n]声があったはずだから。[n]",
-   "en": ""
+   "en": "...there must have been another voice too,[n]besides my mother's voice of fear.[n]"
   },
   {
    "id": "0010a9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そう信じるためにも・・・[n]",
-   "en": ""
+   "en": "And so that I can believe that...[n]"
   },
   {
    "id": "0010d9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん・・・・もう、大丈夫。[n]",
-   "en": ""
+   "en": "Yeah... I'm okay now.[n]"
   },
   {
    "id": "00110b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "行きましょう[c:610300]。[n]",
-   "en": ""
+   "en": "Let's go, [c:610300].[n]"
   },
   {
    "id": "001137",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さっき聞こえたのは、[n]ただの苦痛の声じゃない。[n]",
-   "en": ""
+   "en": "What I heard before wasn't just a voice in[n]pain.[n]"
   },
   {
    "id": "00117c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "孤独な声だった。[n]この先には何かあるのよ。[n]",
-   "en": ""
+   "en": "It was a lonely voice. There's something up[n]ahead.[n]"
   },
   {
    "id": "0011bd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・誰かいる・・・・[n]",
-   "en": ""
+   "en": "...Someone's here...[n]"
   },
   {
    "id": "0011eb",
    "kind": "dlg",
    "speaker": "gir",
    "jp": "だ・・・だれ・・・・？[n]",
-   "en": ""
+   "en": "Wh... Who's there...?[n]"
   },
   {
    "id": "001219",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "女の子？[n]どうして、こんな所に？[n]",
-   "en": ""
+   "en": "A girl? What is she doing in a place like this?[n]"
   },
   {
    "id": "001250",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、待って。[n]",
-   "en": ""
+   "en": "Ah, wait![n]"
   },
   {
    "id": "001274",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "御神や。[n]どないした、理緒。[n]",
-   "en": ""
+   "en": "Mikami here. What's the matter, Rio?[n]"
   },
   {
    "id": "0012a7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ホラーハウス内で少女を発見しました。[n]逃げたので、これから追います。[n]",
-   "en": ""
+   "en": "We've found a girl inside the Horror House.[n]She ran away, so we're going after her.[n]"
   },
   {
    "id": "001302",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "わかった。[n]操の方に位置は知らせる。[n]",
-   "en": ""
+   "en": "Got it. I'll let Misao know where you are.[n]"
   },
   {
    "id": "00133d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "00135b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "追うわよ、[c:610300]・・・[n]",
-   "en": ""
+   "en": "After her, [c:610300]...[n]"
   },
   {
    "id": "001389",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "と、その前に一仕事あるみたいね。[n]",
-   "en": ""
+   "en": "Or not. Looks like we have a job to do first.[n]"
   },
   {
    "id": "0014dd",
    "kind": "place",
    "jp": "ワンダーパーク跡",
-   "en": ""
+   "en": "Wonder Park Ruins"
   },
   {
    "id": "0015db",
    "kind": "place",
    "jp": "ホラーハウス",
-   "en": ""
+   "en": "Horror House"
   },
   {
    "id": "001ecd",
@@ -597,7 +597,7 @@
    "id": "002071",
    "kind": "caption",
    "jp": "ホラーハウス",
-   "en": ""
+   "en": "Horror House"
   }
  ]
 }

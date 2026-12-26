@@ -6,343 +6,343 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さて、集まったな。[n]",
-   "en": ""
+   "en": "Okay, everybody here?[n]"
   },
   {
    "id": "000044",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "また、任務ですか？[n]",
-   "en": ""
+   "en": "Is it another mission?[n]"
   },
   {
    "id": "00006e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そうだ。[n]",
-   "en": ""
+   "en": "You got it.[n]"
   },
   {
    "id": "00008e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "最近、多いですね。[n]",
-   "en": ""
+   "en": "There have been a lot of them lately.[n]"
   },
   {
    "id": "0000b8",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ。最近は、天照郷からの鎮守人も[n]来ているが[n]",
-   "en": ""
+   "en": "Yeah. We've been getting shizumori over[n]from Tenshou Village lately,[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "神祇庁の方も人手不足だからな。[n]",
-   "en": ""
+   "en": "but the Divine Affairs Agency's short on[n]hands too.[n]"
   },
   {
    "id": "000133",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "更にコキつかってやるから、[n]覚悟しておけよ。[n]",
-   "en": ""
+   "en": "So I'll be working you even harder. Better[n]brace yourselves.[n]"
   },
   {
    "id": "000176",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さて、出発だ。[n]",
-   "en": ""
+   "en": "All right, let's roll.[n]"
   },
   {
    "id": "00019c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーー寒い、教官おせぇなぁ。[n]",
-   "en": ""
+   "en": "Brrr, it's freezing. What's takin' the instructor[n]so long?[n]"
   },
   {
    "id": "0001d0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "流星号、途中で[n]止まってるんじゃないのか？[n]",
-   "en": ""
+   "en": "You don't think the Shooting Star broke down[n]on the way, do you?[n]"
   },
   {
    "id": "000211",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "何しに行ったの？[n]",
-   "en": ""
+   "en": "What'd he go for, anyway?[n]"
   },
   {
    "id": "000239",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "理緒が戻ってくるんで、[n]迎えにいったらしい。[n]",
-   "en": ""
+   "en": "Rio is coming back, so he went to pick her up,[n]apparently.[n]"
   },
   {
    "id": "00027c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "女の子には優しい・・・と思いたいが、[n]",
-   "en": ""
+   "en": "I would like to think he's simply being kind to[n]a girl...[n]"
   },
   {
    "id": "0002b8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "戻ってすぐに[n]任務に駆り出すつもりだろうか。[n]",
-   "en": ""
+   "en": "but does he mean to drag her off on a mission[n]the moment she's back?[n]"
   },
   {
    "id": "0002f9",
    "kind": "dlg",
    "speaker": "sel",
    "jp": "理緒って？[n]",
-   "en": ""
+   "en": "Who's Rio?[n]"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "speaker": "sel",
    "jp": "流星号って？[n]",
-   "en": ""
+   "en": "What's the Shooting Star?[n]"
   },
   {
    "id": "00033f",
    "kind": "dlg",
    "speaker": "sel",
    "jp": "帰ろうか。[n]",
-   "en": ""
+   "en": "Let's go home.[n]"
   },
   {
    "id": "000361",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？あぁ、ＳＧコースのメンバーさ。[n]おれと館脇の他に、あと４人。[n]",
-   "en": ""
+   "en": "Hm? Oh, she's in the SG course. There's four[n]more members besides me and Tatewaki.[n]"
   },
   {
    "id": "0003b8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒と昴生と光、それから操さんだ。[n]",
-   "en": ""
+   "en": "Rio, Kousei, Hikaru, and then there's[n]Misao-san.[n]"
   },
   {
    "id": "0003f2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今は遠征中、えっと・・・[n]何しに行ってるんだっけ？[n]",
-   "en": ""
+   "en": "They're off on an expedition right now. Uh...[n]what'd they go to do again?[n]"
   },
   {
    "id": "00043b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "神祇庁の要請で[r:3:ごふうせき]御封石っていうのを[n]調査に行ってるらしい。[n]",
-   "en": ""
+   "en": "The Divine Affairs Agency asked them to[n]investigate something called a Seal Stone, it[n]seems.[n]"
   },
   {
    "id": "00049b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それで、僕達は留守番というわけ。[n]",
-   "en": ""
+   "en": "And so we are left to mind the house.[n]"
   },
   {
    "id": "0004d3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "操さんや昴生はまだわかるが、なんで[n]光まで遠征組で僕が居残り組なんだ。[n]",
-   "en": ""
+   "en": "Misao-san and Kousei I can understand, but[n]why does even Hikaru get to go while I'm kept[n]behind?[n]"
   },
   {
    "id": "000530",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは、居残り組同士仲良くやろうや。[n]",
-   "en": ""
+   "en": "Ha ha ha! C'mon, us leftovers gotta stick[n]together.[n]"
   },
   {
    "id": "00056c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（絶対、同類に思われてるんだ・・・）[n]",
-   "en": ""
+   "en": "(He thinks we're two of a kind. I'm certain of[n]it...)[n]"
   },
   {
    "id": "0005a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、京羅樹教官の愛車さ。[n]",
-   "en": ""
+   "en": "Oh, that's Instructor Kyouragi's beloved car.[n]"
   },
   {
    "id": "0005da",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "オンボロで３０分も乗ってると[n]尻が痛くなってくるんだよなぁ。[n]",
-   "en": ""
+   "en": "It's a total rust bucket. Half an hour in that[n]thing and your butt starts to hurt.[n]"
   },
   {
    "id": "00062d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は、５分で車酔いになるよ。[n]",
-   "en": ""
+   "en": "I get carsick in five minutes.[n]"
   },
   {
    "id": "000661",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "流れ星みたいに消えていきそうなんで[n]流星号さ。教官には内緒な。[n]",
-   "en": ""
+   "en": "Looks like it's gonna fizzle out any second,[n]like a shooting star. Hence the name. Don't[n]tell the instructor.[n]"
   },
   {
    "id": "0006b6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "別に給料安いわけじゃないのに、[n]買いかえないんだよなぁ。[n]",
-   "en": ""
+   "en": "It's not like his pay's bad or anything, but he[n]just won't trade it in.[n]"
   },
   {
    "id": "000705",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "思い入れがある・・・のかなぁ？[n]",
-   "en": ""
+   "en": "Perhaps he's... attached to it?[n]"
   },
   {
    "id": "00073b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お、おい[c:610200]。[n]何を言うんだ、帰るって・・・[n]",
-   "en": ""
+   "en": "H-Hey, [c:610200]. What are you[n]saying? Go home...?[n]"
   },
   {
    "id": "000780",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さすがに、任務を途中で放棄したら、[n]大目玉・・・で済むかなぁ。[n]",
-   "en": ""
+   "en": "Yeah, if we ditch a mission halfway, we'll get[n]chewed out... and that's if we're lucky.[n]"
   },
   {
    "id": "0007d5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "天魔を逃がしたら、他でまた[n]犠牲者が出るかもしれないんだから、[n]",
-   "en": ""
+   "en": "If we let a tenma escape, there may be more[n]victims somewhere else.[n]"
   },
   {
    "id": "00082a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そういう発言は[r:1:つつし]慎んだほうがいい。[n]",
-   "en": ""
+   "en": "I would advise you to refrain from remarks[n]like that.[n]"
   },
   {
    "id": "00086f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい！[n]",
-   "en": ""
+   "en": "Hey![n]"
   },
   {
    "id": "00088d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今の悲鳴、中からだな。[n]だけど、戻るまで待機って。[n]",
-   "en": ""
+   "en": "That scream just now came from inside. But[n]we were told to wait until he's back...[n]"
   },
   {
    "id": "0008d6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなこと言ってる場合じゃねぇよ。[n]行こうぜ！なぁ[c:610100]。[n]",
-   "en": ""
+   "en": "Dude, this is no time for that! Let's go! C'mon,[n][c:610100]![n]"
   },
   {
    "id": "000927",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000943",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あぁ。[n]いっしょに行ってくれるんだな。[n]",
-   "en": ""
+   "en": "Y-Yeah. So you're comin' with me.[n]"
   },
   {
    "id": "000984",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "急ごうぜ。[n]",
-   "en": ""
+   "en": "Let's hurry.[n]"
   },
   {
    "id": "0009a6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、相棒。[n]急ぐぞ。[n]",
-   "en": ""
+   "en": "Awright, partner. Let's move it![n]"
   },
   {
    "id": "0009d3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、そうこなくっちゃな。[n]急ぐぞ。[n]",
-   "en": ""
+   "en": "Yeah, now you're talkin'! Let's move it![n]"
   },
   {
    "id": "000a0e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、あれは絶対に女の悲鳴だった。[n]おれは行くからな！[n]",
-   "en": ""
+   "en": "What's your problem? That was a girl[n]screaming, no doubt about it. I'm going in![n]"
   },
   {
    "id": "000a5f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "冷静にって、そんな場合じゃないだろ。[n]",
-   "en": ""
+   "en": "Stay calm? C'mon, this is no time for that![n]"
   },
   {
    "id": "000a9b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その間に、誰かが危険な目にあってるの[n]かもしれないんだ。[n]",
-   "en": ""
+   "en": "Somebody could be in danger while we're[n]standing around here.[n]"
   },
   {
    "id": "000aea",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは行くぞ！[n]",
-   "en": ""
+   "en": "I'm going in![n]"
   },
   {
    "id": "000b10",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、ゴチャゴチャ言ってる場合[n]じゃないだろ。おれは行くぞ！[n]",
-   "en": ""
+   "en": "Oh, c'mon, this is no time to moan and groan.[n]I'm going in![n]"
   },
   {
    "id": "000b67",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "悩んでるヒマはないって。[n]おれは行くぞ！[n]",
-   "en": ""
+   "en": "There's no time to stand there thinking. I'm[n]going in![n]"
   },
   {
    "id": "000c09",
@@ -354,25 +354,25 @@
    "id": "000e20",
    "kind": "place",
    "jp": "ビル街",
-   "en": ""
+   "en": "Office District"
   },
   {
    "id": "000ed0",
    "kind": "choice",
    "jp": "理緒って？",
-   "en": ""
+   "en": "Who's Rio?"
   },
   {
    "id": "000ee0",
    "kind": "choice",
    "jp": "流星号って？",
-   "en": ""
+   "en": "What's the Shooting Star?"
   },
   {
    "id": "000ef2",
    "kind": "choice",
    "jp": "帰ろうか。",
-   "en": ""
+   "en": "Let's go home."
   }
  ]
 }

@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・お前か。[n]・・何の用だ。[n]",
-   "en": ""
+   "en": "...You. ...What do you want?[n]"
   },
   {
    "id": "00004f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・ふん。[n]・・馴れ合う気はない。[n]",
-   "en": ""
+   "en": "...Hmph. ...I'm not here to make friends.[n]"
   },
   {
    "id": "00008a",
@@ -34,49 +34,49 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・バカか、お前は。[n]",
-   "en": ""
+   "en": "......Are you an idiot?[n]"
   },
   {
    "id": "00010e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・ならいい。[n]消えてくれ。[n]",
-   "en": ""
+   "en": "......Good. Then get lost.[n]"
   },
   {
    "id": "000147",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・たやすく感情を表に出すな。[n]",
-   "en": ""
+   "en": "......Don't show your feelings so easily.[n]"
   },
   {
    "id": "000181",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・賛成だ。気楽でいい。[n]",
-   "en": ""
+   "en": "......Agreed. Less trouble that way.[n]"
   },
   {
    "id": "0001b5",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・うっとうしい。[n]",
-   "en": ""
+   "en": "......You're a nuisance.[n]"
   },
   {
    "id": "0001e3",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・女々しいやつ。[n]",
-   "en": ""
+   "en": "...Spineless.[n]"
   },
   {
    "id": "00020f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・ＢＩＴルームへ行っていろ。[n]おれもあとから行く。[n]",
-   "en": ""
+   "en": "...Go on to the BIT Room. I'll follow later.[n]"
   },
   {
    "id": "00025c",
@@ -89,7 +89,7 @@
    "id": "00029b",
    "kind": "place",
    "jp": "旧校舎",
-   "en": ""
+   "en": "Old School Building"
   }
  ]
 }

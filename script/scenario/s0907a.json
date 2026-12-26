@@ -216,13 +216,13 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『月光コイン』１枚手に入れた[n]",
-   "en": ""
+   "en": "Obtained 1 Moonlight Coin.[n]"
   },
   {
    "id": "00078b",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   }
  ]
 }

@@ -6,140 +6,140 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "なんだ、お前は？[n]ここには部外者は入れないはずだぞ。[n]",
-   "en": ""
+   "en": "Who the hell are you? Outsiders shouldn't be[n]able to get in here.[n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、昴生。戻ってきてたのか。[n]",
-   "en": ""
+   "en": "Oh, hey, Kousei. You're back, huh?[n]"
   },
   {
    "id": "00009b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こいつは、[c:600000][c:600100]さ。[n]おれの幼なじみ。[n]",
-   "en": ""
+   "en": "This is [c:600100] [c:600000]. My[n]childhood friend.[n]"
   },
   {
    "id": "0000db",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえがいない間に、天照館高校から[n]交歓学生で来たんだ。[n]",
-   "en": ""
+   "en": "He came from Tenshoukan High School as an[n]exchange student while you were gone.[n]"
   },
   {
    "id": "00012a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ＳＧコースの新メンバーってことさ。[n]",
-   "en": ""
+   "en": "Which makes him the new member of the SG[n]course.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天照館？[n]",
-   "en": ""
+   "en": "Tenshoukan?[n]"
   },
   {
    "id": "000184",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういうことだ。[n][c:610100]、こいつは[r:4:けんもちこうせい]剣持昴生。[n]",
-   "en": ""
+   "en": "That's the deal. [c:610100], this is[n]Kousei Kenmochi.[n]"
   },
   {
    "id": "0001de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "同じＳＧコースで、クラスもいっしょだ。[n]ちょっと気難しいが仲良くやってくれ。[n]",
-   "en": ""
+   "en": "He's in the SG course with us, and in our class[n]too. He's kinda prickly, but try to get along,[n]okay?[n]"
   },
   {
    "id": "000241",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "別段、仲良くする必要があるとは[n]思えないが。[n]",
-   "en": ""
+   "en": "I see no particular need to get along.[n]"
   },
   {
    "id": "000284",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "な、なんだ。[n]",
-   "en": ""
+   "en": "Wh-What?[n]"
   },
   {
    "id": "0002a8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "やめろ！気持ち悪い。[n]",
-   "en": ""
+   "en": "Stop that! It's disgusting.[n]"
   },
   {
    "id": "0002d4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "めっずらしいー[n]昴生ちゃんがあせってるよ。[n]",
-   "en": ""
+   "en": "Now that's raaare! Kousei-chan's all flustered![n]"
   },
   {
    "id": "000315",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふ、ふん。[n]",
-   "en": ""
+   "en": "H-Hmph.[n]"
   },
   {
    "id": "000337",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふ、ふん。[n]",
-   "en": ""
+   "en": "H-Hmph.[n]"
   },
   {
    "id": "000359",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。[n]",
-   "en": ""
+   "en": "Hmph.[n]"
   },
   {
    "id": "000377",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それじゃあ、先に行く。[n]",
-   "en": ""
+   "en": "I'm going on ahead.[n]"
   },
   {
    "id": "0003a5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、どこ行くんだよ。[n]",
-   "en": ""
+   "en": "Hey, where are you going, dude?[n]"
   },
   {
    "id": "0003d3",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "さっき連絡があった。[n]旧校舎の調査があるんだろ。[n]",
-   "en": ""
+   "en": "Word came in earlier. You're investigating[n]the old school building, aren't you?[n]"
   },
   {
    "id": "00041a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "別件の用を足してから、そちらへ行く。[n]",
-   "en": ""
+   "en": "I have something else to take care of first. I'll[n]go there after.[n]"
   },
   {
    "id": "000456",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まぁ、気にするなよ[c:610200]。[n]昴生はいつも、あんな調子なんだ。[n]",
-   "en": ""
+   "en": "Well, pay it no mind, [c:610200].[n]Kousei is always like that.[n]"
   },
   {
    "id": "0004fd",

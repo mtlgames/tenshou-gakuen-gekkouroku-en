@@ -370,70 +370,70 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "カニ星人は両腕のハサミを[n]チョキチョキしながら、[n]",
-   "en": ""
+   "en": "The Crab Alien went snip-snip with the claws[n]on both its arms,[n]"
   },
   {
    "id": "000b0f",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれに向かってこう言った。[n]",
-   "en": ""
+   "en": "and this is what it said to me.[n]"
   },
   {
    "id": "000b43",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“食うぞ、うらー！！！”[n]",
-   "en": ""
+   "en": "\"I'll eat ya, raaah!!!\"[n]"
   },
   {
    "id": "000b75",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは恐怖のあまり絶叫した！[n]",
-   "en": ""
+   "en": "In my terror, I screamed![n]"
   },
   {
    "id": "000bab",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“食われてたまるかーー！！[n]うおーー！！”[n]",
-   "en": ""
+   "en": "\"Like hell you'll eat meeee!! Uoooooh!!\"[n]"
   },
   {
    "id": "000bee",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれはたまらなく恐ろしかったので[n]うしろをむいて逃げ出したっ！[n]",
-   "en": ""
+   "en": "I was so unbearably afraid that I turned my[n]back and ran![n]"
   },
   {
    "id": "000c45",
    "kind": "dlg",
    "speaker": "you",
    "jp": "だが背中越しに、[n]カニ星人の怒鳴り声が聞こえた！！[n]",
-   "en": ""
+   "en": "But from behind me, I heard the Crab Alien's[n]bellow!![n]"
   },
   {
    "id": "000c90",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“逃げるなーーー！[n]うらーーー！！！”[n]",
-   "en": ""
+   "en": "\"Don't run awaaaay! Raaaaah!!!\"[n]"
   },
   {
    "id": "000ccf",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは逃げた！[n]",
-   "en": ""
+   "en": "I ran![n]"
   },
   {
    "id": "000cf7",
    "kind": "dlg",
    "speaker": "you",
    "jp": "逃げて逃げて逃げまくって・・[n]一晩中逃げて、ここに辿り着いた。[n]",
-   "en": ""
+   "en": "I ran and ran and ran some more... I ran all[n]night long, and I ended up here.[n]"
   },
   {
    "id": "000d4e",
@@ -468,28 +468,28 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "お前らの名前は蟹三郎と蟹子。[n]",
-   "en": ""
+   "en": "Your names are Kanizaburou and Kaniko.[n]\"Kani,\" as in \"crab.\"[n]"
   },
   {
    "id": "000e5d",
    "kind": "dlg",
    "speaker": "you",
    "jp": "そしておれを襲ったのはカニ星人。[n]",
-   "en": ""
+   "en": "And what attacked me was a Crab Alien.[n]"
   },
   {
    "id": "000e97",
    "kind": "dlg",
    "speaker": "you",
    "jp": "はっ！？[n]",
-   "en": ""
+   "en": "Hah!?[n]"
   },
   {
    "id": "000eb9",
    "kind": "dlg",
    "speaker": "you",
    "jp": "もしかしてお前ら・・[n]正体はカニ星人じゃないのか！？[n]",
-   "en": ""
+   "en": "Could it be that you two... are really Crab[n]Aliens!?[n]"
   },
   {
    "id": "000f06",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "食われてたまるかーー！[n]うおーー！[n]",
-   "en": ""
+   "en": "Like hell you'll eat meeee! Uoooooh![n]"
   },
   {
    "id": "000fb7",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "うわーーん、うわーーん。[n]",
-   "en": ""
+   "en": "Waaaaah! Waaaaah![n]"
   },
   {
    "id": "0010dc",
@@ -790,7 +790,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "昨夜、部活が終わって[n]家路を急いでいたら、[n]",
-   "en": ""
+   "en": "Last night, as I was hurrying home after club[n]practice,[n]"
   },
   {
    "id": "001911",
@@ -1214,487 +1214,487 @@
    "id": "002b19",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002b4f",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002b7d",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002b9e",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002bcf",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002c00",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002c21",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002c45",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002c82",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002ca3",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002cf1",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002d27",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002d5b",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002d98",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002ded",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002e3c",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002e6d",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002eaa",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002ee0",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002f01",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002f22",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002f50",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002f74",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002fa5",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002fc9",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "002fea",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "00300b",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "00302c",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "003050",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "003071",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "003095",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "0030c3",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "0030e7",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "003108",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "00312c",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "00316c",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "00318d",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "0031bb",
    "kind": "name",
    "jp": "洋一",
-   "en": ""
+   "en": "Youichi"
   },
   {
    "id": "0031f8",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "00322b",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "00325b",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "00328b",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "0032bb",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "0032eb",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "00332f",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "003362",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "003392",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "0033c2",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "0033f2",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "003425",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "003469",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "00349c",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "0034cc",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "0034fc",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "00352c",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "00355f",
    "kind": "name",
    "jp": "蟹三郎",
-   "en": ""
+   "en": "Kanizaburou"
   },
   {
    "id": "0035a3",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0035d1",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0035ff",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "00362d",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003669",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "00369c",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0036e1",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "00370f",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "00373d",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003774",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0037b0",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0037e3",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003831",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003852",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003880",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0038ae",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0038dc",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003918",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "00394b",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003990",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0039c1",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "0039ef",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003a1d",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003a59",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   },
   {
    "id": "003a8c",
    "kind": "name",
    "jp": "蟹子",
-   "en": ""
+   "en": "Kaniko"
   }
  ]
 }

@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "鬼王・羅生（神社・本殿）",
-   "en": ""
+   "en": "Demon King Rashou (Shrine, Main Hall)"
   },
   {
    "id": "0001a3",
    "kind": "goal",
    "jp": "Ｂ部隊の本殿出口到達",
-   "en": ""
+   "en": "Squad B exits the main hall"
   },
   {
    "id": "0001c0",
    "kind": "goal",
    "jp": "味方一人の戦闘不能",
-   "en": ""
+   "en": "Any one ally is down"
   }
  ]
 }

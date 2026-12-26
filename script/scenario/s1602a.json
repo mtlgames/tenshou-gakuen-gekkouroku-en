@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『朱砂の欠片』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Cinnabar Shard.[n]"
   },
   {
    "id": "000787",
@@ -285,13 +285,13 @@
    "id": "000a1c",
    "kind": "place",
    "jp": "六本木ヒルズ",
-   "en": ""
+   "en": "Roppongi Hills"
   },
   {
    "id": "000bfe",
    "kind": "place",
    "jp": "六本木ヒルズ",
-   "en": ""
+   "en": "Roppongi Hills"
   }
  ]
 }

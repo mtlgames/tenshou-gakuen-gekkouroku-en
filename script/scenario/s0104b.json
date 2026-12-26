@@ -6,116 +6,116 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここ、映画館。[n]",
-   "en": ""
+   "en": "This is the movie theater.[n]"
   },
   {
    "id": "000040",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "シネマ・コンプレックスって[n]いうのかな。[n]",
-   "en": ""
+   "en": "I guess you'd call it a cinema complex?[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いつも色んな映画やってるよ。[n]",
-   "en": ""
+   "en": "They're always showing all kinds of movies.[n]"
   },
   {
    "id": "0000b3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、映画は好き？[n]",
-   "en": ""
+   "en": "Do you like movies, [c:610f00]?[n]"
   },
   {
    "id": "0000da",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わ、そうなんだ。[n]うれしいな。[n]",
-   "en": ""
+   "en": "Oh, you do? I'm so glad.[n]"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そっかそっか。[n]",
-   "en": ""
+   "en": "I see, I see.[n]"
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]のこと、[n]伊達先輩に話してみようかな。[n]",
-   "en": ""
+   "en": "Maybe I'll tell Date-senpai about you,[n][c:610f00].[n]"
   },
   {
    "id": "000175",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え・・・？[n]あ、ごめん、ううん、独り言。[n]",
-   "en": ""
+   "en": "Huh...? Oh, sorry, no, I was talking to myself.[n]"
   },
   {
    "id": "0001b4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "気になる？[n]ごめん、いまは内緒。[n]",
-   "en": ""
+   "en": "Are you curious? Sorry, it's a secret for now.[n]"
   },
   {
    "id": "0001eb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、そのうち話すよ。[n]楽しみにしててね。[n]",
-   "en": ""
+   "en": "Mm-hmm, I'll tell you one of these days. Look[n]forward to it, okay?[n]"
   },
   {
    "id": "00022c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうなんだ・・[n]残念だな。[n]",
-   "en": ""
+   "en": "You don't, huh... That's too bad.[n]"
   },
   {
    "id": "00025d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・なにが残念か、って？[n]",
-   "en": ""
+   "en": "...What's too bad?[n]"
   },
   {
    "id": "00028d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん、ううん、[n]なんでもない、気にしないで。[n]",
-   "en": ""
+   "en": "Oh, sorry, no, it's nothing! Don't worry about[n]it.[n]"
   },
   {
    "id": "0002d6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・他のとこ、行こうか。[n]",
-   "en": ""
+   "en": "...Should we go someplace else?[n]"
   },
   {
    "id": "00032b",
    "kind": "place",
    "jp": "ＴＯＨＯシネマズ",
-   "en": ""
+   "en": "TOHO Cinemas"
   },
   {
    "id": "0003a4",
    "kind": "choice",
    "jp": "好き。",
-   "en": ""
+   "en": "Yeah, I do."
   },
   {
    "id": "0003b0",
    "kind": "choice",
    "jp": "嫌い。",
-   "en": ""
+   "en": "No, I don't."
   }
  ]
 }

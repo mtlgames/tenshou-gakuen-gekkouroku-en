@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかったわ。[n]",
-   "en": ""
+   "en": "You got it.[n]"
   },
   {
    "id": "001406",
@@ -731,13 +731,13 @@
    "id": "00214e",
    "kind": "place",
    "jp": "学長室",
-   "en": ""
+   "en": "Headmistress's Office"
   },
   {
    "id": "00232f",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": ""
+   "en": "Off Campus - Dusk"
   }
  ]
 }

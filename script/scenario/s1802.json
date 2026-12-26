@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ねぇ、[c:610300]。[n]",
-   "en": ""
+   "en": "Hey, [c:610300].[n]"
   },
   {
    "id": "000208",
@@ -600,7 +600,7 @@
    "id": "0014a1",
    "kind": "place",
    "jp": "時計塔・屋上",
-   "en": ""
+   "en": "Clock Tower - Roof"
   },
   {
    "id": "0015c2",
@@ -636,7 +636,7 @@
    "id": "0019f1",
    "kind": "place",
    "jp": "ＶＴルーム",
-   "en": ""
+   "en": "VT Room"
   },
   {
    "id": "001b6b",
@@ -648,7 +648,7 @@
    "id": "001c23",
    "kind": "place",
    "jp": "図書館",
-   "en": ""
+   "en": "Library"
   },
   {
    "id": "001f21",
@@ -672,13 +672,13 @@
    "id": "00234f",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   },
   {
    "id": "0025ef",
    "kind": "place",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   }
  ]
 }

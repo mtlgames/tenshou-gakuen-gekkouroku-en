@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ。[n]",
-   "en": ""
+   "en": "What?[n]"
   },
   {
    "id": "0006ea",
@@ -692,7 +692,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "00164b",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Right, [c:610100]?[n]"
   },
   {
    "id": "001c46",

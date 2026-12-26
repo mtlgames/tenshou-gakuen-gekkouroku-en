@@ -6,28 +6,28 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "やあ、[n][c:610f00]もひなたぼっこ？[n]",
-   "en": ""
+   "en": "Hi. Are you out basking in the sun too,[n][c:610f00]?[n]"
   },
   {
    "id": "00004f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あと一ヶ月もすれば梅雨だから、[n]今のうちに日を浴びとかないとね。[n]",
-   "en": ""
+   "en": "The rainy season's only a month away, so[n]you've got to soak up the sun while you can,[n]you know.[n]"
   },
   {
    "id": "0000a6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "気持ちいいなあ。[n]なんだか眠っちゃいそう・・[n]",
-   "en": ""
+   "en": "This feels so nice. I could almost fall asleep...[n]"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふあ・・・・・[n]",
-   "en": ""
+   "en": "Fwaaah...[n]"
   },
   {
    "id": "00010f",
@@ -41,42 +41,42 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・ふえっ！？[n]",
-   "en": ""
+   "en": "...Fweh!?[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ？[n]・・私、寝てた？[n]",
-   "en": ""
+   "en": "Huh? ...Was I asleep?[n]"
   },
   {
    "id": "00018c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あははは・・・[n]ごめん。[n]",
-   "en": ""
+   "en": "Ahaha... Sorry.[n]"
   },
   {
    "id": "0001bb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "昨日、夜遅くまで勉強してたから・・[n]",
-   "en": ""
+   "en": "I was up late studying last night...[n]"
   },
   {
    "id": "0001f5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ｚｚｚｚｚ・・・[n]むにゃ・・・むぅ・・・・[n]",
-   "en": ""
+   "en": "Zzzzz...[n]Mumble... mmm...[n]"
   },
   {
    "id": "000236",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・ちくわ・・・[n]・・・だいこん・・・・[n]",
-   "en": ""
+   "en": "...Fish cakes...[n]...Daikon...[n]"
   },
   {
    "id": "000277",
@@ -89,19 +89,19 @@
    "id": "0002ba",
    "kind": "place",
    "jp": "中庭",
-   "en": ""
+   "en": "Courtyard"
   },
   {
    "id": "0003a8",
    "kind": "choice",
    "jp": "由紀を起こす。",
-   "en": ""
+   "en": "Wake Yuki up."
   },
   {
    "id": "0003bc",
    "kind": "choice",
    "jp": "起こさない。",
-   "en": ""
+   "en": "Let her sleep."
   }
  ]
 }

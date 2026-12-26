@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・お前か。[n]",
-   "en": ""
+   "en": "...You.[n]"
   },
   {
    "id": "000044",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・なんの用だ。[n]",
-   "en": ""
+   "en": "...What do you want?[n]"
   },
   {
    "id": "00006e",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・馴れ合う気はない。[n]",
-   "en": ""
+   "en": "...I have no intention of getting friendly.[n]"
   },
   {
    "id": "0000c4",
@@ -41,55 +41,55 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・なにか用か、と聞いている。[n]",
-   "en": ""
+   "en": "...I asked if you wanted something.[n]"
   },
   {
    "id": "000122",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "答えになっていない。[n]",
-   "en": ""
+   "en": "That's not an answer.[n]"
   },
   {
    "id": "00014e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・感情的なヤツだ。[n]",
-   "en": ""
+   "en": "...Emotional, aren't you.[n]"
   },
   {
    "id": "00017c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前のようなのが[n]真っ先に命を落とす。[n]",
-   "en": ""
+   "en": "Your kind are always the first to die.[n]"
   },
   {
    "id": "0001b9",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・ふん。[n]",
-   "en": ""
+   "en": "......Hmph.[n]"
   },
   {
    "id": "0001e3",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・女々しい奴だ。[n]",
-   "en": ""
+   "en": "...Sniveling weakling.[n]"
   },
   {
    "id": "00020f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・はっきりと喋れ。[n]",
-   "en": ""
+   "en": "...Speak up.[n]"
   },
   {
    "id": "00026f",
    "kind": "place",
    "jp": "赤坂神社",
-   "en": ""
+   "en": "Akasaka Shrine"
   }
  ]
 }

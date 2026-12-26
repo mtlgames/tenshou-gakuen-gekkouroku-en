@@ -6,137 +6,137 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]。[n]偶然だね。[n]",
-   "en": ""
+   "en": "Oh, [c:610f00]. What a[n]coincidence.[n]"
   },
   {
    "id": "000049",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・ったく、間の悪いやつだな。[n]",
-   "en": ""
+   "en": "...Man, you've got lousy timing.[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれと由紀ちゃんの楽しい[n]語らいを邪魔しやがって・・[n]",
-   "en": ""
+   "en": "Yuki-chan and I were having a lovely chat,[n]and you had to go and butt in...[n]"
   },
   {
    "id": "0000ca",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "語ってない、語ってないから。[n]",
-   "en": ""
+   "en": "We weren't chatting. We were so not[n]chatting.[n]"
   },
   {
    "id": "0000fe",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、ここで一緒に勉強してたの。[n]",
-   "en": ""
+   "en": "Mm-hmm, we were studying here together.[n]"
   },
   {
    "id": "000136",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "図書館や自習室でもいいけど、[n]たまには気分を変えたくて。[n]",
-   "en": ""
+   "en": "The library or the study room would be fine[n]too, but I wanted a change of scenery for[n]once.[n]"
   },
   {
    "id": "000185",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]も一緒に[n]勉強する？[n]",
-   "en": ""
+   "en": "[c:610f00], do you want to study[n]with us?[n]"
   },
   {
    "id": "0001b1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。[n]じゃあ三人で頑張ろう。[n]",
-   "en": ""
+   "en": "Okay! Then let's all three of us do our best.[n]"
   },
   {
    "id": "0001e6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "くそー[n]",
-   "en": ""
+   "en": "Aw, nuts![n]"
   },
   {
    "id": "000204",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "終わったら由紀ちゃんとデートする[n]予定だったのによー[n]",
-   "en": ""
+   "en": "And here I was gonna go on a date with[n]Yuki-chan when we were done![n]"
   },
   {
    "id": "00024f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "？[n]そんな予定、はじめて聞いたよ？[n]",
-   "en": ""
+   "en": "Huh? That's the first I've heard of it, you[n]know?[n]"
   },
   {
    "id": "000288",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉ、さすが親友。[n]わかってるねー♪[n]",
-   "en": ""
+   "en": "Ooh, that's my best friend! You totally get it![n]♪[n]"
   },
   {
    "id": "0002c3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、あの・・[n]なにか勘違いしてない？[n]",
-   "en": ""
+   "en": "Um, hey... Aren't you getting the wrong idea?[n]"
   },
   {
    "id": "0002fe",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・でも無理強いはしないけど。[n]",
-   "en": ""
+   "en": "...I won't force you, though.[n]"
   },
   {
    "id": "000334",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うおーし、勉強するぞー[n]おれ、頑張るぜーっ。[n]",
-   "en": ""
+   "en": "All riiight, time to study! I'm gonna give it all[n]I've got![n]"
   },
   {
    "id": "000377",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "う、うん・・なんだか[n]変なノリだね。[n]",
-   "en": ""
+   "en": "O-Okay... You're kind of weirdly into this.[n]"
   },
   {
    "id": "0003b2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・ま、いいか。[n]",
-   "en": ""
+   "en": "...Oh well, I guess it's fine.[n]"
   },
   {
    "id": "0003f5",
    "kind": "place",
    "jp": "ねこやカフェ",
-   "en": ""
+   "en": "Nekoya Cafe"
   },
   {
    "id": "000524",
    "kind": "choice",
    "jp": "勉強する。",
-   "en": ""
+   "en": "Study with them."
   },
   {
    "id": "000534",
    "kind": "choice",
    "jp": "二人の邪魔はしない。",
-   "en": ""
+   "en": "Don't get in their way."
   }
  ]
 }

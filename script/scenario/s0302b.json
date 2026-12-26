@@ -6,118 +6,118 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、光。[n]ＳＧコースの研修、終わったんだね。[n]",
-   "en": ""
+   "en": "Oh, Hikaru. So your SG course training trip is[n]over.[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お帰り。[n]お疲れさま。[n]",
-   "en": ""
+   "en": "Welcome back. You must be tired.[n]"
   },
   {
    "id": "00008a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ただいまーーっ！[n]",
-   "en": ""
+   "en": "I'm hooome![n]"
   },
   {
    "id": "0000b2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "すっごい大変だったよ！[n]疲れた～～～～。[n]",
-   "en": ""
+   "en": "It was suuuper hard! I'm so tiiired![n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "なにがどう大変なのか、[n]僕はそれを知りたい。[n]",
-   "en": ""
+   "en": "What was hard about it, and how? That's[n]what I want to know.[n]"
   },
   {
    "id": "000134",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えぇっとねぇ・・・[n]",
-   "en": ""
+   "en": "Weeell, you see...[n]"
   },
   {
    "id": "00015e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こら、光。[n]",
-   "en": ""
+   "en": "Hikaru, stop that.[n]"
   },
   {
    "id": "000180",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "伊地知くんも知っていると思うけど、[n]ＳＧコースの学課内容は課外秘なんだ。[n]",
-   "en": ""
+   "en": "As I believe you know, Ijichi-kun, the content[n]of the SG course is confidential to outsiders.[n]"
   },
   {
    "id": "0001df",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "実験的なプロジェクトだからね。[n]",
-   "en": ""
+   "en": "It is an experimental project, after all.[n]"
   },
   {
    "id": "000215",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "みんなに隠し事をしてるようで、[n]あんまり気分よくないけど。[n]",
-   "en": ""
+   "en": "I don't much like it myself. It feels as though[n]we are keeping secrets from everyone.[n]"
   },
   {
    "id": "000266",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "隠されると[n]知りたくなるんだよなーー[n]",
-   "en": ""
+   "en": "The more you hide it, the more I wanna[n]know, pal...[n]"
   },
   {
    "id": "0002a1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "やめなよ。[n]館脇くん、困ってるよ。[n]",
-   "en": ""
+   "en": "Cut it out. You're giving Tatewaki-kun a hard[n]time.[n]"
   },
   {
    "id": "0002da",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ＳＧコース入るか？[n]通常授業の後に、追加カリキュラム。[n]",
-   "en": ""
+   "en": "Wanna join the SG course? You get an extra[n]curriculum on top of regular classes.[n]"
   },
   {
    "id": "000327",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "他校へ出向いての見学授業もあるんだぜ。[n]もちろん、レポート付き。[n]",
-   "en": ""
+   "en": "There's field trips to sit in on classes at other[n]schools, too. With a report to write, of course.[n]"
   },
   {
    "id": "00037e",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "うわ、ぜってーやだ。[n]",
-   "en": ""
+   "en": "Ugh, no way in hell.[n]"
   },
   {
    "id": "0003aa",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははははは。[n]",
-   "en": ""
+   "en": "Ha ha ha ha ha![n]"
   },
   {
    "id": "00042c",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   }
  ]
 }

@@ -6,217 +6,217 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ誠、どうした。[n]メシなら無いぞ。[n]",
-   "en": ""
+   "en": "Oho, Makoto, what is it? If it's food ye want,[n]there's none.[n]"
   },
   {
    "id": "000055",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・・ん？[n]お前は・・・[n]",
-   "en": ""
+   "en": "...Hm? Now, you are...[n]"
   },
   {
    "id": "000086",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、結崎じゃないか！[n]",
-   "en": ""
+   "en": "Oho, if it isn't Yuuzaki![n]"
   },
   {
    "id": "0000b4",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "しばらく見ぬうちに[n]でかくなったなあ！[n]",
-   "en": ""
+   "en": "I don't see ye for a while, and look how big[n]ye've grown![n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "最後に会ったとき、[n]お主はまだこのくらいの・・[n]",
-   "en": ""
+   "en": "Last time I saw ye, lad, ye were still only[n]about this high...[n]"
   },
   {
    "id": "000136",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しばらくぶりです。[n]",
-   "en": ""
+   "en": "It's been a while, sir.[n]"
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "宝蔵院先輩には小学校のとき、[n]よくしごかれましたね。[n]",
-   "en": ""
+   "en": "You sure put me through the wringer back in[n]grade school, Houzouin-senpai.[n]"
   },
   {
    "id": "0001ab",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、覚えておるぞ。[n]元気のよいガキだった。[n]",
-   "en": ""
+   "en": "Aye, I remember it well. A lively little brat, ye[n]were.[n]"
   },
   {
    "id": "0001ee",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "いまもそれは変わらんようだな。[n]",
-   "en": ""
+   "en": "And I see that hasn't changed one bit.[n]"
   },
   {
    "id": "000224",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・で、お主は・・・[n]",
-   "en": ""
+   "en": "...And you, lad, would be...[n]"
   },
   {
    "id": "000252",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、[c:600000]ではないか！[n]よく結崎にくっついて遊びに来ていた。[n]",
-   "en": ""
+   "en": "Oho, if it isn't [c:600000]! Ye were always[n]tagging along behind Yuuzaki when he came[n]to play.[n]"
   },
   {
    "id": "0002a7",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主もでかくなったなあ！[n]",
-   "en": ""
+   "en": "You've grown big too, lad![n]"
   },
   {
    "id": "0002d7",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ワシだ、[r:4:ほうぞういんかなえ]宝蔵院鼎だ。[n]この道場の師範をやっておる。[n]",
-   "en": ""
+   "en": "It's me, Kanae Houzouin! I'm the master of[n]this dojo now.[n]"
   },
   {
    "id": "000339",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ん、どうした？[n]わからんか？[n]",
-   "en": ""
+   "en": "Hm, what's wrong? Don't ye know me?[n]"
   },
   {
    "id": "00036c",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "最近、ちとイメージチェンジで[n]髪型を変えてみたからのぉ。[n]",
-   "en": ""
+   "en": "Well, I did change my hair a wee bit of late.[n]Fancied myself a new image, ye see.[n]"
   },
   {
    "id": "0003bb",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょっと？[n]",
-   "en": ""
+   "en": "A wee bit?[n]"
   },
   {
    "id": "0003dd",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "まぁ良い。ではしばらくぶりに[n]鍛えてやるとしよう。[n]",
-   "en": ""
+   "en": "Ah, never mind. It's been a good while, so[n]let's give ye a proper training![n]"
   },
   {
    "id": "000426",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、ちょっと待って。[n]そんな急に・・・[n]",
-   "en": ""
+   "en": "Huh? Wait, hang on! That's kinda sudden...[n]"
   },
   {
    "id": "000463",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "はっはっはっはっは[n]遠慮はいらんぞぉ！[n]",
-   "en": ""
+   "en": "Hahahahaha! No need to hold back, lads![n]"
   },
   {
    "id": "0004a0",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "はっはっは、どうだ、[n]いい汗かけたじゃろうが。[n]",
-   "en": ""
+   "en": "Hahaha! How's that? Worked up a good sweat,[n]didn't ye?[n]"
   },
   {
    "id": "0004e5",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はい、ありがとうございました。[n]",
-   "en": ""
+   "en": "Yes, sir! Thank you very much![n]"
   },
   {
    "id": "00051b",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "またいつでも来い。[n]",
-   "en": ""
+   "en": "Come back any time.[n]"
   },
   {
    "id": "000545",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "都会でふぬけた根性を[n]たたき直してくれる。[n]",
-   "en": ""
+   "en": "The city's made ye soft, and I'll beat the[n]backbone back into ye.[n]"
   },
   {
    "id": "000586",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "夕飯時ならタヌキ汁もあるぞ。[n]",
-   "en": ""
+   "en": "Come at suppertime, and there'll be tanuki[n]stew too.[n]"
   },
   {
    "id": "0005ba",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "タヌキ汁、まだ作ってるんすか。[n]おれ、好きなんすよねー[n]",
-   "en": ""
+   "en": "You still make that tanuki stew, sir? Man, I[n]love that stuff.[n]"
   },
   {
    "id": "000607",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "僕も好きですっ！[n]",
-   "en": ""
+   "en": "I love it too![n]"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ。訓練のあとのタヌキ汁は[n]最高だからな。[n]",
-   "en": ""
+   "en": "Aye. Nothing beats tanuki stew after training.[n]"
   },
   {
    "id": "000672",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "酒が飲める年齢なら[n]付き合わせるのだが・・[n]",
-   "en": ""
+   "en": "If ye were old enough to drink, I'd have ye[n]join me for a cup or two...[n]"
   },
   {
    "id": "0006b3",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ゴホン。[n]",
-   "en": ""
+   "en": "Ahem.[n]"
   },
   {
    "id": "0006d3",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "今日はありがとうございました、[n]宝蔵院先輩。[n]",
-   "en": ""
+   "en": "Thank you very much for today,[n]Houzouin-senpai.[n]"
   },
   {
    "id": "000716",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "またよろしくお願いしますね。[n]",
-   "en": ""
+   "en": "We'll be glad to have your help again.[n]"
   },
   {
    "id": "000790",
@@ -228,37 +228,37 @@
    "id": "0007d5",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "00080d",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000836",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "0008a1",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "0008d7",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "000900",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   }
  ]
 }

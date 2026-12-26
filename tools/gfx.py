@@ -12,7 +12,9 @@ only. Steps, in order; a box is [x, y, w, h]:
     {"patch": box, "from": [x, y]}                copy the same-sized box at from over it (tiles it if "tile": [w, h])
     {"inpaint": box, "ink": [r, g, b], "near": 60, "grow": 2}   rub out pixels within `near` of a colour of ink (or a list of
                                                   colours), widened by grow; without ink: the whole box; "within": [[x, y], ..]:
-                                                  only inside these corners (a slanted sign)
+                                                  only inside these corners (a slanted sign); "stripes": 4: with the ground's
+                                                  scan lines, 4 rows apart
+    {"copy": box, "picture": "NNNN"}              the same box of another Japanese picture with the same ground
     {"erase_alpha": box, "below": 255}            pixels as opaque as the lettering become transparent
     {"stretch": box, "column": x}                 fill the box with the picture column x (for bars with a vertical shading)
     {"text": "..", "box": box, "style": name, ..}  one line, shrunk to fit; options: font, size, color [r, g, b(, a)], color2 (gradient
@@ -180,7 +182,7 @@ def draw(picture, steps, styles):
     a = np.array(picture.convert("RGBA"))
     whole = [0, 0, a.shape[1], a.shape[0]]
     for step in (s for one in steps for s in ([{"clear": whole}, {"box": whole} | one | {"text": one["replace"]}] if "replace" in one else [one])):
-        kind = next(k for k in ("clear", "fill", "patch", "inpaint", "erase_alpha", "stretch", "text", "palette") if k in step)
+        kind = next(k for k in ("clear", "fill", "patch", "copy", "inpaint", "erase_alpha", "stretch", "text", "palette") if k in step)
         if kind == "palette":
             continue
         x, y, w, h = step["box"] if kind == "text" else step[kind]
@@ -196,6 +198,8 @@ def draw(picture, steps, styles):
             tw, th = step.get("tile", (w, h))
             source = a[v:v + th, u:u + tw].copy()
             area[:] = np.tile(source, (h // th + 1, w // tw + 1, 1))[:h, :w]
+        elif kind == "copy":
+            area[:] = np.array(original(rows()[step["picture"]]).convert("RGBA"))[y:y + h, x:x + w]
         elif kind == "stretch":
             area[:] = a[y:y + h, step["column"]][:, None].copy()
         elif kind == "erase_alpha":
@@ -210,6 +214,11 @@ def draw(picture, steps, styles):
             if "within" in step:
                 mask &= cv2.fillPoly(np.zeros_like(mask), [np.array(step["within"]) - (x0, y0)], 1)
             fixed = cv2.inpaint(around[:, :, :3].copy(), mask, 4, cv2.INPAINT_TELEA)
+            if n := step.get("stripes"):
+                ground = around[:, :, :3].astype(np.float32)
+                rest, at = np.where(mask[:, :, None] > 0, np.nan, ground - cv2.blur(ground, (1, 2 * n + 1))), np.arange(len(ground)) % n
+                row = np.array([np.nanmean(rest[at == k], (0, 1)) for k in range(n)])
+                fixed = np.clip(cv2.blur(fixed, (1, n)) + row[at][:, None], 0, 255).astype(np.uint8)
             alpha = cv2.inpaint(around[:, :, 3].copy(), mask, 4, cv2.INPAINT_TELEA)
             around[mask > 0] = np.dstack([fixed, alpha])[mask > 0]
         else:

@@ -18,7 +18,7 @@ SPACE = 6
 HEADER = 16
 FIRST_GLYPH = 94 * 94 - 0x21  # glyph index = this + ASCII code
 FIRST_CONDENSED = 8 * 94 - 0x20  # the same for the condensed letters: row 9 of the kanji grid is empty
-NARROW = 0.74
+NARROW = 0.7
 PRIVATE = 0xE000
 
 # Palette 0 of tensho.ct as (grey, alpha of 128).

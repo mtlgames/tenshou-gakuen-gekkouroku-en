@@ -6,138 +6,138 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "夏休み終わったけど、まだまだ暑いね。[n]合宿の後は、帰省してたんだけど、[n]",
-   "en": ""
+   "en": "Summer break's over, but it's still so hot, isn't[n]it? I went back home after the camp, and you[n]know...[n]"
   },
   {
    "id": "000077",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "こっちの方が暑い気がするなぁ。[n]",
-   "en": ""
+   "en": "I kind of feel like it's hotter here.[n]"
   },
   {
    "id": "0000ad",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "七瀬さんって、四国だった？[n]",
-   "en": ""
+   "en": "You're from Shikoku, Nanase-san, if I recall?[n]"
   },
   {
    "id": "0000df",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。土佐県。[n]館脇くんは、東京生まれ？江戸っ子？[n]",
-   "en": ""
+   "en": "Mm-hmm. Tosa Prefecture. Were you born in[n]Tokyo, Tatewaki-kun? A true child of Edo?[n]"
   },
   {
    "id": "000128",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "江戸っ子って感じではないけど、[n]こっちの生まれになるね。[n]",
-   "en": ""
+   "en": "I would hardly call myself a child of Edo, but[n]yes, I was born here.[n]"
   },
   {
    "id": "000177",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたしもー！[n]幼なじみの仲良しさんさ。[n]",
-   "en": ""
+   "en": "Me tooo! We're childhood friends, the bestest[n]of buddies![n]"
   },
   {
    "id": "0001b4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それ言ったらおれと[c:610100]も[n]天照郷出身の幼なじみだ。[n]",
-   "en": ""
+   "en": "Well, if we're counting that, me and[n][c:610100] are childhood friends[n]from Tenshou Village.[n]"
   },
   {
    "id": "0001ff",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "おもしろい名前だよね、天照郷って。[n]なにか由来でもあるの？[n]",
-   "en": ""
+   "en": "Tenshou Village... That's a funny name, isn't[n]it? Is there some story behind it?[n]"
   },
   {
    "id": "000250",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さぁなぁ。[n]理緒は九州だったか？[n]",
-   "en": ""
+   "en": "Beats me. Rio, you're from Kyushu, right?[n]"
   },
   {
    "id": "000287",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そうだけど。[n]",
-   "en": ""
+   "en": "Yeah, so?[n]"
   },
   {
    "id": "0002ab",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーーん。[n]",
-   "en": ""
+   "en": "Hmmmm.[n]"
   },
   {
    "id": "0002cd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ？[n]",
-   "en": ""
+   "en": "What?[n]"
   },
   {
    "id": "0002ed",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "三歩さがってついてくるってタイプ[n]じゃないよなぁ。[n]",
-   "en": ""
+   "en": "You're not exactly the type who walks three[n]steps behind her man, huh.[n]"
   },
   {
    "id": "000336",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どっちかっていうと、先にすたすた[n]歩いていってしまうような・・・[n]",
-   "en": ""
+   "en": "More like the type who goes marching off[n]ahead and leaves him in the dust...[n]"
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どういう意味かしら。[n]",
-   "en": ""
+   "en": "And what is that supposed to mean?[n]"
   },
   {
    "id": "0003b9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "い、いえ、なんでもありません。[n]",
-   "en": ""
+   "en": "N-Nothing, ma'am. Nothing at all.[n]"
   },
   {
    "id": "0003ef",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]たちは、今日も放課後は[n]ＳＧコース？[n]",
-   "en": ""
+   "en": "[c:610f00], do you guys have the[n]SG course after school again today?[n]"
   },
   {
    "id": "00042d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "最近、カリキュラムが多くてね。[n]",
-   "en": ""
+   "en": "Our curriculum has been rather full of late.[n]"
   },
   {
    "id": "000513",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "00081e",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": ""
+   "en": "On Campus - Day"
   }
  ]
 }

@@ -6,41 +6,41 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "伊達先輩、いないな。[n]",
-   "en": ""
+   "en": "Date-senpai's not here, huh.[n]"
   },
   {
    "id": "000046",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いま、授業中だよ。[n]",
-   "en": ""
+   "en": "It is the middle of a class period, you realize.[n]"
   },
   {
    "id": "000070",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "伊達先輩が授業に出るわけないだろ。[n]",
-   "en": ""
+   "en": "C'mon, like Date-senpai would ever go to[n]class.[n]"
   },
   {
    "id": "0000aa",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どーせどっかで[n]楽しくやってんだろーな。[n]",
-   "en": ""
+   "en": "Bet he's off having a blast somewhere.[n]"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、いいや。[n][c:610100]、他のとこ行こうぜ。[n]",
-   "en": ""
+   "en": "Eh, whatever. [c:610100], let's go[n]check out someplace else.[n]"
   },
   {
    "id": "00014a",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   }
  ]
 }

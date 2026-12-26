@@ -6,252 +6,252 @@
    "kind": "dlg",
    "speaker": "jos",
    "jp": "あら、見ない顔ね。[n]",
-   "en": ""
+   "en": "Oh, I don't believe I know that face.[n]"
   },
   {
    "id": "000044",
    "kind": "dlg",
    "speaker": "jos",
    "jp": "あぁ、確か天照郷から[n]交歓学生が来てるって言ってたわね。[n]",
-   "en": ""
+   "en": "Ahh, that's right. They did say we had an[n]exchange student from Tenshou Village.[n]"
   },
   {
    "id": "000093",
    "kind": "dlg",
    "speaker": "jos",
    "jp": "たしか、名前は・・・[c:600000]ちゃん。[n]",
-   "en": ""
+   "en": "And your name was... [c:600000]-chan, I[n]think.[n]"
   },
   {
    "id": "0000cd",
    "kind": "dlg",
    "speaker": "jos",
    "jp": "ちがった？[n]",
-   "en": ""
+   "en": "Did I get it wrong?[n]"
   },
   {
    "id": "0000ef",
    "kind": "dlg",
    "speaker": "jos",
    "jp": "かわいい顔して面白いこと言うのね。[n]天照の子って、みんなそんな感じなの？[n]",
-   "en": ""
+   "en": "Such a cute face, and you say such funny[n]things. Are all the kids from Tenshou like[n]that?[n]"
   },
   {
    "id": "00014e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操よ。[r:3:まいさかみさお]舞坂操。[n]",
-   "en": ""
+   "en": "I'm Misao. Misao Maisaka.[n]"
   },
   {
    "id": "000189",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけど、よろしくね。[n]",
-   "en": ""
+   "en": "I'm in the SG course too. A third-year, mind[n]you, but I hope we'll get along.[n]"
   },
   {
    "id": "0001d6",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、[r:2:きゃしゃ]華奢かと思ったけど、[n]手はしっかりしてるのね。[n]",
-   "en": ""
+   "en": "Oh my, I took you for the delicate type, but[n]your hands are nice and strong.[n]"
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Hmmm.[n]"
   },
   {
    "id": "000250",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、ゴミついてるわよ、[n]まゆげのところ。[n]",
-   "en": ""
+   "en": "Oh, you've got something on your face. There,[n]by your eyebrow.[n]"
   },
   {
    "id": "000291",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "うごかないで。[n]",
-   "en": ""
+   "en": "Hold still.[n]"
   },
   {
    "id": "0002b7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "お帰りなさい！操さん！[n]",
-   "en": ""
+   "en": "Misao-san! Welcome back![n]"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、理緒ちゃん。[n]元気にしてた・・みたいね。[n]",
-   "en": ""
+   "en": "Oh, Rio-chan. Have you been well...? I see you[n]have.[n]"
   },
   {
    "id": "00032a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、操さんのこと[n]知ってたの？[n]",
-   "en": ""
+   "en": "[c:610300], you know Misao-san?[n]"
   },
   {
    "id": "000360",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さっきあったばかりよ。[n]",
-   "en": ""
+   "en": "We only met a moment ago.[n]"
   },
   {
    "id": "00038e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "初対面にしては、ずいぶんと情熱的な[n]挨拶だったけどね。[n]",
-   "en": ""
+   "en": "Though for a first meeting, his greeting was[n]awfully passionate.[n]"
   },
   {
    "id": "0003db",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん・・・・情熱的ね・・・[n]",
-   "en": ""
+   "en": "Hmph... Passionate, huh...[n]"
   },
   {
    "id": "00040f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら？[n]",
-   "en": ""
+   "en": "Oh my?[n]"
   },
   {
    "id": "00042d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、そういうことね。[n]",
-   "en": ""
+   "en": "Fufu, so that's how it is.[n]"
   },
   {
    "id": "00045b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なんですか操さん。[n]",
-   "en": ""
+   "en": "Wh-What is it, Misao-san?[n]"
   },
   {
    "id": "000489",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "なーんだ、つまんないのぉ。[n]",
-   "en": ""
+   "en": "Awww, what a shame.[n]"
   },
   {
    "id": "0004bb",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "もうちょっと早く帰ってきてたら、[n]面白いことがあったみたいなのに。[n]",
-   "en": ""
+   "en": "It looks like I'd have caught something fun if[n]I'd only come back a little sooner.[n]"
   },
   {
    "id": "000514",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "面白いことって？[n]",
-   "en": ""
+   "en": "Something fun? Like what?[n]"
   },
   {
    "id": "00053c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "うーーん、なんでもない。[n]",
-   "en": ""
+   "en": "Mmmm, never mind.[n]"
   },
   {
    "id": "00056c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": ""
+   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
   },
   {
    "id": "0005bf",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "またね、[c:610500]。[n]",
-   "en": ""
+   "en": "See you later, [c:610500].[n]"
   },
   {
    "id": "0005e7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "操さん、何か勘違いしてませんか？[n]",
-   "en": ""
+   "en": "Misao-san, aren't you getting the wrong idea[n]here?[n]"
   },
   {
    "id": "00061f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "勘違い？[n]どうかなぁ。本当に勘違いかしら。[n]",
-   "en": ""
+   "en": "The wrong idea? I wonder. Is it really the[n]wrong idea?[n]"
   },
   {
    "id": "000660",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "操さんったら、また・・・[n]",
-   "en": ""
+   "en": "Honestly, Misao-san, there you go again...[n]"
   },
   {
    "id": "000690",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？なに見てんのよ、[c:610300]。[n]",
-   "en": ""
+   "en": "Hm? What are you looking at,[n][c:610300]?[n]"
   },
   {
    "id": "0006c4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、操さん。戻ったんですね。[n]お帰りなさい。[n]",
-   "en": ""
+   "en": "Oh, Misao-san. You're back. It's good to see[n]you.[n]"
   },
   {
    "id": "000707",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、理緒ちゃん。[n]元気にしてた？[n]",
-   "en": ""
+   "en": "Oh, Rio-chan. Have you been well?[n]"
   },
   {
    "id": "000740",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "00075e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、操さんのこと[n]知ってたの？[n]",
-   "en": ""
+   "en": "[c:610300], you know Misao-san?[n]"
   },
   {
    "id": "000794",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さっき自己紹介したわ。[n]",
-   "en": ""
+   "en": "I introduced myself just now.[n]"
   },
   {
    "id": "0007c2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "邪魔がはいらなかったら、[n]もうちょっと良いこともできたけどね。[n]",
-   "en": ""
+   "en": "We could have done something even nicer if[n]nobody had interrupted, though.[n]"
   },
   {
    "id": "000817",
@@ -265,322 +265,322 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": ""
+   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
   },
   {
    "id": "000884",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "またね、[c:610500]。[n]",
-   "en": ""
+   "en": "See you later, [c:610500].[n]"
   },
   {
    "id": "0008ac",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？どうしたの、[c:610300]。[n]",
-   "en": ""
+   "en": "Hm? What's wrong, [c:610300]?[n]"
   },
   {
    "id": "0008dc",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操よ。[r:3:まいさかみさお]舞坂操。[n]",
-   "en": ""
+   "en": "I'm Misao. Misao Maisaka.[n]"
   },
   {
    "id": "000917",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけど、よろしくね。[n]",
-   "en": ""
+   "en": "I'm in the SG course too. A third-year, mind[n]you, but I hope we'll get along.[n]"
   },
   {
    "id": "000964",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それから・・・なんなら、[n]お友達以上になってもいいのよ？[n]",
-   "en": ""
+   "en": "And... if you like, we could always be more[n]than friends, you know?[n]"
   },
   {
    "id": "0009b3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操よ。[r:3:まいさかみさお]舞坂操。[n]",
-   "en": ""
+   "en": "I'm Misao. Misao Maisaka.[n]"
   },
   {
    "id": "0009ee",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけど、よろしくね。[n]",
-   "en": ""
+   "en": "I'm in the SG course too. A third-year, mind[n]you, but I hope we'll get along.[n]"
   },
   {
    "id": "000a3b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ずいぶん、かわいい笑顔じゃない。[n]よく見せて。[n]",
-   "en": ""
+   "en": "Now that's a cute smile. Let me get a good[n]look at it.[n]"
   },
   {
    "id": "000a80",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操よ。[r:3:まいさかみさお]舞坂操。[n]",
-   "en": ""
+   "en": "I'm Misao. Misao Maisaka.[n]"
   },
   {
    "id": "000abb",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけど、よろしくね。[n]",
-   "en": ""
+   "en": "I'm in the SG course too. A third-year, mind[n]you, but I hope we'll get along.[n]"
   },
   {
    "id": "000b08",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そっかぁ・・・きみが新しいコねぇ・・[n]",
-   "en": ""
+   "en": "I see... So you're the new boy, are you...[n]"
   },
   {
    "id": "000b44",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あーら、怖い顔しないの。[n]",
-   "en": ""
+   "en": "Nowww, don't make such a scary face.[n]"
   },
   {
    "id": "000b74",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操よ。[r:3:まいさかみさお]舞坂操。[n]",
-   "en": ""
+   "en": "I'm Misao. Misao Maisaka.[n]"
   },
   {
    "id": "000baf",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": ""
+   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
   },
   {
    "id": "000bf2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、そんなに緊張しないのぉ。[n]",
-   "en": ""
+   "en": "Fufu, there's no need to be so tense.[n]"
   },
   {
    "id": "000c28",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、冷たいのねぇ。[n]",
-   "en": ""
+   "en": "Oh my, aren't you cold.[n]"
   },
   {
    "id": "000c54",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操よ。[r:3:まいさかみさお]舞坂操。[n]",
-   "en": ""
+   "en": "I'm Misao. Misao Maisaka.[n]"
   },
   {
    "id": "000c8f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": ""
+   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
   },
   {
    "id": "000cd2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "どうしたの？[n]緊張してるの？[n]",
-   "en": ""
+   "en": "What's the matter? Are you nervous?[n]"
   },
   {
    "id": "000d05",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、緊張してるの？[n]ちょっと涙目よ。[n]",
-   "en": ""
+   "en": "Fufu, are you nervous? You're a little[n]teary-eyed.[n]"
   },
   {
    "id": "000d42",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操。[r:3:まいさかみさお]舞坂操。[n]",
-   "en": ""
+   "en": "Misao. Misao Maisaka.[n]"
   },
   {
    "id": "000d7b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": ""
+   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
   },
   {
    "id": "000dbe",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "でも、男の子を泣かせるのもちょっと[n]楽しいかもね。ふふふ。[n]",
-   "en": ""
+   "en": "Although making a boy cry could be a little[n]fun too. Fufufu.[n]"
   },
   {
    "id": "000e0f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、どうしたの？[n]そんな顔しちゃって。[n]",
-   "en": ""
+   "en": "Oh, what's the matter? Making a face like[n]that.[n]"
   },
   {
    "id": "000e4e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "操。[r:3:まいさかみさお]舞坂操。[n]",
-   "en": ""
+   "en": "Misao. Misao Maisaka.[n]"
   },
   {
    "id": "000e87",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "同じＳＧコースよ。[n]学年は３年になるけどね。[n]",
-   "en": ""
+   "en": "I'm in the SG course too. I am a third-year,[n]though.[n]"
   },
   {
    "id": "000eca",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そんなに下向かなくてもいいわよ。[n]なぁに？[n]",
-   "en": ""
+   "en": "You don't have to stare at the floor like that,[n]you know. What is it?[n]"
   },
   {
    "id": "000f0b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "いいのよ、こっち見ても。[n]",
-   "en": ""
+   "en": "It's all right, you can look at me.[n]"
   },
   {
    "id": "000f3b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちわーーッス。[n]",
-   "en": ""
+   "en": "'Sup, everybody![n]"
   },
   {
    "id": "000f61",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あれ、操さん戻ってたんッスか？[n]",
-   "en": ""
+   "en": "Huh? Misao-san, you're back?[n]"
   },
   {
    "id": "000f97",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、結崎。[n]元気にしてた？[n]",
-   "en": ""
+   "en": "Oh, Yuuzaki. Have you been well?[n]"
   },
   {
    "id": "000fca",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えぇ、元気、元気。夏休みの間も[n]ずっと調査だったんですか？[n]",
-   "en": ""
+   "en": "Yes, ma'am, fit as a fiddle! Were you on that[n]investigation all summer long?[n]"
   },
   {
    "id": "00101b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "調査のあと、一度実家に戻ったのよ。[n]戻ってこいってうるさくてね。[n]",
-   "en": ""
+   "en": "After that I went back home for a bit. They[n]wouldn't stop nagging me to come.[n]"
   },
   {
    "id": "001072",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まぁ、またいつもの話だったんだけど。[n]",
-   "en": ""
+   "en": "Though it was only the same old story again.[n]"
   },
   {
    "id": "0010ae",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Huh.[n]"
   },
   {
    "id": "0010ce",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、[c:610100]、どうした？[n]",
-   "en": ""
+   "en": "Hey, [c:610100], what's up?[n]"
   },
   {
    "id": "0010fc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ！もしかして・・・おまえも操さんに[n]からかわれたな。[n]",
-   "en": ""
+   "en": "Oh! Don't tell me... Misao-san's been teasing[n]you too![n]"
   },
   {
    "id": "001149",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、そんなヒドイことしてないわよ。[n]",
-   "en": ""
+   "en": "Why, I would never do anything so horrible.[n]"
   },
   {
    "id": "001185",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道文の時なんか、耳まで真っ赤に[n]してたんッスから。[n]",
-   "en": ""
+   "en": "C'mon, you had Michifumi blushing all the[n]way to his ears![n]"
   },
   {
    "id": "0011ce",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "遊ぶのやめてください。[n]",
-   "en": ""
+   "en": "Please quit playing with us.[n]"
   },
   {
    "id": "0011fc",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あんたのときも、そんな感じ[n]だったけどね。[n]",
-   "en": ""
+   "en": "You looked much the same when it was your[n]turn, you know.[n]"
   },
   {
    "id": "00123d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "操さん！[n]",
-   "en": ""
+   "en": "Misao-san![n]"
   },
   {
    "id": "00125d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さーてと、みんなが来る前に[n]レポートを学長室に出してくるわ。[n]",
-   "en": ""
+   "en": "Weeell then, I'll go drop off my report at the[n]Headmistress's office before everyone gets[n]here.[n]"
   },
   {
    "id": "0012b0",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "またね、[c:610500]。[n]",
-   "en": ""
+   "en": "See you later, [c:610500].[n]"
   },
   {
    "id": "0012d8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まったく・・・[n]",
-   "en": ""
+   "en": "Man, I swear...[n]"
   },
   {
    "id": "00134f",

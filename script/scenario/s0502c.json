@@ -6,405 +6,405 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おー、[c:611000]も来たか。[n]それじゃあ始めるぞ。[n]",
-   "en": ""
+   "en": "Ah, [c:611000], you made it! Then[n]let us begin![n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]も来たんだ。[n]がんばろうね。[n]",
-   "en": ""
+   "en": "Oh, you came too, [c:610f00].[n]Let's do our best, okay?[n]"
   },
   {
    "id": "00009a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここを乗り切って[n]楽しい夏休みをめざすぞ！[n]",
-   "en": ""
+   "en": "We're gonna make it through this and have[n]ourselves one awesome summer vacation![n]"
   },
   {
    "id": "0000db",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、こりゃパズルみたいなもんだ。[n]この式の両辺にｘを掛けて…そうそう。[n]",
-   "en": ""
+   "en": "Ah, this one's nothing but a puzzle. Multiply[n]both sides of the equation by x... Yes, that's[n]it![n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それで上の式と下の式で同じようなとこ[n]多いだろう。んで、上から下を引くと[n]",
-   "en": ""
+   "en": "Now the upper and lower equations look[n]much alike, don't they? So subtract the lower[n]from the upper, and...[n]"
   },
   {
    "id": "000199",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、きったねぇー[n]",
-   "en": ""
+   "en": "Whoa, that's dirtyyy![n]"
   },
   {
    "id": "0001c1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんかパズルってより[r:2:さぎ]詐欺みたいだな。[n]",
-   "en": ""
+   "en": "That's not a puzzle, that's more like a scam.[n]"
   },
   {
    "id": "000208",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まぁそんなもんだ。[n]",
-   "en": ""
+   "en": "Well, that's about the size of it.[n]"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んじゃ、これは？[n]",
-   "en": ""
+   "en": "Then how about this one?[n]"
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん？あぁ、これが出てきたら[n]諦めて別の問題やっとけ。[n]",
-   "en": ""
+   "en": "Hm? Ah. If that one comes up, give up and do[n]a different problem.[n]"
   },
   {
    "id": "0002a5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんスか、それは。[n]",
-   "en": ""
+   "en": "What kinda advice is that, senpai?[n]"
   },
   {
    "id": "0002cf",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お前が理解するのは無理だ。[n]",
-   "en": ""
+   "en": "You are incapable of understanding it.[n]"
   },
   {
    "id": "000301",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ここで教えるのも、[n]テストで挑戦するのもムダだ。[n]",
-   "en": ""
+   "en": "Teaching it to you here would be a waste, and[n]so would trying it on the test.[n]"
   },
   {
    "id": "000348",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "時間は有効に使うべきだな。[n]",
-   "en": ""
+   "en": "Time is to be used effectively![n]"
   },
   {
    "id": "00037a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "う・・・正しいこと言ってるんだろうが[n]なんだか、そう言われると・・・[n]",
-   "en": ""
+   "en": "Urk... I get that you're right, but when you put[n]it like that, it kinda...[n]"
   },
   {
    "id": "0003d5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "さぁ、次だ。[n]",
-   "en": ""
+   "en": "Now, on to the next one![n]"
   },
   {
    "id": "0003f9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よーし、一息いれるか。[n]",
-   "en": ""
+   "en": "Right! Let us take a break.[n]"
   },
   {
    "id": "000427",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうですね。あ、ちょっと待ってて。[n]いいもの持ってくる。[n]",
-   "en": ""
+   "en": "Good idea. Oh, wait just a second. I'll go get[n]us something nice.[n]"
   },
   {
    "id": "000476",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おれは、トイレだ。[n]",
-   "en": ""
+   "en": "I'm off to the bathroom.[n]"
   },
   {
    "id": "0004a0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "伊達先輩って結構教えるのウマイなぁ。[n]おれでも、理解できるぐらいだしな。[n]",
-   "en": ""
+   "en": "Date-senpai's actually a pretty good teacher,[n]huh? I mean, even I can follow him.[n]"
   },
   {
    "id": "0004ff",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ただ、途中で映画豆知識が混じるのは[n]どうかと思うな。[n]",
-   "en": ""
+   "en": "I could do without him tossing in movie trivia[n]halfway through, though.[n]"
   },
   {
    "id": "00054a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "下手したら、そっちの方が頭に[n]入ってきそうだ。[n]",
-   "en": ""
+   "en": "If I'm not careful, that's the part that's gonna[n]stick in my head.[n]"
   },
   {
    "id": "00058f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "明日はいいとして、週末は勉強してる[n]ヒマがあるかなぁ・・・[n]",
-   "en": ""
+   "en": "Tomorrow's fine, but I dunno if I'll have any[n]time to study on the weekend...[n]"
   },
   {
    "id": "0005e0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "0005fc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、前も言ったかなぁ。[n]",
-   "en": ""
+   "en": "Oh yeah, did I tell you before?[n]"
   },
   {
    "id": "00062c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "土日には実家に戻ってるんだ。[n]お前、覚えてるか？うちの親父。[n]",
-   "en": ""
+   "en": "I go back to my folks' place on weekends. You[n]remember him? My old man?[n]"
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そう、あのカミナリ親父がさ・・[n]",
-   "en": ""
+   "en": "Yup, that old thunderbolt...[n]"
   },
   {
    "id": "0006b5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "未だに修行が足りないって、[n]呼出されては組手の相手させられるのよ。[n]",
-   "en": ""
+   "en": "He says I still don't train enough, so he calls[n]me home and makes me spar with him.[n]"
   },
   {
    "id": "00070e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "昔っからそうだったけど、[n]験力に目覚めて[n]",
-   "en": ""
+   "en": "He's always been like that, but ever since my[n]gen power woke up...[n]"
   },
   {
    "id": "00074d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ＳＧコースに入ってからは、[n]特にうるさくてさ。まいるよなぁ。[n]",
-   "en": ""
+   "en": "...and I got into the SG course, he's been extra[n]naggy. It's a real pain, dude.[n]"
   },
   {
    "id": "0007a0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "羨ましいって？[n]",
-   "en": ""
+   "en": "You're jealous?[n]"
   },
   {
    "id": "0007c6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前には両親いなかったもんな。[n]すまない。[n]",
-   "en": ""
+   "en": "Right, you never had parents. Sorry, man.[n]"
   },
   {
    "id": "000807",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でもよ、[n]親の期待が大きすぎるのも辛いぜ。[n]",
-   "en": ""
+   "en": "But y'know, it's rough when your folks expect[n]too much of you, too.[n]"
   },
   {
    "id": "000848",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ自身、本当に鎮守人になるのか[n]どうか決めかねているしな。[n]",
-   "en": ""
+   "en": "I haven't even made up my own mind if I'm[n]really gonna be a shizumori or not.[n]"
   },
   {
    "id": "00089b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？まぁ・・・親孝行かなぁとは[n]思ってるけどさ。[n]",
-   "en": ""
+   "en": "Huh? Well... I guess I do think of it as being a[n]good son.[n]"
   },
   {
    "id": "0008e2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "親の期待が大きすぎるのも、[n]けっこう辛いぜ。[n]",
-   "en": ""
+   "en": "It's pretty rough when your folks expect too[n]much of you, though.[n]"
   },
   {
    "id": "000925",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ自身、本当に鎮守人になるのか[n]どうか決めかねているしな。[n]",
-   "en": ""
+   "en": "I haven't even made up my own mind if I'm[n]really gonna be a shizumori or not.[n]"
   },
   {
    "id": "000978",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？あぁ、親父もお袋も元気だよ。[n]親父の方は元気すぎるがな。[n]",
-   "en": ""
+   "en": "Huh? Oh yeah, my old man and my mom are[n]both doing great. A little too great, in his[n]case.[n]"
   },
   {
    "id": "0009cb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でもよ親の期待が大きすぎるのも辛いぜ。[n]",
-   "en": ""
+   "en": "But man, it's rough when your folks expect[n]too much of you.[n]"
   },
   {
    "id": "000a09",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ自身、本当に鎮守人になるのか[n]どうか決めかねているしな。[n]",
-   "en": ""
+   "en": "I haven't even made up my own mind if I'm[n]really gonna be a shizumori or not.[n]"
   },
   {
    "id": "000a5c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえもそう思うだろ。[n]",
-   "en": ""
+   "en": "You think so too, right?[n]"
   },
   {
    "id": "000a8a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ自身、本当に鎮守人になるのか[n]どうか決めかねてるんだけどさ、[n]",
-   "en": ""
+   "en": "Me, I still can't decide if I'm really gonna be a[n]shizumori or not...[n]"
   },
   {
    "id": "000ae1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "親父はもうそのつもりみたいなんだ。[n]",
-   "en": ""
+   "en": "...but my old man acts like it's a done deal.[n]"
   },
   {
    "id": "000b1b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、すまなかった。[n]お前には両親がいなかったもんな。[n]",
-   "en": ""
+   "en": "Ah, sorry, man. You never had parents, did[n]you?[n]"
   },
   {
    "id": "000b68",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[r:2:ぜいたく]贅沢な話かもしれない。[n]",
-   "en": ""
+   "en": "Maybe I don't know how good I've got it.[n]"
   },
   {
    "id": "000ba2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でもよ親の期待が大きすぎるのも辛いぜ。[n]",
-   "en": ""
+   "en": "But man, it's rough when your folks expect[n]too much of you.[n]"
   },
   {
    "id": "000be0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ自身、本当に鎮守人になるのか[n]どうか決めかねているしな。[n]",
-   "en": ""
+   "en": "I haven't even made up my own mind if I'm[n]really gonna be a shizumori or not.[n]"
   },
   {
    "id": "000c33",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あー別にお前が悩む必要はないよ。[n]",
-   "en": ""
+   "en": "Aw, you don't have to rack your brains over[n]it.[n]"
   },
   {
    "id": "000c6b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれの問題だ。[n]",
-   "en": ""
+   "en": "It's my problem.[n]"
   },
   {
    "id": "000c91",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でも、ありがとよ。[n]一緒に悩んでくれてさ。[n]",
-   "en": ""
+   "en": "But thanks, dude. For racking 'em with me.[n]"
   },
   {
    "id": "000cd2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前ってそういうヤツだよな。[n]",
-   "en": ""
+   "en": "That's just the kinda guy you are.[n]"
   },
   {
    "id": "000d06",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お待たせー[n]コップあったよねぇ。[n]",
-   "en": ""
+   "en": "Sorry to keep you waiting! We had some cups,[n]didn't we?[n]"
   },
   {
    "id": "000d3d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "アイスコーヒー？[n]どっから持ってきたんだ？[n]",
-   "en": ""
+   "en": "Iced coffee? Where'd you get that?[n]"
   },
   {
    "id": "000d7e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "水守先生に頼んで、[n]職員室の冷蔵庫に入れてもらってたの。[n]",
-   "en": ""
+   "en": "I asked Mizumori-sensei, and she let me keep[n]it in the fridge in the teachers' room.[n]"
   },
   {
    "id": "000dcd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はいはい、コップ出して。[n]",
-   "en": ""
+   "en": "Okay, okay, cups out, please.[n]"
   },
   {
    "id": "000dfd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そりゃいいや。[n]",
-   "en": ""
+   "en": "Now that's what I'm talking about![n]"
   },
   {
    "id": "000e23",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]そこの棚のとこだ、早く出してくれ。[n]",
-   "en": ""
+   "en": "Hey, [c:610100]. They're on that[n]shelf over there. C'mon, hurry up and get 'em[n]out![n]"
   },
   {
    "id": "000ea9",
    "kind": "place",
    "jp": "映画研究部部室",
-   "en": ""
+   "en": "Film Club Room"
   }
  ]
 }

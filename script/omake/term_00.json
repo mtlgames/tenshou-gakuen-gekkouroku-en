@@ -5,25 +5,25 @@
    "id": "00001f",
    "kind": "name",
    "jp": "月詠学院",
-   "en": ""
+   "en": "Tsukuyomi Academy"
   },
   {
    "id": "000029",
    "kind": "table",
    "jp": "(rubi@つくよみがくいん@4)月詠学院[n][n]かつては天照郷に与していた者たちが、[n]郷の方針に反発して離反、[n]新たに設立されたのが月詠学院である。[n]一時期は天照郷と敵対関係にあったが、[n]前学長・(rubi@もりじゅんいちろう@4)森准一郎の(rubi@かんけい@2)奸計が露見して[n]壊滅状態になる。[n]その後、神祇庁の後見もあり、[n]姫宮財団が買収するという形で[n]新たなスタートを切った。",
-   "en": ""
+   "en": "Tsukuyomi Academy[n][n]Founded by people who once belonged to[n]Tenshou Village, but broke away in opposition[n]to its policies. For a time it was hostile to the[n]village, and it was left in ruins when the plot[n]of former headmaster Jun'ichirou Mori came[n]to light. Later, with the backing of the Divine[n]Affairs Agency, the Himemiya Foundation[n]bought it and gave it a new start."
   },
   {
    "id": "00018b",
    "kind": "name",
    "jp": "月詠学院退魔班",
-   "en": ""
+   "en": "Tsukuyomi Academy Exorcism Squad"
   },
   {
    "id": "00019b",
    "kind": "table",
    "jp": "(rubi@つくよみがくいんたいまはん@7)月詠学院退魔班[n][n]月詠学院内に設置された[n](rubi@しずもり@3)鎮守人養成のための組織。[n]現在の月詠学院は神祇庁との関係が深く、[n]神祇庁依頼による退魔を行うことも多い。",
-   "en": ""
+   "en": "Tsukuyomi Academy Exorcism Squad[n][n]The academy's organization for training[n]shizumori. Tsukuyomi now has close ties to[n]the Divine Affairs Agency, and the squad often[n]exorcises tenma at its request."
   },
   {
    "id": "000263",
@@ -35,79 +35,79 @@
    "id": "000269",
    "kind": "table",
    "jp": "(rubi@てんま@2)天魔[n][n]天に仇なす者たちの総称。[n]病魔、悪霊、人に害なす存在。",
-   "en": ""
+   "en": "Tenma[n][n]All those who defy heaven: bringers of[n]disease, evil spirits, beings that harm humans."
   },
   {
    "id": "0002ba",
    "kind": "name",
    "jp": "交歓学生",
-   "en": ""
+   "en": "Exchange Student"
   },
   {
    "id": "0002c4",
    "kind": "table",
    "jp": "(rubi@こうかんがくせい@4)交歓学生[n][n]天照館高等学校と月詠学院の間で[n]行われている生徒の一時移籍制度。[n]以前は天照館と月詠が[n]ライバル関係にあり、[n]交歓学生として送られた生徒は[n]落ちこぼれという噂もあったが、[n]現在は両校の退魔技術交換の側面が強い。",
-   "en": ""
+   "en": "Exchange Student[n][n]A system of temporary transfers between[n]Tenshoukan High School and Tsukuyomi[n]Academy. The two used to be rivals, and there[n]were rumors that the students sent were[n]failures, but today it is mostly a way for the[n]schools to exchange methods of exorcism."
   },
   {
    "id": "0003ba",
    "kind": "name",
    "jp": "鎮守人",
-   "en": ""
+   "en": "Shizumori"
   },
   {
    "id": "0003c2",
    "kind": "table",
    "jp": "(rubi@しずもり@3)鎮守人[n][n](rubi@げんりき@2)験力と呼ばれる能力を持ち、[n]天魔と戦う使命を帯びた者たちのこと。[n]天照郷出身で天照郷長老衆の命により[n]活動する者と、[n]月詠学院出身で神祇庁直轄で[n]活動する者がいるが、後者の数は少ない。",
-   "en": ""
+   "en": "Shizumori[n][n]People who have the ability called gen power[n]and the mission to fight tenma. Some come[n]from Tenshou Village and act on the orders of[n]its Elders; others, though few, come from[n]Tsukuyomi Academy and act directly under[n]the Divine Affairs Agency."
   },
   {
    "id": "0004a6",
    "kind": "name",
    "jp": "験力",
-   "en": ""
+   "en": "Gen Power"
   },
   {
    "id": "0004ac",
    "kind": "table",
    "jp": "(rubi@げんりき@2)験力[n][n]天魔と戦うための力。[n][n]超常的な能力であり、[n]その(rubi@はつ@1)発(rubi@ろ@1)露の仕方には個人差がある。[n]験力を持つ者たちの中には、[n][n]その力が発現する以前から、[n]特殊な能力を見せる者がいるが、[n]完全な発現には魂神の出現が[n]必要とされている。",
-   "en": ""
+   "en": "Gen Power[n][n]The power to fight tenma. It is a supernatural[n]ability, and shows itself differently in each[n]person. Some who have it display special[n]talents even before the power awakens, but it[n]is held that a tamagami must appear for it to[n]awaken fully."
   },
   {
    "id": "0005b1",
    "kind": "name",
    "jp": "ＳＧコース",
-   "en": ""
+   "en": "SG Course"
   },
   {
    "id": "0005bd",
    "kind": "table",
    "jp": "(rubi@えすじーこーす@5)ＳＧコース[n][n]月詠学院退魔班の表向きの顔。[n][n]一般生徒たちには特殊カリキュラムの[n]実験コースということになっている。",
-   "en": ""
+   "en": "SG Course[n][n]The public face of Tsukuyomi Academy's[n]Exorcism Squad. Ordinary students are told[n]that it is an experimental course with a[n]special curriculum."
   },
   {
    "id": "00064a",
    "kind": "name",
    "jp": "姫宮家",
-   "en": ""
+   "en": "The Himemiya Family"
   },
   {
    "id": "000652",
    "kind": "table",
    "jp": "(rubi@ひめみやけ@3)姫宮家[n][n](rubi@うしとら@2)丑寅(rubi@あんちゅうき@3)暗中鬼の(rubi@えき@1)役の後に天照郷を出、[n]月詠を作った家の一つ。[n]戦後、経済的な成功を収め、[n]姫宮財閥という表の顔を持っている。[n]月詠の経済的支柱となっていたが、[n][n]鎮守人の家系としては有力な能力者を[n]輩出できなかった焦りからか、[n]ネオゲノム計画には、[n]子弟である姫宮伊織を参加させた。",
-   "en": ""
+   "en": "The Himemiya Family[n][n]One of the families that left Tenshou Village[n]after the Ushitora Dark Demon War and[n]founded Tsukuyomi. After World War II they[n]prospered in business, and their public face is[n]the Himemiya conglomerate. They were[n]Tsukuyomi's economic mainstay, but perhaps[n]from frustration at never having produced a[n]strong shizumori, they had their own child,[n]Iori Himemiya, take part in the Neo Genome[n]Project."
   },
   {
    "id": "0007b4",
    "kind": "name",
    "jp": "御封地",
-   "en": ""
+   "en": "Seal Site"
   },
   {
    "id": "0007bc",
    "kind": "table",
    "jp": "(rubi@ごふうち@3)御封地[n][n]大地に流れる力をコントロールするため、[n]設置されたポイントの総称。[n]その中で天照郷と密接に関連し、[n][n]時に天照郷に力を送り、[n]時に天照郷からの力を排出し、[n](rubi@おにおう@2)鬼王を封じ続けるために設置された[n]十三の御封地が(rubi@じゅうさんれんざ@4)十三連座である。",
-   "en": ""
+   "en": "Seal Site[n][n]Points set up to control the power that flows[n]through the earth. Among them, thirteen are[n]closely linked to Tenshou Village, at times[n]sending it power, at times draining power[n]from it, and were set up to keep the Demon[n]Kings sealed. These are the Thirteen Linked[n]Seals."
   },
   {
    "id": "0008db",
@@ -119,415 +119,415 @@
    "id": "0008e1",
    "kind": "table",
    "jp": "(rubi@たまがみ@2)魂神[n][n]験力をふるう者たちのセルフイメージが[n]具現化したもの。[n]魂神の出現により、[n]験力に完全に目覚めたとされ、[n]その力を自分の意志により[n]使用することが可能になる。",
-   "en": ""
+   "en": "Tamagami[n][n]The self-image of one who wields gen power,[n]given form. When a tamagami appears, its[n]owner is said to have fully awakened to gen[n]power, and can from then on use that power[n]at will."
   },
   {
    "id": "00099a",
    "kind": "name",
    "jp": "天照郷",
-   "en": ""
+   "en": "Tenshou Village"
   },
   {
    "id": "0009a2",
    "kind": "table",
    "jp": "(rubi@てんしょうごう@3)天照郷[n][n]天魔と呼ばれる魔を封じる拠点として[n]作られた隠れ郷。[n]陰陽師や修験者が集い、霊的能力を[n]持った血筋が受け継がれてきた。",
-   "en": ""
+   "en": "Tenshou Village[n][n]A hidden village built as a base to seal the evil[n]called tenma. Onmyouji and ascetics gathered[n]here, and bloodlines with spiritual powers[n]have been passed down."
   },
   {
    "id": "000a3d",
    "kind": "name",
    "jp": "神祇庁",
-   "en": ""
+   "en": "Divine Affairs Agency"
   },
   {
    "id": "000a45",
    "kind": "table",
    "jp": "(rubi@じんぎちょう@3)神祇庁[n][n]国の秘密機関。[n]オカルト的な事件を担当する。[n]鎮守人を輩出する天照郷、月詠の監視が[n]主な任務であったが、[n]現在は月詠と接近し、[n]少数ながら鎮守人を抱えている。",
-   "en": ""
+   "en": "Divine Affairs Agency[n][n]A secret agency of the state, in charge of[n]occult cases. Its main task used to be watching[n]Tenshou Village and Tsukuyomi, the sources[n]of shizumori, but it has now drawn closer to[n]Tsukuyomi and has shizumori of its own, if[n]only a few."
   },
   {
    "id": "000b04",
    "kind": "name",
    "jp": "審議官",
-   "en": ""
+   "en": "Commissioner"
   },
   {
    "id": "000b0c",
    "kind": "table",
    "jp": "(rubi@しんぎかん@3)審議官[n][n]神祇庁内の役職。",
-   "en": ""
+   "en": "Commissioner[n][n]A post in the Divine Affairs Agency."
   },
   {
    "id": "000b40",
    "kind": "name",
    "jp": "御封石",
-   "en": ""
+   "en": "Seal Stone"
   },
   {
    "id": "000b48",
    "kind": "table",
    "jp": "(rubi@ごふうせき@3)御封石[n][n]御封地を構成するために[n]設置されている(rubi@ばんじゃく@2)盤石。[n]邪気を封じているが、[n]封印が弱まると邪気が満ちる。",
-   "en": ""
+   "en": "Seal Stone[n][n]A massive rock set in place to form a Seal Site.[n]It keeps evil energy sealed in, but when the[n]seal weakens, that energy fills the area."
   },
   {
    "id": "000bdc",
    "kind": "name",
    "jp": "ネオゲノム計画",
-   "en": ""
+   "en": "Neo Genome Project"
   },
   {
    "id": "000bec",
    "kind": "table",
    "jp": "(rubi@ねおげのむけいかく@7)ネオゲノム計画[n][n]天照郷出身の(rubi@み@1)神(rubi@こ@1)子候補から[n]採取した遺伝子を利用して、[n](rubi@とう@1)討(rubi@ま@1)魔のための究極の肉体創りを[n]目指した計画。[n]しかし計画は途中で(rubi@とん@1)頓(rubi@ざ@1)挫し、[n]代わりに既存の人間への[n]遺伝子操作による験力発現を[n]目指すこととなる。[n]月詠学院前学長・森准一郎により[n]推し進められた。",
-   "en": ""
+   "en": "Neo Genome Project[n][n]A project that aimed to create the ultimate[n]body for quelling, using genes taken from[n]Divine Child candidates born in Tenshou[n]Village. It broke down midway, and turned[n]instead to awakening gen power in existing[n]people through gene manipulation. It was[n]pushed forward by Jun'ichirou Mori, former[n]headmaster of Tsukuyomi Academy."
   },
   {
    "id": "000d55",
    "kind": "name",
    "jp": "魔を鎮める",
-   "en": ""
+   "en": "Quelling Evil"
   },
   {
    "id": "000d61",
    "kind": "table",
    "jp": "(rubi@まをしずめる@5)魔を鎮める[n][n]天に(rubi@あだ@1)仇なす闇の者・天魔を討伐する、[n]天照側の作法。[n]だが、その天魔も自然の(rubi@ことわり@1)理から[n]生まれたもので、[n]必ずしも悪とは限らず、[n]ただ討伐すればいいというものではない、[n]ときには自然に封じることも[n]重要な「討魔」である、という考え方。[n]天照館創立時からの作法であり、月詠の[n]「退魔」とは別の意味合いを持っている。",
-   "en": ""
+   "en": "Quelling Evil[n][n]Tenshou's way of subduing the tenma, beings[n]of darkness that defy heaven. But tenma too[n]are born from the laws of nature; they are not[n]always evil, and it is not enough simply to[n]strike them down. Sealing them back into[n]nature is, at times, also an important part of[n]'quelling'. This has been the way since[n]Tenshoukan was founded, and it differs in[n]meaning from Tsukuyomi's 'exorcism'."
   },
   {
    "id": "000ed2",
    "kind": "name",
    "jp": "魔を討つ",
-   "en": ""
+   "en": "Slaying Evil"
   },
   {
    "id": "000edc",
    "kind": "table",
    "jp": "(rubi@まをうつ@4)魔を討つ[n][n]天に(rubi@あだ@1)仇なす闇の者・天魔を討伐する、[n]月詠側の総称。[n]月詠では、天魔はすべからく悪であると[n]解釈、そのため、封じるなどはせず、[n]確実に滅ぼしていくという考え方。[n][n]天照が行う「討魔」と根底は同じだが、[n]別の意味合いを持っている。",
-   "en": ""
+   "en": "Slaying Evil[n][n]Tsukuyomi's term for subduing the tenma,[n]beings of darkness that defy heaven. At[n]Tsukuyomi all tenma are held to be evil, so[n]they are never sealed, but destroyed without[n]fail. At root this is the same as the 'quelling'[n]done at Tenshou, but it has a different[n]meaning."
   },
   {
    "id": "000fe8",
    "kind": "name",
    "jp": "天照館高等学校自治執行部",
-   "en": ""
+   "en": "Tenshoukan Executive Committee"
   },
   {
    "id": "001002",
    "kind": "table",
    "jp": "(rubi@てんしょうかんこうとうがっこうじちしっこうぶ@12)天照館高等学校自治執行部[n][n]元々は生徒自治組織だったが、[n][n]現在は験力に目覚めた学生による、[n](rubi@とう@1)討(rubi@ま@1)魔組織となっている。",
-   "en": ""
+   "en": "Tenshoukan Executive Committee[n][n]Originally a body for student self-government,[n]it is now an organization of students who have[n]awakened to gen power and quell tenma."
   },
   {
    "id": "0010c8",
    "kind": "name",
    "jp": "十三連座",
-   "en": ""
+   "en": "Thirteen Linked Seals"
   },
   {
    "id": "0010d2",
    "kind": "table",
    "jp": "(rubi@じゅうさんれんざ@4)十三連座[n][n](rubi@おにおう@2)鬼王を封じ、[n]天魔の活動を抑えるため、[n]日本の各地に設置された、[n]十三の御封地の総称。[n]その中心に天照郷は存在し、[n]結界の力を司っている。",
-   "en": ""
+   "en": "Thirteen Linked Seals[n][n]The thirteen Seal Sites set up across Japan to[n]seal the Demon Kings and hold the tenma in[n]check. Tenshou Village lies at their center and[n]governs the power of the barrier."
   },
   {
    "id": "001194",
    "kind": "name",
    "jp": "苗子",
-   "en": ""
+   "en": "Naeko"
   },
   {
    "id": "00119a",
    "kind": "table",
    "jp": "(rubi@なえこ@2)苗子[n][n]鎮守人の血筋を保っている[n]天照郷ではあるが、[n]それだけでは代を重ねるごとに[n]力が弱まることを恐れ、[n]外から新たな血を入れるために[n]つくられた制度。[n]各地に散らばる鎮守人たちにより、[n][n]素質を認められた子供（主に孤児）を[n]引き取り、験力の発現を期待して、[n]育てている。[n][n]この制度、またはこれにより[n]育てられた子供を(rubi@なえ@1)苗(rubi@こ@1)子と呼ぶ。",
-   "en": ""
+   "en": "Naeko[n][n]Tenshou Village keeps up the bloodlines of[n]the shizumori, but it was feared that on their[n]own they would weaken with each generation,[n]and so this system was made to bring in new[n]blood from outside. Shizumori scattered across[n]the land find children with the gift, mostly[n]orphans, and the village takes them in and[n]raises them in the hope that gen power will[n]awaken. The system, and the children raised[n]under it, are called naeko, 'seedling children'."
   },
   {
    "id": "001309",
    "kind": "name",
    "jp": "神子",
-   "en": ""
+   "en": "Divine Child"
   },
   {
    "id": "00130f",
    "kind": "table",
    "jp": "(rubi@みこ@2)神子[n][n]天照郷の伝説に、救世主として[n]定められた者の呼び名。[n]現在は伝説上の存在ではなく、[n]特別に高い験力を持つ者への[n]呼称としても使われている。",
-   "en": ""
+   "en": "Divine Child[n][n]The name for one destined, in the legends of[n]Tenshou Village, to be a savior. Today it is not[n]only a figure of legend, but also a title for[n]those with exceptionally strong gen power."
   },
   {
    "id": "0013b1",
    "kind": "name",
    "jp": "総代",
-   "en": ""
+   "en": "President"
   },
   {
    "id": "0013b7",
    "kind": "table",
    "jp": "(rubi@そうだい@2)総代[n][n]選挙で選出された、[n]天照館高等学校の代表（生徒会長）。[n]名家の子息が選ばれるのが[n]慣習となっている。[n]また、この肩書きは生徒自治執行部の[n]代表という意味も兼ねる。",
-   "en": ""
+   "en": "President[n][n]The elected representative of Tenshoukan[n]High School (its student body president). By[n]custom the child of a noted family is chosen.[n]The title also means head of the Student[n]Executive Committee."
   },
   {
    "id": "001474",
    "kind": "name",
    "jp": "九条家",
-   "en": ""
+   "en": "The Kujou Family"
   },
   {
    "id": "00147c",
    "kind": "table",
    "jp": "(rubi@くじょうけ@3)九条家[n][n]天照郷の家系の一つ。[n]天照郷内でも力を持つ名家であり、[n]神子ではないかと言われた[n](rubi@くじょう@2)九条(rubi@あや@1)綾(rubi@ひと@1)人を輩出するも、[n]戦いの中で行方不明となり、[n]九条家も後継者を失ってしまう。",
-   "en": ""
+   "en": "The Kujou Family[n][n]One of the families of Tenshou Village, and a[n]powerful one even there. It produced Ayahito[n]Kujou, said by some to be a Divine Child, but[n]he went missing in battle, and the family lost[n]its heir."
   },
   {
    "id": "00156a",
    "kind": "name",
    "jp": "紫上家",
-   "en": ""
+   "en": "The Shinokami Family"
   },
   {
    "id": "001572",
    "kind": "table",
    "jp": "(rubi@しのかみけ@3)紫上家[n][n]九条家の分家。[n][n]後継者を失った九条家は、(rubi@えんせき@2)縁戚である[n]紫上家の(rubi@しのかみ@2)紫上(rubi@ゆい@1)結(rubi@な@1)奈の婚姻により、[n]新たな後継者を得ようと考えるも、[n]彼女に拒否されている。",
-   "en": ""
+   "en": "The Shinokami Family[n][n]A branch family of the Kujou. Having lost[n]their heir, the Kujou hoped to gain a new one[n]through marriage with their relative Yuina[n]Shinokami, but she has refused."
   },
   {
    "id": "001659",
    "kind": "name",
    "jp": "防御結界",
-   "en": ""
+   "en": "Defense Barrier"
   },
   {
    "id": "001663",
    "kind": "table",
    "jp": "(rubi@ぼうぎょけっかい@4)防御結界[n][n]天照郷全体に[n]常に張り巡らされている結界。[n]天魔の侵入を防ぐというよりも、[n][n]天照郷に充満する気を、外部に[n]流出させないという目的が主である。[n]かつては「結界防衛都市」としての[n]機能を果たしていたが、[n]十三連座への攻撃等により、[n]その力は完全ではなくなり、[n]より強力な力をもった天魔や、[n]人に取り憑いた天魔などに[n]侵入を許すようになっている。",
-   "en": ""
+   "en": "Defense Barrier[n][n]The barrier that always surrounds the whole[n]of Tenshou Village. Its main purpose is not so[n]much to keep tenma out as to stop the ki that[n]fills the village from flowing out. The village[n]once served as a 'barrier-defended city', but[n]attacks on the Thirteen Linked Seals and[n]other events have left the barrier's power[n]incomplete, and stronger tenma, or tenma[n]that have possessed humans, can now get in."
   },
   {
    "id": "0017d9",
    "kind": "name",
    "jp": "結崎家",
-   "en": ""
+   "en": "The Yuuzaki Family"
   },
   {
    "id": "0017e1",
    "kind": "table",
    "jp": "(rubi@ゆうざきけ@3)結崎家[n][n]天照郷の家系の一つ。[n][n](rubi@こうしん@2)庚申(rubi@てん@1)天(rubi@ま@1)魔の(rubi@へん@1)変の後に、[n]天照郷から月詠側に付くことになった、[n]少数の家のうちの一つ。[n][n]古武道の家系で、その流派は動作に[n]独特のリズムを持っており、[n]時に舞や踊りのように[n]優美であるとされている。",
-   "en": ""
+   "en": "The Yuuzaki Family[n][n]One of the families of Tenshou Village, and[n]one of the few that left it for Tsukuyomi's side[n]after the Koushin Tenma Incident. They are a[n]family of old martial arts. The movements of[n]their style have a rhythm of their own, and[n]are said to be at times as graceful as a dance."
   },
   {
    "id": "00190c",
    "kind": "name",
    "jp": "仁科家",
-   "en": ""
+   "en": "The Nishina Family"
   },
   {
    "id": "001914",
    "kind": "table",
    "jp": "(rubi@にしなけ@3)仁科家[n][n]天照郷の家系の一つ。[n]修験道の流れを汲んだ忍術を伝えている。",
-   "en": ""
+   "en": "The Nishina Family[n][n]A family of Tenshou Village that hands down[n]ninja arts derived from Shugendou."
   },
   {
    "id": "001971",
    "kind": "name",
    "jp": "神借り",
-   "en": ""
+   "en": "God-Borrowing"
   },
   {
    "id": "001979",
    "kind": "table",
    "jp": "(rubi@かみかり@3)神借り[n][n]人は神の一部を借りてこの世に生を受け、[n]死とともに借りてきたものを返す、[n]という考え方。[n][n]一般的なものではないが、[n][n]験力発現者には過去に存在した人間の[n]記憶やビジョンが出現することがあり、[n]その理由の仮説の一つ。[n][n]過去の人間と現在の人間は[n]別の人間であるが、[n]その魂に共有するものがあるため、[n]記憶の共有などが存在する。[n]特に験力のような異能を持った人間は、[n]より強力な神の一部を授かっており、[n]それを共有した過去の人物も、歴史に[n]名を残すような働きをしていた場合が[n]多いのではないかと考えられている。",
-   "en": ""
+   "en": "God-Borrowing[n][n]The idea that people are given life in this[n]world by borrowing a part of a god, and return[n]what they borrowed at death. It is not a[n]common belief, but those who awaken to gen[n]power may have memories or visions of people[n]who lived in the past, and this is one theory as[n]to why. The person of the past and that of[n]today are different people, but their souls[n]have something in common, and so memories[n]may be shared. Those with unusual abilities[n]like gen power are thought to have received a[n]part of a mightier god, and the people of the[n]past who shared it often to have left their[n]names in history."
   },
   {
    "id": "001b85",
    "kind": "name",
    "jp": "長老衆",
-   "en": ""
+   "en": "Elders"
   },
   {
    "id": "001b8d",
    "kind": "table",
    "jp": "(rubi@ちょうろうしゅう@3)長老衆[n][n]天照郷で(rubi@れんめん@2)連綿と続く血統を守り続けた[n]名家の当主が集まってできた、[n]天照郷の運営を決定する組織。[n][n]天照郷系鎮守人たちへの命令も[n]長老衆から下される。[n]筆頭は(rubi@ごう@1)郷(rubi@じ@1)司である(rubi@おお@1)大(rubi@つ@1)津(rubi@かつ@1)勝(rubi@ひこ@1)彦であるが、[n]各家の発言権も強い。[n]このことが、[n]時に天照郷の意志決定が遅れたり、[n]保守的な決定が下されることが多い[n]理由となっている。",
-   "en": ""
+   "en": "Elders[n][n]The body that decides how Tenshou Village is[n]run, made up of the heads of the noted[n]families who have kept its unbroken[n]bloodlines. Orders to the shizumori of[n]Tenshou Village also come from the Elders. At[n]their head is the Village Chief, Katsuhiko[n]Ootsu, but each family has a strong say. This is[n]why the village's decisions at times come late,[n]and are often conservative."
   },
   {
    "id": "001d3b",
    "kind": "name",
    "jp": "鬼王",
-   "en": ""
+   "en": "Demon King"
   },
   {
    "id": "001d41",
    "kind": "table",
    "jp": "(rubi@おにおう@2)鬼王[n][n]天魔の中でも特に強い力を持つ者たち。[n][n]通常の天魔とは異なり、意志を持ち、[n]人型をとることが多い。[n]十三連座は彼らを封じるために作られた。",
-   "en": ""
+   "en": "Demon King[n][n]Tenma of especially great power. Unlike[n]ordinary tenma they have a will of their own,[n]and often take human form. The Thirteen[n]Linked Seals were made to seal them."
   },
   {
    "id": "001de7",
    "kind": "name",
    "jp": "龍穴",
-   "en": ""
+   "en": "Dragon's Lair"
   },
   {
    "id": "001ded",
    "kind": "table",
    "jp": "(rubi@りゅうけつ@2)龍穴[n][n]風水学における概念で、[n][n]地のエネルギーが吹き出す、[n](rubi@れいみょう@2)霊妙なる地とされている。[n]因果関係は不明だが[n]天魔出現の報告が多い。",
-   "en": ""
+   "en": "Dragon's Lair[n][n]A concept of feng shui: a sacred, mysterious[n]place where the energy of the earth wells up.[n]It is not known how the two are related, but[n]many appearances of tenma are reported[n]there."
   },
   {
    "id": "001e97",
    "kind": "name",
    "jp": "ＬＴ値",
-   "en": ""
+   "en": "LT Value"
   },
   {
    "id": "001e9f",
    "kind": "table",
    "jp": "(rubi@えるてぃーち@3)ＬＴ値[n][n]験力を発するための気合いや[n]脳波レベルを数値化したもの。[n]主に験力使用者のコンディション判断に[n]使われているが、[n]験力の素質を持った者は[n]この数値が総じて高いため、[n]鎮守人候補者の選別にも[n]利用されている。[n]ＬＴはＬｉｖｅ　Ｔｅｎｓｉｏｎａｌ　[n]ｍｅｒｉｔの略。",
-   "en": ""
+   "en": "LT Value[n][n]The spirit and brain-wave level needed to use[n]gen power, expressed as a number. It is mostly[n]used to judge the condition of gen power[n]users, but as those with a gift for gen power[n]all score high, it is also used to pick out[n]shizumori candidates. LT stands for 'Live[n]Tensional merit'."
   },
   {
    "id": "001fc2",
    "kind": "name",
    "jp": "ミッション３Ａ",
-   "en": ""
+   "en": "Mission 3A"
   },
   {
    "id": "001fd2",
    "kind": "table",
    "jp": "(rubi@みっしょんすりーえー@7)ミッション３Ａ[n][n]ＶＲトレーニングの[n]ミッションプログラムの一つ。[n]ＶＲトレーニングは色々な状況を[n]想定したプログラムが設定されている。[n]また、緊急時の対応力を高めるために、[n]予定にない天魔の出現等、[n]ランダムに発生するイレギュラー要素も[n]盛り込まれている。",
-   "en": ""
+   "en": "Mission 3A[n][n]One of the mission programs of VR training.[n]The programs are made to simulate all kinds[n]of situations. To improve the ability to react[n]in an emergency, they also include irregular[n]events that occur at random, such as tenma[n]that appear without warning."
   },
   {
    "id": "0020f1",
    "kind": "name",
    "jp": "封結界",
-   "en": ""
+   "en": "Sealing Barrier"
   },
   {
    "id": "0020f9",
    "kind": "table",
    "jp": "(rubi@ふうけっかい@3)封結界[n][n]何かを封じる結界の総称。",
-   "en": ""
+   "en": "Sealing Barrier[n][n]Any barrier that seals something in."
   },
   {
    "id": "002137",
    "kind": "name",
    "jp": "転移結界",
-   "en": ""
+   "en": "Transfer Barrier"
   },
   {
    "id": "002141",
    "kind": "table",
    "jp": "(rubi@てんいけっかい@4)転移結界[n][n]一定範囲の場所を[n]他の場所と繋ぐことにより、[n]一瞬で移動することを可能とする[n]結界、術。[n]通常は移動元に術者、移動先に[n]あらかじめ儀式を施した陣が必要となる。",
-   "en": ""
+   "en": "Transfer Barrier[n][n]A barrier, or spell, that links an area to[n]another place and lets one move there in an[n]instant. Normally it needs a caster at the[n]starting point and, at the destination, a[n]formation prepared in advance by ritual."
   },
   {
    "id": "002204",
    "kind": "name",
    "jp": "十二月将の陣",
-   "en": ""
+   "en": "Twelve Generals Formation"
   },
   {
    "id": "002212",
    "kind": "table",
    "jp": "(rubi@じゅうにがっしょうのじん@6)十二月将の陣[n][n]複数の術者が、十二月将の封を[n]周囲に張り巡らせて構築する陣。[n]短時間で展開でき、天魔を寄せ付けない[n]効果があるが、持続時間も短い。",
-   "en": ""
+   "en": "Twelve Generals Formation[n][n]A formation that several casters build by[n]setting the Twelve Generals Seal all around. It[n]is quick to set up and keeps tenma away, but[n]does not last long."
   },
   {
    "id": "0022c9",
    "kind": "name",
    "jp": "朱砂",
-   "en": ""
+   "en": "Cinnabar"
   },
   {
    "id": "0022cf",
    "kind": "table",
    "jp": "(rubi@しゅしゃ@2)朱砂[n][n](rubi@に@1)丹(rubi@う@1)生とも呼ばれる水銀の(rubi@げんこう@2)原鉱。[n][n](rubi@りゅうか@2)硫化(rubi@すいぎん@2)水銀。霊的に高位にある場所には[n]多く埋蔵されていると考えられている。",
-   "en": ""
+   "en": "Cinnabar[n][n]Mercury ore, also known as 'niu': mercury[n]sulfide. Much of it is thought to lie buried in[n]places of high spiritual rank."
   },
   {
    "id": "00239d",
    "kind": "name",
    "jp": "焔爆連鎖",
-   "en": ""
+   "en": "Flame-Burst Chain"
   },
   {
    "id": "0023a7",
    "kind": "table",
    "jp": "(rubi@えんばくれんさ@4)焔爆連鎖[n][n]特殊な呪により印を解くことで起こる、[n]集積された(rubi@しゅしゃ@2)朱砂の連鎖的爆発現象。[n](rubi@こうしん@2)庚申(rubi@てん@1)天(rubi@ま@1)魔の(rubi@へん@1)変において、[n][n]天照郷の地下に存在するシズナが[n]危機に陥った際に起動された。",
-   "en": ""
+   "en": "Flame-Burst Chain[n][n]A chain explosion of massed cinnabar, set off[n]when its seal is undone with a special spell. In[n]the Koushin Tenma Incident it was triggered[n]when Shizuna, who lies beneath Tenshou[n]Village, was in danger."
   },
   {
    "id": "0024b1",
    "kind": "name",
    "jp": "防護結界",
-   "en": ""
+   "en": "Protective Barrier"
   },
   {
    "id": "0024bb",
    "kind": "table",
    "jp": "(rubi@ぼうごけっかい@4)防護結界[n][n]天魔を寄せ付けない結界の総称。[n][n]天照郷の地下洞窟で、主人公を助けた[n]男が展開したのもその一つ。",
-   "en": ""
+   "en": "Protective Barrier[n][n]General term for barriers that keep tenma[n]away. The one set up by the man who helped[n]the hero in the caves beneath Tenshou Village[n]is one of these."
   },
   {
    "id": "002542",
    "kind": "name",
    "jp": "剣持流",
-   "en": ""
+   "en": "Kenmochi Style"
   },
   {
    "id": "00254a",
    "kind": "table",
    "jp": "(rubi@けんもちりゅう@3)剣持流[n][n]剣持昴生の使う剣法。[n][n]威力の高い一撃による必殺を[n]旨としており、[n]考え方は(rubi@じげんりゅう@3)示現流に近いものを持っている。[n][n]師範であった昴生の父は、[n]道場焼失に巻き込まれ死亡。[n]流派としては消滅している。",
-   "en": ""
+   "en": "Kenmochi Style[n][n]The sword style used by Kousei Kenmochi. It[n]aims to kill with a single powerful blow, and[n]its thinking is close to that of the Jigen style.[n]Kousei's father, its master, died in the fire that[n]burned down the dojo. As a school, it no[n]longer exists."
   },
   {
    "id": "00263d",
    "kind": "name",
    "jp": "巌流",
-   "en": ""
+   "en": "Ganryuu"
   },
   {
    "id": "002643",
    "kind": "table",
    "jp": "(rubi@がんりゅう@2)巌流[n][n]水間谷桔梗の使う剣法。[n]系統は不明だが、[n]極意五点が伝わっていることから、[n]一刀流の流れを汲むと思われる。[n]佐々木小次郎の称した巌流との関係は[n]不明だが、[n]小次郎の師匠だったという説のある[n](rubi@かねまき@2)鐘捲(rubi@じ@1)自(rubi@さい@1)斎は一刀流の開祖、[n](rubi@い@1)伊(rubi@とう@1)藤(rubi@いっとうさい@3)一刀斎の師匠でもある。",
-   "en": ""
+   "en": "Ganryuu[n][n]The sword style used by Kikyou Mimatani. Its[n]lineage is unknown, but as it hands down the[n]Five Secret Points, it seems to stem from the[n]Ittou style. Its relation to the Ganryuu that[n]Kojirou Sasaki claimed is unclear, but Jisai[n]Kanemaki, by one account Kojirou's master,[n]also taught Ittousai Itou, the founder of the[n]Ittou style."
   },
   {
    "id": "0027a5",
    "kind": "name",
    "jp": "呪術ドーム",
-   "en": ""
+   "en": "Curse Dome"
   },
   {
    "id": "0027b1",
    "kind": "table",
    "jp": "(rubi@じゅじゅつどーむ@5)呪術ドーム[n][n]月詠学院を丸ごと飲み込み、[n]封印してしまった結界。[n]呪術ドームと呼ばれていた。[n][n]複雑な立体構造を持っており、[n]およそ一ヶ月の間、持続した。[n]この間、神祇庁による報道規制と[n]天照郷鎮守人による人払いの結界により[n]人目を避ける工作が行われていたが、[n][n]人の目に映らなくなる[n]（気に止めなくなる）結界の効果も[n]カメラ等の機器にまでは[n]影響を及ぼすことができず、[n]その周囲を撮影すると[n]妙なものが写ると噂になった。",
-   "en": ""
+   "en": "Curse Dome[n][n]The barrier that swallowed Tsukuyomi[n]Academy whole and sealed it off. It was known[n]as the curse dome. It had a complex[n]three-dimensional structure and lasted for[n]about a month. In that time the Divine Affairs[n]Agency's press restrictions, and a barrier set[n]by the shizumori of Tenshou Village to keep[n]people away, hid it from the public. But[n]though that barrier made people not see it (or[n]pay it no mind), it had no effect on cameras[n]and other devices, and rumors spread that[n]strange things showed up in pictures of the[n]area."
   },
   {
    "id": "002968",
    "kind": "name",
    "jp": "神の器",
-   "en": ""
+   "en": "Vessel of the Gods"
   },
   {
    "id": "002970",
    "kind": "table",
    "jp": "(rubi@かみのうつわ@3)神の器[n][n]主人公自身に備わった、[n]神のような強力な存在をその身に宿す、[n](rubi@よりしろ@2)依代となる能力。[n][n]それゆえ主人公の魂神は通常のものとは[n]違った振る舞いを行うことが多かった。[n]鬼王・大嶽丸によりその力を見抜かれ、[n]同様の能力を持っていた、[n]天照郷の地下に眠るシズナに宿る神を[n]主人公へ移し替える器として[n]利用されそうになる。[n][n]大嶽丸との戦いの中で、主人公は力を[n]失うが、それが神が去っただけなのか、[n]神の器としての能力自体が[n]消え去ったのかは不明。",
-   "en": ""
+   "en": "Vessel of the Gods[n][n]The hero's own power to act as a host, taking[n]into himself a being as mighty as a god. For[n]this reason his tamagami often behaved unlike[n]others. The Demon King Ootakemaru saw[n]through to this power, and nearly used him as[n]a vessel into which to move the god dwelling[n]in Shizuna, who sleeps beneath Tenshou[n]Village and had the same power. In the battle[n]with Ootakemaru the hero lost his power, but[n]it is not known whether the god has merely[n]left, or whether the very ability to be a vessel[n]of the gods is gone."
   },
   {
    "id": "002b48",
    "kind": "name",
    "jp": "舞坂家",
-   "en": ""
+   "en": "The Maisaka Family"
   },
   {
    "id": "002b50",
    "kind": "table",
    "jp": "(rubi@まいさかけ@3)舞坂家[n][n]多くの社を束ねる神道の名家の一つ。[n][n]後継者に悩んでおり、[n]舞坂操にその期待を寄せるが、[n]本人は逃げ出すように月詠学院へと[n]勝手に入学してしまう。[n]過去に何度か鎮守人を輩出したことも[n]あり、月詠との関係は深い。",
-   "en": ""
+   "en": "The Maisaka Family[n][n]One of the noted Shinto families, in charge of[n]many shrines. In need of an heir, they placed[n]their hopes in Misao Maisaka, but she as good[n]as fled, and enrolled in Tsukuyomi Academy[n]without their leave. They have produced[n]shizumori several times in the past, and have[n]close ties to Tsukuyomi."
   }
  ]
 }

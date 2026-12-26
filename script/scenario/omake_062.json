@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あ、あぁ・・・[n]",
-   "en": ""
+   "en": "R-Right...[n]"
   },
   {
    "id": "00021b",
@@ -909,7 +909,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ありがとう。[n]",
-   "en": ""
+   "en": "Thank you.[n]"
   }
  ]
 }

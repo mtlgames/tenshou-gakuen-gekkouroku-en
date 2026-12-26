@@ -6,328 +6,328 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さて、と。[n]お待ちかねの自由時間だ。[n]",
-   "en": ""
+   "en": "All righty, then. Free time, just what we've[n]been waiting for![n]"
   },
   {
    "id": "000055",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どーすっかなー[n]",
-   "en": ""
+   "en": "Now what to dooo...[n]"
   },
   {
    "id": "00007b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私、お買い物しなきゃ。[n]家族からおみやげ頼まれてるの。[n]",
-   "en": ""
+   "en": "I've got to go shopping. My family gave me a[n]whole list of souvenirs to get.[n]"
   },
   {
    "id": "0000c8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、私も！[n]",
-   "en": ""
+   "en": "Ooh, me too![n]"
   },
   {
    "id": "0000ea",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "親戚にもなにか[n]買っていかなきゃ。[n]",
-   "en": ""
+   "en": "I gotta buy something for my relatives.[n]"
   },
   {
    "id": "000123",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "みんなで一緒に行こうよ。[n]",
-   "en": ""
+   "en": "Let's all go together![n]"
   },
   {
    "id": "000153",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はい、行きます。[n]",
-   "en": ""
+   "en": "Yes, I will come too.[n]"
   },
   {
    "id": "00017b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ごめん、ちょっとパス。[n]なんだかだるくて。[n]",
-   "en": ""
+   "en": "Sorry, I'll pass. I feel kind of sluggish.[n]"
   },
   {
    "id": "0001bc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "理緒、病気？[n]",
-   "en": ""
+   "en": "Rio, are you sick?[n]"
   },
   {
    "id": "0001e0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ううん。そうじゃないけど、[n]飛行機とプールで[n]",
-   "en": ""
+   "en": "Nah, it's not that. I think between the plane[n]and the pool,[n]"
   },
   {
    "id": "000223",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "体力使っちゃった感じ。[n]ホテルに残るよ。[n]",
-   "en": ""
+   "en": "I just used up all my energy. I'll stay at the[n]hotel.[n]"
   },
   {
    "id": "000262",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ところで昴生は？[n]",
-   "en": ""
+   "en": "Where is Kousei, by the way?[n]"
   },
   {
    "id": "00028a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "一人でどっか行っちまったぜ。[n]",
-   "en": ""
+   "en": "Went off somewhere by himself.[n]"
   },
   {
    "id": "0002be",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あいつに集団行動を[n]期待するのが無理だ。[n]",
-   "en": ""
+   "en": "C'mon, expecting that guy to do stuff as a[n]group is just asking too much.[n]"
   },
   {
    "id": "0002fd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあ私たち行ってくるね。[n]",
-   "en": ""
+   "en": "Well, we'll be going, then.[n]"
   },
   {
    "id": "00032f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "行こう、夕ちゃん。[n]",
-   "en": ""
+   "en": "Let's go, Yuu-chan![n]"
   },
   {
    "id": "000359",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、はい。[n]",
-   "en": ""
+   "en": "Oh, yes.[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "行ってらっしゃい。[n]・・さて。部屋に戻るか。[n]",
-   "en": ""
+   "en": "Have fun. ...Well. Back to the room, I guess.[n]"
   },
   {
    "id": "0003be",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "じゃあ、僕たちも[n]どこか出かけようか。[n]",
-   "en": ""
+   "en": "Shall we go out somewhere as well, then?[n]"
   },
   {
    "id": "0003fb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だな。[n][c:610100]はどうする？[n]",
-   "en": ""
+   "en": "Yeah, let's. What're you gonna do,[n][c:610100]?[n]"
   },
   {
    "id": "00042a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、じゃあ[c:610f00]も[n]一緒に行こう。[n]",
-   "en": ""
+   "en": "Mm-hmm, then come along with us,[n][c:610f00]![n]"
   },
   {
    "id": "000465",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おっけー！[n]",
-   "en": ""
+   "en": "Okaaay![n]"
   },
   {
    "id": "000487",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "エスコートよろしく、[n][c:610600]。[n]",
-   "en": ""
+   "en": "You're our escort, [c:610600]![n]We're counting on you![n]"
   },
   {
    "id": "0004bc",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "よろしくおねがいします。[n]",
-   "en": ""
+   "en": "Thank you for having me along.[n]"
   },
   {
    "id": "0004ec",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっけ。英会話はおれに任せろ。[n]",
-   "en": ""
+   "en": "Cool. Leave the English to me, dude.[n]"
   },
   {
    "id": "000522",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "究極のボディランゲージを[n]見せてやるぜ。[n]",
-   "en": ""
+   "en": "I'm gonna show you the ultimate in body[n]language.[n]"
   },
   {
    "id": "000561",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ボディランゲージは[n]英会話って言わないよ・・[n]",
-   "en": ""
+   "en": "Body language does not count as speaking[n]English, you know...[n]"
   },
   {
    "id": "0005a4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、ホテルに残るのか？[n]",
-   "en": ""
+   "en": "Huh, you're staying at the hotel?[n]"
   },
   {
    "id": "0005d2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・ま、そうしたいってんなら[n]止めないけどさ。[n]",
-   "en": ""
+   "en": "...Well, if that's what you wanna do, I'm not[n]gonna stop you.[n]"
   },
   {
    "id": "000619",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "じゃ、おれらは街に行くか。[n]",
-   "en": ""
+   "en": "Guess we'll hit the town, then.[n]"
   },
   {
    "id": "00064b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、それじゃあ、[n]またあとでね、[c:610200]。[n]",
-   "en": ""
+   "en": "Yes. We'll see you later, then,[n][c:610200].[n]"
   },
   {
    "id": "00068c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "マジ？物好きなやつだな。[n]",
-   "en": ""
+   "en": "For real? Dude, you've got weird taste.[n]"
   },
   {
    "id": "0006bc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "昴生、街の方にむかったみたいだね。[n]走っていけば追いつけるかも。[n]",
-   "en": ""
+   "en": "Kousei appears to have headed into town. If[n]you run, you may still catch up with him.[n]"
   },
   {
    "id": "000713",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "止めはしないけどな。[n]",
-   "en": ""
+   "en": "Hey, I'm not gonna stop you.[n]"
   },
   {
    "id": "00073f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あいつに協調性ってやつを[n]教えてやってくれ。[n]",
-   "en": ""
+   "en": "Go teach the guy a thing or two about[n]teamwork for us.[n]"
   },
   {
    "id": "000782",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・マジか。[n]物好きなやつだ。[n]",
-   "en": ""
+   "en": "...For real? You've got weird taste, dude.[n]"
   },
   {
    "id": "0007b9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "旅行の楽しみ方は[n]個人の自由だよ。[n]",
-   "en": ""
+   "en": "Everyone is free to enjoy a trip in his own[n]way.[n]"
   },
   {
    "id": "0007f2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それじゃ、僕らは街へ行って来るよ。[n]",
-   "en": ""
+   "en": "Well, we shall be off to town, then.[n]"
   },
   {
    "id": "00082c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉ、行こうぜ。[n]んじゃな、[c:610100]。[n]",
-   "en": ""
+   "en": "Yeah, let's go! Later, [c:610100]![n]"
   },
   {
    "id": "000867",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "旅行に来てまで[n]生活指導されるなよ。[n]",
-   "en": ""
+   "en": "Don't go getting yourself lectured by teachers[n]on vacation, man.[n]"
   },
   {
    "id": "00094b",
    "kind": "place",
    "jp": "ロビー",
-   "en": ""
+   "en": "Lobby"
   },
   {
    "id": "000bb9",
    "kind": "choice",
    "jp": "由紀・光・夕と買い物する。",
-   "en": ""
+   "en": "Go shopping with Yuki, Hikaru and Yuu."
   },
   {
    "id": "000bd9",
    "kind": "choice",
    "jp": "結崎・館脇と出かける。",
-   "en": ""
+   "en": "Go out with Yuuzaki and Tatewaki."
   },
   {
    "id": "000bf5",
    "kind": "choice",
    "jp": "理緒に付き合う。",
-   "en": ""
+   "en": "Keep Rio company."
   },
   {
    "id": "000c0b",
    "kind": "choice",
    "jp": "次へ",
-   "en": ""
+   "en": "Next"
   },
   {
    "id": "000e1a",
    "kind": "choice",
    "jp": "昴生についていく。",
-   "en": ""
+   "en": "Go after Kousei."
   },
   {
    "id": "000e32",
    "kind": "choice",
    "jp": "先生たちと出かける。",
-   "en": ""
+   "en": "Go out with the teachers."
   },
   {
    "id": "000e4c",
    "kind": "choice",
    "jp": "前へ",
-   "en": ""
+   "en": "Back"
   }
  ]
 }

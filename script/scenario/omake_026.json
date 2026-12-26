@@ -6,35 +6,35 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、[c:610300]？[n]よく会うね。[n]",
-   "en": ""
+   "en": "Huh? [c:610300]? We keep[n]running into each other.[n]"
   },
   {
    "id": "000057",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、私はここ、好きだから。[n]",
-   "en": ""
+   "en": "Yeah, well, I like it here.[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・さっきさ。[n]",
-   "en": ""
+   "en": "...Hey, about before.[n]"
   },
   {
    "id": "0000b5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "一緒にさぼろう、[n]って言ったよね。[n]",
-   "en": ""
+   "en": "I asked you to skip with me, remember?[n]"
   },
   {
    "id": "0000ee",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ・・・[n]私が本気だったら、どうしてた？[n]",
-   "en": ""
+   "en": "What if... What if I'd meant it? What would[n]you have done?[n]"
   },
   {
    "id": "00012d",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・バッカじゃないの？[n]さぼれるわけないのに。[n]",
-   "en": ""
+   "en": "...Are you an idiot? As if we could ever skip.[n]"
   },
   {
    "id": "00019a",
@@ -62,35 +62,35 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あのさ。屋上、行かない？[n]",
-   "en": ""
+   "en": "Hey. Want to go up to the roof?[n]"
   },
   {
    "id": "0001ec",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "高いとこに行きたくなったの。[n]付き合ってよ。[n]",
-   "en": ""
+   "en": "I feel like going somewhere high up. Come[n]with me.[n]"
   },
   {
    "id": "00022d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さんきゅ。[n]じゃあ、行こうか。[n]",
-   "en": ""
+   "en": "Thanks. Okay, let's go.[n]"
   },
   {
    "id": "000262",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もうすぐ・・かな。[n]",
-   "en": ""
+   "en": "Almost time, I guess...[n]"
   },
   {
    "id": "00028c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁ・・・・いい景色。[n]",
-   "en": ""
+   "en": "Haah... What a view.[n]"
   },
   {
    "id": "0002ba",
@@ -104,14 +104,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ねぇ、[c:610300]。[n]",
-   "en": ""
+   "en": "Hey, [c:610300].[n]"
   },
   {
    "id": "000306",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "自分に験力がある、って、[n]幸せなことだと思う？[n]",
-   "en": ""
+   "en": "Do you think having gen power is a happy[n]thing?[n]"
   },
   {
    "id": "00034b",
@@ -125,140 +125,140 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ごめん。なんでもない。[n]いまの忘れて。[n]",
-   "en": ""
+   "en": "Sorry. It's nothing. Forget I said that.[n]"
   },
   {
    "id": "0003aa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "変だね、今日の私。[n]",
-   "en": ""
+   "en": "I'm being weird today, aren't I?[n]"
   },
   {
    "id": "0003d4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やっぱりちょっと、[n]体調が悪いのかな。[n]",
-   "en": ""
+   "en": "Maybe I really am a little under the weather.[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふぅ・・・・[n]",
-   "en": ""
+   "en": "Phew...[n]"
   },
   {
    "id": "000435",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もう少し、涼んでいこうよ。[n]",
-   "en": ""
+   "en": "Let's stay up here in the breeze a bit longer.[n]"
   },
   {
    "id": "000467",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "戻ったらまた退魔だし。[n]いまはゆっくりしときたい。[n]",
-   "en": ""
+   "en": "Once we go back, it's exorcism all over again.[n]I want to take it easy for now.[n]"
   },
   {
    "id": "0004b0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん。いまは・・ね。[n]",
-   "en": ""
+   "en": "Yeah. Just for now...[n]"
   },
   {
    "id": "0004dc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・そう。[n]・・・そうだよね。[n]",
-   "en": ""
+   "en": "......Oh. ...Yeah, I guess not.[n]"
   },
   {
    "id": "000515",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もうすぐ任務だもんね。[n]",
-   "en": ""
+   "en": "We've got a mission soon, after all.[n]"
   },
   {
    "id": "000543",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・冗談よ、冗談で言ったの。[n]わかってるでしょ？[n]",
-   "en": ""
+   "en": "...I was joking, okay? It was a joke. You know[n]that, right?[n]"
   },
   {
    "id": "00058c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "集合６時だよね。[n]",
-   "en": ""
+   "en": "We're meeting at six, right?[n]"
   },
   {
    "id": "0005b4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、時間には行くから。[n]それじゃ。[n]",
-   "en": ""
+   "en": "Yeah, I'll be there on time. See you.[n]"
   },
   {
    "id": "0005ef",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・そうだよね。[n]さぼれるわけないよね。[n]",
-   "en": ""
+   "en": "...Yeah. There's no way we could skip, is[n]there?[n]"
   },
   {
    "id": "00062e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・冗談よ、冗談で言ったの。[n]わかってるでしょ？[n]",
-   "en": ""
+   "en": "...I was joking, okay? It was a joke. You know[n]that, right?[n]"
   },
   {
    "id": "000677",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "集合６時だよね。[n]",
-   "en": ""
+   "en": "We're meeting at six, right?[n]"
   },
   {
    "id": "00069f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、時間には行くから。[n]それじゃ。[n]",
-   "en": ""
+   "en": "Yeah, I'll be there on time. See you.[n]"
   },
   {
    "id": "0006da",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、[c:610300]？[n]なにしてんの？[n]",
-   "en": ""
+   "en": "Huh? [c:610300]? What are you[n]doing?[n]"
   },
   {
    "id": "00070f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "私？[n]別に。ぽーーっとしてただけ。[n]",
-   "en": ""
+   "en": "Me? Nothing. Just spacing out.[n]"
   },
   {
    "id": "000748",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "集合６時だよね。[n]",
-   "en": ""
+   "en": "We're meeting at six, right?[n]"
   },
   {
    "id": "000770",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、時間には行くから。[n]それじゃ。[n]",
-   "en": ""
+   "en": "Yeah, I'll be there on time. See you.[n]"
   }
  ]
 }

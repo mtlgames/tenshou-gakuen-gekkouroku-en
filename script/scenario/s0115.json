@@ -6,126 +6,126 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "彼が今日からこのクラスで[n]",
-   "en": ""
+   "en": "Starting today, this young man[n]"
   },
   {
    "id": "00004a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "いっしょに勉強することになりました、[n][c:600000][c:600100]くんです。[n]",
-   "en": ""
+   "en": "will be studying with us here in this class.[n]This is [c:600100] [c:600000]-kun.[n]"
   },
   {
    "id": "00009a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "彼は天照館高校の交歓学生として、[n]この月詠学院に来ることとなりました。[n]",
-   "en": ""
+   "en": "He's come to us at Tsukuyomi Academy as an[n]exchange student from Tenshoukan High[n]School.[n]"
   },
   {
    "id": "0000f7",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "いろいろとお互いに学ぶべきところが[n]あるかと思います。[n]",
-   "en": ""
+   "en": "I'm sure there are lots of things we can all[n]learn from each other.[n]"
   },
   {
    "id": "000144",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "仲良くしてあげてくださいね。[n]",
-   "en": ""
+   "en": "So please be nice to him, okaaay?[n]"
   },
   {
    "id": "000178",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃあ、[c:611700]。[n]ご挨拶してくださいね。[n]",
-   "en": ""
+   "en": "Now then, [c:611700]. Could you[n]say hello to everyone?[n]"
   },
   {
    "id": "0001bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どこで、そんなキザなセリフを覚えて[n]きたんだ、[c:610100]。[n]",
-   "en": ""
+   "en": "Where'd you pick up a cheesy line like that,[n][c:610100]?[n]"
   },
   {
    "id": "000208",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おまえと、ちょっとセンス似てるかもな。[n]",
-   "en": ""
+   "en": "I'd say his taste is a little like yours.[n]"
   },
   {
    "id": "000246",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だ、だれが・・・[n]",
-   "en": ""
+   "en": "L-Like heck it is...[n]"
   },
   {
    "id": "00026e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーい。よくできましたー[n]",
-   "en": ""
+   "en": "Okaaay! That was very goood![n]"
   },
   {
    "id": "00029e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みなさーん、[n]仲良くしてあげてくださいねー[n]",
-   "en": ""
+   "en": "Everyone, please be nice to hiiim![n]"
   },
   {
    "id": "0002df",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え、え、え、あーー[c:611700]、[n]緊張しちゃってるのよね、そうよね。[n]",
-   "en": ""
+   "en": "Huh? Huh? Ohhh, [c:611700],[n]you're just nervous, aren't you? That's it, isn't[n]it?[n]"
   },
   {
    "id": "000334",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ね、ほら、もう１回、[n]ちゃんとご挨拶を・・・[n]",
-   "en": ""
+   "en": "Come on, let's try that one more time, a nice,[n]proper hello...[n]"
   },
   {
    "id": "000377",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "だ、大丈夫よ、[c:611700]。[n]先生がぁーついているから。[n]",
-   "en": ""
+   "en": "I-It's all right, [c:611700].[n]Teacher's right here with youuu.[n]"
   },
   {
    "id": "0003c0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はい、ちゃんとご挨拶を、ね。[n]",
-   "en": ""
+   "en": "Okay, a nice, proper hello now, hmm?[n]"
   },
   {
    "id": "0003f4",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー先生を困らせないでね、[n]お願いね[c:611700]。[n]",
-   "en": ""
+   "en": "Awww, don't make trouble for Teacher. Pretty[n]please, [c:611700]?[n]"
   },
   {
    "id": "00043b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生・・・[n]ちょっと悲しくなってきちゃうから。[n]",
-   "en": ""
+   "en": "Because Teacher... is starting to feel a little[n]sad.[n]"
   },
   {
    "id": "000480",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はい、がんばって。[n]",
-   "en": ""
+   "en": "Okay, you can do it![n]"
   },
   {
    "id": "0004aa",
@@ -139,979 +139,979 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ね、ね、意地悪しないで、ね。[n]先生、怒っちゃうよ。[n]",
-   "en": ""
+   "en": "Come on, come on, don't be mean, okay?[n]Teacher's going to get cross![n]"
   },
   {
    "id": "000514",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "もぉ・・・[c:611700]ったら。[n]",
-   "en": ""
+   "en": "Oh, really... You're impossible,[n][c:611700].[n]"
   },
   {
    "id": "000544",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えっとぉ、[c:611700]も[n]緊張してるみたいだけど[n]",
-   "en": ""
+   "en": "Ummm, it looks like [c:611700] is[n]nervous,[n]"
   },
   {
    "id": "000585",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生、悪い子じゃないと思うの。[n]みんな、よろしくねーー[n]",
-   "en": ""
+   "en": "but Teacher doesn't think he's a bad boy.[n]Everyone, please be nice to hiiim![n]"
   },
   {
    "id": "0005d2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃあ、授業を始めまーす。[n]",
-   "en": ""
+   "en": "Well then, let's begin claaass.[n]"
   },
   {
    "id": "000608",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えっとぉ[c:611700]は、[n]七瀬さんの隣に座ってください。[n]",
-   "en": ""
+   "en": "Ummm, [c:611700], please take[n]the seat next to Nanase-san.[n]"
   },
   {
    "id": "000651",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "今日は、教科書みせてもらってね。[n]",
-   "en": ""
+   "en": "Have her share her textbook with you today,[n]okay?[n]"
   },
   {
    "id": "000689",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "七瀬さん、よろしくねぇーー[n]",
-   "en": ""
+   "en": "Nanase-san, he's in your haaands![n]"
   },
   {
    "id": "0006bb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はい。先生。[n]",
-   "en": ""
+   "en": "Yes, ma'am.[n]"
   },
   {
    "id": "0006df",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はじめまして、[r:4:ななせゆき]七瀬由紀です。[n][c:610f00]って、おもしろい人ね。[n]",
-   "en": ""
+   "en": "Nice to meet you, I'm Yuki Nanase. You're a[n]funny one, [c:610f00].[n]"
   },
   {
    "id": "000741",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？どう、おもしろいかって？[n]それは・・・まぁ、ね。[n]",
-   "en": ""
+   "en": "Huh? Funny how? That's... well, you know.[n]"
   },
   {
    "id": "00078c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "と、とりあえず、これからよろしくね。[n]",
-   "en": ""
+   "en": "A-Anyway, I hope we'll get along.[n]"
   },
   {
    "id": "0007c8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はじめまして、[r:4:ななせゆき]七瀬由紀です。[n]",
-   "en": ""
+   "en": "Nice to meet you, I'm Yuki Nanase.[n]"
   },
   {
    "id": "00080d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "何かわからないことがあったら、[n]聞いてね。[n]",
-   "en": ""
+   "en": "If there's anything you're not sure about, just[n]ask me.[n]"
   },
   {
    "id": "00084e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "交歓学生って、一年間？だよね。[n]これから、よろしくね。[n]",
-   "en": ""
+   "en": "Exchange students are here for a year, right? I[n]hope we'll get along.[n]"
   },
   {
    "id": "00089b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はじめまして、[r:4:ななせゆき]七瀬由紀です。[n]よろしくね。[n]",
-   "en": ""
+   "en": "Hi, I'm Yuki Nanase. It's nice to meet you.[n]"
   },
   {
    "id": "0008ed",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って悪戯好きなのね。[n]",
-   "en": ""
+   "en": "You like playing pranks, don't you,[n][c:610f00]?[n]"
   },
   {
    "id": "00091c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、水守先生っておっとりしてるから[n]あんまり困らせちゃかわいそうよ。[n]",
-   "en": ""
+   "en": "But Mizumori-sensei's kind of a gentle soul,[n]so I'd feel bad for her if you gave her too hard[n]a time.[n]"
   },
   {
    "id": "000979",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000995",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、やっぱり[c:610f00]って[n]変わってるかも。[n]",
-   "en": ""
+   "en": "Hmm, I guess you really are kind of strange,[n][c:610f00].[n]"
   },
   {
    "id": "0009d8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もしかすると、独特のジョークセンス[n]なのかなぁ？[n]",
-   "en": ""
+   "en": "Or maybe you've just got your own special[n]sense of humor?[n]"
   },
   {
    "id": "000a1f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしは、そういうの面白いと思うけど、[n]他の子は引いちゃうかも。[n]",
-   "en": ""
+   "en": "I think that kind of thing's funny, but it might[n]scare the other girls off.[n]"
   },
   {
    "id": "000a76",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000a92",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、びっくりしたぁ。冗談だね。[n]そういうジョークセンスしてるんだぁ。[n]",
-   "en": ""
+   "en": "Oh, you surprised me! You're joking, right? So[n]that's your sense of humor.[n]"
   },
   {
    "id": "000aed",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ダメだよ。[c:610f00]、[n]けっこう格好良いから[n]",
-   "en": ""
+   "en": "You shouldn't do that, [c:610f00].[n]You're pretty good-looking,[n]"
   },
   {
    "id": "000b2c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "本気にしちゃう女の子とか、いるよー[n]",
-   "en": ""
+   "en": "so some girls might actually fall for it, you[n]know?[n]"
   },
   {
    "id": "000b66",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "この由紀さんは、ダマされないけどねー[n]",
-   "en": ""
+   "en": "Not this Yuki-san, though. She can't be[n]fooled![n]"
   },
   {
    "id": "000ba2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。よろしくね。[n]",
-   "en": ""
+   "en": "Mm-hmm. Glad to have you here.[n]"
   },
   {
    "id": "000bcc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしも、月詠学院に入学してから[n][r:2:こっち]東京に出てきたから、[n]",
-   "en": ""
+   "en": "I only came to Tokyo when I started at[n]Tsukuyomi Academy myself,[n]"
   },
   {
    "id": "000c26",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "友達まだまだ少ないから[n]友達になってくれると、うれしいな。[n]",
-   "en": ""
+   "en": "so I still don't have that many friends. I'd be[n]happy if you'd be one.[n]"
   },
   {
    "id": "000c77",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。よろしくね。[n]",
-   "en": ""
+   "en": "Mm-hmm. Glad to have you here.[n]"
   },
   {
    "id": "000ca1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだか、[c:610f00]って無邪気に[n]笑うんだね。[n]",
-   "en": ""
+   "en": "You've got such an innocent smile,[n][c:610f00].[n]"
   },
   {
    "id": "000ce2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん。変な意味じゃなくって、[n]自然な笑顔だなぁーって思った。うん。[n]",
-   "en": ""
+   "en": "Oh, sorry! I don't mean that in a bad way. I[n]just thought, wow, what a natural smile.[n]Yeah.[n]"
   },
   {
    "id": "000d41",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。よろしくね。[n]",
-   "en": ""
+   "en": "Mm-hmm. Glad to have you here.[n]"
   },
   {
    "id": "000d6b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、教科書よく見えなかったら、[n]もうちょっと席くっつけてもいいよ。[n]",
-   "en": ""
+   "en": "Oh, if you can't see the textbook very well,[n]you can move your seat a little closer.[n]"
   },
   {
    "id": "000dc4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "きゃっ！[n]ビックリしたぁ。どうしたの？[n]",
-   "en": ""
+   "en": "Eek! You scared me. What's wrong?[n]"
   },
   {
    "id": "000e01",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、何か気にさわったのかなぁ。[n][c:610f00]って、けっこう短気な人？[n]",
-   "en": ""
+   "en": "Hmm, did I do something to upset you? Are[n]you kind of short-tempered,[n][c:610f00]?[n]"
   },
   {
    "id": "000e5a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。よろしくね。[n]",
-   "en": ""
+   "en": "Mm-hmm. Glad to have you here.[n]"
   },
   {
    "id": "000e84",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って、ぶっきらぼうな[n]感じだね。[n]",
-   "en": ""
+   "en": "You come off as kind of blunt,[n][c:610f00].[n]"
   },
   {
    "id": "000ebe",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、悪いとは言わないけど、[n]ちょっと怖いかも。[n]",
-   "en": ""
+   "en": "Hmm, I'm not saying that's bad, but it might[n]be a little scary.[n]"
   },
   {
    "id": "000f07",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そういうの、あんまりモテないよぉー[n]",
-   "en": ""
+   "en": "That won't make you very popular with the[n]girls, you knooow.[n]"
   },
   {
    "id": "000f41",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしたの？わたし、何か[n]気に障ること言っちゃった？[n]",
-   "en": ""
+   "en": "What's wrong? Did I say something that upset[n]you?[n]"
   },
   {
    "id": "000f8c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "大丈夫？[n]",
-   "en": ""
+   "en": "Are you okay?[n]"
   },
   {
    "id": "000fac",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えー、そんな顔しないでよ。[n]同じクラスメートなんだからね。[n]",
-   "en": ""
+   "en": "Aw, don't make that face. We're classmates,[n]you know?[n]"
   },
   {
    "id": "000ffd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、これからよろしく。[n]",
-   "en": ""
+   "en": "Mm-hmm, I hope we'll get along.[n]"
   },
   {
    "id": "00102d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーーーい。それじゃあ、[n]前回の続きからいきまーーす。[n]",
-   "en": ""
+   "en": "Okaaaaay. Then let's pick up where we left off[n]last tiiime.[n]"
   },
   {
    "id": "00107a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "へぇー、[c:610f00]と結崎くんって[n]幼なじみなんだぁ。[n]",
-   "en": ""
+   "en": "Wow, so you and Yuuzaki-kun are childhood[n]friends, [c:610f00]?[n]"
   },
   {
    "id": "0010c1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういうこと。おれが小６の時に[n]こっちに引っ越したんだけど[n]",
-   "en": ""
+   "en": "That's right. I moved over here in sixth grade,[n]"
   },
   {
    "id": "001112",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それまではよくツルんで、悪いこと[n]してたんだ。なぁ、兄弟。[n]",
-   "en": ""
+   "en": "but before that we were always hanging out[n]and getting into trouble. Right, bro?[n]"
   },
   {
    "id": "001163",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、あ、あぁ・・・ハハハ[n]変な冗談はやめろよ、[c:610100]。[n]",
-   "en": ""
+   "en": "Huh? Uh, y-yeah... Ha ha ha. Quit it with the[n]weird jokes, [c:610100].[n]"
   },
   {
    "id": "0011b0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おまえたち、ただの友達ってだけじゃ[n]ないんじゃないのか？[n]",
-   "en": ""
+   "en": "Are you two quite sure you're just friends?[n]"
   },
   {
    "id": "0011ff",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、おかしなこと言うなよ。[n]",
-   "en": ""
+   "en": "Whoa, hey, don't say weird stuff like that.[n]"
   },
   {
    "id": "001237",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほらね。ツーカーってやつだよ、[n]ツーと言えばカーってアレさ。[n]",
-   "en": ""
+   "en": "See? That's what you call being in sync. I say[n]\"tick\", he says \"tock\", y'know?[n]"
   },
   {
    "id": "00128a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "カーってなんだろな？[n]",
-   "en": ""
+   "en": "What the heck's a \"tock\", anyway?[n]"
   },
   {
    "id": "0012b6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "また、バカなこと言ってるな。[n]",
-   "en": ""
+   "en": "There you go, talking nonsense again.[n]"
   },
   {
    "id": "0012ea",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほらな。[n]",
-   "en": ""
+   "en": "See?[n]"
   },
   {
    "id": "00130a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "久々の再会で、うれしそうだな。[n]",
-   "en": ""
+   "en": "You seem happy to see each other again after[n]so long.[n]"
   },
   {
    "id": "001340",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もちろんさ。[n]",
-   "en": ""
+   "en": "'Course I am![n]"
   },
   {
    "id": "001364",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はっはっはっは、悪い悪い。[n]",
-   "en": ""
+   "en": "Ha ha ha ha, my bad, my bad.[n]"
   },
   {
    "id": "001396",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "結構こいつ、正義感強くってさぁ。[n]怒られたのよ、よく。[n]",
-   "en": ""
+   "en": "This guy's got a pretty strong sense of justice,[n]see. He used to get mad at me, like, a lot.[n]"
   },
   {
    "id": "0013e3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、そうなんだ。[n]仲、良いんだね。[n]",
-   "en": ""
+   "en": "Hehe, I see. You two are really close, huh?[n]"
   },
   {
    "id": "00141e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こっちは、そのせいで昼休みの間ずっと[n]校内連れ回されたんだけどな。[n]",
-   "en": ""
+   "en": "Thanks to which, I was dragged all over the[n]school for the entire lunch break.[n]"
   },
   {
    "id": "001477",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういうなって、東京の兄弟。[n]途中で迷ったんだから、仕方ないだろ。[n]",
-   "en": ""
+   "en": "Don't be like that, my Tokyo bro. We got lost[n]halfway, so what could I do?[n]"
   },
   {
    "id": "0014d0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だれが、兄弟なんだよ。[n]",
-   "en": ""
+   "en": "Who, pray tell, is your \"bro\"?[n]"
   },
   {
    "id": "0014fe",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だいたい、もう一年以上通っている校舎[n]の中で迷うか？[n]",
-   "en": ""
+   "en": "Besides, who gets lost in a school building he[n]has been attending for over a year?[n]"
   },
   {
    "id": "001549",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "つまり、[c:610f00]、結崎くん、[n]館脇くんで三兄弟だね。[n]",
-   "en": ""
+   "en": "So that means you three are brothers![n][c:610f00], Yuuzaki-kun and[n]Tatewaki-kun.[n]"
   },
   {
    "id": "001592",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うんうん。いいかも。[n]雰囲気で言うと・・・[n]",
-   "en": ""
+   "en": "Mm-hmm, I like it. Going by the feel of you...[n]"
   },
   {
    "id": "0015d3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "館脇くんがしっかりものの長男、[n][c:610f00]が器用な次男で、[n]",
-   "en": ""
+   "en": "Tatewaki-kun's the responsible oldest[n]brother, [c:610f00] is the clever[n]middle one,[n]"
   },
   {
    "id": "001620",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "結崎くんがお調子者の三男かな。[n]",
-   "en": ""
+   "en": "and Yuuzaki-kun's the goofy youngest, I[n]guess.[n]"
   },
   {
    "id": "001656",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんでだよー[n]",
-   "en": ""
+   "en": "How come!?[n]"
   },
   {
    "id": "00167a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふふ。[n]",
-   "en": ""
+   "en": "Hehehe.[n]"
   },
   {
    "id": "00169a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ん？そろそろ時間か。[n]",
-   "en": ""
+   "en": "Hm? Is it that time already?[n]"
   },
   {
    "id": "0016c6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮、[c:610200]、[n]ＢＩＴルームの方へ行くぞ。[n]",
-   "en": ""
+   "en": "Ryou, [c:610200], we should head[n]for the BIT Room.[n]"
   },
   {
    "id": "001705",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ＳＧコースの？カリキュラム作成の[n]協力なんだよね？大変ね。[n]",
-   "en": ""
+   "en": "Oh, for the SG course? You help them put[n]together the curriculum, right? That sounds[n]like a lot of work.[n]"
   },
   {
    "id": "00175a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、でもその代わり学費免除なんで[n]仕方ないわ。それじゃ、行ってくる。[n]",
-   "en": ""
+   "en": "Yeah, but hey, we get free tuition for it, so[n]whatcha gonna do? Okay, we're off.[n]"
   },
   {
    "id": "0017b7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、がんばってね。[n]",
-   "en": ""
+   "en": "Mm-hmm, good luck![n]"
   },
   {
    "id": "0017e3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ここがＢＩＴルーム。[n]ＳＧコースのための専用教室さ。[n]",
-   "en": ""
+   "en": "This is the BIT Room, a classroom reserved[n]for the SG course.[n]"
   },
   {
    "id": "00182e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみにも渡されるはずだけど、[n]この携帯電話が入室キーになってる。[n]",
-   "en": ""
+   "en": "You should be given one as well: this cell[n]phone serves as the key to the room.[n]"
   },
   {
    "id": "001885",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ＳＧコースは、おれと館脇を入れて６人。[n][c:610100]が７人目ってことになる。[n]",
-   "en": ""
+   "en": "There's six of us in the SG course, counting[n]me and Tatewaki. That makes you number[n]seven, [c:610100].[n]"
   },
   {
    "id": "0018e2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あとは、教官が・・・・[n]",
-   "en": ""
+   "en": "And then there's our instructor...[n]"
   },
   {
    "id": "001910",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "へロー、居残り組がやっと来たな。[n]",
-   "en": ""
+   "en": "Hello, boys. So the leftovers finally show up.[n]"
   },
   {
    "id": "001948",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ん？そっちのが、姫宮の言ってた[n]天照郷からの交歓学生か？[n]",
-   "en": ""
+   "en": "Hm? And that one's the exchange student[n]from Tenshou Village that Himemiya was[n]talking about?[n]"
   },
   {
    "id": "001997",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "京羅樹教官。[n]はい、こいつがおれの幼なじみの・・[n]",
-   "en": ""
+   "en": "Instructor Kyouragi! Yessir, this here's my[n]childhood friend...[n]"
   },
   {
    "id": "0019de",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "名前は・・・[c:600000][c:600100]ね。[n]おれは[r:5:きょうらぎたかし]京羅樹崇志。[n]",
-   "en": ""
+   "en": "Name's... [c:600100] [c:600000], huh.[n]I'm Takashi Kyouragi.[n]"
   },
   {
    "id": "001a39",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "このＳＧコースの教官を務めている。[n]よろしくな。[n]",
-   "en": ""
+   "en": "I'm the instructor for this SG course. Good to[n]have you.[n]"
   },
   {
    "id": "001a80",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ＯＫ、[c:610700]。[n]一つ、言っておく。[n]",
-   "en": ""
+   "en": "Okay, [c:610700]. Let me tell you[n]one thing.[n]"
   },
   {
    "id": "001ab9",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれには、そういう趣味はない。[n]",
-   "en": ""
+   "en": "I don't swing that way.[n]"
   },
   {
    "id": "001aef",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だから、おまえのラブを受ける[n]ことはできない。[n]",
-   "en": ""
+   "en": "So I can't accept your L-O-V-E.[n]"
   },
   {
    "id": "001b34",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "すまないな。[n]",
-   "en": ""
+   "en": "Sorry 'bout that.[n]"
   },
   {
    "id": "001b58",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは、[c:610100]。[n]教官にはそういう冗談、通用しないよ。[n]",
-   "en": ""
+   "en": "Ha ha ha, [c:610100]. Jokes like[n]that don't work on our instructor, dude.[n]"
   },
   {
    "id": "001ba5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、良い返事だが一つ言っておく。[n]",
-   "en": ""
+   "en": "Yeah, good answer, but let me tell you one[n]thing.[n]"
   },
   {
    "id": "001bdf",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "[r:2:ミッション]作戦に出ている時は、[n]おれの事は京羅樹教官って呼ぶように。[n]",
-   "en": ""
+   "en": "When we're out on a mission, you call me[n]Instructor Kyouragi.[n]"
   },
   {
    "id": "001c3e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それ以外では、ラギーでいいぜ。[n]",
-   "en": ""
+   "en": "Any other time, Raggy's fine.[n]"
   },
   {
    "id": "001c74",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、これからよろしくな。[n]",
-   "en": ""
+   "en": "Yeah, good to have you.[n]"
   },
   {
    "id": "001ca6",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "戦力が足りなくて困っているんだ。[n]他のメンバーと同様に、[n]",
-   "en": ""
+   "en": "We're hurting for manpower here. Same as[n]the other members,[n]"
   },
   {
    "id": "001cf5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "しっかり働いてもらうから、[n]覚悟しておけよ。[n]",
-   "en": ""
+   "en": "I'm gonna work you hard, so be ready for it.[n]"
   },
   {
    "id": "001d38",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "はっはっは、大丈夫だって。[n]",
-   "en": ""
+   "en": "Ha ha ha, relax.[n]"
   },
   {
    "id": "001d6a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "死なない程度には、加減するから[n]ノープロブレムだ。[n]",
-   "en": ""
+   "en": "I go easy enough that it won't kill you, so no[n]problem.[n]"
   },
   {
    "id": "001db3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "本当に加減しているのか、[n]疑問に思うときがあるけどね。[n]",
-   "en": ""
+   "en": "There are times when I have my doubts[n]whether he is going easy at all.[n]"
   },
   {
    "id": "001e00",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ＳＧコースの教官として歓迎するよ。[n]社交辞令じゃなくてな。[n]",
-   "en": ""
+   "en": "As the SG course instructor, I welcome you.[n]And that's not just good manners talking.[n]"
   },
   {
    "id": "001e51",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "戦力は少しでも欲しいところなんだ。[n]",
-   "en": ""
+   "en": "We need every bit of muscle we can get.[n]"
   },
   {
    "id": "001e8b",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "しっかり働いてもらうから、[n]覚悟しておけよ。[n]",
-   "en": ""
+   "en": "I'm gonna work you hard, so be ready for it.[n]"
   },
   {
    "id": "001ece",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なに、怒ってるんだ？[n]",
-   "en": ""
+   "en": "Hey, what are you mad about?[n]"
   },
   {
    "id": "001efa",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "天照館ってのは、不思議なヤツが多いが[n]おまえさんも、そういうタイプかな。[n]",
-   "en": ""
+   "en": "Tenshoukan's got a lot of oddballs. Guess[n]you're that type too, huh?[n]"
   },
   {
    "id": "001f59",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なんだ、おまえもそういうタイプか？[n]昴生といい、あいつといい。[n]",
-   "en": ""
+   "en": "What, you're that type too? First Kousei, then[n]that other guy...[n]"
   },
   {
    "id": "001fae",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "どうも、そういうのと縁があるのかなぁ、[n]おれ。[n]",
-   "en": ""
+   "en": "Something about me must attract 'em.[n]"
   },
   {
    "id": "001ff3",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なんだ？もしかして、月詠に交歓学生で[n]来たこと後悔でもしてるのか？[n]",
-   "en": ""
+   "en": "What's the matter? Don't tell me you're[n]regretting coming to Tsukuyomi as an[n]exchange student?[n]"
   },
   {
    "id": "00204c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "昔は、天照館執行部から月詠学院に[n]交歓学生に出されるのは[n]",
-   "en": ""
+   "en": "In the old days, getting sent from[n]Tenshoukan's Executive Committee to[n]Tsukuyomi Academy as an exchange student[n]"
   },
   {
    "id": "00209b",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "不名誉なことだったって聞いてるけど[n]今はそんなことないだろ。[n]",
-   "en": ""
+   "en": "was a mark of shame, or so I hear. But it's not[n]like that now, right?[n]"
   },
   {
    "id": "0020ee",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、もともとずいぶんとバカにした[n]話だけどな。[n]",
-   "en": ""
+   "en": "Well, the whole thing was pretty insulting to[n]begin with.[n]"
   },
   {
    "id": "002135",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さて、もう一人、[r:2:みかみ]御神って教官がいるが[n]今は遠征に出てる。[n]",
-   "en": ""
+   "en": "Now then, we've got one more instructor,[n]name of Mikami, but he's away on an[n]expedition.[n]"
   },
   {
    "id": "002191",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ＳＧコースのメンバーも、居残り組の[n]結崎、館脇以外は遠征中だ。[n]",
-   "en": ""
+   "en": "Same goes for the rest of the SG course, all[n]but our leftovers here, Yuuzaki and Tatewaki.[n]"
   },
   {
    "id": "0021e6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんで、僕が居残り組なんだ・・・・[n]",
-   "en": ""
+   "en": "Why, may I ask, am I a leftover...?[n]"
   },
   {
    "id": "002220",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "普段はＶＴルームを使った訓練などの[n]カリキュラムを行っているが、[n]",
-   "en": ""
+   "en": "Normally you'll follow a curriculum: training[n]in the VT Room and so on.[n]"
   },
   {
    "id": "002277",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "時には『ミッション』で[n]呼び出されることもある。[n]",
-   "en": ""
+   "en": "But sometimes you'll get called out on a[n]\"mission\".[n]"
   },
   {
    "id": "0022be",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "こいつは、呼び出しや退魔中の通信で[n]使う装備だ。[n]",
-   "en": ""
+   "en": "This here's the gear we use for call-outs, and[n]for talking to each other during an exorcism.[n]"
   },
   {
    "id": "002305",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『通信端末』を受け取った。[n]",
-   "en": ""
+   "en": "Received the Communicator.[n]"
   },
   {
    "id": "002337",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "見た目は携帯電話だが、出力が段違い。[n]",
-   "en": ""
+   "en": "Looks like a cell phone, but the output's in a[n]whole other league.[n]"
   },
   {
    "id": "002373",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "これ同士は電話回線を通さなくても[n]通話が可能だ。[n]",
-   "en": ""
+   "en": "You can call from one to another without[n]going through the phone lines.[n]"
   },
   {
    "id": "0023ba",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なくすなよ。[n]始末書を大量に書かされるぞ。[n]",
-   "en": ""
+   "en": "Don't lose it, or you'll be writing incident[n]reports till your hand falls off.[n]"
   },
   {
    "id": "0023fb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "京羅樹教官。[n]今日はミッションは？[n]",
-   "en": ""
+   "en": "Instructor Kyouragi, is there a mission today?[n]"
   },
   {
    "id": "002434",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "今日は予定はないな。[n]",
-   "en": ""
+   "en": "Nope, nothing on the schedule.[n]"
   },
   {
    "id": "002460",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "いつものように、一通りのトレーニング[n]をこなしたら帰っていいぞ。[n]",
-   "en": ""
+   "en": "Do your usual round of training and you can[n]go home.[n]"
   },
   {
    "id": "0024b7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "了解っす。[n]",
-   "en": ""
+   "en": "Yessir![n]"
   },
   {
    "id": "0024d9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "トレーニングはどうだった[c:610200]。[n]ＶＴ、バーチャルトレーニングは、[n]",
-   "en": ""
+   "en": "How did you find the training,[n][c:610200]? VT, that is, virtual[n]training,[n]"
   },
   {
    "id": "002532",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "肉体的なダメージはないけど、[n]精神的な疲労は結構あるはずだよ。[n]",
-   "en": ""
+   "en": "does no damage to the body, but the mental[n]fatigue should be considerable.[n]"
   },
   {
    "id": "002587",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうそう、あとからドッと[n]疲れがでたりするんだよなぁ。[n]",
-   "en": ""
+   "en": "Yeah, yeah, and it, like, hits you all at once[n]later on.[n]"
   },
   {
    "id": "0025d4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "さてと、亮、今日はこのあとどうする？[n]",
-   "en": ""
+   "en": "Now then, Ryou, what are your plans for the[n]rest of today?[n]"
   },
   {
    "id": "002610",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あーーー、おれ今日は練習あるんだ。[n]ダンスユニットの。[n]",
-   "en": ""
+   "en": "Ahhh, I've got practice today. With my dance[n]group.[n]"
   },
   {
    "id": "00265d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これからか？[n]はぁー、体力だけはケタちがいだな。[n]",
-   "en": ""
+   "en": "At this hour? Haah... In stamina, if nothing[n]else, you are in a class of your own.[n]"
   },
   {
    "id": "0026a4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "体力だけってどういう意味だよ。[n]",
-   "en": ""
+   "en": "What d'you mean, \"if nothing else\"?[n]"
   },
   {
    "id": "0026da",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、そういうわけで、[n]わるいけど、[c:610100]　[n]",
-   "en": ""
+   "en": "Anyway, that's how it is, so sorry,[n][c:610100],[n]"
   },
   {
    "id": "00271b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今日は先に帰ってくれるか。[n]寮の場所、教えてもらってるよな。[n]",
-   "en": ""
+   "en": "but could you head home without me today?[n]They told you where the dorm is, right?[n]"
   },
   {
    "id": "00276e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕も図書館によっていくよ。[n]それじゃあ、また明日な[c:610200]。[n]",
-   "en": ""
+   "en": "I shall be stopping by the library as well.[n]Until tomorrow, then, [c:610200].[n]"
   },
   {
    "id": "0027bf",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]。[n]あれ、一人で帰るの？[n]",
-   "en": ""
+   "en": "Oh, [c:610f00]! Huh, are you[n]going home by yourself?[n]"
   },
   {
    "id": "0027f8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って、学生寮？[n]多分、交歓学生だからそうだよね。[n]",
-   "en": ""
+   "en": "Do you live in the student dorm,[n][c:610f00]? You're an exchange[n]student, so I guess you must.[n]"
   },
   {
    "id": "002842",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "道案内してあげるね。[n]",
-   "en": ""
+   "en": "I'll show you the way![n]"
   },
   {
    "id": "00286e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、大丈夫だよ。[n]女子寮と男子寮って隣同士だし[n]",
-   "en": ""
+   "en": "Oh, it's no trouble. The girls' dorm and the[n]boys' dorm are right next to each other,[n]"
   },
   {
    "id": "0028b3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしもちょうど帰るところだもん。[n]",
-   "en": ""
+   "en": "and I was just about to go home anyway.[n]"
   },
   {
    "id": "002952",
    "kind": "place",
    "jp": "２Ｂ教室",
-   "en": ""
+   "en": "Classroom 2-B"
   },
   {
    "id": "002c81",
@@ -1147,19 +1147,19 @@
    "id": "003741",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "003767",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "003789",
    "kind": "name",
    "jp": "男性",
-   "en": ""
+   "en": "Man"
   },
   {
    "id": "003d24",
@@ -1177,7 +1177,7 @@
    "id": "00401e",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": ""
+   "en": "Off Campus - Dusk"
   }
  ]
 }

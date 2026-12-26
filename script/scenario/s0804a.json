@@ -6,140 +6,140 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・あれ？[n][c:610300]？[n]",
-   "en": ""
+   "en": ".....Huh? [c:610300]?[n]"
   },
   {
    "id": "00004b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なにしてんの？[n]",
-   "en": ""
+   "en": "What are you doing here?[n]"
   },
   {
    "id": "000071",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え、わたし？[n]",
-   "en": ""
+   "en": "Huh? Me?[n]"
   },
   {
    "id": "000095",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・別に。[n]ヒマだから泳ごうかな、って。[n]",
-   "en": ""
+   "en": "...Nothing much. I had time to kill, so I[n]figured I'd swim.[n]"
   },
   {
    "id": "0000d6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ。[n]",
-   "en": ""
+   "en": "What?[n]"
   },
   {
    "id": "0000f6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "最初は部屋で寝るつもりだったけど、[n]気が変わったの。[n]",
-   "en": ""
+   "en": "I was going to sleep in my room at first, but I[n]changed my mind.[n]"
   },
   {
    "id": "000141",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんか文句ある？[n]",
-   "en": ""
+   "en": "You got a problem with that?[n]"
   },
   {
    "id": "000169",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・[n]・・・・・・はぁ・・・[n]",
-   "en": ""
+   "en": ".................. Haah...[n]"
   },
   {
    "id": "0001aa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・そういう冗談、嫌いなの。[n]いい加減、おぼえてよね。[n]",
-   "en": ""
+   "en": "...I hate jokes like that. Get it through your[n]head already.[n]"
   },
   {
    "id": "0001f7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "文句ないならそれでいいよ。[n]",
-   "en": ""
+   "en": "If you've got no problem with it, then fine.[n]"
   },
   {
    "id": "000229",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・きみ、バカ？[n]",
-   "en": ""
+   "en": "...Are you an idiot?[n]"
   },
   {
    "id": "000253",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なにがうれしいのか[n]ちっともわかんない。[n]",
-   "en": ""
+   "en": "I have no clue what you're so happy about.[n]"
   },
   {
    "id": "000292",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "浮かれてるの？[n]もうちょい落ち着きなよ。[n]",
-   "en": ""
+   "en": "Is the trip going to your head? Try calming[n]down a little.[n]"
   },
   {
    "id": "0002d1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "文句あるなら言いなよ。[n]でもわたし、聞かないけど。[n]",
-   "en": ""
+   "en": "If you've got a problem, say it. Not that I'll[n]listen.[n]"
   },
   {
    "id": "00031a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "休もうが泳ごうが[n]わたしの勝手だもん。違う？[n]",
-   "en": ""
+   "en": "Whether I rest or swim is up to me. Am I[n]wrong?[n]"
   },
   {
    "id": "00035d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・なによ。[n]怒ることないじゃない。[n]",
-   "en": ""
+   "en": "...What? You don't have to get mad.[n]"
   },
   {
    "id": "000398",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "休もうが泳ごうがわたしの[n]勝手だもん。違う？[n]",
-   "en": ""
+   "en": "Whether I rest or swim is up to me. Am I[n]wrong?[n]"
   },
   {
    "id": "0003db",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・なによそれ。[n]・・・・・・ふん。[n]",
-   "en": ""
+   "en": "...What's that supposed to mean? ......Hmph.[n]"
   },
   {
    "id": "000418",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "休もうが泳ごうがわたしの[n]勝手だもん。違う？[n]",
-   "en": ""
+   "en": "Whether I rest or swim is up to me. Am I[n]wrong?[n]"
   },
   {
    "id": "00045b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・な、なによそれ・・[n]",
-   "en": ""
+   "en": "...Wh-What's that supposed to mean...?[n]"
   },
   {
    "id": "000489",
@@ -153,70 +153,70 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]って優柔不断だよね。[n]言いたいことあるなら言いなよ。[n]",
-   "en": ""
+   "en": "You're so wishy-washy,[n][c:610300]. If you've got[n]something to say, say it.[n]"
   },
   {
    "id": "0004fb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "みんな出かけてるから、[n]ここ、わたしたちだけで貸し切りだよ。[n]",
-   "en": ""
+   "en": "Everybody's gone out, so we've got the whole[n]place to ourselves.[n]"
   },
   {
    "id": "00054e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "めったにないよ、こういう機会。[n]泳がなきゃ損。[n]",
-   "en": ""
+   "en": "You hardly ever get a chance like this. It'd be[n]a waste not to swim.[n]"
   },
   {
    "id": "000593",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "とにかく、わたし、泳いでるから。[n]プール貸し切りだもん。[n]",
-   "en": ""
+   "en": "Anyway, I'm going to swim. I mean, I've got a[n]private pool.[n]"
   },
   {
    "id": "0005e2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "泳がなきゃ損。[n]",
-   "en": ""
+   "en": "It'd be a waste not to.[n]"
   },
   {
    "id": "000608",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし、みんなが帰ってくるまで[n]ここにいるよ。[n]",
-   "en": ""
+   "en": "I'll be here until everyone gets back.[n]"
   },
   {
    "id": "00064d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "時間あるけど、まあ平気。[n]",
-   "en": ""
+   "en": "That's a while yet, but whatever, I'm fine.[n]"
   },
   {
    "id": "00067d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え？うん、楽しいよ？[n]・・・なによ。まだなんか文句あるの？[n]",
-   "en": ""
+   "en": "Huh? Yeah, I'm having fun. ...What? You've[n]still got some kind of problem?[n]"
   },
   {
    "id": "0006ce",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "変なの。[n]",
-   "en": ""
+   "en": "You're weird.[n]"
   },
   {
    "id": "0006ee",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁ、はぁ・・・[n]ちょっと休憩。[n]",
-   "en": ""
+   "en": "Haah, haah... Time for a little break.[n]"
   },
   {
    "id": "000725",
@@ -230,70 +230,70 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・ねぇ。[n]今日のわたし、変？[n]",
-   "en": ""
+   "en": "...Hey. Am I acting strange today?[n]"
   },
   {
    "id": "000780",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・そういう冗談、[n]やめてってば。[n]",
-   "en": ""
+   "en": "......I told you, quit it with those jokes.[n]"
   },
   {
    "id": "0007bd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": ""
+   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "0007fe",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": ""
+   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "00083f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・あっさり言ってくれるね。[n]",
-   "en": ""
+   "en": "...You don't beat around the bush, do you?[n]"
   },
   {
    "id": "000875",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": ""
+   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "0008b6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・あっさり言ってくれるね。[n]",
-   "en": ""
+   "en": "...You don't beat around the bush, do you?[n]"
   },
   {
    "id": "0008ec",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": ""
+   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "00092d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・あ、そんなに怒ってたんだ？[n]・・ごめん。[n]",
-   "en": ""
+   "en": "...Oh, you were that mad about it? ...Sorry.[n]"
   },
   {
    "id": "000972",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・今日、いつもより機嫌悪い。[n]",
-   "en": ""
+   "en": "...I'm in a worse mood than usual today.[n]"
   },
   {
    "id": "0009a8",
@@ -307,21 +307,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・そうだよね。[n]そんなにいつもと変わらないよね。[n]",
-   "en": ""
+   "en": "...Yeah, you're right. I'm not that different[n]from usual.[n]"
   },
   {
    "id": "000a15",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・そんな悲しがられても[n]困るけど・・・[n]",
-   "en": ""
+   "en": "...I don't really know what to do if you get[n]that sad about it...[n]"
   },
   {
    "id": "000a56",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": ""
+   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "000a97",
@@ -335,21 +335,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・そうだよね。[n]そんなにいつもと変わらないよね。[n]",
-   "en": ""
+   "en": "...Yeah, you're right. I'm not that different[n]from usual.[n]"
   },
   {
    "id": "000b04",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・バカみたいだな、わたし。[n]",
-   "en": ""
+   "en": "...I'm such an idiot.[n]"
   },
   {
    "id": "000b3a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほら、わたし、家族いないから、[n]おみやげ買わなくていいの。[n]",
-   "en": ""
+   "en": "See, I don't have any family. So I've got no[n]souvenirs to buy.[n]"
   },
   {
    "id": "000b8b",
@@ -363,192 +363,192 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・ほんと、バカみたいだね。[n]",
-   "en": ""
+   "en": "...I really am an idiot, huh?[n]"
   },
   {
    "id": "000be3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あっ！？[n]",
-   "en": ""
+   "en": "Ah!?[n]"
   },
   {
    "id": "000c03",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・やったなー[n]お返しっ！[n]",
-   "en": ""
+   "en": "...Oh, you're so dead. Take that![n]"
   },
   {
    "id": "000c34",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あはははっ！[n][c:610300]、変な顔ーー[n]",
-   "en": ""
+   "en": "Ahahaha! [c:610300], your face[n]looks so funny![n]"
   },
   {
    "id": "000c6b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "逃げるもんね。[n]あっかんべー、だ。[n]",
-   "en": ""
+   "en": "Can't catch me! Nyeeeh![n]"
   },
   {
    "id": "000ca4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わ、追ってきた。[n]よし、競争。[n]",
-   "en": ""
+   "en": "Whoa, here he comes. Okay, let's race![n]"
   },
   {
    "id": "000cd9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "負けた方が明日の昼食おごりね。[n]",
-   "en": ""
+   "en": "Loser buys lunch tomorrow.[n]"
   },
   {
    "id": "000d0f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あはは、あはは・・・[n]",
-   "en": ""
+   "en": "Ahaha, ahaha...[n]"
   },
   {
    "id": "000d3b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・だよね。バカだよね。[n]",
-   "en": ""
+   "en": "...Yeah. I am an idiot, huh?[n]"
   },
   {
    "id": "000d6b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あーーあ、ほんと・・[n]しょーもないな、わたし。[n]",
-   "en": ""
+   "en": "Haaah, honestly... I'm hopeless.[n]"
   },
   {
    "id": "000db0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "みんなが帰るまで、もう少し[n]泳いでるよ。[n]",
-   "en": ""
+   "en": "I'll swim a little longer, until everyone gets[n]back.[n]"
   },
   {
    "id": "000def",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、別に付き合わなくていいよ。[n]",
-   "en": ""
+   "en": "Yeah, you don't have to stick around for me.[n]"
   },
   {
    "id": "000e27",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、じゃあね。[n]",
-   "en": ""
+   "en": "Yeah. See you.[n]"
   },
   {
    "id": "000e4f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・うん。[n]・・ありがと。[n]",
-   "en": ""
+   "en": "...Yeah. ...Thanks.[n]"
   },
   {
    "id": "000e82",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やだ、暗くなっちゃったね。[n]せっかくの旅行なのに。[n]",
-   "en": ""
+   "en": "Ugh, I went and got all gloomy. And on a trip,[n]too.[n]"
   },
   {
    "id": "000ecb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "泳ごうよ。[n]",
-   "en": ""
+   "en": "Let's swim.[n]"
   },
   {
    "id": "000eed",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "競争しよっか？[n]",
-   "en": ""
+   "en": "Want to race?[n]"
   },
   {
    "id": "000f13",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悪いけどわたし、[n]けっこう速いよ。[n]",
-   "en": ""
+   "en": "Sorry to break it to you, but I'm pretty fast.[n]"
   },
   {
    "id": "000f4c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よし、よーいドン。[n]",
-   "en": ""
+   "en": "Okay. Ready, set, go![n]"
   },
   {
    "id": "000f76",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "負けないからねー・・[n]",
-   "en": ""
+   "en": "I'm not going to lose...![n]"
   },
   {
    "id": "000fa2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ごめん、なんでもない。[n]",
-   "en": ""
+   "en": "Sorry, it's nothing.[n]"
   },
   {
    "id": "000fd0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・さて、みんなが帰ってくるまで[n]もうちょっと泳ぐかな。[n]",
-   "en": ""
+   "en": "...Well. Maybe I'll swim a little more until[n]everyone gets back.[n]"
   },
   {
    "id": "00101f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし、泳ぎだすときりないから。[n]別に付き合わなくていいよ。[n]",
-   "en": ""
+   "en": "Once I start swimming, I never know when to[n]stop. You don't have to stick around for me.[n]"
   },
   {
    "id": "001072",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、じゃあね。[n]",
-   "en": ""
+   "en": "Yeah. See you.[n]"
   },
   {
    "id": "0010c3",
    "kind": "place",
    "jp": "プール",
-   "en": ""
+   "en": "Pool"
   },
   {
    "id": "0016f8",
    "kind": "choice",
    "jp": "水をかける",
-   "en": ""
+   "en": "Splash her"
   },
   {
    "id": "001708",
    "kind": "choice",
    "jp": "無言でうなずく",
-   "en": ""
+   "en": "Nod silently"
   },
   {
    "id": "00171c",
    "kind": "choice",
    "jp": "励ます",
-   "en": ""
+   "en": "Cheer her up"
   }
  ]
 }

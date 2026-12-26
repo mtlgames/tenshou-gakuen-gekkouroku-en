@@ -5,19 +5,19 @@
    "id": "00015f",
    "kind": "title",
    "jp": "異変（都内・花見会場）",
-   "en": ""
+   "en": "Something Is Wrong (Tokyo, Blossom-Viewing Grounds)"
   },
   {
    "id": "00017e",
    "kind": "goal",
    "jp": "全天魔の排除",
-   "en": ""
+   "en": "Eliminate all tenma"
   },
   {
    "id": "000193",
    "kind": "goal",
    "jp": "%sの戦闘不能",
-   "en": ""
+   "en": "%s is down"
   }
  ]
 }

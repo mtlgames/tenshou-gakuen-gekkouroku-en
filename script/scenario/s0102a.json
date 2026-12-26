@@ -6,167 +6,167 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この時計塔、すげーだろ？[n]",
-   "en": ""
+   "en": "This clock tower's awesome, right?[n]"
   },
   {
    "id": "00004a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "無駄に高い、って[n]生徒の間でも評判だ。[n]",
-   "en": ""
+   "en": "All the students say so too: \"It's so tall, and[n]for no reason!\"[n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "新生月詠のシンボルとして[n]建てた……[n]",
-   "en": ""
+   "en": "It was built as the symbol of the reborn[n]Tsukuyomi...[n]"
   },
   {
    "id": "0000c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "と姫宮学長が言っていたけど、[n]それだけじゃない気もするんだ。[n]",
-   "en": ""
+   "en": "Or so Headmistress Himemiya says, but I have[n]a feeling there is more to it than that.[n]"
   },
   {
    "id": "000115",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もしかするとこれは、[n]",
-   "en": ""
+   "en": "It is quite possible that this[n]"
   },
   {
    "id": "000141",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "天魔の活動を封じ込めるための[n]建築物……[n]",
-   "en": ""
+   "en": "is a structure for containing the activity of[n]tenma...[n]"
   },
   {
    "id": "000180",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なのかもしれない。[n]",
-   "en": ""
+   "en": "That is my suspicion, at least.[n]"
   },
   {
    "id": "0001aa",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それなら学長が[n]金を惜しまなかったのもわかる。[n]",
-   "en": ""
+   "en": "It would explain why the headmistress spared[n]no expense.[n]"
   },
   {
    "id": "0001ef",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:3:じんぎちょう]神祇庁から助成金が出たんだろう。[n]",
-   "en": ""
+   "en": "The Divine Affairs Agency must have given[n]her a grant.[n]"
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そうでなければ、普通、[n]こんなもの建てない。[n]",
-   "en": ""
+   "en": "Otherwise, no one in their right mind would[n]build a thing like this.[n]"
   },
   {
    "id": "00027a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "推論でしかないけど。[n]",
-   "en": ""
+   "en": "Mere conjecture on my part, of course.[n]"
   },
   {
    "id": "0002a6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もしくは、何かの監視塔か…[n]",
-   "en": ""
+   "en": "Or else it's a watchtower of some[n]description...[n]"
   },
   {
    "id": "0002d8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほんとお前、[n]いちいちむずかしく考えるよな。[n]",
-   "en": ""
+   "en": "Dude, you seriously gotta overthink every[n]little thing, huh?[n]"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみが脳天気すぎるんだ。[n]",
-   "en": ""
+   "en": "It's you who are too carefree.[n]"
   },
   {
    "id": "00034b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "少しは脳味噌を働かせろ。[n]",
-   "en": ""
+   "en": "Put that brain of yours to work once in a[n]while.[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "甘やかしてるとそのうち[n]使い物にならなくなるぞ。[n]",
-   "en": ""
+   "en": "Keep pampering it and sooner or later it will[n]be of no use at all.[n]"
   },
   {
    "id": "0003c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・いや、[n]もうなってるのかもしれないけど。[n]",
-   "en": ""
+   "en": "...No, perhaps that has already happened.[n]"
   },
   {
    "id": "000405",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ひどいこと言うねぇ。[n]",
-   "en": ""
+   "en": "Ouch. That's harsh, man.[n]"
   },
   {
    "id": "000431",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "先に言ったのはきみだよ。[n]",
-   "en": ""
+   "en": "You started it, if you recall.[n]"
   },
   {
    "id": "000461",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、なんでもいいや。[n]",
-   "en": ""
+   "en": "Eh, whatever.[n]"
   },
   {
    "id": "00048d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれはこの塔、好きだよ。[n]でかいし、高いし。[n]",
-   "en": ""
+   "en": "I like this tower. It's big, it's tall, what's not[n]to love?[n]"
   },
   {
    "id": "0004d0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだ、これ、[n]実はてっぺんに上れるんだ。[n]",
-   "en": ""
+   "en": "Oh yeah! You can actually climb all the way[n]to the top of this thing.[n]"
   },
   {
    "id": "000511",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今度ヒマがあるとき上ろうぜ。[n]",
-   "en": ""
+   "en": "Let's go up there sometime when we're free,[n]'kay?[n]"
   },
   {
    "id": "000567",
    "kind": "place",
    "jp": "時計塔・前",
-   "en": ""
+   "en": "Clock Tower - Front"
   }
  ]
 }

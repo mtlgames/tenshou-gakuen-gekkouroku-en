@@ -6,216 +6,216 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、[c:610300]！[n]いいところに来たっ！[n]",
-   "en": ""
+   "en": "Oh, [c:610300]! Perfect timing![n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、あのね、携帯、[n]落としちゃったの。[n]",
-   "en": ""
+   "en": "Yeah, um, my phone... I dropped it.[n]"
   },
   {
    "id": "000092",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょうど電源切ってたから[n]コールも出来なくて・・[n]",
-   "en": ""
+   "en": "And I'd just turned it off, so I can't even call[n]it...[n]"
   },
   {
    "id": "0000d9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "公園のどこかで落としたと[n]思う。[n]",
-   "en": ""
+   "en": "I think I dropped it somewhere here in the[n]park.[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ね、一緒に探して？[n]",
-   "en": ""
+   "en": "Hey, help me look for it?[n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと・・[n]どこ探してるの？[n]",
-   "en": ""
+   "en": "Um... Where are you looking?[n]"
   },
   {
    "id": "00016f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなところにあるわけないでしょ？[n]真面目にやってよね。[n]",
-   "en": ""
+   "en": "It's obviously not going to be there, is it?[n]Take this seriously.[n]"
   },
   {
    "id": "0001be",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・どこ探してるの？[n]",
-   "en": ""
+   "en": "...Where are you looking?[n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あのねえ。[n]それ、セクハラ寸前だよ？[n]",
-   "en": ""
+   "en": "Listen, you. That's this close to sexual[n]harassment.[n]"
   },
   {
    "id": "000225",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほんとに落としたのっ！[n]どこ触ってるのよ、もう！[n]",
-   "en": ""
+   "en": "I really did drop it! Where do you think[n]you're touching!?[n]"
   },
   {
    "id": "00026c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんまりふざけてると、[n]わたし怒るよ！？[n]",
-   "en": ""
+   "en": "Keep fooling around and I'm going to get[n]mad, okay!?[n]"
   },
   {
    "id": "0002ab",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "きゃーーーーーっ！！[n]",
-   "en": ""
+   "en": "Eeeeeeeek!![n]"
   },
   {
    "id": "0002d7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ししし信じられないっ！[n]ななななにするのっ！？[n]",
-   "en": ""
+   "en": "I-I-I don't believe you! Wh-Wh-What are you[n]doing!?[n]"
   },
   {
    "id": "00031c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "携帯、まだ持ってるかと思った？[n]",
-   "en": ""
+   "en": "You thought I might still have it on me?[n]"
   },
   {
    "id": "000352",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "落としたのっ！[n]持ってないよ！[n]",
-   "en": ""
+   "en": "I dropped it! I don't have it![n]"
   },
   {
    "id": "000387",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やだ、もう、ほんと、[n]見損なったよ！[n]",
-   "en": ""
+   "en": "Ugh, I can't believe this. I really thought[n]better of you![n]"
   },
   {
    "id": "0003c2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "も、もういいよ、[n]わたし、帰る・・！[n]",
-   "en": ""
+   "en": "J-Just forget it. I'm going home...![n]"
   },
   {
    "id": "0003fd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、あった！[n]ありがと、[c:610300]！[n]",
-   "en": ""
+   "en": "Oh, there it is! Thanks,[n][c:610300]![n]"
   },
   {
    "id": "000434",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なかなか役に立つじゃない。[n]見直したよ。[n]",
-   "en": ""
+   "en": "You're pretty useful after all. I take back what[n]I thought about you.[n]"
   },
   {
    "id": "000473",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "これ、わたしからのお礼。[n]受け取って。[n]",
-   "en": ""
+   "en": "Here, this is from me, to say thanks. Take it.[n]"
   },
   {
    "id": "0004b0",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『氷雨の首飾り』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Icy Rain Necklace.[n]"
   },
   {
    "id": "0004e6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほんと、ありがと。[n]期末試験も協力するよ。[n]",
-   "en": ""
+   "en": "Really, thank you. I'll help you out with the[n]finals, too.[n]"
   },
   {
    "id": "000527",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、一緒にがんばろうね。[n]",
-   "en": ""
+   "en": "Yeah. Let's both do our best.[n]"
   },
   {
    "id": "000559",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "見つからないね・・[n]",
-   "en": ""
+   "en": "It's not turning up...[n]"
   },
   {
    "id": "000583",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ひょっとして公園に来る前に[n]落としたのかな・・[n]",
-   "en": ""
+   "en": "Maybe I dropped it before I even got to the[n]park...[n]"
   },
   {
    "id": "0005c8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だとしたら絶望的。[n]あーあ・・ついてないなあ・・[n]",
-   "en": ""
+   "en": "If so, it's hopeless. Haaah... Just my luck...[n]"
   },
   {
    "id": "00060f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "日も落ちてきたし・・[n]あきらめるよ。[n]",
-   "en": ""
+   "en": "It's getting dark, too... I'll give up.[n]"
   },
   {
    "id": "00064a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、交番には聞いてみる。[n]",
-   "en": ""
+   "en": "Yeah, I'll go ask at the police box.[n]"
   },
   {
    "id": "00067c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "出てくるといいけど・・[n]・・・ショックだなあ。[n]",
-   "en": ""
+   "en": "I hope someone hands it in... This really gets[n]me down.[n]"
   },
   {
    "id": "0006c1",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『月光コイン』１枚手に入れた[n]",
-   "en": ""
+   "en": "Obtained 1 Moonlight Coin.[n]"
   },
   {
    "id": "00070b",
    "kind": "place",
    "jp": "麻布公園",
-   "en": ""
+   "en": "Azabu Park"
   }
  ]
 }
