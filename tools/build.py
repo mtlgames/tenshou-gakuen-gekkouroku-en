@@ -3,7 +3,8 @@
 usage: python -X utf8 tools/build.py      # -> build/gekkouroku_en.iso
 
 build() with nothing to replace gives the original byte for byte (tests/test_build.py). Run as a program it puts in the
-English of script/, the English font (tools/font.py) and the engine patch (tools/exe.py)."""
+English of script/, the English font (tools/font.py), the engine patch (tools/exe.py) and the pictures and movies of gfx/
+(tools/gfx.py, tools/movies.py), then reads the disc back."""
 import os
 import shutil
 import subprocess
@@ -16,6 +17,9 @@ import check_rom
 import exe
 import extract
 import font
+import gfx
+import iso9660
+import movies
 import width_gate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,6 +50,45 @@ def build(work, out, replace=None, elf=None):
     subprocess.run([MKPS2ISO / "mkps2iso.exe", "-q", "-y", "-o", out.resolve(), xml], check=True)
 
 
+def same(a, b, size):
+    """Do the next size bytes of two files agree?"""
+    while size:
+        n = min(size, 1 << 24)
+        if a.read(n) != b.read(n):
+            return False
+        size -= n
+    return True
+
+
+def verify(out, replace, elf):
+    """Reads the built disc back: every file and archive entry is the original's, except those in replace and the
+    executable, which are exactly what was asked for."""
+    with open(arc.ISO, "rb") as a, open(out, "rb") as b:
+        old, new = ({path: (lba, size) for path, lba, size, _ in iso9660.listing(f)} for f in (a, b))
+        assert old.keys() == new.keys(), f"files differ: {sorted(old.keys() ^ new.keys())}"
+        perm = arc.permutation(a)
+        for path, (lba, size) in old.items():
+            there, there_size = new[path]
+            name = path[1:].lower().removesuffix(".bin")
+            if replace.get(name):
+                was, got = arc.entries(arc.header(a, lba, perm)), arc.entries(arc.header(b, there, perm))
+                assert [e[0] for e in was] == [e[0] for e in got], f"{path}: names differ"
+                assert replace[name].keys() <= {e[0] for e in was}, f"{path}: {replace[name].keys() - {e[0] for e in was}}"
+                for e, f in zip(was, got):
+                    want = replace[name].get(e[0])
+                    want = arc.read(a, lba, e, perm) if want is None else want
+                    assert arc.read(b, there, f, perm) == want, f"{path} {e[0]} is not what was meant"
+                continue
+            a.seek(lba * 2048)
+            b.seek(there * 2048)
+            if elf and name == exe.NAME:
+                assert b.read(there_size) == elf, f"{path} is not what was meant"
+            else:
+                assert size == there_size and same(a, b, size), f"{path} is not the original's"
+    print("verified: " + ", ".join(f"{len(v)} entries of {k}.bin" for k, v in replace.items()) + f" and {exe.NAME} changed, "
+          "nothing else")
+
+
 def rebuilt(name, data, texts):
     return extract.rebuild(extract.classify(name)[0], data, texts)
 
@@ -74,5 +117,9 @@ def script_texts():
 
 
 if __name__ == "__main__":
-    build(WORK, OUT, *english(script_texts(), WORK))
+    changed, elf = english(script_texts(), WORK)
+    changed["out"] |= gfx.patches(changed["out"])
+    changed["movie"] = movies.made()
+    build(WORK, OUT, changed, elf)
+    verify(OUT, changed, elf)
     print(f"built {OUT.relative_to(ROOT)}")

@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、じゃあ、光の元気の出る方法を[n]教えてあげようか。[n]",
-   "en": "Okay, okay, then how about Hikaru teaches[n]you her secret for getting energized?[n]"
+   "en": "Okay, okay, then you wanna know Hikaru's[n]secret for getting energized?[n]"
   },
   {
    "id": "000353",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "おはよう。[n]朝から騒がしいわね。[n]",
-   "en": "Morning. You're all noisy first thing, aren't[n]you?[n]"
+   "en": "Morning. Do you have to be this loud first[n]thing?[n]"
   },
   {
    "id": "0003bc",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だからねぇー、手作り実験してみたの。[n]これが結構うまくいってねー[n]",
-   "en": "Sooo, I did a little homemade experiment![n]And it turned out pretty darn good![n]"
+   "en": "Sooo, I did an experiment and tried making[n]some myself! And it turned out pretty darn[n]good![n]"
   },
   {
    "id": "000534",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お？めずらしく、付き合いがいいね。[n]",
-   "en": "Ooh? You're awfully game today. That's rare.[n]"
+   "en": "Ooh? You're actually up for it? That's rare,[n]dude.[n]"
   },
   {
    "id": "00083f",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "嫌な予感だな。[n]",
-   "en": "Now that's a bad feeling.[n]"
+   "en": "Dude, that sounds like a bad omen.[n]"
   },
   {
    "id": "00090b",

@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちわーーっす。[n]総代さん、います？[n]",
-   "en": "Heyyy, afternoon! Is President-san in?[n]"
+   "en": "Afternoooon! Is President-san in?[n]"
   },
   {
    "id": "00005d",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "結局、行方知れずみたいです。[n]追跡は続けるようですが、[n]",
-   "en": ""
+   "en": "In the end, it seems his whereabouts are[n]unknown. They intend to continue the[n]pursuit,[n]"
   },
   {
    "id": "000116",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、まぁ・・そうっすね。[n]ところで、あの小さいのどこにいます？[n]",
-   "en": "Oh, well... I guess not, yeah. By the way,[n]where's the little guy?[n]"
+   "en": "Oh, well... Yeah, guess you don't, ma'am. By[n]the way, where's the little guy?[n]"
   },
   {
    "id": "000295",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうっすか。じゃあ、行ってみますわ。[n]",
-   "en": "Oh yeah? Guess I'll go check on him, then.[n]"
+   "en": "Gotcha, ma'am. Guess I'll go check on him,[n]then.[n]"
   },
   {
    "id": "0003af",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": "Do you see the article in this magazine?[n]"
+   "en": "Look at this article in the magazine. Do you[n]see?[n]"
   },
   {
    "id": "0009ea",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うんうん、[c:610900]を執行部に[n]入れて正解だったわ。[n]",
-   "en": "Yes, yes, bringing [c:610900] into[n]the Committee was the right decision.[n]"
+   "en": "Yes, yes, I was right to bring you into the[n]Committee, [c:610900].[n]"
   },
   {
    "id": "000bb0",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": "Do you see the article in this magazine?[n]"
+   "en": "Look at this article in the magazine. Do you[n]see?[n]"
   },
   {
    "id": "000c14",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": "Do you see the article in this magazine?[n]"
+   "en": "Look at this article in the magazine. Do you[n]see?[n]"
   },
   {
    "id": "000e45",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この雑誌の記事みて、わかる？[n]",
-   "en": "Do you see the article in this magazine?[n]"
+   "en": "Look at this article in the magazine. Do you[n]see?[n]"
   },
   {
    "id": "001026",

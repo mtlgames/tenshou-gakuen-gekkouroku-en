@@ -5,97 +5,97 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]①戦闘条件[n]",
-   "en": ""
+   "en": "Briefing Screen (Info)[n]1. Battle Conditions[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "jp": "勝利及び敗北条件を表しています[n]敗北条件を満たしてしまうと[n]",
-   "en": ""
+   "en": "Shows the conditions for victory and defeat. If[n]a defeat condition is met,[n]"
   },
   {
    "id": "00009f",
    "kind": "dlg",
    "jp": "ほとんどの状況において、[n]ゲームオーバーになります[n]",
-   "en": ""
+   "en": "it means game over in most situations.[n]"
   },
   {
    "id": "0000e1",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]②部隊長ステータス[n]",
-   "en": ""
+   "en": "Briefing Screen (Info)[n]2. Squad Leader Stats[n]"
   },
   {
    "id": "000116",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000131",
    "kind": "dlg",
    "jp": "簡易戦闘マップで選択した敵部隊の、[n]部隊長ステータスを表しています[n]",
-   "en": ""
+   "en": "Shows the stats of the leader of the enemy[n]squad selected on the simple battle map.[n]"
   },
   {
    "id": "000183",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]③部隊員ステータス[n]",
-   "en": ""
+   "en": "Briefing Screen (Info)[n]3. Squad Member Stats[n]"
   },
   {
    "id": "0001b8",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "0001d3",
    "kind": "dlg",
    "jp": "簡易戦闘マップで選択した敵部隊の、[n]部隊員ステータスを表しています[n]",
-   "en": ""
+   "en": "Shows the stats of the members of the enemy[n]squad selected on the simple battle map.[n]"
   },
   {
    "id": "000225",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]④簡易戦闘マップ[n]",
-   "en": ""
+   "en": "Briefing Screen (Info)[n]4. Simple Battle Map[n]"
   },
   {
    "id": "000258",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]敵部隊選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select enemy squad[n]"
   },
   {
    "id": "000291",
    "kind": "dlg",
    "jp": "戦闘マップを縮小した[n]簡易戦闘マップです[n]",
-   "en": ""
+   "en": "The simple battle map is a scaled-down view[n]of the battlefield.[n]"
   },
   {
    "id": "0002c6",
    "kind": "dlg",
    "jp": "敵の配置や敵のパラメータを[n]確認することができます[n]",
-   "en": ""
+   "en": "Here you can check the enemies' positions[n]and stats.[n]"
   },
   {
    "id": "000327",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "000645",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "00066d",

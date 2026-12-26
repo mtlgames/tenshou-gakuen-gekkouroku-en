@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・・・うぅ・・・[n]",
-   "en": "......Nnh...[n]"
+   "en": "...Nnh...[n]"
   },
   {
    "id": "0003e6",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "容態はどうなのですか？[n]",
-   "en": "How is her condition?[n]"
+   "en": "How is she faring?[n]"
   },
   {
    "id": "00043c",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・・・うぅ・・・[n]",
-   "en": "......Nnh...[n]"
+   "en": "...Nnh...[n]"
   },
   {
    "id": "00063a",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・握っててください。[n]",
-   "en": "...Please keep holding it.[n]"
+   "en": "...Please keep holding my hand.[n]"
   },
   {
    "id": "0007b7",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "容態はどうなのですか？[n]",
-   "en": "How is her condition?[n]"
+   "en": "How is she faring?[n]"
   },
   {
    "id": "000889",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "[c:610900]が満足するまで[n]看護してから休みます。[n]",
-   "en": "I'll rest once [c:610900] is[n]satisfied that she has been looked after.[n]"
+   "en": "We will stay and nurse her until[n][c:610900] is satisfied, and then[n]rest.[n]"
   },
   {
    "id": "000a91",

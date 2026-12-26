@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、待たせたな。[n]ちょっとそこのショーを・・・あれ？[n]",
-   "en": "Ho, I have returned! There's a show over[n]there we should... Huh?[n]"
+   "en": "Ho, I have returned! I stopped to watch the[n]show over there, and... Huh?[n]"
   },
   {
    "id": "00050b",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あなたがもう少し頼りがいのある男に[n]なったらね。[n]",
-   "en": "Once you've become a man a girl can rely on[n]a bit more.[n]"
+   "en": "Once you've grown into a man I can lean on a[n]little.[n]"
   },
   {
    "id": "000764",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、かわいい表情が撮れたわ。[n]宝物にしましょうか。[n]",
-   "en": "Fufu, I got a picture of such a cute expression.[n]Shall I treasure it?[n]"
+   "en": "Fufu, what a cute face I got on camera. I think[n]I'll treasure this one.[n]"
   },
   {
    "id": "0007e1",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、そんなに残念そうな顔して。[n]そういうのもかわいいかな。[n]",
-   "en": "Oh my, what a disappointed face. I suppose[n]that's cute too, in its way.[n]"
+   "en": "Oh my, don't look so disappointed. Though I[n]suppose that's cute too, in its way.[n]"
   },
   {
    "id": "0009cd",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あなたがもう少し頼りがいのある男に[n]なったらね。[n]",
-   "en": "Once you've become a man a girl can rely on[n]a bit more.[n]"
+   "en": "Once you've grown into a man I can lean on a[n]little.[n]"
   },
   {
    "id": "000aa1",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "男の子にはね。[n]",
-   "en": "If you're a boy, that is.[n]"
+   "en": "Boys especially.[n]"
   },
   {
    "id": "000b6a",
@@ -391,14 +391,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしたちが守るもの。[n]",
-   "en": "They're what we protect.[n]"
+   "en": "They're the ones we protect.[n]"
   },
   {
    "id": "000d18",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "命をかける価値ある輝きを持ったものが[n]あそこにはいっぱいあふれている。[n]",
-   "en": "That place is overflowing with things that[n]shine, things worth staking your life on.[n]"
+   "en": "There's so much down there that shines, so[n]much that's worth staking your life on.[n]"
   },
   {
    "id": "000d75",
@@ -419,14 +419,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まさかやっぱりアイツが目当てなの[n]かしら？[n]",
-   "en": "Don't tell me he's the one you're after, after[n]all?[n]"
+   "en": "Don't tell me he's the one you were after all[n]along?[n]"
   },
   {
    "id": "000e1f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、待たせたな。[n]悪い悪い。[n]",
-   "en": "Ho, I have returned! My apologies.[n]"
+   "en": "Ho, I have returned! Sorry, sorry![n]"
   },
   {
    "id": "000e54",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ははは、まぁ飲み物はおれのオゴリだ。[n]それで許してくれ。[n]",
-   "en": "Hahaha! Well, the drinks are on me. Forgive[n]me on that account![n]"
+   "en": "Hahaha! Well, the drinks are on me. Let that[n]buy your forgiveness![n]"
   },
   {
    "id": "000f51",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お、もうちょっとこっちのアングルから[n]見た方がいいかな。[n]",
-   "en": "Oh, perhaps it would look better from an[n]angle a little more over here...[n]"
+   "en": "Oh, perhaps I'd get a better view from this[n]angle over here...[n]"
   },
   {
    "id": "001159",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大丈夫だったら、[n]そこから手を離して頂戴ね。[n]",
-   "en": "If you're all right, then kindly take your hand[n]off there.[n]"
+   "en": "If you're all right, then kindly move that hand[n]of yours.[n]"
   },
   {
    "id": "001286",

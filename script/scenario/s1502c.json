@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さて、参考までに[n]お二方がもらってうれしいプレゼントを[n]",
-   "en": "Okay, just for reference, let's hear what kinda[n]presents...[n]"
+   "en": "Okay, just outta curiosity, let's hear what[n]kinda presents...[n]"
   },
   {
    "id": "000143",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "参考だ、参考。[n]買うかどうかは期待するな。[n]",
-   "en": "For reference, I said, for reference! Don't get[n]your hopes up about the buying part.[n]"
+   "en": "Just curious, I said, just curious! Don't get[n]your hopes up about the buying part.[n]"
   },
   {
    "id": "0001da",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "最近、部屋のベランダに良く猫が[n]来るようになってね。[n]",
-   "en": "Lately there's a cat that keeps coming by the[n]balcony of my room.[n]"
+   "en": "Lately there's a cat that keeps visiting my[n]balcony.[n]"
   },
   {
    "id": "000249",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒が欲しがってたやつだな。[n]",
-   "en": "That's what Rio was wanting, huh?[n]"
+   "en": "That's what Rio said she wanted, huh?[n]"
   },
   {
    "id": "00053b",

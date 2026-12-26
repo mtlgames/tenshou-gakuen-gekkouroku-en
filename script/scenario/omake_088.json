@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まぁまぁ、[n]勝負は時の運よ。[n]",
-   "en": "Now, now. Victory is all in the luck of the[n]day.[n]"
+   "en": "Now, now. Sometimes it just comes down to[n]luck.[n]"
   },
   {
    "id": "00023c",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "必要であれば、その立場さえも[n]踏み越えることができる。[n]",
-   "en": "If need be, you are able to step beyond even[n]your own position.[n]"
+   "en": "If need be, you are able to go beyond even the[n]bounds of your office.[n]"
   },
   {
    "id": "000a25",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "古来より、人は自らに[r:1:あだ]徒なす存在を[n]荒神、鬼、魔として恐れた。[n]",
-   "en": "Since ancient times, people have feared[n]whatever did them harm as wild gods, oni and[n]demons.[n]"
+   "en": "Since ancient times, people have feared the[n]beings that did them harm, calling them wild[n]gods, oni and demons.[n]"
   },
   {
    "id": "000cc9",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・・・・・・・・・・・・・[n]",
-   "en": "......[n]"
+   "en": "...[n]"
   },
   {
    "id": "000e60",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "それに、君自身は神祇庁の考えに[n]同意しているとは見えないけどね。[n]",
-   "en": "Besides, you don't strike me as someone who[n]agrees with the Agency's position yourself.[n]"
+   "en": "Besides, you yourself don't strike me as[n]someone who agrees with the Agency.[n]"
   },
   {
    "id": "000f89",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれが目を覚ました時には、あの戦いは[n]すでに終わり月日が流れていた。[n]",
-   "en": "By the time I awoke, that battle was already[n]over, and months and years had gone by.[n]"
+   "en": "By the time I awoke, that battle was already[n]over, and time had moved on.[n]"
   },
   {
    "id": "0010ee",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "君にもその手助けをしてほしい。[n]",
-   "en": "I would like you to lend us your help as well.[n]"
+   "en": "I would like you to lend a hand as well.[n]"
   },
   {
    "id": "0011ac",

@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "御神、あんた本当に良いの？[n]今度、暴走したらあんたの命・・・[n]",
-   "en": "Mikami, are you really okay with this? If you[n]go berserk again, your life will be...[n]"
+   "en": "Mikami, are you really okay with this? If you[n]go berserk again, it could cost you your life...[n]"
   },
   {
    "id": "0000ff",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "大丈夫や。[n]ちゃんと考えてるって。[n]",
-   "en": "I'll be fine. I've thought it all through.[n]"
+   "en": "I'll be fine, don'tcha worry. I've got it all[n]figured out.[n]"
   },
   {
    "id": "000138",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんや、性格悪くなってないか？[n]",
-   "en": "Say, ain't your temper gotten worse?[n]"
+   "en": "Say, ain't you gotten even nastier?[n]"
   },
   {
    "id": "000347",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "そっちの方が効率的やろ。[n]",
-   "en": "That'd be more efficient, wouldn't it?[n]"
+   "en": "More efficient that way, ain't it?[n]"
   },
   {
    "id": "00049b",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "南宮くん、どうしてここに？[n]君は郷に待機と・・・[n]",
-   "en": "Nanguu-kun, what are you doing here? I told[n]you to stand by in the village...[n]"
+   "en": "Nanguu-kun, what are you doing here? You[n]were supposed to stand by in the village...[n]"
   },
   {
    "id": "000a1c",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "右に同じく。[n]",
-   "en": "Likewise, as the one to my right.[n]"
+   "en": "I echo the one on my right.[n]"
   },
   {
    "id": "000a75",
@@ -384,14 +384,14 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "彼女たちは、中にいるであろう月詠の[n]生徒さんや同じ執行部の[c:611100]と[n]",
-   "en": "With the Tsukuyomi students who must be[n]inside, and [c:611100] of their[n]own Committee,[n]"
+   "en": "To the Tsukuyomi students who must be[n]inside, and to [c:611100], their[n]fellow Committee member,[n]"
   },
   {
    "id": "000dc8",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "最も繋がりが強いはずですし[n]",
-   "en": "they should have the strongest ties of anyone.[n]"
+   "en": "their ties should be stronger than anyone[n]else's.[n]"
   },
   {
    "id": "000dfa",
@@ -461,14 +461,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "右と左に同じです。[n]",
-   "en": "Likewise, as the ones to my right and left.[n]"
+   "en": "I echo the ones on my right and on my left.[n]"
   },
   {
    "id": "001086",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたしの剣は、人を守るための剣です。[n]",
-   "en": "My sword is a sword for protecting people.[n]"
+   "en": "My sword is for protecting people.[n]"
   },
   {
    "id": "0010c2",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ただし、僕も一緒に行きます。[n]４人までなら大丈夫ですね、紫上さん。[n]",
-   "en": "On one condition: I'm coming with you. Up to[n]four people will be fine, won't it,[n]Shinokami-san?[n]"
+   "en": "On one condition: I'm coming with you. Up to[n]four people should be fine, shouldn't they,[n]Shinokami-san?[n]"
   },
   {
    "id": "001171",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・・・・・わかった。[n]",
-   "en": ".....Understood.[n]"
+   "en": "...Understood.[n]"
   },
   {
    "id": "001344",

@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だが、このままヤツらが静かにしている[n]とは思えない。[n]",
-   "en": "They won't stay quiet for long. I don't buy it.[n]"
+   "en": "But I can't see them staying quiet for long.[n]"
   },
   {
    "id": "000243",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "意識を取り戻した生徒に手伝って[n]もらい、体育館に移動させました。[n]",
-   "en": "...the ones who woke up lent us a hand, and[n]we've moved everyone to the gymnasium.[n]"
+   "en": "...with help from the ones who woke up,[n]we've moved them to the gymnasium.[n]"
   },
   {
    "id": "000338",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "意識を失っているのは、あの壁の影響[n]ですかね？[n]",
-   "en": "Do you suppose it is that wall that has made[n]them lose consciousness?[n]"
+   "en": "Do you suppose that wall is what made them[n]lose consciousness?[n]"
   },
   {
    "id": "000429",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "月詠の生徒の多くは、[n]験力の発現はしていなくても、[n]",
-   "en": "Most of the kids at Tsukuyomi may not have[n]awakened to gen power...[n]"
+   "en": "Most of the kids at Tsukuyomi were brought[n]here because they've got the potential for gen[n]power...[n]"
   },
   {
    "id": "0005a1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "多かれ少なかれ、その素質を持った[n]人間が集められている。[n]",
-   "en": "...but we've gathered them here because[n]they've all got the potential, some more than[n]others.[n]"
+   "en": "...some more than others, even if it hasn't[n]awakened yet.[n]"
   },
   {
    "id": "0005f0",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "レトルト温めただけなんで、味の方は…[n]",
-   "en": "I only heated up some ready meals, so I can't[n]promise much for the taste...[n]"
+   "en": "I only heated up some instant meals, so I can't[n]promise they'll taste all that great...[n]"
   },
   {
    "id": "0007ce",
@@ -377,14 +377,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "休憩を取ったら、魔術用の[r:2:しょくばい]触媒を揃えて[n]おきたいな。[n]",
-   "en": "Once I have rested, I should like to restock[n]the catalysts for my magic.[n]"
+   "en": "Once I have rested, I would like to restock the[n]catalysts for my magic.[n]"
   },
   {
    "id": "000e46",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あれだけ連戦になると、すぐにタネ切れ[n]になる。[n]",
-   "en": "With that many battles in a row, one runs out[n]of tricks in no time.[n]"
+   "en": "With that many battles in a row, I run out of[n]tricks in no time.[n]"
   },
   {
    "id": "000e8b",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの、結崎くん、スゴイ勢いで[n]ご飯食べたら、もう寝ちゃってます。[n]",
-   "en": "Um, Yuuzaki-kun wolfed down his food at an[n]incredible speed, and now he's already asleep.[n]"
+   "en": "Um, Yuuzaki-kun wolfed down his food, and[n]now he's already asleep.[n]"
   },
   {
    "id": "000f6a",

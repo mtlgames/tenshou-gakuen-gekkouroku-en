@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "また、いきなり宴会じゃないですよね。[n]",
-   "en": "It's not another party out of nowhere, is it?[n]"
+   "en": "You're not springing another party on us, are[n]you?[n]"
   },
   {
    "id": "0000c5",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それはいいや、海ですか？山ですか？[n]",
-   "en": "Now you're talking! Is it the sea? The[n]mountains?[n]"
+   "en": "Now you're talking! So is it the beach? The[n]mountains?[n]"
   },
   {
    "id": "000162",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、ロケーションは決めてある。[n]それにこの合宿は撮影旅行でもある。[n]",
-   "en": "Ah, the location has already been decided![n]For this camp is also a shooting trip![n]"
+   "en": "Ah, I have already settled on the location![n]What's more, this camp doubles as a film[n]shoot![n]"
   },
   {
    "id": "000244",
@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "参加人数はわたしたち５人と、[n]水守先生ですか？[n]",
-   "en": "So the people going are the five of us, plus[n]Mizumori-sensei?[n]"
+   "en": "So is it the five of us, plus Mizumori-sensei?[n]"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それじゃあ、役者が足りなくなりそう[n]だからな。[n]",
-   "en": "With that, I fear we would run short of actors.[n]"
+   "en": "If that were all, I fear we would run short of[n]actors.[n]"
   },
   {
    "id": "000360",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒はあれで、頼まれたら弱いとこも[n]あるから大丈夫かなぁ。[n]",
-   "en": "...and Rio's got a soft spot when somebody[n]begs her, believe it or not, so she'll prob'ly be[n]fine.[n]"
+   "en": "...and Rio's got a hard time saying no when[n]you ask her a favor, believe it or not, so she'll[n]prob'ly come, too.[n]"
   },
   {
    "id": "0005a1",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いっつも映画のことしか[n]言ってないのに。[n]",
-   "en": "When all he ever talks about is films.[n]"
+   "en": "All he ever talks about is films, after all.[n]"
   },
   {
    "id": "0008c3",
@@ -279,14 +279,14 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "調査した８箇所。[n]そのうちの一つが破られとった[n]",
-   "en": "...and we checked eight of 'em. One of those[n]had been broken.[n]"
+   "en": "...and we checked eight of 'em. One had its[n]seal broken.[n]"
   },
   {
    "id": "0009d5",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイの割り当て分は問題なしやったけど[n]操の方の一つが破られてたんや。[n]",
-   "en": "The ones in my share were all fine, but one of[n]Misao's had been busted open.[n]"
+   "en": "All the ones I checked were fine, but one of[n]Misao's had been busted open.[n]"
   },
   {
    "id": "000a30",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "え？ワイ、出張やったから・・・[n]",
-   "en": "Huh? But I was away on business...[n]"
+   "en": "Huh? But I was outta town on business...[n]"
   },
   {
    "id": "000d50",

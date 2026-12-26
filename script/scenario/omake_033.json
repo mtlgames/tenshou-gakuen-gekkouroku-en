@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "夕ちゃん、女の子です。[n]",
-   "en": "Yuu-chan is a girl, senpai.[n]"
+   "en": "Um, Yuu-chan is a girl.[n]"
   },
   {
    "id": "0003ce",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "出た。三連ツッコミ。[n]",
-   "en": "There it is. The triple comeback.[n]"
+   "en": "There it is. The triple smackdown.[n]"
   },
   {
    "id": "000428",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんな大した話でもなくて・・・[n]でも一度、聞いておきたいの。[n]",
-   "en": "It's not that big a deal or anything... But I[n]want to ask you, just once.[n]"
+   "en": "It's not that big a deal or anything... But[n]there's something I've been wanting to ask[n]you.[n]"
   },
   {
    "id": "00099a",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ＳＧコースの学課があったあとって、[n]ケガしてることが多くない？[n]",
-   "en": "Don't you get hurt an awful lot after your SG[n]classes?[n]"
+   "en": "You come back from your SG classes hurt an[n]awful lot, don't you?[n]"
   },
   {
    "id": "000a6a",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん。[n]",
-   "en": "....Mm.[n]"
+   "en": "...Mm.[n]"
   },
   {
    "id": "000b7a",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・それ、どういう意味？[n]",
-   "en": "....What's that supposed to mean?[n]"
+   "en": "...What do you mean by that?[n]"
   },
   {
    "id": "000d3a",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・ごめん。[n][r:2:せんさく]詮索するつもりはないの。[n]",
-   "en": "....Sorry. I don't mean to pry.[n]"
+   "en": "...Sorry. I don't mean to pry.[n]"
   },
   {
    "id": "000dff",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、ごめん、[n]心配しすぎたみたい。[n]",
-   "en": "....Mm, sorry. I guess I was worrying too[n]much.[n]"
+   "en": "...Mm, sorry. I guess I was worrying too much.[n]"
   },
   {
    "id": "000e7d",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・ごめん。[n][r:2:せんさく]詮索するつもりはないの。[n]",
-   "en": "....Sorry. I don't mean to pry.[n]"
+   "en": "...Sorry. I don't mean to pry.[n]"
   },
   {
    "id": "000f0e",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、ごめん、[n]心配しすぎたみたい。[n]",
-   "en": "....Mm, sorry. I guess I was worrying too[n]much.[n]"
+   "en": "...Mm, sorry. I guess I was worrying too much.[n]"
   },
   {
    "id": "000f8c",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・ごめん。[n][r:2:せんさく]詮索するつもりはないの。[n]",
-   "en": "....Sorry. I don't mean to pry.[n]"
+   "en": "...Sorry. I don't mean to pry.[n]"
   },
   {
    "id": "00101d",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、ごめん、[n]",
-   "en": "....Mm, sorry.[n]"
+   "en": "...Mm, sorry.[n]"
   },
   {
    "id": "001085",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・ごめん。[n][r:2:せんさく]詮索するつもりはないの。[n]",
-   "en": "....Sorry. I don't mean to pry.[n]"
+   "en": "...Sorry. I don't mean to pry.[n]"
   },
   {
    "id": "00112a",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、ごめん、[n]心配しすぎたみたい。[n]",
-   "en": "....Mm, sorry. I guess I was worrying too[n]much.[n]"
+   "en": "...Mm, sorry. I guess I was worrying too much.[n]"
   },
   {
    "id": "0011a7",
@@ -580,7 +580,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "バカみたいだけど、わたし、[n]一人でそんなこと思って、[n]",
-   "en": "It's silly, I know, but I think about it all by[n]myself[n]"
+   "en": "It's silly, I know, but sometimes I sit there[n]dwelling on it all alone[n]"
   },
   {
    "id": "0012b3",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・婆や・・餅を吐け・・・[n]",
-   "en": "...Nanny... Spit out the rice cake...[n]"
+   "en": "...Nanny... Spit out the mochi...[n]"
   },
   {
    "id": "001461",
@@ -727,7 +727,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・[n]・・・私、手品なんかしないよ。[n]",
-   "en": "........ ...I don't do magic tricks, you know.[n]"
+   "en": "...[n]...I don't do magic tricks, you know.[n]"
   },
   {
    "id": "001736",
@@ -860,7 +860,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・むにゃ。[n]",
-   "en": "....Mmnh.[n]"
+   "en": "...Mmnh.[n]"
   },
   {
    "id": "001bab",
@@ -873,19 +873,19 @@
    "id": "001c84",
    "kind": "choice",
    "jp": "みんなの寝言だけ聞く",
-   "en": ""
+   "en": "Just listen to them talk in their sleep"
   },
   {
    "id": "001ca3",
    "kind": "choice",
    "jp": "由紀と話す",
-   "en": ""
+   "en": "Talk to Yuki"
   },
   {
    "id": "001cb8",
    "kind": "choice",
    "jp": "理緒と話す",
-   "en": ""
+   "en": "Talk to Rio"
   }
  ]
 }

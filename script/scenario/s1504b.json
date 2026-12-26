@@ -188,14 +188,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あとジュースは外の[n]自販機で買ってから持ち込む人。[n]",
-   "en": "And the type who gets her juice from a[n]vending machine outside and sneaks it in.[n]"
+   "en": "And the type who buys her juice from a[n]vending machine outside and brings it in.[n]"
   },
   {
    "id": "0005df",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "準備ＯＫ？[n]じゃ、観よう。[n]",
-   "en": "All set? Then let's go watch.[n]"
+   "en": "All set? Okay, let's watch.[n]"
   },
   {
    "id": "000610",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、じゃあ、今日はこれで。[n]",
-   "en": "Yeah, so I'll get going for today.[n]"
+   "en": "Yeah, I should get going.[n]"
   },
   {
    "id": "0007e6",

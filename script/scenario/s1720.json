@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
+   "en": "I know we're on watch, but when there's this[n]much nothing going on, it makes you sleeepy.[n]"
   },
   {
    "id": "0000a9",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、まぁ学長に[n]『あんたならなんとかなるでしょう』[n]",
-   "en": "Indeed! The headmistress took one look at me[n]and said, \"You'll manage somehow, won't[n]you?\"[n]"
+   "en": "Indeed! The headmistress told me, 'You'll[n]manage somehow, won't you?'[n]"
   },
   {
    "id": "0002f0",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "元の世界に戻ったら、これをネタに[n]一本フィルムを撮ってみるか。[n]",
-   "en": "When we get back to the real world, maybe[n]I'll shoot a film out of this material![n]"
+   "en": "When we get back to the real world, perhaps[n]I'll turn all this into a film![n]"
   },
   {
    "id": "00069e",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あの化け物との戦いに勝ったら、[n]その気持ちに応えてやる。[n]",
-   "en": "Win your battle against those monsters, and I[n]shall answer those feelings![n]"
+   "en": "Win your battle against those monsters, and I[n]shall return your feelings![n]"
   },
   {
    "id": "000987",

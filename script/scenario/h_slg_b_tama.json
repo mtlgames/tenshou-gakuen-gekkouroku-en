@@ -5,103 +5,103 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－魂神[n]①魂神詳細[n]",
-   "en": ""
+   "en": "Briefing Screen (Tamagami)[n]1. Tamagami Details[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]Ｌ１ボタン⇔Ｒ１ボタン：キャラ選択[n]",
-   "en": ""
+   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "000076",
    "kind": "dlg",
    "jp": "魂神の名前や解説を[n]表わしています[n]",
-   "en": ""
+   "en": "Shows the tamagami's name and description.[n]"
   },
   {
    "id": "0000a8",
    "kind": "dlg",
    "jp": "ブリーフィング－魂神[n]②コマンド技詳細[n]",
-   "en": ""
+   "en": "Briefing Screen (Tamagami)[n]2. Manual Skill Details[n]"
   },
   {
    "id": "0000db",
    "kind": "dlg",
    "jp": "【操作】[n]Ｌ１ボタン⇔Ｒ１ボタン：キャラ選択[n]",
-   "en": ""
+   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "000114",
    "kind": "dlg",
    "jp": "プレイヤーが技コマンドから、任意で[n]選択して発動する、魂神技の詳細です[n]",
-   "en": ""
+   "en": "Shows the details of the tamagami skill that[n]you activate yourself with the Skill command.[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "jp": "技説明文内のコ／自とは、[n]",
-   "en": ""
+   "en": "In a skill's description, Manual and Auto[n]mean:[n]"
   },
   {
    "id": "00018d",
    "kind": "dlg",
    "jp": "コ：コマンド技　自：自動発動技[n]を表わしています[n]",
-   "en": ""
+   "en": "Manual: a skill used by command[n]Auto: a skill that triggers by itself[n]"
   },
   {
    "id": "0001cd",
    "kind": "dlg",
    "jp": "ブリーフィング－魂神[n]③自動発動技詳細[n]",
-   "en": ""
+   "en": "Briefing Screen (Tamagami)[n]3. Auto Skill Details[n]"
   },
   {
    "id": "000200",
    "kind": "dlg",
    "jp": "【操作】[n]Ｌ１ボタン⇔Ｒ１ボタン：キャラ選択[n]",
-   "en": ""
+   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "000239",
    "kind": "dlg",
    "jp": "戦闘中自動で発動する[n]魂神技の詳細です[n]",
-   "en": ""
+   "en": "Shows the details of the tamagami skill that[n]triggers by itself in battle.[n]"
   },
   {
    "id": "00026c",
    "kind": "dlg",
    "jp": "自動発動技とは、様々な条件によって[n]自動に発動する技です[n]",
-   "en": ""
+   "en": "Auto skills trigger by themselves under[n]various conditions.[n]"
   },
   {
    "id": "0002b1",
    "kind": "dlg",
    "jp": "発動条件は各キャラクターによって[n]異なります[n]",
-   "en": ""
+   "en": "The trigger conditions differ from character[n]to character.[n]"
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "jp": "また、技説明文内のコ／自とは、[n]",
-   "en": ""
+   "en": "Also, in a skill's description, Manual and Auto[n]mean:[n]"
   },
   {
    "id": "000316",
    "kind": "dlg",
    "jp": "コ：コマンド技　自：自動発動技[n]を表わしています[n]",
-   "en": ""
+   "en": "Manual: a skill used by command[n]Auto: a skill that triggers by itself[n]"
   },
   {
    "id": "000375",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "000638",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "000660",

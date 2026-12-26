@@ -43,7 +43,7 @@
    "id": "000173",
    "kind": "dlg",
    "jp": "行動順番に関わる「部隊」[n]について説明いたします[n]",
-   "en": "This section explains squads, which[n]determine the order of action.[n]"
+   "en": "This section explains squads, which[n]determine the turn order.[n]"
   },
   {
    "id": "0001ac",
@@ -55,7 +55,7 @@
    "id": "0001ef",
    "kind": "dlg",
    "jp": "部隊内のユニットの行動順番は[n]決まっておらず、[n]",
-   "en": "The units within a squad have no fixed order[n]of action.[n]"
+   "en": "The units within a squad have no fixed turn[n]order.[n]"
   },
   {
    "id": "000226",
@@ -79,7 +79,7 @@
    "id": "0002dc",
    "kind": "dlg",
    "jp": "部隊長ユニットは[n]他の部隊員ユニットに影響を与えます[n]",
-   "en": "The squad leader unit influences the other[n]units in the squad.[n]"
+   "en": "The squad leader influences the other units in[n]the squad.[n]"
   },
   {
    "id": "000319",
@@ -103,7 +103,7 @@
    "id": "00039e",
    "kind": "dlg",
    "jp": "「部隊長効果」は移動時に[n]発生するオーラの中に入ると発動します[n]",
-   "en": "A Leader Effect works on units that enter the[n]aura that appears during movement.[n]"
+   "en": "A Leader Effect works on units that enter the[n]aura shown during movement.[n]"
   },
   {
    "id": "0003e5",

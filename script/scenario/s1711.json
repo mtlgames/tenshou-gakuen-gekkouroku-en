@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
+   "en": "I know we're on watch, but when there's this[n]much nothing going on, it makes you sleeepy.[n]"
   },
   {
    "id": "0000a9",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "不安と恐怖で身体が震えそうよ・・・[n]",
-   "en": "...I'm so anxious and afraid that I could start[n]trembling...[n]"
+   "en": "...I'm so anxious and afraid that I could start[n]shaking...[n]"
   },
   {
    "id": "00084c",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "でも、二人で[c:600000]家を作るってのも[n]悪くないかもね？[n]",
-   "en": "Still, the two of us starting a [c:600000][n]family of our own... That might not be so bad,[n]hmm?[n]"
+   "en": "Still, the two of us starting our very own[n][c:600000] family... That might not be so[n]bad, hmm?[n]"
   },
   {
    "id": "000aa2",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "贅沢な話よね。[n]",
-   "en": "It's awfully spoiled of me, isn't it?[n]"
+   "en": "I'm awfully spoiled, aren't I?[n]"
   },
   {
    "id": "000d9f",

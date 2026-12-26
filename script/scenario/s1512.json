@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "しつこいな。[n]本当だ。[n]",
-   "en": "You are being persistent. Yes, really.[n]"
+   "en": "Must you keep asking? Yes, really.[n]"
   },
   {
    "id": "000408",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "と、止めてぇ・・・・・[n]",
-   "en": "S-Somebody, stop it...[n]"
+   "en": "S-Somebody make it stooop...[n]"
   },
   {
    "id": "00081c",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "た、たすけてぇ・・・・[n]",
-   "en": "H-Help me...[n]"
+   "en": "H-Heeelp me...[n]"
   },
   {
    "id": "000a14",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おーい・・・[c:610200]・・・[n]",
-   "en": "Excuse me... [c:610200]...[n]"
+   "en": "Heeey... [c:610200]...[n]"
   },
   {
    "id": "000add",
@@ -412,14 +412,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、何度乗ってもコーフンするなぁ。[n]たまらない。[n]",
-   "en": "Mmm, it's a thrill every single time. I can[n]hardly stand it![n]"
+   "en": "Mmm, it's a thrill every single time. I just[n]can't get enough![n]"
   },
   {
    "id": "000c0b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕もたまらないよ・・・・[n]",
-   "en": "I can hardly stand it either...[n]"
+   "en": "I have had more than enough...[n]"
   },
   {
    "id": "000c3b",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、何度乗ってもコーフンするなぁ。[n]たまらない。[n]",
-   "en": "Mmm, it's a thrill every single time. I can[n]hardly stand it![n]"
+   "en": "Mmm, it's a thrill every single time. I just[n]can't get enough![n]"
   },
   {
    "id": "000e36",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "こうなったら、ギネスに挑戦かなぁ。[n]ね、ミッチー、[c:610600]。[n]",
-   "en": "At this point, maybe we should go for a[n]Guinness record! Right, Mitchy?[n][c:610600]?[n]"
+   "en": "At this point, maybe we should go for a[n]Guinness World Record! Right, Mitchy?[n][c:610600]?[n]"
   },
   {
    "id": "000eb1",

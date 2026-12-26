@@ -1,0 +1,30 @@
+{
+  "styles": {
+    "big": {"font": "KaushanScript-Regular.ttf", "size": 36, "color": [255, 255, 255], "narrow": 0.7},
+    "eff": {"font": "KaushanScript-Regular.ttf", "size": 40, "narrow": 0.7},
+    "node": {"font": "BarlowCondensed-Bold.ttf", "size": 16, "color": [255, 255, 255], "narrow": 0.7}
+  },
+  "pictures": {
+    "0171": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "Wood", "box": [0, 16, 128, 96], "style": "big", "outline": [40, 190, 30, 2], "glow": [40, 190, 30, 6]}],
+    "0173": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "Fire", "box": [0, 16, 128, 96], "style": "big", "outline": [200, 30, 10, 2], "glow": [200, 30, 10, 6]}],
+    "0175": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "Earth", "box": [0, 16, 128, 96], "style": "big", "outline": [160, 95, 45, 2], "glow": [160, 95, 45, 6]}],
+    "0177": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "Metal", "box": [0, 16, 128, 96], "style": "big", "outline": [190, 170, 20, 2], "glow": [190, 170, 20, 6]}],
+    "0179": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "Water", "box": [0, 16, 128, 96], "style": "big", "outline": [20, 30, 220, 2], "glow": [20, 30, 220, 6]}],
+    "0181": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "None", "box": [0, 16, 128, 96], "style": "big", "outline": [150, 20, 190, 2], "glow": [150, 20, 190, 6]}],
+    "0553": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "Water", "box": [12, 30, 104, 68], "style": "eff", "color": [0, 215, 255]}],
+    "0559": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "Wood", "box": [12, 30, 104, 68], "style": "eff", "color": [130, 255, 0]}],
+    "0565": [{"fill": [0, 0, 128, 128], "color": [0, 0, 0]}, {"text": "Fire", "box": [12, 30, 104, 68], "style": "eff", "color": [255, 40, 0]}],
+    "0696": [
+      {"fill": [142, 26, 36, 36], "color": [0, 0, 0]},
+      {"text": "Water", "box": [138, 33, 44, 22], "style": "node", "glow": [30, 90, 255, 2]},
+      {"fill": [203, 111, 36, 36], "color": [0, 0, 0]},
+      {"text": "Wood", "box": [199, 118, 44, 22], "style": "node", "glow": [40, 190, 30, 2]},
+      {"fill": [142, 194, 36, 36], "color": [0, 0, 0]},
+      {"text": "Fire", "box": [138, 201, 44, 22], "style": "node", "glow": [220, 30, 10, 2]},
+      {"fill": [44, 163, 36, 36], "color": [0, 0, 0]},
+      {"text": "Earth", "box": [40, 170, 44, 22], "style": "node", "glow": [200, 120, 50, 2]},
+      {"fill": [44, 58, 36, 36], "color": [0, 0, 0]},
+      {"text": "Metal", "box": [40, 65, 44, 22], "style": "node", "glow": [200, 180, 20, 2]}
+    ]
+  }
+}

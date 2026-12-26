@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、それこそイレギュラーだ。[n]",
-   "en": "Yeah. Talk about an irregularity.[n]"
+   "en": "Yeah. Now that was one heck of a curveball.[n]"
   },
   {
    "id": "0000fa",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・・・・・・ミッチー、ごめんなさい。[n]",
-   "en": ".......Mitchy, I'm sorry.[n]"
+   "en": "...Mitchy, I'm sorry.[n]"
   },
   {
    "id": "0002e0",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え？ん・・まぁ・・・・・・[n]",
-   "en": "Huh? Uh... yeah, kinda......[n]"
+   "en": "Huh? Uh... yeah, kinda...[n]"
   },
   {
    "id": "0005fe",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・・ごめんなさい。[n]",
-   "en": "......I'm sorry.[n]"
+   "en": "...I'm sorry.[n]"
   },
   {
    "id": "000738",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光も、お散歩。[n]",
-   "en": "Hikaru's going for a walk too.[n]"
+   "en": "Hikaru's going out, too. For a walk.[n]"
   },
   {
    "id": "0007d5",
@@ -258,14 +258,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そだ。気になるって言えば、[n]部室にも顔出してみてね。[n]",
-   "en": "Oh, right. Speaking of worried, could you look[n]in on the clubroom too?[n]"
+   "en": "Oh, right. That's another thing I'm worried[n]about. Could you look in on the clubroom[n]too?[n]"
   },
   {
    "id": "0008b0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんか、伊達先輩。昨日も徹夜で[n]部室に[r:1:こ]籠もってたみたいだから。[n]",
-   "en": "It sounds like Date-senpai shut himself up in[n]there all night again yesterday.[n]"
+   "en": "It sounds like Date-senpai shut himself up in[n]there and pulled another all-nighter last[n]night.[n]"
   },
   {
    "id": "00090e",

@@ -6,28 +6,28 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "はじめまして、[n]お兄さん。[n]",
-   "en": ""
+   "en": "Nice to meet you, mister.[n]"
   },
   {
    "id": "00004b",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "わたし、ここの宮司を務める、[n][r:3:みかどりか]帝梨訶。[n]",
-   "en": ""
+   "en": "I'm the head priestess of this shrine, Rika[n]Mikado.[n]"
   },
   {
    "id": "000099",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "以後、よろしく。[n]",
-   "en": ""
+   "en": "I look forward to seeing more of you.[n]"
   },
   {
    "id": "0000c1",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "あ、一般の人も一緒にいるのね？[n]それはちょっと困るかな。[n]",
-   "en": ""
+   "en": "Oh, you've brought an ordinary person along?[n]That's a bit of a problem.[n]"
   },
   {
    "id": "000110",
@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "仕方ないな。[n]",
-   "en": ""
+   "en": "Oh well. Nothing for it, then.[n]"
   },
   {
    "id": "000156",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "少し荒っぽいけど、[n]我慢してね。[n]",
-   "en": ""
+   "en": "This will be a little rough, but bear with me,[n]okay?[n]"
   },
   {
    "id": "00018d",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "験力のある人でないと、[n]この先へは行けないの。[n]",
-   "en": ""
+   "en": "Only people with gen power can go any[n]farther than this.[n]"
   },
   {
    "id": "0001f6",
@@ -76,105 +76,105 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "怒らないで。[n]眠っているだけ。[n]",
-   "en": ""
+   "en": "Don't be angry. She's only sleeping.[n]"
   },
   {
    "id": "000251",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "あなたが地下から戻ってきたら、[n]彼女も帰してあげるから。[n]",
-   "en": ""
+   "en": "Once you come back from underground, I'll[n]let her go home, too.[n]"
   },
   {
    "id": "0002a0",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "さて・・[n]ここの説明をするわね。[n]",
-   "en": ""
+   "en": "Now then... Let me explain this place to you.[n]"
   },
   {
    "id": "0002d7",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "よく聞いて。[n]",
-   "en": ""
+   "en": "Listen closely.[n]"
   },
   {
    "id": "0002fb",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "ではここの説明をするわね。[n]よく聞いて。[n]",
-   "en": ""
+   "en": "Now, let me explain this place to you. Listen[n]closely.[n]"
   },
   {
    "id": "00033a",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "験力のあるあなたなら[n]もう気づいていると思うけれど、[n]",
-   "en": ""
+   "en": "With your gen power, I imagine you've[n]already noticed,[n]"
   },
   {
    "id": "000385",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "この神社、尋常でない霊気に[n]覆われているわ。[n]",
-   "en": ""
+   "en": "but this shrine is shrouded in a most unusual[n]spiritual energy.[n]"
   },
   {
    "id": "0003c8",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "教えてあげる。[n]",
-   "en": ""
+   "en": "I'll tell you what it is.[n]"
   },
   {
    "id": "0003ee",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "これこそが[n]黄泉の国の霊気なの。[n]",
-   "en": ""
+   "en": "This is the spiritual energy of Yomi, the land[n]of the dead.[n]"
   },
   {
    "id": "000425",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "そう、黄泉の霊気が、[n]ここの神殿から漏れ出ている。[n]",
-   "en": ""
+   "en": "Yes, the energy of Yomi is seeping out of the[n]sanctuary here.[n]"
   },
   {
    "id": "00046e",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "なぜなら、この神殿の地下が[n]そのまま黄泉へと続いているから。[n]",
-   "en": ""
+   "en": "That's because beneath this sanctuary, the[n]way leads straight down to Yomi.[n]"
   },
   {
    "id": "0004c1",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "ウソだと思う？[n]なら、行ってみればいいわ。[n]",
-   "en": ""
+   "en": "You think I'm lying? Then why don't you go[n]and see?[n]"
   },
   {
    "id": "000502",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "自分の目で確かめてご覧なさい。[n]",
-   "en": ""
+   "en": "Check for yourself, with your own two eyes.[n]"
   },
   {
    "id": "000538",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "あなたのために門をあけておくわ。[n]",
-   "en": ""
+   "en": "I'll leave the gate open for you.[n]"
   },
   {
    "id": "000570",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "遠慮しなくていいわよ。[n]さぁ、どうぞ、中へ入って。[n]",
-   "en": ""
+   "en": "No need to be shy. Go on, step right inside.[n]"
   },
   {
    "id": "0005f8",

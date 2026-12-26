@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "心の目をひらいて、[n]",
-   "en": "Open the eye of your heart...[n]"
+   "en": "Open your mind's eye...[n]"
   },
   {
    "id": "0000c1",
@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふぬぬぬ・・・[n]ふぉぉ・・・・・・[n]",
-   "en": "Hnnngh... Hooooh......[n]"
+   "en": "Hnnngh... Hoooh...[n]"
   },
   {
    "id": "00026b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふぉぉぉ・・・・・・・[n]",
-   "en": "Hooooooh.........[n]"
+   "en": "Hooooooh...[n]"
   },
   {
    "id": "000299",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "手段を選ぶな、[n]ボケてボケてボケ倒して、[n]",
-   "en": "By any means necessary. Clown, clown, and[n]clown some more till they drop.[n]"
+   "en": "By any means necessary. Keep clowning, and[n]clowning, and clowning, till they're rolling on[n]the floor.[n]"
   },
   {
    "id": "00041d",
@@ -146,14 +146,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれにむかって[n]ボケてもしょうがない。[n]",
-   "en": "There's no point clowning around with me,[n]dude.[n]"
+   "en": "Sweet-talking ME for a laugh is no use, dude.[n]"
   },
   {
    "id": "0004c9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ギャルだ、ギャルにむかって[n]ボケるんだ。[n]",
-   "en": "The babes! Do your clowning at the babes![n]"
+   "en": "The babes! Save the clowning for the babes![n]"
   },
   {
    "id": "000508",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・ナンパ、諦めようぜ。[n]",
-   "en": "...Let's give up on picking up girls.[n]"
+   "en": "...Let's call it quits on the babe hunt.[n]"
   },
   {
    "id": "000a6f",

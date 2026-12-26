@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あ、あぁ。そうですね、一年間は月詠の[n]生徒ですから愛校精神を持つのは[n]",
-   "en": "O-Oh, I see. Well, yes, you are a Tsukuyomi[n]student for this one year, so having some love[n]for your school[n]"
+   "en": "O-Oh, I see. Well, yes, you are a Tsukuyomi[n]student for the year, so having some love for[n]your school[n]"
   },
   {
    "id": "000516",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "慣れない生活で、身体など壊して[n]いないかと心配していました。[n]",
-   "en": "I was worried that such an unfamiliar life[n]might have ruined your health.[n]"
+   "en": "I was worried you might have made yourself[n]ill, living somewhere so unfamiliar.[n]"
   },
   {
    "id": "0005fd",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "その点、理解してもらえると[n]うれしいのですが。[n]",
-   "en": "I'd be glad if you could understand that much,[n]at least.[n]"
+   "en": "I'd be glad if you could understand that.[n]"
   },
   {
    "id": "000ae3",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、教官さん。[n][c:610100]は、最近そんな感じさ。[n]",
-   "en": "Oh, don't mind him, Instructor-san.[n][c:610100]'s been like that lately.[n]"
+   "en": "Oh, Instructor-san. [c:610100]'s[n]just been like that lately.[n]"
   },
   {
    "id": "000b6d",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "日本全国に広がる『[r:4:じゅうさんれんざ]十三連座』と[n]呼ばれる巨大な結界陣。[n]",
-   "en": "A vast barrier formation spreads all across[n]Japan, known as the \"Thirteen Linked Seals.\"[n]"
+   "en": "There's a vast barrier formation that spreads[n]across all of Japan, called the 'Thirteen[n]Linked Seals.'[n]"
   },
   {
    "id": "000f56",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "秘められた郷ですからね。[n]",
-   "en": "and it is a hidden village, after all.[n]"
+   "en": "as a village kept hidden from the world.[n]"
   },
   {
    "id": "000fdb",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あぁ、そうでしたね。[n][c:610c00]も“[r:2:なえこ]苗子”でしたね。[n]",
-   "en": "Oh, yes, that's right. [c:610c00] is[n]a \"naeko\" too, a \"seedling child.\"[n]"
+   "en": "Oh, yes, that's right. [c:610c00] is[n]a naeko too, a 'seedling child.'[n]"
   },
   {
    "id": "0012a9",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そう呼んでいます。[n]",
-   "en": "That is what we call the system.[n]"
+   "en": "We call that the naeko system.[n]"
   },
   {
    "id": "0013c3",
@@ -748,14 +748,14 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、それで、南宮先輩が、[n]教官と[c:610a00]が戻ったら[n]",
-   "en": "Oh, and Nanguu-senpai gave me a message for[n]when the Instructor and[n][c:610a00] got back:[n]"
+   "en": "Oh, and Nanguu-senpai asked me to tell you[n]and the Instructor[n]"
   },
   {
    "id": "001bf8",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "執行部に来てもらうように伝えてくれ[n]って言ってました。[n]",
-   "en": "she'd like you both to come to the[n]Committee![n]"
+   "en": "to come by the Committee Room as soon as[n]you got back![n]"
   },
   {
    "id": "001c45",
@@ -853,7 +853,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん？どうした？[n]なんだか、情緒不安定か？[n]",
-   "en": "Huh? What's up? You kinda on edge or[n]something?[n]"
+   "en": "Huh? What's up? Your mood's kinda all over[n]the place.[n]"
   },
   {
    "id": "001f81",

@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]は、先生の、[n]大事な生徒なんですから、[n]",
-   "en": "Because you're one of Teacher's precious[n]students, [c:611700],[n]"
+   "en": "[c:611700], you're one of[n]Teacher's precious students,[n]"
   },
   {
    "id": "0003c6",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "絶対、絶対・・[n]ダメですよー[n]",
-   "en": "Never, ever... It's a no-nooo.[n]"
+   "en": "Never, ever... You just mustn't dooo it.[n]"
   },
   {
    "id": "000449",

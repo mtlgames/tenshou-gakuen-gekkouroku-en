@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・またお前か。[n]・・あの写真は捨てただろうな？[n]",
-   "en": "...You again. ...You did get rid of that photo, I[n]trust?[n]"
+   "en": "...You again. ...You got rid of that photo,[n]right?[n]"
   },
   {
    "id": "000087",
@@ -27,28 +27,28 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・くそっ。[n]",
-   "en": ".....Damn it.[n]"
+   "en": "...Damn it.[n]"
   },
   {
    "id": "0000f0",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれとしたことが[n]くだらない汚点を残してしまった・・[n]",
-   "en": "A pointless blot on my record. How could I, of[n]all people...[n]"
+   "en": "To leave a ridiculous stain like that on my[n]record... Me, of all people...[n]"
   },
   {
    "id": "00013b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・なんの用だ。[n]",
-   "en": "......What do you want?[n]"
+   "en": "...What do you want?[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・うん？[n]",
-   "en": "......Hm?[n]"
+   "en": "...Hm?[n]"
   },
   {
    "id": "00018d",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・伊達先輩。[n]３年のあなたが・・なぜここに。[n]",
-   "en": "......Date-senpai. You're a third-year... Why[n]are you here?[n]"
+   "en": "...Date-senpai. You're a third-year... Why are[n]you here?[n]"
   },
   {
    "id": "000245",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・・・・[n]・・・任せる、[c:610400]。[n]",
-   "en": ".......... ...He's all yours, [c:610400].[n]"
+   "en": "... ...I'm leaving this to you,[n][c:610400].[n]"
   },
   {
    "id": "000709",
@@ -230,14 +230,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・・頭痛がする。[n]",
-   "en": "........My head hurts.[n]"
+   "en": "...My head hurts.[n]"
   },
   {
    "id": "000778",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "ヘイ、そこのクール・ガイ。[n]おれとスイムで勝負しないか？[n]",
-   "en": "Hey, cool guy over there. How about you and[n]me settle things with a swim?[n]"
+   "en": "Hey, cool guy over there. How about a little[n]swimming race, you and me?[n]"
   },
   {
    "id": "0007c7",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・頼む、[c:610400]。[n]この二人の相手をしてくれ。[n]",
-   "en": "......I'm begging you, [c:610400].[n]Keep these two busy.[n]"
+   "en": "...I'm begging you, [c:610400].[n]Keep these two busy.[n]"
   },
   {
    "id": "0008b5",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・・頭痛がする。[n]",
-   "en": "........My head hurts.[n]"
+   "en": "...My head hurts.[n]"
   },
   {
    "id": "000965",

@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは・・・ここが落ち着くからな。[n]",
-   "en": "Me? I... can think straight in here.[n]"
+   "en": "Me? This place... calms me down.[n]"
   },
   {
    "id": "0002fa",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "みんな、ほとんど[n]会話しなくなっちゃってます。[n]",
-   "en": "Everyone's almost stopped talking to each[n]other.[n]"
+   "en": "Hardly anyone talks to each other anymore.[n]"
   },
   {
    "id": "00083d",
@@ -265,14 +265,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "もちろんよ、おれ様がメガホンを[n]取ったんだ、当たり前さ。[n]",
-   "en": "But of course! The great Date himself sat[n]behind the megaphone. What else would you[n]expect?[n]"
+   "en": "But of course! The great Date himself directed[n]them! What else would you expect?[n]"
   },
   {
    "id": "000941",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "特に今年の分は大好評だ。[n]",
-   "en": "This year's work above all was a smash hit.[n]"
+   "en": "And this year's film was the biggest hit of all.[n]"
   },
   {
    "id": "000971",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえはいつだってそうだ。[n]そうやって、冗談でごまかす。[n]",
-   "en": "You're always like this, dude. You crack a[n]joke to dodge the question.[n]"
+   "en": "You're always like this, dude. You joke about[n]lovin' me just to dodge the question.[n]"
   },
   {
    "id": "000b0f",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの鬼を相手に無言で[n]ケンカふっかけただろ。[n]",
-   "en": "you squared up to that ogre without even[n]saying a word, remember?[n]"
+   "en": "you squared up to the old ogre without even[n]saying a word, remember?[n]"
   },
   {
    "id": "000c19",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの鬼を相手に無言で[n]ケンカふっかけただろ。[n]",
-   "en": "you squared up to that ogre without even[n]saying a word, remember?[n]"
+   "en": "you squared up to the old ogre without even[n]saying a word, remember?[n]"
   },
   {
    "id": "000db7",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの鬼を相手に無言で[n]ケンカふっかけただろ。[n]",
-   "en": "you squared up to that ogre without even[n]saying a word, remember?[n]"
+   "en": "you squared up to the old ogre without even[n]saying a word, remember?[n]"
   },
   {
    "id": "000f9c",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "姫宮学長も、結構、熱血派だしなぁ。[n]",
-   "en": "Headmistress Himemiya's a pretty[n]hot-blooded type herself, y'know.[n]"
+   "en": "Headmistress Himemiya's got some fire in her[n]too, y'know.[n]"
   },
   {
    "id": "0010b6",
@@ -573,7 +573,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "最後になって、この場所を[n]嫌いにならないために。[n]",
-   "en": "So we don't end up hating this place when it[n]comes down to the end.[n]"
+   "en": "So I don't end up hating this place at the very[n]end.[n]"
   },
   {
    "id": "001332",

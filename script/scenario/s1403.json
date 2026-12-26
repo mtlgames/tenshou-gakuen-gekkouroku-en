@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "鎮守人がみな出払っているからとはいえ[n]ワシにまでお呼びがかかるとはのう。[n]",
-   "en": "The shizumori may all be off afield, but I[n]never thought they'd have to call on the likes[n]of me![n]"
+   "en": "The shizumori may all be away, but I never[n]thought they'd have to call on the likes of me![n]"
   },
   {
    "id": "000222",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "若林は、執行部を引率して洞窟へ[n]向かいました。[n]",
-   "en": "Wakabayashi has led the Committee into the[n]caves.[n]"
+   "en": "Wakabayashi has set out for the cave, leading[n]the Committee.[n]"
   },
   {
    "id": "0002ee",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "じゃあ、そこにいて頂戴。[n]先にすませなきゃいけない用事がある。[n]",
-   "en": "Then kindly stay right where you are. We[n]have business to finish up ahead first.[n]"
+   "en": "Then kindly stay right where you are. We[n]have business to attend to first.[n]"
   },
   {
    "id": "0005f2",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ムカつくわ。[n]",
-   "en": "Oh, she is infuriating.[n]"
+   "en": "Oh, that woman gets on my nerves![n]"
   },
   {
    "id": "000710",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "大嶽丸さまの持つ験力は、あなた方とは[n]比べものにならない量ですから[n]",
-   "en": "Ootakemaru-sama, however, possesses gen[n]power in quantities quite beyond compare[n]with your own.[n]"
+   "en": "Ootakemaru-sama, however, possesses gen[n]power far beyond anything you could hope to[n]match.[n]"
   },
   {
    "id": "000890",

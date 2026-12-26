@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "敵でも、味方でもないんだが[n]今のところは敵になる。[n]",
-   "en": "Neither an enemy nor an ally. For the[n]moment, though, I'll be an enemy.[n]"
+   "en": "Neither an enemy nor an ally. For the[n]moment, though, I'm your enemy.[n]"
   },
   {
    "id": "00015d",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれ一人では荷が重いが、[n]今日は一人じゃないんでね。[n]",
-   "en": "Alone, it would be more than I could handle.[n]But today I'm not alone.[n]"
+   "en": "You'd be more than I could handle alone. But[n]today I'm not alone.[n]"
   },
   {
    "id": "0001da",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "夕の最低限の手当は済ませましたが、[n]",
-   "en": "I've given Yuu the bare minimum of first aid,[n]"
+   "en": "I've given Yuu some basic first aid,[n]"
   },
   {
    "id": "000424",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "結奈はんが、天魔の気配を探ったが[n]すでに近くにはおらへん。[n]",
-   "en": "Yuina-han went feelin' around for tenma, but[n]there ain't a one left anywhere near.[n]"
+   "en": "Yuina-han tried sensin' for tenma, but there[n]ain't a one left anywhere near.[n]"
   },
   {
    "id": "000661",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしも、ちょっと気を使いすぎたんで[n]天照郷の方に代わってもらったの。[n]",
-   "en": "I overdid it a bit with my own energy, so I had[n]someone from Tenshou take over for me.[n]"
+   "en": "I wore myself out a bit looking after her, so I[n]had someone from Tenshou take over for me.[n]"
   },
   {
    "id": "000904",

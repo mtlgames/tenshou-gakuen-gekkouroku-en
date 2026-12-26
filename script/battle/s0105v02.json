@@ -53,7 +53,7 @@
    "id": "000156",
    "kind": "dlg",
    "jp": "具体的には「攻撃」「技」[n]「道具」といったコマンドのことです[n]",
-   "en": "Specifically, these are commands such as[n]Attack, Skill and Item.[n]"
+   "en": "That means commands such as Attack, Skill[n]and Item.[n]"
   },
   {
    "id": "00019b",
@@ -173,7 +173,7 @@
    "id": "0005c9",
    "kind": "dlg",
    "jp": "注意！[n]攻撃はキャンセルできません[n]",
-   "en": "Note![n]Attacks cannot be canceled.[n]"
+   "en": "Careful! Attacks cannot be canceled.[n]"
   },
   {
    "id": "0005fb",

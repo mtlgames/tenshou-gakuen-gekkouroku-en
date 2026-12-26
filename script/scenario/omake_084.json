@@ -146,14 +146,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "キャーーー！！[n]なんか首筋に変なの通った！！[n]",
-   "en": "EEEEEEK!! Something weird just went past my[n]neck!![n]"
+   "en": "EEEEEEK!! Something weird just brushed my[n]neck!![n]"
   },
   {
    "id": "0004e6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんか通った！！[n]",
-   "en": "Something went past!![n]"
+   "en": "Something brushed me!![n]"
   },
   {
    "id": "00050e",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "『かわいいところがある』ってバカに[n]してるの？[n]",
-   "en": "\"You have a cute side\"? Are you making fun of[n]me?[n]"
+   "en": "'You have a cute side'? Are you making fun of[n]me?[n]"
   },
   {
    "id": "000687",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "『かわいいところがある』ってバカに[n]してるの？[n]",
-   "en": "\"You have a cute side\"? Are you making fun of[n]me?[n]"
+   "en": "'You have a cute side'? Are you making fun of[n]me?[n]"
   },
   {
    "id": "00072f",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっとだけ苦手だったのよ。[n]なにかしら？[n]",
-   "en": "I'm just a tiny bit bad with that stuff. I wonder[n]what it was...[n]"
+   "en": "That stuff just creeps me out a tiny bit. I[n]wonder what it was...[n]"
   },
   {
    "id": "0007e1",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悪かったわね。[n]ちょっと苦手なだけじゃないの。[n]",
-   "en": "Well, excuse me. I'm just a little bad with that[n]stuff, that's all.[n]"
+   "en": "Well, excuse me. That stuff just creeps me out[n]a little, that's all.[n]"
   },
   {
    "id": "0009ba",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんて言うか・・・[n]そう、波長が合わないのよ。[n]",
-   "en": "How do I put it... Right, we're just not on the[n]same wavelength.[n]"
+   "en": "How do I put it... Right, that stuff and I just[n]aren't on the same wavelength.[n]"
   },
   {
    "id": "000b21",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・あの、ダメだったら[n]良いんですけど。[n]",
-   "en": "U-Um... If it is no good, that is all right.[n]"
+   "en": "U-Um... If you would rather not, that is all[n]right.[n]"
   },
   {
    "id": "000fab",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだか落っこちそうな…ワアア！！[n]",
-   "en": "Feels like we're gonna fall right ou...[n]WAAAH!![n]"
+   "en": "Feels like we're gonna fall right off--[n]WAAAH!![n]"
   },
   {
    "id": "0011aa",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "今日は楽しい思い出ができて[n]嬉しいです。[n]",
-   "en": "So I am happy that I could make a fun[n]memory today.[n]"
+   "en": "So I am happy to have a fun one from today.[n]"
   },
   {
    "id": "00155c",
@@ -908,13 +908,13 @@
    "id": "001d59",
    "kind": "choice",
    "jp": "ホラーハウス・理緒",
-   "en": ""
+   "en": "Horror House: Rio"
   },
   {
    "id": "001d76",
    "kind": "choice",
    "jp": "ホラーハウス・結崎と夕",
-   "en": ""
+   "en": "Horror House: Yuuzaki and Yuu"
   }
  ]
 }

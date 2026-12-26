@@ -5,133 +5,133 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "全体マップ　－マップ移動－[n]①行動ポイント[n]",
-   "en": ""
+   "en": "Campus Map - Moving Around[n]1. Action Points[n]"
   },
   {
    "id": "000047",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000062",
    "kind": "dlg",
    "jp": "行動ポイントは、全体マップを[n]行動できる回数を表しています[n]",
-   "en": ""
+   "en": "Action Points show how many times you can[n]act on the Campus Map.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "jp": "全体マップ上のいずれかの場所に[n]移動すると１つ消費します[n]",
-   "en": ""
+   "en": "Going to any place on the Campus Map uses[n]up one point.[n]"
   },
   {
    "id": "0000ee",
    "kind": "dlg",
    "jp": "一部ですが行動ポイントを[n]消費しない場所もあります[n]",
-   "en": ""
+   "en": "There are, however, a few places that use up[n]no Action Points.[n]"
   },
   {
    "id": "000130",
    "kind": "dlg",
    "jp": "全体マップ　－マップ移動－[n]②移動可能場所[n]",
-   "en": ""
+   "en": "Campus Map - Moving Around[n]2. Places You Can Go[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]移動場所選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select place[n]"
   },
   {
    "id": "0001a2",
    "kind": "dlg",
    "jp": "○ボタン：決定[n]",
-   "en": ""
+   "en": "○ button: Confirm[n]"
   },
   {
    "id": "0001be",
    "kind": "dlg",
    "jp": "移動可能な場所はシーン毎に[n]いくつか表示されます[n]",
-   "en": ""
+   "en": "Several places you can go to are shown in[n]each scene.[n]"
   },
   {
    "id": "0001fb",
    "kind": "dlg",
    "jp": "売店と赤坂神社以外への移動は[n]行動ポイントを消費します[n]",
-   "en": ""
+   "en": "Going anywhere but the School Store and[n]Akasaka Shrine uses up Action Points.[n]"
   },
   {
    "id": "000241",
    "kind": "dlg",
    "jp": "全体マップ　－マップ移動－[n]③人物アイコン[n]",
-   "en": ""
+   "en": "Campus Map - Moving Around[n]3. Character Icons[n]"
   },
   {
    "id": "000278",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000293",
    "kind": "dlg",
    "jp": "人物アイコンとは、各場所にいる[n]キャラクターを表示するアイコンです[n]",
-   "en": ""
+   "en": "Character Icons show which characters are at[n]each place.[n]"
   },
   {
    "id": "0002e2",
    "kind": "dlg",
    "jp": "表示されるキャラクターはおもに[n]メインキャラクターのみとなります[n]",
-   "en": ""
+   "en": "For the most part, only the main characters[n]are shown.[n]"
   },
   {
    "id": "00032f",
    "kind": "dlg",
    "jp": "したがって、サブキャラクター[n]（水守や姫宮など）は[n]",
-   "en": ""
+   "en": "Supporting characters (Mizumori, Himemiya[n]and so on)[n]"
   },
   {
    "id": "00036e",
    "kind": "dlg",
    "jp": "その場所に居たとしても[n]表示されません[n]",
-   "en": ""
+   "en": "are therefore not shown, even if they are at[n]that place.[n]"
   },
   {
    "id": "0003a4",
    "kind": "dlg",
    "jp": "全体マップ　－マップ移動－[n]④同行者アイコン[n]",
-   "en": ""
+   "en": "Campus Map - Moving Around[n]4. Companion Icons[n]"
   },
   {
    "id": "0003dd",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "0003f8",
    "kind": "dlg",
    "jp": "同行者アイコンとは、[n]現在一緒に行動している[n]",
-   "en": ""
+   "en": "Companion Icons show the characters[n]"
   },
   {
    "id": "000431",
    "kind": "dlg",
    "jp": "キャラクターを[n]表示するアイコンです[n]",
-   "en": ""
+   "en": "who are with you right now.[n]"
   },
   {
    "id": "000484",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "0007b4",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "0007dc",

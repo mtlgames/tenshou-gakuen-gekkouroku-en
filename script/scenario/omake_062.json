@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "中は、ボサノヴァにゴスペルに・・[n]かんつぉーね？[n]",
-   "en": "Let's see, there's bossa nova, gospel...[n]Can-zoh-neh?[n]"
+   "en": "Let's see, there's bossa nova, gospel...[n]Can-tso-neh?[n]"
   },
   {
    "id": "0008ae",
@@ -419,14 +419,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しかも、サイズもピッタリじゃ[n]ないのか？[n]",
-   "en": "And aren't they exactly my size, too?[n]"
+   "en": "And hey, aren't these exactly my size?[n]"
   },
   {
    "id": "000dc1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まぁ、確かに[r:2:はにわ]埴輪よりはセンスいいわ。[n]",
-   "en": "Well, it's better taste than a haniwa, that's for[n]sure.[n]"
+   "en": "Well, sure, better taste than your haniwa,[n]anyway.[n]"
   },
   {
    "id": "000e0a",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "グッドジョブ！だ。[n]",
-   "en": "A good job! Genius![n]"
+   "en": "Good job, I say![n]"
   },
   {
    "id": "0010a9",
@@ -538,14 +538,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "これで、遊んであげるわよ。[n]",
-   "en": "I'll play with you with this, you know.[n]"
+   "en": "I'll use this to play with you, you know.[n]"
   },
   {
    "id": "001182",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "これって、手袋？[n]わたし指先冷えるんだよね、うれしい。[n]",
-   "en": "Are these gloves? My fingertips get so cold.[n]I'm glad.[n]"
+   "en": "Are these gloves? My fingertips always get so[n]cold... I love them.[n]"
   },
   {
    "id": "0011cf",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも、このダンディ、[n]赤いタキシードに赤い帽子ですね？[n]",
-   "en": "But this Dandy is wearing a red tuxedo and a[n]red hat, isn't he?[n]"
+   "en": "But this Dandy Lion is wearing a red tuxedo[n]and a red hat, isn't he?[n]"
   },
   {
    "id": "0013cc",
@@ -664,7 +664,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、ありがとう。[n]うれしいよ。[n]",
-   "en": "Mm-hmm, thank you. They make me happy.[n]"
+   "en": "Mm-hmm, thank you. I'm really happy.[n]"
   },
   {
    "id": "001555",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちがうちがう、[n]それはもんじゃ焼きのへらだ。[n]",
-   "en": "No, no, no! That's a spatula for monja![n]"
+   "en": "No, no, no! That's a spatula for monjayaki![n]"
   },
   {
    "id": "00162e",
@@ -762,7 +762,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、だから苦労したした。[n][c:610100]が。[n]",
-   "en": "Yeah, so a whole lotta work went into it.[n][c:610100] did it all, though.[n]"
+   "en": "Yeah, it was a ton of work, lemme tell you![n]For [c:610100], that is.[n]"
   },
   {
    "id": "00187b",
@@ -790,7 +790,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、昴生がめずらしく素直だ。[n]",
-   "en": "Whoa, Kousei's being honest for once.[n]"
+   "en": "Whoa, Kousei actually said thanks for once.[n]"
   },
   {
    "id": "00191d",
@@ -839,7 +839,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "このイルカのピンバッチ、[n]マリンパークの？[n]",
-   "en": "This dolphin pin badge, is it from the Marine[n]Park?[n]"
+   "en": "This dolphin pin, is it from Marine Park?[n]"
   },
   {
    "id": "001a9b",
@@ -860,7 +860,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そっかぁ、もらっちゃったからなぁ。[n]仕方ないからつけちゃおうかなぁ。[n]",
-   "en": "I see, so it's been given to me. Then I suppose[n]I have no choice but to wear it...[n]"
+   "en": "Ohhh, so it's mine now... Well then, I guess[n]I'll just have to wear it, won't I?[n]"
   },
   {
    "id": "001b39",

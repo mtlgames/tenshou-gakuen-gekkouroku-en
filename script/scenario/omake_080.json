@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よろしくー[n]",
-   "en": "Nice to have youuu.[n]"
+   "en": "Looking forward to iiit![n]"
   },
   {
    "id": "0001c0",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "願掛けオリエンテーリングスタートだ。[n]",
-   "en": "The Wish-Making Orienteering begins![n]"
+   "en": "Let the Wish-Making Orienteering begin![n]"
   },
   {
    "id": "0002ae",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・・・・・ねぇ。[n]なんか話題はないの？[n]",
-   "en": "...... Hey. Don't you have anything to talk[n]about?[n]"
+   "en": "... Hey. Don't you have anything to talk[n]about?[n]"
   },
   {
    "id": "000397",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それは、なんなの？テレかくし？[n]",
-   "en": "What is that, anyway? Are you hiding that[n]you're embarrassed?[n]"
+   "en": "What is that, anyway? Are you just[n]embarrassed?[n]"
   },
   {
    "id": "0004cb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "つまり、あの結崎といっしょにね。[n]",
-   "en": "Together with that Yuuzaki, in other words.[n]"
+   "en": "With Yuuzaki, of all people.[n]"
   },
   {
    "id": "000503",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは・・・どうかなぁ。[n]あんまり、良い思い出ないから・・・[n]",
-   "en": "As for me... I wonder. I don't have many good[n]memories, so...[n]"
+   "en": "Me...? I don't know. I don't have many good[n]memories, so...[n]"
   },
   {
    "id": "000630",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それとも・・・嫌な思い出でもあるの？[n]",
-   "en": "Or... do you have some bad memory of it?[n]"
+   "en": "Or... does it bring back bad memories?[n]"
   },
   {
    "id": "00070d",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なにか、嫌な思い出でもあるの？[n]",
-   "en": "Do you have some bad memory of it?[n]"
+   "en": "Does it bring back bad memories or[n]something?[n]"
   },
   {
    "id": "0007e6",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やっぱり・・・[n]なんで、気配に気づかなかったんだろ。[n]",
-   "en": "I knew it... Why didn't I notice there was[n]something here?[n]"
+   "en": "I knew it... Why didn't I sense it sooner?[n]"
   },
   {
    "id": "001190",

@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちわーっす。何か用っスか？学長。[n]",
-   "en": "'Sup! You need us for something,[n]Headmistress?[n]"
+   "en": "'Sup, Headmistress! You need us for[n]somethin', ma'am?[n]"
   },
   {
    "id": "000341",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "前の戦いの後遺症じゃ・・・・[n]",
-   "en": "It must be an aftereffect of the last battle...[n]"
+   "en": "Don't tell me it's some aftereffect of the last[n]battle...[n]"
   },
   {
    "id": "00088f",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "しばらく見ぬうちに、[n]少々雰囲気が変わりましたな。[n]",
-   "en": "Your air has changed somewhat in the time[n]we have been apart.[n]"
+   "en": "There is something different in your bearing[n]since last we met.[n]"
   },
   {
    "id": "000c28",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:610b00]が天照郷を去られてから[n]思い出さぬ日はございません。[n]",
-   "en": "Not a day has passed since you left Tenshou[n]Village, [c:610b00], that I did not[n]think of you.[n]"
+   "en": "Since you left Tenshou Village,[n][c:610b00], not a day has passed[n]that I have not thought of you.[n]"
   },
   {
    "id": "000f9c",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（どこから突っ込んでいいのか[n]悩んでいるんだろうな・・・）[n]",
-   "en": "(I expect he is troubled over where to even[n]begin...)[n]"
+   "en": "(I expect he can't decide which part to take[n]issue with first...)[n]"
   },
   {
    "id": "0011ca",

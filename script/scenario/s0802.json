@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "man",
    "jp": "えっと、ホェア　グッド　ディナー？[n]",
-   "en": "Err... Hoea... guddo dinnaa?[n]"
+   "en": "Err... Whea... guddo dinnaa?[n]"
   },
   {
    "id": "0002e7",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "・・・・・・・・・・・知らん。[n]",
-   "en": "...............Beats me.[n]"
+   "en": "...Beats me.[n]"
   },
   {
    "id": "00048e",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ジャパンって、あんたらもメチャ[n]日本語じゃん。[n]",
-   "en": "\"Japan\"? C'mon, you two are speaking[n]super-fluent Japanese![n]"
+   "en": "\"Japan\"? C'mon, you two are totally speaking[n]Japanese yourselves![n]"
   },
   {
    "id": "00062e",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "キャーッ！[n]エイッ！エイッ！[n]",
-   "en": "Kyaaa! Ei! Ei![n]"
+   "en": "Eeeek! Take that! And that![n]"
   },
   {
    "id": "000962",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ふーん、女のところにねぇ。[n]色気づいとんなぁ。[n]",
-   "en": "Hmm, off to see the girls, huh? They grow up[n]so fast.[n]"
+   "en": "Hmm, off to see the girls, huh? Them boys are[n]gettin' mighty interested in the ladies.[n]"
   },
   {
    "id": "000d45",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "なんだかんだ言って[n]ちょっと似たところあるのかもね。[n]",
-   "en": "You know, say what you like, maybe you're a[n]bit alike.[n]"
+   "en": "You know, for all your grumbling, maybe you[n]two are a little alike.[n]"
   },
   {
    "id": "00127a",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "楽しんだ方がいいわよ。[n]",
-   "en": "You'd better enjoy it.[n]"
+   "en": "So you might as well enjoy it.[n]"
   },
   {
    "id": "00133b",

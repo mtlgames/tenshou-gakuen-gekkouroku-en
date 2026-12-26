@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "boy",
    "jp": "ハァハァハァハァ・・・・・・・[n]",
-   "en": "Hah, hah, hah, hah.......[n]"
+   "en": "Hah, hah, hah, hah...[n]"
   },
   {
    "id": "000050",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "ん？[n]どうした、少年。ケガでもしてるか？[n]",
-   "en": "Hm? What's the matter, kid? You hurt[n]somewhere?[n]"
+   "en": "Hm? What's the matter, boy? You hurt[n]somewhere?[n]"
   },
   {
    "id": "000331",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "そこまで案内してくれるみたいだから、[n]とりあえずはそこまで移動だな。[n]",
-   "en": "He says he'll show us the way, so for now,[n]that's where we're headed.[n]"
+   "en": "Looks like he'll show us the way, so for now,[n]that's where we're headed.[n]"
   },
   {
    "id": "000515",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "人の心と心はな、[n]ソウルでつながっているんだ。[n]",
-   "en": "One heart to another, baby, we're all[n]connected by soul.[n]"
+   "en": "People's hearts, baby, are all connected by[n]soul.[n]"
   },
   {
    "id": "0005df",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、それは苦手だなぁー[n]",
-   "en": "Ooh, I'm not so big on those...[n]"
+   "en": "Uhhh, I'm not so big on thooose...[n]"
   },
   {
    "id": "000bb6",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "えぇ、あなた方、日本の方には[n]馴染みある考えではありませんか？[n]",
-   "en": "Yes. Is that not a familiar idea to you, who[n]come from Japan?[n]"
+   "en": "Yes. Is that not a familiar idea to people from[n]Japan?[n]"
   },
   {
    "id": "000f0e",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "この地には、[n]精霊たちがたくさん住んでいます。[n]",
-   "en": "so do a great many spirits live in this land.[n]"
+   "en": "so too do many spirits live in this land.[n]"
   },
   {
    "id": "001021",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっと、村長さん。[n]ちょっと風に当たっていただけですよ。[n]",
-   "en": "Whoa, it's the village chief! We're just out[n]getting some air, sir.[n]"
+   "en": "Whoa, Chief-san! We're just out getting some[n]air, sir.[n]"
   },
   {
    "id": "0011f4",
@@ -629,21 +629,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ、期待に応えられるとは[n]思ってないしなぁ。[n]",
-   "en": "I mean, I don't figure I can live up to[n]anybody's hopes anyway.[n]"
+   "en": "I mean, I don't figure I can live up to what[n]they're hoping for anyway.[n]"
   },
   {
    "id": "0015ac",
    "kind": "dlg",
    "speaker": "son",
    "jp": "外の期待ではなく、自分のやるべき事を[n]見いだすのが[r:2:かんよう]肝要だそうです。[n]",
-   "en": "What is essential, she says, is not what others[n]hope of you, but to find for yourself what you[n]must do.[n]"
+   "en": "She says that what matters is not what others[n]hope of you, but finding for yourself what you[n]must do.[n]"
   },
   {
    "id": "001614",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・・・そっかぁ。[n]",
-   "en": "......Huh. Is that right...[n]"
+   "en": "...Yeah. I guess so, huh...[n]"
   },
   {
    "id": "001642",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
+   "en": "It is no guardian deity, but the very source of[n]your own strength.[n]"
   },
   {
    "id": "0017b1",
@@ -755,7 +755,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": "And yet to walk it is the path a hero must[n]take.[n]"
+   "en": "And yet, she says, that is the path a hero must[n]take.[n]"
   },
   {
    "id": "001a3a",
@@ -804,7 +804,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、村長さん。[n]えぇ、なんでしょうか？[n]",
-   "en": "Ah, Chief. Yes, what can we do for you?[n]"
+   "en": "Ah, Chief-san. Yes, what can we do for you?[n]"
   },
   {
    "id": "001bce",
@@ -909,7 +909,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どうかな。自分の事は自分では[n]分かりにくいからね。[n]",
-   "en": "I wonder. One's own self is a difficult thing to[n]understand, after all.[n]"
+   "en": "I wonder. It is no easy thing to understand[n]oneself, after all.[n]"
   },
   {
    "id": "001fd3",
@@ -951,7 +951,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、[n]あなた自身の力の源にもなっている。[n]",
-   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
+   "en": "It is no guardian deity, but the very source of[n]your own strength.[n]"
   },
   {
    "id": "002149",
@@ -993,7 +993,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": "And yet to walk it is the path a hero must[n]take.[n]"
+   "en": "And yet, she says, that is the path a hero must[n]take.[n]"
   },
   {
    "id": "0022f9",
@@ -1056,7 +1056,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、はい、村長さん。[n]何かご用ですか？[n]",
-   "en": "Oh, yes, Chief? Did you need something?[n]"
+   "en": "Oh, yes, Chief-san? Did you need something?[n]"
   },
   {
    "id": "002537",
@@ -1084,7 +1084,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ね、見てもらおうよ[c:610f00]。[n]",
-   "en": "Hey, let's have her tell ours,[n][c:610f00]![n]"
+   "en": "Hey, let's get our fortunes told,[n][c:610f00]![n]"
   },
   {
    "id": "002646",
@@ -1189,7 +1189,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
+   "en": "It is no guardian deity, but the very source of[n]your own strength.[n]"
   },
   {
    "id": "0029b4",
@@ -1259,7 +1259,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]の続きをお願いします。[n]",
-   "en": "Oh, please go on with the rest for[n][c:610f00].[n]"
+   "en": "Oh, please go on with the reading for[n][c:610f00].[n]"
   },
   {
    "id": "002bf8",
@@ -1280,7 +1280,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": "And yet to walk it is the path a hero must[n]take.[n]"
+   "en": "And yet, she says, that is the path a hero must[n]take.[n]"
   },
   {
    "id": "002ccc",
@@ -1406,14 +1406,14 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "えぇ、迫害を受けた神を信じる者たちを[n]導き、守った者の魂が宿っていると。[n]",
-   "en": "Yes. In you dwells the soul of one who guided[n]and protected believers in a persecuted god.[n]"
+   "en": "Yes. In you dwells the soul of one who guided[n]and protected those persecuted for believing[n]in their god.[n]"
   },
   {
    "id": "0030e5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん・・・・・・・[n]",
-   "en": "Hmm.......[n]"
+   "en": "Hmm...[n]"
   },
   {
    "id": "003111",
@@ -1434,14 +1434,14 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "そうですか。あなたは、多くの人々を[n]守る道をたどります。[n]",
-   "en": "I see. The path you follow is one of protecting[n]many people.[n]"
+   "en": "I see. You will walk a path of protecting many[n]people.[n]"
   },
   {
    "id": "0031bc",
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、そのために自らの身をも[n]投げ出すべきではないと言っています。[n]",
-   "en": "But she says that you should not throw away[n]your own self for their sake.[n]"
+   "en": "But she says that you must not sacrifice[n]yourself for their sake.[n]"
   },
   {
    "id": "003217",
@@ -1490,7 +1490,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
+   "en": "It is no guardian deity, but the very source of[n]your own strength.[n]"
   },
   {
    "id": "0033c1",
@@ -1553,7 +1553,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": "And yet to walk it is the path a hero must[n]take.[n]"
+   "en": "And yet, she says, that is the path a hero must[n]take.[n]"
   },
   {
    "id": "00360b",
@@ -1630,7 +1630,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わくわくわくわく。[n]",
-   "en": "Excited, excited, excited![n]"
+   "en": "Ooh, I can't wait, I can't wait![n]"
   },
   {
    "id": "00389d",
@@ -1644,7 +1644,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、は、はい！[n]",
-   "en": "Wah! Y-Yes, ma'am![n]"
+   "en": "Wah! Y-Yes, sir![n]"
   },
   {
    "id": "0038f3",
@@ -1721,7 +1721,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お、[c:610600]の番だ。[n]わくわくわくわく。[n]",
-   "en": "Ooh, it's your turn, [c:610600]![n]Excited, excited, excited![n]"
+   "en": "Ooh, it's your turn, [c:610600]! I[n]can't wait, I can't wait![n]"
   },
   {
    "id": "003ba7",
@@ -1742,7 +1742,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
+   "en": "It is no guardian deity, but the very source of[n]your own strength.[n]"
   },
   {
    "id": "003c7f",
@@ -1791,7 +1791,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": "And yet to walk it is the path a hero must[n]take.[n]"
+   "en": "And yet, she says, that is the path a hero must[n]take.[n]"
   },
   {
    "id": "003e66",
@@ -1847,14 +1847,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こんな風景が見られた事…[n]",
-   "en": "That I got to see a sight like this...[n]"
+   "en": "To have seen a sight like this...[n]"
   },
   {
    "id": "00401e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あの二人に感謝することにしよう。[n]",
-   "en": "For that, I'll thank those two.[n]"
+   "en": "I suppose I'll thank those two for it.[n]"
   },
   {
    "id": "004056",
@@ -1973,7 +1973,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん・・・・覚えておくことにする。[n]",
-   "en": "Hmph.... I'll keep it in mind.[n]"
+   "en": "Hmph... I'll keep it in mind.[n]"
   },
   {
    "id": "004454",
@@ -2001,7 +2001,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
+   "en": "It is no guardian deity, but the very source of[n]your own strength.[n]"
   },
   {
    "id": "004554",
@@ -2071,7 +2071,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・あの・・・・・・・[n]もし、一人になりたいようでしたら・・[n]",
-   "en": "U-Um....... If you would like to be alone...[n]"
+   "en": "U-Um... If you would like to be alone...[n]"
   },
   {
    "id": "004841",
@@ -2127,7 +2127,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え？あ、はい。[n]良いですよね、[c:610800]。[n]",
-   "en": "Huh? Oh, yes. That would be all right, would[n]it not, [c:610800]?[n]"
+   "en": "Huh? Oh, yes. That would be all right,[n]wouldn't it, [c:610800]?[n]"
   },
   {
    "id": "004a2a",
@@ -2218,7 +2218,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "そうですね。[n]すばらしい、心のあり方だと思います。[n]",
-   "en": "Indeed. I think that is a wonderful way for a[n]heart to be.[n]"
+   "en": "Indeed. I think that speaks of a wonderful[n]heart.[n]"
   },
   {
    "id": "004d0d",
@@ -2260,7 +2260,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
+   "en": "It is no guardian deity, but the very source of[n]your own strength.[n]"
   },
   {
    "id": "004e67",
@@ -2302,7 +2302,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": "And yet to walk it is the path a hero must[n]take.[n]"
+   "en": "And yet, she says, that is the path a hero must[n]take.[n]"
   },
   {
    "id": "00500b",
@@ -2330,7 +2330,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "人間が一回り大きくなって帰ることが[n]できるってもんだ。[n]",
-   "en": "This is the kind of place a man goes home[n]from one size bigger.[n]"
+   "en": "This is the kind of place that sends you home[n]a bigger man.[n]"
   },
   {
    "id": "0050f4",
@@ -2435,7 +2435,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "そして、未来に怯えて足がすくむような[n]男じゃないんだ。[n]",
-   "en": "And we're not the kind of men whose legs[n]freeze up in fear of the future.[n]"
+   "en": "And we're not the kind of men who go weak[n]in the knees at the thought of the future.[n]"
   },
   {
    "id": "005460",
@@ -2575,7 +2575,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "あなたはシントーの家の出ですか？[n]伝統的な宗教の家だと言っています。[n]",
-   "en": "Do you come from a Shinto family? She says[n]that yours is a house of traditional religion.[n]"
+   "en": "Do you come from a Shinto family? She says[n]that your family keeps a traditional faith.[n]"
   },
   {
    "id": "0058f1",
@@ -2589,14 +2589,14 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "その家よりも、自由を選んだと言って[n]います。[n]",
-   "en": "She says that you chose freedom over that[n]house.[n]"
+   "en": "She says that you chose freedom over that[n]family.[n]"
   },
   {
    "id": "005972",
    "kind": "dlg",
    "speaker": "lin",
    "jp": "そうね。[n]自由な旅の途中だしね。[n]",
-   "en": "That's right. I'm on a journey of freedom,[n]after all.[n]"
+   "en": "That's right. I'm off on my travels, free as a[n]bird.[n]"
   },
   {
    "id": "0059a9",
@@ -2645,7 +2645,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "それは守り神ではなく、あなた自身の[n]力の源にもなっている。[n]",
-   "en": "It is not a guardian. It is also the source of[n]your own strength.[n]"
+   "en": "It is no guardian deity, but the very source of[n]your own strength.[n]"
   },
   {
    "id": "005b5c",
@@ -2673,7 +2673,7 @@
    "kind": "dlg",
    "speaker": "lin",
    "jp": "魂神とは、ちょっと違うわね。[n]あれはセルフイメージの具現化だから。[n]",
-   "en": "That's not quite the same as a tamagami.[n]Those are one's self-image given form.[n]"
+   "en": "That's not quite the same as a tamagami. A[n]tamagami is your own self-image given form.[n]"
   },
   {
    "id": "005c9a",
@@ -2708,7 +2708,7 @@
    "kind": "dlg",
    "speaker": "son",
    "jp": "しかし、それを進むのが英雄が取るべき[n]道だと。[n]",
-   "en": "And yet to walk it is the path a hero must[n]take.[n]"
+   "en": "And yet, she says, that is the path a hero must[n]take.[n]"
   },
   {
    "id": "005e23",

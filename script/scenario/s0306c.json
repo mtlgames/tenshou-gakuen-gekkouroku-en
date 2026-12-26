@@ -62,14 +62,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "見合い話など頼んだ覚えはない！[n]",
-   "en": "I do not recall asking you for a marriage[n]interview![n]"
+   "en": "I do not recall asking you to play[n]matchmaker![n]"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、あの、見合いっていうか、[n]合コンっていうんだけど。[n]",
-   "en": "Yeah, um, it's not a marriage interview. It's[n]called a group date.[n]"
+   "en": "Yeah, um, I wouldn't say \"matchmaker.\" It's[n]called a group date.[n]"
   },
   {
    "id": "000281",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "せっかくセレブ揃えたのに、[n]もったいない。[n]",
-   "en": "I had a whole row of celebs lined up for us.[n]What a waste.[n]"
+   "en": "And after I went and lined up all those rich[n]guys, too. What a waste.[n]"
   },
   {
    "id": "0002f2",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "今の月詠は皆して浮かれ病にでも[n]かかっているのか！？[n]",
-   "en": "Has everyone at Tsukuyomi come down with[n]some frivolity disease!?[n]"
+   "en": "Has all of Tsukuyomi come down with an[n]epidemic of frivolity!?[n]"
   },
   {
    "id": "000661",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "それみろ。[n]感覚がズレているのはそっちだ。[n]",
-   "en": "You see? You are the one whose sense of[n]things is off.[n]"
+   "en": "You see? The one who is out of touch is you.[n]"
   },
   {
    "id": "00081c",

@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・なんだお前ら。[n]",
-   "en": "....What do you want?[n]"
+   "en": "...What do you want?[n]"
   },
   {
    "id": "000048",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・よし。[n]",
-   "en": "....Good.[n]"
+   "en": "...Good.[n]"
   },
   {
    "id": "00028f",
@@ -202,14 +202,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・ふん。[n]",
-   "en": "......Hmph.[n]"
+   "en": "...Hmph.[n]"
   },
   {
    "id": "00062d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・腰抜けが。[n]",
-   "en": "....Coward.[n]"
+   "en": "...Coward.[n]"
   },
   {
    "id": "000657",

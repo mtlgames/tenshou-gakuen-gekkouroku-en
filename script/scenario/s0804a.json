@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・あれ？[n][c:610300]？[n]",
-   "en": ".....Huh? [c:610300]?[n]"
+   "en": "...Huh? [c:610300]?[n]"
   },
   {
    "id": "00004b",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・[n]・・・・・・はぁ・・・[n]",
-   "en": ".................. Haah...[n]"
+   "en": "... ...Haah...[n]"
   },
   {
    "id": "0001aa",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・なによそれ。[n]・・・・・・ふん。[n]",
-   "en": "...What's that supposed to mean? ......Hmph.[n]"
+   "en": "...What's that supposed to mean? ...Hmph.[n]"
   },
   {
    "id": "000418",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "とにかく、わたし、泳いでるから。[n]プール貸し切りだもん。[n]",
-   "en": "Anyway, I'm going to swim. I mean, I've got a[n]private pool.[n]"
+   "en": "Anyway, I'm going to swim. I mean, the pool's[n]all ours.[n]"
   },
   {
    "id": "0005e2",
@@ -237,21 +237,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・そういう冗談、[n]やめてってば。[n]",
-   "en": "......I told you, quit it with those jokes.[n]"
+   "en": "...I told you, quit it with those jokes.[n]"
   },
   {
    "id": "0007bd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
+   "en": "...Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "0007fe",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
+   "en": "...Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "00083f",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
+   "en": "...Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "0008b6",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
+   "en": "...Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "00092d",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・うん、[n]機嫌はいつもより悪いかも。[n]",
-   "en": "......Yeah, I might be in a worse mood than[n]usual.[n]"
+   "en": "...Yeah, I might be in a worse mood than[n]usual.[n]"
   },
   {
    "id": "000a97",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あはははっ！[n][c:610300]、変な顔ーー[n]",
-   "en": "Ahahaha! [c:610300], your face[n]looks so funny![n]"
+   "en": "Ahahaha! [c:610300], your face[n]looks so funnyyy![n]"
   },
   {
    "id": "000c6b",
@@ -489,14 +489,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よし、よーいドン。[n]",
-   "en": "Okay. Ready, set, go![n]"
+   "en": "Okay. Reaaady, set, go![n]"
   },
   {
    "id": "000f76",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "負けないからねー・・[n]",
-   "en": "I'm not going to lose...![n]"
+   "en": "You're not going to beat meee...![n]"
   },
   {
    "id": "000fa2",

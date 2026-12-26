@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光はもうコタツ出したよ。[n]部屋に置いてるの、光専用コタツ。[n]",
-   "en": "Hikaru's already got her kotatsu out! It's in[n]my room. Hikaru's own private kotatsu![n]"
+   "en": "Hikaru's already got her kotatsu out! It's right[n]there in her room. Hikaru's very own private[n]kotatsu![n]"
   },
   {
    "id": "000139",
@@ -97,14 +97,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれたちは実家がこっちだからな。[n][c:610100]も天照郷に戻らないで[n]",
-   "en": "Well, our families live around here. And[n][c:610100] isn't going back to[n]Tenshou Village...[n]"
+   "en": "Well, our families live around here. And[n]you're not going back to Tenshou Village, are[n]you, [c:610100]?[n]"
   },
   {
    "id": "0003dc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "正月はこっちで迎えるんだろ。[n]",
-   "en": "...so you're spending New Year's here with us,[n]right?[n]"
+   "en": "You'll be spending New Year's here with us,[n]right?[n]"
   },
   {
    "id": "000410",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、理緒・・・・・・[n]",
-   "en": "Ah, Rio......[n]"
+   "en": "Ah, Rio...[n]"
   },
   {
    "id": "0007bc",

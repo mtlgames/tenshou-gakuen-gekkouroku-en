@@ -5,181 +5,181 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]②基本ステータス[n]",
-   "en": ""
+   "en": "Field Screen (Attack / Skill / Item)[n]2. Basic Stats[n]"
   },
   {
    "id": "000049",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000064",
    "kind": "dlg",
    "jp": "キャラクターにカーソルを合せると[n]レベルや、体力、験力などの[n]",
-   "en": ""
+   "en": "Move the cursor over a character to see the[n]level, HP, gen power[n]"
   },
   {
    "id": "0000ad",
    "kind": "dlg",
    "jp": "基本ステータスが表示されます[n]",
-   "en": ""
+   "en": "and other basic stats.[n]"
   },
   {
    "id": "0000da",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]③攻撃／攻撃可能範囲[n]",
-   "en": ""
+   "en": "Field Screen (Attack / Skill / Item)[n]3. Attack / Attack Range[n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー：攻撃対象選択[n]",
-   "en": ""
+   "en": "Controls:[n]Directional buttons: Select target[n]"
   },
   {
    "id": "000144",
    "kind": "dlg",
    "jp": "攻撃や技コマンドを選択すると[n]攻撃可能範囲が表示されます[n]",
-   "en": ""
+   "en": "When you select the Attack or Skill[n]command, the attack range is shown.[n]"
   },
   {
    "id": "000189",
    "kind": "dlg",
    "jp": "攻撃範囲内の敵に対してのみ[n]攻撃をすることができます[n]",
-   "en": ""
+   "en": "You can attack only enemies within the[n]attack range.[n]"
   },
   {
    "id": "0001ca",
    "kind": "dlg",
    "jp": "なお、攻撃範囲は[n]武器や技によって異なります[n]",
-   "en": ""
+   "en": "The attack range differs depending on the[n]weapon or skill.[n]"
   },
   {
    "id": "000206",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]⑤対象ＨＰ[n]",
-   "en": ""
+   "en": "Field Screen (Attack / Skill / Item)[n]5. Target's HP[n]"
   },
   {
    "id": "000239",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000254",
    "kind": "dlg",
    "jp": "攻撃や技を選択し、攻撃範囲内で[n]敵にカーソルを合せると、[n]",
-   "en": ""
+   "en": "Select Attack or Skill and move the cursor to[n]an enemy within the attack range,[n]"
   },
   {
    "id": "000299",
    "kind": "dlg",
    "jp": "敵の頭上にＨＰ（体力）が表示されます[n]",
-   "en": ""
+   "en": "and its HP (health) is shown above its head.[n]"
   },
   {
    "id": "0002cb",
    "kind": "dlg",
    "jp": "また、属性の関係によって有利となる[n]相克攻撃が成立した場合は、[n]",
-   "en": ""
+   "en": "If the elements give your attack an advantage,[n]"
   },
   {
    "id": "000316",
    "kind": "dlg",
    "jp": "敵の頭上に相克と表示されます[n]",
-   "en": ""
+   "en": "Advantage is shown above the enemy's head.[n]"
   },
   {
    "id": "000340",
    "kind": "dlg",
    "jp": "戦闘を楽に進めるためにも、[n]なるべく相克攻撃を活用しましょう[n]",
-   "en": ""
+   "en": "To make battles easier, use the elements to[n]your advantage as much as you can.[n]"
   },
   {
    "id": "00038c",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]④対象基本ステータス[n]",
-   "en": ""
+   "en": "Field Screen (Attack / Skill / Item)[n]4. Target's Basic Stats[n]"
   },
   {
    "id": "0003c9",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "0003e4",
    "kind": "dlg",
    "jp": "攻撃や技を選択し、攻撃範囲内で[n]敵にカーソルを合せると、[n]",
-   "en": ""
+   "en": "Select Attack or Skill and move the cursor to[n]an enemy within the attack range,[n]"
   },
   {
    "id": "000429",
    "kind": "dlg",
    "jp": "敵の基本ステータスが表示されます[n]",
-   "en": ""
+   "en": "and the enemy's basic stats are shown.[n]"
   },
   {
    "id": "00045a",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]①メインコマンド[n]",
-   "en": ""
+   "en": "Field Screen (Attack / Skill / Item)[n]1. Main Commands[n]"
   },
   {
    "id": "000493",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]メニュー選択[n]",
-   "en": ""
+   "en": "Controls: Up / Down buttons: Select command[n]"
   },
   {
    "id": "0004ce",
    "kind": "dlg",
    "jp": "○ボタン：決定[n]",
-   "en": ""
+   "en": "○ button: Confirm[n]"
   },
   {
    "id": "0004ea",
    "kind": "dlg",
    "jp": "フィールド上の選択可能な[n]キャラクターを選択し、[n]",
-   "en": ""
+   "en": "Choose an available character on the field[n]"
   },
   {
    "id": "000527",
    "kind": "dlg",
    "jp": "○ボタンを押すと、[n]フィールドメニューが開きます[n]",
-   "en": ""
+   "en": "and press the ○ button to open the field[n]menu.[n]"
   },
   {
    "id": "000564",
    "kind": "dlg",
    "jp": "状況に合せて、フィールドメニューの[n]各コマンドを選択し、[n]",
-   "en": ""
+   "en": "Choose the commands in the field menu that[n]suit the situation[n]"
   },
   {
    "id": "0005a9",
    "kind": "dlg",
    "jp": "戦闘を進めていきます[n]",
-   "en": ""
+   "en": "to carry the battle forward.[n]"
   },
   {
    "id": "0005cb",
    "kind": "dlg",
    "jp": "道具コマンドは、使用可能な道具を[n]装備していると選択可能になります[n]",
-   "en": ""
+   "en": "The Item command can be selected if the[n]character is equipped with a usable item.[n]"
   },
   {
    "id": "00063c",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "000a0b",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "000a33",

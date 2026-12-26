@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "今のワイにはかなわんことや。[n]",
-   "en": "But that's more than I can manage these days.[n]"
+   "en": "But that ain't somethin' I can manage these[n]days.[n]"
   },
   {
    "id": "000136",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ホラーハウス内に入りました。[n]中の探索に移ります。[n]",
-   "en": "We've entered the Horror House. We'll start[n]searching the inside now.[n]"
+   "en": "We've entered the Horror House. We'll begin[n]our search now.[n]"
   },
   {
    "id": "00017f",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "本人は大丈夫だと言っていますが[n]",
-   "en": "She says that she's all right herself, but...[n]"
+   "en": "She insists that she's all right, but...[n]"
   },
   {
    "id": "000514",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・ありがとう。[n]",
-   "en": "......Thank you.[n]"
+   "en": "...Thank you.[n]"
   },
   {
    "id": "000875",
@@ -265,14 +265,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]に言われるようじゃ、[n]いよいよダメだなぁ・・・[n]",
-   "en": "If even [c:610300] says so, I really[n]must be hopeless...[n]"
+   "en": "If even you're telling me that,[n][c:610300], I really must be[n]hopeless...[n]"
   },
   {
    "id": "0008f4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・ごめん。[n]",
-   "en": ".........Sorry.[n]"
+   "en": "...Sorry.[n]"
   },
   {
    "id": "000926",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それが『験力』の一部だったのか[n]どうかはわからない。[n]",
-   "en": "I don't know whether that was part of my gen[n]power or not.[n]"
+   "en": "I don't know whether that was part of my 'gen[n]power' or not.[n]"
   },
   {
    "id": "000a7f",
@@ -342,14 +342,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "意味のある言葉じゃなくて、[n]",
-   "en": "They aren't words that mean anything.[n]"
+   "en": "They aren't actual words, though.[n]"
   },
   {
    "id": "000b86",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "感情ののった音みたいな・・・[n]そんな声がね・・・[n]",
-   "en": "It's more like a sound with emotions riding[n]on it... That's the kind of voice I hear...[n]"
+   "en": "It's more like sounds filled with emotion...[n]Those are the voices I hear...[n]"
   },
   {
    "id": "000bcd",
@@ -370,14 +370,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でもわたしの耳には、[n]死の恐怖におしつぶされそうな、[n]",
-   "en": "Only, my ears could hear it. My mother's[n]voice, crushed by the fear of death...[n]"
+   "en": "But I could hear it. How close the fear of[n]death was to crushing her...[n]"
   },
   {
    "id": "000cd0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悲鳴のような母の声が聞こえていた。[n]",
-   "en": "...a voice like a scream.[n]"
+   "en": "My mother's voice was like a scream.[n]"
   },
   {
    "id": "000d0a",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "人が幸せを感じている時に聞こえる、[n]喜びの声。[n]",
-   "en": "Voices of joy, the ones you can hear when[n]people are feeling happy.[n]"
+   "en": "Voices of joy. The ones I hear when people[n]are feeling happy.[n]"
   },
   {
    "id": "000f9a",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "かすかに耳に聞こえる喜びの声が[n]かき消えてしまわないように。[n]",
-   "en": "So that the voices of joy I can just barely hear[n]don't get drowned out and disappear.[n]"
+   "en": "So that those faint voices of joy don't get[n]drowned out.[n]"
   },
   {
    "id": "001036",
@@ -468,14 +468,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "母の恐怖の声の他にも、[n]声があったはずだから。[n]",
-   "en": "...there must have been another voice too,[n]besides my mother's voice of fear.[n]"
+   "en": "...there must have been some other voice, too.[n]Not only my mother's fear.[n]"
   },
   {
    "id": "0010b3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そう信じるためにも・・・[n]",
-   "en": "And so that I can believe that...[n]"
+   "en": "I'm fighting so I can believe that, too...[n]"
   },
   {
    "id": "0010e3",

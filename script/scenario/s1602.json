@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今日はな、聖バレンタインデー。[n]乙女たちの聖日。[n]",
-   "en": "Today, my friends, is St. Valentine's Day. The[n]holy day of maidens.[n]"
+   "en": "Today, my friends, is Saint Valentine's Day.[n]The holy day of maidens.[n]"
   },
   {
    "id": "000191",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "しかし、おまえ最近、伊達先輩に[n]似てきてないか？[n]",
-   "en": "You know, haven't you been growing rather[n]like Date-senpai lately?[n]"
+   "en": "You know, haven't you been getting more and[n]more like Date-senpai lately?[n]"
   },
   {
    "id": "0002d2",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう、今日は聖バレンタインデー、[n]乙女たちの聖日。[n]",
-   "en": "That's right! Today's St. Valentine's Day, the[n]holy day of maidens![n]"
+   "en": "That's right! Today's Saint Valentine's Day,[n]the holy day of maidens![n]"
   },
   {
    "id": "0003fd",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーほどじゃないけど、お返しも[n]期待してるよー[n]",
-   "en": "Not as much as Mitchy, but Hikaru's looking[n]forward to a present back from you toooo![n]"
+   "en": "Doesn't have to be as big as Mitchy's, but[n]Hikaru's expecting a present back from you[n]toooo![n]"
   },
   {
    "id": "0005af",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう、今日は聖バレンタインデー、[n]乙女たちの聖日。[n]",
-   "en": "That's right! Today's St. Valentine's Day, the[n]holy day of maidens![n]"
+   "en": "That's right! Today's Saint Valentine's Day,[n]the holy day of maidens![n]"
   },
   {
    "id": "000641",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ようし、昼休み。ここが決戦だ。[n]それじゃあな！[n]",
-   "en": "All right, lunch break. This is the decisive[n]battle. See ya![n]"
+   "en": "All right, lunch break. This is it, the final[n]showdown! See ya![n]"
   },
   {
    "id": "000924",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ようし、昼休み。ここが決戦だ。[n]それじゃあな！[n]",
-   "en": "All right, lunch break. This is the decisive[n]battle. See ya![n]"
+   "en": "All right, lunch break. This is it, the final[n]showdown! See ya![n]"
   },
   {
    "id": "000ba9",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの顔つきだと収穫０なんだな。[n]",
-   "en": "To judge by that face, his haul is zero.[n]"
+   "en": "Judging by that face, he has come up empty.[n]"
   },
   {
    "id": "000ec0",
@@ -580,7 +580,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]とわたしの居る場所って[n]そんなに離れているのかなって。[n]",
-   "en": "Whether the place where you are,[n][c:610f00], and the place where I[n]am are really that far apart.[n]"
+   "en": "Wondering if you and I really live in worlds[n]that far apart, [c:610f00].[n]"
   },
   {
    "id": "0013d9",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしの気持ちは、コレね。[n]",
-   "en": "but this is how I feel. Okay?[n]"
+   "en": "but this is how I feel.[n]"
   },
   {
    "id": "00161d",
@@ -678,7 +678,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もうちょっと、悩んでみるね。[n]",
-   "en": "I'm going to worry about it a little longer.[n]"
+   "en": "I think I'll wrestle with it a little longer.[n]"
   },
   {
    "id": "001739",
@@ -734,7 +734,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしの気持ちは、コレね。[n]",
-   "en": "but this is how I feel. Okay?[n]"
+   "en": "but this is how I feel.[n]"
   },
   {
    "id": "0018eb",
@@ -839,7 +839,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この大きさ、[n]わかりやすく義理チョコだなぁ。[n]",
-   "en": "With a size like this, it could hardly be[n]plainer that it's obligation chocolate.[n]"
+   "en": "Judging by the size, it could hardly be plainer[n]that this is courtesy chocolate.[n]"
   },
   {
    "id": "001c58",
@@ -958,7 +958,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん、あんたもチョコが欲しくて[n]ムダに校内ウロついてたの？[n]",
-   "en": "Hmm. So you were wandering around school[n]for nothing too, hoping for chocolate?[n]"
+   "en": "Hmm. So you were wasting your time[n]prowling the halls too, hoping for chocolate?[n]"
   },
   {
    "id": "002025",
@@ -986,7 +986,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "こんな子供が、羅生さまを・・・[n]",
-   "en": "That a child like this could have...[n]Rashou-sama...[n]"
+   "en": "To think a child like this could do that to[n]Rashou-sama...[n]"
   },
   {
    "id": "0020f6",
@@ -1056,7 +1056,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "『前略。[n]寒さ厳しくなっておりますが、[n]",
-   "en": "\"Greetings. The cold has grown quite severe[n]of late,[n]"
+   "en": "'Greetings. The cold has grown quite severe of[n]late,[n]"
   },
   {
    "id": "002309",
@@ -1133,7 +1133,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "草々。』[n]",
-   "en": "Yours in haste.\"[n]"
+   "en": "Yours in haste.'[n]"
   },
   {
    "id": "002616",
@@ -1147,7 +1147,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "『[c:610b00]へ[n]お元気ですか？わたしは元気です。[n]",
-   "en": "\"To [c:610b00]. Are you well? I am[n]well.[n]"
+   "en": "'To [c:610b00]. Are you well? I am[n]well.[n]"
   },
   {
    "id": "00269e",
@@ -1189,7 +1189,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[r:2:めんよう]面妖な風習だと思いますが、[n]せっかくですので試しに贈ってみます。[n]",
-   "en": "A most uncanny custom, methinks, but as the[n]occasion offers, I shall present you some as a[n]trial.[n]"
+   "en": "A most uncanny custom, methinks, but as the[n]occasion offers, I shall try sending you some.[n]"
   },
   {
    "id": "00284f",
@@ -1210,7 +1210,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "それでは、失礼します。』[n]",
-   "en": "With that, I take my leave.\"[n]"
+   "en": "With that, I take my leave.'[n]"
   },
   {
    "id": "0028df",
@@ -1224,7 +1224,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "『前略。[n]寒さ厳しくなっておりますが、[n]",
-   "en": "\"Greetings. The cold has grown quite severe[n]of late,[n]"
+   "en": "'Greetings. The cold has grown quite severe of[n]late,[n]"
   },
   {
    "id": "002961",
@@ -1301,7 +1301,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "草々。』[n]",
-   "en": "Yours in haste.\"[n]"
+   "en": "Yours in haste.'[n]"
   },
   {
    "id": "002c6e",
@@ -1315,7 +1315,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "『[c:610b00]へ[n]お元気ですか？わたしは元気です。[n]",
-   "en": "\"To [c:610b00]. Are you well? I am[n]well.[n]"
+   "en": "'To [c:610b00]. Are you well? I am[n]well.[n]"
   },
   {
    "id": "002cf6",
@@ -1350,7 +1350,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[r:2:めんよう]面妖な風習だと思いますが、[n]せっかくですので試しに贈ってみます。[n]",
-   "en": "A most uncanny custom, methinks, but as the[n]occasion offers, I shall present you some as a[n]trial.[n]"
+   "en": "A most uncanny custom, methinks, but as the[n]occasion offers, I shall try sending you some.[n]"
   },
   {
    "id": "002e5f",
@@ -1371,7 +1371,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "それでは、失礼します。』[n]",
-   "en": "With that, I take my leave.\"[n]"
+   "en": "With that, I take my leave.'[n]"
   },
   {
    "id": "002eef",
@@ -1406,14 +1406,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それじゃ、こっそり鍵開けといてね。[n]",
-   "en": "So be a dear and unlock the door for me. On[n]the quiet, mind.[n]"
+   "en": "So be a dear and unlock the door for me. Not[n]a word to anyone.[n]"
   },
   {
    "id": "003043",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "こんな時間にご免なさいね。[n]",
-   "en": "I'm sorry to call on you at such an hour.[n]"
+   "en": "Sorry to drop by at this hour.[n]"
   },
   {
    "id": "003075",
@@ -1434,7 +1434,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "でも、わかってるのよねぇ。[n]",
-   "en": "Still, I do know, you see.[n]"
+   "en": "But I know, I know.[n]"
   },
   {
    "id": "003149",
@@ -1490,7 +1490,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あぁ、言い忘れたわ。[n]義理チョコじゃないわよ。[n]",
-   "en": "Oh, I forgot to mention. That isn't obligation[n]chocolate, you know.[n]"
+   "en": "Oh, I forgot to mention. That isn't just[n]courtesy chocolate, you know.[n]"
   },
   {
    "id": "00333a",
@@ -1532,14 +1532,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なるほど、義理チョコオンリーの寂しい[n]青春を送ってる[c:610100]に[n]",
-   "en": "I see. To [c:610100], living out a[n]lonely youth with nothing but obligation[n]chocolate,[n]"
+   "en": "I see. To poor [c:610100], living[n]out a lonely youth on nothing but courtesy[n]chocolate,[n]"
   },
   {
    "id": "00348a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "コレをやろう。[n]",
-   "en": "I bestow this.[n]"
+   "en": "I hereby bestow this![n]"
   },
   {
    "id": "0034b0",
@@ -1595,7 +1595,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今日のおれは、世界中で誰よりも[n]心の広い男なんだ。[n]",
-   "en": "Today, I'm the most big-hearted guy in the[n]whole wide world.[n]"
+   "en": "Today, I've got the biggest heart of any guy in[n]the whole wide world.[n]"
   },
   {
    "id": "003713",

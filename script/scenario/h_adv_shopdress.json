@@ -5,181 +5,181 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]①総額と残高[n]",
-   "en": ""
+   "en": "School Store (Equip)[n]1. Total and Funds[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "jp": "総額とは、現在装備購入予定の[n]装備品の総額を表しています[n]",
-   "en": ""
+   "en": "Total shows the combined price of the gear[n]you are about to buy and equip.[n]"
   },
   {
    "id": "00009d",
    "kind": "dlg",
    "jp": "残高とは、[n]現在の所持金を表しており[n]",
-   "en": ""
+   "en": "Funds shows how much money you have now.[n]"
   },
   {
    "id": "0000ce",
    "kind": "dlg",
    "jp": "商品を購入すると[n]その価格分が引かれていきます[n]",
-   "en": ""
+   "en": "When you buy goods, their price is deducted[n]from your funds.[n]"
   },
   {
    "id": "00010c",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]②アイテムカテゴリー[n]",
-   "en": ""
+   "en": "School Store (Equip)[n]2. Item Categories[n]"
   },
   {
    "id": "000141",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー左右：カテゴリー選択[n]",
-   "en": ""
+   "en": "Controls:[n]Left / Right buttons: Select category[n]"
   },
   {
    "id": "000174",
    "kind": "dlg",
    "jp": "装備購入中にアイテムカテゴリーを[n]切り替えることができます[n]",
-   "en": ""
+   "en": "While buying and equipping, you can switch[n]between item categories.[n]"
   },
   {
    "id": "0001bb",
    "kind": "dlg",
    "jp": "アイテムカテゴリーには[n]武器・装備品と道具の２種類があり、[n]",
-   "en": ""
+   "en": "There are two item categories: Weapons /[n]Gear and Items.[n]"
   },
   {
    "id": "000202",
    "kind": "dlg",
    "jp": "それぞれの品物を[n]装備購入する時に選択します[n]",
-   "en": ""
+   "en": "Select one of them when you buy and equip[n]that kind of item.[n]"
   },
   {
    "id": "00023b",
    "kind": "dlg",
    "jp": "武器・装備品カテゴリーから[n]武器・装備品の装備枠を選択し、[n]",
-   "en": ""
+   "en": "In the Weapons / Gear category, select a[n]weapon or gear slot[n]"
   },
   {
    "id": "000282",
    "kind": "dlg",
    "jp": "○ボタンを押すと、武器または[n]装備品の商品リストが表示されます[n]",
-   "en": ""
+   "en": "and press the ○ button to show a list of[n]weapons or gear for sale.[n]"
   },
   {
    "id": "0002cd",
    "kind": "dlg",
    "jp": "道具カテゴリーから[n]道具の装備枠を選択し、[n]",
-   "en": ""
+   "en": "In the Items category, select an item slot[n]"
   },
   {
    "id": "000304",
    "kind": "dlg",
    "jp": "○ボタンを押すと、[n]道具の商品リストが表示されます[n]",
-   "en": ""
+   "en": "and press the ○ button to show a list of[n]items for sale.[n]"
   },
   {
    "id": "000346",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]③アイテム番号と総数[n]",
-   "en": ""
+   "en": "School Store (Equip)[n]3. Item Number and Total[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000396",
    "kind": "dlg",
    "jp": "選択しているアイテムカテゴリーの[n]アイテムの番号と総数を表しています[n]",
-   "en": ""
+   "en": "Shows the selected item's number and how[n]many items its category has in total.[n]"
   },
   {
    "id": "0003ea",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]④アイテム一覧[n]",
-   "en": ""
+   "en": "School Store (Equip)[n]4. Item List[n]"
   },
   {
    "id": "000419",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]装備枠または品物選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select slot or item[n]"
   },
   {
    "id": "00045c",
    "kind": "dlg",
    "jp": "○ボタン：決定[n]",
-   "en": ""
+   "en": "○ button: Confirm[n]"
   },
   {
    "id": "000478",
    "kind": "dlg",
    "jp": "現在装備している武器・装備品や道具、[n]各カテゴリーの商品が表示されます[n]",
-   "en": ""
+   "en": "Shows the weapon, gear and items equipped[n]now, and the goods in each category.[n]"
   },
   {
    "id": "0004cb",
    "kind": "dlg",
    "jp": "右の数字が値段です[n]",
-   "en": ""
+   "en": "The number on the right is the price.[n]"
   },
   {
    "id": "0004ee",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]⑤ステータス[n]",
-   "en": ""
+   "en": "School Store (Equip)[n]5. Stats[n]"
   },
   {
    "id": "00051b",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000536",
    "kind": "dlg",
    "jp": "武器または装備品の商品に[n]カーソルを合せると、[n]",
-   "en": ""
+   "en": "Move the cursor to a weapon or piece of gear[n]for sale,[n]"
   },
   {
    "id": "000571",
    "kind": "dlg",
    "jp": "それぞれの商品の装備後の[n]ステータス変化を見ることができます[n]",
-   "en": ""
+   "en": "and you can see how the stats would change[n]with it equipped.[n]"
   },
   {
    "id": "0005ba",
    "kind": "dlg",
    "jp": "ステータス変化は[n]各ステータス数値の下に[n]",
-   "en": ""
+   "en": "The changes are shown below each stat's[n]number,[n]"
   },
   {
    "id": "0005ef",
    "kind": "dlg",
    "jp": "赤（ダウン）と青（アップ）の文字で[n]表示されます[n]",
-   "en": ""
+   "en": "in red (down) or blue (up).[n]"
   },
   {
    "id": "00064e",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "000a1d",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "000a45",

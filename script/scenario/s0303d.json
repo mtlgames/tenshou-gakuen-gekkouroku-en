@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・[n]・・・・・・・・あ、あれ？[n]",
-   "en": ".....[n]........H-Huh?[n]"
+   "en": "...[n]...H-Huh?[n]"
   },
   {
    "id": "00044e",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "由紀がこんなもん[n]食べて喜ぶなんて・・[n]",
-   "en": "Yuki, happily eating this kind of stuff...[n]"
+   "en": "And Yuki's actually happy eating this kind of[n]stuff...[n]"
   },
   {
    "id": "000a26",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "由紀がこんなもん[n]食べて喜ぶなんて・・[n]",
-   "en": "Yuki, happily eating this kind of stuff...[n]"
+   "en": "And Yuki's actually happy eating this kind of[n]stuff...[n]"
   },
   {
    "id": "000c06",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・・[n]・・・・残してもいい？[n]",
-   "en": "......[n]...Is it okay if I leave some?[n]"
+   "en": "... ...Is it okay if I leave some?[n]"
   },
   {
    "id": "000f77",

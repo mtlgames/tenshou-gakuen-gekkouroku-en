@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "富士山を見ていると[n]心が洗われるようね。[n]",
-   "en": "Gazing at Mt. Fuji feels like it washes your[n]heart clean, doesn't it?[n]"
+   "en": "Looking at Mt. Fuji just washes all your cares[n]away, doesn't it?[n]"
   },
   {
    "id": "000059",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・あれ、[c:610300]？[n]いたんだ？偶然だね。[n]",
-   "en": "...Oh, [c:610300]? You were here?[n]What a coincidence.[n]"
+   "en": "...Oh, [c:610300]? You're here[n]too? What a coincidence.[n]"
   },
   {
    "id": "000133",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "緊張しろ、とは言わないけど[n][r:2:しかん]弛緩しすぎも良くないわよ。[n]",
-   "en": "I won't tell you to be nervous, but going too[n]limp isn't good either, you know.[n]"
+   "en": "I won't tell you to be tense, but being too[n]relaxed isn't good either, you know.[n]"
   },
   {
    "id": "000342",

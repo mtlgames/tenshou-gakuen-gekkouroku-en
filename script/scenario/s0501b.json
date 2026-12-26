@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほんとに落としたのっ！[n]どこ触ってるのよ、もう！[n]",
-   "en": "I really did drop it! Where do you think[n]you're touching!?[n]"
+   "en": "I really did drop it! And watch where you're[n]touching, jeez![n]"
   },
   {
    "id": "00026c",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ししし信じられないっ！[n]ななななにするのっ！？[n]",
-   "en": "I-I-I don't believe you! Wh-Wh-What are you[n]doing!?[n]"
+   "en": "I-I-I can't believe you! Wh-Wh-What are you[n]doing!?[n]"
   },
   {
    "id": "00031c",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なかなか役に立つじゃない。[n]見直したよ。[n]",
-   "en": "You're pretty useful after all. I take back what[n]I thought about you.[n]"
+   "en": "You're pretty useful after all. Guess I[n]underestimated you.[n]"
   },
   {
    "id": "000473",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "日も落ちてきたし・・[n]あきらめるよ。[n]",
-   "en": "It's getting dark, too... I'll give up.[n]"
+   "en": "It's getting dark, too... I guess that's it.[n]"
   },
   {
    "id": "00064a",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "出てくるといいけど・・[n]・・・ショックだなあ。[n]",
-   "en": "I hope someone hands it in... This really gets[n]me down.[n]"
+   "en": "I hope someone hands it in... Ugh, what a[n]blow.[n]"
   },
   {
    "id": "0006c1",

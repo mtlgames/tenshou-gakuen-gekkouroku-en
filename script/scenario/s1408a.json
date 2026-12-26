@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ヒマな時間に[c:610300]に[n]会うことって多いよね。[n]",
-   "en": "I run into [c:610300] a lot when[n]I've got nothing to do.[n]"
+   "en": "I sure run into you a lot when I've got nothing[n]to do, [c:610300].[n]"
   },
   {
    "id": "000176",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふふふ、怒ってる。[n]おもしろーい。[n]",
-   "en": "Heheh, you're mad. This is fun.[n]"
+   "en": "Heheh, you're mad. This is sooo funny.[n]"
   },
   {
    "id": "0005cd",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほら、さっそく出た。[n]",
-   "en": "See? There it is already.[n]"
+   "en": "See? It's starting already.[n]"
   },
   {
    "id": "0007bf",

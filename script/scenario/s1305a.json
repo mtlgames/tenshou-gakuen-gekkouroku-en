@@ -48,14 +48,14 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "んん？[n]なんじゃ、お主ら・・・[n]",
-   "en": "Hmm? What's this? You lads are...[n]"
+   "en": "Hmm? What's this? Ye lads are...[n]"
   },
   {
    "id": "000193",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・・いや、お前は・・・[n]",
-   "en": "...No, wait, you are...[n]"
+   "en": "...No, wait, ye are...[n]"
   },
   {
    "id": "0001c5",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・で、お主は・・・[n]",
-   "en": "...And you, lad, would be...[n]"
+   "en": "...And ye, lad, would be...[n]"
   },
   {
    "id": "000391",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主もでかくなったなあ！[n]",
-   "en": "You've grown big too, lad![n]"
+   "en": "Ye've grown big too, lad![n]"
   },
   {
    "id": "000416",

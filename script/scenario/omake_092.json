@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
+   "en": "I know we're on watch, but when there's this[n]much nothing going on, it makes you sleeepy.[n]"
   },
   {
    "id": "0000b3",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ブイブイいわしてたんや。[n]",
-   "en": "...and boy, did we think we were hot stuff.[n]"
+   "en": "...and boy, were we hot stuff.[n]"
   },
   {
    "id": "0007d6",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ラギーは視力、姫宮は心に傷を負った。[n]",
-   "en": "For Raggy, it was his eyesight. Himemiya got[n]her heart scarred.[n]"
+   "en": "Raggy lost his eyesight. Himemiya came out[n]of it with a scarred mind.[n]"
   },
   {
    "id": "000891",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ラギーたちは、とっさに張った[n]防御結界で難を逃れたが[n]",
-   "en": "Raggy and the others threw up a barrier in[n]the nick of time and got away...[n]"
+   "en": "Raggy and the others threw up a defensive[n]barrier in the nick of time and came out[n]okay...[n]"
   },
   {
    "id": "000af3",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "最悪や・・・目の前で・・・[n]守るべきものを、自分の手で壊す。[n]",
-   "en": "It was the worst... Right before my eyes...[n]Breakin' what I'm s'posed to protect, with my[n]own hands.[n]"
+   "en": "It was hell... Right before my eyes...[n]Destroyin' what I was s'posed to protect, with[n]my own two hands.[n]"
   },
   {
    "id": "000b8f",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "戦う力を持つことと、持たへんことの[n]どっちが不幸なんやろうな。[n]",
-   "en": "Havin' the power to fight, or not havin' it.[n]Which one d'you reckon's the sorrier lot?[n]"
+   "en": "Havin' the power to fight, or not havin' it.[n]Which d'you reckon's worse?[n]"
   },
   {
    "id": "000d4a",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おまえが、ワイのかわいい生徒には[n]変わらんって。[n]",
-   "en": "You're still one of my adorable students, and[n]that ain't gonna change.[n]"
+   "en": "You're still one of my kids, and I'm fond of ya.[n]That ain't gonna change.[n]"
   },
   {
    "id": "000e9d",

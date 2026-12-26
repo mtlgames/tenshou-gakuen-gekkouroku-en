@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "海藻で作ってるんだね。[n]",
-   "en": "That would be the seaweed it is made from.[n]"
+   "en": "I see, so it is made from seaweed.[n]"
   },
   {
    "id": "00013d",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "また来ることもあるだろうから[n]そのときに、ね。[n]",
-   "en": "I expect we shall come here again. Let us save[n]it for then.[n]"
+   "en": "I expect we will be back sometime. Let's save[n]it for then, shall we?[n]"
   },
   {
    "id": "00075f",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "また来ることもあるだろうから[n]そのときに挑戦してみたいな。[n]",
-   "en": "I expect we shall come here again. I would[n]like to take up the challenge then.[n]"
+   "en": "I expect we will be back sometime. I would[n]like to give it a try then.[n]"
   },
   {
    "id": "0008b5",

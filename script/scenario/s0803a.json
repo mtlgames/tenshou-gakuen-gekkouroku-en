@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここらの高校生かな？[n]スタイルすげーな。やっぱ違うな。[n]",
-   "en": "Think they go to high school around here?[n]Man, what figures. It's just a whole other[n]level.[n]"
+   "en": "Think they go to high school around here?[n]Man, they look amazing. It's just a whole[n]other level.[n]"
   },
   {
    "id": "000126",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もう少し有意義な行動を[n]起こす気はない？[n]",
-   "en": "but have you no inclination to do something[n]a little more worthwhile?[n]"
+   "en": "but could you not find something a little[n]more worthwhile to do?[n]"
   },
   {
    "id": "00020c",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "方策はとりあえずぶつかってみてから[n]考える。[n]",
-   "en": "We'll go crash into 'em first and come up with[n]a plan later.[n]"
+   "en": "First we go for it, then we come up with a[n]plan.[n]"
   },
   {
    "id": "0008a4",
@@ -356,21 +356,21 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・うん。[n]取り合いはやめてくれよ。[n]",
-   "en": "......I see. Kindly don't fight over it.[n]"
+   "en": "...I see. Kindly don't fight over it.[n]"
   },
   {
    "id": "000ab3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "とりあえず、[n]思い出にはなったと思う。[n]",
-   "en": "Well, I guess it made for a memory, anyway.[n]"
+   "en": "Well, at least we got a memory out of it.[n]"
   },
   {
    "id": "000af0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・なによりだね。[n]",
-   "en": "......How very nice for you.[n]"
+   "en": "...How very nice for you.[n]"
   },
   {
    "id": "000b1e",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あーーあ、[n]ほんとに行っちゃったよ。[n]",
-   "en": "Oh dear. He actually went.[n]"
+   "en": "Oh deeear. He actually went.[n]"
   },
   {
    "id": "000c5c",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・うん。[n]ありがとう。[n]",
-   "en": "......I see. Thank you.[n]"
+   "en": "...I see. Thank you.[n]"
   },
   {
    "id": "000d7a",

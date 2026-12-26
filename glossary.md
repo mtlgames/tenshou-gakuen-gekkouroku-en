@@ -121,7 +121,7 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 |---|---|---|---|---|
 | 転生学園月光録 / 転生學園月光録 | Tenshou Gakuen Gekkouroku | | | |
 | 転生学園幻蒼録 / 転生學園幻蒼録 | Tenshou Gakuen Gensouroku | | | |
-| 月詠学院 | Tsukuyomi Academy / Tsukuyomi | | Tokyo, Roppongi | |
+| 月詠学院 | Tsukuyomi Academy / Tsukuyomi / Academy East Wing / Academy West Wing / Academy North Gate | | the wings: place plates with room for 18 letters; Tokyo, Roppongi | |
 | 月詠 | Tsukuyomi | | | |
 | 天照館 | Tenshoukan | | 天照館高等学校 Tenshoukan High School | |
 | 天照郷 | Tenshou Village / Tenshou | | 郷 alone: "the village" | Amaterasu |
@@ -313,7 +313,7 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | 小隊 | platoon* | | | |
 | お札 | paper charm* | | | |
 | 矢立先生 | Yatate-sensei | | school nurse | |
-| ダンディライオン | Dandy Lion | | Ryou mishears "Dandelion" | |
+| ダンディライオン | Dandy Lion / Dandelion | | Ryou mishears "Dandelion" | |
 | アストロツアー | Astro Tour | | Nezumi Land rides: ロックコースター "Rock Coaster", ヘルズマウンテン "Hell's Mountain", ミステリーハウス "Mystery House" | |
 
 ## Decisions from earlier batches

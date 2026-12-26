@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "真面目だねえ。[n]",
-   "en": "You're such a good boy, dude.[n]"
+   "en": "Man, you're such a goody two-shoes.[n]"
   },
   {
    "id": "000310",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "きょろきょろ・・・[n]",
-   "en": "Looking, looking...[n]"
+   "en": "Look left, look right...[n]"
   },
   {
    "id": "0004fb",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・・・・・・・・・・[n]",
-   "en": "......[n]"
+   "en": "...[n]"
   },
   {
    "id": "0005df",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・・若林！[n]弓を持て！[n]",
-   "en": "......Wakabayashi! My bow![n]"
+   "en": "...Wakabayashi! My bow![n]"
   },
   {
    "id": "0008cb",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あーーー、なんやなんや。[n]懇親会が武闘会になるんかい。[n]",
-   "en": "Whoa, whoa, what's all this? Is our tea party[n]turnin' into a war party?[n]"
+   "en": "Whoa, whoa, what's all this? Is our[n]meet-and-greet turnin' into a meet-and-beat?[n]"
   },
   {
    "id": "000951",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・ふん。[n]",
-   "en": "......Hmph.[n]"
+   "en": "...Hmph.[n]"
   },
   {
    "id": "0009de",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それではみなさん、[n]チケットを買いますよーー[n]",
-   "en": "All right, everyone, let's buy our tickets![n]"
+   "en": "Okaaay, everyone, time to buy our tickets![n]"
   },
   {
    "id": "000cb7",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おかげさまでつつがなく、[n]東京見物をしております。[n]",
-   "en": "Thanks to them, I am seeing the sights of[n]Tokyo without mishap.[n]"
+   "en": "Quite safely, I thank you. I am even now[n]seeing the sights of Tokyo.[n]"
   },
   {
    "id": "000e8a",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え？いいんすか？[n]",
-   "en": "Huh? Can we really?[n]"
+   "en": "Huh? For real, ma'am?[n]"
   },
   {
    "id": "000f21",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うれしいっす！[n]",
-   "en": "I'm so happy![n]"
+   "en": "Man, I'm so happy, ma'am![n]"
   },
   {
    "id": "000fa2",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "水上ジェットコースターでーす。[n]",
-   "en": "The water roller coasterrr![n]"
+   "en": "It's the waaater roller coaster![n]"
   },
   {
    "id": "0010c7",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "マリンパーク一番の[n]人気アトラクションですー[n]",
-   "en": "and it's the most popular attraction in the[n]whole Marine Park![n]"
+   "en": "and it's the most popular attraction in the[n]whole Marine Park, you knooow![n]"
   },
   {
    "id": "001134",
@@ -552,21 +552,21 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "必ずみんなでかぶることー[n]",
-   "en": "everybody has to pull it over themselves![n]"
+   "en": "make suuure everybody pulls it over[n]themselves![n]"
   },
   {
    "id": "00126d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そうじゃないと[n]びしょぬれになっちゃいまーす。[n]",
-   "en": "If you don't, you'll get sopping weeet![n]"
+   "en": "Otherwise, you'll get soooaking wet![n]"
   },
   {
    "id": "0012b2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "以上、注意事項でしたー[n]",
-   "en": "And that's it for the safety instructions![n]"
+   "en": "And that's aaall for the safety instructions![n]"
   },
   {
    "id": "0012e0",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "乗り物は六人乗りなので、[n]二組に分かれますよーー[n]",
-   "en": "Each car seats six, so we'll split up into two[n]teams![n]"
+   "en": "Each car seats six, so we'll split up into two[n]teeeams![n]"
   },
   {
    "id": "00137f",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "組み分け、決まりましたーー[n]",
-   "en": "And the teams are decided![n]"
+   "en": "Aaand we have our teams![n]"
   },
   {
    "id": "0013f2",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "では[c:611700]は第１組に[n]乗ってくださーーい。[n]",
-   "en": "Okay, [c:611700], please get on[n]with Team 1![n]"
+   "en": "Okaaay, [c:611700], hop on with[n]Team 1, please![n]"
   },
   {
    "id": "001595",
@@ -748,7 +748,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・・・・・・うん。[n]",
-   "en": "......Yeah.[n]"
+   "en": "...Yeah.[n]"
   },
   {
    "id": "001866",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その絶叫顔、[n]目に焼き付けます、お姉さん！[n]",
-   "en": "I'm burning that screaming face into my[n]memory, miss![n]"
+   "en": "I'm never gonna forget that screaming face,[n]miss![n]"
   },
   {
    "id": "001a71",
@@ -888,7 +888,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ほな、クライマックスでっせー[n]",
-   "en": "All right, folks, here comes the climax![n]"
+   "en": "All right, folks, here comes the grand finale![n]"
   },
   {
    "id": "001c86",
@@ -930,7 +930,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・・・・・・・・・・・知らない。[n]",
-   "en": "...........I have no idea.[n]"
+   "en": "...I have no idea.[n]"
   },
   {
    "id": "001dc7",
@@ -944,14 +944,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みなさん、鳳翔さんに負けないくらい[n]楽しみましょうねーー[n]",
-   "en": "Everyone, let's have just as much fun as[n]Houshou-san did![n]"
+   "en": "Everyone, let's have just as much fun as[n]Houshou-san did, okaaay?[n]"
   },
   {
    "id": "001e57",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・・・・・・・・・・・・[n]",
-   "en": "......[n]"
+   "en": "...[n]"
   },
   {
    "id": "001e87",
@@ -1028,7 +1028,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まあ、そのうち乾くだろ。[n]爽やか爽やか。[n]",
-   "en": "Eh, we'll dry off sooner or later. Refreshing,[n]refreshing![n]"
+   "en": "Eh, we'll dry off sooner or later. Nice and[n]refreshing, right?[n]"
   },
   {
    "id": "0020ab",
@@ -1042,14 +1042,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・・・・・・良くないわよ。[n]",
-   "en": "........Oh, it's bad.[n]"
+   "en": "...Oh, it's bad.[n]"
   },
   {
    "id": "002115",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・・・・・・・・・・・・[n]",
-   "en": "......[n]"
+   "en": "...[n]"
   },
   {
    "id": "002145",
@@ -1084,7 +1084,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・・・・・・・・・知らない。[n]",
-   "en": ".........I have no idea.[n]"
+   "en": "...I have no idea.[n]"
   },
   {
    "id": "00227c",
@@ -1098,14 +1098,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みなさん、鳳翔さんに負けないくらい[n]楽しみましょうねーー[n]",
-   "en": "Everyone, let's have just as much fun as[n]Houshou-san did![n]"
+   "en": "Everyone, let's have just as much fun as[n]Houshou-san did, okaaay?[n]"
   },
   {
    "id": "00230c",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・・・・・・・・・・・・・[n]",
-   "en": "......[n]"
+   "en": "...[n]"
   },
   {
    "id": "00233e",
@@ -1126,7 +1126,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "では、[c:611700]は私と同じ、[n]第２組に乗ってくださーーい。[n]",
-   "en": "Okay, [c:611700], please get on[n]with me and the rest of Team 2![n]"
+   "en": "Okaaay, [c:611700], you're with[n]me! Hop on with Team 2, please![n]"
   },
   {
    "id": "0023f6",
@@ -1210,7 +1210,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・・ごくっ。[n]",
-   "en": "......Gulp.[n]"
+   "en": "...Gulp.[n]"
   },
   {
    "id": "00269b",
@@ -1238,7 +1238,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・・・これしき！[n]",
-   "en": ".......A mere trifle![n]"
+   "en": "...A mere trifle![n]"
   },
   {
    "id": "002767",
@@ -1273,7 +1273,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いや、これからが[n]クライマックスだね。[n]",
-   "en": "No, the climax is still to come.[n]"
+   "en": "No, the grand finale is still to come.[n]"
   },
   {
    "id": "002889",
@@ -1336,14 +1336,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・・・・怖いっ！[n]",
-   "en": "......I am frightened![n]"
+   "en": "...I am frightened![n]"
   },
   {
    "id": "002a74",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・・・ごくん。[n]",
-   "en": ".......Gulp.[n]"
+   "en": "...Gulp.[n]"
   },
   {
    "id": "002aa2",
@@ -1357,7 +1357,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "きゃ・・・・・！！[n]",
-   "en": "Eek......!![n]"
+   "en": "Eek...!![n]"
   },
   {
    "id": "002b00",
@@ -1420,7 +1420,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・・若林、弓！！[n]",
-   "en": "......Wakabayashi, my bow!![n]"
+   "en": "...Wakabayashi, my bow!![n]"
   },
   {
    "id": "002d18",
@@ -1490,7 +1490,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "きゃ・・・・・！！[n]",
-   "en": "Eek......!![n]"
+   "en": "Eek...!![n]"
   },
   {
    "id": "002ee7",

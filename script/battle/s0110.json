@@ -72,7 +72,7 @@
    "id": "000292",
    "kind": "dlg",
    "jp": "なお、道具はブリーフィング等の画面で[n]装備しなければ、戦闘で使用できません[n]",
-   "en": "Items can only be used in battle if you equip[n]them beforehand, on the briefing screen for[n]example.[n]"
+   "en": "You can only use items in battle if you equip[n]them beforehand, on the briefing screen for[n]example.[n]"
   },
   {
    "id": "0002ec",

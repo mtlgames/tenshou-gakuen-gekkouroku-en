@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
+   "en": "I know we're on watch, but when there's this[n]much nothing going on, it makes you sleeepy.[n]"
   },
   {
    "id": "0000a9",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、わたしたちの知らない[n]所で、あんな戦いをしているのに[n]",
-   "en": "You're out there fighting battles like that,[n][c:610f00], where none of us even[n]know about it...[n]"
+   "en": "You're out there fighting battles like that,[n][c:610f00], and we never even[n]know about it...[n]"
   },
   {
    "id": "000719",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、あんな風に戦う[c:610f00]の[n]こと見てて思ったの。[n]",
-   "en": "But watching you fight like that,[n][c:610f00], I thought something.[n]"
+   "en": "But watching you fight like that,[n][c:610f00], I couldn't help[n]thinking...[n]"
   },
   {
    "id": "0007b5",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まぁ、レトルト温めたりとか、[n]それぐらいかもしれないけどね。[n]",
-   "en": "Well, I guess that comes down to heating up[n]ready meals and things like that, though.[n]"
+   "en": "Well, I guess that might just mean heating up[n]instant meals and things like that, though.[n]"
   },
   {
    "id": "0009c3",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだか、くやしいなぁ・・・[n]",
-   "en": "That kind of hurts, you know...[n]"
+   "en": "I kind of hate that, you know...[n]"
   },
   {
    "id": "000dda",
@@ -419,14 +419,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、わたしが決心して、[n]ちゃんとね、[c:610f00]のこと[n]",
-   "en": "Oh, come on. I made up my mind that I was[n]going to be good, [c:610f00]...[n]"
+   "en": "Oh, come on. I'd finally made up my mind,[n][c:610f00]...[n]"
   },
   {
    "id": "000ee8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "笑顔で応援しようと思って[n]がんばってるのに[n]",
-   "en": "...and cheer you on with a smile, and I'm[n]trying so hard...[n]"
+   "en": "...to cheer you on properly, with a smile, and[n]I'm trying so hard...[n]"
   },
   {
    "id": "000f29",

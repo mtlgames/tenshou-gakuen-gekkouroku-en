@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "監視役が全てやられている。[n]",
-   "en": "Every one of the lookouts has been taken out.[n]"
+   "en": "Every lookout is down.[n]"
   },
   {
    "id": "000080",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おい、どないした？[n]",
-   "en": "Hey, what happened?[n]"
+   "en": "Hey, what's goin' on?[n]"
   },
   {
    "id": "0000cc",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おい、中で！[n]",
-   "en": "Hey, in there![n]"
+   "en": "Hey! Look, in there![n]"
   },
   {
    "id": "000187",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あの、京羅樹教官は・・・[n]",
-   "en": "Um, Instructor Kyouragi, are you...[n]"
+   "en": "Um, is Instructor Kyouragi...[n]"
   },
   {
    "id": "00024a",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "教官、大丈夫っすか・・・って[n]大丈夫じゃなさそうですね。[n]",
-   "en": "Instructor, you okay? ...Uh, guess you're not,[n]huh, sir?[n]"
+   "en": "Instructor, you okay, sir? ...Uh, guess that's a[n]no.[n]"
   },
   {
    "id": "0002cc",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "言ったろ。おまえたちみたいな[n]ヒヨっ子が口にする台詞じゃない。[n]",
-   "en": "I told you, didn't I? That's not a line for baby[n]chicks like you.[n]"
+   "en": "I told you, didn't I? That's not a line for[n]greenhorns like you.[n]"
   },
   {
    "id": "0003bd",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なんだ、そんなにニコニコして。[n]ちゃんと、わかってんのかぁ？[n]",
-   "en": "What are you grinning like that for? You sure[n]you understand?[n]"
+   "en": "What's with the big grin? You suuure you get[n]it?[n]"
   },
   {
    "id": "00069b",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ただな、聞いておきたかったんだ。[n]お前の覚悟を。[n]",
-   "en": "I just wanted to hear it from you, that's all.[n]How ready you are.[n]"
+   "en": "I just wanted to hear it from you, that's all.[n]Whether you've got the resolve.[n]"
   },
   {
    "id": "00077c",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そうだな。[n]簡単には答えは出ない話だろう。[n]",
-   "en": "Yeah. I guess it's not a thing you can answer[n]just like that.[n]"
+   "en": "Yeah. Guess there's no easy answer to that[n]one.[n]"
   },
   {
    "id": "000a4d",

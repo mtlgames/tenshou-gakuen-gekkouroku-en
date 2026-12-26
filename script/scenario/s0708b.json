@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・・あのねえ。[n]・・・・ったく。[n]",
-   "en": "......Now, look, you. ......Sheesh.[n]"
+   "en": "...Now, look, you. ...Sheesh.[n]"
   },
   {
    "id": "0001e0",
@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・・ったく。[n]これもタカの教育成果かしらね・・[n]",
-   "en": "......Sheesh. I wonder if this is Taka's fine[n]teaching too...[n]"
+   "en": "...Sheesh. I wonder if this is Taka's fine[n]teaching too...[n]"
   },
   {
    "id": "000255",
    "kind": "dlg",
    "speaker": "him",
    "jp": "悪いけど、不満なら聞けないわ。[n]こっちもきつきつでやってるんだから。[n]",
-   "en": "Sorry, but I'm not taking any complaints. I'm[n]running on a shoestring over here, you know.[n]"
+   "en": "Sorry, but I'm not taking any complaints.[n]We're stretched pretty thin ourselves, you[n]know.[n]"
   },
   {
    "id": "0002b0",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "悪いけど、不満なら聞けないわ。[n]こっちもきつきつでやってるんだから。[n]",
-   "en": "Sorry, but I'm not taking any complaints. I'm[n]running on a shoestring over here, you know.[n]"
+   "en": "Sorry, but I'm not taking any complaints.[n]We're stretched pretty thin ourselves, you[n]know.[n]"
   },
   {
    "id": "000429",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "悪いけど、不満なら聞けないわ。[n]こっちもきつきつでやってるんだから。[n]",
-   "en": "Sorry, but I'm not taking any complaints. I'm[n]running on a shoestring over here, you know.[n]"
+   "en": "Sorry, but I'm not taking any complaints.[n]We're stretched pretty thin ourselves, you[n]know.[n]"
   },
   {
    "id": "0004ed",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "悪いけど、不満なら聞けないわ。[n]こっちもきつきつでやってるんだから。[n]",
-   "en": "Sorry, but I'm not taking any complaints. I'm[n]running on a shoestring over here, you know.[n]"
+   "en": "Sorry, but I'm not taking any complaints.[n]We're stretched pretty thin ourselves, you[n]know.[n]"
   },
   {
    "id": "0005b7",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "てなわけで、[n]今日もがんばってきなさい！[n]",
-   "en": "So with that said, get out there and give it all[n]you've got today too![n]"
+   "en": "And on that note, get out there and give it[n]your best again today![n]"
   },
   {
    "id": "0006fe",

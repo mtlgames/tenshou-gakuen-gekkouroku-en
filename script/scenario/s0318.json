@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、優勝とかあるのかって？[n]",
-   "en": "Huh? Is there even a championship?[n]"
+   "en": "Huh? You wanna know if there even is a[n]championship?[n]"
   },
   {
    "id": "0000a5",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わかってるのか[c:610100]。[n]今日から猛特訓だ。[n]",
-   "en": "You hear me, [c:610100]? Starting[n]today, it's hardcore special training![n]"
+   "en": "You hear me, [c:610100]? Starting[n]today, we're training like crazy![n]"
   },
   {
    "id": "00014b",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それとあとは作戦だ。他のやつらを[n]邪魔しつつ自分だけパンを…[n]",
-   "en": "And then there's strategy. Like, block the[n]other guys while we grab all the bread...[n]"
+   "en": "And then there's strategy. Like, get in the[n]other guys' way and snag the bread all for[n]myself...[n]"
   },
   {
    "id": "000447",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "生徒と先生っていうよりも・・・[n]あのペースについていけるかどうかだ。[n]",
-   "en": "Not so much 'cause she's a teacher... It's more[n]like, could you ever keep up with her pace?[n]"
+   "en": "Not so much 'cause she's a teacher... It's more[n]like, could you ever keep up with her?[n]"
   },
   {
    "id": "000b3d",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、それでさ光が今日はみんなで[n]どこかに行かないかって言ってるんだ。[n]",
-   "en": "Yes. Hikaru would like to know if we might[n]all go somewhere today.[n]"
+   "en": "Yes. Hikaru was asking whether we'd all like[n]to go somewhere today.[n]"
   },
   {
    "id": "000ec8",

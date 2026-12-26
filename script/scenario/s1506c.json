@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "参考までに、お前の希望なんかも[n]聞いちゃおうかな、って。[n]",
-   "en": "So, just for reference, I figured I'd ask what[n]you'd like, too.[n]"
+   "en": "So, just outta curiosity, I figured I'd ask what[n]you'd like, too.[n]"
   },
   {
    "id": "0000d0",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーーん。ＯＫ。[n]参考までに聞いておくよ。[n]",
-   "en": "Hmmm. Okay. I'll keep it in mind, just for[n]reference.[n]"
+   "en": "Hmmm. Okay. Just thought I'd ask.[n]"
   },
   {
    "id": "00032e",

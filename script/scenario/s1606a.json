@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "おぼえてるよねっ！[n]",
-   "en": "You do remember, right![n]"
+   "en": "You do remember, riiight!?[n]"
   },
   {
    "id": "000337",
@@ -230,14 +230,14 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うん、これからいっつも[n]",
-   "en": "Yup! From now on, aaall the time,[n]"
+   "en": "Yup! And from now on,[n]"
   },
   {
    "id": "0006db",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "いっしょにあそべるねっ！[n]",
-   "en": "we can play together![n]"
+   "en": "we can play together aaall the time![n]"
   },
   {
    "id": "00070b",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "レベルが違いすぎて[n]突っ込みどころが見つからない・・！[n]",
-   "en": "She's on such a different level that I can't find[n]a place to start correcting her...![n]"
+   "en": "She is on such a different level that I don't[n]even know where to begin...![n]"
   },
   {
    "id": "000ebe",
@@ -594,7 +594,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれもなんだか[n]いいことした気分っすよ。[n]",
-   "en": "Now I kinda feel like I did a good deed too.[n]"
+   "en": "Now I kinda feel like I did a good deed too,[n]ma'am.[n]"
   },
   {
    "id": "001264",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、お供はおれですか・・[n]",
-   "en": "Oh, so I'm the one who gets dragged along...[n]"
+   "en": "Oh. So I'm the escort, huh...[n]"
   },
   {
    "id": "001394",
@@ -663,7 +663,7 @@
    "id": "001a1e",
    "kind": "choice",
    "jp": "生で丸かじり。",
-   "en": "Raw, head first."
+   "en": "Just chomp it raw."
   }
  ]
 }

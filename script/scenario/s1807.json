@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "おのれぇ・・・だが無為には死なぬ・・[n]貴様らクズどもも・・・道連れにぃ！[n]",
-   "en": "Curse you... Yet I'll not die in vain... You[n]scum... shall come with meee![n]"
+   "en": "Curse you... Yet I'll not die in vain... You[n]scum... I'll drag you all down with meee![n]"
   },
   {
    "id": "000079",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "我が宿ったことで現れ出たものに[n]すぎない。[n]",
-   "en": "It is but a thing that came forth because I[n]dwelt within you.[n]"
+   "en": "It came forth only because I dwelt within you.[n]"
   },
   {
    "id": "00023c",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "その現れである魂神と験力。[n]",
-   "en": "The tamagami and gen power are the signs of[n]it.[n]"
+   "en": "Their tamagami and their gen power are its[n]manifestation.[n]"
   },
   {
    "id": "0002c5",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "役目を終えた我は、お前をこの場から[n]守り、静かに眠りにつくのみだ。[n]",
-   "en": "My task is done. I need only guard you from[n]what comes here, and pass quietly into sleep.[n]"
+   "en": "My task is done. It remains only to shield you[n]from this peril, and to pass quietly into sleep.[n]"
   },
   {
    "id": "00035f",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "nus",
    "jp": "そうみたいよ。なんだか[n]口止めされているみたいだけど。[n]",
-   "en": "Seems so. It sounds like we've been told to[n]keep quiet about it, though.[n]"
+   "en": "Seems so. Sounds like the staff's been told to[n]keep quiet about it, though.[n]"
   },
   {
    "id": "0005a5",

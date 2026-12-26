@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "・・・・・・・まぁな。[n]",
-   "en": "......Yeah, there's that.[n]"
+   "en": "...Yeah, there's that.[n]"
   },
   {
    "id": "000135",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "こっちは[r:4:けんもちこうせい]剣持昴生。[n]ＳＧコースの一員や。[n]",
-   "en": "This here's Kousei Kenmochi. He's one of our[n]SG course bunch.[n]"
+   "en": "This here's Kousei Kenmochi. He's in the SG[n]course too.[n]"
   },
   {
    "id": "0001fd",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "よし、僕らも行くぞ。[n]",
-   "en": "All right, let us be off as well.[n]"
+   "en": "All right, let's get going too.[n]"
   },
   {
    "id": "000a73",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "よし、僕らも行くぞ。[n]",
-   "en": "All right, let us be off as well.[n]"
+   "en": "All right, let's get going too.[n]"
   },
   {
    "id": "000cc0",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うんうん。幼なじみでずっといっしょに[n]育ってきたのに、二週間も離ればなれで[n]",
-   "en": "Yeah, yeah. We're childhood friends who[n]grew up together, and then we were apart for[n]two whole weeks,[n]"
+   "en": "Uh-huh, uh-huh. We're childhood friends,[n]we've always been together, and then we[n]were apart for two whole weeks,[n]"
   },
   {
    "id": "000e0d",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "よし、僕らも行くぞ。[n]",
-   "en": "All right, let us be off as well.[n]"
+   "en": "All right, let's get going too.[n]"
   },
   {
    "id": "000f13",

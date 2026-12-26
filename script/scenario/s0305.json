@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "い、いいから行くぞ。[n]",
-   "en": "N-Never mind that, let us get going.[n]"
+   "en": "N-Never mind that. Let's go.[n]"
   },
   {
    "id": "0005a6",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ウォラーレ・レムレース　[n]　レギオー　プローティヌス[n]",
-   "en": "Volare Lemures,[n]Legio, protinus.[n]"
+   "en": "Volare Lemures, Legio, Protinus.[n]"
   },
   {
    "id": "0006dd",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "反応があった。[n]",
-   "en": "I have a reaction.[n]"
+   "en": "They've found something.[n]"
   },
   {
    "id": "0007ca",

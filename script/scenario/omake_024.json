@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んーーしかし、静かだなぁ・・・・[n]音がないっていうんじゃなくて、[n]",
-   "en": "Maaan, it sure is quiet, though.... And I don't[n]mean like there's no sound,[n]"
+   "en": "Maaan, it sure is quiet, though... And I don't[n]mean like there's no sound,[n]"
   },
   {
    "id": "0000b4",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "要約しすぎよ。[n]",
-   "en": "You summed it up too much.[n]"
+   "en": "You left way too much out.[n]"
   },
   {
    "id": "00057e",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え・・・・・・それで、終わりですか？[n]",
-   "en": "Er...... Is that all?[n]"
+   "en": "Er... Is that all?[n]"
   },
   {
    "id": "00063b",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光も、村長さんとお話したよ。[n]",
-   "en": "Hikaru talked to the village chief, too![n]"
+   "en": "Hikaru talked to Chief-san, too![n]"
   },
   {
    "id": "000721",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "私も・・・・[n]",
-   "en": "So did I....[n]"
+   "en": "So did I...[n]"
   },
   {
    "id": "000745",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やっと到着だよ・・・[n]なんだか足下がフラフラする。[n]",
-   "en": "Here at last... The ground seems to be[n]swaying beneath my feet.[n]"
+   "en": "Here at last... I feel rather unsteady on my[n]feet.[n]"
   },
   {
    "id": "0009e1",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ね・・・・あれ・・・・・・・・・[n]",
-   "en": "Yeah.... Wait.........[n]"
+   "en": "Yeah... Wait...[n]"
   },
   {
    "id": "000b26",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まさかぁ・・・・・・[n]",
-   "en": "No waaay......[n]"
+   "en": "No waaay...[n]"
   },
   {
    "id": "000ca6",

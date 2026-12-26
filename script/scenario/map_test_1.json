@@ -5,85 +5,85 @@
    "id": "000008",
    "kind": "dlg",
    "jp": "人ロード[n]",
-   "en": ""
+   "en": "Load person[n]"
   },
   {
    "id": "00001b",
    "kind": "dlg",
    "jp": "人表示[n]",
-   "en": ""
+   "en": "Show person[n]"
   },
   {
    "id": "000032",
    "kind": "dlg",
    "jp": "人表示２[n]",
-   "en": ""
+   "en": "Show person 2[n]"
   },
   {
    "id": "00004b",
    "kind": "dlg",
    "jp": "人表示３[n]",
-   "en": ""
+   "en": "Show person 3[n]"
   },
   {
    "id": "000064",
    "kind": "dlg",
    "jp": "人表示４[n]",
-   "en": ""
+   "en": "Show person 4[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "jp": "人表示５[n]",
-   "en": ""
+   "en": "Show person 5[n]"
   },
   {
    "id": "000098",
    "kind": "dlg",
    "jp": "流れテスト[n]",
-   "en": ""
+   "en": "Flow test[n]"
   },
   {
    "id": "0000b3",
    "kind": "dlg",
    "jp": "人表示０から１[n]",
-   "en": ""
+   "en": "Show person 0 to 1[n]"
   },
   {
    "id": "0000d2",
    "kind": "dlg",
    "jp": "人表示１から０[n]",
-   "en": ""
+   "en": "Show person 1 to 0[n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "jp": "人表示０から２[n]",
-   "en": ""
+   "en": "Show person 0 to 2[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "jp": "人表示２から０[n]",
-   "en": ""
+   "en": "Show person 2 to 0[n]"
   },
   {
    "id": "00012f",
    "kind": "dlg",
    "jp": "人表示０から１[n]",
-   "en": ""
+   "en": "Show person 0 to 1[n]"
   },
   {
    "id": "00014e",
    "kind": "dlg",
    "jp": "人表示１から２[n]",
-   "en": ""
+   "en": "Show person 1 to 2[n]"
   },
   {
    "id": "00016d",
    "kind": "dlg",
    "jp": "人表示２から１[n]完了。[n]",
-   "en": ""
+   "en": "Show person 2 to 1.[n]Done.[n]"
   }
  ]
 }

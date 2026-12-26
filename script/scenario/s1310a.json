@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んだよ、いい年こいたおっさんや[n]じいさん連中が[n]",
-   "en": "What the hell, man? A bunch of guys who are[n]old enough to know better, middle-aged men[n]and grandpas,[n]"
+   "en": "What the hell, man? A bunch of grown men[n]and old geezers,[n]"
   },
   {
    "id": "0005cc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よってたかって、[n]紫上さんをイジめやがって・・[n]",
-   "en": "all ganging up to bully Shinokami-san...[n]"
+   "en": "all ganging up to pick on Shinokami-san...[n]"
   },
   {
    "id": "000611",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "いまのおれ達に別件で動くような[n]余裕はない。[n]",
-   "en": "We can't spare the strength for a separate[n]matter now.[n]"
+   "en": "We can't afford to get sidetracked now.[n]"
   },
   {
    "id": "0009a5",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もうすぐ戦いなんだから、[n]ちゃんと準備をしておかなきゃ・・[n]",
-   "en": "The battle's coming soon. We've got to get[n]properly ready for it...[n]"
+   "en": "The battle's coming soon. We need to make[n]sure we're ready...[n]"
   },
   {
    "id": "000a44",
@@ -328,21 +328,21 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "・・・・除し・・て・・・[n]",
-   "en": "......by... force......[n]"
+   "en": "...by... force...[n]"
   },
   {
    "id": "000b18",
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "あ、[n]あ、あ・・・・・・[n]",
-   "en": "Ah... A-Ah......[n]"
+   "en": "Ah... A-Ah...[n]"
   },
   {
    "id": "000b47",
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "バカな・・・・・・[n]バカな・・・・・・・！！[n]",
-   "en": "Impossible...... It's impossible......!![n]"
+   "en": "Impossible... It's impossible...!![n]"
   },
   {
    "id": "000b8a",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "こんな・・・[n]バカな・・・・・・[n]",
-   "en": "This is... This is impossible......[n]"
+   "en": "This is... This is impossible...[n]"
   },
   {
    "id": "000d14",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "あ・・・・・[n]",
-   "en": "Ah......[n]"
+   "en": "Ah...[n]"
   },
   {
    "id": "000def",
@@ -601,14 +601,14 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "・・・・・・・・[n]・・・・生きてた・・・[n]",
-   "en": "............He's alive...[n]"
+   "en": "...He's alive...[n]"
   },
   {
    "id": "0012f6",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "やっぱり、生きてた・・・！[n]",
-   "en": "He was alive after all...![n]"
+   "en": "I knew it... He's alive...![n]"
   },
   {
    "id": "001328",
@@ -853,7 +853,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "・・もう、どこにも行かない。[n]",
-   "en": "...I will never go anywhere again.[n]"
+   "en": "...I am never going away again.[n]"
   },
   {
    "id": "001ad0",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "お気持ちは受け取りますが、[n]期待しないでおきますね。[n]",
-   "en": "I accept the sentiment, but I will try not to[n]expect too much.[n]"
+   "en": "I appreciate the sentiment, but I will try not[n]to get my hopes up.[n]"
   },
   {
    "id": "001b90",

@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・・ん？[n]お前は・・・[n]",
-   "en": "...Hm? Now, you are...[n]"
+   "en": "...Hm? Now, ye are...[n]"
   },
   {
    "id": "000086",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・で、お主は・・・[n]",
-   "en": "...And you, lad, would be...[n]"
+   "en": "...And ye, lad, would be...[n]"
   },
   {
    "id": "000252",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主もでかくなったなあ！[n]",
-   "en": "You've grown big too, lad![n]"
+   "en": "Ye've grown big too, lad![n]"
   },
   {
    "id": "0002d7",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "まぁ良い。ではしばらくぶりに[n]鍛えてやるとしよう。[n]",
-   "en": "Ah, never mind. It's been a good while, so[n]let's give ye a proper training![n]"
+   "en": "Ah, never mind. It's been a good while, so[n]let's put ye through your paces![n]"
   },
   {
    "id": "000426",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "はっはっはっはっは[n]遠慮はいらんぞぉ！[n]",
-   "en": "Hahahahaha! No need to hold back, lads![n]"
+   "en": "Hahahahaha! No need to be shy, lads![n]"
   },
   {
    "id": "0004a0",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "またよろしくお願いしますね。[n]",
-   "en": "We'll be glad to have your help again.[n]"
+   "en": "I hope we can count on your help again.[n]"
   },
   {
    "id": "000790",

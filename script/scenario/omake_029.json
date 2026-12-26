@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "siz",
    "jp": "ぐあああああああ・・・・・・・・・・[n]",
-   "en": "Guaaaaaaaaah..........[n]"
+   "en": "Guaaaaaaaaah...[n]"
   },
   {
    "id": "000060",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今さら、可哀想だのとムダな言い合いは[n]するつもりはない。[n]",
-   "en": "I'm not wasting breath arguing over who[n]deserves pity. Not now.[n]"
+   "en": "I'm not wasting breath on whether he's to be[n]pitied. Not now.[n]"
   },
   {
    "id": "000380",
@@ -118,14 +118,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "それに・・・月詠に、[n]月詠なりのやり方があるように、[n]",
-   "en": "Besides... just as Tsukuyomi has Tsukuyomi's[n]way of doing things,[n]"
+   "en": "Besides... just as Tsukuyomi has its own way[n]of doing things,[n]"
   },
   {
    "id": "000473",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "我ら天照館にも、[n]天照館なりのやり方があります。[n]",
-   "en": "so do we of Tenshoukan have Tenshoukan's[n]way.[n]"
+   "en": "so too do we of Tenshoukan have ours.[n]"
   },
   {
    "id": "0004ba",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今さら、可哀想だのとムダな言い合いは[n]するつもりはない。[n]",
-   "en": "I'm not wasting breath arguing over who[n]deserves pity. Not now.[n]"
+   "en": "I'm not wasting breath on whether he's to be[n]pitied. Not now.[n]"
   },
   {
    "id": "000869",
@@ -251,14 +251,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "それに・・・月詠に、[n]月詠なりのやり方があるように[n]",
-   "en": "Besides... just as Tsukuyomi has Tsukuyomi's[n]way of doing things,[n]"
+   "en": "Besides... just as Tsukuyomi has its own way[n]of doing things,[n]"
   },
   {
    "id": "00095a",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "我ら天照館にも、[n]天照館なりのやり方があります。[n]",
-   "en": "so do we of Tenshoukan have Tenshoukan's[n]way.[n]"
+   "en": "so too do we of Tenshoukan have ours.[n]"
   },
   {
    "id": "0009a1",
@@ -286,14 +286,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "人を通り、魔のみを斬る[n]封魔の剣でございます。[n]",
-   "en": "This is the tenma-sealing blade. It passes[n]through the man and cuts only the evil.[n]"
+   "en": "This is the tenma-sealing blade. It passes[n]through the man and cuts only the tenma.[n]"
   },
   {
    "id": "000aa6",
    "kind": "dlg",
    "speaker": "siz",
    "jp": "うごぁぁぁぁぁぁぁ・・・・・・・[n]",
-   "en": "Ugoaaaaaaaah.......[n]"
+   "en": "Ugoaaaaaaaah...[n]"
   },
   {
    "id": "000ade",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "age",
    "jp": "第一報の段階で情報が漏れました。[n]",
-   "en": "Information leaked at the stage of the first[n]report.[n]"
+   "en": "Word leaked out as soon as the first report[n]came in.[n]"
   },
   {
    "id": "000eed",
@@ -496,14 +496,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "この御封地をやぶられると[n]",
-   "en": "If this Seal Site is broken,[n]"
+   "en": "If this Seal Site is breached,[n]"
   },
   {
    "id": "00115c",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "十三の御封地のうち、[n]四ヶ所がやぶられることになる。[n]",
-   "en": "then four of the thirteen Seal Sites will have[n]been broken.[n]"
+   "en": "then four of the thirteen Seal Sites will have[n]been breached.[n]"
   },
   {
    "id": "0011a7",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うっ・・・・まだ気持ち悪い・・・・[n]",
-   "en": "Urgh.... I still feel ill....[n]"
+   "en": "Urgh... I still feel ill...[n]"
   },
   {
    "id": "00138d",

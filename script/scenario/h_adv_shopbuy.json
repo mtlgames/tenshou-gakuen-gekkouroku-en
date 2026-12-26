@@ -5,199 +5,199 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]①総額と残高[n]",
-   "en": ""
+   "en": "School Store (Buy)[n]1. Total and Funds[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "jp": "総額とは、現在選択中の[n]購入商品の総額を表しています[n]",
-   "en": ""
+   "en": "Total shows the combined price of the goods[n]you have selected.[n]"
   },
   {
    "id": "000099",
    "kind": "dlg",
    "jp": "残高とは、[n]現在の所持金を表しており[n]",
-   "en": ""
+   "en": "Funds shows how much money you have now.[n]"
   },
   {
    "id": "0000ca",
    "kind": "dlg",
    "jp": "商品を購入すると[n]その価格分が引かれていきます[n]",
-   "en": ""
+   "en": "When you buy goods, their price is deducted[n]from your funds.[n]"
   },
   {
    "id": "000108",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]②アイテムカテゴリー[n]",
-   "en": ""
+   "en": "School Store (Buy)[n]2. Item Categories[n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー左右：カテゴリー選択[n]",
-   "en": ""
+   "en": "Controls:[n]Left / Right buttons: Select category[n]"
   },
   {
    "id": "000170",
    "kind": "dlg",
    "jp": "道具購入時にアイテムカテゴリーを[n]切り替えることができます[n]",
-   "en": ""
+   "en": "While buying items, you can switch between[n]item categories.[n]"
   },
   {
    "id": "0001b7",
    "kind": "dlg",
    "jp": "アイテムカテゴリーは、それぞれの[n]品物を購入する時に選択します[n]",
-   "en": ""
+   "en": "Select an item category when you buy that[n]kind of item.[n]"
   },
   {
    "id": "000202",
    "kind": "dlg",
    "jp": "アイテムカテゴリーは[n]画面左から[n]",
-   "en": ""
+   "en": "From the left of the screen, the item[n]categories are[n]"
   },
   {
    "id": "00022f",
    "kind": "dlg",
    "jp": "武器／装備品／回復系アイテム／[n]攻撃系アイテム／所持品一覧[n]",
-   "en": ""
+   "en": "Weapons / Gear / Healing Items / Attack Items[n]/ Inventory,[n]"
   },
   {
    "id": "000276",
    "kind": "dlg",
    "jp": "の全５種類となっています[n]",
-   "en": ""
+   "en": "five kinds in all.[n]"
   },
   {
    "id": "00029c",
    "kind": "dlg",
    "jp": "なお「買う」で購入したものは、[n]",
-   "en": ""
+   "en": "To equip something you got through Buy,[n]"
   },
   {
    "id": "0002c8",
    "kind": "dlg",
    "jp": "全体マップ上で[n]ステータス（□ボタン）を表示し、[n]",
-   "en": ""
+   "en": "open Status (□ button) on the Campus Map[n]"
   },
   {
    "id": "000305",
    "kind": "dlg",
    "jp": "装備してください[n]",
-   "en": ""
+   "en": "and equip it there.[n]"
   },
   {
    "id": "000326",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]③アイテム番号と総数[n]",
-   "en": ""
+   "en": "School Store (Buy)[n]3. Item Number and Total[n]"
   },
   {
    "id": "00035b",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000376",
    "kind": "dlg",
    "jp": "選択しているアイテムカテゴリーの[n]アイテムの番号と総数を表しています[n]",
-   "en": ""
+   "en": "Shows the selected item's number and how[n]many items its category has in total.[n]"
   },
   {
    "id": "0003ca",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]④アイテム一覧[n]",
-   "en": ""
+   "en": "School Store (Buy)[n]4. Item List[n]"
   },
   {
    "id": "0003f9",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]品物選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select item[n]"
   },
   {
    "id": "000430",
    "kind": "dlg",
    "jp": "○ボタン：決定[n]",
-   "en": ""
+   "en": "○ button: Confirm[n]"
   },
   {
    "id": "00044c",
    "kind": "dlg",
    "jp": "各カテゴリーの[n]商品と金額が表示されます[n]",
-   "en": ""
+   "en": "Shows the goods in each category and what[n]they cost.[n]"
   },
   {
    "id": "000481",
    "kind": "dlg",
    "jp": "右の数字が値段です[n]",
-   "en": ""
+   "en": "The number on the right is the price.[n]"
   },
   {
    "id": "0004a4",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]⑤買うアイテム一覧[n]",
-   "en": ""
+   "en": "School Store (Buy)[n]5. List of Items to Buy[n]"
   },
   {
    "id": "0004d7",
    "kind": "dlg",
    "jp": "【操作】[n]□ボタン：選択中道具キャンセル[n]",
-   "en": ""
+   "en": "Controls:[n]□ button: Cancel selected item[n]"
   },
   {
    "id": "00050c",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]品物選択・個数選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select item, select[n]quantity[n]"
   },
   {
    "id": "00054d",
    "kind": "dlg",
    "jp": "購入する品物がウィンドウ内に[n]表示されていきます[n]",
-   "en": ""
+   "en": "The items you are going to buy are shown in[n]this window.[n]"
   },
   {
    "id": "00058a",
    "kind": "dlg",
    "jp": "選択中ウィンドウ内の品物を[n]キャンセルする場合は[n]",
-   "en": ""
+   "en": "To cancel an item in the Selected window,[n]"
   },
   {
    "id": "0005c7",
    "kind": "dlg",
    "jp": "□ボタンを押した後、[n]キャンセルしたい品物に[n]",
-   "en": ""
+   "en": "press the □ button, move the cursor[n]"
   },
   {
    "id": "000600",
    "kind": "dlg",
    "jp": "カーソルを合わせて[n]○ボタンを押してください[n]",
-   "en": ""
+   "en": "to the item you want to cancel, and press the[n]○ button.[n]"
   },
   {
    "id": "000639",
    "kind": "dlg",
    "jp": "ここでキャンセル個数を入力し、[n]○ボタンを押して決定します[n]",
-   "en": ""
+   "en": "Then enter how many to cancel and press the[n]○ button to confirm.[n]"
   },
   {
    "id": "0006a2",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "000a7a",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "000aa2",

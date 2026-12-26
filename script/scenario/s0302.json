@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "旧校舎の幽霊ねぇ。[n]確かめてみる価値はあるかな。[n]",
-   "en": "A ghost in the old school building, eh? Might[n]be worth checking out.[n]"
+   "en": "The ghost of the old school building, eh?[n]Might be worth checking out.[n]"
   },
   {
    "id": "000061",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あそこは、五年前の建て替えのときに[n]すっかり片づけたはずなんだけどねぇ。[n]",
-   "en": "We were supposed to have cleaned that place[n]out completely when we rebuilt five years[n]ago.[n]"
+   "en": "I could've sworn we cleared that place out[n]completely when we rebuilt five years ago.[n]"
   },
   {
    "id": "000244",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それ以前に、エセ大阪人ってどういう[n]こっちゃ。[n]",
-   "en": "And before that, what in tarnation's a \"phony[n]Osakan\"?[n]"
+   "en": "And more to the point, what's a \"phony[n]Osakan\" supposed to be?[n]"
   },
   {
    "id": "000a67",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あー、関西人は人間であるまえに[n]芸人なんや。[n]",
-   "en": "Aw, Osaka folks are comedians first and[n]human bein's second.[n]"
+   "en": "Aw, us Kansai folks are comedians first and[n]human bein's second.[n]"
   },
   {
    "id": "000e29",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ほら、握手や。[n]",
-   "en": "C'mon, let's shake on it.[n]"
+   "en": "C'mon, put 'er there.[n]"
   },
   {
    "id": "000fd5",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "どうも、信用されてないみたいだぞ。[n]",
-   "en": "Looks like he doesn't trust you.[n]"
+   "en": "Looks like you're not exactly trusted around[n]here.[n]"
   },
   {
    "id": "0010f9",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "何かの罰ゲームなのかと思っちゃったよ。[n]光が何か悪いことしたのかなって。[n]",
-   "en": "I thought it was some kinda penalty game![n]Like, did Hikaru do something bad?[n]"
+   "en": "I thought it was some kinda punishment![n]Like, did Hikaru do something bad?[n]"
   },
   {
    "id": "00134c",
@@ -629,7 +629,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "愛っていうのは、時間をかけて育てて[n]いくものなの。[n]",
-   "en": "Love is something you've gotta take your time[n]and raise, see?[n]"
+   "en": "Love is something you've gotta nurture, a[n]little at a time, see?[n]"
   },
   {
    "id": "00173b",
@@ -846,7 +846,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "遠征のお土産。[n]ミッチーのぶんだったけどあげちゃう。[n]",
-   "en": "It's a souvenir from our trip. It was gonna be[n]Mitchy's, but you can have it.[n]"
+   "en": "It's a souvenir from our expedition. It was[n]gonna be Mitchy's, but you can have it.[n]"
   },
   {
    "id": "001e4e",
@@ -895,7 +895,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光のことは、光って呼んでいいよ。[n][c:610600]は[c:610600]でいい？[n]",
-   "en": "You can call Hikaru just Hikaru. Is it okay if I[n]call you [c:610600]?[n]"
+   "en": "You can just call Hikaru \"Hikaru\"![n][c:610600], is it okay if I call you[n][c:610600]?[n]"
   },
   {
    "id": "001fdc",
@@ -1315,7 +1315,7 @@
    "id": "003a92",
    "kind": "choice",
    "jp": "ちがうよ。",
-   "en": "No, I'm not."
+   "en": "That's not why."
   },
   {
    "id": "003bf9",
@@ -1357,7 +1357,7 @@
    "id": "0044e6",
    "kind": "caption",
    "jp": "学院内・夕",
-   "en": "Academy - Evening"
+   "en": "Campus - Evening"
   }
  ]
 }

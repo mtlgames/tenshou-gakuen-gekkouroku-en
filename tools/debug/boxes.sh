@@ -1,15 +1,17 @@
 # Every box of docs/boxes.tsv in the marker build (tools/marker.py): bash tools/debug/boxes.sh   (~15 min, 8 emulators)
 # Shots go to work/qa/boxes/<run>/f<frame>.png, the paths docs/boxes.tsv names. Prints the runs that failed.
+# The same screens of another build (its text must be script/ as it is now): bash tools/debug/boxes.sh ISO OUTDIR
 cd "$(dirname "$0")/../.." || exit 1
-O=work/qa/boxes; mkdir -p $O
-E="python -X utf8 tools/skill.py emu.py build/marker.iso --timeout 1800"
+O=${2:-work/qa/boxes}; mkdir -p $O
+M=--marker; [ -n "$1" ] && M=
+E="python -X utf8 tools/skill.py emu.py ${1:-build/marker.iso} --timeout 1800"
 WARP="--script tools/debug/warp.lua"
 emu() { local n=$1; shift; rm -rf "${O:?}/$n"; $E --out $O/$n "$@" > $O/$n.log 2>&1; }
 run() { # name, state it starts from, scene, frames, frames between shots, presses, more options
   local n=$1 st=$2 sc=$3 f=$4 ev=$5 af=$6; shift 6
   emu $n --state-in $O/$st.p2s $WARP --var FROM_MENU=1 --var "SCENE='$sc'" --var "AFTER='$af'" --frames $f --shot-every $ev --state-out $O/$n.p2s "$@"
 }
-at() { python -X utf8 tools/debug/offset.py --marker $1 | tr -d ' '; }  # scene of an offset in the original script
+at() { python -X utf8 tools/debug/offset.py $M $1 | tr -d ' '; }  # scene of an offset in the original script
 
 emu menu $WARP --var "SCENE='titlemenu'" --frames 2900 --shot-every 100 --state-out $O/menu.p2s
 ( run b0502 menu $(at s0505_170) 4000 60 '600 circle*16/100'

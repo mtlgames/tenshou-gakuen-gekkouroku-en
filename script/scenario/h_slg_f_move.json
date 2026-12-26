@@ -5,187 +5,187 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "フィールド移動用[n]①メインコマンド[n]",
-   "en": ""
+   "en": "Field Screen (Move)[n]1. Main Commands[n]"
   },
   {
    "id": "00003f",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]メニュー選択[n]",
-   "en": ""
+   "en": "Controls: Up / Down buttons: Select command[n]"
   },
   {
    "id": "00007a",
    "kind": "dlg",
    "jp": "○ボタン：決定[n]",
-   "en": ""
+   "en": "○ button: Confirm[n]"
   },
   {
    "id": "000096",
    "kind": "dlg",
    "jp": "フィールド上の選択可能な[n]キャラクターを選択し、[n]",
-   "en": ""
+   "en": "Choose an available character on the field[n]"
   },
   {
    "id": "0000d3",
    "kind": "dlg",
    "jp": "○ボタンを押すと、[n]フィールドメニューが開きます[n]",
-   "en": ""
+   "en": "and press the ○ button to open the field[n]menu.[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "jp": "状況に合せて、フィールドメニューの[n]各コマンドを選択し、[n]",
-   "en": ""
+   "en": "Choose the commands in the field menu that[n]suit the situation[n]"
   },
   {
    "id": "000155",
    "kind": "dlg",
    "jp": "戦闘を進めていきます[n]",
-   "en": ""
+   "en": "to carry the battle forward.[n]"
   },
   {
    "id": "000177",
    "kind": "dlg",
    "jp": "なお、相陣連技コマンドは[n]使用条件が揃うと選択可能になります[n]",
-   "en": ""
+   "en": "The Combo Skill command can be selected[n]when the conditions for its use are met.[n]"
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "jp": "フィールド移動用[n]②移動可能範囲[n]",
-   "en": ""
+   "en": "Field Screen (Move)[n]2. Movement Range[n]"
   },
   {
    "id": "0001f0",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー：キャラ選択[n]",
-   "en": ""
+   "en": "Controls:[n]Directional buttons: Select character[n]"
   },
   {
    "id": "00021b",
    "kind": "dlg",
    "jp": "フィールド上のキャラクターに[n]カーソルを合せると、[n]",
-   "en": ""
+   "en": "Move the cursor to a character on the field,[n]"
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "jp": "移動可能範囲が表示されます[n]",
-   "en": ""
+   "en": "and the character's movement range is[n]shown.[n]"
   },
   {
    "id": "000282",
    "kind": "dlg",
    "jp": "また、敵キャラクターに[n]カーソルを合せた場合も、[n]",
-   "en": ""
+   "en": "If you move the cursor to an enemy character,[n]"
   },
   {
    "id": "0002bf",
    "kind": "dlg",
    "jp": "敵の移動可能範囲が表示されます[n]",
-   "en": ""
+   "en": "the enemy's movement range is shown as[n]well.[n]"
   },
   {
    "id": "0002ee",
    "kind": "dlg",
    "jp": "フィールド移動用[n]③部隊アイコン[n]",
-   "en": ""
+   "en": "Field Screen (Move)[n]3. Squad Icons[n]"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000336",
    "kind": "dlg",
    "jp": "各キャラクターユニットの頭上に[n]付いているマークが部隊アイコンです[n]",
-   "en": ""
+   "en": "The mark above each character's head is the[n]squad icon.[n]"
   },
   {
    "id": "000385",
    "kind": "dlg",
    "jp": "部隊アイコンとは、キャラクターが[n]どの部隊なのかを表しています[n]",
-   "en": ""
+   "en": "The squad icon shows which squad the[n]character is in.[n]"
   },
   {
    "id": "0003d0",
    "kind": "dlg",
    "jp": "星３個の部隊アイコンは、[n]部隊長を表しています[n]",
-   "en": ""
+   "en": "A squad icon with three stars marks the squad[n]leader.[n]"
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "jp": "フィールド移動用[n]④基本ステータス[n]",
-   "en": ""
+   "en": "Field Screen (Move)[n]4. Basic Stats[n]"
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000458",
    "kind": "dlg",
    "jp": "キャラクターにカーソルを合せると[n]レベルや、体力、験力などの[n]",
-   "en": ""
+   "en": "Move the cursor over a character to see the[n]level, HP, gen power[n]"
   },
   {
    "id": "0004a1",
    "kind": "dlg",
    "jp": "基本ステータスが表示されます[n]",
-   "en": ""
+   "en": "and other basic stats.[n]"
   },
   {
    "id": "0004ce",
    "kind": "dlg",
    "jp": "フィールド移動用[n]⑤部隊長効果[n]",
-   "en": ""
+   "en": "Field Screen (Move)[n]5. Leader Effect[n]"
   },
   {
    "id": "0004f9",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000514",
    "kind": "dlg",
    "jp": "各部隊長の移動範囲には、[n]部隊長効果範囲を表す光が表示されます[n]",
-   "en": ""
+   "en": "Within each squad leader's movement range,[n]a light shows the area of the Leader Effect.[n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "jp": "この光の中に部隊員が入ると[n]キャラクターごとの効果が発動します[n]",
-   "en": ""
+   "en": "When a squad member enters this light, that[n]leader's own effect is triggered.[n]"
   },
   {
    "id": "0005aa",
    "kind": "dlg",
    "jp": "効果が得られるタイミングは、[n]各効果ごとに異なります[n]",
-   "en": ""
+   "en": "When it takes effect depends on the Leader[n]Effect.[n]"
   },
   {
    "id": "0005eb",
    "kind": "dlg",
    "jp": "各キャラクターの部隊長効果の詳細は、[n]ブリーフィングの「技」で確認できます[n]",
-   "en": ""
+   "en": "You can check the details of each character's[n]Leader Effect under Skill in the briefing.[n]"
   },
   {
    "id": "000664",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "000a43",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "000a6b",

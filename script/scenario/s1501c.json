@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "プレゼント、もう買いました？[n]",
-   "en": "You guys buy your presents yet?[n]"
+   "en": "You bought your present yet, Senpai?[n]"
   },
   {
    "id": "000142",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "これが欲しいなーー、[n]ってものとかあります？[n]",
-   "en": "Is there anything that makes you go, \"Man, I[n]really want that\"?[n]"
+   "en": "Is there anything that makes you go, \"Maaan,[n]I really want that,\" sir?[n]"
   },
   {
    "id": "0001f0",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:7:しょうけいぐういずそうしょ]象形寓意図叢書、[n]って本がいいな。[n]",
-   "en": "There's a book called the Book of[n]Hieroglyphic Figures. I should like that.[n]"
+   "en": "I should rather like a copy of the Book of[n]Hieroglyphic Figures.[n]"
   },
   {
    "id": "000320",

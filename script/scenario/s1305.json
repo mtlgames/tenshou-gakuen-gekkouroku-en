@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ご無事・・・・・[n]",
-   "en": "Safe......[n]"
+   "en": "Safe...[n]"
   },
   {
    "id": "000091",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "つまり、長老たちの間でどうするかの[n]協議が長引いているので待てと。[n]",
-   "en": "So the Elders are still arguing over what to[n]do, it's dragging on, and we're supposed to[n]wait.[n]"
+   "en": "So the Elders' talks on what to do are[n]dragging on, and we're supposed to sit tight.[n]"
   },
   {
    "id": "000411",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ものごとを決めてますから、理事長の[n]考えだけでは動けないんです。[n]",
-   "en": "to talk things over and decide. So the[n]Chairman can't act on his ideas all by himself![n]"
+   "en": "to talk things over and decide. So we can't act[n]on the Chairman's say-so alone![n]"
   },
   {
    "id": "000555",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "どうもまだまだ長引きそうなので、[n]少し待ってもらえって南宮先輩が。[n]",
-   "en": "It really does look like it'll take a lot longer,[n]so Nanguu-senpai says to have you wait a[n]little.[n]"
+   "en": "It really does look like it'll take a lot longer,[n]so Nanguu-senpai asked if you could wait a[n]little more![n]"
   },
   {
    "id": "000847",

@@ -810,11 +810,11 @@
     "grow": 2
    },
    {
-    "text": "Tower",
+    "text": "Clock Tower",
     "box": [
-     447,
+     440,
      93,
-     34,
+     52,
      14
     ],
     "style": "map"
@@ -885,11 +885,11 @@
     "grow": 2
    },
    {
-    "text": "Store",
+    "text": "School Store",
     "box": [
-     369,
+     356,
      203,
-     34,
+     60,
      15
     ],
     "style": "map"
@@ -935,14 +935,15 @@
     "grow": 2
    },
    {
-    "text": "Office",
+    "text": "Headmistress Office",
     "box": [
-     459,
+     449,
      179,
-     46,
+     79,
      16
     ],
-    "style": "map"
+    "style": "map",
+    "size": 12
    }
   ],
   "2210": [
@@ -7911,7 +7912,7 @@
     "column": 626
    },
    {
-    "text": "[Metal/Mid/Multi]",
+    "text": "[Metal/Mid/Area]",
     "box": [
      568,
      195,
@@ -8361,7 +8362,7 @@
     "column": 420
    },
    {
-    "text": "Equipment",
+    "text": "Gear",
     "box": [
      430,
      194,
@@ -9528,18 +9529,18 @@
    },
    {
     "inpaint": [
-     312,
-     86,
-     30,
-     15
+     309,
+     85,
+     40,
+     16
     ],
     "ink": [
      0,
      0,
      0
     ],
-    "near": 130,
-    "grow": 1
+    "near": 150,
+    "grow": 2
    },
    {
     "text": "Info",
@@ -9598,13 +9599,19 @@
     "style": "ui"
    },
    {
-    "stretch": [
-     372,
+    "inpaint": [
+     371,
      109,
-     148,
+     153,
      16
     ],
-    "column": 522
+    "ink": [
+     255,
+     255,
+     255
+    ],
+    "near": 130,
+    "grow": 2
    },
    {
     "text": "Victory: Eliminate all tenma",
@@ -9617,13 +9624,19 @@
     "style": "ui"
    },
    {
-    "stretch": [
-     372,
+    "inpaint": [
+     371,
      125,
-     148,
+     153,
      16
     ],
-    "column": 522
+    "ink": [
+     255,
+     255,
+     255
+    ],
+    "near": 130,
+    "grow": 2
    },
    {
     "text": "Defeat: Kusanagi is down",

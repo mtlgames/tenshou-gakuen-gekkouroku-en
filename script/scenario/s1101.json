@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "すでに同じ知らせが四方へと放たれ、[n]遠方の隊はすでに移動を始めています。[n]",
-   "en": "The same message has already been sent out[n]in every direction, and the units farthest[n]away are on the move.[n]"
+   "en": "The same message has been sent out in every[n]direction, and the more distant units are[n]already on the move.[n]"
   },
   {
    "id": "000164",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "北の地での鬼王の出現は、[n]確実な情報と考えていいのでしょうね。[n]",
-   "en": "I take it we may consider this appearance of[n]the Demon Kings in the north to be reliable[n]information?[n]"
+   "en": "I take it we may consider these reports of[n]Demon Kings appearing in the north to be[n]reliable?[n]"
   },
   {
    "id": "0002de",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "わたしの、できる範囲で戦力を[n]残すように手配しておきましょう。[n]",
-   "en": "I shall arrange to leave some of our forces[n]behind, as far as it is in my power.[n]"
+   "en": "I shall arrange, as far as my authority allows,[n]to leave some of our forces behind.[n]"
   },
   {
    "id": "0005fa",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・そうですわね。[n]",
-   "en": ".....Yes, he might indeed.[n]"
+   "en": "...Yes, he might indeed.[n]"
   },
   {
    "id": "00083a",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁー、昨日こいつとゲームで[n]対戦しててさぁ。なぁ、[c:610100]。[n]",
-   "en": "Yeahhh, me and this guy were up playing[n]versus games last night. Right,[n][c:610100]?[n]"
+   "en": "Yeahhh, me and this guy were up playing[n]each other at video games last night. Right,[n][c:610100]?[n]"
   },
   {
    "id": "000957",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まぁ、素手ならな。[n]",
-   "en": "Well, not bare-handed, perhaps.[n]"
+   "en": "Well, if it were bare-handed, I'll grant you[n]that.[n]"
   },
   {
    "id": "000acc",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "多分、アレじゃないの。[n]月詠祭に出品する作品の編集作業。[n]",
-   "en": "It's probably that, don't you think? Editing[n]the film we're entering in the Tsukuyomi[n]Festival.[n]"
+   "en": "I bet it's that. You know, editing the film[n]we're entering in the Tsukuyomi Festival.[n]"
   },
   {
    "id": "000be7",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "野郎は、女目当てが多いけどな。[n]うちは、わりとレベル高いから。[n]",
-   "en": "The dudes mostly come for the girls, though.[n]Ours are pretty top-class, y'know.[n]"
+   "en": "The dudes mostly come for the girls, though.[n]We've got some real lookers here, y'know.[n]"
   },
   {
    "id": "00107f",

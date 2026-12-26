@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
+   "en": "I know we're on watch, but when there's this[n]much nothing going on, it makes you sleeepy.[n]"
   },
   {
    "id": "0000a9",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "一度、お前に聞いてみたいことがあった。[n]いいか？[n]",
-   "en": "There's something I've wanted to ask you. Do[n]you mind?[n]"
+   "en": "There's something I've wanted to ask you. Got[n]a minute?[n]"
   },
   {
    "id": "0003f6",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "姫宮学長や京羅樹教官、御神教官も[n]その頃の月詠の出身者だ。[n]",
-   "en": "The headmistress, Instructor Kyouragi,[n]Instructor Mikami. They all came out of[n]Tsukuyomi in those days.[n]"
+   "en": "Headmistress Himemiya, Instructor Kyouragi,[n]Instructor Mikami. They all came out of[n]Tsukuyomi in those days.[n]"
   },
   {
    "id": "0005fa",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれが遺伝子操作を受けたときには、[n]代償が発生することもわかっていたが、[n]",
-   "en": "By the time I had the genetic manipulation,[n]they already knew there'd be a price...[n]"
+   "en": "When I had the genetic manipulation, I[n]already knew there'd be a price...[n]"
   },
   {
    "id": "000730",
@@ -223,14 +223,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今のおれには“涙と恐れ”がない。[n]",
-   "en": "I no longer have \"tears and fear.\"[n]"
+   "en": "I have no tears now. No fear, either.[n]"
   },
   {
    "id": "000808",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "正確に言うと、他者に感情移入する[n]能力がない。[n]",
-   "en": "To be exact, I'm not capable of feeling for[n]other people.[n]"
+   "en": "To be exact, I can't empathize with other[n]people.[n]"
   },
   {
    "id": "00084d",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "むしろ恐れを感じないことを心地良いと[n]さえ思っていた。[n]",
-   "en": "If anything, not feeling fear was comfortable.[n]"
+   "en": "If anything, it even felt good. Having no fear.[n]"
   },
   {
    "id": "0008dd",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こんな時にまで、そんなことを[n]言ってられるお前なら[n]",
-   "en": "If you can still talk like that at a time like[n]this...[n]"
+   "en": "If you can still talk about love at a time like[n]this...[n]"
   },
   {
    "id": "000be2",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そうやって悩むことができる。[n]",
-   "en": "You're able to agonize over it like that.[n]"
+   "en": "You can still wrestle with a thing like that.[n]"
   },
   {
    "id": "000d75",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それを失ってしまった、おれの代わりに。[n]",
-   "en": "In place of me. I've lost mine.[n]"
+   "en": "In my place. I can't anymore.[n]"
   }
  ]
 }

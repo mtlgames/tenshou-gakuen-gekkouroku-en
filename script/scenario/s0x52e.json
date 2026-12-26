@@ -6,40 +6,40 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "決まったのね。[n]いってらっしゃい。[n]",
-   "en": ""
+   "en": "So you've decided. Off you go, then.[n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "……そうだ。[n]本当はこんなことしないんだけどね。[n]",
-   "en": ""
+   "en": "...Oh, I know. I don't normally do this sort of[n]thing, really.[n]"
   },
   {
    "id": "00009a",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "あなたには、と・く・べ・つ。[n]これ、あげるわ。[n]",
-   "en": ""
+   "en": "But for you, I'll make a spe-cial ex-cep-tion.[n]Here, you can have this.[n]"
   },
   {
    "id": "0000cc",
    "kind": "dlg",
    "jp": "；システムメッセージ／アイテム渡した旨。[n]",
-   "en": ""
+   "en": "System message / says that the item was[n]handed over.[n]"
   },
   {
    "id": "000107",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "じゃあ、がんばってね。[n]ふふふ。[n]",
-   "en": ""
+   "en": "Do your best, then. Fufufu.[n]"
   },
   {
    "id": "0001b0",
    "kind": "dlg",
    "jp": "システムメッセージ／アイテム渡した旨。[n]",
-   "en": ""
+   "en": "System message / says that the item was[n]handed over.[n]"
   }
  ]
 }

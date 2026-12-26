@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ＬＴ値、いつもの半分もでてないで。[n]",
-   "en": "Their LT values ain't even hittin' half of the[n]usual.[n]"
+   "en": "Their LT values ain't even hittin' half of what[n]they usually do.[n]"
   },
   {
    "id": "000095",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミ、ミッチー・・・・[n]",
-   "en": "M-Mitchy......[n]"
+   "en": "M-Mitchy...[n]"
   },
   {
    "id": "0002ac",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、わたしも・・・頭冷やしてきます。[n]",
-   "en": "I-I'll... go cool my head too.[n]"
+   "en": "I-I'll... go cool off, too.[n]"
   },
   {
    "id": "00035b",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。くだらないことで。[n]おれは帰らせてもらう。[n]",
-   "en": "Hmph. Over something so pointless. I'm going[n]home.[n]"
+   "en": "Hmph. All this over nothing. I'm going home.[n]"
   },
   {
    "id": "000466",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "その後、僕自身もＳＧコースに[n]所属することになった。[n]",
-   "en": "and afterward I came to join the SG course[n]myself.[n]"
+   "en": "and afterward, I joined the SG course myself.[n]"
   },
   {
    "id": "0008bc",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "験力をどのような形で利用するかは、[n]",
-   "en": "You see, the form in which one makes use of[n]gen power[n]"
+   "en": "You see, the way one puts gen power to use[n]"
   },
   {
    "id": "000a3d",
@@ -405,35 +405,35 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "強くならなきゃ・・・・・・[n]",
-   "en": "I have to......[n]"
+   "en": "I have to get stronger...[n]"
   },
   {
    "id": "000f1a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・・・悪いけど、[n]そういう趣味はないから。[n]",
-   "en": "......I'm sorry, but I'm not inclined that way.[n]"
+   "en": "...I'm sorry, but I'm not inclined that way.[n]"
   },
   {
    "id": "000f61",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、男二人で何してるんだ？[n]",
-   "en": "Yo, what are you two doing, just a couple of[n]guys all alone?[n]"
+   "en": "Yo! What're two guys doing out here all alone[n]together?[n]"
   },
   {
    "id": "000f95",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮・・・・[n]",
-   "en": "Ryou......[n]"
+   "en": "Ryou...[n]"
   },
   {
    "id": "000fb7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え・・・・・[n]",
-   "en": "Huh.....?[n]"
+   "en": "Huh...?[n]"
   },
   {
    "id": "000fdb",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういうヤツさ。[n]おれもよく知ってるし、[n]",
-   "en": "That's the kind of guy he is. I know that[n]better than anyone,[n]"
+   "en": "That's the kind of guy he is. I know him[n]pretty well myself,[n]"
   },
   {
    "id": "001147",
@@ -482,7 +482,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮・・・・[n]",
-   "en": "Ryou......[n]"
+   "en": "Ryou...[n]"
   },
   {
    "id": "0011b8",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮・・・・[n]",
-   "en": "Ryou......[n]"
+   "en": "Ryou...[n]"
   },
   {
    "id": "001287",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんな簡単に・・・・[n]バカにしてるのかい？[n]",
-   "en": "You say that so lightly...... Are you making[n]fun of me?[n]"
+   "en": "You say that so lightly... Are you making fun[n]of me?[n]"
   },
   {
    "id": "001316",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮・・・・[n]",
-   "en": "Ryou......[n]"
+   "en": "Ryou...[n]"
   },
   {
    "id": "00139e",
@@ -573,14 +573,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もっと力があれば、[n]あの時も鬼王を退けて、[n]",
-   "en": "If I had more power, I could have driven off[n]the Demon King that time,[n]"
+   "en": "If I'd had more power, I could have driven off[n]the Demon King back then,[n]"
   },
   {
    "id": "001448",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "みんなを、光を危険な目に[n]あわせないですんだはずだ。[n]",
-   "en": "and I need not have put everyone, put Hikaru,[n]in danger.[n]"
+   "en": "and kept everyone... kept Hikaru out of[n]danger.[n]"
   },
   {
    "id": "001493",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮・・・・[n]",
-   "en": "Ryou......[n]"
+   "en": "Ryou...[n]"
   },
   {
    "id": "0015a9",
@@ -678,14 +678,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もっと力があれば、[n]あの時も鬼王を退けて、[n]",
-   "en": "If I had more power, I could have driven off[n]the Demon King that time,[n]"
+   "en": "If I'd had more power, I could have driven off[n]the Demon King back then,[n]"
   },
   {
    "id": "001781",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "みんなを、光を危険な目に[n]あわせないですんだはずだ。[n]",
-   "en": "and I need not have put everyone, put Hikaru,[n]in danger.[n]"
+   "en": "and kept everyone... kept Hikaru out of[n]danger.[n]"
   },
   {
    "id": "0017cc",
@@ -699,7 +699,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮・・・・[n]",
-   "en": "Ryou......[n]"
+   "en": "Ryou...[n]"
   },
   {
    "id": "001812",
@@ -769,7 +769,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮・・・・[n]",
-   "en": "Ryou......[n]"
+   "en": "Ryou...[n]"
   },
   {
    "id": "001a3a",
@@ -797,7 +797,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみには、こんな気持ちは[n]わからないかい？[n]",
-   "en": "Is this a feeling you can't understand?[n]"
+   "en": "You wouldn't understand a feeling like this,[n]would you?[n]"
   },
   {
    "id": "001b32",
@@ -825,7 +825,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮・・・・[n]",
-   "en": "Ryou......[n]"
+   "en": "Ryou...[n]"
   },
   {
    "id": "001bf3",
@@ -853,14 +853,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなんじゃ、[n]人生、楽にすごせないぜ。[n]",
-   "en": "Keep that up and you're never gonna have an[n]easy life, man.[n]"
+   "en": "Keep that up and you'll never get to take life[n]easy, man.[n]"
   },
   {
    "id": "001d02",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ふぅ…おまえは楽にすごしすぎだ、亮。[n]",
-   "en": "*Sigh*... You have it far too easy, Ryou.[n]"
+   "en": "*Sigh*... And you take it far too easy, Ryou.[n]"
   },
   {
    "id": "001d3e",
@@ -895,7 +895,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・[n]どうも調子が狂うな。[n]",
-   "en": "...... You two do have a way of throwing me[n]off my stride.[n]"
+   "en": "...You two do have a way of throwing me off[n]my stride.[n]"
   },
   {
    "id": "001e63",
@@ -958,7 +958,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、[c:610100]が、ちょいと[n]オイシイとこ持って行ったんだけどな。[n]",
-   "en": "Okay, so [c:610100] kinda[n]swooped in and grabbed the best part.[n]"
+   "en": "Okay, so [c:610100] kinda[n]swooped in and stole the glory.[n]"
   },
   {
    "id": "0020d8",
@@ -1000,7 +1000,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "幸せなことなのかもしれないな。[n]",
-   "en": "Perhaps that is a fortunate thing.[n]"
+   "en": "Perhaps I ought to count myself lucky.[n]"
   },
   {
    "id": "00226b",

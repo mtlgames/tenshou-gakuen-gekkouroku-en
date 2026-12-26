@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・ふん。[n]",
-   "en": "......Hmph.[n]"
+   "en": "...Hmph.[n]"
   },
   {
    "id": "000148",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・うん？[n]",
-   "en": ".....Hm?[n]"
+   "en": "...Hm?[n]"
   },
   {
    "id": "0003da",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "man",
    "jp": "ダイジョブねー[n]",
-   "en": "No problem, no problem![n]"
+   "en": "No problem, no probleeem![n]"
   },
   {
    "id": "0004b0",
    "kind": "dlg",
    "speaker": "man",
    "jp": "コアラとイッショに[n]シャシンをトルよー[n]",
-   "en": "Together with koala, I take photo![n]"
+   "en": "Together with koala, I take photooo![n]"
   },
   {
    "id": "0004ed",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・コアラ？[n]・・まさか本物か？[n]",
-   "en": "...A koala? ...It can't be a real one?[n]"
+   "en": "...A koala? ...Don't tell me it's real?[n]"
   },
   {
    "id": "000550",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "man",
    "jp": "ヨイ　シャシン　トレタよ。[n]グッドメモリー　デキタよ。[n]",
-   "en": "Good photo, I take! Good memory, all done![n]"
+   "en": "Good photo, I got! Good memory, all done![n]"
   },
   {
    "id": "00065f",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・なんだその写真は。[n]・・・・見せろ。[n]",
-   "en": "...What's that photo? ....Show me.[n]"
+   "en": "...What's that photo? ...Show me.[n]"
   },
   {
    "id": "00091e",

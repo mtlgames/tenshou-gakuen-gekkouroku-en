@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、仲良くトイレへ行って[n]愛を確かめてきたようね。[n]",
-   "en": "Oh my, so you two went off to the bathroom[n]hand in hand to make sure of your love.[n]"
+   "en": "Oh my, so you two went off to the bathroom[n]together to reaffirm your love.[n]"
   },
   {
    "id": "000118",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "当たり前だ！[n]女の子が『ション』なんて言うな！[n]",
-   "en": "Of course it is! Girls aren't supposed to say[n]\"leak\"![n]"
+   "en": "Of course it is! Girls aren't supposed to say[n]'taking a leak'![n]"
   },
   {
    "id": "00023a",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "美沙紀の手足となって働いとくで。[n]ワカの代わりにな。[n]",
-   "en": "I'm gonna be Misaki's arms and legs. Fillin' in[n]for Waka, see.[n]"
+   "en": "I'm gonna be at Misaki's beck and call. Fillin'[n]in for Waka, see.[n]"
   },
   {
    "id": "00048e",
@@ -174,14 +174,14 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "全員の武運と無事を祈っておりますわ。[n]",
-   "en": "I pray for the fortune in battle and the safety[n]of each and every one of you.[n]"
+   "en": "I shall pray for the safety of each and every[n]one of you, and that fortune may favor you in[n]battle.[n]"
   },
   {
    "id": "000627",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "これは心強い。[n]さーて、いくぜ野郎ども・・じゃないな[n]",
-   "en": "Well, that's encouraging. All right, let's move[n]out, you mugs... No, that's not it.[n]"
+   "en": "Well, that's encouraging. All right, let's move[n]out, men... No, that's not it.[n]"
   },
   {
    "id": "000672",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "今、摂理乱るる時…己が魂を解き放ち、[n]古の盟約を果たさん[n]",
-   "en": "Now, when the order of the world is in[n]disarray... unbind your souls and fulfill the[n]ancient covenant.[n]"
+   "en": "Now, as the order of the world falls into[n]disarray... I unbind my soul, to fulfill the[n]ancient covenant.[n]"
   },
   {
    "id": "000776",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "その破魔の力を持ちて、[n]全ての邪を祓いたまえ！[n]",
-   "en": "With your evil-breaking power, exorcise all[n]that is wicked![n]"
+   "en": "By your power to shatter evil, exorcise all[n]that is wicked![n]"
   },
   {
    "id": "0007bb",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "南宮先輩、正路の前に姿はありませんが[n]天魔の気配が大量にあります。[n]",
-   "en": "Nanguu-senpai! There's nobody to be seen at[n]the main route, but I can sense loads and[n]loads of tenma![n]"
+   "en": "Nanguu-senpai! There's nobody in sight in[n]front of the main route, but I can sense loads[n]and loads of tenma![n]"
   },
   {
    "id": "000ab8",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なら、ここから別行動としよう。[n]裏路が本命になるようだな。[n]",
-   "en": "Then we split up from here. Looks like the[n]back route's going to be the real attack.[n]"
+   "en": "Then we split up here. Looks like the back[n]route's where we'll make our real push.[n]"
   },
   {
    "id": "000b41",
@@ -356,14 +356,14 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "じゃがな、ワシの命つきようとも[n]解きはせぬよ。[n]",
-   "en": "But mark my words: though my life run out, I[n]shall not let this barrier fall.[n]"
+   "en": "But mark my words: I'll not let this barrier[n]fall, even should it cost me my life.[n]"
   },
   {
    "id": "000d50",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "っ・・・・・・・・[n]",
-   "en": "Ngh.........[n]"
+   "en": "Ngh...[n]"
   },
   {
    "id": "000d7a",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "いや、どちらとも違うのではなく、[n]どちらにも似ておるのか？[n]",
-   "en": "Nay. Not unlike both, but rather, akin to[n]both?[n]"
+   "en": "Nay. Not that she resembles neither... Is it,[n]rather, that she resembles both?[n]"
   },
   {
    "id": "0010b7",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "この国に眠る全ての鬼王さまを[n]目覚めさせる時です。[n]",
-   "en": "and to awaken every last one of the Demon[n]Kings who slumber in this land.[n]"
+   "en": "and to awaken every last Demon King who[n]slumbers in this land.[n]"
   },
   {
    "id": "001168",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "われの力のみでは、全てを無に帰して[n]しまうかもしれぬ。[n]",
-   "en": "By my power alone, I may well reduce all of it[n]to nothingness.[n]"
+   "en": "Were I to attempt it alone, I might well[n]reduce all of it to nothingness.[n]"
   },
   {
    "id": "001249",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "それに、この女の美しさ・・・[n]砕いてしまうのは惜しい・・・[n]",
-   "en": "Moreover, the beauty of this woman... It were[n]a pity to shatter it...[n]"
+   "en": "Moreover, the beauty of this woman... A pity[n]it would be to shatter her...[n]"
   },
   {
    "id": "0012d0",
@@ -839,7 +839,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、がんばれます。[n]",
-   "en": "then I can do my best.[n]"
+   "en": "then I know I can do it.[n]"
   },
   {
    "id": "001d79",
@@ -1140,7 +1140,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "バカやろう、それ以上しゃべるな。[n]いいか、すぐに助けてやる。[n]",
-   "en": "Don't talk anymore, dummy. Listen, I'm[n]gonna save you, right now.[n]"
+   "en": "Don't say another word, you idiot. Listen, I'm[n]gonna save you, right now.[n]"
   },
   {
    "id": "0027bd",
@@ -1189,7 +1189,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]これは許せねぇよなぁ。[n]",
-   "en": "Hey, [c:610100]. We can't let this[n]one slide, can we?[n]"
+   "en": "Hey, [c:610100]. We can't forgive[n]this, can we?[n]"
   },
   {
    "id": "00295a",
@@ -1224,7 +1224,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "許せねぇよなぁ、[c:610100]！！[n]",
-   "en": "There's no forgiving that, is there,[n][c:610100]!![n]"
+   "en": "We can't forgive this, can we,[n][c:610100]!![n]"
   },
   {
    "id": "002a8d",
@@ -1245,7 +1245,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なに言ってる、[c:610100]！[n]そいつは、こいつをブチ殺してからだ！[n]",
-   "en": "What're you talking about,[n][c:610100]!? That can wait till[n]we've killed this guy![n]"
+   "en": "What're you talking about,[n][c:610100]!? That can wait till[n]we've killed this bastard![n]"
   },
   {
    "id": "002b78",
@@ -1287,14 +1287,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まだだ、[c:610100]！[n]まずはこいつをブチ殺してからだ！！[n]",
-   "en": "Not yet, [c:610100]! First we kill[n]this guy!![n]"
+   "en": "Not yet, [c:610100]! First we kill[n]this bastard!![n]"
   },
   {
    "id": "002d04",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "迷ってるヒマなんざ、ねぇ！[n]",
-   "en": "There's no time to stand around wondering![n]"
+   "en": "There's no time to think twice![n]"
   },
   {
    "id": "002d36",
@@ -1329,7 +1329,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]が心配そうな顔してるの[n]見て・・・[n]",
-   "en": "Seeing [c:610800] look so[n]worried...[n]"
+   "en": "Seeing you look so worried,[n][c:610800]...[n]"
   },
   {
    "id": "002e6a",
@@ -1392,14 +1392,14 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "一時の感情に身を任せるか。[n]それがヒトの限界か？[n]",
-   "en": "So you surrender to a moment's passion. Is[n]that the limit of humans?[n]"
+   "en": "So you surrender to a moment's passion. Is[n]this where humans reach their limit?[n]"
   },
   {
    "id": "003093",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "くだらんな。[n]それはヒトの身の[r:2:ごうまん]傲慢だ。[n]",
-   "en": "Worthless. That is the arrogance of human[n]flesh.[n]"
+   "en": "Worthless. Such is the arrogance of humans.[n]"
   },
   {
    "id": "0030df",
@@ -1455,7 +1455,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "敵でも、味方でもないんだが[n]今のところは敵になる。[n]",
-   "en": "Neither an enemy nor an ally. For the[n]moment, though, I'll be an enemy.[n]"
+   "en": "Neither an enemy nor an ally. For the[n]moment, though, I'm your enemy.[n]"
   },
   {
    "id": "00327d",
@@ -1469,7 +1469,7 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれ一人では荷が重いが、[n]今日は一人じゃないんでね。[n]",
-   "en": "Alone, it would be more than I could handle.[n]But today I'm not alone.[n]"
+   "en": "You'd be more than I could handle alone. But[n]today I'm not alone.[n]"
   },
   {
    "id": "0032fa",
@@ -1539,7 +1539,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "夕の最低限の手当は済ませましたが、[n]",
-   "en": "I've given Yuu the bare minimum of first aid,[n]"
+   "en": "I've given Yuu some basic first aid,[n]"
   },
   {
    "id": "003544",
@@ -1609,7 +1609,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "結奈はんが、天魔の気配を探ったが[n]すでに近くにはおらへん。[n]",
-   "en": "Yuina-han went feelin' around for tenma, but[n]there ain't a one left anywhere near.[n]"
+   "en": "Yuina-han tried sensin' for tenma, but there[n]ain't a one left anywhere near.[n]"
   },
   {
    "id": "003781",
@@ -1686,7 +1686,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしも、ちょっと気を使いすぎたんで[n]天照郷の方に代わってもらったの。[n]",
-   "en": "I overdid it a bit with my own energy, so I had[n]someone from Tenshou take over for me.[n]"
+   "en": "I wore myself out a bit looking after her, so I[n]had someone from Tenshou take over for me.[n]"
   },
   {
    "id": "003a24",
@@ -1755,19 +1755,19 @@
    "id": "003cd8",
    "kind": "choice",
    "jp": "禁魔自在結界発動",
-   "en": ""
+   "en": "Tenma-Warding Barrier Goes Up"
   },
   {
    "id": "003cf3",
    "kind": "choice",
    "jp": "大津の限界",
-   "en": ""
+   "en": "Ootsu at His Limit"
   },
   {
    "id": "003d08",
    "kind": "choice",
    "jp": "持ちこたえた大津",
-   "en": ""
+   "en": "Ootsu Holds Out"
   }
  ]
 }

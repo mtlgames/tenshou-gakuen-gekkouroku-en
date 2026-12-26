@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだろうね、この感覚・・[n]うまく説明出来ないや。[n]",
-   "en": "What is it, I wonder, this feeling...? I can't put[n]it into words very well.[n]"
+   "en": "What is this feeling, I wonder...? I can't quite[n]put it into words.[n]"
   },
   {
    "id": "0001dc",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いい予感が当たってほしいよ、うん。[n]",
-   "en": "I want the good feelings to come true. Yeah.[n]"
+   "en": "It's the good feelings I want to turn out right.[n]Yeah.[n]"
   },
   {
    "id": "000413",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おそらく[c:610200]の[n]冗談なんだろうけどね・・うん。[n]",
-   "en": "I expect it's only one of the jokes[n][c:610200] likes to make... Yes.[n]"
+   "en": "I expect [c:610200] is only[n]joking... Yes.[n]"
   },
   {
    "id": "000945",

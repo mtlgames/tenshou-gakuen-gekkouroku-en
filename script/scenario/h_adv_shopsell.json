@@ -5,169 +5,169 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]①総額と残高[n]",
-   "en": ""
+   "en": "School Store (Sell)[n]1. Total and Funds[n]"
   },
   {
    "id": "00003d",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "jp": "総額とは、現在売却予定の[n]アイテムの総額を表しています[n]",
-   "en": ""
+   "en": "Total shows the combined price of the items[n]you are about to sell.[n]"
   },
   {
    "id": "00009b",
    "kind": "dlg",
    "jp": "残高とは、[n]現在の所持金を表しており、[n]",
-   "en": ""
+   "en": "Funds shows how much money you have now.[n]"
   },
   {
    "id": "0000ce",
    "kind": "dlg",
    "jp": "アイテムを売却すると[n]その価格分が足されていきます[n]",
-   "en": ""
+   "en": "When you sell items, their price is added to[n]your funds.[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]②アイテムカテゴリー[n]",
-   "en": ""
+   "en": "School Store (Sell)[n]2. Item Categories[n]"
   },
   {
    "id": "000145",
    "kind": "dlg",
    "jp": "【操作】[n]方向キー左右：カテゴリー選択[n]",
-   "en": ""
+   "en": "Controls:[n]Left / Right buttons: Select category[n]"
   },
   {
    "id": "000178",
    "kind": "dlg",
    "jp": "アイテム売却時にアイテムカテゴリーを[n]切り替えることができます[n]",
-   "en": ""
+   "en": "While selling items, you can switch between[n]item categories.[n]"
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "jp": "アイテムカテゴリーは、それぞれの[n]アイテムを売却する時に選択します[n]",
-   "en": ""
+   "en": "Select an item category when you sell that[n]kind of item.[n]"
   },
   {
    "id": "000212",
    "kind": "dlg",
    "jp": "装備品売却時のアイテムカテゴリーには[n]武器・装備品と道具の２種類があり、[n]",
-   "en": ""
+   "en": "When you sell equipped items, there are two[n]item categories: Weapons / Gear and Items.[n]"
   },
   {
    "id": "000267",
    "kind": "dlg",
    "jp": "それぞれの品物を[n]売却する時に選択します[n]",
-   "en": ""
+   "en": "Select one of them when you sell that kind of[n]item.[n]"
   },
   {
    "id": "00029c",
    "kind": "dlg",
    "jp": "所持品売却時には、[n]",
-   "en": ""
+   "en": "When you sell from the Inventory, choose[n]from[n]"
   },
   {
    "id": "0002bc",
    "kind": "dlg",
    "jp": "武器／装備品／[n]回復系アイテム／攻撃系アイテム[n]",
-   "en": ""
+   "en": "Weapons / Gear / Healing Items / Attack[n]Items,[n]"
   },
   {
    "id": "0002f7",
    "kind": "dlg",
    "jp": "の全４種類のアイテムカテゴリーの[n]中から選択します[n]",
-   "en": ""
+   "en": "four item categories in all.[n]"
   },
   {
    "id": "000339",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]③アイテム番号と総数[n]",
-   "en": ""
+   "en": "School Store (Sell)[n]3. Item Number and Total[n]"
   },
   {
    "id": "00036e",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "000389",
    "kind": "dlg",
    "jp": "選択しているアイテムカテゴリーの[n]アイテムの番号と総数を表しています[n]",
-   "en": ""
+   "en": "Shows the selected item's number and how[n]many items its category has in total.[n]"
   },
   {
    "id": "0003dd",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]④アイテム一覧[n]",
-   "en": ""
+   "en": "School Store (Sell)[n]4. Item List[n]"
   },
   {
    "id": "00040c",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]品物選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select item[n]"
   },
   {
    "id": "000443",
    "kind": "dlg",
    "jp": "○ボタン：決定[n]",
-   "en": ""
+   "en": "○ button: Confirm[n]"
   },
   {
    "id": "00045f",
    "kind": "dlg",
    "jp": "各カテゴリーの装備品や[n]所持品の売却金額が表示されます[n]",
-   "en": ""
+   "en": "Shows what the gear and inventory items in[n]each category sell for.[n]"
   },
   {
    "id": "0004a5",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]⑤売るアイテム一覧[n]",
-   "en": ""
+   "en": "School Store (Sell)[n]5. List of Items to Sell[n]"
   },
   {
    "id": "0004d8",
    "kind": "dlg",
    "jp": "【操作】[n]□ボタン：選択中道具キャンセル[n]",
-   "en": ""
+   "en": "Controls:[n]□ button: Cancel selected item[n]"
   },
   {
    "id": "00050d",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]アイテム選択・個数選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select item, select[n]quantity[n]"
   },
   {
    "id": "000552",
    "kind": "dlg",
    "jp": "現在装備している武器・装備品や道具、[n]各カテゴリーの所持品が表示されます[n]",
-   "en": ""
+   "en": "Shows the weapon, gear and items equipped[n]now, and your inventory in each category.[n]"
   },
   {
    "id": "0005a7",
    "kind": "dlg",
    "jp": "なお、装備中の武器は[n]売却することができません[n]",
-   "en": ""
+   "en": "Note that you cannot sell a weapon that is[n]equipped.[n]"
   },
   {
    "id": "000604",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "0009cd",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "0009f5",

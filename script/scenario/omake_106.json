@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "おめでとー！[n]",
-   "en": "Congratulations![n]"
+   "en": "Congraaats![n]"
   },
   {
    "id": "00011c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "おめでとー！！[n]",
-   "en": "Congratulationsss!![n]"
+   "en": "Congratulaaations!![n]"
   },
   {
    "id": "000142",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "うんうん、良かったです。[n]おめでとうございます[c:610a00]！[n]",
-   "en": "Yeah, yeah, I'm so glad! Congratulations,[n][c:610a00]![n]"
+   "en": "Mm-hmm, I'm so, so glad! Congratulations,[n][c:610a00]![n]"
   },
   {
    "id": "000244",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しかし、[n]大変だったんだぜ、[c:610100]。[n]",
-   "en": "Man, but it was rough, [c:610100].[n]"
+   "en": "Man, though, you really put us through it,[n][c:610100].[n]"
   },
   {
    "id": "0004c1",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "や、やめろ！[n]アイタタタタタ、耳ひっぱるな！[n]",
-   "en": "S-Stop! Ow ow ow ow ow, not the ear![n]"
+   "en": "S-Stop! Ow ow ow ow ow, quit pulling my ear![n]"
   },
   {
    "id": "00060d",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まぁ、そう言うなら[n]僕こそ耳にタコができていいよ。[n]",
-   "en": "Well, if we are on that subject, I am the one[n]whose ear was talked off.[n]"
+   "en": "Well, by that measure, I am the one who had[n]his ear talked off.[n]"
   },
   {
    "id": "0006c5",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だからってお百度参りだなんて[n]今どきないわよ。[n]",
-   "en": "Even so, nobody makes a hundred shrine[n]visits for a prayer in this day and age.[n]"
+   "en": "Even so, who makes a hundred visits to a[n]shrine to pray for someone in this day and[n]age?[n]"
   },
   {
    "id": "0008df",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あの時、辺り一面を包んだあの光。[n]",
-   "en": "but that light, that day, that wrapped up[n]everything around us...[n]"
+   "en": "but that light, that day, which enveloped[n]everything around us...[n]"
   },
   {
    "id": "000a4e",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "当たり前のように音頭とる気ね。[n]",
-   "en": "He's going to lead the toast like it's only[n]natural.[n]"
+   "en": "And of course he just assumes he's leading the[n]toast.[n]"
   },
   {
    "id": "000dcb",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まずは我らが月詠学院が守られたこと[n]そして、[n]",
-   "en": "first, to the safekeeping of our own[n]Tsukuyomi Academy! And next,[n]"
+   "en": "first, to our own Tsukuyomi Academy, safe[n]and sound! And next,[n]"
   },
   {
    "id": "000e66",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ただ、二週間も意識不明だったからな、[n]もう少し様子は見させるつもりだ。[n]",
-   "en": "He was out cold for two weeks, though, so I[n]plan to keep an eye on him a bit longer.[n]"
+   "en": "He was out cold for two weeks, though, so I'm[n]gonna have them keep an eye on him a bit[n]longer.[n]"
   },
   {
    "id": "000ffb",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それって、あいつにとって[n]幸せなんかどうか。[n]",
-   "en": "Wonder if that's a happy thing for him or not.[n]"
+   "en": "Wonder if he's gonna be happier that way, or[n]not.[n]"
   },
   {
    "id": "0010e7",

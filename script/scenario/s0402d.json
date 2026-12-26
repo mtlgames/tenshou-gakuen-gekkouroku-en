@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "二人で散歩？[n]仲良しねーー[n]",
-   "en": "Out for a walk, just the two of you? Aren't you[n]good friends![n]"
+   "en": "Out for a walk, just the two of you? Aren't you[n]two clooose![n]"
   },
   {
    "id": "0000a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まあ、仲悪くはないっすよ。[n]",
-   "en": "Well, we don't not get along.[n]"
+   "en": "Well, we get along okay, ma'am.[n]"
   },
   {
    "id": "0000da",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "じゃあ、これ、[n]先生からプレゼント。[n]",
-   "en": "Then here you go, a present from your[n]teacher![n]"
+   "en": "Then here you go, a present from Teacher![n]"
   },
   {
    "id": "00018d",

@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "jos",
    "jp": "あら、見ない顔ね。[n]",
-   "en": "Oh, I don't believe I know that face.[n]"
+   "en": "Oh, there's a face I haven't seen before.[n]"
   },
   {
    "id": "00004e",
@@ -146,14 +146,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "なーんだ、つまんないのぉ。[n]",
-   "en": "Awww, what a shame.[n]"
+   "en": "Awww, that's no fuuun.[n]"
   },
   {
    "id": "0004c5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "もうちょっと早く帰ってきてたら、[n]面白いことがあったみたいなのに。[n]",
-   "en": "It looks like I'd have caught something fun if[n]I'd only come back a little sooner.[n]"
+   "en": "Sounds like I missed something fun. If only I'd[n]come back a little sooner.[n]"
   },
   {
    "id": "00051e",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あーら、怖い顔しないの。[n]",
-   "en": "Nowww, don't make such a scary face.[n]"
+   "en": "Oh myyy, don't make such a scary face.[n]"
   },
   {
    "id": "000b7e",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、そんなに緊張しないのぉ。[n]",
-   "en": "Fufu, there's no need to be so tense.[n]"
+   "en": "Fufu, relaaax. Don't be so tense.[n]"
   },
   {
    "id": "000c32",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちわーーッス。[n]",
-   "en": "'Sup, everybody![n]"
+   "en": "Afternoooon, everybody![n]"
   },
   {
    "id": "000f6b",

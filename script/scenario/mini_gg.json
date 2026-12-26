@@ -5,13 +5,13 @@
    "id": "00004f",
    "kind": "dlg",
    "jp": "Ｇ★Ｇマシーンを開始します。[n]",
-   "en": ""
+   "en": "The G★G Machine will now begin.[n]"
   },
   {
    "id": "00007e",
    "kind": "dlg",
    "jp": "月光コインを投入する枚数を[n]選んでください。[n]",
-   "en": ""
+   "en": "Choose how many Moonlight Coins to insert.[n]"
   },
   {
    "id": "0000b6",
@@ -35,37 +35,37 @@
    "id": "0000de",
    "kind": "choice",
    "jp": "終了",
-   "en": ""
+   "en": "Quit"
   },
   {
    "id": "000101",
    "kind": "dlg",
    "jp": "月光コイン投入！[n]",
-   "en": ""
+   "en": "Moonlight Coins in![n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "jp": "おめでとうございます。[n]『[c:600400]』が当たりました！[n]",
-   "en": ""
+   "en": "Congratulations! You won: [c:600400]![n]"
   },
   {
    "id": "000156",
    "kind": "dlg",
    "jp": "続けてＧ★Ｇマシーンを遊びますか？[n]",
-   "en": ""
+   "en": "Do you want to keep playing the G★G[n]Machine?[n]"
   },
   {
    "id": "000180",
    "kind": "choice",
    "jp": "続ける",
-   "en": ""
+   "en": "Continue"
   },
   {
    "id": "00018c",
    "kind": "choice",
    "jp": "やめる",
-   "en": ""
+   "en": "Stop"
   },
   {
    "id": "000196",

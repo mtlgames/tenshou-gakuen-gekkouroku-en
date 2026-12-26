@@ -2,15 +2,15 @@ number	file	offset	picture	width	height	group	keep
 0151	btl/direc/end.bin	0x1113f0	0	200	40	battle	
 0152	btl/direc/start.bin	0x48df0	0	200	40	battle	
 0171	btl/eff/670_souryu2.tm2	0x0	0	128	128	elements	
-0172	btl/eff/671_suzaku1.tm2	0x0	0	128	128	elements	
+0172	btl/eff/671_suzaku1.tm2	0x0	0	128	128	elements	effect art, no writing
 0173	btl/eff/671_suzaku2.tm2	0x0	0	128	128	elements	
-0174	btl/eff/672_kouryu1.tm2	0x0	0	128	128	elements	
+0174	btl/eff/672_kouryu1.tm2	0x0	0	128	128	elements	effect art, no writing
 0175	btl/eff/672_kouryu2.tm2	0x0	0	128	128	elements	
-0176	btl/eff/673_byakko1.tm2	0x0	0	128	128	elements	
+0176	btl/eff/673_byakko1.tm2	0x0	0	128	128	elements	effect art, no writing
 0177	btl/eff/673_byakko2.tm2	0x0	0	128	128	elements	
-0178	btl/eff/674_genbu1.tm2	0x0	0	128	128	elements	
+0178	btl/eff/674_genbu1.tm2	0x0	0	128	128	elements	effect art, no writing
 0179	btl/eff/674_genbu2.tm2	0x0	0	128	128	elements	
-0180	btl/eff/675_konzan1.tm2	0x0	0	128	128	elements	
+0180	btl/eff/675_konzan1.tm2	0x0	0	128	128	elements	effect art, no writing
 0181	btl/eff/675_konzan2.tm2	0x0	0	128	128	elements	
 0194	btl/eff/auto03.tm2	0x0	0	64	64	battle	
 0195	btl/eff/auto04.tm2	0x0	0	64	64	battle	
@@ -22,17 +22,17 @@ number	file	offset	picture	width	height	group	keep
 0201	btl/eff/auto10.tm2	0x0	0	64	64	battle	
 0287	btl/eff/hangeki1.tm2	0x0	0	64	64	battle	
 0553	btl/eff/misao19_mozi.tm2	0x0	0	128	128	elements	
-0554	btl/eff/misao19_syo.tm2	0x0	0	64	64	elements	
-0555	btl/eff/misao19_wind.tm2	0x0	0	128	128	elements	
-0556	btl/eff/misao19_zin.tm2	0x0	0	128	128	elements	
-0557	btl/eff/misao20_hit.tm2	0x0	0	128	128	elements	
-0558	btl/eff/misao20_ki.tm2	0x0	0	256	256	elements	
+0554	btl/eff/misao19_syo.tm2	0x0	0	64	64	elements	effect art, no writing
+0555	btl/eff/misao19_wind.tm2	0x0	0	128	128	elements	effect art, no writing
+0556	btl/eff/misao19_zin.tm2	0x0	0	128	128	elements	effect art, no writing
+0557	btl/eff/misao20_hit.tm2	0x0	0	128	128	elements	effect art, no writing
+0558	btl/eff/misao20_ki.tm2	0x0	0	256	256	elements	effect art, no writing
 0559	btl/eff/misao20_mozi.tm2	0x0	0	128	128	elements	
-0560	btl/eff/misao20_syo.tm2	0x0	0	64	64	elements	
-0561	btl/eff/misao20_wind.tm2	0x0	0	128	128	elements	
-0562	btl/eff/misao20_zin.tm2	0x0	0	128	128	elements	
-0563	btl/eff/misao21_hi.tm2	0x0	0	256	256	elements	
-0564	btl/eff/misao21_hit.tm2	0x0	0	128	128	elements	
+0560	btl/eff/misao20_syo.tm2	0x0	0	64	64	elements	effect art, no writing
+0561	btl/eff/misao20_wind.tm2	0x0	0	128	128	elements	effect art, no writing
+0562	btl/eff/misao20_zin.tm2	0x0	0	128	128	elements	effect art, no writing
+0563	btl/eff/misao21_hi.tm2	0x0	0	256	256	elements	effect art, no writing
+0564	btl/eff/misao21_hit.tm2	0x0	0	128	128	elements	effect art, no writing
 0565	btl/eff/misao21_mozi.tm2	0x0	0	128	128	elements	
 0696	btl/eff/rasu02_jin.tm2	0x0	0	256	256	elements	
 1681	btl/sys/ber_moji.tm2	0x0	0	144	280	battle_ui	
@@ -60,9 +60,9 @@ number	file	offset	picture	width	height	group	keep
 1838	scr/bg/abg190.tm2	0x0	0	800	1016	scenery	
 1859	scr/bg/abg250.tm2	0x0	0	800	560	scenery	
 1928	scr/bg/abg450.tm2	0x0	0	800	560	scenery	
-1964	scr/bg/abg550.tm2	0x0	0	800	560	scenery	
-1965	scr/bg/abg550b.tm2	0x0	0	800	560	scenery	
-1966	scr/bg/abg560.tm2	0x0	0	800	560	scenery	
+1964	scr/bg/abg550.tm2	0x0	0	800	560	scenery	calligraphy as art on a wall
+1965	scr/bg/abg550b.tm2	0x0	0	800	560	scenery	calligraphy as art on a wall
+1966	scr/bg/abg560.tm2	0x0	0	800	560	scenery	no writing
 1967	scr/bg/abg570.tm2	0x0	0	800	560	scenery	
 1976	scr/bg/abg600a.tm2	0x0	0	800	560	scenery	
 2045	scr/bg/cyu.tm2	0x0	0	640	448	cards	
@@ -96,42 +96,42 @@ number	file	offset	picture	width	height	group	keep
 2216	scr/bg/k_adv_08.tm2	0x0	0	648	456	help	
 2219	scr/bg/next_bg.tm2	0x0	0	640	448	cards	
 2662	scr/gekkou/bg01.tm2	0x0	0	640	448	extras	
-2663	scr/gekkou/empty.tm2	0x0	0	128	88	extras	
-2664	scr/gekkou/ev1_000.tm2	0x0	0	800	560	extras	
-2665	scr/gekkou/ev2_000.tm2	0x0	0	128	88	extras	
-2666	scr/gekkou/ev_007.tm2	0x0	0	640	448	extras	
-2667	scr/gekkou/ev_010.tm2	0x0	0	640	448	extras	
-2668	scr/gekkou/ev_015.tm2	0x0	0	640	448	extras	
-2669	scr/gekkou/ev_024.tm2	0x0	0	640	448	extras	
-2670	scr/gekkou/ev_029.tm2	0x0	0	640	448	extras	
-2671	scr/gekkou/ev_036.tm2	0x0	0	640	448	extras	
-2672	scr/gekkou/ev_041.tm2	0x0	0	640	448	extras	
-2673	scr/gekkou/ev_049.tm2	0x0	0	640	448	extras	
-2674	scr/gekkou/ev_055.tm2	0x0	0	640	448	extras	
-2675	scr/gekkou/ev_056.tm2	0x0	0	640	448	extras	
-2676	scr/gekkou/ev_058.tm2	0x0	0	640	448	extras	
-2677	scr/gekkou/ev_070.tm2	0x0	0	640	448	extras	
-2678	scr/gekkou/ev_077.tm2	0x0	0	640	448	extras	
-2679	scr/gekkou/ev_084.tm2	0x0	0	640	448	extras	
-2680	scr/gekkou/ev_085.tm2	0x0	0	640	448	extras	
-2681	scr/gekkou/ev_086.tm2	0x0	0	640	448	extras	
-2682	scr/gekkou/ev_095.tm2	0x0	0	640	448	extras	
-2683	scr/gekkou/ev_096.tm2	0x0	0	640	448	extras	
-2684	scr/gekkou/ev_105.tm2	0x0	0	640	448	extras	
+2663	scr/gekkou/empty.tm2	0x0	0	128	88	extras	already English
+2664	scr/gekkou/ev1_000.tm2	0x0	0	800	560	extras	no writing
+2665	scr/gekkou/ev2_000.tm2	0x0	0	128	88	extras	no writing
+2666	scr/gekkou/ev_007.tm2	0x0	0	640	448	extras	no writing
+2667	scr/gekkou/ev_010.tm2	0x0	0	640	448	extras	no writing
+2668	scr/gekkou/ev_015.tm2	0x0	0	640	448	extras	no writing
+2669	scr/gekkou/ev_024.tm2	0x0	0	640	448	extras	no writing
+2670	scr/gekkou/ev_029.tm2	0x0	0	640	448	extras	no writing
+2671	scr/gekkou/ev_036.tm2	0x0	0	640	448	extras	no writing
+2672	scr/gekkou/ev_041.tm2	0x0	0	640	448	extras	no writing
+2673	scr/gekkou/ev_049.tm2	0x0	0	640	448	extras	no writing
+2674	scr/gekkou/ev_055.tm2	0x0	0	640	448	extras	no writing
+2675	scr/gekkou/ev_056.tm2	0x0	0	640	448	extras	no writing
+2676	scr/gekkou/ev_058.tm2	0x0	0	640	448	extras	no writing
+2677	scr/gekkou/ev_070.tm2	0x0	0	640	448	extras	no writing
+2678	scr/gekkou/ev_077.tm2	0x0	0	640	448	extras	no writing
+2679	scr/gekkou/ev_084.tm2	0x0	0	640	448	extras	no writing
+2680	scr/gekkou/ev_085.tm2	0x0	0	640	448	extras	no writing
+2681	scr/gekkou/ev_086.tm2	0x0	0	640	448	extras	no writing
+2682	scr/gekkou/ev_095.tm2	0x0	0	640	448	extras	no writing
+2683	scr/gekkou/ev_096.tm2	0x0	0	640	448	extras	no writing
+2684	scr/gekkou/ev_105.tm2	0x0	0	640	448	extras	no writing
 2685	scr/gekkou/ev_127.tm2	0x0	0	640	448	extras	
-2686	scr/gekkou/ev_128.tm2	0x0	0	640	448	extras	
-2687	scr/gekkou/ev_129.tm2	0x0	0	640	448	extras	
-2688	scr/gekkou/ev_130.tm2	0x0	0	640	448	extras	
-2689	scr/gekkou/ev_131.tm2	0x0	0	640	448	extras	
+2686	scr/gekkou/ev_128.tm2	0x0	0	640	448	extras	no writing
+2687	scr/gekkou/ev_129.tm2	0x0	0	640	448	extras	no writing
+2688	scr/gekkou/ev_130.tm2	0x0	0	640	448	extras	no writing
+2689	scr/gekkou/ev_131.tm2	0x0	0	640	448	extras	no writing
 2690	scr/gekkou/ev_132.tm2	0x0	0	640	448	extras	
 2691	scr/gekkou/ev_135.tm2	0x0	0	640	448	extras	
-2692	scr/gekkou/ev_150.tm2	0x0	0	640	448	extras	
-2693	scr/gekkou/ev_151.tm2	0x0	0	640	448	extras	
+2692	scr/gekkou/ev_150.tm2	0x0	0	640	448	extras	no writing
+2693	scr/gekkou/ev_151.tm2	0x0	0	640	448	extras	no writing
 2694	scr/gekkou/ev_888.tm2	0x0	0	640	448	extras	
 2695	scr/gekkou/ev_999.tm2	0x0	0	640	448	extras	
 2696	scr/gekkou/g_ber.tm2	0x0	0	160	224	extras	
-2697	scr/gekkou/g_samu.tm2	0x0	0	128	88	extras	
-2698	scr/gekkou/gauge.tm2	0x0	0	8	24	extras	
+2697	scr/gekkou/g_samu.tm2	0x0	0	128	88	extras	emblem
+2698	scr/gekkou/gauge.tm2	0x0	0	8	24	extras	gauge
 2699	scr/gekkou/gekkou_00.spk	0x10	0	128	88	extras	
 2723	scr/gekkou/gekkou_05.spk	0xc140	0	128	88	extras	
 2811	scr/gekkou/gekkou_17.spk	0x2a410	0	128	88	extras	
@@ -188,13 +188,13 @@ number	file	offset	picture	width	height	group	keep
 2906	scr/img/shop.spk	0x4ee0	0	80	32	shop	
 2907	scr/img/shop.spk	0x5d20	0	80	32	shop	
 2908	scr/img/shop.spk	0x6b60	0	80	32	shop	
-2909	scr/img/shop.spk	0x79a0	0	144	48	shop	
-2910	scr/img/shop.spk	0x98e0	0	272	184	shop	
+2909	scr/img/shop.spk	0x79a0	0	144	48	shop	blank plate
+2910	scr/img/shop.spk	0x98e0	0	272	184	shop	blank plate
 2911	scr/img/shop.spk	0x162a0	0	80	32	shop	
-2912	scr/img/shop.spk	0x170e0	0	48	24	shop	
+2912	scr/img/shop.spk	0x170e0	0	48	24	shop	icons, no writing
 2913	scr/img/shop.spk	0x173a0	0	48	24	shop	
 2914	scr/img/shop.spk	0x17c60	0	48	24	shop	
-2915	scr/img/shop.spk	0x18520	0	176	24	shop	
+2915	scr/img/shop.spk	0x18520	0	176	24	shop	blank plate
 2916	scr/img/shop.spk	0x199e0	0	48	24	shop	
 2917	scr/img/shop.spk	0x19ca0	0	48	24	shop	
 2918	scr/img/shop.spk	0x19f60	0	640	120	shop	
@@ -311,8 +311,8 @@ number	file	offset	picture	width	height	group	keep
 3277	scr/obj/day18.tm2	0x0	0	160	448	objects	
 3278	scr/obj/end.tm2	0x0	0	128	64	objects	
 3279	scr/obj/epend.tm2	0x0	0	640	448	objects	
-3280	scr/obj/frame01.tm2	0x0	0	168	32	objects	
-3281	scr/obj/frame02.tm2	0x0	0	24	24	objects	
+3280	scr/obj/frame01.tm2	0x0	0	168	32	objects	frame
+3281	scr/obj/frame02.tm2	0x0	0	24	24	objects	frame
 3282	scr/obj/help.tm2	0x0	0	640	448	objects	
 3283	scr/obj/hon2.tm2	0x0	0	640	448	scripts	
 3284	scr/obj/hon3.tm2	0x0	0	640	448	scripts	
@@ -320,7 +320,7 @@ number	file	offset	picture	width	height	group	keep
 3286	scr/obj/hon5.tm2	0x0	0	640	448	scripts	
 3287	scr/obj/hon6.tm2	0x0	0	640	448	scripts	
 3288	scr/obj/houkago.tm2	0x0	0	640	448	scripts	
-3289	scr/obj/ibuki.tm2	0x0	0	640	448	scripts	
+3289	scr/obj/ibuki.tm2	0x0	0	640	448	scripts	no writing
 3290	scr/obj/k_slg_00.tm2	0x0	0	648	456	scripts	
 3291	scr/obj/k_slg_01.tm2	0x0	0	648	456	scripts	
 3292	scr/obj/k_slg_02.tm2	0x0	0	648	456	scripts	
@@ -387,10 +387,10 @@ number	file	offset	picture	width	height	group	keep
 3361	scr/opt/ber_08_2.tm2	0x0	0	128	32	save	
 3362	scr/opt/mono01.tm2	0x0	0	128	32	save	
 3363	scr/opt/mono02.tm2	0x0	0	128	32	save	
-3364	scr/opt/off01.tm2	0x0	0	128	32	save	
-3365	scr/opt/off02.tm2	0x0	0	128	32	save	
-3366	scr/opt/on01.tm2	0x0	0	128	32	save	
-3367	scr/opt/on02.tm2	0x0	0	128	32	save	
+3364	scr/opt/off01.tm2	0x0	0	128	32	save	OFF / ON already in Latin letters
+3365	scr/opt/off02.tm2	0x0	0	128	32	save	OFF / ON already in Latin letters
+3366	scr/opt/on01.tm2	0x0	0	128	32	save	OFF / ON already in Latin letters
+3367	scr/opt/on02.tm2	0x0	0	128	32	save	OFF / ON already in Latin letters
 3368	scr/opt/setting01.tm2	0x0	0	128	32	save	
 3369	scr/opt/setting02.tm2	0x0	0	128	32	save	
 3370	scr/opt/speed01.tm2	0x0	0	232	32	save	

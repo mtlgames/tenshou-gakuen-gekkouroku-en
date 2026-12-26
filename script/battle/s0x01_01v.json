@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "あなたがからからに干涸らびるまで[n]験力を、精気を、血液を、[n]",
-   "en": "Your gen power, your life, your blood... until[n]you're all shriveled and dry,[n]"
+   "en": "Your gen power, your life force, your blood...[n]until you're all shriveled and dry,[n]"
   },
   {
    "id": "0002bf",
@@ -244,14 +244,14 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "験力を、精気を、血液を、[n]吸い取ってあげる。[n]",
-   "en": "I'll suck the gen power, the life and the blood[n]right out of you.[n]"
+   "en": "I'll suck the gen power, the life force and the[n]blood right out of you.[n]"
   },
   {
    "id": "000804",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "あなた達の全てを[n]",
-   "en": "Every last bit of you all.[n]"
+   "en": "Every last drop of every last one of you.[n]"
   },
   {
    "id": "00082c",
@@ -349,7 +349,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なにを勝手なことを・・[n]",
-   "en": "Of all the presumptuous...[n]"
+   "en": "What presumptuous nonsense...[n]"
   },
   {
    "id": "000af8",
@@ -524,7 +524,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あなたも・・天魔だったのね。[n]",
-   "en": "You also... You were a tenma too.[n]"
+   "en": "So you... were a tenma as well.[n]"
   },
   {
    "id": "000f61",
@@ -580,7 +580,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なにを勝手なことを・・[n]",
-   "en": "Of all the presumptuous...[n]"
+   "en": "What presumptuous nonsense...[n]"
   },
   {
    "id": "00110e",
@@ -594,7 +594,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "勝手なことを・・[n]",
-   "en": "Suit yourself, why don't you...[n]"
+   "en": "How convenient for you...[n]"
   },
   {
    "id": "001166",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "見苦しいぞ。[n]",
-   "en": "This is unsightly.[n]"
+   "en": "A disgraceful sight.[n]"
   },
   {
    "id": "001291",

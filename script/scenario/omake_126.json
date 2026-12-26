@@ -6,126 +6,126 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "いらっしゃいませ、[n][c:611600]。[n]",
-   "en": ""
+   "en": "Welcome, [c:611600].[n]"
   },
   {
    "id": "000057",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "大変申し訳ありませんが・・・[n]",
-   "en": ""
+   "en": "I am most terribly sorry, but...[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "[c:611600]を地下の売り場へ[n]ご案内することは出来ません。[n]",
-   "en": ""
+   "en": "I am unable to show you to the sales floor in[n]the basement, [c:611600].[n]"
   },
   {
    "id": "0000d3",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "はい。[c:611600]が[n]ＳＧコースから外れてしまった以上、[n]",
-   "en": ""
+   "en": "Yes. Now that you are no longer in the SG[n]course, [c:611600],[n]"
   },
   {
    "id": "00011c",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ここでの対応も一般生徒と[n]同じにする必要があります。[n]",
-   "en": ""
+   "en": "I am required to serve you here in the same[n]way as any ordinary student.[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "規則なのです。[n]申し訳ありません。[n]",
-   "en": ""
+   "en": "Those are the rules. I am most terribly sorry.[n]"
   },
   {
    "id": "0001a0",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・と言わなければならないのですが[n]正直なところ、[n]",
-   "en": ""
+   "en": "...Or so I am obliged to say. But if I may be[n]quite honest,[n]"
   },
   {
    "id": "0001e9",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたしはそんな規則、[n]破っても構わないと思います。[n]",
-   "en": ""
+   "en": "I do not think it would matter in the least if[n]we broke such a rule.[n]"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "[c:611600]は[n]何度も何度も通っていただいた、[n]",
-   "en": ""
+   "en": "You have been so kind as to visit us time and[n]time again, [c:611600].[n]"
   },
   {
    "id": "00026e",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "この店のお得意さまですから。[n]無下に扱うようなことはしません。[n]",
-   "en": ""
+   "en": "You are a valued patron of this store. I would[n]never treat you with discourtesy.[n]"
   },
   {
    "id": "0002c3",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・必要なものがありましたら、[n]どうぞご自由にお求めください。[n]",
-   "en": ""
+   "en": "...If there is anything you need, please feel[n]free to purchase whatever you wish.[n]"
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "験力が無くても、使用できるものは[n]ありますし。[n]",
-   "en": ""
+   "en": "There are items that can be used even[n]without gen power.[n]"
   },
   {
    "id": "00035d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・今後も、いつなにが起こるか[n]わかりませんから。[n]",
-   "en": ""
+   "en": "...After all, one never knows what may[n]happen, or when.[n]"
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あの・・[n]",
-   "en": ""
+   "en": "Um...[n]"
   },
   {
    "id": "0003c6",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わ、わたしは、[c:611600]から[n]験力が消えてしまったこと、[n]",
-   "en": ""
+   "en": "I-I do not think, [c:611600], that[n]the loss of your gen power[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "悪いことだとは思いません。[n]",
-   "en": ""
+   "en": "is a bad thing.[n]"
   },
   {
    "id": "000443",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "もう危険な場面へ自ら足を[n]踏み入れる必要もありませんし、[n]",
-   "en": ""
+   "en": "You no longer have to step into danger[n]yourself,[n]"
   },
   {
    "id": "000492",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "命を奪われかねない状況に[n]陥ることもないですし・・[n]",
-   "en": ""
+   "en": "nor will you find yourself in situations that[n]could cost you your life...[n]"
   },
   {
    "id": "0004db",
@@ -139,21 +139,21 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・・ごめんなさい。[n]",
-   "en": ""
+   "en": "...Please forgive me.[n]"
   },
   {
    "id": "000529",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "なにを言っているのでしょうか、[n]わたしは・・[n]",
-   "en": ""
+   "en": "Whatever am I saying...?[n]"
   },
   {
    "id": "00056c",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・軽はずみな言葉でした。[n]どうかお忘れください。[n]",
-   "en": ""
+   "en": "...That was thoughtless of me. I beg you to[n]forget I said it.[n]"
   },
   {
    "id": "0005b5",
@@ -167,35 +167,35 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・や、やだ。[n]そんな・・[n]",
-   "en": ""
+   "en": "...O-Oh, no. You mustn't...[n]"
   },
   {
    "id": "000608",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "からかわないでください。[n]",
-   "en": ""
+   "en": "Please do not tease me so.[n]"
   },
   {
    "id": "000638",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わ、わたしはただ、[n][c:611600]の身を案じて・・[n]",
-   "en": ""
+   "en": "I-I was merely concerned for your well-being,[n][c:611600]...[n]"
   },
   {
    "id": "000679",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "た、たしかに[r:2:かじょう]過剰ともとれる[n]発言かもしれませんが、[n]",
-   "en": ""
+   "en": "I-It is true that my remark might have been[n]taken as excessive,[n]"
   },
   {
    "id": "0006d1",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "決して、あの、その・・[n]",
-   "en": ""
+   "en": "but I certainly never, um, that is...[n]"
   },
   {
    "id": "0006ff",
@@ -209,133 +209,133 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・お言葉、うれしく思います。[n]",
-   "en": ""
+   "en": "...Your words make me very happy.[n]"
   },
   {
    "id": "000757",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": ""
+   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
   },
   {
    "id": "00079e",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "どうか今後とも[n]よろしくお願いいたします・・[n]",
-   "en": ""
+   "en": "I humbly ask for your continued patronage...[n]"
   },
   {
    "id": "0007e1",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そう言っていただけると[n]大変ありがたく思います。[n]",
-   "en": ""
+   "en": "I am most deeply grateful to hear you say so.[n]"
   },
   {
    "id": "000828",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ふつつか者ですね、わたしは・・[n]どうかお許しください。[n]",
-   "en": ""
+   "en": "How very inept I am... Please be so kind as to[n]forgive me.[n]"
   },
   {
    "id": "000875",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": ""
+   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
   },
   {
    "id": "0008bc",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・ありがとうございます。[n]優しいお気持ち、痛み入ります。[n]",
-   "en": ""
+   "en": "...Thank you very much. I am truly touched by[n]your kindness.[n]"
   },
   {
    "id": "00090d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": ""
+   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
   },
   {
    "id": "000954",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・・はい。[n]申し訳なく思います。[n]",
-   "en": ""
+   "en": "...Yes. I am truly sorry.[n]"
   },
   {
    "id": "00098d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "至らないところばかりで・・[n]",
-   "en": ""
+   "en": "I fall short in so very many ways...[n]"
   },
   {
    "id": "0009bf",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ふつつか者ですが、[n]",
-   "en": ""
+   "en": "Inept though I may be,[n]"
   },
   {
    "id": "0009e9",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": ""
+   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
   },
   {
    "id": "000a30",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・申し訳ありません。[n]至らないところばかりで・・[n]",
-   "en": ""
+   "en": "...I am most terribly sorry. I fall short in so[n]very many ways...[n]"
   },
   {
    "id": "000a79",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ふつつか者ですが、[n]",
-   "en": ""
+   "en": "Inept though I may be,[n]"
   },
   {
    "id": "000aa3",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": ""
+   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
   },
   {
    "id": "000aea",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "も、申し訳ありません。[n]そこまで傷ついてらしたとは・・[n]",
-   "en": ""
+   "en": "I-I am most terribly sorry. I had no idea that[n]you were so deeply hurt...[n]"
   },
   {
    "id": "000b37",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "考えが至りませんでした。[n]どうかお許しください。[n]",
-   "en": ""
+   "en": "It was inconsiderate of me. Please be so kind[n]as to forgive me.[n]"
   },
   {
    "id": "000b7e",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ふつつか者ですが、[n]",
-   "en": ""
+   "en": "Inept though I may be,[n]"
   },
   {
    "id": "000ba8",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": ""
+   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
   },
   {
    "id": "000bef",
@@ -349,42 +349,42 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "[c:611600]もまだ[n]戸惑っていらっしゃるのですね。[n]",
-   "en": ""
+   "en": "You must still be finding it all rather[n]bewildering, [c:611600].[n]"
   },
   {
    "id": "000c57",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・無理もないことと思います。[n]",
-   "en": ""
+   "en": "...I think that is only natural.[n]"
   },
   {
    "id": "000c8d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたしが力になれることなどあれば[n]どうかご遠慮なくおっしゃってください。[n]",
-   "en": ""
+   "en": "If there is anything at all I can do to help,[n]please do not hesitate to tell me.[n]"
   },
   {
    "id": "000cec",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ふつつか者ですが、[n]",
-   "en": ""
+   "en": "Inept though I may be,[n]"
   },
   {
    "id": "000d16",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "これからも[c:611600]の[n]お力になりたく思っています。[n]",
-   "en": ""
+   "en": "I hope to go on being of service to you,[n][c:611600].[n]"
   },
   {
    "id": "000d5d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "えっと・・・・[n]",
-   "en": ""
+   "en": "Um...[n]"
   },
   {
    "id": "000d83",
@@ -398,14 +398,14 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "またのご来店、お待ちしております。[n]",
-   "en": ""
+   "en": "We look forward to your next visit.[n]"
   },
   {
    "id": "000de6",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "いつでも大歓迎ですよ。[n]",
-   "en": ""
+   "en": "You are always most welcome here.[n]"
   },
   {
    "id": "000e78",

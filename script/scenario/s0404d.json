@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "おいーーっす。[n]また来たね。[n]",
-   "en": "Yo! Back again, huh?[n]"
+   "en": "Yooo! Back again, huh?[n]"
   },
   {
    "id": "00004d",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしは[r:5:いちのせかづき]一之瀬伽月！[n]この菊宮堂の代理店長兼店員。[n]",
-   "en": "I'm Kazuki Ichinose! Acting manager and[n]shop staff here at Kikumiya-dou![n]"
+   "en": "I'm Kazuki Ichinose! Acting manager and[n]clerk here at Kikumiya-dou![n]"
   },
   {
    "id": "0003a7",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "さ、入って！入って！[n][c:600100]くんに、そっちの子も！[n]",
-   "en": "C'mon, get in here! Get in here! You too,[n][c:600100]-kun, and your friend there![n]"
+   "en": "C'mon, get in here! Get in here![n][c:600100]-kun, and you over there too![n]"
   },
   {
    "id": "00055c",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "いろいろお願いが[n]あったんだけどな。[n]",
-   "en": "I had a whole bunch of favors to ask you.[n]"
+   "en": "I could've asked you for a whole bunch of[n]favors.[n]"
   },
   {
    "id": "0006bd",

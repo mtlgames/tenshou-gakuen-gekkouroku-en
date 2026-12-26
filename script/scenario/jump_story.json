@@ -5,25 +5,25 @@
    "id": "00002f",
    "kind": "dlg",
    "jp": "任意のシーン選択にジャンプします。[n]始めたい話数を選択して下さい。[n]",
-   "en": ""
+   "en": "Jumps to a scene of your choice. Please select[n]the episode to start from.[n]"
   },
   {
    "id": "000076",
    "kind": "choice",
    "jp": "第０１話",
-   "en": ""
+   "en": "Episode 1"
   },
   {
    "id": "000084",
    "kind": "choice",
    "jp": "第０２話",
-   "en": ""
+   "en": "Episode 2"
   },
   {
    "id": "000092",
    "kind": "choice",
    "jp": "第０３話",
-   "en": ""
+   "en": "Episode 3"
   },
   {
    "id": "0000a0",
@@ -35,19 +35,19 @@
    "id": "0000b0",
    "kind": "choice",
    "jp": "第０４話",
-   "en": ""
+   "en": "Episode 4"
   },
   {
    "id": "0000be",
    "kind": "choice",
    "jp": "第０５話",
-   "en": ""
+   "en": "Episode 5"
   },
   {
    "id": "0000cc",
    "kind": "choice",
    "jp": "第０６話",
-   "en": ""
+   "en": "Episode 6"
   },
   {
    "id": "0000da",
@@ -59,19 +59,19 @@
    "id": "0000ea",
    "kind": "choice",
    "jp": "第０７話",
-   "en": ""
+   "en": "Episode 7"
   },
   {
    "id": "0000f8",
    "kind": "choice",
    "jp": "第０８話",
-   "en": ""
+   "en": "Episode 8"
   },
   {
    "id": "000106",
    "kind": "choice",
    "jp": "第０９話",
-   "en": ""
+   "en": "Episode 9"
   },
   {
    "id": "000114",
@@ -83,19 +83,19 @@
    "id": "000124",
    "kind": "choice",
    "jp": "第１０話",
-   "en": ""
+   "en": "Episode 10"
   },
   {
    "id": "000132",
    "kind": "choice",
    "jp": "第１１話",
-   "en": ""
+   "en": "Episode 11"
   },
   {
    "id": "000140",
    "kind": "choice",
    "jp": "第１２話",
-   "en": ""
+   "en": "Episode 12"
   },
   {
    "id": "00014e",
@@ -107,19 +107,19 @@
    "id": "00015e",
    "kind": "choice",
    "jp": "第１３話",
-   "en": ""
+   "en": "Episode 13"
   },
   {
    "id": "00016c",
    "kind": "choice",
    "jp": "第１４話",
-   "en": ""
+   "en": "Episode 14"
   },
   {
    "id": "00017a",
    "kind": "choice",
    "jp": "第１５話",
-   "en": ""
+   "en": "Episode 15"
   },
   {
    "id": "000188",
@@ -131,49 +131,49 @@
    "id": "000198",
    "kind": "choice",
    "jp": "第１６話",
-   "en": ""
+   "en": "Episode 16"
   },
   {
    "id": "0001a6",
    "kind": "choice",
    "jp": "第１７話",
-   "en": ""
+   "en": "Episode 17"
   },
   {
    "id": "0001b4",
    "kind": "choice",
    "jp": "第１８話",
-   "en": ""
+   "en": "Episode 18"
   },
   {
    "id": "0001c2",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "0001d6",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "00021b",
    "kind": "choice",
    "jp": "第０１話　初めから",
-   "en": ""
+   "en": "Episode 1: From the start"
   },
   {
    "id": "000233",
    "kind": "choice",
    "jp": "第０１話　ｂ０１０１後",
-   "en": ""
+   "en": "Episode 1: After b0101"
   },
   {
    "id": "00024f",
    "kind": "choice",
    "jp": "第０１話　ｂ０１０２後",
-   "en": ""
+   "en": "Episode 1: After b0102"
   },
   {
    "id": "00026b",
@@ -185,19 +185,19 @@
    "id": "00027b",
    "kind": "choice",
    "jp": "第０１話　アイキャッチ後",
-   "en": ""
+   "en": "Episode 1: After the eyecatch"
   },
   {
    "id": "000299",
    "kind": "choice",
    "jp": "第０１話　１学院内後",
-   "en": ""
+   "en": "Episode 1: After part 1 (Campus)"
   },
   {
    "id": "0002b3",
    "kind": "choice",
    "jp": "第０１話　２学院外後",
-   "en": ""
+   "en": "Episode 1: After part 2 (Town)"
   },
   {
    "id": "0002cd",
@@ -209,79 +209,79 @@
    "id": "0002dd",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "0002f1",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "000305",
    "kind": "dlg",
    "jp": "任意のシーン選択にジャンプします。[n]始めたい話数を選択して下さい。[n]",
-   "en": ""
+   "en": "Jumps to a scene of your choice. Please select[n]the episode to start from.[n]"
   },
   {
    "id": "000351",
    "kind": "dlg",
    "jp": "第０１話　初めから[n]",
-   "en": ""
+   "en": "Episode 1: From the start[n]"
   },
   {
    "id": "000388",
    "kind": "dlg",
    "jp": "第０１話　ｂ０１０１後[n]",
-   "en": ""
+   "en": "Episode 1: After b0101[n]"
   },
   {
    "id": "0003c3",
    "kind": "dlg",
    "jp": "第０１話　ｂ０１０２後[n]",
-   "en": ""
+   "en": "Episode 1: After b0102[n]"
   },
   {
    "id": "0003fe",
    "kind": "dlg",
    "jp": "第０１話　アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 1: After the eyecatch[n]"
   },
   {
    "id": "00043b",
    "kind": "dlg",
    "jp": "第０１話　１学院内後[n]",
-   "en": ""
+   "en": "Episode 1: After part 1 (Campus)[n]"
   },
   {
    "id": "000474",
    "kind": "dlg",
    "jp": "第０１話　２学院外後[n]",
-   "en": ""
+   "en": "Episode 1: After part 2 (Town)[n]"
   },
   {
    "id": "0004ad",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "0004f2",
    "kind": "choice",
    "jp": "第０２話　初めから",
-   "en": ""
+   "en": "Episode 2: From the start"
   },
   {
    "id": "00050a",
    "kind": "choice",
    "jp": "第０２話　ｂ０２０１後",
-   "en": ""
+   "en": "Episode 2: After b0201"
   },
   {
    "id": "000526",
    "kind": "choice",
    "jp": "第０２話　ｂ０２９１後",
-   "en": ""
+   "en": "Episode 2: After b0291"
   },
   {
    "id": "000542",
@@ -293,19 +293,19 @@
    "id": "000552",
    "kind": "choice",
    "jp": "第０２話　ｂ０２０２後",
-   "en": ""
+   "en": "Episode 2: After b0202"
   },
   {
    "id": "00056e",
    "kind": "choice",
    "jp": "第０２話　アイキャッチ後",
-   "en": ""
+   "en": "Episode 2: After the eyecatch"
   },
   {
    "id": "00058c",
    "kind": "choice",
    "jp": "第０２話　１学院内後",
-   "en": ""
+   "en": "Episode 2: After part 1 (Campus)"
   },
   {
    "id": "0005a6",
@@ -317,85 +317,85 @@
    "id": "0005b6",
    "kind": "choice",
    "jp": "第０２話　２学院外後",
-   "en": ""
+   "en": "Episode 2: After part 2 (Town)"
   },
   {
    "id": "0005d0",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "0005e4",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "0005f8",
    "kind": "dlg",
    "jp": "第０２話　初めから[n]",
-   "en": ""
+   "en": "Episode 2: From the start[n]"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "jp": "第０２話　ｂ０２０１後[n]",
-   "en": ""
+   "en": "Episode 2: After b0201[n]"
   },
   {
    "id": "00066a",
    "kind": "dlg",
    "jp": "第０２話　ｂ０２９１後[n]",
-   "en": ""
+   "en": "Episode 2: After b0291[n]"
   },
   {
    "id": "0006a5",
    "kind": "dlg",
    "jp": "第０２話　ｂ０２０２後[n]",
-   "en": ""
+   "en": "Episode 2: After b0202[n]"
   },
   {
    "id": "0006e0",
    "kind": "dlg",
    "jp": "第０２話　アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 2: After the eyecatch[n]"
   },
   {
    "id": "000720",
    "kind": "dlg",
    "jp": "第０２話　１学院内後[n]",
-   "en": ""
+   "en": "Episode 2: After part 1 (Campus)[n]"
   },
   {
    "id": "000759",
    "kind": "dlg",
    "jp": "第０２話　２学院外後[n]",
-   "en": ""
+   "en": "Episode 2: After part 2 (Town)[n]"
   },
   {
    "id": "000792",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "0007d7",
    "kind": "choice",
    "jp": "第０３話　初めから",
-   "en": ""
+   "en": "Episode 3: From the start"
   },
   {
    "id": "0007ef",
    "kind": "choice",
    "jp": "第０３話　ｂ０３０１後",
-   "en": ""
+   "en": "Episode 3: After b0301"
   },
   {
    "id": "00080b",
    "kind": "choice",
    "jp": "第０３話　ｂ０３９１後",
-   "en": ""
+   "en": "Episode 3: After b0391"
   },
   {
    "id": "000827",
@@ -407,19 +407,19 @@
    "id": "000837",
    "kind": "choice",
    "jp": "第０３話　ｂ０３０２後",
-   "en": ""
+   "en": "Episode 3: After b0302"
   },
   {
    "id": "000853",
    "kind": "choice",
    "jp": "第０３話アイキャッチ後１４",
-   "en": ""
+   "en": "Episode 3: After the eyecatch (14)"
   },
   {
    "id": "000873",
    "kind": "choice",
    "jp": "第０３話アイキャッチ後１８",
-   "en": ""
+   "en": "Episode 3: After the eyecatch (18)"
   },
   {
    "id": "000893",
@@ -431,19 +431,19 @@
    "id": "0008a3",
    "kind": "choice",
    "jp": "第０３話アイキャッチ後２１",
-   "en": ""
+   "en": "Episode 3: After the eyecatch (21)"
   },
   {
    "id": "0008c3",
    "kind": "choice",
    "jp": "第０３話　１学院内後",
-   "en": ""
+   "en": "Episode 3: After part 1 (Campus)"
   },
   {
    "id": "0008dd",
    "kind": "choice",
    "jp": "第０３話　２学院内後",
-   "en": ""
+   "en": "Episode 3: After part 2 (Campus)"
   },
   {
    "id": "0008f7",
@@ -455,19 +455,19 @@
    "id": "000907",
    "kind": "choice",
    "jp": "第０３話　３学院外後",
-   "en": ""
+   "en": "Episode 3: After part 3 (Town)"
   },
   {
    "id": "000921",
    "kind": "choice",
    "jp": "第０３話　４学院外後",
-   "en": ""
+   "en": "Episode 3: After part 4 (Town)"
   },
   {
    "id": "00093b",
    "kind": "choice",
    "jp": "第０３話　５学院外後",
-   "en": ""
+   "en": "Episode 3: After part 5 (Town)"
   },
   {
    "id": "000955",
@@ -479,127 +479,127 @@
    "id": "000965",
    "kind": "choice",
    "jp": "第０３話　６学院外後",
-   "en": ""
+   "en": "Episode 3: After part 6 (Town)"
   },
   {
    "id": "00097f",
    "kind": "choice",
    "jp": "第０３話　７学院外後",
-   "en": ""
+   "en": "Episode 3: After part 7 (Town)"
   },
   {
    "id": "000999",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "0009ad",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "0009e2",
    "kind": "dlg",
    "jp": "第０３話　ｂ０３０１後[n]",
-   "en": ""
+   "en": "Episode 3: After b0301[n]"
   },
   {
    "id": "000a1d",
    "kind": "dlg",
    "jp": "第０３話　ｂ０３９１後[n]",
-   "en": ""
+   "en": "Episode 3: After b0391[n]"
   },
   {
    "id": "000a58",
    "kind": "dlg",
    "jp": "第０３話　ｂ０３０２後[n]",
-   "en": ""
+   "en": "Episode 3: After b0302[n]"
   },
   {
    "id": "000a93",
    "kind": "dlg",
    "jp": "第０３話アイキャッチ後１４[n]",
-   "en": ""
+   "en": "Episode 3: After the eyecatch (14)[n]"
   },
   {
    "id": "000ad5",
    "kind": "dlg",
    "jp": "第０３話アイキャッチ後１８[n]",
-   "en": ""
+   "en": "Episode 3: After the eyecatch (18)[n]"
   },
   {
    "id": "000b17",
    "kind": "dlg",
    "jp": "第０３話アイキャッチ後２１[n]",
-   "en": ""
+   "en": "Episode 3: After the eyecatch (21)[n]"
   },
   {
    "id": "000b59",
    "kind": "dlg",
    "jp": "第０３話　１学院内後[n]",
-   "en": ""
+   "en": "Episode 3: After part 1 (Campus)[n]"
   },
   {
    "id": "000b92",
    "kind": "dlg",
    "jp": "第０３話　２学院内後[n]",
-   "en": ""
+   "en": "Episode 3: After part 2 (Campus)[n]"
   },
   {
    "id": "000bcb",
    "kind": "dlg",
    "jp": "第０３話　３学院外後[n]",
-   "en": ""
+   "en": "Episode 3: After part 3 (Town)[n]"
   },
   {
    "id": "000c04",
    "kind": "dlg",
    "jp": "第０３話　４学院外後[n]",
-   "en": ""
+   "en": "Episode 3: After part 4 (Town)[n]"
   },
   {
    "id": "000c3d",
    "kind": "dlg",
    "jp": "第０３話　５学院外後[n]",
-   "en": ""
+   "en": "Episode 3: After part 5 (Town)[n]"
   },
   {
    "id": "000c76",
    "kind": "dlg",
    "jp": "第０３話　６学院外後[n]",
-   "en": ""
+   "en": "Episode 3: After part 6 (Town)[n]"
   },
   {
    "id": "000caf",
    "kind": "dlg",
    "jp": "第０３話　７学院外後[n]",
-   "en": ""
+   "en": "Episode 3: After part 7 (Town)[n]"
   },
   {
    "id": "000ce8",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "000d2d",
    "kind": "choice",
    "jp": "第０４話　初めから",
-   "en": ""
+   "en": "Episode 4: From the start"
   },
   {
    "id": "000d45",
    "kind": "choice",
    "jp": "第０４話　ｂ０４０１後",
-   "en": ""
+   "en": "Episode 4: After b0401"
   },
   {
    "id": "000d61",
    "kind": "choice",
    "jp": "第０４話アイキャッチ後",
-   "en": ""
+   "en": "Episode 4: After the eyecatch"
   },
   {
    "id": "000d7d",
@@ -611,19 +611,19 @@
    "id": "000d8d",
    "kind": "choice",
    "jp": "第０４話　１天照郷後",
-   "en": ""
+   "en": "Episode 4: After part 1 (Tenshou)"
   },
   {
    "id": "000da7",
    "kind": "choice",
    "jp": "第０４話　２天照郷後",
-   "en": ""
+   "en": "Episode 4: After part 2 (Tenshou)"
   },
   {
    "id": "000dc1",
    "kind": "choice",
    "jp": "第０４話　３天照郷後",
-   "en": ""
+   "en": "Episode 4: After part 3 (Tenshou)"
   },
   {
    "id": "000ddb",
@@ -635,91 +635,91 @@
    "id": "000deb",
    "kind": "choice",
    "jp": "第０４話　４天照郷後",
-   "en": ""
+   "en": "Episode 4: After part 4 (Tenshou)"
   },
   {
    "id": "000e05",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "000e19",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "000e2d",
    "kind": "dlg",
    "jp": "任意のシーン選択にジャンプします。[n]始めたい話数を選択して下さい。[n]",
-   "en": ""
+   "en": "Jumps to a scene of your choice. Please select[n]the episode to start from.[n]"
   },
   {
    "id": "000e79",
    "kind": "dlg",
    "jp": "第０４話　初めから[n]",
-   "en": ""
+   "en": "Episode 4: From the start[n]"
   },
   {
    "id": "000eb0",
    "kind": "dlg",
    "jp": "第０４話　ｂ０４０１後[n]",
-   "en": ""
+   "en": "Episode 4: After b0401[n]"
   },
   {
    "id": "000eec",
    "kind": "dlg",
    "jp": "第０４話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 4: After the eyecatch[n]"
   },
   {
    "id": "000f27",
    "kind": "dlg",
    "jp": "第０４話　１天照郷後[n]",
-   "en": ""
+   "en": "Episode 4: After part 1 (Tenshou)[n]"
   },
   {
    "id": "000f60",
    "kind": "dlg",
    "jp": "第０４話　２天照郷後[n]",
-   "en": ""
+   "en": "Episode 4: After part 2 (Tenshou)[n]"
   },
   {
    "id": "000f99",
    "kind": "dlg",
    "jp": "第０４話　３天照郷後[n]",
-   "en": ""
+   "en": "Episode 4: After part 3 (Tenshou)[n]"
   },
   {
    "id": "000fd2",
    "kind": "dlg",
    "jp": "第０４話　４天照郷後[n]",
-   "en": ""
+   "en": "Episode 4: After part 4 (Tenshou)[n]"
   },
   {
    "id": "00100b",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "001050",
    "kind": "choice",
    "jp": "第０５話　初めから",
-   "en": ""
+   "en": "Episode 5: From the start"
   },
   {
    "id": "001068",
    "kind": "choice",
    "jp": "第０５話　ｂ０５０４後",
-   "en": ""
+   "en": "Episode 5: After b0504"
   },
   {
    "id": "001084",
    "kind": "choice",
    "jp": "第０５話アイキャッチ後",
-   "en": ""
+   "en": "Episode 5: After the eyecatch"
   },
   {
    "id": "0010a0",
@@ -731,19 +731,19 @@
    "id": "0010b0",
    "kind": "choice",
    "jp": "第０５話　１学院内",
-   "en": ""
+   "en": "Episode 5: Part 1 (Campus)"
   },
   {
    "id": "0010c8",
    "kind": "choice",
    "jp": "第０５話　２学院外",
-   "en": ""
+   "en": "Episode 5: Part 2 (Town)"
   },
   {
    "id": "0010e0",
    "kind": "choice",
    "jp": "第０５話　３学院内",
-   "en": ""
+   "en": "Episode 5: Part 3 (Campus)"
   },
   {
    "id": "0010f8",
@@ -755,73 +755,73 @@
    "id": "001108",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "00111c",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "001136",
    "kind": "dlg",
    "jp": "第０５話　初めから[n]",
-   "en": ""
+   "en": "Episode 5: From the start[n]"
   },
   {
    "id": "00116d",
    "kind": "dlg",
    "jp": "第０５話　ｂ０５０４後[n]",
-   "en": ""
+   "en": "Episode 5: After b0504[n]"
   },
   {
    "id": "0011a8",
    "kind": "dlg",
    "jp": "第０５話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 5: After the eyecatch[n]"
   },
   {
    "id": "0011e6",
    "kind": "dlg",
    "jp": "第０５話　１学院内[n]",
-   "en": ""
+   "en": "Episode 5: Part 1 (Campus)[n]"
   },
   {
    "id": "00121d",
    "kind": "dlg",
    "jp": "第０５話　２学院外[n]",
-   "en": ""
+   "en": "Episode 5: Part 2 (Town)[n]"
   },
   {
    "id": "001254",
    "kind": "dlg",
    "jp": "第０５話　３学院内[n]",
-   "en": ""
+   "en": "Episode 5: Part 3 (Campus)[n]"
   },
   {
    "id": "00128b",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "0012d0",
    "kind": "choice",
    "jp": "第０６話　初めから",
-   "en": ""
+   "en": "Episode 6: From the start"
   },
   {
    "id": "0012e8",
    "kind": "choice",
    "jp": "第０６話　ｂ０６０１後",
-   "en": ""
+   "en": "Episode 6: After b0601"
   },
   {
    "id": "001304",
    "kind": "choice",
    "jp": "第０６話　ｂ０６７１後",
-   "en": ""
+   "en": "Episode 6: After b0671"
   },
   {
    "id": "001320",
@@ -833,19 +833,19 @@
    "id": "001330",
    "kind": "choice",
    "jp": "第０６話　ｂ０６８１後",
-   "en": ""
+   "en": "Episode 6: After b0681"
   },
   {
    "id": "00134c",
    "kind": "choice",
    "jp": "第０６話　ｂ０６９１後",
-   "en": ""
+   "en": "Episode 6: After b0691"
   },
   {
    "id": "001368",
    "kind": "choice",
    "jp": "第０６話アイキャッチ後",
-   "en": ""
+   "en": "Episode 6: After the eyecatch"
   },
   {
    "id": "001384",
@@ -857,73 +857,73 @@
    "id": "001394",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "0013a8",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "0013bc",
    "kind": "dlg",
    "jp": "第０６話　初めから[n]",
-   "en": ""
+   "en": "Episode 6: From the start[n]"
   },
   {
    "id": "0013f3",
    "kind": "dlg",
    "jp": "第０６話　ｂ０６０１後[n]",
-   "en": ""
+   "en": "Episode 6: After b0601[n]"
   },
   {
    "id": "00142e",
    "kind": "dlg",
    "jp": "第０６話　ｂ０６７１後[n]",
-   "en": ""
+   "en": "Episode 6: After b0671[n]"
   },
   {
    "id": "001469",
    "kind": "dlg",
    "jp": "第０６話　ｂ０６８１後[n]",
-   "en": ""
+   "en": "Episode 6: After b0681[n]"
   },
   {
    "id": "0014a4",
    "kind": "dlg",
    "jp": "第０６話　ｂ０６９１後[n]",
-   "en": ""
+   "en": "Episode 6: After b0691[n]"
   },
   {
    "id": "0014df",
    "kind": "dlg",
    "jp": "第０６話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 6: After the eyecatch[n]"
   },
   {
    "id": "00151a",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "00155f",
    "kind": "choice",
    "jp": "第０７話　初めから",
-   "en": ""
+   "en": "Episode 7: From the start"
   },
   {
    "id": "001577",
    "kind": "choice",
    "jp": "第０７話　ｂ０７０１後",
-   "en": ""
+   "en": "Episode 7: After b0701"
   },
   {
    "id": "001593",
    "kind": "choice",
    "jp": "第０７話　ｂ０７０２後",
-   "en": ""
+   "en": "Episode 7: After b0702"
   },
   {
    "id": "0015af",
@@ -935,19 +935,19 @@
    "id": "0015bf",
    "kind": "choice",
    "jp": "第０７話　ｂ０７０３後",
-   "en": ""
+   "en": "Episode 7: After b0703"
   },
   {
    "id": "0015db",
    "kind": "choice",
    "jp": "第０７話アイキャッチ後",
-   "en": ""
+   "en": "Episode 7: After the eyecatch"
   },
   {
    "id": "0015f7",
    "kind": "choice",
    "jp": "第０７話　１学院内",
-   "en": ""
+   "en": "Episode 7: Part 1 (Campus)"
   },
   {
    "id": "00160f",
@@ -959,91 +959,91 @@
    "id": "00161f",
    "kind": "choice",
    "jp": "第０７話　２学院内",
-   "en": ""
+   "en": "Episode 7: Part 2 (Campus)"
   },
   {
    "id": "001637",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "00164b",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "00165f",
    "kind": "dlg",
    "jp": "任意のシーン選択にジャンプします。[n]始めたい話数を選択して下さい。[n]",
-   "en": ""
+   "en": "Jumps to a scene of your choice. Please select[n]the episode to start from.[n]"
   },
   {
    "id": "0016ab",
    "kind": "dlg",
    "jp": "第０７話　初めから[n]",
-   "en": ""
+   "en": "Episode 7: From the start[n]"
   },
   {
    "id": "0016e2",
    "kind": "dlg",
    "jp": "第０７話　ｂ０７０１後[n]",
-   "en": ""
+   "en": "Episode 7: After b0701[n]"
   },
   {
    "id": "00171e",
    "kind": "dlg",
    "jp": "第０７話　ｂ０７０２後[n]",
-   "en": ""
+   "en": "Episode 7: After b0702[n]"
   },
   {
    "id": "001759",
    "kind": "dlg",
    "jp": "第０７話　ｂ０７０３後[n]",
-   "en": ""
+   "en": "Episode 7: After b0703[n]"
   },
   {
    "id": "001794",
    "kind": "dlg",
    "jp": "第０７話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 7: After the eyecatch[n]"
   },
   {
    "id": "0017cf",
    "kind": "dlg",
    "jp": "第０７話　１学院内[n]",
-   "en": ""
+   "en": "Episode 7: Part 1 (Campus)[n]"
   },
   {
    "id": "001806",
    "kind": "dlg",
    "jp": "第０７話　２学院内[n]",
-   "en": ""
+   "en": "Episode 7: Part 2 (Campus)[n]"
   },
   {
    "id": "00183d",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "001882",
    "kind": "choice",
    "jp": "第０８話　初めから",
-   "en": ""
+   "en": "Episode 8: From the start"
   },
   {
    "id": "00189a",
    "kind": "choice",
    "jp": "第０８話　ｂ０８０１後",
-   "en": ""
+   "en": "Episode 8: After b0801"
   },
   {
    "id": "0018b6",
    "kind": "choice",
    "jp": "第０８話アイキャッチ後",
-   "en": ""
+   "en": "Episode 8: After the eyecatch"
   },
   {
    "id": "0018d2",
@@ -1055,55 +1055,55 @@
    "id": "0018e2",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "0018f6",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "00190a",
    "kind": "dlg",
    "jp": "第０８話　初めから[n]",
-   "en": ""
+   "en": "Episode 8: From the start[n]"
   },
   {
    "id": "001941",
    "kind": "dlg",
    "jp": "第０８話　ｂ０８０１後[n]",
-   "en": ""
+   "en": "Episode 8: After b0801[n]"
   },
   {
    "id": "00197c",
    "kind": "dlg",
    "jp": "第０８話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 8: After the eyecatch[n]"
   },
   {
    "id": "0019ba",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "0019ff",
    "kind": "choice",
    "jp": "第０９話　初めから",
-   "en": ""
+   "en": "Episode 9: From the start"
   },
   {
    "id": "001a17",
    "kind": "choice",
    "jp": "第０９話　ｂ０９０１後",
-   "en": ""
+   "en": "Episode 9: After b0901"
   },
   {
    "id": "001a33",
    "kind": "choice",
    "jp": "第０９話　ｂ０９０２後",
-   "en": ""
+   "en": "Episode 9: After b0902"
   },
   {
    "id": "001a4f",
@@ -1115,19 +1115,19 @@
    "id": "001a5f",
    "kind": "choice",
    "jp": "第０９話アイキャッチ後",
-   "en": ""
+   "en": "Episode 9: After the eyecatch"
   },
   {
    "id": "001a7b",
    "kind": "choice",
    "jp": "第０９話　１学院内",
-   "en": ""
+   "en": "Episode 9: Part 1 (Campus)"
   },
   {
    "id": "001a93",
    "kind": "choice",
    "jp": "第０９話　２学院外",
-   "en": ""
+   "en": "Episode 9: Part 2 (Town)"
   },
   {
    "id": "001aab",
@@ -1139,73 +1139,73 @@
    "id": "001abb",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "001acf",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "001ae3",
    "kind": "dlg",
    "jp": "第０９話　初めから[n]",
-   "en": ""
+   "en": "Episode 9: From the start[n]"
   },
   {
    "id": "001b1a",
    "kind": "dlg",
    "jp": "第０９話　ｂ０９０１後[n]",
-   "en": ""
+   "en": "Episode 9: After b0901[n]"
   },
   {
    "id": "001b55",
    "kind": "dlg",
    "jp": "第０９話　ｂ０９０２後[n]",
-   "en": ""
+   "en": "Episode 9: After b0902[n]"
   },
   {
    "id": "001b90",
    "kind": "dlg",
    "jp": "第０９話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 9: After the eyecatch[n]"
   },
   {
    "id": "001bce",
    "kind": "dlg",
    "jp": "第０９話　１学院内[n]",
-   "en": ""
+   "en": "Episode 9: Part 1 (Campus)[n]"
   },
   {
    "id": "001c06",
    "kind": "dlg",
    "jp": "第０９話　２学院外[n]",
-   "en": ""
+   "en": "Episode 9: Part 2 (Town)[n]"
   },
   {
    "id": "001c3d",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "001c82",
    "kind": "choice",
    "jp": "第１０話　初めから",
-   "en": ""
+   "en": "Episode 10: From the start"
   },
   {
    "id": "001c9a",
    "kind": "choice",
    "jp": "第１０話　ｂ１００１後",
-   "en": ""
+   "en": "Episode 10: After b1001"
   },
   {
    "id": "001cb6",
    "kind": "choice",
    "jp": "第１０話　ｂ１００２後",
-   "en": ""
+   "en": "Episode 10: After b1002"
   },
   {
    "id": "001cd2",
@@ -1217,19 +1217,19 @@
    "id": "001ce2",
    "kind": "choice",
    "jp": "第１０話　ｂ１０９２後",
-   "en": ""
+   "en": "Episode 10: After b1092"
   },
   {
    "id": "001cfe",
    "kind": "choice",
    "jp": "第１０話　ｂ１００３後",
-   "en": ""
+   "en": "Episode 10: After b1003"
   },
   {
    "id": "001d1a",
    "kind": "choice",
    "jp": "第１０話アイキャッチ後",
-   "en": ""
+   "en": "Episode 10: After the eyecatch"
   },
   {
    "id": "001d36",
@@ -1241,79 +1241,79 @@
    "id": "001d46",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "001d5a",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "001d6e",
    "kind": "dlg",
    "jp": "任意のシーン選択にジャンプします。[n]始めたい話数を選択して下さい。[n]",
-   "en": ""
+   "en": "Jumps to a scene of your choice. Please select[n]the episode to start from.[n]"
   },
   {
    "id": "001dba",
    "kind": "dlg",
    "jp": "第１０話　初めから[n]",
-   "en": ""
+   "en": "Episode 10: From the start[n]"
   },
   {
    "id": "001df7",
    "kind": "dlg",
    "jp": "第１０話　ｂ１００１後[n]",
-   "en": ""
+   "en": "Episode 10: After b1001[n]"
   },
   {
    "id": "001e32",
    "kind": "dlg",
    "jp": "第１０話　ｂ１００２後[n]",
-   "en": ""
+   "en": "Episode 10: After b1002[n]"
   },
   {
    "id": "001e6d",
    "kind": "dlg",
    "jp": "第１０話　ｂ１０９２後[n]",
-   "en": ""
+   "en": "Episode 10: After b1092[n]"
   },
   {
    "id": "001ea8",
    "kind": "dlg",
    "jp": "第１０話　ｂ１００３後[n]",
-   "en": ""
+   "en": "Episode 10: After b1003[n]"
   },
   {
    "id": "001ee3",
    "kind": "dlg",
    "jp": "第１０話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 10: After the eyecatch[n]"
   },
   {
    "id": "001f21",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "001f66",
    "kind": "choice",
    "jp": "第１１話　初めから",
-   "en": ""
+   "en": "Episode 11: From the start"
   },
   {
    "id": "001f7e",
    "kind": "choice",
    "jp": "第１１話　ｂ１１０１後",
-   "en": ""
+   "en": "Episode 11: After b1101"
   },
   {
    "id": "001f9a",
    "kind": "choice",
    "jp": "第１１話　ｂ１１９１後",
-   "en": ""
+   "en": "Episode 11: After b1191"
   },
   {
    "id": "001fb6",
@@ -1325,19 +1325,19 @@
    "id": "001fc6",
    "kind": "choice",
    "jp": "第１１話　ｂ１１０２後",
-   "en": ""
+   "en": "Episode 11: After b1102"
   },
   {
    "id": "001fe2",
    "kind": "choice",
    "jp": "第１１話　ｂ１１０２後２",
-   "en": ""
+   "en": "Episode 11: After b1102 (2)"
   },
   {
    "id": "002000",
    "kind": "choice",
    "jp": "第１１話　ｂ１１０２後３",
-   "en": ""
+   "en": "Episode 11: After b1102 (3)"
   },
   {
    "id": "00201e",
@@ -1349,19 +1349,19 @@
    "id": "00202e",
    "kind": "choice",
    "jp": "第１１話アイキャッチ後",
-   "en": ""
+   "en": "Episode 11: After the eyecatch"
   },
   {
    "id": "00204a",
    "kind": "choice",
    "jp": "第１１話　１学院内",
-   "en": ""
+   "en": "Episode 11: Part 1 (Campus)"
   },
   {
    "id": "002062",
    "kind": "choice",
    "jp": "第１１話　２学院内",
-   "en": ""
+   "en": "Episode 11: Part 2 (Campus)"
   },
   {
    "id": "00207a",
@@ -1373,133 +1373,133 @@
    "id": "00208a",
    "kind": "choice",
    "jp": "第１１話　３学院外",
-   "en": ""
+   "en": "Episode 11: Part 3 (Town)"
   },
   {
    "id": "0020a2",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "0020b6",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "0020ca",
    "kind": "dlg",
    "jp": "第１１話　初めから[n]",
-   "en": ""
+   "en": "Episode 11: From the start[n]"
   },
   {
    "id": "002101",
    "kind": "dlg",
    "jp": "第１１話　ｂ１１０１後[n]",
-   "en": ""
+   "en": "Episode 11: After b1101[n]"
   },
   {
    "id": "00213c",
    "kind": "dlg",
    "jp": "第１１話　ｂ１１９１後[n]",
-   "en": ""
+   "en": "Episode 11: After b1191[n]"
   },
   {
    "id": "002177",
    "kind": "dlg",
    "jp": "第１１話　ｂ１１０２後[n]",
-   "en": ""
+   "en": "Episode 11: After b1102[n]"
   },
   {
    "id": "0021b2",
    "kind": "dlg",
    "jp": "第１１話　ｂ１１０２後２[n]",
-   "en": ""
+   "en": "Episode 11: After b1102 (2)[n]"
   },
   {
    "id": "0021ef",
    "kind": "dlg",
    "jp": "第１１話　ｂ１１０２後３[n]",
-   "en": ""
+   "en": "Episode 11: After b1102 (3)[n]"
   },
   {
    "id": "00222c",
    "kind": "dlg",
    "jp": "第１１話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 11: After the eyecatch[n]"
   },
   {
    "id": "002267",
    "kind": "dlg",
    "jp": "第１１話　１学院内[n]",
-   "en": ""
+   "en": "Episode 11: Part 1 (Campus)[n]"
   },
   {
    "id": "00229e",
    "kind": "dlg",
    "jp": "第１１話　２学院内[n]",
-   "en": ""
+   "en": "Episode 11: Part 2 (Campus)[n]"
   },
   {
    "id": "0022d5",
    "kind": "dlg",
    "jp": "第１１話　３学院外[n]",
-   "en": ""
+   "en": "Episode 11: Part 3 (Town)[n]"
   },
   {
    "id": "00230d",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "002352",
    "kind": "choice",
    "jp": "第１２話　初めから",
-   "en": ""
+   "en": "Episode 12: From the start"
   },
   {
    "id": "00236a",
    "kind": "choice",
    "jp": "第１２話アイキャッチ後",
-   "en": ""
+   "en": "Episode 12: After the eyecatch"
   },
   {
    "id": "002386",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "00239e",
    "kind": "dlg",
    "jp": "第１２話　初めから[n]",
-   "en": ""
+   "en": "Episode 12: From the start[n]"
   },
   {
    "id": "0023d5",
    "kind": "dlg",
    "jp": "第１２話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 12: After the eyecatch[n]"
   },
   {
    "id": "002410",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "002455",
    "kind": "choice",
    "jp": "第１３話　初めから",
-   "en": ""
+   "en": "Episode 13: From the start"
   },
   {
    "id": "00246d",
    "kind": "choice",
    "jp": "第１３話　ｂ１３０１後",
-   "en": ""
+   "en": "Episode 13: After b1301"
   },
   {
    "id": "002489",
@@ -1511,13 +1511,13 @@
    "id": "002499",
    "kind": "choice",
    "jp": "第１３話アイキャッチ後",
-   "en": ""
+   "en": "Episode 13: After the eyecatch"
   },
   {
    "id": "0024b5",
    "kind": "choice",
    "jp": "第１３話　１天照郷後",
-   "en": ""
+   "en": "Episode 13: After part 1 (Tenshou)"
   },
   {
    "id": "0024cf",
@@ -1529,79 +1529,79 @@
    "id": "0024df",
    "kind": "choice",
    "jp": "第１３話　２天照郷後",
-   "en": ""
+   "en": "Episode 13: After part 2 (Tenshou)"
   },
   {
    "id": "0024f9",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "00250d",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "002521",
    "kind": "dlg",
    "jp": "任意のシーン選択にジャンプします。[n]始めたい話数を選択して下さい。[n]",
-   "en": ""
+   "en": "Jumps to a scene of your choice. Please select[n]the episode to start from.[n]"
   },
   {
    "id": "00256d",
    "kind": "dlg",
    "jp": "第１３話　初めから[n]",
-   "en": ""
+   "en": "Episode 13: From the start[n]"
   },
   {
    "id": "0025a4",
    "kind": "dlg",
    "jp": "第１３話　ｂ１３０１後[n]",
-   "en": ""
+   "en": "Episode 13: After b1301[n]"
   },
   {
    "id": "0025df",
    "kind": "dlg",
    "jp": "第１３話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 13: After the eyecatch[n]"
   },
   {
    "id": "00261a",
    "kind": "dlg",
    "jp": "第１３話　１天照郷後[n]",
-   "en": ""
+   "en": "Episode 13: After part 1 (Tenshou)[n]"
   },
   {
    "id": "002654",
    "kind": "dlg",
    "jp": "第１３話　２天照郷後[n]",
-   "en": ""
+   "en": "Episode 13: After part 2 (Tenshou)[n]"
   },
   {
    "id": "00268d",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "0026d2",
    "kind": "choice",
    "jp": "第１４話　初めから",
-   "en": ""
+   "en": "Episode 14: From the start"
   },
   {
    "id": "0026ea",
    "kind": "choice",
    "jp": "第１４話　ｂ１４０３後",
-   "en": ""
+   "en": "Episode 14: After b1403"
   },
   {
    "id": "002706",
    "kind": "choice",
    "jp": "第１４話アイキャッチ後",
-   "en": ""
+   "en": "Episode 14: After the eyecatch"
   },
   {
    "id": "002722",
@@ -1613,67 +1613,67 @@
    "id": "002732",
    "kind": "choice",
    "jp": "第１４話　１天照郷後",
-   "en": ""
+   "en": "Episode 14: After part 1 (Tenshou)"
   },
   {
    "id": "00274c",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "002760",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "00277a",
    "kind": "dlg",
    "jp": "第１４話　初めから[n]",
-   "en": ""
+   "en": "Episode 14: From the start[n]"
   },
   {
    "id": "0027b1",
    "kind": "dlg",
    "jp": "第１４話　ｂ１４０３後[n]",
-   "en": ""
+   "en": "Episode 14: After b1403[n]"
   },
   {
    "id": "0027ec",
    "kind": "dlg",
    "jp": "第１４話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 14: After the eyecatch[n]"
   },
   {
    "id": "002827",
    "kind": "dlg",
    "jp": "第１４話　１天照郷後[n]",
-   "en": ""
+   "en": "Episode 14: After part 1 (Tenshou)[n]"
   },
   {
    "id": "002860",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "0028a5",
    "kind": "choice",
    "jp": "第１５話　初めから",
-   "en": ""
+   "en": "Episode 15: From the start"
   },
   {
    "id": "0028bd",
    "kind": "choice",
    "jp": "第１５話　ｂ１５０１後",
-   "en": ""
+   "en": "Episode 15: After b1501"
   },
   {
    "id": "0028d9",
    "kind": "choice",
    "jp": "第１５話　ｂ１５０２後",
-   "en": ""
+   "en": "Episode 15: After b1502"
   },
   {
    "id": "0028f5",
@@ -1685,19 +1685,19 @@
    "id": "002905",
    "kind": "choice",
    "jp": "第１５話　ｂ１５０３後",
-   "en": ""
+   "en": "Episode 15: After b1503"
   },
   {
    "id": "002921",
    "kind": "choice",
    "jp": "第１５話アイキャッチ後",
-   "en": ""
+   "en": "Episode 15: After the eyecatch"
   },
   {
    "id": "00293d",
    "kind": "choice",
    "jp": "第１５話　１学院内後",
-   "en": ""
+   "en": "Episode 15: After part 1 (Campus)"
   },
   {
    "id": "002957",
@@ -1709,97 +1709,97 @@
    "id": "002967",
    "kind": "choice",
    "jp": "第１５話　２学院外後",
-   "en": ""
+   "en": "Episode 15: After part 2 (Town)"
   },
   {
    "id": "002981",
    "kind": "choice",
    "jp": "第１５話　３学院外後",
-   "en": ""
+   "en": "Episode 15: After part 3 (Town)"
   },
   {
    "id": "00299b",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "0029af",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "0029c3",
    "kind": "dlg",
    "jp": "第１５話　初めから[n]",
-   "en": ""
+   "en": "Episode 15: From the start[n]"
   },
   {
    "id": "0029fa",
    "kind": "dlg",
    "jp": "第１５話　ｂ１５０１後[n]",
-   "en": ""
+   "en": "Episode 15: After b1501[n]"
   },
   {
    "id": "002a35",
    "kind": "dlg",
    "jp": "第１５話　ｂ１５０２後[n]",
-   "en": ""
+   "en": "Episode 15: After b1502[n]"
   },
   {
    "id": "002a70",
    "kind": "dlg",
    "jp": "第１５話　ｂ１５０３後[n]",
-   "en": ""
+   "en": "Episode 15: After b1503[n]"
   },
   {
    "id": "002aab",
    "kind": "dlg",
    "jp": "第１５話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 15: After the eyecatch[n]"
   },
   {
    "id": "002ae6",
    "kind": "dlg",
    "jp": "第１５話　１学院内後[n]",
-   "en": ""
+   "en": "Episode 15: After part 1 (Campus)[n]"
   },
   {
    "id": "002b1f",
    "kind": "dlg",
    "jp": "第１５話　２学院外後[n]",
-   "en": ""
+   "en": "Episode 15: After part 2 (Town)[n]"
   },
   {
    "id": "002b58",
    "kind": "dlg",
    "jp": "第１５話　３学院外後[n]",
-   "en": ""
+   "en": "Episode 15: After part 3 (Town)[n]"
   },
   {
    "id": "002b92",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "002bd7",
    "kind": "choice",
    "jp": "第１６話　初めから",
-   "en": ""
+   "en": "Episode 16: From the start"
   },
   {
    "id": "002bef",
    "kind": "choice",
    "jp": "第１６話　ｂ１６０１後",
-   "en": ""
+   "en": "Episode 16: After b1601"
   },
   {
    "id": "002c0b",
    "kind": "choice",
    "jp": "第１６話　ｂ１６０２後",
-   "en": ""
+   "en": "Episode 16: After b1602"
   },
   {
    "id": "002c27",
@@ -1811,19 +1811,19 @@
    "id": "002c37",
    "kind": "choice",
    "jp": "第１６話　ｂ１６０３後",
-   "en": ""
+   "en": "Episode 16: After b1603"
   },
   {
    "id": "002c53",
    "kind": "choice",
    "jp": "第１６話アイキャッチ後",
-   "en": ""
+   "en": "Episode 16: After the eyecatch"
   },
   {
    "id": "002c6f",
    "kind": "choice",
    "jp": "第１６話　１学院外後",
-   "en": ""
+   "en": "Episode 16: After part 1 (Town)"
   },
   {
    "id": "002c89",
@@ -1835,79 +1835,79 @@
    "id": "002c99",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "002cad",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "002cc1",
    "kind": "dlg",
    "jp": "任意のシーン選択にジャンプします。[n]始めたい話数を選択して下さい。[n]",
-   "en": ""
+   "en": "Jumps to a scene of your choice. Please select[n]the episode to start from.[n]"
   },
   {
    "id": "002d0d",
    "kind": "dlg",
    "jp": "第１６話　初めから[n]",
-   "en": ""
+   "en": "Episode 16: From the start[n]"
   },
   {
    "id": "002d44",
    "kind": "dlg",
    "jp": "第１６話　ｂ１６０１後[n]",
-   "en": ""
+   "en": "Episode 16: After b1601[n]"
   },
   {
    "id": "002d7f",
    "kind": "dlg",
    "jp": "第１６話　ｂ１６０２後[n]",
-   "en": ""
+   "en": "Episode 16: After b1602[n]"
   },
   {
    "id": "002dba",
    "kind": "dlg",
    "jp": "第１６話　ｂ１６０３後[n]",
-   "en": ""
+   "en": "Episode 16: After b1603[n]"
   },
   {
    "id": "002df5",
    "kind": "dlg",
    "jp": "第１６話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 16: After the eyecatch[n]"
   },
   {
    "id": "002e30",
    "kind": "dlg",
    "jp": "第１６話　１学院外後[n]",
-   "en": ""
+   "en": "Episode 16: After part 1 (Town)[n]"
   },
   {
    "id": "002e69",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "002eae",
    "kind": "choice",
    "jp": "第１７話　初めから",
-   "en": ""
+   "en": "Episode 17: From the start"
   },
   {
    "id": "002ec6",
    "kind": "choice",
    "jp": "第１７話　ｂ１７０１後",
-   "en": ""
+   "en": "Episode 17: After b1701"
   },
   {
    "id": "002ee2",
    "kind": "choice",
    "jp": "第１７話　ｂ１７０２後",
-   "en": ""
+   "en": "Episode 17: After b1702"
   },
   {
    "id": "002efe",
@@ -1919,19 +1919,19 @@
    "id": "002f0e",
    "kind": "choice",
    "jp": "第１７話　ｂ１７０３後",
-   "en": ""
+   "en": "Episode 17: After b1703"
   },
   {
    "id": "002f2a",
    "kind": "choice",
    "jp": "第１７話アイキャッチ後",
-   "en": ""
+   "en": "Episode 17: After the eyecatch"
   },
   {
    "id": "002f46",
    "kind": "choice",
    "jp": "第１７話　１学院内後",
-   "en": ""
+   "en": "Episode 17: After part 1 (Campus)"
   },
   {
    "id": "002f60",
@@ -1943,85 +1943,85 @@
    "id": "002f70",
    "kind": "choice",
    "jp": "第１７話　２学院内後",
-   "en": ""
+   "en": "Episode 17: After part 2 (Campus)"
   },
   {
    "id": "002f8a",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "002f9e",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "002fb2",
    "kind": "dlg",
    "jp": "第１７話　初めから[n]",
-   "en": ""
+   "en": "Episode 17: From the start[n]"
   },
   {
    "id": "002fef",
    "kind": "dlg",
    "jp": "第１７話　ｂ１７０１後[n]",
-   "en": ""
+   "en": "Episode 17: After b1701[n]"
   },
   {
    "id": "00302a",
    "kind": "dlg",
    "jp": "第１７話　ｂ１７０２後[n]",
-   "en": ""
+   "en": "Episode 17: After b1702[n]"
   },
   {
    "id": "003065",
    "kind": "dlg",
    "jp": "第１７話　ｂ１７０３後[n]",
-   "en": ""
+   "en": "Episode 17: After b1703[n]"
   },
   {
    "id": "0030a0",
    "kind": "dlg",
    "jp": "第１７話アイキャッチ後[n]",
-   "en": ""
+   "en": "Episode 17: After the eyecatch[n]"
   },
   {
    "id": "0030de",
    "kind": "dlg",
    "jp": "第１７話　１学院内後[n]",
-   "en": ""
+   "en": "Episode 17: After part 1 (Campus)[n]"
   },
   {
    "id": "003117",
    "kind": "dlg",
    "jp": "第１７話　２学院内後[n]",
-   "en": ""
+   "en": "Episode 17: After part 2 (Campus)[n]"
   },
   {
    "id": "003150",
    "kind": "dlg",
    "jp": "任意のシーンにジャンプします。[n]始めたいシーンを選択して下さい。[n]",
-   "en": ""
+   "en": "Jump to a scene of your choice. Please select a[n]scene.[n]"
   },
   {
    "id": "003195",
    "kind": "choice",
    "jp": "第１８話　初めから",
-   "en": ""
+   "en": "Episode 18: From the start"
   },
   {
    "id": "0031ad",
    "kind": "choice",
    "jp": "第１８話　ｂ１８０１後",
-   "en": ""
+   "en": "Episode 18: After b1801"
   },
   {
    "id": "0031c9",
    "kind": "choice",
    "jp": "第１８話　ｂ１８０２後",
-   "en": ""
+   "en": "Episode 18: After b1802"
   },
   {
    "id": "0031e5",
@@ -2033,19 +2033,19 @@
    "id": "0031f5",
    "kind": "choice",
    "jp": "第１８話　１学院内後",
-   "en": ""
+   "en": "Episode 18: After part 1 (Campus)"
   },
   {
    "id": "00320f",
    "kind": "choice",
    "jp": "由紀エンディング",
-   "en": ""
+   "en": "Ending with Yuki"
   },
   {
    "id": "003225",
    "kind": "choice",
    "jp": "理緒エンディング",
-   "en": ""
+   "en": "Ending with Rio"
   },
   {
    "id": "00323b",
@@ -2057,19 +2057,19 @@
    "id": "00324b",
    "kind": "choice",
    "jp": "結崎エンディング",
-   "en": ""
+   "en": "Ending with Yuuzaki"
   },
   {
    "id": "003261",
    "kind": "choice",
    "jp": "館脇エンディング",
-   "en": ""
+   "en": "Ending with Tatewaki"
   },
   {
    "id": "003277",
    "kind": "choice",
    "jp": "昴生エンディング",
-   "en": ""
+   "en": "Ending with Kousei"
   },
   {
    "id": "00328d",
@@ -2081,19 +2081,19 @@
    "id": "00329d",
    "kind": "choice",
    "jp": "操エンディング",
-   "en": ""
+   "en": "Ending with Misao"
   },
   {
    "id": "0032b1",
    "kind": "choice",
    "jp": "光エンディング",
-   "en": ""
+   "en": "Ending with Hikaru"
   },
   {
    "id": "0032c5",
    "kind": "choice",
    "jp": "夕エンディング",
-   "en": ""
+   "en": "Ending with Yuu"
   },
   {
    "id": "0032d9",
@@ -2105,19 +2105,19 @@
    "id": "0032e9",
    "kind": "choice",
    "jp": "京香エンディング",
-   "en": ""
+   "en": "Ending with Kyouka"
   },
   {
    "id": "0032ff",
    "kind": "choice",
    "jp": "仁科エンディング",
-   "en": ""
+   "en": "Ending with Nishina"
   },
   {
    "id": "003315",
    "kind": "choice",
    "jp": "桔梗エンディング",
-   "en": ""
+   "en": "Ending with Kikyou"
   },
   {
    "id": "00332b",
@@ -2129,19 +2129,19 @@
    "id": "00333b",
    "kind": "choice",
    "jp": "京羅樹エンディング",
-   "en": ""
+   "en": "Ending with Kyouragi"
   },
   {
    "id": "003353",
    "kind": "choice",
    "jp": "若林エンディング",
-   "en": ""
+   "en": "Ending with Wakabayashi"
   },
   {
    "id": "003369",
    "kind": "choice",
    "jp": "伊達エンディング",
-   "en": ""
+   "en": "Ending with Date"
   },
   {
    "id": "00337f",
@@ -2153,19 +2153,19 @@
    "id": "00338f",
    "kind": "choice",
    "jp": "御神エンディング",
-   "en": ""
+   "en": "Ending with Mikami"
   },
   {
    "id": "0033a5",
    "kind": "choice",
    "jp": "姫宮エンディング",
-   "en": ""
+   "en": "Ending with Himemiya"
   },
   {
    "id": "0033bb",
    "kind": "choice",
    "jp": "鳳翔エンディング",
-   "en": ""
+   "en": "Ending with Houshou"
   },
   {
    "id": "0033d1",
@@ -2177,19 +2177,19 @@
    "id": "0033e1",
    "kind": "choice",
    "jp": "水守エンディング",
-   "en": ""
+   "en": "Ending with Mizumori"
   },
   {
    "id": "0033f7",
    "kind": "choice",
    "jp": "鷹取エンディング",
-   "en": ""
+   "en": "Ending with Takatori"
   },
   {
    "id": "00340d",
    "kind": "choice",
    "jp": "九条エンディング",
-   "en": ""
+   "en": "Ending with Kujou"
   },
   {
    "id": "003423",
@@ -2201,19 +2201,19 @@
    "id": "003433",
    "kind": "choice",
    "jp": "紫上エンディング",
-   "en": ""
+   "en": "Ending with Shinokami"
   },
   {
    "id": "003449",
    "kind": "choice",
    "jp": "那須乃エンディング",
-   "en": ""
+   "en": "Ending with Nasuno"
   },
   {
    "id": "003461",
    "kind": "choice",
    "jp": "木ノ下エンディング",
-   "en": ""
+   "en": "Ending with Kinoshita"
   },
   {
    "id": "003479",
@@ -2225,175 +2225,175 @@
    "id": "003489",
    "kind": "choice",
    "jp": "話数分岐に戻る",
-   "en": ""
+   "en": "Back to episode select"
   },
   {
    "id": "00349d",
    "kind": "choice",
    "jp": "初めに戻る",
-   "en": ""
+   "en": "Back to the first page"
   },
   {
    "id": "0034b1",
    "kind": "dlg",
    "jp": "第１８話　初めから[n]",
-   "en": ""
+   "en": "Episode 18: From the start[n]"
   },
   {
    "id": "0034e8",
    "kind": "dlg",
    "jp": "第１８話　ｂ１８０１後[n]",
-   "en": ""
+   "en": "Episode 18: After b1801[n]"
   },
   {
    "id": "003523",
    "kind": "dlg",
    "jp": "第１８話　ｂ１８０２後[n]",
-   "en": ""
+   "en": "Episode 18: After b1802[n]"
   },
   {
    "id": "00355e",
    "kind": "dlg",
    "jp": "第１８話　１学院内後[n]",
-   "en": ""
+   "en": "Episode 18: After part 1 (Campus)[n]"
   },
   {
    "id": "003597",
    "kind": "dlg",
    "jp": "由紀エンディング[n]",
-   "en": ""
+   "en": "Ending with Yuki[n]"
   },
   {
    "id": "0035cc",
    "kind": "dlg",
    "jp": "理緒エンディング[n]",
-   "en": ""
+   "en": "Ending with Rio[n]"
   },
   {
    "id": "003601",
    "kind": "dlg",
    "jp": "結崎エンディング[n]",
-   "en": ""
+   "en": "Ending with Yuuzaki[n]"
   },
   {
    "id": "003636",
    "kind": "dlg",
    "jp": "館脇エンディング[n]",
-   "en": ""
+   "en": "Ending with Tatewaki[n]"
   },
   {
    "id": "00366b",
    "kind": "dlg",
    "jp": "昴生エンディング[n]",
-   "en": ""
+   "en": "Ending with Kousei[n]"
   },
   {
    "id": "0036a0",
    "kind": "dlg",
    "jp": "操エンディング[n]",
-   "en": ""
+   "en": "Ending with Misao[n]"
   },
   {
    "id": "0036d3",
    "kind": "dlg",
    "jp": "光エンディング[n]",
-   "en": ""
+   "en": "Ending with Hikaru[n]"
   },
   {
    "id": "003706",
    "kind": "dlg",
    "jp": "夕エンディング[n]",
-   "en": ""
+   "en": "Ending with Yuu[n]"
   },
   {
    "id": "003739",
    "kind": "dlg",
    "jp": "京香エンディング[n]",
-   "en": ""
+   "en": "Ending with Kyouka[n]"
   },
   {
    "id": "00376e",
    "kind": "dlg",
    "jp": "仁科エンディング[n]",
-   "en": ""
+   "en": "Ending with Nishina[n]"
   },
   {
    "id": "0037a3",
    "kind": "dlg",
    "jp": "桔梗エンディング[n]",
-   "en": ""
+   "en": "Ending with Kikyou[n]"
   },
   {
    "id": "0037d8",
    "kind": "dlg",
    "jp": "京羅樹エンディング[n]",
-   "en": ""
+   "en": "Ending with Kyouragi[n]"
   },
   {
    "id": "00380f",
    "kind": "dlg",
    "jp": "若林エンディング[n]",
-   "en": ""
+   "en": "Ending with Wakabayashi[n]"
   },
   {
    "id": "003844",
    "kind": "dlg",
    "jp": "伊達エンディング[n]",
-   "en": ""
+   "en": "Ending with Date[n]"
   },
   {
    "id": "003879",
    "kind": "dlg",
    "jp": "御神エンディング[n]",
-   "en": ""
+   "en": "Ending with Mikami[n]"
   },
   {
    "id": "0038ae",
    "kind": "dlg",
    "jp": "姫宮エンディング[n]",
-   "en": ""
+   "en": "Ending with Himemiya[n]"
   },
   {
    "id": "0038e3",
    "kind": "dlg",
    "jp": "鳳翔エンディング[n]",
-   "en": ""
+   "en": "Ending with Houshou[n]"
   },
   {
    "id": "003918",
    "kind": "dlg",
    "jp": "水守エンディング[n]",
-   "en": ""
+   "en": "Ending with Mizumori[n]"
   },
   {
    "id": "00394d",
    "kind": "dlg",
    "jp": "鷹取エンディング[n]",
-   "en": ""
+   "en": "Ending with Takatori[n]"
   },
   {
    "id": "003982",
    "kind": "dlg",
    "jp": "九条エンディング[n]",
-   "en": ""
+   "en": "Ending with Kujou[n]"
   },
   {
    "id": "0039b7",
    "kind": "dlg",
    "jp": "紫上エンディング[n]",
-   "en": ""
+   "en": "Ending with Shinokami[n]"
   },
   {
    "id": "0039ec",
    "kind": "dlg",
    "jp": "那須乃エンディング[n]",
-   "en": ""
+   "en": "Ending with Nasuno[n]"
   },
   {
    "id": "003a23",
    "kind": "dlg",
    "jp": "木ノ下エンディング[n]",
-   "en": ""
+   "en": "Ending with Kinoshita[n]"
   }
  ]
 }

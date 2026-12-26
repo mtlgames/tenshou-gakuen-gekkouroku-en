@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "いらっしゃーーい！[n]・・・・って、あれ？[n]",
-   "en": "Heeey, welcome! ......Wait, huh?[n]"
+   "en": "Heeey, welcome! ...Wait, huh?[n]"
   },
   {
    "id": "000059",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしは[r:5:いちのせかづき]一之瀬伽月！[n]この[r:3:きくみやどう]菊宮堂の代理店長兼店員。[n]",
-   "en": "I'm Kazuki Ichinose! Acting manager and[n]shop staff at Kikumiya-dou here![n]"
+   "en": "I'm Kazuki Ichinose! Acting manager and[n]clerk here at Kikumiya-dou![n]"
   },
   {
    "id": "000201",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "さ、入って！入って！[n][c:600100]くんに、そっちの子も！[n]",
-   "en": "C'mon, get in here! Get in here! You too,[n][c:600100]-kun, and your friend there![n]"
+   "en": "C'mon, get in here! Get in here![n][c:600100]-kun, and you over there too![n]"
   },
   {
    "id": "0003b6",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "・・そう。[n]そんなこと話してたんだ・・[n]",
-   "en": "...I see. So that's what you guys talked about...[n]"
+   "en": "...I see. So that's what they were talking[n]about...[n]"
   },
   {
    "id": "00055c",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・聞いたことないですね。[n]",
-   "en": "...Nope, can't say I've heard of him around.[n]"
+   "en": "...Nope, can't say I've heard of him, ma'am.[n]"
   },
   {
    "id": "000779",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "いまごろなにしてんのかな、[n]あいつ・・[n]",
-   "en": "Wonder what he's doing right about now,[n]that guy...[n]"
+   "en": "Wonder what that guy's up to right about[n]now...[n]"
   },
   {
    "id": "000993",

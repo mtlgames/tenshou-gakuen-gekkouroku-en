@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
+   "en": "I know we're on watch, but when there's this[n]much nothing going on, it makes you sleeepy.[n]"
   },
   {
    "id": "0000a9",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "今はこんな所に閉じこめられて、[n]敵の親玉からラブコールを受けてる。[n]",
-   "en": "...and now you're locked up in here, receiving[n]love calls from the enemy's ringleader.[n]"
+   "en": "...and now you're locked up in here, with the[n]enemy's ringleader paying court to you.[n]"
   },
   {
    "id": "00054c",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "どう？天魔と戦うことに[n]あなたは意味を見いだせた？[n]",
-   "en": "Well? Have you been able to find a meaning[n]in fighting tenma?[n]"
+   "en": "Well? Have you found any meaning in[n]fighting tenma?[n]"
   },
   {
    "id": "0007e5",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "・・・・・・・・・・・ねぇ。[n]",
-   "en": "......Say.[n]"
+   "en": "...Say.[n]"
   },
   {
    "id": "000a15",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
+   "en": "On my honor as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "000d55",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
+   "en": "On my honor as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "000fe3",
@@ -559,7 +559,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
+   "en": "On my honor as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "0012ab",
@@ -629,7 +629,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
+   "en": "On my honor as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "0014f7",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
+   "en": "On my honor as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "001774",

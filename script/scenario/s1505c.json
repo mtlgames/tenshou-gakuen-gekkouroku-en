@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ぬ、重大事ですか。[n]",
-   "en": "Nh, is it a matter of gravity?[n]"
+   "en": "Hm. Is it a grave matter?[n]"
   },
   {
    "id": "000137",
@@ -146,21 +146,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーーん。ＯＫ。[n]参考までに聞いておくよ。[n]",
-   "en": "Hmmm. Okay. I'll keep it in mind, just for[n]reference.[n]"
+   "en": "Hmmm. Okay. Just thought I'd ask.[n]"
   },
   {
    "id": "0004e1",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ゆえに、アレを天照郷でも[n]楽しめるよう、あの小さなへらが[n]",
-   "en": "Therefore, that I may enjoy it in Tenshou[n]Village as well, one of those small spatulas...[n]"
+   "en": "Thus, that I may enjoy it in Tenshou Village[n]as well...[n]"
   },
   {
    "id": "000530",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "所望だな。[n]",
-   "en": "...is what I desire.[n]"
+   "en": "...I desire one of those small spatulas.[n]"
   },
   {
    "id": "000552",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『もんじゃ焼きのへら』を手に入れた。[n]",
-   "en": "Obtained the Monja Spatula.[n]"
+   "en": "Obtained the Monjayaki Spatula.[n]"
   },
   {
    "id": "00069d",

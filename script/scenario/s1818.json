@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ほらほら急いで、お土産含めて、[n]あと三軒はまわらないとね。[n]",
-   "en": "Come on, hurry! Counting the souvenirs, we[n]still have three more shops to get to.[n]"
+   "en": "Come on, hurry! Counting the souvenirs, we[n]still have at least three more shops to get to.[n]"
   },
   {
    "id": "000399",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "こっちにも心の準備ってものが[n]あるんだから。[n]",
-   "en": "A girl needs time to prepare her heart, you[n]know.[n]"
+   "en": "A girl needs time to prepare herself, you[n]know.[n]"
   },
   {
    "id": "0006c0",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "一ヶ月に一回しか会えないんだから[n]ちょっとぐらいは甘えてもいいでしょ。[n]",
-   "en": "We only get to meet once a month. I'm[n]allowed to be a little spoiled, aren't I?[n]"
+   "en": "We only get to meet once a month. You can[n]spoil me a little, can't you?[n]"
   },
   {
    "id": "000743",
@@ -244,21 +244,21 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "なによぉ、忘れたの？[n]屋上で…わたしに……言ったこと。[n]",
-   "en": ""
+   "en": "Oh, honestly, have you forgotten? What you[n]said... to me... up on the roof...[n]"
   },
   {
    "id": "000889",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう、そんな顔しないの。[n]",
-   "en": ""
+   "en": "Oh, come now, don't make that face.[n]"
   },
   {
    "id": "0008b9",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "さぁ、今日は思いっきり楽しむわよ。[n]",
-   "en": ""
+   "en": "Now then, today we are going to enjoy[n]ourselves to the fullest![n]"
   },
   {
    "id": "0008f3",
@@ -272,14 +272,14 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "任務続行。[n]目標、スィーツショップ三軒制覇。[n]",
-   "en": ""
+   "en": "Mission resumed. Objective: conquer three[n]sweets shops.[n]"
   },
   {
    "id": "000972",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部、出陣！[n]",
-   "en": ""
+   "en": "Tenshoukan High School Executive[n]Committee, move out![n]"
   },
   {
    "id": "000a76",

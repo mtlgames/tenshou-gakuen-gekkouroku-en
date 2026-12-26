@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "こっちはねぇー、あの僕チンに[n]追いかけまわされて大変だったよぉ。[n]",
-   "en": "That little boy's been chasing us aaall over[n]the place! It was awful![n]"
+   "en": "That itty-bitty boy's been chasing us aaall[n]over the place! It was awful![n]"
   },
   {
    "id": "0000bc",
@@ -153,14 +153,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのヘンタイちゃんに[n]バカにされっぱなしもくやしいもんね。[n]",
-   "en": "And I'd hate to just let that little creep keep[n]making fun of us![n]"
+   "en": "And I'd hate to just let Creepy-chan keep[n]making fun of us![n]"
   },
   {
    "id": "00055b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちっ、これじゃあ[n]おれが臆病者みたいじゃねぇか。[n]",
-   "en": "Tch. Now you're all making me look like the[n]chicken.[n]"
+   "en": "Tch. Now I'm the one who looks like a[n]chicken.[n]"
   },
   {
    "id": "0005a2",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふう、[n]知ってはいたけどバカばかりなのね。[n]",
-   "en": "*Sigh* I knew it already, but you really are all[n]idiots.[n]"
+   "en": "*Sigh* Not that it's news, but you really are[n]all idiots.[n]"
   },
   {
    "id": "000615",
@@ -195,14 +195,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも・・・わたしの力も[n]お役に立てるなら・・・[n]",
-   "en": "I also... If my power can be of any use...[n]"
+   "en": "I will help too... If my power can be of any[n]use...[n]"
   },
   {
    "id": "0006f8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・・・・・・・・・・・・[n]",
-   "en": "......[n]"
+   "en": "...[n]"
   },
   {
    "id": "00072e",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は「逃げる」に賛成ですが、[n]多数決ですから、仕方ないですね。[n]",
-   "en": "I'm in favor of running away myself, but the[n]majority has spoken. I suppose I have no[n]choice.[n]"
+   "en": "I voted for \"running away\" myself, but the[n]majority has spoken. I suppose I have no[n]choice.[n]"
   },
   {
    "id": "00096c",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やれるところまでは、やってやろう。[n]",
-   "en": "Let us do as much as we can.[n]"
+   "en": "Very well, then. We'll give it everything[n]we've got.[n]"
   },
   {
    "id": "000e62",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも・・・[n]わたしの力もお役に立てるなら・・・[n]",
-   "en": "I also... If my power can be of any use...[n]"
+   "en": "I will help too... If my power can be of any[n]use...[n]"
   },
   {
    "id": "000f7d",
@@ -468,7 +468,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "昔のお前達にそっくりだ。[n]",
-   "en": "They are exactly like you people in the old[n]days.[n]"
+   "en": "They are exactly like all of you used to be.[n]"
   },
   {
    "id": "001040",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "てめぇみたいなブキミ君相手に、[n]誰が命乞いなんかするかよ！[n]",
-   "en": "Like hell we're gonna beg a little freak like[n]you for our lives![n]"
+   "en": "Like hell we're gonna beg for our lives from[n]you, Freaky-kun![n]"
   },
   {
    "id": "0012ce",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わ・・・わたしも・・・[n]えっと、がんばります・・・[n]",
-   "en": "I... I also... Um, I will do my best...[n]"
+   "en": "S-So will I... Um, I will do my best...[n]"
   },
   {
    "id": "00144e",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "普通には殺さない、殺さないぞ！！[n]",
-   "en": "You won't get a normal death. Oh no, you[n]won't!![n]"
+   "en": "I won't kill you the normal way! I won't, I[n]WON'T!![n]"
   },
   {
    "id": "0015af",

@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "きみにはヒミツ。[n]",
-   "en": "From you, it's a secret.[n]"
+   "en": "I'm keeping it a secret from you.[n]"
   },
   {
    "id": "00013a",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、なんスかそれー？[n]",
-   "en": "Whoa, what's up with that!?[n]"
+   "en": "Aw, c'mooon, what's that about, ma'am?[n]"
   },
   {
    "id": "0001a0",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それはそうと、今夜、[n]寮でパーティーらしいわね。[n]",
-   "en": "Be that as it may, I hear there's a party at the[n]dorm tonight.[n]"
+   "en": "But never mind that. I hear there's a party at[n]the dorm tonight.[n]"
   },
   {
    "id": "0002f1",

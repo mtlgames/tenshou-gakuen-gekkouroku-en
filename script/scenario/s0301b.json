@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたたち、どしたの大勢で。[n]",
-   "en": "What's with you guys, all in a bunch?[n]"
+   "en": "What's with you guys? Why the whole crowd?[n]"
   },
   {
    "id": "0001ba",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたたち、どしたの大勢で。[n]",
-   "en": "What's with you guys, all in a bunch?[n]"
+   "en": "What's with you guys? Why the whole crowd?[n]"
   },
   {
    "id": "000214",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんた、高いとこ好きねえ・・[n]",
-   "en": "You sure do like high places, don't you...[n]"
+   "en": "You sure love your high places. Figures...[n]"
   },
   {
    "id": "0002bf",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーはもちろん、[n]光たちと一緒よねーー[n]",
-   "en": "And Mitchy's with me and Ryou-chan, of[n]course, riiight?[n]"
+   "en": "And Mitchy's with Hikaru and Ryou-chan, of[n]course, riiight?[n]"
   },
   {
    "id": "000917",

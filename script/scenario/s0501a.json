@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "同じＳＧコースのよしみでさ、[n]頼む、助けてくれ。[n]",
-   "en": "We're in the SG course together, aren't we?[n]For old times' sake, please, save me![n]"
+   "en": "C'mon, we're in the SG course together, right?[n]Please, help me out here![n]"
   },
   {
    "id": "00023a",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉ、[c:610100]、[n]ナイス援護。[n]",
-   "en": "Ooh, [c:610100], nice backup![n]"
+   "en": "Ooh, [c:610100], thanks for the[n]backup![n]"
   },
   {
    "id": "00028d",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だからさぁ、日頃から真面目に[n]やってないから、土壇場で困るんだよ。[n]",
-   "en": "Look, you never take things seriously day to[n]day. That's why you're in trouble at the last[n]minute.[n]"
+   "en": "Look, you slack off all the time. That's why[n]you end up in trouble at the last minute.[n]"
   },
   {
    "id": "00060f",
@@ -230,21 +230,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたが補習になったらＳＧコースの[n]活動にも影響するんだから。[n]",
-   "en": "If you end up in summer classes, the whole SG[n]course has to pay for it.[n]"
+   "en": "If you end up in summer classes, it'll mess up[n]what we do in the SG course, too.[n]"
   },
   {
    "id": "000800",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まあ結崎はもう諦められてるから[n]影響はないけど……[n]",
-   "en": "I mean, everyone's already given up on[n]Yuuzaki, so he doesn't affect us...[n]"
+   "en": "I mean, everyone's already given up on[n]Yuuzaki, so he makes no difference...[n]"
   },
   {
    "id": "000849",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "影響ないのかよ！[n]",
-   "en": "I don't affect you!?[n]"
+   "en": "I make no difference!?[n]"
   },
   {
    "id": "000893",

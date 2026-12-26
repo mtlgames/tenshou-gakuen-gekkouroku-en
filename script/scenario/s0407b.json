@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、こんちはーっす。[n]",
-   "en": "Oh, hey, afternoon![n]"
+   "en": "Oh, hey! Afternoon, ma'am![n]"
   },
   {
    "id": "0000e6",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "同じく教師、[r:4:やまぶきなつこ]山吹夏子よ。[n]",
-   "en": "And I'm a teacher too, Natsuko Yamabuki![n]"
+   "en": "And I'm Natsuko Yamabuki! I'm a teacher[n]here too![n]"
   },
   {
    "id": "00024b",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "ちゃんと真面目に教官やってる？[n]",
-   "en": "Are they being good, serious instructors?[n]"
+   "en": "Are they taking their jobs as instructors[n]seriously?[n]"
   },
   {
    "id": "000305",
@@ -188,14 +188,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "伊波飛鳥さん、っすね。[n]覚えときます。[n]",
-   "en": "Asuka Inami-san, huh? I'll remember that.[n]"
+   "en": "Asuka Inami-san, right? Got it, sir. I'll[n]remember that.[n]"
   },
   {
    "id": "0006c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どのくらい強いのか、[n]会って確かめてみたいっすよ。[n]",
-   "en": "I'd love to meet him and see for myself how[n]strong he is.[n]"
+   "en": "Man, I'd love to meet him and see for myself[n]how strong he is, sir.[n]"
   },
   {
    "id": "000709",

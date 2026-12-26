@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっぱり、何回来ても[n]気持ちいいよね、ここ。[n]",
-   "en": "It feels sooo good up here, no matter how[n]many times I come.[n]"
+   "en": "No matter how many times I climb up here, it[n]always feels sooo nice![n]"
   },
   {
    "id": "000386",
@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのね、光、昨日、[n][c:610600]にあげようと思って、[n]",
-   "en": "So, um, yesterday Hikaru wanted to give[n][c:610600] something...[n]"
+   "en": "So, um, [c:610600], there's[n]something Hikaru wanted to give you, so[n]yesterday...[n]"
   },
   {
    "id": "000439",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "一生懸命これ作ったの。[n]受け取ってくれるとうれしいな。[n]",
-   "en": "...and worked super hard to make this. I'd be[n]really happy if you took it.[n]"
+   "en": "...Hikaru worked super hard and made this![n]I'd be really happy if you took it.[n]"
   },
   {
    "id": "000486",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんかつい安心しちゃって、[n]ぐーぐー寝ちゃったぁ。[n]",
-   "en": "I guess I just felt so safe, I went and conked[n]right out.[n]"
+   "en": "I guess I just felt so safe, I went and fell fast[n]asleeeep.[n]"
   },
   {
    "id": "000705",

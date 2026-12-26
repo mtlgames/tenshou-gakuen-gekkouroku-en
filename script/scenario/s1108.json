@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーのこと心配で、[n]言うこときかなかったの。[n]",
-   "en": "I was worried about Mitchy, so I didn't do[n]what he told me.[n]"
+   "en": "so worried about Mitchy that she didn't do[n]what he told her.[n]"
   },
   {
    "id": "00015b",
@@ -76,14 +76,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "由紀ちゃん・・・わたし・・・・・[n]",
-   "en": "Yuki-chan... I.....[n]"
+   "en": "Yuki-chan... I...[n]"
   },
   {
    "id": "000275",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ・・・・・・・・[n]",
-   "en": "Ah........[n]"
+   "en": "Ah...[n]"
   },
   {
    "id": "00029f",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "光・・・・・[n]",
-   "en": "Hikaru.....[n]"
+   "en": "Hikaru...[n]"
   },
   {
    "id": "000305",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うぅ・・・ごめんなさい。[n]",
-   "en": "Uuu... I'm sorry.[n]"
+   "en": "*Sniff*... I'm sorry.[n]"
   },
   {
    "id": "0005fc",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そうだよね・・・由紀ちゃん、[n]そんな子じゃないよね・・・[n]",
-   "en": "You're right... Yuki-chan's not that kind of[n]girl, is she...?[n]"
+   "en": "That's right, isn't it...? Yuki-chan's not that[n]kind of girl...[n]"
   },
   {
    "id": "0006eb",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うぅ、ミッチー大丈夫かなぁ？[n]はやく、みんなをさがさないと。[n]",
-   "en": "Uuu, I hope Mitchy's okay... I've gotta find[n]everybody, quick![n]"
+   "en": "Ohhh, I hope Mitchy's okay... I've gotta find[n]everybody, quick![n]"
   },
   {
    "id": "000a03",

@@ -6,448 +6,448 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "だから、どうしてわたしが[n]付きあわなければならない？[n]",
-   "en": ""
+   "en": "So, why must I keep you company?[n]"
   },
   {
    "id": "000065",
    "kind": "dlg",
    "speaker": "him",
    "jp": "いいの、いいの。[n]",
-   "en": ""
+   "en": "Oh, it's fine, it's fine.[n]"
   },
   {
    "id": "00008d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "前も言ったけどねぇー[n]楽しまないとダメよぉ。[n]",
-   "en": ""
+   "en": "I've told you before, you've gotta have some[n]fuuun.[n]"
   },
   {
    "id": "0000d0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "凛ちゃん、老けちゃうわよ。[n]",
-   "en": ""
+   "en": "You'll get old before your time, Rin-chan.[n]"
   },
   {
    "id": "000102",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そういうことを気にしてはいない。[n]",
-   "en": ""
+   "en": "I am not concerned about such things.[n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "もーー、すぐそんなこと言うんだから。[n]",
-   "en": ""
+   "en": "Honestlyyy, there you go again.[n]"
   },
   {
    "id": "000176",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ん？アレって・・・？[n]",
-   "en": ""
+   "en": "Hm? Is that...?[n]"
   },
   {
    "id": "0001a2",
    "kind": "dlg",
    "speaker": "him",
    "jp": "おーい、[c:611400]！[n]",
-   "en": ""
+   "en": "Heeey, [c:611400]![n]"
   },
   {
    "id": "0001ca",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なに、寄り道中？[n]",
-   "en": ""
+   "en": "What's this, taking the long way home?[n]"
   },
   {
    "id": "0001f2",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そうかぁ、今はＳＧコースの訓練には[n]参加してないから時間があるか。[n]",
-   "en": ""
+   "en": "Oh, right, you've got time on your hands now[n]that you're not in SG course training.[n]"
   },
   {
    "id": "00024b",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "検査は続けているが[n][r:2:ミッション]任務には参加できないからな。[n]",
-   "en": ""
+   "en": "The tests are continuing, but you cannot take[n]part in missions.[n]"
   },
   {
    "id": "0002a3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あれ、そういえば一人？[n]",
-   "en": ""
+   "en": "Huh, wait, are you alone?[n]"
   },
   {
    "id": "0002d1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "タカのやつめ、ちゃんとガードを[n]つけろって言っといたのに。[n]",
-   "en": ""
+   "en": "That darn Taka! I told him to make sure you[n]always had a guard on you.[n]"
   },
   {
    "id": "000322",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まぁ、いいや。[n]",
-   "en": ""
+   "en": "Oh, well, never mind.[n]"
   },
   {
    "id": "000348",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ちょっと[c:611400]、[n]ついてきなさい。[n]",
-   "en": ""
+   "en": "Hey, [c:611400], come with us.[n]"
   },
   {
    "id": "000381",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "お、おい、どこへ行く？[n]",
-   "en": ""
+   "en": "H-Hey, where are you going?[n]"
   },
   {
    "id": "0003af",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はい、カフェラテで良かったのよね[n][c:611400]。[n]",
-   "en": ""
+   "en": "Here you go. A caffe latte was okay, right,[n][c:611400]?[n]"
   },
   {
    "id": "0003f0",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "遠慮しなくていい。[n]姫宮のオゴリだ。[n]",
-   "en": ""
+   "en": "No need to hold back. It is Himemiya's treat.[n]"
   },
   {
    "id": "00042b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まぁねぇ。[n]",
-   "en": ""
+   "en": "Yeah, well.[n]"
   },
   {
    "id": "00044d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わたしたちが、あんたに[n]してあげられることって[n]",
-   "en": ""
+   "en": "It's not like there's a whole lot[n]"
   },
   {
    "id": "000492",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そんなにないからね。[n]",
-   "en": ""
+   "en": "that we can do for you, you know.[n]"
   },
   {
    "id": "0004be",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "あぁ、あの戦いの最大の功労者[n]なのにな・・・[n]",
-   "en": ""
+   "en": "Yes. And you contributed more to that battle[n]than anyone...[n]"
   },
   {
    "id": "000501",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わたしの出来る範囲ならなんとかする[n]から遠慮なく言いなさいよ。[n]",
-   "en": ""
+   "en": "If it's something in my power, I'll make it[n]happen. So speak up, don't be shy.[n]"
   },
   {
    "id": "000556",
    "kind": "dlg",
    "speaker": "him",
    "jp": "何？何かある？[n]",
-   "en": ""
+   "en": "Well? Is there anything?[n]"
   },
   {
    "id": "00057c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うんうん、そうねぇ。[n]わたしも今、フリーだしぃ[n]",
-   "en": ""
+   "en": "Mm-hmm, let's see. I'm single myself right[n]now...[n]"
   },
   {
    "id": "0005c1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "年下の男の子ってのも良いかなぁー[n]",
-   "en": ""
+   "en": "Maybe a younger boy wouldn't be so baaad...[n]"
   },
   {
    "id": "0005f9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わたしのこと、何て呼んでくれるの？[n]ヒメ？伊織？[n]",
-   "en": ""
+   "en": "So what are you gonna call me? Hime? Iori?[n]"
   },
   {
    "id": "000640",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うーん、最初はちょっと気安すぎる[n]かなぁ。[n]",
-   "en": ""
+   "en": "Hmm, maybe that's a little too familiar for[n]starters.[n]"
   },
   {
    "id": "000681",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "おい、姫宮。[n]",
-   "en": ""
+   "en": "Hey, Himemiya.[n]"
   },
   {
    "id": "0006a5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "何よぉ、ちょっとぐらい良いじゃない。[n]冗談なんだから。[n]",
-   "en": ""
+   "en": "Oh, what? Can't I have a little fun? I'm only[n]joking.[n]"
   },
   {
    "id": "0006f2",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Hm?[n]"
   },
   {
    "id": "00070e",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "[c:611500]がずいぶんと[n]落ち込んでるぞ。[n]",
-   "en": ""
+   "en": "[c:611500] looks to be quite[n]dejected.[n]"
   },
   {
    "id": "000746",
    "kind": "dlg",
    "speaker": "him",
    "jp": "もう仕方ないわねぇ。[n]",
-   "en": ""
+   "en": "Oh, for crying out loud.[n]"
   },
   {
    "id": "000772",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はいはい、わかったわ。[n]",
-   "en": ""
+   "en": "Okay, okay, I get it.[n]"
   },
   {
    "id": "0007a0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:611400]がもう少し頼れる男に[n]なったら、ちゃんと考えるわ。[n]",
-   "en": ""
+   "en": "Once you're a man I can lean on a little more,[n][c:611400], I'll give it some[n]serious thought.[n]"
   },
   {
    "id": "0007ec",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まぁ、それまでは・・・弟ね。[n]それで我慢なさい。[n]",
-   "en": ""
+   "en": "But until then... you're my little brother.[n]You'll have to make do with that.[n]"
   },
   {
    "id": "000833",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うーん、でも[c:611400]って[n]よく見ると結構、良い男よねぇ。[n]",
-   "en": ""
+   "en": "Hmm, but you know, [c:611400],[n]now that I get a good look at you, you're[n]pretty handsome.[n]"
   },
   {
    "id": "000880",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うーん、これなら・・・[n]",
-   "en": ""
+   "en": "Hmm, in that case, maybe...[n]"
   },
   {
    "id": "0008ae",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "言っておくが、少なくとも[n][c:611500]が卒業するまでは[n]",
-   "en": ""
+   "en": "Let me make this clear. At the very least,[n]until [c:611500] graduates,[n]"
   },
   {
    "id": "0008f5",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "立場をわきまえろよ。[n]",
-   "en": ""
+   "en": "you will remember your position.[n]"
   },
   {
    "id": "000921",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なによぉ凛ちゃん。[n]そんなことしないわよ。[n]",
-   "en": ""
+   "en": "Oh, come on, Rin-chan. I wouldn't do a thing[n]like that.[n]"
   },
   {
    "id": "000962",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うんうん、良い子。[n]",
-   "en": ""
+   "en": "Good, good. There's a good boy.[n]"
   },
   {
    "id": "00098c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "でも、何かないの？[n]",
-   "en": ""
+   "en": "But isn't there anything you want?[n]"
   },
   {
    "id": "0009b6",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "ずいぶんと、テレているようだが？[n]",
-   "en": ""
+   "en": "He seems to be rather bashful, does he not?[n]"
   },
   {
    "id": "0009ee",
    "kind": "dlg",
    "speaker": "him",
    "jp": "何よぉー[n]",
-   "en": ""
+   "en": "Oh, what's this nooow?[n]"
   },
   {
    "id": "000a0e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今さら恥ずかしがることないじゃない。[n]",
-   "en": ""
+   "en": "It's a little late to be getting shy with us.[n]"
   },
   {
    "id": "000a4a",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "ふむ、今度は顔が赤くなった。[n]",
-   "en": ""
+   "en": "Hm, now his face has turned red.[n]"
   },
   {
    "id": "000a7e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "何よ何よ。[n]",
-   "en": ""
+   "en": "What, what?[n]"
   },
   {
    "id": "000aa0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "何？もしかして恥ずかしいことでも[n]想像したの？[n]",
-   "en": ""
+   "en": "What is it? Don't tell me you were imagining[n]something naughty?[n]"
   },
   {
    "id": "000ae5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まぁねぇ、男の子だもんねぇ。[n]",
-   "en": ""
+   "en": "Well, I guess boys will be boys.[n]"
   },
   {
    "id": "000b19",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "今度はふるえているようだ。[n]",
-   "en": ""
+   "en": "Now he appears to be trembling.[n]"
   },
   {
    "id": "000b4b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ふふ、かーわいい。[n]イタズラしたくなっちゃうね。[n]",
-   "en": ""
+   "en": "Heh heh, how cuuute. Makes me want to play[n]a trick or two on you.[n]"
   },
   {
    "id": "000b92",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "言っておくが、少なくとも[n][c:611500]が卒業するまでは[n]",
-   "en": ""
+   "en": "Let me make this clear. At the very least,[n]until [c:611500] graduates,[n]"
   },
   {
    "id": "000bd9",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "立場をわきまえろよ。[n]",
-   "en": ""
+   "en": "you will remember your position.[n]"
   },
   {
    "id": "000c05",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ちょっとぉ凛ちゃん、[n]それってどういう意味よぉ。[n]",
-   "en": ""
+   "en": "Heeey, Rin-chan, just what is that supposed to[n]mean?[n]"
   },
   {
    "id": "000c4c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そうねぇ。わたしたちの力不足だったわ。[n]そのせいで・・・あなたの事をね・・・[n]",
-   "en": ""
+   "en": "You're right. We weren't strong enough. And[n]because of that... what happened to you...[n]"
   },
   {
    "id": "000caf",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そうだな。きみにはすまないことを[n]したと思ってる。[n]",
-   "en": ""
+   "en": "Yes. I feel that we have done you a great[n]wrong.[n]"
   },
   {
    "id": "000cf8",
    "kind": "dlg",
    "speaker": "him",
    "jp": "でもね、[c:611400]。[n]",
-   "en": ""
+   "en": "But listen, [c:611400].[n]"
   },
   {
    "id": "000d20",
    "kind": "dlg",
    "speaker": "him",
    "jp": "きみが守ってくれたから、[n]ＳＧコースの皆や[n]",
-   "en": ""
+   "en": "By protecting us, you may well have saved[n]everybody in the SG course,[n]"
   },
   {
    "id": "000d61",
    "kind": "dlg",
    "speaker": "him",
    "jp": "月詠の生徒たち・・・いえ、[n]もしかしたら[n]",
-   "en": ""
+   "en": "the students of Tsukuyomi... no, maybe even[n]"
   },
   {
    "id": "000da0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今ここで、平和にお茶を楽しんでいる[n]多くの人たちを[n]",
-   "en": ""
+   "en": "all these people sitting here right now,[n]"
   },
   {
    "id": "000de9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "救うことができたのかもしれない。[n]",
-   "en": ""
+   "en": "enjoying their tea in peace.[n]"
   },
   {
    "id": "000e21",
    "kind": "dlg",
    "speaker": "him",
    "jp": "きみは力を失ったけれど、[n]もっと多くのものを得た。[n]",
-   "en": ""
+   "en": "You lost your power, but you gained so much[n]more than that.[n]"
   },
   {
    "id": "000e6a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そんな風には考えられないかな？[n]",
-   "en": ""
+   "en": "Couldn't you try to look at it that way?[n]"
   },
   {
    "id": "000ea0",
@@ -461,28 +461,28 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "ね、だからさ今はムリかもしれないけど[n]笑ってよ[c:611400]。[n]",
-   "en": ""
+   "en": "So, you know, maybe you can't right now, but[n]give me a smile, [c:611400].[n]"
   },
   {
    "id": "000f1b",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "ほう。[n]",
-   "en": ""
+   "en": "Hoh.[n]"
   },
   {
    "id": "000f39",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "どうも姫宮の言葉には魔力があるらしい。[n][c:611500]にとっては。[n]",
-   "en": ""
+   "en": "There seems to be magic in Himemiya's[n]words. For [c:611500], at least.[n]"
   },
   {
    "id": "000f8a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うんうん、そっちの方が良いわよ。[n]そっちの方が素敵よ、[c:611400]。[n]",
-   "en": ""
+   "en": "Yep, yep, that's much better. You look[n]wonderful that way, [c:611400].[n]"
   },
   {
    "id": "00109b",

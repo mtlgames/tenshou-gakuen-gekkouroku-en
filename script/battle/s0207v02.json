@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "どうも、相手が相手らしいからな[n]大丈夫だ。後始末は凛に頼んである。[n]",
-   "en": "Seeing who we're up against, yeah. Don't[n]worry, I asked Rin to handle the cleanup.[n]"
+   "en": "Yeah, sounds like this one's no pushover.[n]Don't worry, I asked Rin to handle the[n]cleanup.[n]"
   },
   {
    "id": "00026b",
@@ -133,7 +133,7 @@
    "id": "00068b",
    "kind": "dlg",
    "jp": "「魂神」は神なる力を借りて行う[n]攻撃です[n]",
-   "en": "A tamagami is an attack that borrows the[n]power of a god.[n]"
+   "en": "A tamagami attack borrows the power of a[n]god.[n]"
   },
   {
    "id": "0006bc",
@@ -157,7 +157,7 @@
    "id": "000789",
    "kind": "dlg",
    "jp": "魂神の自動発動には気をつけましょう[n]",
-   "en": "Be careful of tamagami activating[n]automatically.[n]"
+   "en": "Watch out for tamagami that activate[n]automatically.[n]"
   },
   {
    "id": "0007bc",

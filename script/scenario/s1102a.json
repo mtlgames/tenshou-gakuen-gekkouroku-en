@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "映研の部室に行くところです。[n]ついでにぶらぶらと。[n]",
-   "en": "We are on our way to the Film Club's room,[n]by way of a little stroll.[n]"
+   "en": "We are on our way to the Film Club's room.[n]Taking the scenic route, as it were.[n]"
   },
   {
    "id": "0000c8",
@@ -153,14 +153,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そ、その、もうしわけないですけど[n]ヒロイン役はもう決まってて・・[n]",
-   "en": "U-Um, I'm really sorry, but the part of the[n]heroine's already been cast...[n]"
+   "en": "U-Um, I'm really sorry, but we've already cast[n]the heroine...[n]"
   },
   {
    "id": "0004d2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、そうなの？[n]残念。[n]",
-   "en": "Oh, has it? What a pity.[n]"
+   "en": "Oh, is that so? What a pity.[n]"
   },
   {
    "id": "000501",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ヒロイン役、[n]もう決まっちゃってて。[n]",
-   "en": "the part of the heroine's already been cast.[n]"
+   "en": "we've already cast the heroine.[n]"
   },
   {
    "id": "0006af",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あらそうなの。[n]それなら仕方ないわね。[n]",
-   "en": "Oh, has it? Then I suppose I'll have to give it[n]up.[n]"
+   "en": "Oh, is that so? Then I suppose I'll have to give[n]it up.[n]"
   },
   {
    "id": "0006ec",

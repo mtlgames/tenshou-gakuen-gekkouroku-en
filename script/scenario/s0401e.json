@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、こっちはおれの親友の[c:600000][c:600100]。[n]今は交歓学生で月詠に来てるんッスけど[n]",
-   "en": "Oh, this is my best friend, [c:600100][n][c:600000]. He's at Tsukuyomi as an[n]exchange student right now,[n]"
+   "en": "Oh, this is my best friend, [c:600100][n][c:600000]. He's at Tsukuyomi as an[n]exchange student right now, ma'am,[n]"
   },
   {
    "id": "0003d7",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]も場が読めないよなー、[n]ほんと。[n]",
-   "en": "Man, [c:610100], you seriously[n]can't read the room.[n]"
+   "en": "Man, [c:610100], you can't read[n]the room either, can you?[n]"
   },
   {
    "id": "000687",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "え・・・・・・？[n]",
-   "en": "Oh......?[n]"
+   "en": "Oh...?[n]"
   },
   {
    "id": "000b03",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "御神教官は鎮守人の後方支援で、[n]ニッポン中を飛び回ってます。[n]",
-   "en": "Instructor Mikami does rear support for the[n]shizumori, so he's flying all over Japan.[n]"
+   "en": "Instructor Mikami runs backup for the[n]shizumori, so he's flying all over Japan.[n]"
   },
   {
    "id": "000fef",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "神祇庁でばりばり仕事してますよ。[n]かっこいいっすよねー、あの人。[n]",
-   "en": "She's kicking butt over at the Divine Affairs[n]Agency. Man, she's so cool.[n]"
+   "en": "She's kicking butt over at the Divine Affairs[n]Agency. She's sooo cool, don'tcha think,[n]ma'am?[n]"
   },
   {
    "id": "0011fa",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "長話に付き合わせて、ごめんね。[n]",
-   "en": "I am sorry for keeping you so long with my[n]talk.[n]"
+   "en": "I am sorry to have kept you talking for so[n]long.[n]"
   },
   {
    "id": "00159a",
@@ -741,7 +741,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大事な人を失っていながら、[n]その遺志を継いだってのに[n]",
-   "en": "She lost someone that precious to her, and[n]she still carried on what he'd left behind.[n]"
+   "en": "She lost someone that precious to her, and[n]she still took up the cause he left behind.[n]"
   },
   {
    "id": "001977",

@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・バカバカし・・・・・[n]",
-   "en": "...This is so stu......[n]"
+   "en": "...This is so stu...[n]"
   },
   {
    "id": "000451",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・は、早く進もうよ。[n]次の人達も待ってるんだから。[n]",
-   "en": "...C-Come on, let's keep moving. The next[n]people are waiting.[n]"
+   "en": "...C-Come on, let's keep moving. There are[n]people waiting behind us.[n]"
   },
   {
    "id": "0005a0",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ。後ろにいるんなら[n]すぐ返事しなさいよ。[n]",
-   "en": "Wh-What the... If you're right behind me,[n]then answer me already![n]"
+   "en": "Wh-What the... If you were right behind me,[n]you could've answered![n]"
   },
   {
    "id": "000609",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ・・・・・・・[n]",
-   "en": "Oh......[n]"
+   "en": "Oh...[n]"
   },
   {
    "id": "000978",

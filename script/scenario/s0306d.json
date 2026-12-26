@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・うん。[n]",
-   "en": ".........Okay.[n]"
+   "en": "...Okay.[n]"
   },
   {
    "id": "0003a7",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前の気持ちはうれしいが、おれの[n]気持ちはどっちかというと女の子・・・[n]",
-   "en": "I'm flattered by your feelings, dude, but if I[n]had to say, my own feelings are more for[n]girls...[n]"
+   "en": "I'm flattered, dude, really, but I'm, uh, kinda[n]more into girls...[n]"
   },
   {
    "id": "0004e6",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おつかれー[n]亮ちゃん、たのしそーだったねーー[n]",
-   "en": "Good jooob! Ryou-chan, you sure looked like[n]you were having fuuun![n]"
+   "en": "Welcome baaack! Ryou-chan, you sure looked[n]like you were having fuuun![n]"
   },
   {
    "id": "0007dd",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "アトラクション、[n]一通り回りたいな。[n]",
-   "en": "I'd like to go around all the rides.[n]"
+   "en": "I'd love to go on all the rides.[n]"
   },
   {
    "id": "000921",
@@ -398,28 +398,28 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ふぬっ・・・・・・・・・！[n]",
-   "en": "Hngh......![n]"
+   "en": "Hngh...![n]"
   },
   {
    "id": "000c8d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ふぬぬっ・・・・・・・・・・・！！[n]",
-   "en": "Hnnngh.........!![n]"
+   "en": "Hnnngh...!![n]"
   },
   {
    "id": "000cc7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・・・終わったか。やれやれ。[n]",
-   "en": "......Is it over? Good grief.[n]"
+   "en": "...Is it over? Good grief.[n]"
   },
   {
    "id": "000d01",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おつかれー。こっから見てたよー[n]",
-   "en": "Good jooob! I was watching from over here![n]"
+   "en": "Welcome baaack! I was watching from over[n]here![n]"
   },
   {
    "id": "000d37",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "アトラクション、一通り回りたいな。[n]この組み合わせで。[n]",
-   "en": "I'd like to go around all the rides. In these[n]same pairs.[n]"
+   "en": "I'd love to go on all the rides. In these same[n]pairs.[n]"
   },
   {
    "id": "000e1a",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おつかれー[n]",
-   "en": "Good jooob![n]"
+   "en": "Welcome baaack![n]"
   },
   {
    "id": "001194",
@@ -727,7 +727,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "他にもアトラクションあるから、[n]一通り回ってみようか。[n]",
-   "en": "There are other attractions as well, so shall[n]we go around them all?[n]"
+   "en": "There are other attractions as well, so shall[n]we try them all?[n]"
   },
   {
    "id": "0016b6",
@@ -783,7 +783,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "館脇、どうかした？[n]顔が引きつってるよ？[n]",
-   "en": "Tatewaki, is something wrong? Your face is[n]all stiff.[n]"
+   "en": "Tatewaki, is something wrong? Your face is[n]twitching.[n]"
   },
   {
    "id": "001828",
@@ -923,7 +923,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "他にもいろいろアトラクションがあるね。[n]一通り回ってみようよ。[n]",
-   "en": "There's lots of other attractions. Let's go[n]around them all.[n]"
+   "en": "There's lots of other attractions. Let's try[n]them all.[n]"
   },
   {
    "id": "001c9a",
@@ -958,7 +958,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "トラいじりたーい。[n]",
-   "en": "I wanna play with the tigers![n]"
+   "en": "I wanna play with the tiiigers![n]"
   },
   {
    "id": "001d8e",
@@ -1028,7 +1028,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あれはお前・・・[n]カツオだよ、カツオ。[n]",
-   "en": "Th-That's a, dude, you know... It's a bonito. A[n]bonito.[n]"
+   "en": "Th-That's, uh, c'mon, dude... It's a bonito. A[n]bonito.[n]"
   },
   {
    "id": "001fd4",

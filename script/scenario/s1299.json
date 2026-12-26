@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "スライドパズル、スタート！[n]",
-   "en": "Sliding Puzzle, start![n]"
+   "en": "Sliding Puzzle, go![n]"
   },
   {
    "id": "0001fb",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "sei",
    "jp": "ついでだから、遊んでいきな。[n]『Ｇ★Ｇマシーン』でＧＯ！[n]",
-   "en": "You're here anyway, so go have a play! G★G[n]Machine, GO![n]"
+   "en": "While you're at it, give it a try! G★G[n]Machine, GO![n]"
   },
   {
    "id": "00038d",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "おめでとうございます。[n]『[c:600400]』が当たりました！[n]",
-   "en": "Congratulations! You won this prize:[n][c:600400]![n]"
+   "en": "Congratulations! Your prize: [c:600400]![n]"
   },
   {
    "id": "00044b",

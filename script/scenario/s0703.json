@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "その後、神祇庁の諜報組織と月詠系の[n]鎮守人が共同で行方を追ってたんやけど[n]",
-   "en": "Well, the Divine Affairs Agency's spies and[n]Tsukuyomi's shizumori have been trackin'[n]him together since then.[n]"
+   "en": "Well, the Divine Affairs Agency's intelligence[n]folks and Tsukuyomi's shizumori have been[n]trackin' him together since then.[n]"
   },
   {
    "id": "00018b",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、お化け屋敷って[n]世界中にあるのかなぁ。[n]",
-   "en": "But do they even have haunted houses all[n]over the world? I wonder.[n]"
+   "en": "But wait, do they even have haunted houses[n]all over the woooorld?[n]"
   },
   {
    "id": "000316",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔の巣というのは確実な情報ですか？[n]",
-   "en": "This tenma nest. Is the information certain?[n]"
+   "en": "This tenma nest. Has it been confirmed?[n]"
   },
   {
    "id": "0003ab",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "前回失敗したんで、[n]今回は補欠扱いってことですね。[n]",
-   "en": "So we failed last time, and now they've got us[n]on the bench. Is that it?[n]"
+   "en": "So we blew it last time, and now they've got[n]us playing backup. Is that it?[n]"
   },
   {
    "id": "0005cf",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "まぁ、事の次第は今言うた通りや。[n]いつものように、中に入って魔を討つ。[n]",
-   "en": "Well, that's the long and short of it. Same as[n]always, we go in and take the tenma down.[n]"
+   "en": "Well, that's the long and short of it. Same as[n]always, we go in and exorcise them tenma.[n]"
   },
   {
    "id": "0007c6",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "事の次第は今言うた通りや。[n]いつものように、中に入って魔を討つ。[n]",
-   "en": "That's the long and short of it. Same as[n]always, we go in and take the tenma down.[n]"
+   "en": "That's the long and short of it. Same as[n]always, we go in and exorcise them tenma.[n]"
   },
   {
    "id": "0009d5",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、どうする？[n]おれはダンスの練習に顔出してくるけど[n]",
-   "en": "What're you gonna do,[n][c:610100]? I'm gonna go show my[n]face at dance practice.[n]"
+   "en": "What're you gonna do,[n][c:610100]? I'm gonna go drop in[n]on dance practice.[n]"
   },
   {
    "id": "000bcc",
@@ -332,7 +332,7 @@
    "id": "0011cb",
    "kind": "caption",
    "jp": "学院内・夕",
-   "en": "Academy - Evening"
+   "en": "Campus - Evening"
   }
  ]
 }

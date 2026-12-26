@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だったら、とっとと帰って勉強した方が[n]いいわよ。[n]",
-   "en": "Then you'd be better off getting yourself[n]home and studying.[n]"
+   "en": "Then hurry up and go home and study.[n]"
   },
   {
    "id": "0003a4",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなことしてるヒマあったら[n]とっとと帰って勉強した方がいいわよ。[n]",
-   "en": "If you've got time for that, you'd be better off[n]getting yourself home and studying.[n]"
+   "en": "If you've got time for that, hurry up and go[n]home and study.[n]"
   },
   {
    "id": "000431",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは、わたしがやるべきことの[n]ためにここにいる。[n]",
-   "en": "I'm here for the sake of what I have to do.[n]"
+   "en": "I'm here because there's something I have to[n]do.[n]"
   },
   {
    "id": "000877",

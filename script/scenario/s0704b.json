@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕、その手の冗談、[n]苦手なんだよ、ほんとに。[n]",
-   "en": "I have no talent for jokes of that sort. I truly[n]don't.[n]"
+   "en": "I'm simply no good with jokes of that sort. I[n]mean it.[n]"
   },
   {
    "id": "000131",
@@ -132,28 +132,28 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "彼らの研究していたものって、[n]",
-   "en": "The things they were studying...[n]"
+   "en": "What they were studying...[n]"
   },
   {
    "id": "000461",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いまを生きる僕らの目からは[r:2:こっけい]滑稽に[n]映るものも多いけど・・[n]",
-   "en": "To those of us living today, a good deal of it[n]looks absurd, but...[n]"
+   "en": "...may well look absurd, in large part, to those[n]of us living today, but...[n]"
   },
   {
    "id": "0004bf",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "彼らの成果を踏み台にして[n]",
-   "en": "...their achievements were the stepping[n]stone...[n]"
+   "en": "...it was on the foundation of their[n]achievements...[n]"
   },
   {
    "id": "0004ef",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "近代自然科学が発生したという事実も[n]忘れてはならない、と思うんだ。[n]",
-   "en": "...from which modern natural science arose. I[n]believe we must not forget that fact either.[n]"
+   "en": "...that modern natural science arose. I believe[n]we must not forget that fact, either.[n]"
   },
   {
    "id": "000548",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "油断すると一人で話してしまうね。[n]悪いくせだ。[n]",
-   "en": "If I let my guard down, I end up doing all the[n]talking. It's a bad habit of mine.[n]"
+   "en": "If I'm not careful, I end up doing all the[n]talking. It's a bad habit of mine.[n]"
   },
   {
    "id": "0005b3",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ど、どこを探してるんだ！[n]",
-   "en": "Wh-Where do you think you're searching!?[n]"
+   "en": "Wh-Where do you think you're looking!?[n]"
   },
   {
    "id": "000af0",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ど、どこを探してるんだ・・？[n]そんなところに本はないよ？[n]",
-   "en": "Wh-Where are you searching...? There are no[n]books in a place like that, you know?[n]"
+   "en": "Wh-Where are you looking...? There are no[n]books in a place like that, you know.[n]"
   },
   {
    "id": "000ce2",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "後は一人でさがしてみるよ。[n]",
-   "en": "I'll look for the rest on my own.[n]"
+   "en": "I'll keep looking on my own.[n]"
   },
   {
    "id": "000e8a",

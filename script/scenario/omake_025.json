@@ -27,14 +27,14 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "んん？[n]なんじゃ、お主ら・・・[n]",
-   "en": "Hmm? What's this? You lads are...[n]"
+   "en": "Hmm? What's this? Ye lads are...[n]"
   },
   {
    "id": "000101",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・・いや、お前は・・・[n]",
-   "en": "...No, wait, you are...[n]"
+   "en": "...No, wait, ye are...[n]"
   },
   {
    "id": "000133",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・で、お主は・・・[n]",
-   "en": "...And you, lad, would be...[n]"
+   "en": "...And ye, lad, would be...[n]"
   },
   {
    "id": "0002e7",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主もでかくなったなあ！[n]",
-   "en": "You've grown big too, lad![n]"
+   "en": "Ye've grown big too, lad![n]"
   },
   {
    "id": "00036c",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うぃっす！[n]琴なのだっ！[n]",
-   "en": "Hiya! Koto is Kotooo![n]"
+   "en": "Hiya! It's Kotooo![n]"
   },
   {
    "id": "000562",
@@ -307,14 +307,14 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ねーねー、ぼーぼーいん、[n]アルはーー？？？[n]",
-   "en": "Hey, hey, Bozo-in, where's Aaal???[n]"
+   "en": "Hey, hey, Bozo-in, wheeere's Al???[n]"
   },
   {
    "id": "000a9f",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "アルはどこー？[n]",
-   "en": "Where is Aaal?[n]"
+   "en": "Wheeere's Al?[n]"
   },
   {
    "id": "000ac5",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "よし、この熱々をあげるのだっ！[n]えんりょせずにたべるのだっ！[n]",
-   "en": "Okay, you can have this piping hot one! Eat[n]up, don't be shyyy![n]"
+   "en": "Okay, have some while it's piping hot! Eat up,[n]don't be shyyy![n]"
   },
   {
    "id": "001475",
@@ -692,7 +692,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "宝蔵院先輩・・声がアルと同・・[n]",
-   "en": "Houzouin-senpai... Your voice sounds just like[n]Al's...[n]"
+   "en": "Houzouin-senpai... You and Al sound exactly[n]the sa--[n]"
   },
   {
    "id": "001621",

@@ -130,21 +130,23 @@ def width_problems(u, en):
 
 def story(synopsis):
     """[(chapter, [entries])]: each `## heading` of the synopsis with a `scripts: GLOB ..` line (globs of the names under
-    script/); a line used in several scenes of a chapter is listed once."""
+    script/); a line used in several scenes of a chapter is listed once. `rest of:` leaves out the lines of the chapters above."""
     files, every = load(), unique(load())
     out, heading = [], None
     for line in synopsis.read_text(encoding="utf-8").splitlines():
         if line.startswith("## "):
             heading = line[3:].strip()
-        elif heading and line.lower().startswith("scripts:"):
+        elif heading and line.lower().startswith(("scripts:", "rest of:")):
             found = {}
+            above = {u["id"] for _, us in out for u in us} if line.lower().startswith("rest of:") else set()
             for g in line.split(":", 1)[1].split():
                 for stem, _, doc in files:
                     if fnmatch.fnmatchcase(stem, g):
                         for e in doc["entries"]:
                             if box := boxes_px.box(stem, e):
                                 u = every[box.group, e.get("speaker", ""), e["jp"]]
-                                found.setdefault(u["id"], u)
+                                if u["id"] not in above:
+                                    found.setdefault(u["id"], u)
             out.append((heading, list(found.values())))
     return out
 

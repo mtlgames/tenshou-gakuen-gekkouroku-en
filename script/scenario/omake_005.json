@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、そんなのこまりますーーー[n]",
-   "en": "Whaaaat? But that would be terribllle![n]"
+   "en": "Whaaaat? Oh no, that won't dooo![n]"
   },
   {
    "id": "0002e7",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あーー、がんばってーー[n]これで勝ったら優勝よーーー[n]",
-   "en": "Aaah, do your bessst! If you win this one,[n]we're the championsss![n]"
+   "en": "Aaah, do your beeest! If you win this one,[n]we're the chaaampions![n]"
   },
   {
    "id": "000408",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、ぬいた！[n]",
-   "en": "Ooh, she passed one![n]"
+   "en": "Ooh, we passed one![n]"
   },
   {
    "id": "000523",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "追いつけるぞ！[n]",
-   "en": "It's possible to catch them![n]"
+   "en": "You can catch up to them![n]"
   },
   {
    "id": "000687",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、そんなのこまりますーーー[n]",
-   "en": "Whaaaat? But that would be terribllle![n]"
+   "en": "Whaaaat? Oh no, that won't dooo![n]"
   },
   {
    "id": "0007b9",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、そんなのこまりますーーー[n]",
-   "en": "Whaaaat? But that would be terribllle![n]"
+   "en": "Whaaaat? Oh no, that won't dooo![n]"
   },
   {
    "id": "000917",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あーー、がんばってーー[n]これで勝ったら優勝よーーー[n]",
-   "en": "Aaah, do your bessst! If you win this one,[n]we're the championsss![n]"
+   "en": "Aaah, do your beeest! If you win this one,[n]we're the chaaampions![n]"
   },
   {
    "id": "000a30",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、ぬいた！[n]",
-   "en": "Ooh, she passed one![n]"
+   "en": "Ooh, we passed one![n]"
   },
   {
    "id": "000b3d",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "追いつけるぞ！[n]",
-   "en": "It's possible to catch them![n]"
+   "en": "You can catch up to them![n]"
   },
   {
    "id": "000c05",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えーーー、そんなのこまりますーーー[n]",
-   "en": "Whaaaat? But that would be terribllle![n]"
+   "en": "Whaaaat? Oh no, that won't dooo![n]"
   },
   {
    "id": "000d33",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それは、自分が嫌いなだけだろ。[n]",
-   "en": "You merely dislike them yourself.[n]"
+   "en": "That is only because you don't like them.[n]"
   },
   {
    "id": "0010d8",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は無事に終わったんで、[n]ホッとしてるけどね。[n]",
-   "en": "For my part, I'm simply relieved it ended[n]without incident.[n]"
+   "en": "For my part, I'm simply relieved I got through[n]it in one piece.[n]"
   },
   {
    "id": "0015cb",
@@ -734,7 +734,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それは、自分が嫌いなだけだろ。[n]",
-   "en": "You merely dislike them yourself.[n]"
+   "en": "That is only because you don't like them.[n]"
   },
   {
    "id": "001776",
@@ -810,13 +810,13 @@
    "id": "001a37",
    "kind": "choice",
    "jp": "主人公がアンカー",
-   "en": ""
+   "en": "The hero runs anchor"
   },
   {
    "id": "001a52",
    "kind": "choice",
    "jp": "理緒がアンカー",
-   "en": ""
+   "en": "Rio runs anchor"
   }
  ]
 }

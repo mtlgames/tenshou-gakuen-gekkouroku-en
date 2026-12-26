@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "別にいっしょというわけじゃない。[n]",
-   "en": "We are not going \"with\" each other.[n]"
+   "en": "I wouldn't say we are going together.[n]"
   },
   {
    "id": "000218",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしはパス。[n]寮の自習室を借りるわ。[n]",
-   "en": "I'll pass. I'm borrowing the study room at the[n]dorm.[n]"
+   "en": "I'll pass. I'm using the study room at the[n]dorm.[n]"
   },
   {
    "id": "000355",
@@ -88,7 +88,7 @@
    "id": "000553",
    "kind": "caption",
    "jp": "学院内・夕",
-   "en": "Academy - Evening"
+   "en": "Campus - Evening"
   }
  ]
 }

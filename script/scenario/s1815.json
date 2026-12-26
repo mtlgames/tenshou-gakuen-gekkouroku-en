@@ -118,14 +118,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "他に良い男でも、[n]見つけちゃうんじゃないかって心配？[n]",
-   "en": "I might go and find myself some other nice[n]man?[n]"
+   "en": "I might go and find myself some other[n]handsome man?[n]"
   },
   {
    "id": "0003de",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あらま、直球ね。[n]",
-   "en": "Oh my, straight down the middle.[n]"
+   "en": "Oh my, no beating around the bush with you.[n]"
   },
   {
    "id": "000406",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "少しは舞坂家のことを考えても[n]いいかなって思って。[n]",
-   "en": "but I've started to think I could give the[n]Maisaka family a little consideration.[n]"
+   "en": "but lately I've been thinking I could stand to[n]give some thought to the Maisaka family.[n]"
   },
   {
    "id": "00064b",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ちゃんと[c:610500]を親に紹介して[n]おかないとね。[n]",
-   "en": "I have to introduce [c:610500] to[n]my parents properly, don't I?[n]"
+   "en": "I have to introduce you to my parents[n]properly, [c:610500], don't I?[n]"
   },
   {
    "id": "00072f",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "実家に戻るのは、丁度お祭りもあって[n]そこで巫女舞があるの。[n]",
-   "en": "There's a festival just when I'll be back home,[n]and they hold a shrine maiden dance at it.[n]"
+   "en": "There's a festival just when I'll be back home,[n]with a dance by the shrine maidens.[n]"
   },
   {
    "id": "000821",

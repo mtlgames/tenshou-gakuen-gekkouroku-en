@@ -5,103 +5,103 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "相陣連技用[n]①メインコマンド[n]",
-   "en": ""
+   "en": "Field Screen (Combo Skill)[n]1. Main Commands[n]"
   },
   {
    "id": "000039",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]技選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select skill[n]"
   },
   {
    "id": "00006e",
    "kind": "dlg",
    "jp": "○ボタン：詳細表示[n]",
-   "en": ""
+   "en": "○ button: Show details[n]"
   },
   {
    "id": "00008e",
    "kind": "dlg",
    "jp": "ブリーフィングやステータス画面では、[n]",
-   "en": ""
+   "en": "On the briefing and status screens,[n]"
   },
   {
    "id": "0000c0",
    "kind": "dlg",
    "jp": "キャラクターが使用できる[n]相陣連技を確認することができます[n]",
-   "en": ""
+   "en": "you can check which Combo Skills a character[n]can use.[n]"
   },
   {
    "id": "000107",
    "kind": "dlg",
    "jp": "さらに○ボタンを押すと[n]",
-   "en": ""
+   "en": "Then press the ○ button[n]"
   },
   {
    "id": "00012b",
    "kind": "dlg",
    "jp": "その相陣連技を出すための[n]条件を確認することができます[n]",
-   "en": ""
+   "en": "to check the conditions for using that Combo[n]Skill.[n]"
   },
   {
    "id": "000171",
    "kind": "dlg",
    "jp": "相陣連技用[n]②ブリーフィング画面－相陣連技[n]",
-   "en": ""
+   "en": "Field Screen (Combo Skill)[n]2. Briefing Screen - Combo Skill[n]"
   },
   {
    "id": "0001a8",
    "kind": "dlg",
    "jp": "【操作】[n]なし[n]",
-   "en": ""
+   "en": "Controls:[n]None[n]"
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "jp": "戦闘のブリーフィング画面内で、[n]相陣連技アイコンが表示されます[n]",
-   "en": ""
+   "en": "Combo Skill icons are shown on the briefing[n]screen of a battle.[n]"
   },
   {
    "id": "00020e",
    "kind": "dlg",
    "jp": "表示中のキャラクターが[n]発動することができる、[n]",
-   "en": ""
+   "en": "For each kind of Combo Skill that the[n]character on display can use,[n]"
   },
   {
    "id": "000249",
    "kind": "dlg",
    "jp": "相陣連技１種類に付き、[n]１個の相陣連技アイコンが点灯します[n]",
-   "en": ""
+   "en": "one Combo Skill icon lights up.[n]"
   },
   {
    "id": "000290",
    "kind": "dlg",
    "jp": "なお、相陣連技発動には、[n]部隊の概念はありませんので、[n]",
-   "en": ""
+   "en": "Squads do not matter when it comes to using[n]a Combo Skill:[n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "jp": "発動条件さえ揃っていれば、[n]別部隊のキャラクター同士でも[n]",
-   "en": ""
+   "en": "as long as the trigger conditions are met,[n]"
   },
   {
    "id": "000318",
    "kind": "dlg",
    "jp": "発動可能となります[n]",
-   "en": ""
+   "en": "even characters of different squads can use[n]one together.[n]"
   },
   {
    "id": "00035a",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "00056d",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "000595",

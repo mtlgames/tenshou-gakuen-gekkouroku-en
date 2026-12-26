@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "楽しい時間に[n]あんな話をしてしまって・・[n]",
-   "en": "You were having a good time, and then we[n]had to talk about such things...[n]"
+   "en": "You were having such a good time, and I had[n]to go and bring all that up...[n]"
   },
   {
    "id": "000130",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "生きてるといいですね、[n]その人。[n]",
-   "en": "I hope he's alive. That guy.[n]"
+   "en": "I hope he's still alive, the guy you're waiting[n]for.[n]"
   },
   {
    "id": "0005de",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あの・・言葉は[n]ちょっとあれだけど[n]",
-   "en": "Uh, well... The way he put it's kinda out[n]there,[n]"
+   "en": "Uh, well... \"Love\" might be kind of a weird[n]way to put it,[n]"
   },
   {
    "id": "00089b",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "ふふ、明るい人だね。[n]",
-   "en": "Hee hee, what a cheerful person you are.[n]"
+   "en": "Hee hee, you really are a ray of sunshine.[n]"
   },
   {
    "id": "0009a2",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの、[n]こいつなりのいたわりなんで・・[n]",
-   "en": "Um, that's just his way of being nice...[n]"
+   "en": "Um, that's just his way of showing he cares...[n]"
   },
   {
    "id": "000c23",
@@ -419,14 +419,14 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "東京でも頑張ってね。[n]また来てね。[n]",
-   "en": "Do your best in Tokyo. And come again.[n]"
+   "en": "Good luck back in Tokyo. And please come[n]and see me again.[n]"
   },
   {
    "id": "000db6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はい、もちろん！[n]",
-   "en": "Yeah, of course![n]"
+   "en": "Yes, ma'am! Of course![n]"
   },
   {
    "id": "000dde",
@@ -503,14 +503,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、あ、はい・・[n]",
-   "en": "Huh? Oh, y-yeah...[n]"
+   "en": "Huh? Oh, y-yes, ma'am...[n]"
   },
   {
    "id": "00103b",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "東京でもがんばってね。[n]また来てね。[n]",
-   "en": "Do your best in Tokyo. And come again.[n]"
+   "en": "Good luck back in Tokyo. And please come[n]and see me again.[n]"
   },
   {
    "id": "001076",

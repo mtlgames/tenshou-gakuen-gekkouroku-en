@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それじゃあ、先に失礼する。[n]",
-   "en": "I'm done here. Excuse me.[n]"
+   "en": "That's all. I'm leaving.[n]"
   },
   {
    "id": "0002e7",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それじゃあ、お先に失礼する。[n]",
-   "en": "I'm leaving. Excuse me.[n]"
+   "en": "That's it. I'm leaving.[n]"
   },
   {
    "id": "000557",

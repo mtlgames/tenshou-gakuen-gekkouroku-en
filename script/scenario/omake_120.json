@@ -6,168 +6,168 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふぅ・・・・・・・[n]",
-   "en": ""
+   "en": "Phew...[n]"
   },
   {
    "id": "00004e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はぁ・・・・・・・[n]",
-   "en": ""
+   "en": "Haah...[n]"
   },
   {
    "id": "000078",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あれ、みんなここにいたんだ？[n]何してるの？[n]",
-   "en": ""
+   "en": "Oh, so this is where everyone was? What are[n]you doing?[n]"
   },
   {
    "id": "0000b9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、一応まだ映画研究部はあるから[n]部室に来てみたんだけどなぁ。[n]",
-   "en": ""
+   "en": "Well, there's still a Film Club, technically, so[n]we came by the clubroom, but...[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、伊達先輩が卒業しちゃったから[n]合宿とかどうしようって話をしてて…[n]",
-   "en": ""
+   "en": "Mm-hmm. Date-senpai's graduated, so we[n]were talking about what to do about training[n]camp and stuff...[n]"
   },
   {
    "id": "00016d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そうだなぁ、あの人がほとんど[n]仕切ってたからなぁ。[n]",
-   "en": ""
+   "en": "I see your point. He ran very nearly[n]everything himself.[n]"
   },
   {
    "id": "0001b6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうねぇ、振り回されっぱなしと[n]思ってたけど[n]",
-   "en": ""
+   "en": "You know, I always thought he was just[n]dragging us around,[n]"
   },
   {
    "id": "0001f9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "伊達先輩って結構いろいろ、[n]してくれてたのねぇ。[n]",
-   "en": ""
+   "en": "but I guess Date-senpai really did do a lot for[n]us, didn't he?[n]"
   },
   {
    "id": "000240",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだなぁ。なぁ、[c:610100]　[n]お前が映画とらないか？[n]",
-   "en": ""
+   "en": "Yeah, he did. Hey, [c:610100],[n]why don't you make the movies?[n]"
   },
   {
    "id": "000289",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "伊達先輩にはずいぶんと見込まれてたし。[n]",
-   "en": ""
+   "en": "Date-senpai always thought you had what it[n]takes, dude.[n]"
   },
   {
    "id": "0002c7",
    "kind": "dlg",
    "speaker": "man",
    "jp": "よお、[c:611000]じゃねぇか。[n]元気だったか？[n]",
-   "en": ""
+   "en": "Yo, if it isn't [c:611000]. Been[n]keepin' well?[n]"
   },
   {
    "id": "000306",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "ん？どうした？[n]",
-   "en": ""
+   "en": "Hm? What's the matter?[n]"
   },
   {
    "id": "00032c",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "あぁ、そうかお前にはまだ[n]言ってなかったからな。[n]",
-   "en": ""
+   "en": "Ahh, that's right. I never did tell you, did I?[n]"
   },
   {
    "id": "000373",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "実はな・・・おれの正体は[n]お前の先輩、伊達槇三郎さ。[n]",
-   "en": ""
+   "en": "The truth is... my real identity is none other[n]than your senpai, Makisaburou Date![n]"
   },
   {
    "id": "0003be",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "ははは、驚いたか。[n]",
-   "en": ""
+   "en": "Ha ha ha, didn't see that comin', did ya?[n]"
   },
   {
    "id": "0003e8",
    "kind": "dlg",
    "speaker": "bog",
    "jp": "オーストラリアで会ったのも[n]おれなんだぜ。[n]",
-   "en": ""
+   "en": "That was me you met in Australia, too.[n]"
   },
   {
    "id": "000429",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "はっはっはっはっは、[n]なんだ、ビックリして声も出ないか。[n]",
-   "en": ""
+   "en": "Hahahahaha! What's this? So shocked you've[n]lost your voice?[n]"
   },
   {
    "id": "000478",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "しかし、なつかしいなぁ。[n]",
-   "en": ""
+   "en": "Ahh, but this does take me back.[n]"
   },
   {
    "id": "0004a8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん？何してるのかって？[n]",
-   "en": ""
+   "en": "Hm? What am I doing here, you ask?[n]"
   },
   {
    "id": "0004d6",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、あのオーストラリア旅行で[n]気に入ったもんだからよ、[n]",
-   "en": ""
+   "en": "Ahh, I took a real liking to it on that trip to[n]Australia, you see,[n]"
   },
   {
    "id": "000525",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "一回りしてこようかと思ってな。[n]",
-   "en": ""
+   "en": "so I thought I'd take a spin around.[n]"
   },
   {
    "id": "00055b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、そうだお前も来いよ。[n]楽しいぜ。[n]",
-   "en": ""
+   "en": "Ahh, I know, you come too! It'll be a blast.[n]"
   },
   {
    "id": "000598",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "一回りって何って？[n]大丈夫、大丈夫。[n]",
-   "en": ""
+   "en": "A spin around what, you ask? No problem, no[n]problem.[n]"
   },
   {
    "id": "0005d3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おれに任せとけって！[n]はははははっ！[n]",
-   "en": ""
+   "en": "Just leave everything to me! Hahahahaha![n]"
   },
   {
    "id": "000696",

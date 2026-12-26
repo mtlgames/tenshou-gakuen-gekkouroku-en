@@ -5,55 +5,55 @@
    "id": "00004f",
    "kind": "dlg",
    "jp": "スライドパズルを開始します[n]",
-   "en": ""
+   "en": "The sliding puzzle will now begin.[n]"
   },
   {
    "id": "000077",
    "kind": "dlg",
    "jp": "これが完成図です[n]絵柄を覚えてください[n]",
-   "en": ""
+   "en": "This is the finished picture.[n]Try to remember it.[n]"
   },
   {
    "id": "0000a4",
    "kind": "dlg",
    "jp": "では、シャッフルします[n]",
-   "en": ""
+   "en": "Now it will be shuffled.[n]"
   },
   {
    "id": "0000c0",
    "kind": "dlg",
    "jp": "スライドパズル、スタート！[n]",
-   "en": ""
+   "en": "The sliding puzzle begins![n]"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "jp": "スタートボタンでリタイア[n]セレクトボタンで完成絵表示[n]",
-   "en": ""
+   "en": "START button: Give up[n]SELECT button: Show the finished picture[n]"
   },
   {
    "id": "000123",
    "kind": "dlg",
    "jp": "スライドパズルを続けますか？[n]",
-   "en": ""
+   "en": "Do you want to keep playing the sliding[n]puzzle?[n]"
   },
   {
    "id": "000147",
    "kind": "choice",
    "jp": "続ける",
-   "en": ""
+   "en": "Continue"
   },
   {
    "id": "000153",
    "kind": "choice",
    "jp": "やめる",
-   "en": ""
+   "en": "Stop"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "jp": "お疲れさまでした[n]",
-   "en": ""
+   "en": "Thank you for playing.[n]"
   }
  ]
 }

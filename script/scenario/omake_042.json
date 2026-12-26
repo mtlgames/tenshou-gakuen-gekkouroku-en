@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "伊達くんはやっぱり、[n]映画学科のあるところ？[n]",
-   "en": "Are you going somewhere with a film[n]department, Date-kun?[n]"
+   "en": "Date-kun, you're going somewhere with a film[n]department, aren't youuu?[n]"
   },
   {
    "id": "0002ac",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それ以前に大学に行くんっすか？[n]",
-   "en": "Hold on, you're going to college?[n]"
+   "en": "Whoa, back up. You're going to college, sir?[n]"
   },
   {
    "id": "000312",
@@ -272,14 +272,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それにしても、こんな良い景色だった[n]なんて知らなかった。[n]",
-   "en": "I had no idea the view up here was this great,[n]though![n]"
+   "en": "But wow, I had no idea the view up here was[n]this amazing![n]"
   },
   {
    "id": "00088b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "無闇に高さがあるからなぁ。[n]多分、学長の趣味だとは思うけど。[n]",
-   "en": "Well, it is needlessly tall. The Headmistress's[n]taste, I should think.[n]"
+   "en": "Well, it is needlessly tall. Most likely just the[n]way the Headmistress likes it.[n]"
   },
   {
    "id": "0008de",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・・こんなに多くの人が[n]寄り添って生きてるのって[n]",
-   "en": "I think... that so many people, living side by[n]side like this...[n]"
+   "en": "I think... the way so many people live close[n]together like this...[n]"
   },
   {
    "id": "000beb",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "良い雰囲気なのに、[n]おまえはジャマすんなよ。[n]",
-   "en": "Dude, we had a nice mood going here. Don't[n]ruin it.[n]"
+   "en": "Dude, we were having a moment here. Don't[n]ruin it.[n]"
   },
   {
    "id": "000cde",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん・・・・・・・・・・[n]",
-   "en": "Hmph.........[n]"
+   "en": "Hmph...[n]"
   },
   {
    "id": "000f22",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと『何かを作った』っていうのを[n]カジった感じがして、うれしかったな。[n]",
-   "en": "...and I feel like I got a little taste of what it is[n]to make something. That made me happy.[n]"
+   "en": "...and I feel like I got a little taste of what it is[n]to 'make something.' That made me happy.[n]"
   },
   {
    "id": "001169",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "違うの。[n]",
-   "en": "You don't get it.[n]"
+   "en": "No. That's not it.[n]"
   },
   {
    "id": "00150f",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それは簡単に埋められるようなこと[n]じゃない。[n]",
-   "en": "It's not something you can just fill in like[n]that.[n]"
+   "en": "It's not something you can bridge just like[n]that.[n]"
   },
   {
    "id": "00159b",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "まいったわね。[n]あんたが不吉なこと言うから。[n]",
-   "en": "Well, damn. This is what we get for you[n]jinxing us.[n]"
+   "en": "Well, damn. You just had to go and jinx us.[n]"
   },
   {
    "id": "001765",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "映画の無事上演終了を祝って[n]かんぱーーーい！！[n]",
-   "en": "Here's to our film making it safely to the[n]screen! Cheeeeers!![n]"
+   "en": "Here's to our screening going off without a[n]hitch! Cheeeeers!![n]"
   }
  ]
 }

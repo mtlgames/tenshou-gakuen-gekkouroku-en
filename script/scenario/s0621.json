@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そんな気の抜けたカニ星人はいない！[n]",
-   "en": "There is no such thing as a Crab Alien that[n]limp![n]"
+   "en": "No Crab Alien was ever that lifeless![n]"
   },
   {
    "id": "00032e",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "気が抜けている！[n]もっと気を込めて・・[n]",
-   "en": "It's limp! Put more spirit into it...[n]"
+   "en": "There's no life in it! Put more spirit into it...[n]"
   },
   {
    "id": "0009e1",

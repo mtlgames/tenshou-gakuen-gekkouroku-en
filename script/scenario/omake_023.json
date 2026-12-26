@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だけど、おれは相手が天魔だからという[n]理由で力をふるってるわけじゃない。[n]",
-   "en": "But I don't go swinging my power around just[n]'cause the other guy's a tenma.[n]"
+   "en": "But I don't use my power on somebody just[n]'cause they're a tenma.[n]"
   },
   {
    "id": "000493",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "相手が人に害をなすなら、[n]それはおれの敵だ。[n]",
-   "en": "If somebody's out to hurt people, then they're[n]my enemy.[n]"
+   "en": "If they hurt people, then they're my enemy.[n]"
   },
   {
    "id": "0004d6",
@@ -160,14 +160,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれの拳を振るうさ。[n]でも、それは今じゃない。[n]",
-   "en": "...then I'll use my fists. But that time's not[n]now.[n]"
+   "en": "...then I'll let my fists do the talkin'. But not[n]now.[n]"
   },
   {
    "id": "0005d2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・・・・どけ。[n]",
-   "en": ".........Move.[n]"
+   "en": "...Move.[n]"
   },
   {
    "id": "000604",
@@ -244,14 +244,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だけど、おれは相手が天魔だからという[n]理由で力をふるってるわけじゃない。[n]",
-   "en": "But I don't go swinging my power around just[n]'cause the other guy's a tenma.[n]"
+   "en": "But I don't use my power on somebody just[n]'cause they're a tenma.[n]"
   },
   {
    "id": "00089d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "相手が人に害をなすなら、[n]それはおれの敵だ。[n]",
-   "en": "If somebody's out to hurt people, then they're[n]my enemy.[n]"
+   "en": "If they hurt people, then they're my enemy.[n]"
   },
   {
    "id": "0008e0",
@@ -279,14 +279,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれの拳を振るうさ。[n]でも、それは今じゃない。[n]",
-   "en": "...then I'll use my fists. But that time's not[n]now.[n]"
+   "en": "...then I'll let my fists do the talkin'. But not[n]now.[n]"
   },
   {
    "id": "0009dc",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・・・・・・どけ。[n]",
-   "en": ".........Move.[n]"
+   "en": "...Move.[n]"
   },
   {
    "id": "000a0e",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "その子が本当に天魔なら、[n]保護させてもらう。[n]",
-   "en": "If the girl truly is a tenma, I will be taking her[n]into protection.[n]"
+   "en": "If the girl truly is a tenma, I will be taking her[n]into protective custody.[n]"
   },
   {
    "id": "000bdf",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "神祇庁審議官としての要請だ。[n]いいな、御神教官。[n]",
-   "en": "It is a request, made as Commissioner of the[n]Divine Affairs Agency. Is that all right,[n]Instructor Mikami?[n]"
+   "en": "It is a request, made as Commissioner of the[n]Divine Affairs Agency. No objections,[n]Instructor Mikami?[n]"
   },
   {
    "id": "000c4a",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "彼女の検査はお願いする。[n]本当に天魔なのかどうか確証がほしい。[n]",
-   "en": "I leave her examination to you. I want proof[n]of whether or not she truly is a tenma.[n]"
+   "en": "I leave her examination to you. I want it[n]confirmed whether or not she truly is a[n]tenma.[n]"
   },
   {
    "id": "0015e4",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "せっかくの手がかりをつぶしたくない。[n]",
-   "en": "I do not want to see our one precious lead[n]crushed.[n]"
+   "en": "At last we have a lead. I do not want to see it[n]ruined.[n]"
   },
   {
    "id": "00169b",

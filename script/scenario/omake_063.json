@@ -76,14 +76,14 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "さぁ、見てくれ、[n]僕の魂のポートレート！[n]",
-   "en": "Here, feast your eyes on it! The portrait of my[n]soul![n]"
+   "en": "Here, feast your eyes on it! The portrait I[n]poured my soul into![n]"
   },
   {
    "id": "000299",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "・・・・・ん？[n]",
-   "en": ".....Hm?[n]"
+   "en": "...Hm?[n]"
   },
   {
    "id": "0002bf",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "堪能してくれ、[n]僕の魂のポートレート！！[n]",
-   "en": "Drink it in, pal! The portrait of my soul!![n]"
+   "en": "Drink it in, pal! The portrait I poured my soul[n]into!![n]"
   },
   {
    "id": "000411",

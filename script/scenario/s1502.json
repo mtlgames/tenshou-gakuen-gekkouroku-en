@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、知らなかった？[n]わたしは推薦入学が決まってるのよ。[n]",
-   "en": "Oh my, didn't you know? I've already been[n]accepted, on a recommendation.[n]"
+   "en": "Oh my, didn't you know? I've already gotten[n]in on a recommendation.[n]"
   },
   {
    "id": "000645",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そこまで言うなら仕方ないわねぇ、[n]つきあってあげるわよ。[n]",
-   "en": "If you're going to go that far, I guess I've got[n]no choice. I'll come along.[n]"
+   "en": "Well, if you insist, I guess I've got no choice.[n]I'll go along with you.[n]"
   },
   {
    "id": "000d64",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ほらほら、[c:610600]も行こうって！[n]",
-   "en": "See, see? [c:610600] says to come[n]too![n]"
+   "en": "See, see? [c:610600] says we[n]should go, too![n]"
   },
   {
    "id": "000f0c",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まぁ、色気づいちゃって。[n]",
-   "en": "My, look who's started worrying about his[n]figure.[n]"
+   "en": "My, look who's trying to impress the girls.[n]"
   },
   {
    "id": "00126e",

@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "・・・・・お前ら、[n]なんつー人聞きの悪いことを。[n]",
-   "en": ".....You guys, that's a heck of a thing to say[n]about a pal.[n]"
+   "en": "...You guys, you're making me sound like[n]some kind of creep![n]"
   },
   {
    "id": "00010d",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おわ、木ノ下ちゃん。[n]偶然っすねー[n]",
-   "en": "Whoa, Kinoshita-chan! What a coincidence,[n]huh?[n]"
+   "en": "Whoa, Kinoshita-chan! What a coincidence,[n]huh, ma'am?[n]"
   },
   {
    "id": "000341",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、マジっすか。[n]",
-   "en": "Huh? For real?[n]"
+   "en": "Huh? For real, ma'am?[n]"
   },
   {
    "id": "0003d9",
@@ -181,14 +181,14 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あまり良くない気配をこのところ[n]感じるのです。[n]",
-   "en": "but of late I have been sensing a presence[n]that is not very good.[n]"
+   "en": "but of late I have been sensing something[n]that does not bode at all well.[n]"
   },
   {
    "id": "0005ff",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "良くない気配・・ですか。[n]",
-   "en": "A presence that isn't good, you say...[n]"
+   "en": "Something that doesn't bode well, you say...[n]"
   },
   {
    "id": "00062f",

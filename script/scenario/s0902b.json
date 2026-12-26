@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・・チョコ？[n]むむ、それだ。思い出した。[n]",
-   "en": "....Chocolate? Mm, that is it. I remember.[n]"
+   "en": "...Chocolate? Mm, that is it. I remember.[n]"
   },
   {
    "id": "000137",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "という品をご所望らしいのですが。[n]",
-   "en": "or so the item is called.[n]"
+   "en": "or some such confection.[n]"
   },
   {
    "id": "00038d",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ドラジェとコニャック？[n]",
-   "en": "\"Dragee and Cognac\"?[n]"
+   "en": "Dragees and cognac?[n]"
   },
   {
    "id": "000417",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、たしか・・[n]あの店でも人気あるやつだな。[n]",
-   "en": "Oh, right... pretty sure that's one of their[n]popular ones.[n]"
+   "en": "Oh, right... pretty sure those are some of their[n]popular ones.[n]"
   },
   {
    "id": "00045c",
@@ -195,21 +195,21 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・・いかん。[n]完全に忘れてしまった。[n]",
-   "en": "....This is bad. I have completely forgotten.[n]"
+   "en": "...This is bad. I have completely forgotten.[n]"
   },
   {
    "id": "00063c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・メモもないの？[n]",
-   "en": "....You didn't write it down?[n]"
+   "en": "...You didn't write it down?[n]"
   },
   {
    "id": "00066a",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "うむ。ない。[n]不覚・・・・・・[n]",
-   "en": "Hm. I did not. A grievous blunder......[n]"
+   "en": "Hm. I did not. A grievous blunder...[n]"
   },
   {
    "id": "00069f",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっし、渋谷なら任せろ。[n]裏の裏まで案内してやるぜ。[n]",
-   "en": "All right! Leave Shibuya to me. I'll show you[n]the back alleys behind the back alleys.[n]"
+   "en": "All right! Leave Shibuya to me. I'll show you[n]every last hidden corner of the place![n]"
   },
   {
    "id": "0007ce",

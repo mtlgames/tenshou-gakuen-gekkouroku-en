@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "体が不十分だと、思わぬ事故を[n]引き起こしたりする。[n]",
-   "en": "If you are not in proper condition, you may[n]cause an unexpected accident.[n]"
+   "en": "If you are not in good shape, you could end up[n]causing an accident.[n]"
   },
   {
    "id": "000280",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "思わぬ事故に遭遇しかねないから。[n]",
-   "en": "Otherwise, you might run into an unexpected[n]accident.[n]"
+   "en": "Otherwise, you might end up in an accident.[n]"
   },
   {
    "id": "0003a0",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮なんかは寝不足でもＳＧコースの[n]任務に就いたりしてるから、[n]",
-   "en": "Ryou, for one, goes out on SG course missions[n]even when he hasn't slept,[n]"
+   "en": "Ryou, for one, goes out on SG course missions[n]even when he's short on sleep,[n]"
   },
   {
    "id": "000464",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "不十分な状態で、[n]任務に就いてほしくないからさ・・[n]",
-   "en": "but I would rather you didn't go on a mission[n]in less than proper condition...[n]"
+   "en": "but I would rather you didn't go on a mission[n]when you're not at your best...[n]"
   },
   {
    "id": "0008d2",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "不十分な状態で、[n]任務に就いてほしくないからさ・・[n]",
-   "en": "but I would rather you didn't go on a mission[n]in less than proper condition...[n]"
+   "en": "but I would rather you didn't go on a mission[n]when you're not at your best...[n]"
   },
   {
    "id": "000aa3",

@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "東京行ったっきり連絡くれないから、[n]どうしたのかと思ってたよ。[n]",
-   "en": "You went off to Tokyo and never sent word,[n]so I was wondering what'd happened to you![n]"
+   "en": "You went off to Tokyo and I never heard a[n]peep from you! I was wondering what'd[n]happened![n]"
   },
   {
    "id": "0000fc",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしは[r:5:いちのせかづき]一之瀬伽月！[n]この[r:3:きくみやどう]菊宮堂の代理店長兼店員。[n]",
-   "en": "I'm Kazuki Ichinose! Acting manager and[n]shop staff at Kikumiya-dou here![n]"
+   "en": "I'm Kazuki Ichinose! Acting manager and[n]clerk here at Kikumiya-dou![n]"
   },
   {
    "id": "0001e3",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "やっほーー！[n]おつかれだったね！[n]",
-   "en": "Yo, hey there! Nice work out there![n]"
+   "en": "Heeey! Nice work out there![n]"
   },
   {
    "id": "000436",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "偉いねー、うんうん。[n]あたしもなんだかうれしいよ。[n]",
-   "en": "Good for you! Yep, yep. Kinda makes me[n]happy too.[n]"
+   "en": "Good for youuu! Yep, yep. Kinda makes me[n]happy too.[n]"
   },
   {
    "id": "0004bb",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、東京でもがんばれよー[n]そんじゃーね！[n]",
-   "en": "Yep, give it your all in Tokyo too! See ya![n]"
+   "en": "Yep, give it your all in Tokyo tooo! See yaaa![n]"
   },
   {
    "id": "00060d",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "九条先輩が生きてたの。[n]",
-   "en": "Kujou-senpai was alive.[n]"
+   "en": "Kujou-senpai was alive all along.[n]"
   },
   {
    "id": "000705",
@@ -279,7 +279,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、東京でもがんばれよー[n]そんじゃーね！[n]",
-   "en": "Yep, give it your all in Tokyo too! See ya![n]"
+   "en": "Yep, give it your all in Tokyo tooo! See yaaa![n]"
   },
   {
    "id": "00099c",

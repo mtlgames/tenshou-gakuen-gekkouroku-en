@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "その前に足の長さが合っていないんじゃ[n]ないかと思うんだけど・・・[n]",
-   "en": "Before we get to that, I suspect the length of[n]our legs does not match...[n]"
+   "en": "Before we get to that, I suspect our legs[n]simply aren't the same length...[n]"
   },
   {
    "id": "000283",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "気合い入ってるな・・・[n]こっちは、練習だけでクタクタだよ。[n]",
-   "en": "You're certainly fired up... The practice alone[n]has me worn to a thread.[n]"
+   "en": "You're certainly fired up... Practice alone has[n]left me utterly exhausted.[n]"
   },
   {
    "id": "00038a",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふーん、[c:610f00]って[n]“能あるタカは爪を隠す”ってタイプ？[n]",
-   "en": "Hmm, so are you one of those \"a clever hawk[n]hides its claws\" types, [c:610f00]?[n]"
+   "en": "Hmm, so are you hiding your talents,[n][c:610f00]? Like they say, \"a[n]clever hawk hides its talons\"?[n]"
   },
   {
    "id": "000783",

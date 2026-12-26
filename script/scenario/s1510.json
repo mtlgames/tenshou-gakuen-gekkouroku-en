@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあじゃあ、このアストロツアーって[n]の行こうよ。[n]",
-   "en": "Then, then, let's go on this Astro Tour thing![n]"
+   "en": "Ooh, then let's go on this Astro Tour thing![n]"
   },
   {
    "id": "00045b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "やっぱりテーマパークは[n]ジェットコースター乗らないとね。[n]",
-   "en": "It's just not a theme park without a roller[n]coaster, you know.[n]"
+   "en": "When you're at a theme park, you've just got[n]to ride a roller coaster, you know![n]"
   },
   {
    "id": "0004aa",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "当たる！当たる！[n]",
-   "en": "We'll hit it! We'll hit it![n]"
+   "en": "We're going to hit! We're going to hit![n]"
   },
   {
    "id": "000591",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、そういうのダメ？[n]",
-   "en": "Do you not like this sort of thing,[n][c:610f00]?[n]"
+   "en": "Is that kind of ride a bit much for you,[n][c:610f00]?[n]"
   },
   {
    "id": "000bf4",

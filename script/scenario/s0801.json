@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えー、京都は中学で行ったからダメだよ。[n]",
-   "en": "Aww, not Kyoto! We already went there in[n]junior high.[n]"
+   "en": "Aww, not Kyoto! I already went there in[n]junior high.[n]"
   },
   {
    "id": "00030f",
@@ -160,14 +160,14 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "決めたのは、ヒメやろ。[n]オーストラリアは南半球や。[n]",
-   "en": "You're the one who picked it, Hime.[n]Australia's in the Southern Hemisphere.[n]"
+   "en": "You're the one who picked it, Hime.[n]Australia's down in the Southern Hemisphere,[n]ain't it?[n]"
   },
   {
    "id": "00060f",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "日本が夏なら、オーストラリアは冬や。[n]",
-   "en": "When it's summer in Japan, it's winter down[n]here.[n]"
+   "en": "If it's summer back in Japan, then it's gonna[n]be winter in Australia.[n]"
   },
   {
    "id": "00064b",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・よろしくお願いします。[n]",
-   "en": "Um... Please take good care of me.[n]"
+   "en": "Um... I hope I will not be a bother to you.[n]"
   },
   {
    "id": "0008bb",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "妹よ、い・も・う・と。[n]",
-   "en": "My sister! Sis-ter![n]"
+   "en": "My little sister! Lit-tle sis-ter![n]"
   },
   {
    "id": "000907",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、元気で行ってこいよ。[n]旅は人を育てる。[n]",
-   "en": "Right! Off you go, and stay in good health![n]Travel is what makes the man![n]"
+   "en": "Right! Off you go, and in high spirits! Travel[n]is what makes the man![n]"
   },
   {
    "id": "000b1d",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それに、一人にするわけにはいかんやろ。[n]それじゃ、たのむな。[n]",
-   "en": "And we can't just leave her on her own, now[n]can we? So look after her, okay?[n]"
+   "en": "And we can't go leavin' her all on her own,[n]now can we? So look after her, will ya?[n]"
   },
   {
    "id": "000ed6",
@@ -479,7 +479,7 @@
    "id": "0016d4",
    "kind": "choice",
    "jp": "姫宮学長の妹。",
-   "en": "Headmistress Himemiya's sister."
+   "en": "Headmistress Himemiya's little sister."
   },
   {
    "id": "001957",

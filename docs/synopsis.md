@@ -121,9 +121,13 @@ Nishina, 1820 Kikyou, 1821 Kyouragi, 1822 Wakabayashi, 1823 Date, 1824 Mikami, 1
 1829 Ayahito, 1830 Yuina, 1831 Misaki, 1832 Kinoshita.
 
 ## Battles and help
-scripts: battle/* map/* scenario/omake_*
+rest of: battle/* map/* scenario/omake_*
 Lines in and around the battles, in the order of the chapters (`s0403v01` belongs to chapter 4); battle titles and conditions; extras.
 
 ## System
-scripts: scenario/[!os]* scenario/01* scenario/08* scenario/s0x* scenario/shop* prm/* exe omake/*
-Menus, help pages, items, skills, the extras menu: dictionary of people and terms, album, music.
+rest of: scenario/[!os]* scenario/01* scenario/08* scenario/s0x* scenario/shop* prm/* exe
+Menus, help pages, items, skills.
+
+## Extras
+rest of: omake/*
+The extras menu: dictionary of people and terms, album, music.

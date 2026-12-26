@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だけどさ、昨日が初めてだったよ。[n]『戦いの怖さ』を感じたのは。[n]",
-   "en": "But y'know, yesterday was the first time I ever[n]felt it. How scary fighting is.[n]"
+   "en": "But y'know, yesterday was the first time I ever[n]really felt it: 'the fear of battle.'[n]"
   },
   {
    "id": "000253",
@@ -76,14 +76,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もし負けたらおれたち[n]死んじまうんだって[n]",
-   "en": "didn't it hit you that if we lose,[n]"
+   "en": "didn't it hit you that if we lost,[n]"
   },
   {
    "id": "0002f4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そう思わなかったか？[n]",
-   "en": "we're gonna die?[n]"
+   "en": "we were gonna die?[n]"
   },
   {
    "id": "000320",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "親父にさ・・『戦う覚悟がある』なんて、[n]エラそうに言ったことあるんだけどさ。[n]",
-   "en": "I once told my old man, all high and mighty,[n]that I was \"ready to fight.\"[n]"
+   "en": "I once told my old man, all high and mighty,[n]that I was 'ready to fight.'[n]"
   },
   {
    "id": "00046b",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなの一つもねぇんだなぁ。[n]観光客が来ないんだから仕方ねぇか。[n]",
-   "en": "but there's not a single one to be had. No[n]tourists come here, so I guess that figures.[n]"
+   "en": "but they don't have a single one! No tourists[n]come here, so I guess that figures.[n]"
   },
   {
    "id": "0005df",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "なかなか、面白かったよ。[n]",
-   "en": "It was quite a lot of fun.[n]"
+   "en": "It was pretty fun![n]"
   },
   {
    "id": "000701",

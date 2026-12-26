@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "偶然です、偶然。[n]学祭の買い出しの帰りで・・[n]",
-   "en": "It's a coincidence, just a coincidence. We[n]were out shopping for the school festival...[n]"
+   "en": "It's a coincidence, just a coincidence. We're[n]on our way back from shopping for the school[n]festival...[n]"
   },
   {
    "id": "0000f9",
@@ -41,14 +41,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれらが生徒だった頃は、[n]学祭なんか無かったぜ。[n]",
-   "en": "Back when we were students, there was no[n]such thing as a school festival.[n]"
+   "en": "We never had a school festival back in our[n]student days.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイら、[n]まともな高校時代を失っとるからな。[n]",
-   "en": "We all missed out on a proper high school[n]life, ya see.[n]"
+   "en": "We all missed out on bein' regular high[n]school kids, ya see.[n]"
   },
   {
    "id": "0001a7",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:611400]たちも、[n]部活終わったらさっさと帰りなさい。[n]",
-   "en": "[c:611400], you guys go straight[n]home too once your club's done, got it?[n]"
+   "en": "[c:611400], you guys head home[n]the minute you're done with your club, got it?[n]"
   },
   {
    "id": "0002b9",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あ・・・・・・[n]",
-   "en": "Oh......[n]"
+   "en": "Oh...[n]"
   },
   {
    "id": "0004ac",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "てなわけで、[n]今日もがんばってきなさい！[n]",
-   "en": "So with that said, get out there and give it all[n]you've got today too![n]"
+   "en": "And on that note, get out there and give it[n]your best again today![n]"
   },
   {
    "id": "0005ed",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "知らん。[n]が、とりあえず美味いな。[n]",
-   "en": "I wouldn't know. It is good, however, I will[n]say that.[n]"
+   "en": "I wouldn't know. It is good, though. I will say[n]that much.[n]"
   },
   {
    "id": "000997",
@@ -328,7 +328,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だよねー[n]",
-   "en": "Isn't it?[n]"
+   "en": "I knooow, right?[n]"
   },
   {
    "id": "000ab1",

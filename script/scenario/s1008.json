@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "どうも初めまして、[n]月詠学院退魔班の方々。[n]",
-   "en": "How do you do, everyone of the Tsukuyomi[n]Academy Exorcism Squad?[n]"
+   "en": "How do you do, members of the Tsukuyomi[n]Academy Exorcism Squad.[n]"
   },
   {
    "id": "0000e9",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あのような形になりました。[n]",
-   "en": "and so it had to be done in the manner it was.[n]"
+   "en": "which is why matters unfolded as they did.[n]"
   },
   {
    "id": "000224",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "表向きは天照郷から逃げた天魔の討伐、[n]水間谷くんのあの一件ですね。[n]",
-   "en": "Officially, we're here to hunt down the tenma[n]that escaped from Tenshou Village. The[n]matter Mimatani-kun was on.[n]"
+   "en": "Officially, we're here to hunt down the tenma[n]that escaped from Tenshou Village. The one[n]Mimatani-kun was after.[n]"
   },
   {
    "id": "00037b",
@@ -132,21 +132,21 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まぁ、いろいろあるってことだよ。[n]",
-   "en": "Well, let's just say there are all sorts of[n]circumstances.[n]"
+   "en": "Well, let's just say there's a lot behind it.[n]"
   },
   {
    "id": "000507",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いろいろかぁ・・・[n]",
-   "en": "All sorts, huh...[n]"
+   "en": "A lot, huh...[n]"
   },
   {
    "id": "000531",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "いろいろなんだ。[n]",
-   "en": "All sorts, I see.[n]"
+   "en": "A lot, I see![n]"
   },
   {
    "id": "000559",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "さぁ、参りましょう。[n]道案内はお任せください。[n]",
-   "en": "Come, let us be on our way. Please allow me[n]to show you the road.[n]"
+   "en": "Come, let us be on our way. Please allow me[n]to guide you.[n]"
   },
   {
    "id": "00062d",
@@ -195,14 +195,14 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "つまり、敵の一柱を倒すも、[n]別の一柱の復活は阻止できなかった。[n]",
-   "en": "In other words, we defeated one of the[n]enemy's kings but failed to prevent the[n]revival of another.[n]"
+   "en": "In other words, we defeated one Demon King[n]but failed to prevent the revival of another.[n]"
   },
   {
    "id": "00071b",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "差し引きゼロ・・・いや、マイナスだな。[n]",
-   "en": "That leaves us at zero... No, below zero.[n]"
+   "en": "So we come out even... No, at a loss.[n]"
   },
   {
    "id": "000759",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "鬼が出るか仏が出るかで、鬼が出たと。[n]ふぅ、まだまだ先は長そうね。[n]",
-   "en": "Open the box and you get a demon or a[n]Buddha. We got the demon. *Sigh* Looks like[n]we've got a long way to go.[n]"
+   "en": "They say you never know if you'll get a[n]demon or a Buddha. We got the demon.[n]*Sigh* We've still got a long way to go.[n]"
   },
   {
    "id": "000a86",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そうね、これからもこの人数で一緒に[n]戦えるのなら心強いわね。[n]",
-   "en": "Yeah. If we can keep fighting together with[n]this many people, that'd be reassuring.[n]"
+   "en": "Yeah. If we could keep fighting together with[n]this many people, I'd feel a lot better about it.[n]"
   },
   {
    "id": "000e75",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ちょ、ちょっとそれは困ります。[n]今回の一件だってバレたら首・・・[n]",
-   "en": "W-Wait, that would be a problem! If they find[n]out about this time alone, I'll be fired...[n]"
+   "en": "W-Wait, that would be a problem! If they so[n]much as find out about this one, I'll be fired...[n]"
   },
   {
    "id": "000fa8",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "え、あんたはいいのよ。[n]お留守番してなさいよ。[n]",
-   "en": "What? Not you. You stay here and mind the[n]house.[n]"
+   "en": "What? Oh, no, not you. You stay right here.[n]"
   },
   {
    "id": "00111e",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "いいのよ、あんたは！[n]",
-   "en": "Because I said so![n]"
+   "en": "Because we don't need you, that's why![n]"
   },
   {
    "id": "001217",

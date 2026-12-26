@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、こんちはーっす。[n]",
-   "en": "Oh, hey, afternoon![n]"
+   "en": "Oh, hey! Afternoon, ma'am![n]"
   },
   {
    "id": "000077",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はい、さっき着いて、[n]いまは時間つぶししてます。[n]",
-   "en": "Yes, ma'am. We got here a little while ago,[n]and we're just killing time now.[n]"
+   "en": "Yessir. We got here a little while ago, and[n]we're just killing time now.[n]"
   },
   {
    "id": "000105",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "同じく[r:4:いわみはやと]石見隼人です。[n]みなさん、いい表情をしていますね。[n]",
-   "en": "As do I. My name is Hayato Iwami. You all[n]have such fine looks on your faces.[n]"
+   "en": "As do I. My name is Hayato Iwami. What fine,[n]determined faces you all have.[n]"
   },
   {
    "id": "000350",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "くれぐれも命を大事に。[n]",
-   "en": "Please, above all, take good care of your lives.[n]"
+   "en": "Please, above all else, put your own lives first.[n]"
   },
   {
    "id": "000492",

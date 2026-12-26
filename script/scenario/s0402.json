@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それでは、よろしくお願いします。[n]失礼いたします。[n]",
-   "en": "Then I leave it in your hands. If you will[n]excuse me.[n]"
+   "en": "Then please do stand by for us. If you will[n]excuse me.[n]"
   },
   {
    "id": "00018c",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ＳＧコース・・・退魔班のね。[n]では、あなたもつきあって頂戴。[n]",
-   "en": "The SG course... So, the Exorcism Squad. Then[n]you will come along with us, if you would.[n]"
+   "en": "The SG course... So, the Exorcism Squad. Then[n]come along with us, if you would.[n]"
   },
   {
    "id": "00088a",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それから・・・あなたは、どなた？[n]",
-   "en": "And also... who might you be?[n]"
+   "en": "And you... Who might you be?[n]"
   },
   {
    "id": "000e11",

@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "今日がはじめての[n]チャレンジの日なんだ。[n]",
-   "en": "Today's the day of my very first challenge![n]"
+   "en": "Today's the day I finally give it a try![n]"
   },
   {
    "id": "0001b8",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "tei",
    "jp": "ラーメン一丁、[n]おまちっ。[n]",
-   "en": "One ramen, comin' up![n]"
+   "en": "One ramen, here ya go![n]"
   },
   {
    "id": "000217",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "なんだかちょっと臭いかも。[n]",
-   "en": "It smells just a teeny bit stinky, maybe.[n]"
+   "en": "It smells just a teeny bit funny, maybe.[n]"
   },
   {
    "id": "00029b",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・・・・うん。[n]亮、幸せそうだね。[n]",
-   "en": ".......Yes, well. You look happy, Ryou.[n]"
+   "en": "...Yes, well. You look happy, Ryou.[n]"
   },
   {
    "id": "0006c7",

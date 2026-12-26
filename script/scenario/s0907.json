@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "中に入りました。[n]ナビゲートをお願いします。[n]",
-   "en": "We're inside. Please navigate for us.[n]"
+   "en": "We're inside. Please guide us from here.[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "中央のシャフト部分、[n]その周囲をまわる形でリフトがある。[n]",
-   "en": "There's a central shaft, and a lift that runs[n]down goin' round it.[n]"
+   "en": "There's a central shaft, and a lift that winds[n]its way down around it.[n]"
   },
   {
    "id": "0000ac",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "シャフトの途中には、配電室や避難用の[n]ゲージがあるけど基本的には一本道や。[n]",
-   "en": "There's a power room and some evacuation[n]cages on the way down, but it's basically one[n]straight path.[n]"
+   "en": "There's a power room and some evacuation[n]cages on the way down, but there's really just[n]the one way to go.[n]"
   },
   {
    "id": "0001a5",

@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あとで寮長にばれないように、[n]後片付けとかもやってね。[n]",
-   "en": "So you can help clean up afterward too, so the[n]dorm manager doesn't find out.[n]"
+   "en": "And help clean up afterward too, so the dorm[n]manager doesn't find out.[n]"
   },
   {
    "id": "000668",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あとで寮長にばれないように、[n]後片付けとかもやってね。[n]",
-   "en": "So you can help clean up afterward too, so the[n]dorm manager doesn't find out.[n]"
+   "en": "And help clean up afterward too, so the dorm[n]manager doesn't find out.[n]"
   },
   {
    "id": "000817",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あの、いまのが、愛の告白、[n]というものでしょうか？[n]",
-   "en": "Um, was that just now what is called a[n]'confession of love'?[n]"
+   "en": "Um, was that what people call a 'confession of[n]love'?[n]"
   },
   {
    "id": "000911",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いつかお前も[n]やられるかもしれないから、[n]",
-   "en": "Somebody might do it to you someday,[n]"
+   "en": "Somebody might confess to you like that[n]someday,[n]"
   },
   {
    "id": "000993",
@@ -342,14 +342,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、場を外すか。[n]",
-   "en": "Ooh, should we clear out?[n]"
+   "en": "Ooh, sneaking off somewhere, huh?[n]"
   },
   {
    "id": "000a7b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・まったく・・・[n]",
-   "en": "......Honestly...[n]"
+   "en": "...Honestly...[n]"
   },
   {
    "id": "000aab",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・なんでもない。[n]",
-   "en": "....Nothing.[n]"
+   "en": "...Nothing.[n]"
   },
   {
    "id": "000b0c",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・さぁ？[n]",
-   "en": "....Who knows?[n]"
+   "en": "...Who knows?[n]"
   },
   {
    "id": "000d65",
@@ -496,7 +496,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、そうなの。[n]",
-   "en": "Mm-hmm, that's so.[n]"
+   "en": "Mm-hmm, that's right.[n]"
   },
   {
    "id": "000ec9",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、そうなの。[n]",
-   "en": "Mm-hmm, that's so.[n]"
+   "en": "Mm-hmm, that's right.[n]"
   },
   {
    "id": "001096",

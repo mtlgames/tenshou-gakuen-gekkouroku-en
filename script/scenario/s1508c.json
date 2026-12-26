@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、イルカのピンブローチ？[n]可愛いじゃないですか。[n]",
-   "en": "Ohh, a dolphin pin brooch? Hey, that's pretty[n]cute.[n]"
+   "en": "Ohh, a dolphin brooch? Hey, that's pretty[n]cute, ma'am.[n]"
   },
   {
    "id": "0001c1",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ここの視察も終わりましたので[n]わたしは先に失礼します。[n]",
-   "en": "My inspection here is complete, so if you[n]would excuse me.[n]"
+   "en": "My inspection here is complete, so I shall[n]take my leave.[n]"
   },
   {
    "id": "0002ff",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時、見てたイルカのピンブローチ。[n]",
-   "en": "That dolphin pin brooch she was looking at[n]back then.[n]"
+   "en": "That dolphin brooch she was looking at back[n]then.[n]"
   },
   {
    "id": "00041d",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『イルカのピンブローチ』を手に入れた。[n]",
-   "en": "Obtained the Dolphin Pin Brooch.[n]"
+   "en": "Obtained the Dolphin Brooch.[n]"
   },
   {
    "id": "0004a0",

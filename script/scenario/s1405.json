@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "じゃがな、ワシの命つきようとも[n]解きはせぬよ。[n]",
-   "en": "But mark my words: though my life run out, I[n]shall not let this barrier fall.[n]"
+   "en": "But mark my words: I'll not let this barrier[n]fall, even should it cost me my life.[n]"
   },
   {
    "id": "00016c",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "っ・・・・・・・・[n]",
-   "en": "Ngh.........[n]"
+   "en": "Ngh...[n]"
   },
   {
    "id": "000196",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "いや、どちらとも違うのではなく、[n]どちらにも似ておるのか？[n]",
-   "en": "Nay. Not unlike both, but rather, akin to[n]both?[n]"
+   "en": "Nay. Not that she resembles neither... Is it,[n]rather, that she resembles both?[n]"
   },
   {
    "id": "0004d3",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "この国に眠る全ての鬼王さまを[n]目覚めさせる時です。[n]",
-   "en": "and to awaken every last one of the Demon[n]Kings who slumber in this land.[n]"
+   "en": "and to awaken every last Demon King who[n]slumbers in this land.[n]"
   },
   {
    "id": "000584",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "われの力のみでは、全てを無に帰して[n]しまうかもしれぬ。[n]",
-   "en": "By my power alone, I may well reduce all of it[n]to nothingness.[n]"
+   "en": "Were I to attempt it alone, I might well[n]reduce all of it to nothingness.[n]"
   },
   {
    "id": "000665",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "それに、この女の美しさ・・・[n]砕いてしまうのは惜しい・・・[n]",
-   "en": "Moreover, the beauty of this woman... It were[n]a pity to shatter it...[n]"
+   "en": "Moreover, the beauty of this woman... A pity[n]it would be to shatter her...[n]"
   },
   {
    "id": "0006ec",
@@ -517,7 +517,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、がんばれます。[n]",
-   "en": "then I can do my best.[n]"
+   "en": "then I know I can do it.[n]"
   },
   {
    "id": "001195",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "バカやろう、それ以上しゃべるな。[n]いいか、すぐに助けてやる。[n]",
-   "en": "Don't talk anymore, dummy. Listen, I'm[n]gonna save you, right now.[n]"
+   "en": "Don't say another word, you idiot. Listen, I'm[n]gonna save you, right now.[n]"
   },
   {
    "id": "001bd9",
@@ -867,7 +867,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]これは許せねぇよなぁ。[n]",
-   "en": "Hey, [c:610100]. We can't let this[n]one slide, can we?[n]"
+   "en": "Hey, [c:610100]. We can't forgive[n]this, can we?[n]"
   },
   {
    "id": "001d76",
@@ -902,7 +902,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "許せねぇよなぁ、[c:610100]！！[n]",
-   "en": "There's no forgiving that, is there,[n][c:610100]!![n]"
+   "en": "We can't forgive this, can we,[n][c:610100]!![n]"
   },
   {
    "id": "001ea9",
@@ -923,7 +923,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なに言ってる、[c:610100]！[n]そいつは、こいつをブチ殺してからだ！[n]",
-   "en": "What're you talking about,[n][c:610100]!? That can wait till[n]we've killed this guy![n]"
+   "en": "What're you talking about,[n][c:610100]!? That can wait till[n]we've killed this bastard![n]"
   },
   {
    "id": "001f94",
@@ -965,14 +965,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まだだ、[c:610100]！[n]まずはこいつをブチ殺してからだ！！[n]",
-   "en": "Not yet, [c:610100]! First we kill[n]this guy!![n]"
+   "en": "Not yet, [c:610100]! First we kill[n]this bastard!![n]"
   },
   {
    "id": "002120",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "迷ってるヒマなんざ、ねぇ！[n]",
-   "en": "There's no time to stand around wondering![n]"
+   "en": "There's no time to think twice![n]"
   },
   {
    "id": "002152",
@@ -1007,7 +1007,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]が心配そうな顔してるの[n]見て・・・[n]",
-   "en": "Seeing [c:610800] look so[n]worried...[n]"
+   "en": "Seeing you look so worried,[n][c:610800]...[n]"
   },
   {
    "id": "002286",
@@ -1070,14 +1070,14 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "一時の感情に身を任せるか。[n]それがヒトの限界か？[n]",
-   "en": "So you surrender to a moment's passion. Is[n]that the limit of humans?[n]"
+   "en": "So you surrender to a moment's passion. Is[n]this where humans reach their limit?[n]"
   },
   {
    "id": "0024af",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "くだらんな。[n]それはヒトの身の[r:2:ごうまん]傲慢だ。[n]",
-   "en": "Worthless. That is the arrogance of human[n]flesh.[n]"
+   "en": "Worthless. Such is the arrogance of humans.[n]"
   },
   {
    "id": "0024fb",

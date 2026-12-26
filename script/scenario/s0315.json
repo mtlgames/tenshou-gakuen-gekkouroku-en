@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さーて、練習、練習。[n]",
-   "en": "Welp, time for practice, practice![n]"
+   "en": "All riiight, time to practice![n]"
   },
   {
    "id": "0001e6",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そういえば、そうか・・・やっと終わる。[n]",
-   "en": "Now that you mention it, so it is... It's finally[n]over.[n]"
+   "en": "Now that you mention it, so it is... At last, it's[n]nearly over.[n]"
   },
   {
    "id": "0002e2",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "負けたらアイスおごりー[n]",
-   "en": "Losers buy the ice creammm![n]"
+   "en": "Losers buy the ice creeeam![n]"
   },
   {
    "id": "0003f3",
@@ -160,14 +160,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、がんばろうね。[n]息を合わせて、ピッタリとね。[n]",
-   "en": "Let's do our best, [c:610f00]. In[n]step, perfectly together.[n]"
+   "en": "Let's do our best, [c:610f00]. You[n]and me, perfectly in sync, okay?[n]"
   },
   {
    "id": "00055e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう・・・[n]ちゃんとわかってるのかなぁ・・・[n]",
-   "en": "Honestly... Do you even understand what I'm[n]saying...?[n]"
+   "en": "Honestly... I wonder if you really get it...[n]"
   },
   {
    "id": "0005a1",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "明日も勝ったら、[n]わたしがアイス１０本おごってあげる。[n]",
-   "en": "If we win tomorrow too, I'll treat you to ten[n]ice creams.[n]"
+   "en": "If we win tomorrow too, I'll treat you to ten[n]ice cream bars.[n]"
   },
   {
    "id": "0006af",

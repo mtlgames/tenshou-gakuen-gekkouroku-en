@@ -5,61 +5,61 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "功労者用[n]①功労者特典選択[n]",
-   "en": ""
+   "en": "Field Screen (MVP)[n]1. Choosing the MVP Bonus[n]"
   },
   {
    "id": "000037",
    "kind": "dlg",
    "jp": "【操作】方向キー上・方向キー下：[n]選択[n]",
-   "en": ""
+   "en": "Controls:[n]Up / Down buttons: Select[n]"
   },
   {
    "id": "00006a",
    "kind": "dlg",
    "jp": "○ボタン：決定[n]",
-   "en": ""
+   "en": "○ button: Confirm[n]"
   },
   {
    "id": "000086",
    "kind": "dlg",
    "jp": "バトルモードで勝利条件を満たすと、[n]戦闘評価画面が表示されます[n]",
-   "en": ""
+   "en": "When you meet the victory condition in[n]Battle Mode, the Battle Rating screen is[n]shown.[n]"
   },
   {
    "id": "0000d1",
    "kind": "dlg",
    "jp": "その戦闘で勝利にいちばん貢献した[n]キャラクターには、[n]",
-   "en": ""
+   "en": "The character who did the most to win the[n]battle[n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "jp": "装備品、修練度、または技が[n]功労者特典として与えられます[n]",
-   "en": ""
+   "en": "is given gear, Training or a skill as the MVP[n]Bonus.[n]"
   },
   {
    "id": "000157",
    "kind": "dlg",
    "jp": "特典は１つしか選択できませんので、[n]",
-   "en": ""
+   "en": "You can choose only one bonus,[n]"
   },
   {
    "id": "000187",
    "kind": "dlg",
    "jp": "キャラクターの状態などを吟味して、[n]慎重に選択しましょう[n]",
-   "en": ""
+   "en": "so think about what the character needs and[n]choose carefully.[n]"
   },
   {
    "id": "0001ee",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "000365",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "00038d",

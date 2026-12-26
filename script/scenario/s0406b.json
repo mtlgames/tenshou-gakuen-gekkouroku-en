@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "九条家を継ぐのは、あの方だけです。[n]私ではありません。[n]",
-   "en": "He alone is to succeed to the house of Kujou.[n]Not I.[n]"
+   "en": "He alone is the heir to the house of Kujou. I[n]am not.[n]"
   },
   {
    "id": "000183",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "目を見開きなさい。現実を見るのです。[n]",
-   "en": "Open your eyes. Look at reality.[n]"
+   "en": "Open your eyes. Face reality.[n]"
   },
   {
    "id": "0007d5",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "いいや、あなたの願望だ。[n]",
-   "en": "No. It is your wish.[n]"
+   "en": "No. It is your wishful thinking.[n]"
   },
   {
    "id": "000884",
@@ -377,7 +377,7 @@
    "kind": "dlg",
    "speaker": "ssy",
    "jp": "なんという・・[n]なんという[r:2:がんめい]頑迷な・・・[n]",
-   "en": "What... What pigheaded obstinacy...[n]"
+   "en": "What... What blind obstinacy...[n]"
   },
   {
    "id": "000d74",

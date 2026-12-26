@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いただきます。[n]",
-   "en": "Well, thank you for the meal.[n]"
+   "en": "Well then, here goes.[n]"
   },
   {
    "id": "000253",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今日はお祭りだからこういうのは[n]無しにしようか。[n]",
-   "en": "It's a festival today, so let's do without that[n]sort of thing.[n]"
+   "en": "Today is a festival, after all. Shall we leave[n]that sort of thing for another day?[n]"
   },
   {
    "id": "0006b9",

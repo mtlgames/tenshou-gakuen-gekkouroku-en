@@ -6,210 +6,210 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "おかえりなさい、[c:610a00]。[n]",
-   "en": ""
+   "en": "Welcome home, [c:610a00]![n]"
   },
   {
    "id": "00004a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "一ヶ月ぶりかしら。[n]どう、検査のすすみ具合は？[n]",
-   "en": ""
+   "en": "It's been about a month, hasn't it? How are[n]the tests coming along?[n]"
   },
   {
    "id": "00008f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "交歓学生は一年延長になったけど[n]希望するなら半年で打ち切って[n]",
-   "en": ""
+   "en": "Your time as an exchange student has been[n]extended by a year, but if you wish,[n]"
   },
   {
    "id": "0000e2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "戻ってきても良いのよ。[n]",
-   "en": ""
+   "en": "you may cut it short after six months and[n]come back to us.[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。卒業式を天照と月詠の[n]どちらでやるかという[n]",
-   "en": ""
+   "en": "That's right. Will you have your graduation[n]ceremony at Tenshou or at Tsukuyomi?[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "大きな問題がありますからね。[n]",
-   "en": ""
+   "en": "That is a big question, after all.[n]"
   },
   {
    "id": "000191",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それが良いですよ[c:610a00]。[n]ね、教官もそう思いますよね。[n]",
-   "en": ""
+   "en": "You should do that, [c:610a00]![n]Right? You think so too, don't you,[n]Instructor?[n]"
   },
   {
    "id": "0001de",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それは[c:610c00]の気持ち次第です。[n]",
-   "en": ""
+   "en": "Um, that depends on how[n][c:610c00] feels about it.[n]"
   },
   {
    "id": "000214",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ただ、希望があるようなら遠慮なく[n]言ってください。[n]",
-   "en": ""
+   "en": "But if there is something you'd like, please[n]don't hesitate to say so.[n]"
   },
   {
    "id": "00025d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "尽力しますから。[n]",
-   "en": ""
+   "en": "I'll do everything I can.[n]"
   },
   {
    "id": "000285",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あれ、[c:610c00]。[n]まだ残っていたんですか？[n]",
-   "en": ""
+   "en": "Oh, [c:610c00]. You're still here?[n]"
   },
   {
    "id": "0002c4",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "他のみんなは、もう帰ったみたいですね。[n]",
-   "en": ""
+   "en": "It looks as though everyone else has gone[n]home already.[n]"
   },
   {
    "id": "000302",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]。[n]少し、話をしませんか？[n]",
-   "en": ""
+   "en": "[c:610c00], um, would you like to[n]talk for a little while?[n]"
   },
   {
    "id": "000336",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "この季節は、風が気持ちいいですね。[n]",
-   "en": ""
+   "en": "The breeze feels lovely at this time of year,[n]doesn't it?[n]"
   },
   {
    "id": "000370",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あの戦いから、そんなに時間も[n]経ってないのに[n]",
-   "en": ""
+   "en": "It hasn't been all that long since that battle,[n]"
   },
   {
    "id": "0003b3",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "もうずっと昔の事のように思えます。[n]",
-   "en": ""
+   "en": "and yet it already feels as if it all happened[n]ages ago.[n]"
   },
   {
    "id": "0003ed",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "平穏には、そういう効果が[n]あるのでしょうね。[n]",
-   "en": ""
+   "en": "I suppose peace has that effect on us.[n]"
   },
   {
    "id": "000430",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "郷司様がおっしゃっていました。[n]",
-   "en": ""
+   "en": "There is something Chief-sama said to me.[n]"
   },
   {
    "id": "000466",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "命は、神から借り受けたものでは[n]ないのかと。[n]",
-   "en": ""
+   "en": "That life may be a thing we have on loan from[n]the gods.[n]"
   },
   {
    "id": "0004a9",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "時に、人は命をかけて[n]何かを為すことがあります。[n]",
-   "en": ""
+   "en": "There are times when people stake their lives[n]to accomplish something.[n]"
   },
   {
    "id": "0004f0",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あの時、きみが皆を助けたように。[n]",
-   "en": ""
+   "en": "Just as you did when you saved everyone.[n]"
   },
   {
    "id": "000528",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それは美しいことだと思います。[n]",
-   "en": ""
+   "en": "I think that is a beautiful thing.[n]"
   },
   {
    "id": "00055e",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ですがその一方でわれわれは[n]天魔との戦いに身を置き[n]",
-   "en": ""
+   "en": "But at the same time, we live our lives in[n]battle with the tenma,[n]"
   },
   {
    "id": "0005a7",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "時に彼らの命を奪う。[n]",
-   "en": ""
+   "en": "and sometimes we take theirs.[n]"
   },
   {
    "id": "0005d3",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "天魔や鬼王にも命はあるのでしょう。[n]",
-   "en": ""
+   "en": "Tenma and Demon Kings must have lives of[n]their own, too.[n]"
   },
   {
    "id": "00060d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "命を助けるために、命を賭して命を奪う。[n]",
-   "en": ""
+   "en": "To save lives, we risk our lives and take lives.[n]"
   },
   {
    "id": "00064b",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それは矛盾なのではないかと[n]考えてしまいます。[n]",
-   "en": ""
+   "en": "I can't help wondering whether that isn't a[n]contradiction.[n]"
   },
   {
    "id": "000690",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]、[n]きみに聞いてみたかったんです。[n]",
-   "en": ""
+   "en": "[c:610c00], there's something I've[n]been wanting to ask you.[n]"
   },
   {
    "id": "0006cc",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あの時、きみは命を賭け・・・[n]命の代わりに験力を失った。[n]",
-   "en": ""
+   "en": "That day, you staked your life... and in place[n]of your life, you lost your gen power.[n]"
   },
   {
    "id": "00071b",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そのことを後悔してはいませんか？[n]あの時の選択に、後悔はありませんか？[n]",
-   "en": ""
+   "en": "Do you ever regret that? Do you have any[n]regrets about the choice you made then?[n]"
   },
   {
    "id": "000778",
@@ -223,14 +223,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "確かに愛と言ってもいいもの[n]なのでしょうね。[n]",
-   "en": ""
+   "en": "Yes, I suppose you really could call it love.[n]"
   },
   {
    "id": "0007df",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それなくしては、できない選択だったと[n]僕も思います。[n]",
-   "en": ""
+   "en": "I also think that without it, you could never[n]have made that choice.[n]"
   },
   {
    "id": "00082a",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "何かちがいますか？[n]",
-   "en": ""
+   "en": "Um, have I got something wrong?[n]"
   },
   {
    "id": "000870",
@@ -265,119 +265,119 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "きみが、きみの選択を後悔してなかった[n]ことを、うれしく思っていますよ。[n]",
-   "en": ""
+   "en": "I'm happy to know that you don't regret the[n]choice you made.[n]"
   },
   {
    "id": "000919",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですか・・・[n]",
-   "en": ""
+   "en": "I see...[n]"
   },
   {
    "id": "000941",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "僕にもっと力があればと[n]今でも思っていますよ。[n]",
-   "en": ""
+   "en": "Even now, I think to myself, if only I had been[n]stronger.[n]"
   },
   {
    "id": "000986",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ただ、僕はきみの成し遂げたことが[n]素晴らしいことだったと信じています。[n]",
-   "en": ""
+   "en": "But I do believe that what you accomplished[n]was a wonderful thing.[n]"
   },
   {
    "id": "0009e3",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですか・・・[n]",
-   "en": ""
+   "en": "I see...[n]"
   },
   {
    "id": "000a0b",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "悩ませてしまったみたいですね。[n]すいません。[n]",
-   "en": ""
+   "en": "It seems I've given you something to worry[n]about. I'm sorry.[n]"
   },
   {
    "id": "000a4e",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ただ、僕はきみの成し遂げたことが[n]素晴らしいことだったと信じています。[n]",
-   "en": ""
+   "en": "But I do believe that what you accomplished[n]was a wonderful thing.[n]"
   },
   {
    "id": "000aab",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "不思議なものです。[n]僕らがやっていることは・・・[n]",
-   "en": ""
+   "en": "It's a strange thing, isn't it? What we do...[n]"
   },
   {
    "id": "000af2",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それで、わたしに[n]夕食の準備を頼んでおいて、[n]",
-   "en": ""
+   "en": "So, you ask me to prepare dinner,[n]"
   },
   {
    "id": "000b35",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "こんなところで油を売っているのは、[n]どういうことかしら？[n]",
-   "en": ""
+   "en": "and then I find you idling away your time in a[n]place like this. What is the meaning of it?[n]"
   },
   {
    "id": "000b84",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "え？もう、そんな時間ですか。[n]",
-   "en": ""
+   "en": "Huh? Is it that late already?[n]"
   },
   {
    "id": "000bb8",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もう、そんな時間ですわ。[n]遅いものだから、捜しにきましたわよ。[n]",
-   "en": ""
+   "en": "It is indeed that late. You took so long that I[n]came out to look for you.[n]"
   },
   {
    "id": "000c0d",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]と三人分の夕食、[n]冷めてしまいますわ。[n]",
-   "en": ""
+   "en": "I have made dinner for three,[n][c:611200] included, and it will be[n]getting cold.[n]"
   },
   {
    "id": "000c4d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]、今日はおいしい夕食を[n]食べられますよ。[n]",
-   "en": ""
+   "en": "[c:610c00], you'll be having a[n]delicious dinner tonight.[n]"
   },
   {
    "id": "000c8f",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "連絡して頼んでおいたんです。[n]",
-   "en": ""
+   "en": "I got in touch with her ahead of time and[n]asked her to cook.[n]"
   },
   {
    "id": "000cc3",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "美沙紀さんの料理、結構おいしいんです。[n]一緒に食べていきますよね。[n]",
-   "en": ""
+   "en": "Misaki-san's cooking is really quite good.[n]You'll stay and eat with us, won't you?[n]"
   },
   {
    "id": "000d1c",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "さぁ、行きますわよ。[n]",
-   "en": ""
+   "en": "Come, let us be off.[n]"
   },
   {
    "id": "000d48",

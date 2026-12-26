@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えー。じゃあ[c:610600]教えてよ。[n]",
-   "en": "Awww. Then [c:610600] can teach[n]me![n]"
+   "en": "Awww. Then you teach me,[n][c:610600]![n]"
   },
   {
    "id": "000143",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もしかして光の魅力にメロメロ？[n]",
-   "en": "Could it be you're head over heels for[n]Hikaru's charms?[n]"
+   "en": "Could it be you just can't resist Hikaru's[n]charms?[n]"
   },
   {
    "id": "0001a3",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光も[c:610600]に勉強を[n]教えてもらってハッピー[n]",
-   "en": "And Hikaru gets taught by[n][c:610600], so that makes two[n]happy people![n]"
+   "en": "And Hikaru gets to learn from[n][c:610600], so that makes two[n]happy people![n]"
   },
   {
    "id": "00039d",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]も、勉強は自分でやるべき[n]だって言ってるんだよ。[n]",
-   "en": "You see? [c:610200] is telling you[n]that you should do your own studying, too.[n]"
+   "en": "You see? [c:610200] also says that[n]you should do your own studying.[n]"
   },
   {
    "id": "000534",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "良い変わり方だなと思ってさ。[n]",
-   "en": "...but I thought it was a good way to change.[n]"
+   "en": "...but I thought it was a change for the better.[n]"
   },
   {
    "id": "000ad4",

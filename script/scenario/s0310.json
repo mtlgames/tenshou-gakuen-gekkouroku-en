@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それに、仲間を危険な目に遭わせて[n]いたのは、そいつの方だぜ。[n]",
-   "en": "Besides, the one putting his teammates in[n]danger was him.[n]"
+   "en": "Besides, he's the one who put his teammates[n]in danger.[n]"
   },
   {
    "id": "0001d0",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照の連中とはちがうんだよ。[n]",
-   "en": "babbling about \"quelling\" tenma in your[n]sleep. We're not like you Tenshou lot.[n]"
+   "en": "spouting nonsense about \"quelling\" tenma.[n]We're not like you Tenshou lot.[n]"
   },
   {
    "id": "00044f",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照とはちがうんだよ。[n]",
-   "en": "We're not like Tenshou, babbling about[n]\"quelling\" tenma in your sleep.[n]"
+   "en": "We're not like you Tenshou lot, with your[n]nonsense about \"quelling\" tenma.[n]"
   },
   {
    "id": "00064f",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を鎮めるなんて、寝言を言っている[n]天照とはちがうんだよ。[n]",
-   "en": "We're not like Tenshou, babbling about[n]\"quelling\" tenma in your sleep.[n]"
+   "en": "We're not like you Tenshou lot, with your[n]nonsense about \"quelling\" tenma.[n]"
   },
   {
    "id": "000885",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いくら見つけやすいからって、[n]それぞれ単独で探索は・・・[n]",
-   "en": "I know it's easy to spot, but c'mon, searching[n]all on your own is...[n]"
+   "en": "I know it's easy to spot, but c'mon, everybody[n]searching on their own is...[n]"
   },
   {
    "id": "0009bb",

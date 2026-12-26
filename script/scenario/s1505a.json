@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしもここでお散歩中よ。[n]",
-   "en": "I'm having a stroll here myself.[n]"
+   "en": "I'm out for a little stroll here myself.[n]"
   },
   {
    "id": "00007f",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あっちむいてホイ[n]",
-   "en": "Rock, Paper, Scissors, Look-That-Way![n]"
+   "en": "Rock, Paper, Scissors, Look That Way![n]"
   },
   {
    "id": "00023b",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたし、すごく得意なの、[n]あっちむいてホイ。[n]",
-   "en": "I'm awfully good at it, you know. At[n]Look-That-Way.[n]"
+   "en": "I'm awfully good at Rock, Paper, Scissors,[n]Look That Way, you know.[n]"
   },
   {
    "id": "0002a2",

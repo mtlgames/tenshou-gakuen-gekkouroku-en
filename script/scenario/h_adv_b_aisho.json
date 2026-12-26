@@ -5,61 +5,61 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "情報画面用相性値[n]①相性値ランキング[n]",
-   "en": ""
+   "en": "Briefing Screen (Affinity)[n]1. Affinity Rankings[n]"
   },
   {
    "id": "000041",
    "kind": "dlg",
    "jp": "【操作】Ｌ１ボタン⇔Ｒ１ボタン[n]キャラ選択[n]",
-   "en": ""
+   "en": "Controls:[n]L1 / R1 buttons: Select character[n]"
   },
   {
    "id": "000078",
    "kind": "dlg",
    "jp": "選択しているキャラクターの[n]相性値を表しています[n]",
-   "en": ""
+   "en": "Shows the affinity of the selected character.[n]"
   },
   {
    "id": "0000b5",
    "kind": "dlg",
    "jp": "選択したキャラクターが[n]その時点で、[n]",
-   "en": ""
+   "en": "You can see who the character you selected[n]"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "jp": "誰と相性が良いのかを[n]知ることができます[n]",
-   "en": ""
+   "en": "gets along well with at the moment.[n]"
   },
   {
    "id": "00011b",
    "kind": "dlg",
    "jp": "相性値のランキングは[n]最上段真ん中がトップ、[n]",
-   "en": ""
+   "en": "In the affinity rankings, the middle of the top[n]row is first place,[n]"
   },
   {
    "id": "000154",
    "kind": "dlg",
    "jp": "最上段左が２番、右が３番[n]となります[n]",
-   "en": ""
+   "en": "the left of the top row is second, and the right[n]is third.[n]"
   },
   {
    "id": "000185",
    "kind": "dlg",
    "jp": "それ以下は左から順にランキングされ[n]最下段右下が最下位となります[n]",
-   "en": ""
+   "en": "The rest are ranked in order from the left,[n]down to last place at the bottom right.[n]"
   },
   {
    "id": "0001f4",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "00036b",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "000393",

@@ -1,0 +1,187 @@
+{
+  "styles": {
+    "sub": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7, "size": 26, "box": [20, 226, 600, 34], "color": [255, 255, 255], "outline": [20, 60, 190, 2], "glow": [40, 120, 255, 5]},
+    "name": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7, "size": 34, "box": [20, 382, 600, 46], "color": [255, 255, 255], "outline": [10, 0, 10, 3]}
+  },
+  "sojin01": {
+    "erase": [{"box": [204, 384, 234, 23], "from": 194, "at": 227, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}]
+  },
+  "sojin02": {
+    "still": 266,
+    "erase": [{"box": [248, 384, 184, 23], "from": 224, "at": 264, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Heart of Iron, Will of Stone-", "from": 133, "full": 141},
+      {"style": "name", "text": "Guardian at My Back", "from": 170, "full": 182}
+    ]
+  },
+  "sojin03": {
+    "erase": [{"box": [227, 384, 184, 23], "from": 272, "at": 299, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}]
+  },
+  "sojin04": {
+    "still": 396,
+    "erase": [{"box": [182, 384, 276, 23], "from": 348, "at": 394, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Die to Keep Virtue-", "from": 260, "full": 268},
+      {"style": "name", "text": "Thousand Leaf Dance", "from": 338, "full": 350}
+    ]
+  },
+  "sojin05": {
+    "still": 360,
+    "erase": [{"box": [144, 384, 350, 23], "from": 320, "at": 359, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Calm the Soul, Stir the Soul-", "from": 228, "full": 236},
+      {"style": "name", "text": "Futari Shizuka Duet", "from": 280, "full": 292}
+    ]
+  },
+  "sojin06": {
+    "still": 346,
+    "erase": [{"box": [250, 384, 202, 23], "from": 326, "at": 344, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Great Faith Needs No Vows-", "from": 226, "full": 234},
+      {"style": "name", "text": "That Is Love...", "from": 276, "full": 288}
+    ]
+  },
+  "sojin07": {
+    "still": 352,
+    "erase": [{"box": [102, 384, 434, 23], "from": 313, "at": 349, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-The Two Syllables A and Un-", "from": 244, "full": 252},
+      {"style": "name", "text": "Vajra Ratnakuta", "from": 292, "full": 304}
+    ]
+  },
+  "sojin08": {
+    "still": 316,
+    "erase": [{"box": [200, 384, 242, 23], "from": 295, "at": 314, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Sun, Moon and Stars-", "from": 227, "full": 235},
+      {"style": "name", "text": "United Hearts", "from": 290, "full": 302}
+    ]
+  },
+  "sojin09": {
+    "still": 295,
+    "erase": [{"box": [126, 384, 388, 23], "from": 273, "at": 293, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Back with Redoubled Force-", "from": 193, "full": 201},
+      {"style": "name", "text": "Dainichi Warding Art", "from": 243, "full": 255}
+    ]
+  },
+  "sojin10": {
+    "still": 376,
+    "erase": [{"box": [146, 384, 352, 23], "from": 332, "at": 370, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Spirit Ablaze-", "from": 226, "full": 234},
+      {"style": "name", "text": "Wild Flame Dance", "from": 305, "full": 317}
+    ]
+  },
+  "sojin11": {
+    "still": 297,
+    "erase": [{"box": [230, 384, 186, 23], "from": 262, "at": 294, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Swift and Daring-", "from": 188, "full": 196},
+      {"style": "name", "text": "Warrior's Heart", "from": 232, "full": 244}
+    ]
+  },
+  "sojin12": {
+    "still": 401,
+    "erase": [{"box": [102, 386, 434, 22], "from": 370, "at": 399, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Where Life and Death Part-", "from": 277, "full": 285},
+      {"style": "name", "text": "Twin Cross Conquest", "from": 332, "full": 344}
+    ]
+  },
+  "sojin13": {
+    "still": 261,
+    "erase": [{"box": [166, 384, 312, 23], "from": 218, "at": 257, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Gods of Heaven and Earth-", "from": 152, "full": 160},
+      {"style": "name", "text": "Twin Flash Strike", "from": 201, "full": 213}
+    ]
+  },
+  "sojin14": {
+    "still": 282,
+    "erase": [{"box": [144, 386, 352, 23], "from": 255, "at": 279, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Smite Evil, Reveal the Right-", "from": 183, "full": 191},
+      {"style": "name", "text": "Tree Lightblade", "from": 231, "full": 243}
+    ]
+  },
+  "sojin15": {
+    "still": 374,
+    "erase": [{"box": [162, 386, 314, 23], "from": 316, "at": 376, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Dancing Unit-", "from": 260, "full": 268},
+      {"style": "name", "text": "Tsukuyomi Stars", "from": 310, "full": 322}
+    ]
+  },
+  "sojin16": {"keep": "Latin letters only: Justice Shot, BCS, Best Combination Shot"},
+  "sojin17": {
+    "still": 347,
+    "erase": [{"box": [224, 386, 192, 23], "from": 314, "at": 344, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-One Heart, Two Blades-", "from": 260, "full": 268},
+      {"style": "name", "text": "Claw and Fang Form", "from": 314, "full": 326}
+    ]
+  },
+  "sojin19": {
+    "still": 347,
+    "erase": [{"box": [102, 386, 436, 22], "from": 310, "at": 344, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-The Rising Sun Ascends-", "from": 238, "full": 246},
+      {"style": "name", "text": "Sunlit Sword Form", "from": 290, "full": 302}
+    ]
+  },
+  "sojin20": {
+    "still": 348,
+    "erase": [{"box": [204, 387, 230, 22], "from": 326, "at": 348, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Calm the Soul, Stir the Soul-", "from": 260, "full": 268},
+      {"style": "name", "text": "Song of Great Peace", "from": 310, "full": 322}
+    ]
+  },
+  "sojin22": {
+    "still": 327,
+    "erase": [{"box": [142, 387, 356, 22], "from": 310, "at": 324, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Bound Like Glue and Lacquer-", "from": 214, "full": 222},
+      {"style": "name", "text": "Friends' Life Blade", "from": 258, "full": 270}
+    ]
+  },
+  "sojin23": {
+    "erase": [{"box": [232, 133, 176, 22], "from": 311, "at": 336, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}]
+  },
+  "sojin26": {
+    "still": 506,
+    "erase": [{"box": [162, 384, 314, 23], "from": 466, "at": 504, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Pure Heaven, Mighty Strength-", "from": 366, "full": 374},
+      {"style": "name", "text": "When Heaven Shines", "from": 430, "full": 442}
+    ]
+  },
+  "sojin27": {
+    "still": 447,
+    "erase": [{"box": [144, 387, 350, 22], "from": 402, "at": 445, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-A Flash of Radiance-", "from": 344, "full": 352},
+      {"style": "name", "text": "Dark Night Rondo", "from": 390, "full": 402}
+    ]
+  },
+  "sojin28": {
+    "erase": [{"box": [182, 386, 276, 23], "from": 355, "at": 384, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}]
+  },
+  "sojin29": {
+    "still": 326,
+    "erase": [{"box": [164, 386, 312, 23], "from": 298, "at": 319, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Heaven Shines in Deep Silence-", "from": 236, "full": 244},
+      {"style": "name", "text": "When Heaven Falls", "from": 286, "full": 298}
+    ]
+  },
+  "sojin30": {
+    "still": 657,
+    "erase": [{"box": [144, 386, 352, 23], "from": 624, "at": 654, "ink": [[255, 255, 255], [0, 0, 0]], "near": 90}],
+    "text": [
+      {"style": "sub", "text": "-Words Lasting as Heaven and Earth-", "from": 528, "full": 538},
+      {"style": "name", "text": "Sun & Moon Never Set", "from": 598, "full": 610}
+    ]
+  }
+}

@@ -6,49 +6,49 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "やぁ、よく来てくれた、[c:610e00]。[n]手紙はちゃんと届いたみたいだね。[n]",
-   "en": ""
+   "en": "Ah, thank you for coming,[n][c:610e00]. I see my letter reached[n]you safely.[n]"
   },
   {
    "id": "00007b",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "単刀直入に言う。[n]",
-   "en": ""
+   "en": "I will come straight to the point.[n]"
   },
   {
    "id": "0000a3",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれに力を貸してくれないか？[n]",
-   "en": ""
+   "en": "Will you lend me your strength?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "君のことはよく知っている。[n]",
-   "en": ""
+   "en": "I know a good deal about you.[n]"
   },
   {
    "id": "000109",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "もちろん、あの戦いの後に[n]力を失ったことも。[n]",
-   "en": ""
+   "en": "I know, of course, that you lost your power[n]after that battle.[n]"
   },
   {
    "id": "00014c",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "だが、それは表向きのことに過ぎない。[n]君の真の力は失われていない。[n]",
-   "en": ""
+   "en": "But that is only how it appears on the surface.[n]Your true power has not been lost.[n]"
   },
   {
    "id": "0001a5",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "そのことは、彼が保証してくれる。[n]",
-   "en": ""
+   "en": "He will vouch for that.[n]"
   },
   {
    "id": "0001dd",
@@ -62,20 +62,20 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれには助けが必要だ。[n]天照にも月詠にも組しない者の助けが。[n]",
-   "en": ""
+   "en": "I need help. The help of someone who sides[n]with neither Tenshou nor Tsukuyomi.[n]"
   },
   {
    "id": "000262",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "いっしょに来てくれるな。[n]",
-   "en": ""
+   "en": "You will come with me, won't you?[n]"
   },
   {
    "id": "000310",
    "kind": "place",
    "jp": "社・前",
-   "en": ""
+   "en": "Shrine - Front"
   }
  ]
 }

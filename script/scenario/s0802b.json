@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "これがコアラですかー[n]",
-   "en": "So this is a koala![n]"
+   "en": "So thiiis is a koala![n]"
   },
   {
    "id": "00019e",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・は？[n]コアラが怖い？[n]",
-   "en": "......Huh? Koalas are scary?[n]"
+   "en": "...Huh? You think koalas are scary?[n]"
   },
   {
    "id": "000238",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え？御神教官に教わった？[n]先入観を外してから見るの？[n]",
-   "en": "Huh? Instructor Mikami taught you? You look[n]at it after you drop all your preconceptions?[n]"
+   "en": "Huh? Instructor Mikami taught you that?[n]Forget everything you think you know, then[n]take a look?[n]"
   },
   {
    "id": "0002a5",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "御神先生、[n]不毛なこと教育するなあ・・[n]",
-   "en": "What a thoroughly fruitless thing for[n]Mikami-sensei to teach...[n]"
+   "en": "What a spectacularly useless thing for[n]Mikami-sensei to teach...[n]"
   },
   {
    "id": "0004ad",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんか生活態度だらしないし。[n]結崎みたい。[n]",
-   "en": "And they're such slobs about how they live.[n]Just like Yuuzaki.[n]"
+   "en": "And they're such slobs. Just like Yuuzaki.[n]"
   },
   {
    "id": "00052b",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ・・・・・・・？[n]",
-   "en": "Huh......?[n]"
+   "en": "Huh...?[n]"
   },
   {
    "id": "000881",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "フー・イズ・伊達？[n]",
-   "en": "Who is Date?[n]"
+   "en": "Date? Who is this Mister Date?[n]"
   },
   {
    "id": "0008e2",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "bog",
    "jp": "さて、おれはスイムでもするか。[n]",
-   "en": "Well, time for me to take a little swim.[n]"
+   "en": "Well, time for this drifter to take a dip.[n]"
   },
   {
    "id": "000a6f",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どう見ても伊達先輩なんだけど・・[n]",
-   "en": "However I look at him, that is Date-senpai...[n]"
+   "en": "That is Date-senpai, whichever way one looks[n]at it...[n]"
   },
   {
    "id": "000b65",

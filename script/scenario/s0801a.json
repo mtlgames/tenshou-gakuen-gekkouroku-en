@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私、お買い物しなきゃ。[n]家族からおみやげ頼まれてるの。[n]",
-   "en": "I've got to go shopping. My family gave me a[n]whole list of souvenirs to get.[n]"
+   "en": "I've got to go shopping. My family asked me[n]to bring them back some souvenirs.[n]"
   },
   {
    "id": "0000c8",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あいつに集団行動を[n]期待するのが無理だ。[n]",
-   "en": "C'mon, expecting that guy to do stuff as a[n]group is just asking too much.[n]"
+   "en": "C'mon, expecting that guy to stick with the[n]group is just asking too much.[n]"
   },
   {
    "id": "0002fd",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "よろしくおねがいします。[n]",
-   "en": "Thank you for having me along.[n]"
+   "en": "Thank you for escorting us.[n]"
   },
   {
    "id": "0004ec",

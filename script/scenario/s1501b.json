@@ -20,14 +20,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "寄り道はいけませんよっ。[n]",
-   "en": "No dawdling on the way home, now![n]"
+   "en": "No stopping off on the way home, now![n]"
   },
   {
    "id": "000094",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "・・って言うとこですけど、[n]先生も寄り道してるから[n]",
-   "en": "...is what I ought to say, but Teacher's[n]dawdling too...[n]"
+   "en": "...is what I ought to say, but Teacher's stopped[n]off here too...[n]"
   },
   {
    "id": "0000dd",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "寄り道ですかあ？[n]",
-   "en": "Are we dawdling on the way hooome?[n]"
+   "en": "Are we making a little stop on the way[n]hooome?[n]"
   },
   {
    "id": "0001ad",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "イワシと玉葱は良かったけど、[n]高菜が余計だったみたい。[n]",
-   "en": "The sardines and onions were nice, but I[n]think the mustard greens were one too many.[n]"
+   "en": "The sardines and onions were nice, but I[n]think I could have done without the mustard[n]greens.[n]"
   },
   {
    "id": "00046a",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よし、じゃあ、行き先は[n]先生にどーんと任せて！[n]",
-   "en": "Okay, then just leave the where to Teacher![n]Ta-daaa![n]"
+   "en": "Okaaay! Then just count on Teacher to pick[n]the place![n]"
   },
   {
    "id": "0006bf",
@@ -414,7 +414,7 @@
    "id": "00114a",
    "kind": "choice",
    "jp": "兄妹に見える",
-   "en": "We look like brother and sister."
+   "en": "We look like a guy and his kid sister."
   },
   {
    "id": "00115c",

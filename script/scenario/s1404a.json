@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、場所へは案内する。[n]こっちじゃ、来てくれ。[n]",
-   "en": "Good! I'll show ye to the place. It's this way,[n]come along.[n]"
+   "en": "Good! I'll show ye the way. Come along, lad![n]"
   },
   {
    "id": "0004cd",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おい、ワシをいじってどうする。[n]アルを捜してくれ。[n]",
-   "en": "Oi, what are ye fiddling with me for? Look for[n]Al![n]"
+   "en": "Oi, what are ye poking at me for? Look for Al![n]"
   },
   {
    "id": "000798",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "どこを触っとるんじゃい！[n]アルを捜すんじゃ、アルを！[n]",
-   "en": "Where d'ye think ye're touching!? It's Al ye're[n]to look for! Al![n]"
+   "en": "Where d'ye think ye're putting those hands!?[n]It's Al ye're to look for! Al![n]"
   },
   {
    "id": "000855",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "頼む、ワシは真剣なんじゃ、[n]真面目にやってくれ、真面目に・・[n]",
-   "en": "I beg ye, lad, I'm in earnest here. Do it[n]seriously. Seriously, now...[n]"
+   "en": "I beg ye, lad, I'm in earnest here. Take this[n]seriously, will ye? Seriously, now...[n]"
   },
   {
    "id": "000987",

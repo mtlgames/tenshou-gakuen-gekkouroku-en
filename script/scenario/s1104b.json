@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、それじゃあ、またね。[n]",
-   "en": "Yes, well then, see you again.[n]"
+   "en": "Well then, see you around.[n]"
   },
   {
    "id": "0003c1",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "急いでるなら仕方がないわね。[n]えぇ、それじゃあ、また。[n]",
-   "en": "If you're in a hurry, I suppose there's no[n]helping it. Yes, see you again, then.[n]"
+   "en": "If you're in a hurry, I suppose there's no[n]helping it. See you around, then.[n]"
   },
   {
    "id": "00051f",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ちょっと待ってね、[n]いま[r:1:ひも]紐を出すから・・・[n]",
-   "en": "Wait just a moment, I'll get out my string...[n]"
+   "en": "Just a moment while I get out my string...[n]"
   },
   {
    "id": "0006ac",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ちょっと待ってね、[n]いま出すから・・[n]",
-   "en": "Wait just a moment, I'll get them out...[n]"
+   "en": "Just a moment while I get out the cards...[n]"
   },
   {
    "id": "000a86",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]にあんな恥ずかしい[n]ヒミツがあっただなんて、[n]",
-   "en": "To think that [c:610500] had such[n]an embarrassing secret...[n]"
+   "en": "To think you had such an embarrassing[n]secret, [c:610500]...[n]"
   },
   {
    "id": "000cd1",

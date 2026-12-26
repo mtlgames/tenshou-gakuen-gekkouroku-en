@@ -6,420 +6,420 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "おかえりなさい、[c:610a00]。[n]",
-   "en": ""
+   "en": "Welcome home, [c:610a00]![n]"
   },
   {
    "id": "00004a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "一ヶ月ぶりかしら。[n]どう、検査のすすみ具合は？[n]",
-   "en": ""
+   "en": "It's been about a month, hasn't it? How are[n]the tests coming along?[n]"
   },
   {
    "id": "00008f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "交歓学生は一年延長になったけど[n]",
-   "en": ""
+   "en": "Your time as an exchange student has been[n]extended by a year,[n]"
   },
   {
    "id": "0000c5",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "希望するなら、半年で打ち切って[n]戻ってきても良いのよ。[n]",
-   "en": ""
+   "en": "but if you wish, you may cut it short after six[n]months and come back to us.[n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですね。卒業式を天照と月詠の[n]どちらでやるかという[n]",
-   "en": ""
+   "en": "That's right. Will you have your graduation[n]ceremony at Tenshou or at Tsukuyomi?[n]"
   },
   {
    "id": "00015f",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "大きな問題がありますからね。[n]",
-   "en": ""
+   "en": "That is a big question, after all.[n]"
   },
   {
    "id": "000193",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それが良いですよ、[c:610a00]。[n]ね、教官もそう思いますよね。[n]",
-   "en": ""
+   "en": "You should do that, [c:610a00]![n]Right? You think so too, don't you,[n]Instructor?[n]"
   },
   {
    "id": "0001e2",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それは、[c:610c00]の気持ち次第です。[n]",
-   "en": ""
+   "en": "Um, that depends on how[n][c:610c00] feels about it.[n]"
   },
   {
    "id": "00021a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ただ、希望があるようなら遠慮なく[n]言ってください。[n]",
-   "en": ""
+   "en": "But if there is something you'd like, please[n]don't hesitate to say so.[n]"
   },
   {
    "id": "000263",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "尽力しますから。[n]",
-   "en": ""
+   "en": "I'll do everything I can.[n]"
   },
   {
    "id": "00028b",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "せっかくの帰省です。[n]ゆっくりなされるとよろしいかと。[n]",
-   "en": ""
+   "en": "You have come all this way home. It would be[n]well to take your ease.[n]"
   },
   {
    "id": "0002d8",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そうね、執行部の仕事も今日は特に[n]ないし。[n]",
-   "en": ""
+   "en": "Yes, you should. There isn't any Committee[n]work in particular today, either.[n]"
   },
   {
    "id": "000319",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "えーーー！！南宮総代・・・[n]",
-   "en": ""
+   "en": "Whaaat!? President Nanguu...[n]"
   },
   {
    "id": "00034b",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "もしかして、[c:610a00]を[n]働かせる気だったんですか？[n]",
-   "en": ""
+   "en": "Don't tell me you were planning to put[n][c:610a00] to work?[n]"
   },
   {
    "id": "000392",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "その気アリアリですね。[n]",
-   "en": ""
+   "en": "She had every intention of it.[n]"
   },
   {
    "id": "0003c0",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "アリアリよ。[n]",
-   "en": ""
+   "en": "Every intention.[n]"
   },
   {
    "id": "0003e4",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "でも、やっぱり天照郷は[n]",
-   "en": ""
+   "en": "But, you know, when it comes to Tenshou[n]Village,[n]"
   },
   {
    "id": "000412",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "東京に比べると、遊ぶところとか[n]少ないですよね。[n]",
-   "en": ""
+   "en": "there really aren't many places to go and[n]have fun, compared to Tokyo, are there?[n]"
   },
   {
    "id": "000459",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[c:610a00]は、クラブとかに[n]行ったことあるんですか？[n]",
-   "en": ""
+   "en": "[c:610a00], have you ever been to,[n]like, a club?[n]"
   },
   {
    "id": "00049d",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "0004b9",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "うーん、そういうクラブじゃないと[n]思うけど・・・[n]",
-   "en": ""
+   "en": "Ummm, I don't think it's that kind of club...[n]"
   },
   {
    "id": "000500",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あら、[c:611200]じゃない。[n]戻ってらしたの？[n]",
-   "en": ""
+   "en": "Oh my, if it isn't [c:611200]. Have[n]you come home?[n]"
   },
   {
    "id": "00053f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "えぇ、今日、戻ってきて[n]２、３日は・・・[n]",
-   "en": ""
+   "en": "Yes, he got back today, and for the next two[n]or three days he's...[n]"
   },
   {
    "id": "00057e",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ちょうど良いわ。[n]",
-   "en": ""
+   "en": "How very convenient.[n]"
   },
   {
    "id": "0005a6",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]、少しお話があります。[n]お時間よろしいかしら？[n]",
-   "en": ""
+   "en": "[c:611200], there is something I[n]wish to discuss with you. Might I have a[n]moment?[n]"
   },
   {
    "id": "0005ee",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "え、なんですか？[n]どこか行くなら僕も一緒に・・・[n]",
-   "en": ""
+   "en": "Oh, what is it? If you're going somewhere, I'll[n]come too...[n]"
   },
   {
    "id": "000635",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あなたはよろしいですわ。[n]",
-   "en": ""
+   "en": "You will not be needed.[n]"
   },
   {
    "id": "000665",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "秘密の話ですので、[n]遠慮なさってください。[n]",
-   "en": ""
+   "en": "It is a private matter, so kindly stay behind.[n]"
   },
   {
    "id": "0006a6",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あぁ・・・そんなぁ。[n]",
-   "en": ""
+   "en": "Ohhh... That's meeean...[n]"
   },
   {
    "id": "0006d2",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "では、行きましょう、[c:611200]。[n]",
-   "en": ""
+   "en": "Well then, let us be going,[n][c:611200].[n]"
   },
   {
    "id": "000706",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ここなら他の人に聞かれることも[n]ありませんし、よろしいですわね。[n]",
-   "en": ""
+   "en": "No one will overhear us in this place. Yes,[n]this will do nicely.[n]"
   },
   {
    "id": "00075d",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]、はっきりお聞きします。[n]",
-   "en": ""
+   "en": "[c:611200], I shall ask you plainly.[n]"
   },
   {
    "id": "000790",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]は、東京で[n]若林と会うことも多いと思いますが・・[n]",
-   "en": ""
+   "en": "I imagine you often see Wakabayashi in[n]Tokyo, [c:611200]...[n]"
   },
   {
    "id": "0007da",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "その時に、何か言っていませんでした？[n]",
-   "en": ""
+   "en": "On those occasions, has he not said anything?[n]"
   },
   {
    "id": "000816",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "何って・・・その。[n]わたくしのことを何かとか・・・[n]",
-   "en": ""
+   "en": "About what? Well... that is... something about[n]me, perhaps...[n]"
   },
   {
    "id": "00085f",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "そろそろ結婚を考えているんだ[n]とか・・・[n]",
-   "en": ""
+   "en": "Or that he is thinking it is about time he got[n]married...[n]"
   },
   {
    "id": "00089e",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "最近は苦労して料理も覚えたんですよ。[n]それなのに、若林ときたら・・・[n]",
-   "en": ""
+   "en": "I have even gone to the trouble of learning to[n]cook of late. And yet that Wakabayashi...[n]"
   },
   {
    "id": "0008f9",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "そういうのは、どう思いますか？[n]",
-   "en": ""
+   "en": "What do you make of such behavior?[n]"
   },
   {
    "id": "00092f",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "そんなことはわかっていますわ。[n]",
-   "en": ""
+   "en": "I am quite aware of that.[n]"
   },
   {
    "id": "000965",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "しかし、そろそろケジメというか[n]はっきりさせるというか。[n]",
-   "en": ""
+   "en": "But surely it is time to do the proper thing, to[n]make matters clear, as it were.[n]"
   },
   {
    "id": "0009b4",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]、[n]今度機会があったら・・・[n]",
-   "en": ""
+   "en": "[c:611200], the next time you[n]have the opportunity...[n]"
   },
   {
    "id": "0009ea",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あら、[c:611200]は[n]若林の肩をもつのですか？[n]",
-   "en": ""
+   "en": "Oh? Do you mean to take Wakabayashi's side,[n][c:611200]?[n]"
   },
   {
    "id": "000a29",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "男はこれだから・・・[n]",
-   "en": ""
+   "en": "Honestly, this is why men are...[n]"
   },
   {
    "id": "000a55",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "よろしいですか、[c:611200]。[n]女性というものは・・・[n]",
-   "en": ""
+   "en": "Now listen well, [c:611200]. A[n]woman, you see...[n]"
   },
   {
    "id": "000a9c",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "そうですわね。[n]",
-   "en": ""
+   "en": "Quite so.[n]"
   },
   {
    "id": "000ac2",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あの男は、少々勇気が足りないのです。[n]",
-   "en": ""
+   "en": "That man is somewhat lacking in courage.[n]"
   },
   {
    "id": "000afe",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]、[n]今度機会があったら・・・[n]",
-   "en": ""
+   "en": "[c:611200], the next time you[n]have the opportunity...[n]"
   },
   {
    "id": "000b34",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あ、[c:610c00]。[n]ここにいたんですか？[n]",
-   "en": ""
+   "en": "Oh, [c:610c00]. So this is where[n]you were?[n]"
   },
   {
    "id": "000b6d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それに美沙紀さんも。[n]",
-   "en": ""
+   "en": "And Misaki-san, too.[n]"
   },
   {
    "id": "000b99",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "わ、若林！[n]なんですか？[n]",
-   "en": ""
+   "en": "W-Wakabayashi! What is it?[n]"
   },
   {
    "id": "000bc8",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いえ、せっかく[c:610c00]の[n]帰省なんで夕食でも一緒にと思って。[n]",
-   "en": ""
+   "en": "Oh, well, since [c:610c00] is home[n]for once, I thought we might all have dinner[n]together.[n]"
   },
   {
    "id": "000c19",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "お願いできますか？[n]",
-   "en": ""
+   "en": "Um, might I count on you for that?[n]"
   },
   {
    "id": "000c43",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "支度をですか？[n]",
-   "en": ""
+   "en": "To prepare it, you mean?[n]"
   },
   {
    "id": "000c69",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ダメですか？[n]",
-   "en": ""
+   "en": "Would that be a bother?[n]"
   },
   {
    "id": "000c8d",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "よろしいですわ。[n]せっかくですからね。[n]",
-   "en": ""
+   "en": "Very well. It is a special occasion, after all.[n]"
   },
   {
    "id": "000cca",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "良かった。[n]",
-   "en": ""
+   "en": "Oh, good.[n]"
   },
   {
    "id": "000cec",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ところで、[c:610c00]　[n]美沙紀さんと何を話していたんですか？[n]",
-   "en": ""
+   "en": "By the way, [c:610c00], what were[n]you and Misaki-san talking about?[n]"
   },
   {
    "id": "000d3b",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "さ、さぁ行きますわよ！[n]時間もありませんし！[n]",
-   "en": ""
+   "en": "C-Come, let us be off! There is no time to[n]lose![n]"
   },
   {
    "id": "000d7e",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "え、ちょっと待って・・・[n]",
-   "en": ""
+   "en": "Huh? Um, wait a moment...[n]"
   },
   {
    "id": "000dae",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "さぁさぁ、早く！[n]",
-   "en": ""
+   "en": "Come, come, quickly![n]"
   },
   {
    "id": "000e78",

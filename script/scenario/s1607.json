@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "そのこと自体がヒントだ。[n]",
-   "en": "That fact is itself the hint.[n]"
+   "en": "That alone is a hint.[n]"
   },
   {
    "id": "00044a",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "中は、外側よりも時間の流れが遅いか、[n]場合によっては流れが止まっている。[n]",
-   "en": "Inside, time flows slower than outside. In[n]some cases, it has stopped.[n]"
+   "en": "Inside, time flows slower than outside. It may[n]even have stopped.[n]"
   },
   {
    "id": "0005b1",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "外側から見ると、その陣が長期間[n]構築され続けていることになる。[n]",
-   "en": "Seen from the outside, that formation goes on[n]being built for a long period.[n]"
+   "en": "Seen from the outside, that formation stays[n]up for a long period.[n]"
   },
   {
    "id": "000665",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "助かる。それで、解析と術の解除には[n]どのぐらいかかる？[n]",
-   "en": "That would be a great help. How long will the[n]analysis and the undoing of the spell take?[n]"
+   "en": "That would be a great help. How long will it[n]take to analyze it and undo the spell?[n]"
   },
   {
    "id": "00080a",
@@ -276,7 +276,7 @@
    "id": "000fbd",
    "kind": "caption",
    "jp": "月詠学院　西棟",
-   "en": "Tsukuyomi - West"
+   "en": "Academy West Wing"
   }
  ]
 }

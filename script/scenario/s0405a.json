@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あたしは[r:5:いちのせかづき]一之瀬伽月！[n]この[r:3:きくみやどう]菊宮堂の代理店長兼店員。[n]",
-   "en": "I'm Kazuki Ichinose! Acting manager and[n]shop staff at Kikumiya-dou here![n]"
+   "en": "I'm Kazuki Ichinose! Acting manager and[n]clerk here at Kikumiya-dou![n]"
   },
   {
    "id": "000188",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "さ、入って！入って！[n][c:600100]くんに、そっちの子も！[n]",
-   "en": "C'mon, get in here! Get in here! You too,[n][c:600100]-kun, and your friend there![n]"
+   "en": "C'mon, get in here! Get in here![n][c:600100]-kun, and you over there too![n]"
   },
   {
    "id": "00033d",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そっか。結奈に会ったんだ。[n]",
-   "en": "Oh, so you met Yuina.[n]"
+   "en": "Oh, so you went to see Yuina.[n]"
   },
   {
    "id": "000419",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えぇ、むしろおれらが喜んで[n]遊びにいきますよ。[n]",
-   "en": "Sure thing! I mean, we'd be super happy to go[n]hang out with her.[n]"
+   "en": "Sure thing! Heck, we're the ones who'd be[n]happy to go hang out with her.[n]"
   },
   {
    "id": "0004e6",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そういえば、[n]まだ結奈には会ってないんだよね？[n]",
-   "en": "Hey, that reminds me. You haven't met Yuina[n]yet, have you?[n]"
+   "en": "Hey, that reminds me. You haven't been to[n]see Yuina yet, have you?[n]"
   },
   {
    "id": "000568",

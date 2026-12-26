@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "参考までに、お前が欲しいものも[n]聞いていいか。[n]",
-   "en": "Just for reference, mind if I ask what you'd[n]want?[n]"
+   "en": "Just outta curiosity, mind if I ask what you'd[n]want?[n]"
   },
   {
    "id": "0001a7",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "いいえ、マニアックな出版社から[n]出てる書籍です。[n]",
-   "en": "No, sir, it's a regular book, from a publisher[n]for real enthusiasts.[n]"
+   "en": "No, sir, it's a regular book! Just from a really[n]niche publisher.[n]"
   },
   {
    "id": "0002ff",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーーん。千川集湖、ね。[n]一応、参考までに覚えとくわ。[n]",
-   "en": "Hmmm. Senkawa Shuuko, huh? I'll keep it in[n]mind. Y'know, just for reference.[n]"
+   "en": "Hmmm. Senkawa Shuuko, huh? I'll keep it in[n]mind. Y'know, just in case.[n]"
   },
   {
    "id": "000391",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっか。[n]忍術書をご所望だったな。[n]",
-   "en": "Gotcha. He was after that book of ninja arts,[n]right?[n]"
+   "en": "Gotcha. The gentleman desired a book of[n]ninja arts, right?[n]"
   },
   {
    "id": "000427",

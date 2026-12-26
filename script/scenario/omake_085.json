@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあじゃあ、このアストロツアーって[n]の行こうよ。[n]",
-   "en": "Then, then, let's go on this Astro Tour thing![n]"
+   "en": "Ooh, then let's go on this Astro Tour thing![n]"
   },
   {
    "id": "000465",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "やっぱりテーマパークは[n]ジェットコースター乗らないとね。[n]",
-   "en": "It's just not a theme park without a roller[n]coaster, you know.[n]"
+   "en": "When you're at a theme park, you've just got[n]to ride a roller coaster, you know![n]"
   },
   {
    "id": "0004b4",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "当たる！当たる！[n]",
-   "en": "We'll hit it! We'll hit it![n]"
+   "en": "We're going to hit! We're going to hit![n]"
   },
   {
    "id": "00059b",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、そういうのダメ？[n]",
-   "en": "Do you not like this sort of thing,[n][c:610f00]?[n]"
+   "en": "Is that kind of ride a bit much for you,[n][c:610f00]?[n]"
   },
   {
    "id": "000bfe",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "しつこいな。[n]本当だ。[n]",
-   "en": "You are being persistent. Yes, really.[n]"
+   "en": "Must you keep asking? Yes, really.[n]"
   },
   {
    "id": "0010a2",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "と、止めてぇ・・・・・[n]",
-   "en": "S-Somebody, stop it...[n]"
+   "en": "S-Somebody make it stooop...[n]"
   },
   {
    "id": "0014b6",
@@ -727,7 +727,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "た、たすけてぇ・・・・[n]",
-   "en": "H-Help me...[n]"
+   "en": "H-Heeelp me...[n]"
   },
   {
    "id": "0016ae",
@@ -755,7 +755,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おーい・・・[c:610200]・・・[n]",
-   "en": "Excuse me... [c:610200]...[n]"
+   "en": "Heeey... [c:610200]...[n]"
   },
   {
    "id": "001777",
@@ -790,14 +790,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、何度乗ってもコーフンするなぁ。[n]たまらない。[n]",
-   "en": "Mmm, it's a thrill every single time. I can[n]hardly stand it![n]"
+   "en": "Mmm, it's a thrill every single time. I just[n]can't get enough![n]"
   },
   {
    "id": "0018a5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕もたまらないよ・・・・[n]",
-   "en": "I can hardly stand it either...[n]"
+   "en": "I have had more than enough...[n]"
   },
   {
    "id": "0018d5",
@@ -860,7 +860,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、何度乗ってもコーフンするなぁ。[n]たまらない。[n]",
-   "en": "Mmm, it's a thrill every single time. I can[n]hardly stand it![n]"
+   "en": "Mmm, it's a thrill every single time. I just[n]can't get enough![n]"
   },
   {
    "id": "001ad0",
@@ -874,7 +874,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "こうなったら、ギネスに挑戦かなぁ。[n]ね、ミッチー、[c:610600]。[n]",
-   "en": "At this point, maybe we should go for a[n]Guinness record! Right, Mitchy?[n][c:610600]?[n]"
+   "en": "At this point, maybe we should go for a[n]Guinness World Record! Right, Mitchy?[n][c:610600]?[n]"
   },
   {
    "id": "001b4b",
@@ -964,13 +964,13 @@
    "id": "001e3b",
    "kind": "choice",
    "jp": "ジェットコースター・由紀",
-   "en": ""
+   "en": "Roller Coaster: Yuki"
   },
   {
    "id": "001e5e",
    "kind": "choice",
    "jp": "ジェットコースター・館脇と光",
-   "en": ""
+   "en": "Roller Coaster: Tatewaki and Hikaru"
   }
  ]
 }

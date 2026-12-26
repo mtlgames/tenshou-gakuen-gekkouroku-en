@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、仲良くトイレへ行って[n]愛を確かめてきたようね。[n]",
-   "en": "Oh my, so you two went off to the bathroom[n]hand in hand to make sure of your love.[n]"
+   "en": "Oh my, so you two went off to the bathroom[n]together to reaffirm your love.[n]"
   },
   {
    "id": "00010e",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "当たり前だ！[n]女の子が『ション』なんて言うな！[n]",
-   "en": "Of course it is! Girls aren't supposed to say[n]\"leak\"![n]"
+   "en": "Of course it is! Girls aren't supposed to say[n]'taking a leak'![n]"
   },
   {
    "id": "000230",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "美沙紀の手足となって働いとくで。[n]ワカの代わりにな。[n]",
-   "en": "I'm gonna be Misaki's arms and legs. Fillin' in[n]for Waka, see.[n]"
+   "en": "I'm gonna be at Misaki's beck and call. Fillin'[n]in for Waka, see.[n]"
   },
   {
    "id": "000484",
@@ -174,14 +174,14 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "全員の武運と無事を祈っておりますわ。[n]",
-   "en": "I pray for the fortune in battle and the safety[n]of each and every one of you.[n]"
+   "en": "I shall pray for the safety of each and every[n]one of you, and that fortune may favor you in[n]battle.[n]"
   },
   {
    "id": "00061d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "これは心強い。[n]さーて、いくぜ野郎ども・・じゃないな[n]",
-   "en": "Well, that's encouraging. All right, let's move[n]out, you mugs... No, that's not it.[n]"
+   "en": "Well, that's encouraging. All right, let's move[n]out, men... No, that's not it.[n]"
   },
   {
    "id": "000668",
@@ -209,14 +209,14 @@
    "kind": "dlg",
    "speaker": "oot",
    "jp": "今、摂理乱るる時…己が魂を解き放ち、[n]古の盟約を果たさん[n]",
-   "en": "Now, when the order of the world is in[n]disarray... unbind your souls and fulfill the[n]ancient covenant.[n]"
+   "en": "Now, as the order of the world falls into[n]disarray... I unbind my soul, to fulfill the[n]ancient covenant.[n]"
   },
   {
    "id": "00076c",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "その破魔の力を持ちて、[n]全ての邪を祓いたまえ！[n]",
-   "en": "With your evil-breaking power, exorcise all[n]that is wicked![n]"
+   "en": "By your power to shatter evil, exorcise all[n]that is wicked![n]"
   },
   {
    "id": "0007b1",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "南宮先輩、正路の前に姿はありませんが[n]天魔の気配が大量にあります。[n]",
-   "en": "Nanguu-senpai! There's nobody to be seen at[n]the main route, but I can sense loads and[n]loads of tenma![n]"
+   "en": "Nanguu-senpai! There's nobody in sight in[n]front of the main route, but I can sense loads[n]and loads of tenma![n]"
   },
   {
    "id": "000aae",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なら、ここから別行動としよう。[n]裏路が本命になるようだな。[n]",
-   "en": "Then we split up from here. Looks like the[n]back route's going to be the real attack.[n]"
+   "en": "Then we split up here. Looks like the back[n]route's where we'll make our real push.[n]"
   },
   {
    "id": "000b37",

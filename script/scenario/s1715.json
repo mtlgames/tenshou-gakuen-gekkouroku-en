@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
+   "en": "I know we're on watch, but when there's this[n]much nothing going on, it makes you sleeepy.[n]"
   },
   {
    "id": "0000a9",
@@ -118,14 +118,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そこまで、がんばらなくてもいいけど。[n]じゃあね！[n]",
-   "en": "You don't have to do your best that hard! See[n]ya![n]"
+   "en": "You don't have to try THAT hard! See ya![n]"
   },
   {
    "id": "000428",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "難敵だな。[n]いえ、[r:2:とも]強敵と言うべきかもしれない。[n]",
-   "en": "A formidable foe. No... perhaps one ought to[n]call her a worthy rival, and thus a friend.[n]"
+   "en": "A formidable foe. No... perhaps I ought to say,[n]a foe worthy of the name of friend.[n]"
   },
   {
    "id": "000478",
@@ -146,14 +146,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "こうして、一緒に夕陽を見ていると[n]思い出す。[n]",
-   "en": "Watching the setting sun together like this, I[n]am reminded.[n]"
+   "en": "Watching the setting sun together like this, I[n]am reminded...[n]"
   },
   {
    "id": "000551",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "幼い頃いっしょに遊んだ藍碧台で見た[n]夕焼けのことを。[n]",
-   "en": "Of the sunset we saw at Ranpeki Heights,[n]where we played together as children.[n]"
+   "en": "...of the sunset we saw at Ranpeki Heights,[n]where we played together as children.[n]"
   },
   {
    "id": "00059c",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "命のやり取りのある戦いに巻き込まれ[n]今はその存在を鬼王に狙われている。[n]",
-   "en": "...you were swept up in battles of life and[n]death, and now a Demon King is after your[n]very being.[n]"
+   "en": "...you were swept up in battles of life and[n]death, and now it is you yourself a Demon[n]King is after.[n]"
   },
   {
    "id": "000950",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたしは、ただ一陣の風となり[n]ただ一振りの刃となり、戦いましょう。[n]",
-   "en": "...then I shall fight as nothing but a gust of[n]wind, nothing but a single blade.[n]"
+   "en": "...I shall become but a gust of wind, but a[n]single blade, and fight.[n]"
   },
   {
    "id": "000c7c",
@@ -412,14 +412,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "[c:610b00]であれば、[n]わたしの心の曇りとともに[n]",
-   "en": "I had thought that you,[n][c:610b00], might clear away[n]every cloud...[n]"
+   "en": "I had thought that you,[n][c:610b00], might sweep away[n]every cloud...[n]"
   },
   {
    "id": "000f44",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "全て晴らしてもらえるかと思って[n]いたが。[n]",
-   "en": "...the ones over my heart among them.[n]"
+   "en": "...along with the one that hangs over my[n]heart.[n]"
   },
   {
    "id": "000f83",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたしは、ただ一陣の風となり[n]ただ一振りの刃となり、戦いましょう。[n]",
-   "en": "...then I shall fight as nothing but a gust of[n]wind, nothing but a single blade.[n]"
+   "en": "...I shall become but a gust of wind, but a[n]single blade, and fight.[n]"
   },
   {
    "id": "001085",

@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、あの、その、[n]変な意味じゃなくて、[n]",
-   "en": "Oh, um, I mean, I'm not asking in a weird[n]way,[n]"
+   "en": "Oh, um, n-not that I mean anything weird by[n]it,[n]"
   },
   {
    "id": "00018f",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、付き合ってたの！？[n]",
-   "en": "Huh? You two were going out!?[n]"
+   "en": "Huh? You two are a couple!?[n]"
   },
   {
    "id": "000320",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え・・・冗談？[n]手品教えてもらっただけ？[n]",
-   "en": "Huh...? You're joking? She was only showing[n]you magic tricks?[n]"
+   "en": "Huh...? You're joking? She was just teaching[n]you magic tricks?[n]"
   },
   {
    "id": "000a28",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・そう。[n]",
-   "en": "......Oh.[n]"
+   "en": "...Oh.[n]"
   },
   {
    "id": "000c3d",

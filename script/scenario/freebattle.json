@@ -6,146 +6,146 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "ごめんね。[n]その階には、まだいけないの。[n]",
-   "en": ""
+   "en": "I'm sorry. You can't go to that floor yet.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "また来てくれる？[n]",
-   "en": ""
+   "en": "Will you come and see me again?[n]"
   },
   {
    "id": "000104",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "00011b",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000132",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000149",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000160",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000177",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "00018e",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "0001a5",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "0001bc",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "0001d3",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "0001ea",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000201",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000218",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "00022f",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000246",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "00025d",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "000274",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "00028b",
    "kind": "caption",
    "jp": "赤坂神社内（行）",
-   "en": ""
+   "en": "Akasaka Shrine"
   },
   {
    "id": "0002e2",
    "kind": "dlg",
    "jp": "修行する階を選んでください[n]なお、×ボタンでやめることができます[n]",
-   "en": ""
+   "en": "Please choose a floor to train on. You can[n]quit with the × button.[n]"
   },
   {
    "id": "00154b",
    "kind": "dlg",
    "jp": "行をやめますか？[n]",
-   "en": ""
+   "en": "Stop training?[n]"
   },
   {
    "id": "001561",
    "kind": "choice",
    "jp": "やめる",
-   "en": ""
+   "en": "Stop"
   },
   {
    "id": "00156d",
    "kind": "choice",
    "jp": "続ける",
-   "en": ""
+   "en": "Continue"
   }
  ]
 }

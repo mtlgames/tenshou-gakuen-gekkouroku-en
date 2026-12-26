@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、お主らか。[n]",
-   "en": "Oho, it's you lads.[n]"
+   "en": "Oho, it's ye lads.[n]"
   },
   {
    "id": "000042",
@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "んん？[n]なんじゃ、お主ら・・・[n]",
-   "en": "Hmm? What's this? You lads are...[n]"
+   "en": "Hmm? What's this? Ye lads are...[n]"
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・・いや、お前は・・・[n]",
-   "en": "...No, wait, you are...[n]"
+   "en": "...No, wait, ye are...[n]"
   },
   {
    "id": "000192",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・で、お主は・・・[n]",
-   "en": "...And you, lad, would be...[n]"
+   "en": "...And ye, lad, would be...[n]"
   },
   {
    "id": "000346",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主もでかくなったなあ！[n]",
-   "en": "You've grown big too, lad![n]"
+   "en": "Ye've grown big too, lad![n]"
   },
   {
    "id": "0003cb",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "まぁ良い。ではしばらくぶりに[n]鍛えてやるとしよう。[n]",
-   "en": "Ah, never mind. It's been a good while, so[n]let's give ye a proper training![n]"
+   "en": "Ah, never mind. It's been a good while, so[n]let's put ye through your paces![n]"
   },
   {
    "id": "00051a",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いい汗というか、[n]暑苦しい汗というか……[n]",
-   "en": "I dunno about good. More like hot and[n]sticky...[n]"
+   "en": "I dunno about \"good.\" That was one[n]smothering kinda sweat...[n]"
   },
   {
    "id": "0005b8",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ワシもたまに顔を出しておる。[n]お主らも訪ねてやれ。[n]",
-   "en": "I look in on her now and then myself. You[n]lads go and pay her a visit too.[n]"
+   "en": "I look in on her now and then myself. Ye lads[n]go and pay her a visit too.[n]"
   },
   {
    "id": "0007a0",

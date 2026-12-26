@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "き・・気が付いた、気が付いたんだね！[n][c:610f00]！！[n]",
-   "en": "Y-You're awake... You're awake, aren't you![n][c:610f00]!![n]"
+   "en": "Y-You're awake... You're really awake![n][c:610f00]!![n]"
   },
   {
    "id": "000106",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "non",
    "jp": "・・・ふざけるな・・・・[n]こんなことは許さない・・・・[n]",
-   "en": "...Don't give me that... I won't allow this...[n]"
+   "en": "...Don't you dare... I won't allow this...[n]"
   },
   {
    "id": "0005a0",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よかったぁ、目を覚ましてくれたよ！！[n]",
-   "en": "Yaaay, you woke up! You really woke up!![n]"
+   "en": "I'm so glaaad! You woke up! You really woke[n]up!![n]"
   },
   {
    "id": "0008a8",
@@ -293,14 +293,14 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]・・・[n]戻ってきてくれたんですね。[n]",
-   "en": "[c:610800]... You came back to us.[n]"
+   "en": "[c:610800]... You came back to[n]me.[n]"
   },
   {
    "id": "0009bb",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "うれしいです・・・[n]ちゃんと戻ってきてくれたんですね、[n]",
-   "en": "I am so happy... You really did come back to[n]us.[n]"
+   "en": "I am so happy... You really did come back to[n]me.[n]"
   },
   {
    "id": "000a08",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "やっと、目を覚ましたのね。[n]いい加減にしてよ、人に心配かけて。[n]",
-   "en": "Awake at last, I see. That is quite enough out[n]of you, worrying people so.[n]"
+   "en": "Awake at last, I see. Really, enough is enough.[n]Do you know how worried I was?[n]"
   },
   {
    "id": "000b3a",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "non",
    "jp": "・・・こんなのはゴメンだぜ・・・・[n]",
-   "en": "...This is the last thing I need...[n]"
+   "en": "...Don't you do this to me...[n]"
   },
   {
    "id": "000f00",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "目を・・・[c:610c00]！[n]",
-   "en": "Your eyes... [c:610c00]![n]"
+   "en": "Open your eyes... [c:610c00]![n]"
   },
   {
    "id": "00106c",
@@ -657,7 +657,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ボンクラ三人組って・・・[n]鬼王まで倒したのにまだ・・・[n]",
-   "en": "The Knucklehead Trio... We went as far as to[n]defeat the Demon King, and still...[n]"
+   "en": "The Knucklehead Trio... Even after we[n]defeated the Demon King, we are still...[n]"
   },
   {
    "id": "0015d0",
@@ -741,14 +741,14 @@
    "kind": "dlg",
    "speaker": "non",
    "jp": "・・だめですぅ、[c:611700]・・・[n]",
-   "en": "...You mustn'ttt, [c:611700]...[n]"
+   "en": "...You mustn't do thiiis,[n][c:611700]...[n]"
   },
   {
    "id": "00186c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "目を開けてくださぁい、[c:611700]！[n]",
-   "en": "Please open your eyesss,[n][c:611700]![n]"
+   "en": "Pleeease open your eyes,[n][c:611700]![n]"
   },
   {
    "id": "0018a2",
@@ -909,7 +909,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだか妙な顔してるが・・・[n]頭でも打ったか？[n]",
-   "en": "You've got kinda a weird look on your face...[n]Did you hit your head or something?[n]"
+   "en": "You're making kind of a weird face... Did you[n]hit your head or something?[n]"
   },
   {
    "id": "001dc3",
@@ -923,14 +923,14 @@
    "kind": "dlg",
    "speaker": "non",
    "jp": "・・・・・・目を・・・・[n]",
-   "en": "...Your eyes...[n]"
+   "en": "...Open your...[n]"
   },
   {
    "id": "001e25",
    "kind": "dlg",
    "speaker": "non",
    "jp": "・・・目をお開けに・・・・・[n]・・・なってください・・・・[n]",
-   "en": "...Please... ...open your eyes...[n]"
+   "en": "...Please... open your eyes...[n]"
   },
   {
    "id": "001e76",
@@ -1007,7 +1007,7 @@
    "kind": "dlg",
    "speaker": "non",
    "jp": "・・目を・・・[n]・・・[c:611600]・・！[n]",
-   "en": "...Your eyes... ...[c:611600]...![n]"
+   "en": "...Open your eyes... [c:611600]...![n]"
   },
   {
    "id": "0020fd",
@@ -1028,7 +1028,7 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あぁ、良かった・・[n]心配しました、心の底から・・[n]",
-   "en": "Ah, thank goodness... I was so worried, from[n]the very bottom of my heart...[n]"
+   "en": "Ah, thank goodness... I was worried from the[n]bottom of my heart...[n]"
   },
   {
    "id": "0021b3",
@@ -1055,13 +1055,13 @@
    "id": "0022e0",
    "kind": "choice",
    "jp": "「昴生の声が聞こえる」を選んだ",
-   "en": ""
+   "en": "Chose \"I hear Kousei's voice\""
   },
   {
    "id": "002309",
    "kind": "choice",
    "jp": "「操の声が聞こえる」を選んだ",
-   "en": ""
+   "en": "Chose \"I hear Misao's voice\""
   }
  ]
 }

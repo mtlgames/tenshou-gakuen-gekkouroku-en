@@ -272,21 +272,21 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーーい、それじゃあみなさん、[n]ちゃんと種目を決めてきましたねーー[n]",
-   "en": "Okaaay, has everyone picked their event like[n]good little studentsss?[n]"
+   "en": "Okaaay, has everyone picked their event like[n]good little stuuudents?[n]"
   },
   {
    "id": "000947",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それじゃあ用紙を集めまーーす。[n]",
-   "en": "Then Teacher's going to collect your formsss.[n]"
+   "en": "Then Teacher's going to collect your fooorms.[n]"
   },
   {
    "id": "00097d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "集めおわったら、みなさんの希望とーー[n]わたしの希望を合わせた上でーー[n]",
-   "en": "Once they're all in, we'll take what you want,[n]and what Teacher wantsss,[n]"
+   "en": "Once they're all in, we'll take what you want,[n]and what Teacher waaants,[n]"
   },
   {
    "id": "0009d8",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたしが、それぞれの種目に[n]出てほしい人でーす。[n]",
-   "en": "It means the people Teacher wants to see in[n]each eventtt.[n]"
+   "en": "It means the people Teacher wants to see in[n]each eveeent.[n]"
   },
   {
    "id": "000a96",
@@ -321,28 +321,28 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みなさんの希望とーわたしの希望とー[n]わたしの一人あみだくじによって、[n]",
-   "en": "And so, thanks to what you want, what[n]Teacher wants, and Teacher's own[n]one-woman lottery,[n]"
+   "en": "And so, thanks to what you want, what[n]Teacher wants, and the ladder lottery[n]Teacher drew all by herself,[n]"
   },
   {
    "id": "000b21",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "無事に各種目に出る人が決まりましたー[n]",
-   "en": "we've safely decided who's in every eventtt![n]"
+   "en": "we've finally got somebody for every single[n]eveeent![n]"
   },
   {
    "id": "000b5d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "発表しまーす。[n]",
-   "en": "Here come the resultsss.[n]"
+   "en": "Here come the resuuults.[n]"
   },
   {
    "id": "000b83",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "一人あみだくじ・・・[n]",
-   "en": "A one-woman lottery...[n]"
+   "en": "A ladder lottery, all by herself...[n]"
   },
   {
    "id": "000baf",
@@ -426,7 +426,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "文句はあみだくじの神さまに[n]言ってくださーい。[n]",
-   "en": "Please take any complaints to the god of[n]lotteriesss.[n]"
+   "en": "Please take any complaints to the god of[n]ladder lotterieees.[n]"
   },
   {
    "id": "000e6c",
@@ -692,7 +692,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "文句はあみだくじの神さまに[n]言ってくださーい。[n]",
-   "en": "Please take any complaints to the god of[n]lotteriesss.[n]"
+   "en": "Please take any complaints to the god of[n]ladder lotterieees.[n]"
   },
   {
    "id": "001719",
@@ -909,7 +909,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "文句はあみだくじの神さまに[n]言ってくださーい。[n]",
-   "en": "Please take any complaints to the god of[n]lotteriesss.[n]"
+   "en": "Please take any complaints to the god of[n]ladder lotterieees.[n]"
   },
   {
    "id": "001e53",

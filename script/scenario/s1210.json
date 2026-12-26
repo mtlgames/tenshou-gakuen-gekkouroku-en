@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "『聖なる闇にささやくものの侵入』[n]を上映する！[n]",
-   "en": "...I give you \"Invasion of the Whisperer in[n]Holy Darkness\"![n]"
+   "en": "...I give you 'Invasion of the Whisperer in[n]Holy Darkness'![n]"
   },
   {
    "id": "000165",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "“くわれて、たまるか。[n]うおー”[n]",
-   "en": "\"Like hell. You'll eat me. Uooh.\"[n]"
+   "en": "\"I won't. Be eaten. Uooh.\"[n]"
   },
   {
    "id": "001393",
@@ -713,7 +713,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "おまえらの、なまえは、[n]かにざぶろうと、かにこ。[n]",
-   "en": "Your names. Are Kanizaburou. And Kaniko.[n]"
+   "en": "Your names. Are Kanizaburou. And Kaniko.[n]Kani. As in. Crab.[n]"
   },
   {
    "id": "00167c",
@@ -755,7 +755,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "くわれて、たまるか。[n]うおー[n]",
-   "en": "Like hell. You'll eat me. Uooh.[n]"
+   "en": "I won't. Be eaten. Uooh.[n]"
   },
   {
    "id": "0017e9",
@@ -832,7 +832,7 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "お前らの名前は蟹三郎と蟹子。[n]おれを襲ったのはカニ星人。[n]",
-   "en": "You guys are called Kanizaburou and Kaniko.[n]And it was a Crab Alien that attacked me.[n]"
+   "en": "Your names are Kanizaburou and Kaniko.[n]\"Kani,\" as in \"crab.\" And it was a Crab Alien[n]that attacked me.[n]"
   },
   {
    "id": "001a91",
@@ -1021,7 +1021,7 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことなら[n]なんでもお見通しよ。[n]",
-   "en": "I can see right through you, whatever it is.[n]"
+   "en": "When it comes to you, nothing escapes me.[n]"
   },
   {
    "id": "0020c4",
@@ -1063,7 +1063,7 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "お見通しだもん。[n]",
-   "en": "I see right through you.[n]"
+   "en": "Nothing escapes me, after all.[n]"
   },
   {
    "id": "0021cb",
@@ -1105,7 +1105,7 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことなら[n]なんでもお見通しだよ！[n]",
-   "en": "I can see right through you, no matter what![n]"
+   "en": "When it comes to you, nothing EVER escapes[n]me![n]"
   },
   {
    "id": "0022c1",
@@ -1140,7 +1140,7 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "よく気づいたねっ！！[n]",
-   "en": "Way to notice, huh!![n]"
+   "en": "Wow, you figured it out!![n]"
   },
   {
    "id": "0023d4",
@@ -1154,7 +1154,7 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことは[n]なんでもお見通しだよー[n]",
-   "en": "I see right through yooou, no matter whaaat.[n]"
+   "en": "When it comes to yooou, nothing escapes[n]meee.[n]"
   },
   {
    "id": "00244f",

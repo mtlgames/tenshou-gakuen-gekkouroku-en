@@ -827,7 +827,7 @@
    "id": "0dfaa8",
    "kind": "menu",
    "jp": "お持ちの朱砂の欠片とアイテムを[n]交換することができます",
-   "en": "You can exchange your Cinnabar Shards[n]for items."
+   "en": "You can trade your Cinnabar Shards for items."
   },
   {
    "id": "0dfae0",
@@ -1613,7 +1613,7 @@
    "id": "0e25e8",
    "kind": "menu",
    "jp": "%d　　%s",
-   "en": "%d  %s"
+   "en": "%d %s"
   },
   {
    "id": "0e2670",

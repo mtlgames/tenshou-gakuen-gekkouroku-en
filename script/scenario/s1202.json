@@ -27,14 +27,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえ、わりと良い男だから[n]声かける役な。[n]",
-   "en": "...and you're kinda good-looking, so you do[n]the talking to 'em part.[n]"
+   "en": "...and you're kinda good-looking, so you're[n]the one who goes up and talks to 'em.[n]"
   },
   {
    "id": "000139",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んで、このサインが[n]『あきらめて次へ』で・・・[n]",
-   "en": "Then this signal here means \"give up, on to[n]the next\"...[n]"
+   "en": "Then this signal here means 'Give up, on to[n]the next'...[n]"
   },
   {
    "id": "00017e",
@@ -153,14 +153,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "モテない君が一人じゃかわいそうだから[n]ボランティアね。[n]",
-   "en": "It'd be sad if a guy with no luck like you had[n]to go alone, so I'm volunteering.[n]"
+   "en": "I'd feel sorry for a dateless guy like you going[n]alone, so call it charity.[n]"
   },
   {
    "id": "000571",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いい、ボランティアよ。ボランティア。[n]",
-   "en": "Got it? It's volunteer work. Volunteer work.[n]"
+   "en": "Got it? It's charity. Charity.[n]"
   },
   {
    "id": "0005ad",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え、本当ですか？[n]一緒に見て回ってくれるんですか？[n]",
-   "en": "Oh, really? You will look around together[n]with me?[n]"
+   "en": "Oh, really? You will look around with me?[n]"
   },
   {
    "id": "00080a",

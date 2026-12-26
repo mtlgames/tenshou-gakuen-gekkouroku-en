@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "だからね、せめて出来ることは全てして[n]あげたいからね。[n]",
-   "en": "So I want to do everything for you that I[n]possibly can, at the very least.[n]"
+   "en": "So the least I can do is give you all the help I[n]possibly can.[n]"
   },
   {
    "id": "000144",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "魔を斬り、鬼を斬る。月詠の姿を映した[n]ともいえる凶剣『[r:2:ほくしん]北辰　[r:2:はぐん]破軍』。[n]",
-   "en": "It cuts down tenma and demons alike. A[n]baleful sword, you might say the very image[n]of Tsukuyomi: \"Hokushin Hagun\".[n]"
+   "en": "It cuts down tenma and demons alike: the[n]baleful blade 'Hokushin Hagun'. You might[n]call it the very image of Tsukuyomi.[n]"
   },
   {
    "id": "00031a",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "だけど、その心に歪みあれば人に敵する[n]剣にもなりうる。[n]",
-   "en": "But if there's anything twisted in that heart,[n]it can turn into a sword that is an enemy to[n]people.[n]"
+   "en": "But if there's anything twisted in that heart,[n]the sword can turn against humanity itself.[n]"
   },
   {
    "id": "0003f4",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・ですが、おれは・・・[n]",
-   "en": "......But I'm...[n]"
+   "en": "...But I'm...[n]"
   },
   {
    "id": "000486",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "これは・・・『[r:3:うずめ]宇受売』[n]",
-   "en": "This is... \"Uzume\".[n]"
+   "en": "This is... 'Uzume'.[n]"
   },
   {
    "id": "000dc9",

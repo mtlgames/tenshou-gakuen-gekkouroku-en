@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]も場が読めないよなー、[n]ほんと。[n]",
-   "en": "Man, [c:610100], you seriously[n]can't read the room.[n]"
+   "en": "Man, [c:610100], you can't read[n]the room either, can you?[n]"
   },
   {
    "id": "000745",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "yui",
    "jp": "え・・・・・・？[n]",
-   "en": "Oh......?[n]"
+   "en": "Oh...?[n]"
   },
   {
    "id": "000b59",
@@ -510,7 +510,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "御神教官は鎮守人の後方支援で、[n]ニッポン中を飛び回ってます。[n]",
-   "en": "Instructor Mikami does rear support for the[n]shizumori, so he's flying all over Japan.[n]"
+   "en": "Instructor Mikami runs backup for the[n]shizumori, so he's flying all over Japan.[n]"
   },
   {
    "id": "0010e5",
@@ -566,7 +566,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "神祇庁でばりばり仕事してますよ。[n]かっこいいっすよねー、あの人。[n]",
-   "en": "She's kicking butt over at the Divine Affairs[n]Agency. Man, she's so cool.[n]"
+   "en": "She's kicking butt over at the Divine Affairs[n]Agency. She's sooo cool, don'tcha think,[n]ma'am?[n]"
   },
   {
    "id": "0012ee",
@@ -699,14 +699,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それって、さっきの謹慎中ってのと…[n]",
-   "en": "Does that have to do with what she said,[n]about being under house arrest...?[n]"
+   "en": "Does that have to do with what she said,[n]about being confined to her home...?[n]"
   },
   {
    "id": "00170a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あぁ、[c:610c00]は彼女とも[n]初対面だから知らないだろうが、[n]",
-   "en": "Ah, [c:610c00] has only just met[n]her too, so this will be new to you.[n]"
+   "en": "Ah, [c:610c00], you've only just[n]met her too, so this will be new to you.[n]"
   },
   {
    "id": "001757",
@@ -797,7 +797,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "今の彼女は、その九条宗家から謹慎、[n]いや軟禁状態にある。[n]",
-   "en": "That same Kujou main house now has her[n]under house arrest. No, she's practically a[n]prisoner.[n]"
+   "en": "That same Kujou main house now has her[n]confined to her home. No, it's outright house[n]arrest.[n]"
   },
   {
    "id": "001b05",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そして、血縁の問題で彼女は[n]宗家から追いつめられているみたいだ。[n]",
-   "en": "And it seems the main house is putting her[n]under pressure over a matter of bloodline.[n]"
+   "en": "And over a matter of blood, it seems, the[n]main house has her backed into a corner.[n]"
   },
   {
    "id": "001bc8",

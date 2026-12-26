@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふっふーん。光ちゃん、大活躍！[n]ね、ね、そうだよねミッチー！[n]",
-   "en": "Heh-heeen! Hikaru-chan saves the day![n]Right? Right, Mitchy?[n]"
+   "en": "Heh-hehhh! Hikaru-chan saves the day![n]Right? Right, Mitchy?[n]"
   },
   {
    "id": "0000b1",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よし！ほめられたぞ！[n]",
-   "en": "Yesss! He praised me![n]"
+   "en": "Yesss! He said good job![n]"
   },
   {
    "id": "000116",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "おやおや、確かきみたちは[n]あの時の子供たちだね。[n]",
-   "en": "My, my. Aren't you the children from the[n]other day?[n]"
+   "en": "My, my. Aren't you those children I met that[n]time?[n]"
   },
   {
    "id": "0002a2",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "ははは。[n]そういえば、この身体はそうだったね。[n]",
-   "en": "Ahaha. Oh, that's right. This body is one, isn't[n]it?[n]"
+   "en": "Ahaha. Oh, that's right. In this body, I am,[n]aren't I?[n]"
   },
   {
    "id": "000323",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "どうやら、鬼王の一柱が現れたようだ。[n]タイミングが早すぎる。[n]",
-   "en": "It appears one of the Demon Kings has shown[n]himself. The timing is far too early.[n]"
+   "en": "It appears one of the Demon Kings has shown[n]himself. And far too soon.[n]"
   },
   {
    "id": "000434",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "女の子から先に、[r:1:くび]縊り殺してあげよう。[n]",
-   "en": "I think I'll wring the girls' necks first.[n]"
+   "en": "I think I'll strangle the girls first.[n]"
   },
   {
    "id": "000506",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "悲鳴が出せなくなるまで、[n]ゆっくりと恐怖と苦痛を味わわせてね。[n]",
-   "en": ""
+   "en": "Nice and slooow, so you can savor every bit of[n]fear and pain, until you can't even scream[n]anymore.[n]"
   },
   {
    "id": "00055b",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "あぁ、そうだ。この前みたいに、[n]君達の何人かに上級天魔をとりつかせて[n]",
-   "en": "Oh, I know! I could put high tenma inside a[n]few of you, like I did the other day,[n]"
+   "en": "Oh, I know! I could do the same as last time:[n]put high tenma inside a few of you[n]"
   },
   {
    "id": "00066d",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "それが、なぜ許されないことなんだい？[n]ぼくには難しすぎてわからないね。[n]",
-   "en": "So what is there to forgive? It's all too[n]difficult for me. I just don't get it.[n]"
+   "en": "So what's so unforgivable about that? It's all[n]too hard for me. I just don't get it.[n]"
   },
   {
    "id": "0008c6",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "どうも、全員バラバラの場所に[n]飛ばされたようや。[n]",
-   "en": "Looks like y'all got blasted off to different[n]spots.[n]"
+   "en": "Looks like you folks got blasted off to all[n]different spots.[n]"
   },
   {
    "id": "00105e",
@@ -489,7 +489,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だ・・だって・・・わたしだって・・・[n]",
-   "en": "B-But... But I do not...[n]"
+   "en": "B-But... Even I...[n]"
   },
   {
    "id": "00117a",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そして、さっきのガキの姿をした天魔も。[n]",
-   "en": "And that tenma just now, dressed up as a[n]brat.[n]"
+   "en": "And that tenma just now, the one in the[n]shape of a brat.[n]"
   },
   {
    "id": "001391",
@@ -594,7 +594,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "見てみるか？[n]おれの討魔の剣を・・・・[n]",
-   "en": "Want to see it? The sword I quell tenma[n]with...[n]"
+   "en": "Want to see how MY sword quells tenma...?[n]"
   },
   {
    "id": "001500",
@@ -664,14 +664,14 @@
    "kind": "dlg",
    "speaker": "ten",
    "jp": "ふーん。もう死んじゃった。[n]つまんないのぉ。[n]",
-   "en": "Huuuh. Dead already? You're no fun.[n]"
+   "en": "Huuuh. Dead already? How booooring.[n]"
   },
   {
    "id": "00174a",
    "kind": "dlg",
    "speaker": "ten",
    "jp": "もうちょっと我慢してよねぇ、[n]遊び足りないよ。[n]",
-   "en": "Couldn't you have held out a little longer? I[n]haven't played enough yet.[n]"
+   "en": "Couldn't you have held out a little looonger?[n]I'm not done playing yet.[n]"
   },
   {
    "id": "00178f",
@@ -699,7 +699,7 @@
    "kind": "dlg",
    "speaker": "ten",
    "jp": "まぁいっか肝だけぬいちゃおっと。[n]これでも一応、能力者みたいだからねぇ[n]",
-   "en": "Oh, well. I'll just pull out the liver. This one[n]did have some kind of power, after all.[n]"
+   "en": "Oh, well. I'll just pull out the liver. Looks like[n]this one had some kind of power, after aaall.[n]"
   },
   {
    "id": "0018b6",
@@ -748,7 +748,7 @@
    "kind": "dlg",
    "speaker": "ten",
    "jp": "うっわーー、きもちわるーい。[n]そんなになってもうごくんだぁーー[n]",
-   "en": "Ewww, grooooss! Look at the state of you, and[n]you can still move?[n]"
+   "en": "Ewww, grooooss! You're all messed up like[n]that and you can still moooove?[n]"
   },
   {
    "id": "001aa7",

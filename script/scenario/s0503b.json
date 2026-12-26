@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。[n]じゃあ三人で頑張ろう。[n]",
-   "en": "Okay! Then let's all three of us do our best.[n]"
+   "en": "Okay! Then let's do our best, all three of us.[n]"
   },
   {
    "id": "0001e6",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉ、さすが親友。[n]わかってるねー♪[n]",
-   "en": "Ooh, that's my best friend! You totally get it![n]♪[n]"
+   "en": "Ooh, that's my best friend! You totally get[n]iiit! ♪[n]"
   },
   {
    "id": "0002c3",
@@ -136,7 +136,7 @@
    "id": "000534",
    "kind": "choice",
    "jp": "二人の邪魔はしない。",
-   "en": "Don't get in their way."
+   "en": "Leave the two of them alone."
   }
  ]
 }

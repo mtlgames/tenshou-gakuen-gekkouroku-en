@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・・・ちょっとだけ。[n]",
-   "en": "......Just a little.[n]"
+   "en": "...Just a little.[n]"
   },
   {
    "id": "000109",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "どれ、では私も流行の衣服に[n]袖を通してみるか。[n]",
-   "en": "Well then, I too shall slip my arms into the[n]latest fashions.[n]"
+   "en": "Well then, I too shall try on the latest[n]fashions.[n]"
   },
   {
    "id": "000303",
@@ -111,14 +111,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "これでも天照郷のモガとして[n]通っているのですぞ。[n]",
-   "en": "I will have you know that I pass for the moga[n]of Tenshou Village.[n]"
+   "en": "I will have you know that I am famed as the[n]moga of Tenshou Village.[n]"
   },
   {
    "id": "0003b9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・・モガ？[n]",
-   "en": "......Moga?[n]"
+   "en": "...Moga?[n]"
   },
   {
    "id": "0003e1",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "なんだか楽しいです。[n]",
-   "en": "This is somehow very fun.[n]"
+   "en": "I do not know why, but this is fun.[n]"
   },
   {
    "id": "000578",

@@ -62,21 +62,21 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "そやつに宿っているのは、[n]貴様らクズどもの持つ魂神とは別物よ。[n]",
-   "en": "What dwells in him is no such thing as the[n]tamagami you scum possess.[n]"
+   "en": "What dwells in him is nothing like the[n]tamagami you scum possess.[n]"
   },
   {
    "id": "000289",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "貴様らヒトのちっぽけな命が生み出した[n]神々の魂の切れ端の様な魂神とは違い、[n]",
-   "en": "Your tamagami are but scraps of the souls of[n]gods, born of your paltry human lives.[n]"
+   "en": "Your tamagami are as mere scraps of the souls[n]of gods, brought forth by your paltry human[n]lives.[n]"
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "そやつに宿っているのは、[n]神そのものだ。[n]",
-   "en": "What dwells in him is a god itself.[n]"
+   "en": "What dwells in him is no less than a god.[n]"
   },
   {
    "id": "000329",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "冗談じゃないわよ！[n]いきなりワケのわからないこと言って！[n]",
-   "en": "Don't give me that! You show up out of[n]nowhere, talking nonsense![n]"
+   "en": "Don't give me that! What is all this nonsense[n]all of a sudden!?[n]"
   },
   {
    "id": "000488",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "神の器ぁ？？？[n]何よ、それ？[n]",
-   "en": "Vessel of the gods??? What the heck is that?[n]"
+   "en": "Vessel of the gooods??? What the heck is[n]that?[n]"
   },
   {
    "id": "0006be",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "よほど、その力を無傷で[n]手に入れたいのでしょう。[n]",
-   "en": "He must want that power very badly, and he[n]wants it unharmed.[n]"
+   "en": "He must want that power very badly, and[n]want it intact.[n]"
   },
   {
    "id": "0009b4",
@@ -475,7 +475,7 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "あの少年、できたら手駒としたい。[n]",
-   "en": "That boy I would have as a piece of my own, if[n]it can be done.[n]"
+   "en": "That boy I would have as my pawn, if it can[n]be done.[n]"
   },
   {
    "id": "00121f",
@@ -594,7 +594,7 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "言わば鍵穴をさぐって鍵を順に開けて[n]いくような方法があるが、[n]",
-   "en": "Picking a lock, so to speak. Feel out the[n]keyholes and open them one by one.[n]"
+   "en": "Picking locks, so to speak. Feel out each[n]keyhole and open the locks one by one.[n]"
   },
   {
    "id": "001685",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "外からは我々と鎮守人の力で行うとして、[n]内側からも負荷をかける必要がある。[n]",
-   "en": "We and the shizumori can supply the force[n]from outside. But it needs a load from inside[n]as well.[n]"
+   "en": "We and the shizumori can supply the force[n]from outside. But force has to come from[n]inside as well.[n]"
   },
   {
    "id": "00182e",

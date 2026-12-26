@@ -5,7 +5,7 @@
     "ring": {"font": "KaushanScript-Regular.ttf", "size": 18, "narrow": 0.6, "color": [229, 213, 213], "outline": [229, 213, 213, 4]},
     "splash": {"font": "KaushanScript-Regular.ttf", "size": 54, "outline": [57, 146, 254, 4], "glow": [57, 146, 254, 7], "shadow": [57, 146, 254, 3, 4]},
     "turn": {"font": "KaushanScript-Regular.ttf", "size": 25, "color": [255, 255, 255], "color2": [190, 200, 215], "outline": [7, 33, 68, 2], "shadow": [7, 33, 68, 2, 2]},
-    "tile": {"font": "BarlowCondensed-Bold.ttf", "size": 17, "rotate": -90, "narrow": 0.7},
+    "tile": {"font": "BarlowCondensed-Bold.ttf", "size": 19, "narrow": 0.7},
     "logo": {"font": "KaushanScript-Regular.ttf", "size": 46, "color": [255, 225, 80], "color2": [225, 40, 10], "outline": [50, 8, 0, 3], "glow": [255, 130, 20, 8]}
   },
   "pictures": {
@@ -27,7 +27,9 @@
       {"text": "Follow-Up", "box": [12, 16, 104, 32], "style": "burst", "size": 22, "color": [255, 250, 60], "color2": [255, 40, 0], "outline": [45, 0, 140, 2]}
     ],
     "0197": [
-      {"inpaint": [3, 17, 58, 32], "ink": [[229, 213, 213], [60, 0, 0], [230, 20, 0]], "near": 55, "grow": 2},
+      {"inpaint": [3, 17, 58, 32], "ink": [[229, 213, 213], [60, 0, 0], [230, 20, 0]], "near": 60, "grow": 3},
+      {"clear": [0, 16, 5, 33]},
+      {"clear": [59, 16, 5, 33]},
       {"text": "Rescue", "box": [1, 16, 62, 32], "style": "ring"},
       {"text": "Rescue", "box": [3, 18, 58, 28], "style": "burst", "color": [255, 170, 80], "color2": [230, 10, 0], "outline": [60, 0, 0, 2]}
     ],
@@ -64,9 +66,9 @@
     "1725": [{"replace": "End", "box": [2, 8, 92, 76], "font": "KaushanScript-Regular.ttf", "size": 52, "color": [255, 255, 255]}],
     "1726": [
       {"inpaint": [3, 3, 18, 36], "ink": [[20, 20, 20], [90, 90, 90]], "near": 65, "grow": 1},
-      {"text": "Joining", "box": [2, 1, 20, 40], "style": "tile", "color": [20, 20, 20]},
+      {"text": "IN", "box": [2, 1, 20, 40], "style": "tile", "color": [20, 20, 20]},
       {"inpaint": [27, 3, 18, 36], "ink": [[30, 0, 0], [80, 10, 10]], "near": 55, "grow": 1},
-      {"text": "Joining", "box": [26, 1, 20, 40], "style": "tile", "color": [30, 0, 0], "shadow": [255, 190, 180, 1, 1]}
+      {"text": "IN", "box": [26, 1, 20, 40], "style": "tile", "color": [30, 0, 0], "shadow": [255, 190, 180, 1, 1]}
     ],
     "1729": [
       {"fill": [174, 125, 12, 14], "color": [190, 20, 20]},
@@ -79,21 +81,21 @@
     "1733": [{"replace": "Advantage", "box": [0, 0, 64, 24], "font": "KaushanScript-Regular.ttf", "size": 16, "color": [255, 205, 100], "color2": [235, 130, 100], "outline": [4, 3, 3, 2], "narrow": 0.7}],
     "1735": [{"replace": "Battle Start", "box": [6, 22, 308, 84], "style": "splash"}],
     "1736": [
-      {"patch": [20, 13, 270, 36], "from": [20, 12], "tile": [270, 1]},
+      {"patch": [23, 14, 267, 36], "from": [23, 14], "tile": [267, 1]},
       {"text": "Ally Squad A Turn", "box": [26, 14, 256, 36], "style": "turn"},
-      {"patch": [20, 85, 270, 36], "from": [20, 84], "tile": [270, 1]},
+      {"patch": [23, 86, 267, 36], "from": [23, 14], "tile": [267, 1]},
       {"text": "Ally Squad B Turn", "box": [26, 86, 256, 36], "style": "turn"},
-      {"patch": [20, 157, 270, 36], "from": [20, 156], "tile": [270, 1]},
+      {"patch": [23, 158, 267, 36], "from": [23, 158], "tile": [267, 1]},
       {"text": "Enemy Squad A Turn", "box": [26, 158, 256, 36], "style": "turn"},
-      {"patch": [20, 229, 270, 36], "from": [20, 228], "tile": [270, 1]},
+      {"patch": [23, 230, 267, 36], "from": [23, 158], "tile": [267, 1]},
       {"text": "Enemy Squad B Turn", "box": [26, 230, 256, 36], "style": "turn"},
-      {"patch": [20, 301, 270, 36], "from": [20, 300], "tile": [270, 1]},
+      {"patch": [23, 302, 267, 36], "from": [23, 158], "tile": [267, 1]},
       {"text": "Enemy Squad C Turn", "box": [26, 302, 256, 36], "style": "turn"},
-      {"patch": [20, 373, 270, 36], "from": [20, 372], "tile": [270, 1]},
+      {"patch": [23, 374, 267, 36], "from": [23, 158], "tile": [267, 1]},
       {"text": "Enemy Squad D Turn", "box": [26, 374, 256, 36], "style": "turn"},
-      {"patch": [20, 445, 270, 36], "from": [20, 444], "tile": [270, 1]},
+      {"patch": [23, 446, 267, 36], "from": [23, 158], "tile": [267, 1]},
       {"text": "Enemy Squad E Turn", "box": [26, 446, 256, 36], "style": "turn"},
-      {"patch": [20, 517, 270, 36], "from": [20, 516], "tile": [270, 1]},
+      {"patch": [23, 518, 267, 36], "from": [23, 14], "tile": [267, 1]},
       {"text": "Ally Squad B Turn", "box": [26, 518, 256, 36], "style": "turn"}
     ],
     "1737": [

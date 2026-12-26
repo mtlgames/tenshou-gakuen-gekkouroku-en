@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、時間がなかったら[n]無理しなくていいよ。[n]",
-   "en": "Oh, but if you don't have time, you don't have[n]to force yourself.[n]"
+   "en": "Oh, but if you don't have time, don't worry[n]about it, okay?[n]"
   },
   {
    "id": "0001de",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、忙しいようだったら[n]無理しなくていいよ。[n]",
-   "en": "Oh, but if you're busy, you don't have to force[n]yourself.[n]"
+   "en": "Oh, but if you're busy, don't worry about it,[n]okay?[n]"
   },
   {
    "id": "000243",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、時間がなかったら[n]無理しなくていいよ。[n]",
-   "en": "Oh, but if you don't have time, you don't have[n]to force yourself.[n]"
+   "en": "Oh, but if you don't have time, don't worry[n]about it, okay?[n]"
   },
   {
    "id": "0002a6",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・・・うん。[n]そうだよね、時間ないよね。[n]",
-   "en": ".......Yeah. I guess you wouldn't have time,[n]would you?[n]"
+   "en": "...Yeah. I guess you wouldn't have time, would[n]you?[n]"
   },
   {
    "id": "000323",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・・・うん。[n]そうだよね、時間ないよね。[n]",
-   "en": ".......Yeah. I guess you wouldn't have time,[n]would you?[n]"
+   "en": "...Yeah. I guess you wouldn't have time, would[n]you?[n]"
   },
   {
    "id": "00038e",
@@ -146,7 +146,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、[n]じゃあよろしくねー[n]",
-   "en": "Okay, see you then![n]"
+   "en": "Okay, I'm counting on youuu![n]"
   },
   {
    "id": "00048d",

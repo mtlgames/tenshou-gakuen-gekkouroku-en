@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "大丈夫だった、[c:611700]？[n]",
-   "en": "Were you all right, [c:611700]?[n]"
+   "en": "Are you all right, [c:611700]?[n]"
   },
   {
    "id": "000048",
@@ -153,14 +153,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まったく、おまえってそういうの[n]奥手だからなぁ。[n]",
-   "en": "Jeez, you're so slow when it comes to this[n]stuff.[n]"
+   "en": "Jeez, you're always so shy about this kinda[n]stuff.[n]"
   },
   {
    "id": "0004f7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "せっかくおれが気を利かせてやったのに[n]チャンスをものにできなかったのかぁ？[n]",
-   "en": "I go to all that trouble to set it up for you, and[n]you couldn't even grab your chance?[n]"
+   "en": "I go to all that trouble to set you two up, and[n]you still blew it?[n]"
   },
   {
    "id": "000558",

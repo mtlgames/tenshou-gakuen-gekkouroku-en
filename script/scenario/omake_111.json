@@ -83,14 +83,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "寄り道をする気はないぞ。[n]",
-   "en": "I don't intend to make any detours.[n]"
+   "en": "No detours.[n]"
   },
   {
    "id": "000292",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おい、[c:610400]・・・・・・・[n]",
-   "en": "Hey, [c:610400].......[n]"
+   "en": "Hey, [c:610400]...[n]"
   },
   {
    "id": "0002c4",
@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その身を[r:1:てい]挺してまで皆を守った[n]お前が力を失ってしまったなどと・・・[n]",
-   "en": "You put your own body on the line to protect[n]everyone. And you, of all people, lost your[n]power...[n]"
+   "en": "You put your own body on the line to protect[n]everyone. I don't believe that you, of all[n]people, lost your power...[n]"
   },
   {
    "id": "000424",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前は辛くはないのか？[n]験力を・・・[n]",
-   "en": "Doesn't it hurt? Your gen power...[n]"
+   "en": "Doesn't it hurt? Losing your gen power...[n]"
   },
   {
    "id": "00045f",

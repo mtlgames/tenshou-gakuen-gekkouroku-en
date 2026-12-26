@@ -6,315 +6,315 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、来た来た、[c:610a00]。[n]お帰りなさーーい。[n]",
-   "en": ""
+   "en": "Oh, there he is, there he is![n][c:610a00]! Welcome hooome![n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "聞いたよ！[n]もう一年、月詠行きだって？[n]",
-   "en": ""
+   "en": "I heard! You're off to Tsukuyomi for another[n]year?[n]"
   },
   {
    "id": "000098",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "ははは、もしかして単位でも[n]落としたか？[n]",
-   "en": ""
+   "en": "Hahaha, what'd you do, flunk a few classes?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちがいますよ。[n][c:610a00]は検査とかあるんで・・・[n]",
-   "en": ""
+   "en": "That's not it at all! [c:610a00] has[n]tests to go through, and...[n]"
   },
   {
    "id": "00011c",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "わかってる、わかってるって。[n]",
-   "en": ""
+   "en": "I know, I know. I'm just messing with him.[n]"
   },
   {
    "id": "000150",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "久々の帰省なんだからゆっくりして[n]いきなよ。[n]",
-   "en": ""
+   "en": "You haven't been home in ages, so c'mon,[n]take it easy while you're here.[n]"
   },
   {
    "id": "000193",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、戻ってくるのは聞いておったぞ。[n]",
-   "en": ""
+   "en": "Ohh, I'd heard ye were coming back, lad![n]"
   },
   {
    "id": "0001cf",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "せっかくだからな、[n]",
-   "en": ""
+   "en": "And since ye've come all this way,[n]"
   },
   {
    "id": "0001f9",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "みっちり鍛えてやろうと思って[n]特別メニューを取りそろえておる。[n]",
-   "en": ""
+   "en": "I've put together a special training regimen to[n]whip ye into shape good and proper.[n]"
   },
   {
    "id": "00024e",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "わっはははははは。[n]",
-   "en": ""
+   "en": "Wahahahahaha![n]"
   },
   {
    "id": "000278",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "んー？？[n]なんじゃ、青い顔して。[n]",
-   "en": ""
+   "en": "Hmmm?? What's this, lad? Ye've gone pale.[n]"
   },
   {
    "id": "0002af",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "もう少し喜ばんか。[n]",
-   "en": ""
+   "en": "Ye might look a wee bit happier about it.[n]"
   },
   {
    "id": "0002d9",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "おや、[c:600000]くん[n]じゃないですか。[n]",
-   "en": ""
+   "en": "Dear me, if it isn't [c:600000]-kun.[n]"
   },
   {
    "id": "000312",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "聞いてますよ、東京ではずいぶんと[n]ご活躍だったとか。[n]",
-   "en": ""
+   "en": "I've heard all about it. It seems you were quite[n]the hero in Tokyo.[n]"
   },
   {
    "id": "00035d",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "今度の戦いでは、[n]わたしたちは裏方役だったから[n]",
-   "en": ""
+   "en": "We were just the backstage crew for this[n]battle,[n]"
   },
   {
    "id": "0003a2",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "見られなかったんだけどね。[n]",
-   "en": ""
+   "en": "so we didn't get to see it ourselves, you know.[n]"
   },
   {
    "id": "0003d4",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "鎮守人のほとんどを東京に取られて・・[n]",
-   "en": ""
+   "en": "Nearly all the shizumori were taken off to[n]Tokyo...[n]"
   },
   {
    "id": "000410",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "郷と残りの御封地の監視で、[n]てんてこ舞いでしたよ。[n]",
-   "en": ""
+   "en": "and with the village and the remaining Seal[n]Sites to watch, we were run off our feet.[n]"
   },
   {
    "id": "000459",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "あれは、特別ボーナスが出てもいいと[n]思うのよねぇ。[n]",
-   "en": ""
+   "en": "I really think they ought to give us a special[n]bonus for that, don't youuu?[n]"
   },
   {
    "id": "0004a2",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "まぁ、裏方役ですから。ははは。[n]",
-   "en": ""
+   "en": "Now, now, we were only the backstage crew,[n]after all. Ha ha ha.[n]"
   },
   {
    "id": "0004d8",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "そうね・・・[n][c:600000]くんも、執行部のみんなも[n]",
-   "en": ""
+   "en": "That's true... And [c:600000]-kun and[n]everyone on the Committee[n]"
   },
   {
    "id": "00051b",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "全員無事で、[n]めでたしめでたし、だねー[n]",
-   "en": ""
+   "en": "came back safe and sound, so all's well that[n]ends well![n]"
   },
   {
    "id": "000558",
    "kind": "dlg",
    "speaker": "wom",
    "jp": "あれぇー、[c:600100]だっ！[n]",
-   "en": ""
+   "en": "Heeey, it's [c:600100]![n]"
   },
   {
    "id": "000586",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "にゃはははっ！[n]ひさしぶりーー[n]",
-   "en": ""
+   "en": "Nyahahaha! Long time no seeee![n]"
   },
   {
    "id": "0005bb",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "[c:600100]くん、たいへんだったねー[n]",
-   "en": ""
+   "en": "You had a reeeally hard time,[n][c:600100]-kun![n]"
   },
   {
    "id": "0005ee",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "なんだか、まるいのにいれられちゃって。[n]琴も外からおうえんしてたんだよ。[n]",
-   "en": ""
+   "en": "You got all stuck inside that big round thing.[n]Koto was outside, cheering for you![n]"
   },
   {
    "id": "00064d",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "がんばれーーって。[n]",
-   "en": ""
+   "en": "Like, gooo! You can do iiit![n]"
   },
   {
    "id": "000677",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "でも、みんなぶじで良かったよー[n]",
-   "en": ""
+   "en": "But everybody's okay, so Koto's glaaad![n]"
   },
   {
    "id": "0006ad",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "呼出したりして、すまなかったね[n][c:610d00]。[n]",
-   "en": ""
+   "en": "I'm sorry to have called you out like this,[n][c:610d00].[n]"
   },
   {
    "id": "0006ec",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "明日の早朝には、また新しい任地へと[n]出立するので、時間がなかったんでね。[n]",
-   "en": ""
+   "en": "I leave for a new post early tomorrow[n]morning, you see, so time was rather short.[n]"
   },
   {
    "id": "00074b",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "まずは、君にあやまっておかないとな。[n]",
-   "en": ""
+   "en": "First of all, I owe you an apology.[n]"
   },
   {
    "id": "000787",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "鬼王の要求に従い、[n]きみのことを差し出すよう言ったこと。[n]",
-   "en": ""
+   "en": "I said that we should give in to the Demon[n]King's demand and hand you over.[n]"
   },
   {
    "id": "0007d6",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "最終的には姫宮学長の選択が[n]正しかったわけだからな。[n]",
-   "en": ""
+   "en": "In the end, it was Headmistress Himemiya[n]who made the right choice.[n]"
   },
   {
    "id": "000821",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "すまなかった。[n]",
-   "en": ""
+   "en": "I am sorry.[n]"
   },
   {
    "id": "000847",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "だが、あの時のあの提案自体は[n]間違っていたとは思っていない。[n]",
-   "en": ""
+   "en": "However, I do not think that the proposal[n]itself was wrong at the time.[n]"
   },
   {
    "id": "00089a",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "もし仮に、鬼王の要求がわたしの命[n]だったら、喜んで差し出しただろう。[n]",
-   "en": ""
+   "en": "Had it been my life the Demon King[n]demanded, I would gladly have handed it[n]over,[n]"
   },
   {
    "id": "0008f5",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "月詠学院の生徒たちの命が[n]それで助かるのなら。[n]",
-   "en": ""
+   "en": "if it would save the lives of the students of[n]Tsukuyomi Academy.[n]"
   },
   {
    "id": "00093a",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それがわれわれ鎮守人・・・[n]",
-   "en": ""
+   "en": "That, I believe, is the mission of us[n]shizumori...[n]"
   },
   {
    "id": "00096c",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "力を授けられた者の、使命だと[n]思っている。[n]",
-   "en": ""
+   "en": "of those who have been granted power.[n]"
   },
   {
    "id": "0009ad",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照郷の使命はこの国の[r:2:あんねい]安寧にある。[n]",
-   "en": ""
+   "en": "Tenshou Village's mission is to keep this[n]country at peace.[n]"
   },
   {
    "id": "0009f6",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "だけど、わたしは、[n]",
-   "en": ""
+   "en": "But as I see it,[n]"
   },
   {
    "id": "000a20",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ここに暮らす人たちの平和なくして[n]国の安寧などないと考えている。[n]",
-   "en": ""
+   "en": "there can be no peace for the country without[n]peace for the people who live here.[n]"
   },
   {
    "id": "000a77",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "だから、わたしは君の最後の選択を[n]誇りに思っている。[n]",
-   "en": ""
+   "en": "And that is why I am proud of the choice you[n]made in the end.[n]"
   },
   {
    "id": "000ac2",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "皆を助けた、君の選択を。[n]",
-   "en": ""
+   "en": "The choice that saved everyone.[n]"
   },
   {
    "id": "000af2",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "同じこの天照郷に育ち、[n]共に戦った同志として。[n]",
-   "en": ""
+   "en": "I say so as a comrade, raised in this same[n]Tenshou Village, who fought alongside you.[n]"
   },
   {
    "id": "000be0",

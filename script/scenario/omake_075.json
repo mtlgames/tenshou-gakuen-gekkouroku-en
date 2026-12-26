@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "その代わり駅から一時間歩いたけどね…[n]迎えぐらい来てくれないの？[n]",
-   "en": "In exchange for an hour's walk from the[n]station... Couldn't they at least have picked us[n]up?[n]"
+   "en": "And all it took was an hour's walk from the[n]station... Couldn't they at least have picked us[n]up?[n]"
   },
   {
    "id": "0001a0",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "この時期だけ貸してもらえることに[n]なってるんだ。[n]",
-   "en": "they let us have the place at this time of year,[n]and only then.[n]"
+   "en": "they let us have the place just for this time of[n]year.[n]"
   },
   {
    "id": "00036f",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ははは。[c:611000]には、[n]まだこの良さはわからんか。[n]",
-   "en": "Hahaha! So [c:611000] can't[n]appreciate the beauty of it yet.[n]"
+   "en": "Hahaha! So the beauty of it is still lost on[n]you, [c:611000]![n]"
   },
   {
    "id": "0006c4",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "買い出しは、店を知ってるのが[n]おれだから、おれが行く。[n]",
-   "en": "I'm the one who knows where the shop is, so[n]the shopping is mine.[n]"
+   "en": "I'm the one who knows where the shop is, so I[n]shall handle the shopping![n]"
   },
   {
    "id": "0009a8",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、光は掃除道具とってくる。[n][c:610600]は水くんできてねー[n]",
-   "en": "Okay, Hikaru's gonna go get the cleaning[n]stuff! [c:610600], you go fetch[n]some water![n]"
+   "en": "Okay, Hikaru's gonna go get the cleaning[n]stuff! [c:610600], you go fetch[n]some water, okaaay?[n]"
   },
   {
    "id": "000d20",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "パータパタパタパタお掃除パター[n]はたきでパタパタ、お掃除パタパター[n]",
-   "en": "Dusty-dust-dust, dust the room, dusty-duuust![n]Flap it with a duster, dusty-dust-duuust![n]"
+   "en": "Dusty-dust-dust, dust the room, dusty-duuust![n]Flick-flick goes the duster, dusty-dust-duuust![n]"
   },
   {
    "id": "000db1",
@@ -461,7 +461,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "力仕事ぐらいは良いところ見せてね。[n]",
-   "en": "Show me your good side when it comes to[n]muscle work, at least.[n]"
+   "en": "At least show me you're good for some muscle[n]work.[n]"
   },
   {
    "id": "001057",
@@ -629,7 +629,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、このロケーションだから、スイカ[n]とかは外で冷やせそうな所あるかもね。[n]",
-   "en": "With a place like this, though, there might be[n]somewhere outside to chill a watermelon and[n]things, you know?[n]"
+   "en": "With a place like this, though, there might be[n]somewhere outside we could chill[n]watermelon and stuff, you know?[n]"
   },
   {
    "id": "0015f1",
@@ -783,7 +783,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "よーっし！[n][c:611700]、ソース取ってー[n]",
-   "en": "All riiight! [c:611700], pass me[n]the Worcester saaauce![n]"
+   "en": "All riiight! [c:611700], pass me[n]the saaauce![n]"
   },
   {
    "id": "001a9e",
@@ -811,7 +811,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "仕方ない買ってくる。[n]",
-   "en": "Nothing for it, I'll go buy some.[n]"
+   "en": "Oh well. I'll go buy some.[n]"
   },
   {
    "id": "001b86",
@@ -1028,7 +1028,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それを取り除いて汚れを流して、[n]最後に湯を引き入れる。[n]",
-   "en": "We clear those out, wash off the grime, and[n]run in the hot water at the end.[n]"
+   "en": "We clear those out, wash off the grime, and[n]only then fill the bath with hot water.[n]"
   },
   {
    "id": "002319",
@@ -1126,7 +1126,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "誰が・・・[n]",
-   "en": "I most certainly...[n]"
+   "en": "I most certainly do n--[n]"
   },
   {
    "id": "002601",
@@ -1427,7 +1427,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんで、僕までドキドキしないと[n]いけないんだ・・・[n]",
-   "en": "Why must my heart be put through this as[n]well...?[n]"
+   "en": "Why must I be a nervous wreck as well...?[n]"
   },
   {
    "id": "002f6c",
@@ -1469,7 +1469,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なーにーがー大丈夫なの？[n]",
-   "en": "What. Exactly. Is cool?[n]"
+   "en": "Whaaat exaaactly is cool?[n]"
   },
   {
    "id": "00309f",
@@ -1483,7 +1483,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ホ、ホースで下まで流しちゃって[n]いいかどうかって話で、[n]",
-   "en": "W-We were discussing whether it would be[n]all right to wash it all down the hill with the[n]hose,[n]"
+   "en": "W-We were discussing whether it would be[n]all right to hose it all down the drain,[n]"
   },
   {
    "id": "00312a",
@@ -1602,14 +1602,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そんなものは観客の耳の右から左へと[n]抜けていくだけだ。[n]",
-   "en": "It simply goes in one ear of the audience and[n]out the other![n]"
+   "en": "The audience simply lets it go in one ear and[n]out the other![n]"
   },
   {
    "id": "003511",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それよりも濃密な情報を詰め込んだ[n]一瞬のカットで全てを語る。[n]",
-   "en": "Instead, you tell everything in a single[n]instant, in one cut packed with dense[n]information![n]"
+   "en": "Instead, you tell everything in a single[n]instant: one shot, packed to bursting with[n]information![n]"
   },
   {
    "id": "003564",
@@ -1644,14 +1644,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "夜にでもみっちり聞かせてやる。[n]楽しみにしていていいぞ。[n]",
-   "en": "I'll give you the full treatment tonight or so.[n]You may look forward to it![n]"
+   "en": "I'll give you the full treatment this evening.[n]You may look forward to it![n]"
   },
   {
    "id": "0036a7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "えっと、それでどこまで話した？[n]",
-   "en": "Now then, how far had I got?[n]"
+   "en": "Now then, where was I?[n]"
   },
   {
    "id": "0036dd",

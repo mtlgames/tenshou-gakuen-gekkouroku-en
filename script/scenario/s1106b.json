@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "言っておくが、おれは[n]馴れ合う気はない。[n]",
-   "en": "Let me make this clear. I've no intention of[n]getting chummy.[n]"
+   "en": "Let me make this clear. I'm not here to make[n]friends.[n]"
   },
   {
    "id": "0000cb",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それを認めてもいる。[n]",
-   "en": "I even acknowledge it.[n]"
+   "en": "I even respect it.[n]"
   },
   {
    "id": "00012b",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前・・・なんてヤツだ。[n]最低だぞ。[n]",
-   "en": "You... Unbelievable. You're the lowest.[n]"
+   "en": "You... Unbelievable. That's low.[n]"
   },
   {
    "id": "000227",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・その写真をおれに寄こせ。[n]",
-   "en": "......Hand over that photo.[n]"
+   "en": "...Hand over that photo.[n]"
   },
   {
    "id": "000295",

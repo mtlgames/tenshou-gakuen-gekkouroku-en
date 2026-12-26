@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ・・・今日も朝から重労働で[n]クタクタだよ。[n]",
-   "en": "Haaah... Heavy labor since this morning[n]again. I'm beat.[n]"
+   "en": "Haaah... Another day of hard labor since[n]morning. I'm beat.[n]"
   },
   {
    "id": "000069",
@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうそう、あの風呂掃除の時の仕掛けが[n]今こそ役に立つ時だ。[n]",
-   "en": "That's right. It's time for what we rigged up[n]when we were cleaning the bath to do its job.[n]"
+   "en": "That's right! Remember what we rigged up[n]when we cleaned the bath? Now's its time to[n]shine![n]"
   },
   {
    "id": "000251",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ヤ、ヤバ・・・[n]",
-   "en": "Uh-oh...[n]"
+   "en": "O-Oh, crap...[n]"
   },
   {
    "id": "000611",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ヤ、ヤバ・・・[n]",
-   "en": "Uh-oh...[n]"
+   "en": "O-Oh, crap...[n]"
   },
   {
    "id": "0008b8",
@@ -391,21 +391,21 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん[c:610f00]達、そういう人[n]じゃないと思ったんだけどなぁ。[n]",
-   "en": "Hmm, and I didn't think you were that kind of[n]person, [c:610f00]. Or the others.[n]"
+   "en": "Hmm, I really didn't think you guys were like[n]that, [c:610f00].[n]"
   },
   {
    "id": "000c10",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "男ってのはみんな、そういう人なのよ。[n]",
-   "en": "Guys are all that kind of person.[n]"
+   "en": "All guys are like that.[n]"
   },
   {
    "id": "000c4c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーのエッチー[n]",
-   "en": "Mitchy, you naughtyyy![n]"
+   "en": "Mitchy's a peeper! Mitchy's a creeper![n]"
   },
   {
    "id": "000c76",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "見えたか？[n]",
-   "en": "Did you see 'em?[n]"
+   "en": "See anything?[n]"
   },
   {
    "id": "0011ba",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はぁ・・・今日も朝から重労働で[n]クタクタだよ。[n]",
-   "en": "Haaah... Heavy labor since this morning[n]again. I'm beat.[n]"
+   "en": "Haaah... Another day of hard labor since[n]morning. I'm beat.[n]"
   },
   {
    "id": "00122d",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "静かだな。[n]疲れた身体に、夏の夜風が心地良いよ。[n]",
-   "en": "How quiet it is. The summer night breeze[n]feels good on a tired body.[n]"
+   "en": "How quiet it is. After a day like this, the[n]summer night breeze feels wonderful.[n]"
   },
   {
    "id": "001380",

@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いえ、特に。[n]ヒマだから顔出しただけッス。[n]",
-   "en": "Nothing special, sir. We had time to kill, so[n]we're just showing our faces.[n]"
+   "en": "Nothing special, sir. We had time to kill, so[n]we just figured we'd drop by.[n]"
   },
   {
    "id": "000089",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うん、お前の佃煮はうまいぞ。[n]お前の顔は忘れても、佃煮は忘れん。[n]",
-   "en": "Yes, your simmered kelp is superb. I may[n]forget your face, but never your simmered[n]kelp.[n]"
+   "en": "Yes, your simmered tsukudani is superb. I[n]may forget your face, but never your[n]tsukudani.[n]"
   },
   {
    "id": "0001f7",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "佃煮はもらったんじゃない。[n]奪ったんだ。[n]",
-   "en": "I was not given that simmered kelp. I seized[n]it![n]"
+   "en": "I was not given that tsukudani. I seized it![n]"
   },
   {
    "id": "000298",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "佃煮とりあげちゃったの！[n]",
-   "en": "and swiped all my simmered kelp![n]"
+   "en": "and swiped my tsukudani![n]"
   },
   {
    "id": "000337",

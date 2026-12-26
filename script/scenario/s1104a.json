@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "言われたことを頭から無視して[n]愛の告白。[n]",
-   "en": "Ignores every word he's told and goes straight[n]for a confession of love.[n]"
+   "en": "Ignores every word he's told and goes straight[n]to confessin' his love![n]"
   },
   {
    "id": "000793",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "頭いたいなあ・・[n]",
-   "en": "What a headache...[n]"
+   "en": "Ugh, my head hurts...[n]"
   },
   {
    "id": "00091d",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "頭いたいなあ・・[n]",
-   "en": "What a headache...[n]"
+   "en": "Ugh, my head hurts...[n]"
   },
   {
    "id": "0009a8",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "頭いたいなあ・・[n]",
-   "en": "What a headache...[n]"
+   "en": "Ugh, my head hurts...[n]"
   },
   {
    "id": "000a3f",
@@ -356,7 +356,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "頭いたいなあ・・[n]",
-   "en": "What a headache...[n]"
+   "en": "Ugh, my head hurts...[n]"
   },
   {
    "id": "000ad6",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれはダメなんすか？[n]",
-   "en": "What, I'm no good?[n]"
+   "en": "What, I'm no good for the job, ma'am?[n]"
   },
   {
    "id": "000be2",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれと[c:610100]は[n]関わっちゃダメなんすか？[n]",
-   "en": "What, so me and [c:610100] aren't[n]allowed near her?[n]"
+   "en": "What, so me and [c:610100] aren't[n]allowed near her, ma'am?[n]"
   },
   {
    "id": "000d1b",

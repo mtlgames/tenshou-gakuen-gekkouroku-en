@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "だが最も深刻なのは、[n]生徒の大半が[n]",
-   "en": "But gravest of all is this: the greater part of[n]the students[n]"
+   "en": "But gravest of all, most of the students[n]"
   },
   {
    "id": "000169",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "不安にうち負かされそうに[n]なっていることだ。[n]",
-   "en": "are on the verge of being defeated by their[n]own fear.[n]"
+   "en": "are on the verge of being crushed by their[n]own fear.[n]"
   },
   {
    "id": "0001ac",
@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だよね。希望は捨てないよ。[n]うん、絶対捨てない。[n]",
-   "en": "Right? I won't give up hope. Nope, never ever.[n]"
+   "en": "Right? I'm not giving up hope. Mm-hmm, not[n]ever.[n]"
   },
   {
    "id": "000326",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "不安なんてどこかへ[n]飛んでいっちゃいそう。[n]",
-   "en": "it feels like all my worries just fly away[n]somewhere.[n]"
+   "en": "it feels like all my worries could just fly away.[n]"
   },
   {
    "id": "0003a6",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いまはＳＧコースのみんなだけが[n]頼りなんだから。[n]",
-   "en": "You SG course people are the only ones we[n]can count on right now, you know.[n]"
+   "en": "You guys in the SG course are the only ones[n]we can count on right now, you know.[n]"
   },
   {
    "id": "000586",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いまはＳＧコースのみんなだけが[n]頼りなんだから。[n]",
-   "en": "You SG course people are the only ones we[n]can count on right now, you know.[n]"
+   "en": "You guys in the SG course are the only ones[n]we can count on right now, you know.[n]"
   },
   {
    "id": "00063c",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "じゃあな、[c:611000]。[n]バケモノ退治は頼んだぜ。[n]",
-   "en": "Farewell, [c:611000]. I leave the[n]monster slaying to you![n]"
+   "en": "Well, see you, [c:611000]. I leave[n]the monster slaying to you![n]"
   },
   {
    "id": "000733",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "じゃあな、[c:611000]。[n]しっかりしてくれよ。[n]",
-   "en": "Farewell, [c:611000]. Do pull[n]yourself together![n]"
+   "en": "Well, see you, [c:611000]. Do pull[n]yourself together![n]"
   },
   {
    "id": "00086e",

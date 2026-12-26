@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お、あっさり認めた！[n]たのもしーーっ。[n]",
-   "en": "Ooh, you didn't even hesitate! We're in good[n]haaands![n]"
+   "en": "Ooh, you just came right out and said you[n]can! We're in good haaands![n]"
   },
   {
    "id": "000274",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そんな露骨にイヤな顔しないでよーー[n]",
-   "en": "Don't make such an obviously icky faaace![n]"
+   "en": "Don't look so obviously miserable about iiit![n]"
   },
   {
    "id": "000424",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、[n]じゃあコアラグッズを探そうよ。[n]",
-   "en": "Okay, then let's look for some koala goods![n]"
+   "en": "Okay, then let's look for some koala[n]souvenirs![n]"
   },
   {
    "id": "00071a",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、コアラグッズ探そうよ。[n]",
-   "en": "Okay, let's go find some koala goods![n]"
+   "en": "Okay, let's go find some koala souvenirs![n]"
   },
   {
    "id": "0007bb",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、コアラグッズ探そう。[n]",
-   "en": "Okay, koala goods it is! Let's go look.[n]"
+   "en": "Okay, koala souvenirs it is! Let's go look.[n]"
   },
   {
    "id": "000864",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よし、[n]じゃあコアラグッズを探そうよ。[n]",
-   "en": "Okay, then let's look for some koala goods![n]"
+   "en": "Okay, then let's look for some koala[n]souvenirs![n]"
   },
   {
    "id": "00090e",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・じゃあ、いいよ。[n]",
-   "en": "......Fine, then.[n]"
+   "en": "...Fine, then.[n]"
   },
   {
    "id": "000a9a",

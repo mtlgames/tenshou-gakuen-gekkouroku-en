@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃん、どうしたの？[n]気合いはいりすぎ？[n]",
-   "en": "Rio-chan, what's wrong? Are you kinda[n]overdoing the fighting spirit?[n]"
+   "en": "Rio-chan, what's wrong? Aren't you getting a[n]liiittle too fired up?[n]"
   },
   {
    "id": "00017f",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・見境のない奴だ。[n]",
-   "en": "......There's just no stopping him.[n]"
+   "en": "...He'll hit on just anybody.[n]"
   },
   {
    "id": "000282",
@@ -90,14 +90,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・ふん。[n]",
-   "en": ".........Hmph.[n]"
+   "en": "...Hmph.[n]"
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あれ、[c:610600]もなんだか[n]いつもと違うなぁ。[n]",
-   "en": "Huh? [c:610600] seems kinda[n]different from usual too.[n]"
+   "en": "Huh? You're kinda different from usual too,[n][c:610600].[n]"
   },
   {
    "id": "000313",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "確かに、天照郷に着く前に墜落死じゃ[n]冗談ではすまない。[n]",
-   "en": "Indeed. If we crashed to our deaths before we[n]even reached Tenshou Village, it would be[n]beyond a joke.[n]"
+   "en": "Indeed. Crashing to our deaths before we[n]even reach Tenshou Village would be taking[n]the kidding too far.[n]"
   },
   {
    "id": "0004c5",

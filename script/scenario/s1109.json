@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん、ちがうな・・・・[n]",
-   "en": "Mm, no, it's not......[n]"
+   "en": "Mm, no, it's not...[n]"
   },
   {
    "id": "0000aa",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん・・あぁ・・・・キレイな空が・・・[n]おれは見たんだ・・・映画の神を・・・[n]",
-   "en": "Nn... ahh...... What a beautiful sky... I have[n]seen him... the God of Cinema...[n]"
+   "en": "Nn... ahh... What a beautiful sky... I have seen[n]him... the God of Cinema...[n]"
   },
   {
    "id": "00017a",
@@ -104,14 +104,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あー悪いけど、おまえら買い物頼むわ。[n]",
-   "en": "Ahh, my apologies, but I have an errand for[n]you two.[n]"
+   "en": "Ahh, sorry about this, you two, but I need you[n]to run an errand.[n]"
   },
   {
    "id": "000397",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "８ｍｍ用のスプライシングテープな。[n]店の場所はメモわたす。[n]",
-   "en": "Splicing tape, for 8mm film. I'll write you a[n]note with where the shop is.[n]"
+   "en": "Splicing tape, for 8mm film. I'll write down[n]where the shop is.[n]"
   },
   {
    "id": "0003e8",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、わかった、わかった・・・・・・[n]",
-   "en": "Yes, yes, I hear you, I hear you......[n]"
+   "en": "Yes, yes, I hear you, I hear you...[n]"
   },
   {
    "id": "00048d",

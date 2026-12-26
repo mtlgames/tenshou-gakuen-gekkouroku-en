@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "事が起こらなければ、我はお前の中で[n]ただ眠りつづけ、お前は平穏な生活を[n]",
-   "en": "Had nothing come to pass, I would only have[n]slept on within you, and you[n]"
+   "en": "Had nothing come to pass, I would have slept[n]on within you,[n]"
   },
   {
    "id": "000148",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "続けることができたであろう。[n]",
-   "en": "would have been able to go on living a life of[n]peace.[n]"
+   "en": "and you could have gone on living in peace.[n]"
   },
   {
    "id": "00017c",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "お前には我と意志を通じ、[n]我を受け入れる才がある。[n]",
-   "en": "You have the gift to share your will with[n]mine, and to receive me.[n]"
+   "en": "You have the gift to commune with me, and[n]to receive me.[n]"
   },
   {
    "id": "0001fb",
@@ -160,7 +160,7 @@
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "そうだ、器の男よ。[n]今この時より、お前が我が主だ。[n]",
-   "en": "Yes, man of the vessel. From this moment on,[n]you are my master.[n]"
+   "en": "Yes. So be it, O vessel. From this moment on,[n]you are my master.[n]"
   },
   {
    "id": "000648",

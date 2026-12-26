@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、来た来た。[n]おまえらが最後だぞー[n]",
-   "en": "Oho, here they come! You two are the last![n]"
+   "en": "Oho, here they come! You two are the last[n]ones baaack![n]"
   },
   {
    "id": "000146",
@@ -139,14 +139,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まったく、おまえってそういうの[n]奥手だからなぁ。[n]",
-   "en": "Jeez, you're so slow when it comes to this[n]stuff.[n]"
+   "en": "Jeez, you're always so shy about this kinda[n]stuff.[n]"
   },
   {
    "id": "000482",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "せっかくおれが気を利かせてやったのに[n]チャンスをものにできなかったのかぁ？[n]",
-   "en": "I go to all that trouble to set it up for you, and[n]you couldn't even grab your chance?[n]"
+   "en": "I go to all that trouble to set you two up, and[n]you still blew it?[n]"
   },
   {
    "id": "0004e3",

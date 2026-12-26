@@ -5,43 +5,43 @@
    "id": "00000d",
    "kind": "dlg",
    "jp": "好きな項目を選んでください。[n]",
-   "en": ""
+   "en": "Please choose any item you like.[n]"
   },
   {
    "id": "00046f",
    "kind": "dlg",
    "jp": "どのヘルプを閲覧しますか？[n]",
-   "en": ""
+   "en": "Which help topic do you want to see?[n]"
   },
   {
    "id": "00048f",
    "kind": "choice",
    "jp": "アドベンチャーモード",
-   "en": ""
+   "en": "Adventure Mode"
   },
   {
    "id": "0004a9",
    "kind": "choice",
    "jp": "バトルモード",
-   "en": ""
+   "en": "Battle Mode"
   },
   {
    "id": "0004bb",
    "kind": "choice",
    "jp": "相克関係ヘルプ",
-   "en": ""
+   "en": "Elemental Advantage Help"
   },
   {
    "id": "0004cf",
    "kind": "choice",
    "jp": "ヘルプモード終了",
-   "en": ""
+   "en": "Exit Help Mode"
   },
   {
    "id": "00057b",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "0005a3",
@@ -59,13 +59,13 @@
    "id": "000643",
    "kind": "dlg",
    "jp": "ヘルプモード選択に戻る時は[n]「戻る」をクリック[n]",
-   "en": ""
+   "en": "To go back to Help Select, choose Back.[n]"
   },
   {
    "id": "000699",
    "kind": "dlg",
    "jp": "ヘルプモード選択に戻りますか？[n]",
-   "en": ""
+   "en": "Do you want to go back to Help Select?[n]"
   },
   {
    "id": "0006bd",
@@ -83,7 +83,7 @@
    "id": "000753",
    "kind": "dlg",
    "jp": "ヘルプを終了してもよろしいですか？[n]",
-   "en": ""
+   "en": "Do you want to exit Help Mode?[n]"
   },
   {
    "id": "00077b",

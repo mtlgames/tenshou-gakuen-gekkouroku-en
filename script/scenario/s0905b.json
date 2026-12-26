@@ -55,14 +55,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・その女・・・[n]天照館の者か。[n]",
-   "en": "....That woman... From Tenshoukan?[n]"
+   "en": "...That woman... From Tenshoukan?[n]"
   },
   {
    "id": "0001c1",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "お初にお目に掛かる。[n]水間谷桔梗と申す。[n]",
-   "en": "We meet for the first time. I am called Kikyou[n]Mimatani.[n]"
+   "en": "I am honored to make your acquaintance.[n]Kikyou Mimatani is my name.[n]"
   },
   {
    "id": "000200",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・・ふん。[n]",
-   "en": "......Hmph.[n]"
+   "en": "...Hmph.[n]"
   },
   {
    "id": "00032d",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "こんなことは久しぶりです。[n]",
-   "en": "It has been long since that last happened.[n]"
+   "en": "It has been some time since anyone managed[n]as much.[n]"
   },
   {
    "id": "000442",

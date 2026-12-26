@@ -55,14 +55,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いや、むしろ前の一件があって、[n]月詠と神祇庁に積極的には[n]",
-   "en": "No, if anything, because of what happened[n]before, they seem to feel that with Tsukuyomi[n]and the Divine Affairs Agency,[n]"
+   "en": "No, if anything, what happened before has[n]left them wary of Tsukuyomi and the Divine[n]Affairs Agency.[n]"
   },
   {
    "id": "00022b",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "協力すべきではない。と、[n]考えているふしがあります。[n]",
-   "en": "we ought not to be too eager to cooperate.[n]That's my impression, at least.[n]"
+   "en": "They seem to feel that we ought not to be too[n]eager to cooperate.[n]"
   },
   {
    "id": "000276",
@@ -90,14 +90,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "当時は指導者が違ったとはいえ・・[n]",
-   "en": "They did have a different leader at the time,[n]but even so...[n]"
+   "en": "Granted, Tsukuyomi had a different leader[n]back then, but even so...[n]"
   },
   {
    "id": "000382",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そのうちの幾つかは、[n]月詠が行ったものでした。[n]",
-   "en": "Some of them were broken by Tsukuyomi.[n]"
+   "en": "it was Tsukuyomi that broke some of them.[n]"
   },
   {
    "id": "0003c7",
@@ -111,14 +111,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "その後の復旧の時に御封地を守る役目は[n]神祇庁主導で天照郷、月詠が協力して[n]",
-   "en": "but when the Seal Sites were restored, the[n]Agency took charge of guarding them, and[n]Tenshou Village and Tsukuyomi[n]"
+   "en": "but when the Seal Sites were restored, it was[n]decided that Tenshou Village and Tsukuyomi[n]"
   },
   {
    "id": "000471",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "行うことになりました。[n]そのことが、面白くないのでしょう。[n]",
-   "en": "were left to assist. I suppose that doesn't sit[n]well with them.[n]"
+   "en": "would guard them jointly, with the Agency in[n]charge. I suppose that doesn't sit well with[n]the Elders.[n]"
   },
   {
    "id": "0004c2",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "ふー・・・全く。[n]",
-   "en": "Whew... Give me a break.[n]"
+   "en": "Ugh... Give me a break.[n]"
   },
   {
    "id": "0006c6",
@@ -230,14 +230,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "結崎、あんた証明しなさいよ。[n][c:611400]が馬鹿になったのは、[n]",
-   "en": "Yuuzaki, you're going to testify for me. If[n][c:611400] has turned into an[n]idiot,[n]"
+   "en": "Yuuzaki, you're going to testify for me:[n][c:611400] turned into an idiot[n]"
   },
   {
    "id": "0008bd",
    "kind": "dlg",
    "speaker": "him",
    "jp": "月詠のカリキュラムのせいじゃなくて[n]あんたのせいだって。[n]",
-   "en": "it isn't because of Tsukuyomi's curriculum, it's[n]because of you.[n]"
+   "en": "because of YOU, not because of Tsukuyomi's[n]curriculum.[n]"
   },
   {
    "id": "00090c",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんまり面識はないみたいだけど、[n]天照館の制服着てるからわかるでしょ。[n]",
-   "en": "so you two hardly know each other. But she'll[n]be wearing a Tenshoukan uniform, so you'll[n]spot her.[n]"
+   "en": "so I gather they've hardly met. But she'll be[n]wearing a Tenshoukan uniform, so you'll spot[n]her.[n]"
   },
   {
    "id": "000f38",

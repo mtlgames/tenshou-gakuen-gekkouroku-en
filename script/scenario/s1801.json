@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "時間にして８０時間は、[n]天魔の追加の攻撃はなし。[n]",
-   "en": "By the clock, it's been eighty hours without[n]another tenma attack.[n]"
+   "en": "By the clock, it's been a good eighty hours[n]without another tenma attack.[n]"
   },
   {
    "id": "0000f0",
@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "館脇の提案でデジカメで定点撮影して[n]みたが、こっちでもほぼ変化なしや。[n]",
-   "en": "We took up Tatewaki's idea and shot it from a[n]fixed spot with a digital camera. Next to no[n]change there, too.[n]"
+   "en": "Tried Tatewaki's idea of shootin' it from one[n]fixed spot with a digital camera. Next to[n]nothin' there, either.[n]"
   },
   {
    "id": "000179",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "食事の方は、一食分の量を７０％に[n]まで減らしていますが、[n]",
-   "en": "As for foood, we've cut each meal down to[n]seventy percent, but...[n]"
+   "en": "As for food, we've cut each meal down to[n]seventy percent, but...[n]"
   },
   {
    "id": "0001c8",
@@ -55,14 +55,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それに、精神的な部分が心配です…[n]",
-   "en": "And I'm worried about how everyone's feeling[n]inside, too...[n]"
+   "en": "And I'm worried about how everyone's[n]holding up emotionally, too...[n]"
   },
   {
    "id": "000245",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "七瀬さん達が中心になって、[n]レクリエーションの方法を考えてますが[n]",
-   "en": "Nanase-san and the others are taking the lead[n]and thinking up some recreation, but...[n]"
+   "en": "Nanase-san and the others are taking the lead[n]and planning some fun activities, but...[n]"
   },
   {
    "id": "00029c",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "じゃあお前は、[c:610100]に[n]生け贄になれって言うのかよ！[n]",
-   "en": "So what, you're telling [c:610100][n]to go be a sacrifice!?[n]"
+   "en": "So what, you're telling [c:610100][n]to go sacrifice himself!?[n]"
   },
   {
    "id": "00087b",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから、それが言ってるって[n]言うんだよ！[n]",
-   "en": "And I'm telling you, that IS saying it![n]"
+   "en": "And I'm telling you, that's the same damn[n]thing![n]"
   },
   {
    "id": "000905",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こんなことで、チームワークを乱して[n]どうする？[n]",
-   "en": "What is the sense in ruining our teamwork[n]over something like this?[n]"
+   "en": "What do we gain by ruining our teamwork[n]over something like this?[n]"
   },
   {
    "id": "000a9a",
@@ -353,7 +353,7 @@
    "id": "0018a6",
    "kind": "caption",
    "jp": "学院内・夕",
-   "en": "Academy - Evening"
+   "en": "Campus - Evening"
   }
  ]
 }

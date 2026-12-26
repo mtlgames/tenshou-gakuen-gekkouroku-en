@@ -6,105 +6,105 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "いらっしゃい、[c:600000]くん。[n]待ってたわ。[n]",
-   "en": ""
+   "en": "Welcome, [c:600000]-kun. I've been[n]waiting for you.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "ずいぶん奥まで進んだようね・・[n]",
-   "en": ""
+   "en": "You seem to have come quite a long way[n]down...[n]"
   },
   {
    "id": "00008f",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "このぶんなら、近いうちに[n]黄泉の入り口まで辿り着くかも。[n]",
-   "en": ""
+   "en": "At this rate, you may reach the gateway to[n]Yomi before long.[n]"
   },
   {
    "id": "0000de",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "えぇ、応援してるわ。[n]",
-   "en": ""
+   "en": "Mm-hm, I'm cheering you on.[n]"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "あなたなら出来ると信じてる。[n]くじけないでね。[n]",
-   "en": ""
+   "en": "I believe you can do it. Don't lose heart, now.[n]"
   },
   {
    "id": "00014f",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "や、やだ。[n]冗談やめて。[n]",
-   "en": ""
+   "en": "S-Stop that. Don't tease me.[n]"
   },
   {
    "id": "00017e",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "わたし、そういうの苦手なの。[n]",
-   "en": ""
+   "en": "I'm no good with that sort of thing.[n]"
   },
   {
    "id": "0001b2",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "もう・・[n]お茶目すぎるわ、[c:600000]くん。[n]",
-   "en": ""
+   "en": "Honestly... You're too mischievous for your[n]own good, [c:600000]-kun.[n]"
   },
   {
    "id": "0001ef",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "えぇ。[n]",
-   "en": ""
+   "en": "Mm-hm.[n]"
   },
   {
    "id": "00020d",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "一緒に行くことは出来ないけど、[n]",
-   "en": ""
+   "en": "I can't go with you,[n]"
   },
   {
    "id": "000243",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "わたしはいつもここで、[n]あなたのことを考えているから。[n]",
-   "en": ""
+   "en": "but I'm always here, thinking of you.[n]"
   },
   {
    "id": "000290",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "喜んでもらえてうれしいわ。[n]でも気は抜かないでね。[n]",
-   "en": ""
+   "en": "I'm glad it makes you happy. But don't let[n]your guard down.[n]"
   },
   {
    "id": "0002d9",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "どうか無事に、[n]黄泉の入り口まで辿り着いて。[n]",
-   "en": ""
+   "en": "Please, reach the gateway to Yomi safe and[n]sound.[n]"
   },
   {
    "id": "00031c",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "えぇ。いつもあなたのことを[n]応援しているわ。[n]",
-   "en": ""
+   "en": "Mm-hm. I'm always cheering you on.[n]"
   },
   {
    "id": "00035f",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "わたしを信じて。[n]",
-   "en": ""
+   "en": "Trust me.[n]"
   },
   {
    "id": "000387",
@@ -118,21 +118,21 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "冗談のつもりかしら？[n]",
-   "en": ""
+   "en": "Is that supposed to be a joke?[n]"
   },
   {
    "id": "0003d9",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "私に対してその態度・・[n]度胸は認めてあげる。[n]",
-   "en": ""
+   "en": "Taking that attitude with me... You have[n]nerve, I'll grant you that.[n]"
   },
   {
    "id": "00041c",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "でも、二度とやめて。[n]とても不愉快だから。[n]",
-   "en": ""
+   "en": "But never do it again. I find it very[n]unpleasant.[n]"
   },
   {
    "id": "00045d",
@@ -146,77 +146,77 @@
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "冗談のつもりかしら？[n]",
-   "en": ""
+   "en": "Is that supposed to be a joke?[n]"
   },
   {
    "id": "0004af",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "私に対してその態度・・[n]度胸は認めてあげる。[n]",
-   "en": ""
+   "en": "Taking that attitude with me... You have[n]nerve, I'll grant you that.[n]"
   },
   {
    "id": "0004f2",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "でも、二度とやめて。[n]とても不愉快だから。[n]",
-   "en": ""
+   "en": "But never do it again. I find it very[n]unpleasant.[n]"
   },
   {
    "id": "000533",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "自信がなさそうね・・[n]",
-   "en": ""
+   "en": "You don't look very sure of yourself...[n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "ここまで来たのだから、[n]もっと自信を持っていいのよ？[n]",
-   "en": ""
+   "en": "You've come this far. You should have more[n]faith in yourself, you know?[n]"
   },
   {
    "id": "0005aa",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "こんな深くまで潜った人は、[n]本当に久しぶりだもの。[n]",
-   "en": ""
+   "en": "It really has been a long, long time since[n]anyone went down this deep.[n]"
   },
   {
    "id": "0005f3",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "だから、胸を張って、ね？[n]",
-   "en": ""
+   "en": "So hold your head high, okay?[n]"
   },
   {
    "id": "000623",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "自信がなさそうね・・[n]",
-   "en": ""
+   "en": "You don't look very sure of yourself...[n]"
   },
   {
    "id": "00064f",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "ここまで来たのだから、[n]もっと自信を持っていいのよ？[n]",
-   "en": ""
+   "en": "You've come this far. You should have more[n]faith in yourself, you know?[n]"
   },
   {
    "id": "00069a",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "こんな深くまで潜った人は、[n]本当に久しぶりだもの。[n]",
-   "en": ""
+   "en": "It really has been a long, long time since[n]anyone went down this deep.[n]"
   },
   {
    "id": "0006e3",
    "kind": "dlg",
    "speaker": "mkd",
    "jp": "だから、胸を張って、ね？[n]",
-   "en": ""
+   "en": "So hold your head high, okay?[n]"
   },
   {
    "id": "000744",

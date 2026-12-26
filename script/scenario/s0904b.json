@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ではわたしは[n]冷や茶をいただこうかな。[n]",
-   "en": "Then I believe I shall have a cold tea.[n]"
+   "en": "Then I believe I shall have some chilled tea.[n]"
   },
   {
    "id": "0001f3",
@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕も休憩したかったけど、[n]寮に戻るのを優先しようか。[n]",
-   "en": "I would have liked a rest myself, but let's put[n]getting back to the dorm first.[n]"
+   "en": "I would have liked a rest myself, but I suppose[n]getting back to the dorm comes first.[n]"
   },
   {
    "id": "00043a",

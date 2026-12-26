@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
+   "en": "I know we're on watch, but when there's this[n]much nothing going on, it makes you sleeepy.[n]"
   },
   {
    "id": "0000a9",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あの、光さん。[n]見張りの交代に来ました。[n]",
-   "en": "Um, Hikaru-san. I have come to take over the[n]lookout.[n]"
+   "en": "Um, Hikaru-san. I have come to take over the[n]watch.[n]"
   },
   {
    "id": "00025e",
@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも、あの鬼王さんたちは、[n]人と同じようには見えませんでした・・[n]",
-   "en": "But Mister Demon King and the others did[n]not look the same as humans to me...[n]"
+   "en": "But those Mister Demon Kings... They did not[n]seem the same as humans to me...[n]"
   },
   {
    "id": "000612",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしきっと、そうなれそうな気が[n]します。[n]",
-   "en": "...then I feel sure that I can become like that.[n]"
+   "en": "...then I feel sure that I can become that kind[n]of person.[n]"
   },
   {
    "id": "000a0e",

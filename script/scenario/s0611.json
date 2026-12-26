@@ -13,21 +13,21 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんだか、天魔ちゃんの巣に[n]踏み込んじゃったみたいね。[n]",
-   "en": "Looks like we walked right into the little[n]tenma-chans' nest, huh?[n]"
+   "en": "Looks like we walked right into a nest of[n]little tenma-chan, huh?[n]"
   },
   {
    "id": "000095",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ここにいた天魔ちゃんは、[n]東京に出てくる天魔ちゃんと違って[n]",
-   "en": "The tenma-chans in here weren't like the[n]ones that show up in Tokyo.[n]"
+   "en": "The tenma-chan in here weren't like the ones[n]that show up in Tokyo.[n]"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "悪さしてたんじゃないみたいだし・・・[n]悪いことしちゃったかなぁ。[n]",
-   "en": "It doesn't look like they were doing anything[n]bad... I kinda feel sorry for them now.[n]"
+   "en": "It doesn't look like they were doing anything[n]bad... Maybe we're the ones who did a bad[n]thing.[n]"
   },
   {
    "id": "00013d",
@@ -62,14 +62,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、来た来た。[n]おまえらが最後だぞー[n]",
-   "en": "Oho, here they come! You two are the last![n]"
+   "en": "Oho, here they come! You two are the last[n]ones baaack![n]"
   },
   {
    "id": "000259",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えー最後ーー？？[n]もしかして、ビリ？？[n]",
-   "en": "Whaaat, the last?? You mean we're in last[n]place??[n]"
+   "en": "Whaaat, we're laaast?? You mean, like, dead[n]last??[n]"
   },
   {
    "id": "000296",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まったく、おまえってそういうの[n]奥手だからなぁ。[n]",
-   "en": "Jeez, you're so slow when it comes to this[n]stuff.[n]"
+   "en": "Jeez, you're always so shy about this kinda[n]stuff.[n]"
   },
   {
    "id": "0005ee",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "せっかくおれが気を利かせてやったのに[n]チャンスをものにできなかったのかぁ？[n]",
-   "en": "I go to all that trouble to set it up for you, and[n]you couldn't even grab your chance?[n]"
+   "en": "I go to all that trouble to set you two up, and[n]you still blew it?[n]"
   },
   {
    "id": "00064f",

@@ -6,287 +6,287 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ち、ちがうんです、[n]こ、これはちがうんです！[n]",
-   "en": ""
+   "en": "N-No, it's not like that! It's r-really not like[n]that![n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "なーにーが違うのよ、麒一！[n]",
-   "en": ""
+   "en": "Then what, pray tell, iiis it like, Kiichi!?[n]"
   },
   {
    "id": "00008f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あああ・・・助けてください[n]水間谷先輩・・・・・[n]",
-   "en": ""
+   "en": "Aaaah... Please save me, Mimatani-senpai...[n]"
   },
   {
    "id": "0000d6",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "無理。[n]",
-   "en": ""
+   "en": "Impossible.[n]"
   },
   {
    "id": "0000f4",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ！[c:610a00]！[n]戻られたんですか！！[n]",
-   "en": ""
+   "en": "Ah! [c:610a00]! You're back!![n]"
   },
   {
    "id": "00012d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "お久しぶりです[c:610b00]。[n]前回の帰省から２ヶ月ぶりでしょうか？[n]",
-   "en": ""
+   "en": "It has been some time, [c:610b00].[n]Two months since your last homecoming, I[n]believe?[n]"
   },
   {
    "id": "000180",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "丁度いいわ、[c:610900]。[n]麒一をつかまえて！[n]",
-   "en": ""
+   "en": "Perfect timing, [c:610900]. Catch[n]Kiichi for me![n]"
   },
   {
    "id": "0001bf",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "実は今、とりこみ中でして。[n]",
-   "en": ""
+   "en": "In truth, you find us in the midst of a certain[n]matter.[n]"
   },
   {
    "id": "0001f1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そうなの、[c:610900]も手伝いなさい。[n]",
-   "en": ""
+   "en": "That's right. You help too,[n][c:610900].[n]"
   },
   {
    "id": "000229",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "何って、麒一が・・・・[n]",
-   "en": ""
+   "en": "With what, you ask? Kiichi here...[n]"
   },
   {
    "id": "000257",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "や、やめてください！[n][c:610a00]にバラすのだけは・・・[n]",
-   "en": ""
+   "en": "P-Please, don't! Anything but telling[n][c:610a00]...[n]"
   },
   {
    "id": "0002a0",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "数学で赤点、[n]いわゆるレッドポイントを取った。[n]",
-   "en": ""
+   "en": "He got a red mark in mathematics. A failing[n]grade. What is known, in English, as a \"Red[n]Point.\"[n]"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ああああ・・・・[n][c:610a00]にバレた・・・[n]",
-   "en": ""
+   "en": "Aaaah... Now [c:610a00] knows...[n]"
   },
   {
    "id": "000322",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "覚悟しなさい麒一。[n]",
-   "en": ""
+   "en": "Prepare yourself, Kiichi.[n]"
   },
   {
    "id": "00034c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "執行部員が赤点取った上に再試験も[n]落第点なんて許さないわよー[n]",
-   "en": ""
+   "en": "A Committee member who fails a test and[n]then fails the makeup test as well? I will not[n]stand for thaaat![n]"
   },
   {
    "id": "00039f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そ、そんなぁ・・・[n]",
-   "en": ""
+   "en": "Th-That's meeean...[n]"
   },
   {
    "id": "0003c9",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "今日から補習してあげるわ。[n]わたしの家に来なさい。[n]",
-   "en": ""
+   "en": "I shall be giving you extra lessons, starting[n]today. You will come to my house.[n]"
   },
   {
    "id": "000412",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "丁度、[c:610900]も戻ってきてる[n]ことだしね。[n]",
-   "en": ""
+   "en": "And [c:610900] happens to be[n]back at just the right time.[n]"
   },
   {
    "id": "000451",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "みっちりマンツーマンで鍛えてもらうわ。[n]",
-   "en": ""
+   "en": "I'll have {CALL} drill you thoroughly,[n]one-on-one.[n]"
   },
   {
    "id": "00048f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょっと油断してただけなんです。[n][c:610a00]は信じてくれますよね？[n]",
-   "en": ""
+   "en": "I just let my guard down a little, that's all.[n]You believe me, don't you,[n][c:610a00]?[n]"
   },
   {
    "id": "0004e4",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あぁ、[c:610a00]。[n]",
-   "en": ""
+   "en": "Ohhh, [c:610a00]![n]"
   },
   {
    "id": "00050a",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そ、そこまで僕のことを・・・[n]",
-   "en": ""
+   "en": "Y-You care about me that much...?[n]"
   },
   {
    "id": "00053e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "許されない関係ですね。[n]",
-   "en": ""
+   "en": "A forbidden love, I see.[n]"
   },
   {
    "id": "00056c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "二人とも、なにバカなことしてんのよ。[n]さぁ、さっさと行くわよ！[n]",
-   "en": ""
+   "en": "What are you two playing at? Now come[n]along, we're going![n]"
   },
   {
    "id": "0005c1",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あああああ・・・・・[n]助けて[c:610a00]・・・・[n]",
-   "en": ""
+   "en": "Aaaaaah... Save me, [c:610a00]...[n]"
   },
   {
    "id": "000602",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あぁ、その笑顔。[n]",
-   "en": ""
+   "en": "Ohhh, that smile![n]"
   },
   {
    "id": "00062a",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[c:610a00]なら[n]わかってもらえると思った・・・・[n]",
-   "en": ""
+   "en": "I just knew you'd understand,[n][c:610a00]...[n]"
   },
   {
    "id": "00066a",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "僕は、僕はうれしいです。[n]",
-   "en": ""
+   "en": "I'm so, so happy![n]"
   },
   {
    "id": "00069a",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "って、どうして手を・・・[n]",
-   "en": ""
+   "en": "Um, wait, why are you holding my hand...?[n]"
   },
   {
    "id": "0006ca",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "よくやったわ[c:610900]。[n]逃がすんじゃないわよ！[n]",
-   "en": ""
+   "en": "Well done, [c:610900]. Don't let[n]him get away![n]"
   },
   {
    "id": "00070d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "天使のような悪魔の微笑みですね。[n]",
-   "en": ""
+   "en": "The smile of a devil with an angel's face.[n]"
   },
   {
    "id": "000745",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そんなぁ、信じていたのに・・・[n]",
-   "en": ""
+   "en": "That's meeean! And I trusted you...[n]"
   },
   {
    "id": "00077b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ほら、行くわよ。[n]さっさと歩く。[n]",
-   "en": ""
+   "en": "Come, we're going. Quick march.[n]"
   },
   {
    "id": "0007b2",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そんなぁ、[c:610a00]なら[n]信じてくれると思ったのに・・・[n]",
-   "en": ""
+   "en": "That's meeean! I thought at least you would[n]believe me, [c:610a00]...[n]"
   },
   {
    "id": "0007fd",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "本当なんです、何かの間違いなんです。[n]",
-   "en": ""
+   "en": "It's true, I swear! There's been some kind of[n]mistake![n]"
   },
   {
    "id": "000839",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "今よ、桔梗！[n]",
-   "en": ""
+   "en": "Now, Kikyou![n]"
   },
   {
    "id": "00085d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "巌流奥義、絶水妙剣の一太刀。[n]",
-   "en": ""
+   "en": "Secret art of Ganryuu. One stroke of Zessui[n]Myouken.[n]"
   },
   {
    "id": "000891",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "うわあああああああああああああ。[n]",
-   "en": ""
+   "en": "Uwaaaaaaaaaaaah![n]"
   },
   {
    "id": "0008c9",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "心配ござらん。[n]峰打ちじゃ。[n]",
-   "en": ""
+   "en": "Fear not. 'Tis but the flat of the blade.[n]"
   },
   {
    "id": "0008fc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "当たり前よ。[n]",
-   "en": ""
+   "en": "I should certainly hope so.[n]"
   },
   {
    "id": "000920",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "さぁ、今の内に運ぶわよ、[n]足の方持って頂戴[c:610900]。[n]",
-   "en": ""
+   "en": "Now, let's carry him off while we can. Take[n]his feet, would you, [c:610900]?[n]"
   },
   {
    "id": "000a2f",

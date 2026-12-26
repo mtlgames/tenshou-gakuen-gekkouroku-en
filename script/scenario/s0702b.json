@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ただ、その、あの・・・[n]一回、聞いてみたくて。[n]",
-   "en": "It's just, um, well... I wanted to ask somebody,[n]just once.[n]"
+   "en": "It's just, um, well... There's something I've[n]been wanting to ask.[n]"
   },
   {
    "id": "0000db",
@@ -34,7 +34,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・・もう。[n]私、真面目に聞いてるのに。[n]",
-   "en": "......Oh, you. I'm being serious here.[n]"
+   "en": "...Oh, you. I'm being serious here.[n]"
   },
   {
    "id": "000156",
@@ -76,14 +76,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お、怒らないでよーー[n]私、真面目に聞いてるんだよ？[n]",
-   "en": "D-Don't get maaad! I'm asking you seriously,[n]you know?[n]"
+   "en": "D-Don't get maaad! I'm being serious here,[n]you know?[n]"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、そうだよね。[n]そんなことないよね。[n]",
-   "en": "......Mm-hmm, you're right. It doesn't, does it?[n]"
+   "en": "...Mm-hmm, you're right. It doesn't, does it?[n]"
   },
   {
    "id": "00032c",
@@ -167,7 +167,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ありがとう。また相談に乗ってね、[n][c:610f00]。[n]",
-   "en": "Thank you. Let me come to you for advice[n]again, [c:610f00].[n]"
+   "en": "Thank you. Can I come to you for advice again[n]sometime, [c:610f00]?[n]"
   },
   {
    "id": "000626",
@@ -188,14 +188,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "標準語だと思ってた言葉が[n]そうじゃなかった、ってのがショック。[n]",
-   "en": "I thought I was speaking standard Japanese,[n]and it turns out I wasn't. That's the shock.[n]"
+   "en": "I was so sure I was speaking standard[n]Japanese, and it turns out I wasn't. That's[n]what got me.[n]"
   },
   {
    "id": "000710",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うわぁ・・・どうしよう。[n]しばらく立ち直れないかも。[n]",
-   "en": "Oh gosh... What do I do? I might not get over[n]this for a while.[n]"
+   "en": "Oh gosh... What am I gonna do? I reckon it'll[n]take me a while to get over this.[n]"
   },
   {
    "id": "00075b",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ＳＧコースのカリキュラムが[n]あるんだよね？[n]",
-   "en": "You've got SG course classes now, right?[n]"
+   "en": "You've got the SG course now, right?[n]"
   },
   {
    "id": "000810",

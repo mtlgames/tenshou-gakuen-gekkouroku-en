@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "願掛けオリエンテーリングスタートだ。[n]",
-   "en": "The Wish-Making Orienteering begins![n]"
+   "en": "Let the Wish-Making Orienteering begin![n]"
   },
   {
    "id": "0002db",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、大丈夫。[n]わたしの生まれたとこも田舎だもん。[n]",
-   "en": "Hehe, don't worry. The place I was born is the[n]country too.[n]"
+   "en": "Hehe, don't worry. I was born out in the[n]country too.[n]"
   },
   {
    "id": "0005f5",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、大丈夫。[n]わたしの生まれたとこも田舎だもん。[n]",
-   "en": "Hehe, don't worry. The place I was born is the[n]country too.[n]"
+   "en": "Hehe, don't worry. I was born out in the[n]country too.[n]"
   },
   {
    "id": "000743",
@@ -272,7 +272,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふふ、大丈夫。[n]わたしの生まれたとこも田舎だもん。[n]",
-   "en": "Hehe, don't worry. The place I was born is the[n]country too.[n]"
+   "en": "Hehe, don't worry. I was born out in the[n]country too.[n]"
   },
   {
    "id": "000937",
@@ -286,7 +286,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ホントに合ってるか、[n]自信なくなってきちゃった。[n]",
-   "en": "I'm starting to lose confidence that we're[n]going the right way.[n]"
+   "en": "I'm starting to wonder if we're really going[n]the right way.[n]"
   },
   {
    "id": "0009ac",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしのカンが、合ってるよ大丈夫だよ[n]って言ってるし。[n]",
-   "en": "My intuition's telling me it's the right way,[n]it's okay.[n]"
+   "en": "My gut's telling me, \"This is the right way,[n]you're fine!\"[n]"
   },
   {
    "id": "000a27",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ふっふーん。用意いいでしょう。[n]",
-   "en": "Heheeen. I came prepared, didn't I?[n]"
+   "en": "Hm-hmmm! I came prepared, didn't I?[n]"
   },
   {
    "id": "000fb7",
@@ -643,7 +643,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え・・・[n]今のって・・・・[c:610f00]・・・・[n]",
-   "en": "Huh...? Was that just now...[n][c:610f00]...[n]"
+   "en": "Huh...? What was that just now...?[n][c:610f00]...[n]"
   },
   {
    "id": "00184a",

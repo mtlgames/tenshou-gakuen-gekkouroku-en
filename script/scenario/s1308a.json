@@ -83,7 +83,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]、[n]お前も大丈夫だろうな？[n]",
-   "en": "[c:610400]. You'd better be all[n]right too.[n]"
+   "en": "[c:610400]. Your head's in this[n]too, right?[n]"
   },
   {
    "id": "0002f7",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "いらぬお節介だったか。[n]",
-   "en": "So my concern wasn't needed.[n]"
+   "en": "So I should have minded my own business.[n]"
   },
   {
    "id": "00042e",
@@ -146,21 +146,21 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも、心の準備は出来てます。[n]みなさんのお役に立ちたいです。[n]",
-   "en": "I am ready in my heart too. I want to be of[n]help to everyone.[n]"
+   "en": "I have prepared myself too. I want to be of[n]help to everyone.[n]"
   },
   {
    "id": "0004e1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・[n]・・・ふん。[n]",
-   "en": "......Hmph.[n]"
+   "en": "...Hmph.[n]"
   },
   {
    "id": "00050e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、心の準備は出来てます。[n]みなさんのお役に立ちたいです。[n]",
-   "en": "I am ready in my heart. I want to be of help to[n]everyone.[n]"
+   "en": "I have prepared myself. I want to be of help to[n]everyone.[n]"
   },
   {
    "id": "000563",

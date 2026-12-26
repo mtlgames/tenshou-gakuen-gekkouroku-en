@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "そして、そこにあったのは確かに[n]わたしの姿でした。[n]",
-   "en": "And in them, without a doubt, was me.[n]"
+   "en": "And the one I saw in them looked, without a[n]doubt, just like me.[n]"
   },
   {
    "id": "0002d9",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "確かにあの姿はわたしでした。[n]",
-   "en": "but that was certainly how I look.[n]"
+   "en": "but that was certainly my face.[n]"
   },
   {
    "id": "000358",
@@ -307,14 +307,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれの剣は死を運ぶ剣だ。[n]",
-   "en": "My sword is a sword that brings death.[n]"
+   "en": "My sword brings death.[n]"
   },
   {
    "id": "000a6a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おまえや、あの天照の剣士の様に[n]人を活かす剣ではないのだろう。[n]",
-   "en": "It isn't one that lets people live. Not like[n]yours, or that swordswoman's from Tenshou.[n]"
+   "en": "It isn't one that saves lives. Not like yours, or[n]that swordswoman's from Tenshou.[n]"
   },
   {
    "id": "000abf",
@@ -335,21 +335,21 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ならば、ともに戦えるのだろうか。[n]",
-   "en": "So maybe we can fight side by side.[n]"
+   "en": "Then maybe... we could fight side by side?[n]"
   },
   {
    "id": "000b8a",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『千葉剣舞』が使用可能になった[n]",
-   "en": "Thousand Leaf Dance can now be used.[n]"
+   "en": "You can now use Thousand Leaf Dance.[n]"
   },
   {
    "id": "000bc0",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『友光活刀陣』が使用可能になった[n]",
-   "en": "Friends' Life Blade can now be used.[n]"
+   "en": "You can now use Friends' Life Blade.[n]"
   },
   {
    "id": "000bf8",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さーて、うちのかわいい後輩を[n]いたぶってくれた借りは返すぞ。[n]",
-   "en": "Aaall right, you guys, time to pay you back for[n]picking on our cute little junior![n]"
+   "en": "Aaall right, you guys, time to pay you back for[n]picking on our sweet little Yuu![n]"
   }
  ]
 }
