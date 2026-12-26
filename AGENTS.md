@@ -5,7 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 Sequel to Tenshou Gakuen Gensouroku. Its repo `../tenshou-gakuen-gensouroku-en/` (read-only from here) has the same developer's formats solved: read its `docs/re/`, `tools/`, `asm/` and `glossary.md` before reversing or naming anything, and copy what fits into this repo.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/gekkouroku_en.iso (written in phase 3; checks the dump against `rom.sha1` first)
+- Build:    `python -X utf8 tools/build.py`  -> build/gekkouroku_en.iso (checks the dump against `rom.sha1` first; no English goes in yet)
 - Check:    `python -X utf8 tools/check.py`  (every test in `tests/`; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/gekkouroku_en.iso`  (no argument: the original disc)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)

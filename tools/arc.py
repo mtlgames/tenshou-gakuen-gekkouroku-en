@@ -64,6 +64,34 @@ def read(f, lba, entry, perm, whole=False):
     return data if whole else data[: entry[2]]
 
 
+def pack(src, dst, perm, replace=None):
+    """Rewrite the archive file src (as dumped from the disc) to dst. replace: {entry name: new bytes}.
+    Order, names and keys stay; offsets and sizes follow the new lengths. No replace = the same bytes."""
+    replace = replace or {}
+    head = bytearray(header(src, 0, perm))
+    found = entries(head)
+    unknown = set(replace) - {e[0] for e in found}
+    assert not unknown, f"not in the archive: {sorted(unknown)}"
+    position = len(head)
+    dst.seek(position)
+    for i, entry in enumerate(found):
+        if entry[0] in replace:
+            data = replace[entry[0]]
+            size = len(data)
+            data += bytes(-size % 2048)
+        else:
+            size = entry[2]
+            data = read(src, 0, entry, perm, whole=True)
+        struct.pack_into("<2I", head, 16 + 16 * i, position, size)
+        dst.write(encrypt(data, perm, entry[3]))
+        position += len(data)
+    last = found[-1]  # anything after the last file is kept as it is
+    src.seek(last[1] + (last[2] + 2047) // 2048 * 2048)
+    dst.write(src.read())
+    dst.seek(0)
+    dst.write(encrypt(bytes(head), perm))
+
+
 def main(argv):
     with open(ISO, "rb") as f:
         which = argv[1] if argv[0] == "list" and len(argv) > 1 else "out"
