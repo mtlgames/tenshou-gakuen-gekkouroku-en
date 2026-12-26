@@ -6,133 +6,133 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "バカにして！[n]",
-   "en": ""
+   "en": "Don't mock us![n]"
   },
   {
    "id": "00003e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "やめろ、理緒。[n]",
-   "en": ""
+   "en": "Don't do it, Rio.[n]"
   },
   {
    "id": "000064",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "結崎、[c:610700]、あいつは[n]おまえらの言ってた・・・[n]",
-   "en": ""
+   "en": "Yuuzaki, [c:610700], is that the[n]one you two told us about...?[n]"
   },
   {
    "id": "0000ab",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ。違うヤツだが、邪気が同じだ。[n]多分、同類。[n]",
-   "en": ""
+   "en": "Yeah. I mean, it's a different guy, but the[n]malice feels the same. Prob'ly the same kind.[n]"
   },
   {
    "id": "0000f2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "やっかいだな。[n]",
-   "en": ""
+   "en": "That's trouble.[n]"
   },
   {
    "id": "000118",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おまえら、全員、ここから逃げて[n]外で待ってる御神と凛のところに行け。[n]",
-   "en": ""
+   "en": "Listen up, all of you. Get out of here and run[n]to Mikami and Rin. They're waiting outside.[n]"
   },
   {
    "id": "000173",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "応援を呼ぶなら一人でも・・・[n]",
-   "en": ""
+   "en": "If we're calling for backup, one of us is[n]enough...[n]"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "応援じゃない。[n]すぐに離れろって伝えるんだ。[n]",
-   "en": ""
+   "en": "Not backup. You tell them to clear out, right[n]now.[n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "こいつは、ただの敵じゃない。[n]ヤバすぎる。[n]",
-   "en": ""
+   "en": "This one's no ordinary enemy. He's bad news.[n]"
   },
   {
    "id": "00022b",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "ほう、耐えるか。[n]",
-   "en": ""
+   "en": "Hoh. You withstand it?[n]"
   },
   {
    "id": "000253",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "先ほどのは取り消そう。[n]ただの人間ではなさそうだな。[n]",
-   "en": ""
+   "en": "I take back what I said. You are no mere[n]human, it seems.[n]"
   },
   {
    "id": "00029e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "よし、外へでたらそのまま、まっすぐ[n]逃げるんだ。[n]",
-   "en": ""
+   "en": "Okay. Once you're outside, keep running.[n]Straight ahead.[n]"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "振り返る必要はない。[n]",
-   "en": ""
+   "en": "Don't bother looking back.[n]"
   },
   {
    "id": "000311",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ですが、教官一人を置いてはいけません。[n]",
-   "en": ""
+   "en": "But we can't leave you here on your own,[n]Instructor.[n]"
   },
   {
    "id": "00034f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ふん。おまえたちみたいなヒヨっ子に[n]心配されるほど腕は落ちてないさ。[n]",
-   "en": ""
+   "en": "Hah. I'm not so rusty that I need a bunch of[n]baby chicks worrying about me.[n]"
   },
   {
    "id": "0003aa",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "御武運を・・・京羅樹教官。[n]",
-   "en": ""
+   "en": "Good luck in battle... Instructor Kyouragi.[n]"
   },
   {
    "id": "0003dc",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まかせておけ。[n]",
-   "en": ""
+   "en": "Leave it to me.[n]"
   },
   {
    "id": "000402",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "身を挺して守るか。[n]その志は、ほめてやろう。[n]",
-   "en": ""
+   "en": "You shield them with your own body? I[n]commend your spirit.[n]"
   },
   {
    "id": "000445",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "はぁ？身を挺する？[n]そんな人情話は好みじゃないんだよッ！[n]",
-   "en": ""
+   "en": "Huh? With my own body? Sorry, pal, sob[n]stories just aren't my style![n]"
   }
  ]
 }

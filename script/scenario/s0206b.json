@@ -139,7 +139,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、お料理かあ。[n]あんまり自信ないなあ。[n]",
-   "en": "Hmmm, cooking, huh. I'm not very sure of[n]myself there.[n]"
+   "en": "Hmmm, cooking, huh. I don't know if I'm all[n]that good at it.[n]"
   },
   {
    "id": "0004e7",
@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、お料理かあ。[n]あんまり自信ないなあ。[n]",
-   "en": "Hmmm, cooking, huh. I'm not very sure of[n]myself there.[n]"
+   "en": "Hmmm, cooking, huh. I don't know if I'm all[n]that good at it.[n]"
   },
   {
    "id": "0006e3",
@@ -244,7 +244,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、お料理かあ。[n]あんまり自信ないなあ。[n]",
-   "en": "Hmmm, cooking, huh. I'm not very sure of[n]myself there.[n]"
+   "en": "Hmmm, cooking, huh. I don't know if I'm all[n]that good at it.[n]"
   },
   {
    "id": "000886",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、まあ、ケンカはやめとこう。[n]早く用事をすまさなきゃ・・[n]",
-   "en": "Yes, well, let us refrain from fighting. We[n]have errands to finish, and soon...[n]"
+   "en": "Yes, well, no more fighting. We need to finish[n]our errands soon...[n]"
   },
   {
    "id": "000ac7",
@@ -335,7 +335,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、まあ、ケンカはやめとこう。[n]早く用事をすまさなきゃ・・[n]",
-   "en": "Yes, well, let us refrain from fighting. We[n]have errands to finish, and soon...[n]"
+   "en": "Yes, well, no more fighting. We need to finish[n]our errands soon...[n]"
   },
   {
    "id": "000bbf",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、まあ、ケンカはやめよう。[n]早く用事をすまさなきゃ・・[n]",
-   "en": "Yes, well, let us not fight. We have errands to[n]finish, and soon...[n]"
+   "en": "Yes, well, let's stop fighting. We need to[n]finish our errands soon...[n]"
   },
   {
    "id": "000d4a",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーーん、お料理かあ。[n]あんまり自信ないなあ。[n]",
-   "en": "Hmmm, cooking, huh. I'm not very sure of[n]myself there.[n]"
+   "en": "Hmmm, cooking, huh. I don't know if I'm all[n]that good at it.[n]"
   },
   {
    "id": "000df6",

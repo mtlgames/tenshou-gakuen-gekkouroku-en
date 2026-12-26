@@ -6,105 +6,105 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "うん。うまく合流できたようだ。[n]",
-   "en": ""
+   "en": "Good. It would seem we have managed to join[n]up with them.[n]"
   },
   {
    "id": "000050",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "この洞穴はわたしもよく知らない部分が[n]多くて自信はなかったんだが。[n]",
-   "en": ""
+   "en": "There are many parts of this cave I don't[n]know well, so I must admit I wasn't confident.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]！[n]どこにいたのよ！通信も通じないし！[n]",
-   "en": ""
+   "en": "[c:610300]! Where were you!? We[n]couldn't even reach you on the[n]communicator![n]"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんで、すぐに戻ってこないのよ。[n]",
-   "en": ""
+   "en": "Why didn't you come straight back?[n]"
   },
   {
    "id": "000121",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ま、まぁ、天草さん。[c:610c00]も[n]無事だったのですから怒らずに。[n]",
-   "en": ""
+   "en": "N-Now, now, Amakusa-san.[n][c:610c00] is safe, so please don't[n]be angry.[n]"
   },
   {
    "id": "000174",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ん？[c:610c00]のとなりにいるのは？[n]",
-   "en": ""
+   "en": "Hm? Who is that with you,[n][c:610c00]?[n]"
   },
   {
    "id": "0001aa",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "おや、若林くんじゃないか、[n]お久しぶりだ。[n]",
-   "en": ""
+   "en": "My, my, if it isn't Wakabayashi-kun. It has[n]been a long time.[n]"
   },
   {
    "id": "0001eb",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "鷹取先輩！ご無事だったんですね。[n]",
-   "en": ""
+   "en": "Takatori-senpai! You're safe![n]"
   },
   {
    "id": "000223",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どなた？[n]",
-   "en": ""
+   "en": "And you are?[n]"
   },
   {
    "id": "000243",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "天照館執行部の先輩です。[n]僕らが学生の時の先代総代だった方で[n]",
-   "en": ""
+   "en": "He was my senpai on Tenshoukan's[n]Committee. He was the President before ours[n]when we were students.[n]"
   },
   {
    "id": "000296",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "今は鎮守人の隊長ですが、北の地での[n]作戦に参加したと聞いていたもので。[n]",
-   "en": ""
+   "en": "He's a shizumori captain now. I'd heard that[n]he took part in the operation up north, so...[n]"
   },
   {
    "id": "0002f3",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "その件では、那須乃家のお嬢さんには[n]お世話になってね。[n]",
-   "en": ""
+   "en": "In that matter, I am much obliged to the[n]young lady of the Nasuno family.[n]"
   },
   {
    "id": "000340",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "きみからもお礼を伝えてもらえると[n]助かるよ。[n]",
-   "en": ""
+   "en": "It would be a great help if you could pass on[n]my thanks as well.[n]"
   },
   {
    "id": "000383",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それでは、時間もないことだし[n]ここはさっさと祓って先へ進もう。[n]",
-   "en": ""
+   "en": "Now then, time is short. Let us exorcise this[n]lot quickly and press on.[n]"
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照郷の力を見せようじゃないか。[n]",
-   "en": ""
+   "en": "Let us show them what Tenshou Village can[n]do.[n]"
   },
   {
    "id": "000410",
@@ -118,189 +118,189 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "うん。うまく合流できたようだ。[n]",
-   "en": ""
+   "en": "Good. It would seem we have managed to join[n]up with them.[n]"
   },
   {
    "id": "000464",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "この洞穴はわたしもよく知らない部分が[n]多くて自信はなかったんだが。[n]",
-   "en": ""
+   "en": "There are many parts of this cave I don't[n]know well, so I must admit I wasn't confident.[n]"
   },
   {
    "id": "0004bd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]！[n]どこにいたのよ！通信も通じないし！[n]",
-   "en": ""
+   "en": "[c:610300]! Where were you!? We[n]couldn't even reach you on the[n]communicator![n]"
   },
   {
    "id": "0004fd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんで、すぐに戻ってこないのよ。[n]",
-   "en": ""
+   "en": "Why didn't you come straight back?[n]"
   },
   {
    "id": "000535",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[c:610a00]！ご無事だったんですね！[n]",
-   "en": ""
+   "en": "[c:610a00]! You're safe![n]"
   },
   {
    "id": "000568",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "おやおや。大歓迎だね、[c:610d00]。[n]",
-   "en": ""
+   "en": "My, my. Quite the warm welcome,[n][c:610d00].[n]"
   },
   {
    "id": "00059e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん？[c:610300]、その人は？[n]",
-   "en": ""
+   "en": "Hm? [c:610300], who's that?[n]"
   },
   {
    "id": "0005cc",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "鎮守人の鷹取先輩ですか！？[n]",
-   "en": ""
+   "en": "Aren't you Takatori-senpai, of the[n]shizumori!?[n]"
   },
   {
    "id": "0005fe",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "おや、会ったことがあったかな。[n]",
-   "en": ""
+   "en": "Oh? Have we met?[n]"
   },
   {
    "id": "000634",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はい、執行部での特別講義に来て[n]いただいたことがありました！！[n]",
-   "en": ""
+   "en": "Yes, sir! You came to give the Committee a[n]special lecture once!![n]"
   },
   {
    "id": "000689",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "あぁ、あの時の元気な忍者少年か。[n]",
-   "en": ""
+   "en": "Ah, the lively young ninja from that day.[n]"
   },
   {
    "id": "0006c1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どなた？[n]",
-   "en": ""
+   "en": "And you are?[n]"
   },
   {
    "id": "0006e1",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "天照館執行部の先輩です。[n]在学中は総代だったそうです。[n]",
-   "en": ""
+   "en": "He's our senpai from Tenshoukan's[n]Committee! I hear he was President when he[n]was a student![n]"
   },
   {
    "id": "00072e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "今は鎮守人の隊長ですが、北の地での[n]作戦に参加したと聞いてましたから…[n]",
-   "en": ""
+   "en": "He's a shizumori captain now, but I'd heard[n]he took part in the operation up north, so...[n]"
   },
   {
    "id": "00078b",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "その件は、あとでゆっくり説明する[n]として。時間もないことだし・・・[n]",
-   "en": ""
+   "en": "I shall explain that matter at leisure later.[n]Time is short, after all...[n]"
   },
   {
    "id": "0007e4",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ここはさっさと祓って先へ進もう。[n]天照郷の力を見せようじゃないか。[n]",
-   "en": ""
+   "en": "Let us exorcise this lot quickly and press on.[n]Let us show them what Tenshou Village can[n]do.[n]"
   },
   {
    "id": "00083d",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "は、はい！！[n][c:610a00]！鷹取先輩！！[n]",
-   "en": ""
+   "en": "Y-Yes, sir!! [c:610a00]![n]Takatori-senpai!![n]"
   },
   {
    "id": "000876",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "うん。うまく合流できたようだ。[n]",
-   "en": ""
+   "en": "Good. It would seem we have managed to join[n]up with them.[n]"
   },
   {
    "id": "0008ac",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "この洞穴はわたしもよく知らない部分が[n]多くて自信はなかったんだが。[n]",
-   "en": ""
+   "en": "There are many parts of this cave I don't[n]know well, so I must admit I wasn't confident.[n]"
   },
   {
    "id": "000905",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]！[n]どこにいたのよ！通信も通じないし！[n]",
-   "en": ""
+   "en": "[c:610300]! Where were you!? We[n]couldn't even reach you on the[n]communicator![n]"
   },
   {
    "id": "000945",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんで、すぐに戻ってこないのよ。[n]",
-   "en": ""
+   "en": "Why didn't you come straight back?[n]"
   },
   {
    "id": "00097d",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "おやおや、[n]ずいぶんな歓迎だね、[c:610d00]。[n]",
-   "en": ""
+   "en": "My, my. That is quite a welcome,[n][c:610d00].[n]"
   },
   {
    "id": "0009bc",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "恋人かい？[n]",
-   "en": ""
+   "en": "Your sweetheart?[n]"
   },
   {
    "id": "0009de",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なにを言うのよ。[n][c:610300]、その人は？[n]",
-   "en": ""
+   "en": "Wh-What are you talking about!?[n][c:610300], who is this?[n]"
   },
   {
    "id": "000a1d",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "鎮守人の隊長を務めてる鷹取祥悟。[n]目的は同じゆえ、同道させてもらうよ。[n]",
-   "en": ""
+   "en": "Shougo Takatori, a captain of the shizumori.[n]We share the same goal, so allow me to join[n]you.[n]"
   },
   {
    "id": "000a7a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "鎮守人！？[n]",
-   "en": ""
+   "en": "A shizumori!?[n]"
   },
   {
    "id": "000a9c",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "北の地では少々、おくれをとったが[n]退魔のプロの力、お見せしよう。[n]",
-   "en": ""
+   "en": "We were somewhat outdone in the north, but[n]let me show you what a professional exorcist[n]can do.[n]"
   }
  ]
 }

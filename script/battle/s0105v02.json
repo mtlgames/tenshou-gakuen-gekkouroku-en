@@ -11,19 +11,19 @@
    "id": "000043",
    "kind": "choice",
    "jp": "【戦闘１／基本】",
-   "en": ""
+   "en": "Battle 1: Basics"
   },
   {
    "id": "000059",
    "kind": "choice",
    "jp": "【戦闘２／移動】",
-   "en": ""
+   "en": "Battle 2: Movement"
   },
   {
    "id": "00006f",
    "kind": "choice",
    "jp": "【戦闘３／攻撃】",
-   "en": ""
+   "en": "Battle 3: Attacking"
   },
   {
    "id": "000085",
@@ -35,151 +35,151 @@
    "id": "000095",
    "kind": "dlg",
    "jp": "『転生學園月光録』における[n]戦闘の基本を説明します[n]",
-   "en": ""
+   "en": "This section explains the basics of battle in[n]Tenshou Gakuen Gekkouroku.[n]"
   },
   {
    "id": "0000d0",
    "kind": "dlg",
    "jp": "各味方ユニットは１ターン内に[n]「移動」と「行動」ができます[n]",
-   "en": ""
+   "en": "Each allied unit can both move and take an[n]action once per turn.[n]"
   },
   {
    "id": "000113",
    "kind": "dlg",
    "jp": "「行動」とは「移動」「待機」[n]コマンド以外のことをいいます[n]",
-   "en": ""
+   "en": "An action is any command other than Move[n]and Wait.[n]"
   },
   {
    "id": "000156",
    "kind": "dlg",
    "jp": "具体的には「攻撃」「技」[n]「道具」といったコマンドのことです[n]",
-   "en": ""
+   "en": "Specifically, these are commands such as[n]Attack, Skill and Item.[n]"
   },
   {
    "id": "00019b",
    "kind": "dlg",
    "jp": "「移動」と「行動」の実行順は[n]決まっていません[n]",
-   "en": ""
+   "en": "You can move and take your action in either[n]order.[n]"
   },
   {
    "id": "0001d2",
    "kind": "dlg",
    "jp": "「移動」や「行動」が終わったら[n]「待機」を選択してください[n]",
-   "en": ""
+   "en": "When you have finished moving or acting,[n]select Wait.[n]"
   },
   {
    "id": "000215",
    "kind": "dlg",
    "jp": "ユニットのターンが終了します[n]",
-   "en": ""
+   "en": "This ends the unit's turn.[n]"
   },
   {
    "id": "00023b",
    "kind": "dlg",
    "jp": "終了後には、[n]ターン終了の選択肢が表示されます[n]",
-   "en": ""
+   "en": "Afterwards, you will be asked whether to end[n]your turn.[n]"
   },
   {
    "id": "000272",
    "kind": "dlg",
    "jp": "ターン終了の選択肢は、[n]セレクトボタンでも表示できます[n]",
-   "en": ""
+   "en": "You can also bring up the option to end your[n]turn with the SELECT button.[n]"
   },
   {
    "id": "0002b8",
    "kind": "dlg",
    "jp": "ユニットの[n]移動方法を説明いたします[n]",
-   "en": ""
+   "en": "This section explains how to move units.[n]"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "jp": "移動させたいユニットに[n]カーソルをあわせ○ボタンを押します[n]",
-   "en": ""
+   "en": "Place the cursor on the unit you want to[n]move and press the Circle button.[n]"
   },
   {
    "id": "000328",
    "kind": "dlg",
    "jp": "画面左上にコマンドが表示されます[n]",
-   "en": ""
+   "en": "The commands appear in the upper left of the[n]screen.[n]"
   },
   {
    "id": "000352",
    "kind": "dlg",
    "jp": "表示されたコマンドの中から[n]「移動」を選択し○ボタンを押します[n]",
-   "en": ""
+   "en": "Select Move from the commands shown and[n]press the Circle button.[n]"
   },
   {
    "id": "000399",
    "kind": "dlg",
    "jp": "移動可能範囲が緑色で表示されます[n]",
-   "en": ""
+   "en": "The area the unit can move to is shown in[n]green.[n]"
   },
   {
    "id": "0003c3",
    "kind": "dlg",
    "jp": "移動可能範囲内の移動したいマスに[n]カーソルを合わせ○ボタンを押します[n]",
-   "en": ""
+   "en": "Place the cursor on the square you want[n]within that area and press the Circle button.[n]"
   },
   {
    "id": "000410",
    "kind": "dlg",
    "jp": "移動をキャンセルしたい場合は[n]×ボタンを押してください[n]",
-   "en": ""
+   "en": "To cancel the move, press the X button.[n]"
   },
   {
    "id": "00044f",
    "kind": "dlg",
    "jp": "ユニットが元の位置に戻ります[n]",
-   "en": ""
+   "en": "The unit returns to its original position.[n]"
   },
   {
    "id": "00047c",
    "kind": "dlg",
    "jp": "ユニットの[n]攻撃方法を説明いたします[n]",
-   "en": ""
+   "en": "This section explains how to attack with[n]units.[n]"
   },
   {
    "id": "0004a9",
    "kind": "dlg",
    "jp": "攻撃させたいユニットに[n]カーソルをあわせ○ボタンを押します[n]",
-   "en": ""
+   "en": "Place the cursor on the unit you want to[n]attack with and press the Circle button.[n]"
   },
   {
    "id": "0004ec",
    "kind": "dlg",
    "jp": "画面左上にコマンドが表示されます[n]",
-   "en": ""
+   "en": "The commands appear in the upper left of the[n]screen.[n]"
   },
   {
    "id": "000516",
    "kind": "dlg",
    "jp": "「攻撃」もしくは「技」を選択し[n]○ボタンを押します[n]",
-   "en": ""
+   "en": "Select Attack or Skill and press the Circle[n]button.[n]"
   },
   {
    "id": "000551",
    "kind": "dlg",
    "jp": "攻撃可能範囲が橙色で、[n]攻撃範囲が赤色で表示されます[n]",
-   "en": ""
+   "en": "The area within reach is shown in orange,[n]and the area the attack will hit in red.[n]"
   },
   {
    "id": "00058e",
    "kind": "dlg",
    "jp": "攻撃範囲を攻撃したい[n]敵に合わせ○ボタンを押します[n]",
-   "en": ""
+   "en": "Move the red area over the enemy you want[n]to attack and press the Circle button.[n]"
   },
   {
    "id": "0005c9",
    "kind": "dlg",
    "jp": "注意！[n]攻撃はキャンセルできません[n]",
-   "en": ""
+   "en": "Note![n]Attacks cannot be canceled.[n]"
   },
   {
    "id": "0005fb",
    "kind": "dlg",
    "jp": "ありがとうございました[n]",
-   "en": "Thank you for reading.[n]"
+   "en": "Thank you.[n]"
   }
  ]
 }

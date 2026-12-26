@@ -55,14 +55,14 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "初対面の方に[n]いきなりそのように言われて[n]",
-   "en": "If one were to say such a thing out of the blue[n]to a person one has only just met,[n]"
+   "en": "I suppose there may, on occasion, be a person[n]"
   },
   {
    "id": "000212",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "喜ぶ人も、[n]時にはいるかもしれません。[n]",
-   "en": "there may, on occasion, be those who would[n]be pleased.[n]"
+   "en": "who would be delighted to hear such words[n]from someone they have only just met.[n]"
   },
   {
    "id": "00024f",
@@ -251,21 +251,21 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "木ノ下さんと[n]同姓の知り合いでもいるのかい？[n]",
-   "en": "Do you happen to know someone with the[n]same surname as Kinoshita-san?[n]"
+   "en": "do you happen to know someone with the[n]same surname as Kinoshita-san?[n]"
   },
   {
    "id": "000810",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "その人との間に[n]悲しい思い出があるとか・・[n]",
-   "en": "Perhaps you share some sorrowful memory[n]with that person...[n]"
+   "en": "Perhaps you have some sorrowful memory of[n]that person...[n]"
   },
   {
    "id": "000851",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うん、たぶん照れ隠しだろう。[n]こいつ、照れ屋だから。[n]",
-   "en": "Yeah, he's probably just covering up. This[n]guy's super shy.[n]"
+   "en": "Yeah, he's probably just hiding how[n]embarrassed he is. This guy's super shy.[n]"
   },
   {
    "id": "00089c",
@@ -363,7 +363,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さびしー[n]",
-   "en": "Aww, I'm so lonely...[n]"
+   "en": "Awww, that's coooold![n]"
   },
   {
    "id": "000b6b",
@@ -454,7 +454,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕らの生活空間内に[n]必需品の補充施設を置く必要がある、[n]",
-   "en": "we need somewhere to restock on essentials[n]within our own living space.[n]"
+   "en": "we need somewhere close at hand to restock[n]on essentials.[n]"
   },
   {
    "id": "000e94",
@@ -568,7 +568,7 @@
    "id": "00194f",
    "kind": "place",
    "jp": "売店・地下",
-   "en": "Store - Basement"
+   "en": "School Store - B1"
   },
   {
    "id": "0019d4",
@@ -580,7 +580,7 @@
    "id": "001a0b",
    "kind": "place",
    "jp": "売店・地下",
-   "en": "Store - Basement"
+   "en": "School Store - B1"
   },
   {
    "id": "001a75",

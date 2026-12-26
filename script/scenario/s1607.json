@@ -6,28 +6,28 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "やはりダメですね。多少の験力を[n]ぶつけた程度では全く変化なしです。[n]",
-   "en": ""
+   "en": "No good after all. Hitting it with a bit of gen[n]power doesn't change it in the least.[n]"
   },
   {
    "id": "000073",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "結界構造の解析もダメね。[n]手がかりさえもない状態ですわ。[n]",
-   "en": ""
+   "en": "Analyzing the barrier's structure is no use,[n]either. We haven't so much as a clue to go on.[n]"
   },
   {
    "id": "0000c2",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "我々は、無力だな。[n]",
-   "en": ""
+   "en": "We are powerless, aren't we?[n]"
   },
   {
    "id": "0000ec",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "おまえらしくもないな、凛。[n]",
-   "en": ""
+   "en": "That's not like you, Rin.[n]"
   },
   {
    "id": "00011e",
@@ -41,230 +41,230 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "[r:3:ひかわなぎ]飛河薙！[n]",
-   "en": ""
+   "en": "Nagi Hikawa![n]"
   },
   {
    "id": "000166",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "どうして、ここに？[n]今はアメリカの研究所にいるはずだ。[n]",
-   "en": ""
+   "en": "What are you doing here? You should be at[n]your laboratory in America.[n]"
   },
   {
    "id": "0001b3",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "おれにも、それなりにコネクションは[n]ある。[n]",
-   "en": ""
+   "en": "I have connections of my own.[n]"
   },
   {
    "id": "0001f4",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "久しぶりだな、日本に戻ってくるのも[n]五年ぶりだ。[n]",
-   "en": ""
+   "en": "Been a while. First time back in Japan in five[n]years.[n]"
   },
   {
    "id": "00023b",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ふーん、かつての[r:7:ペンタファング]月詠学院退魔班が[n]全員集合というわけね。[n]",
-   "en": ""
+   "en": "Hmm. So Penta Fang, the Tsukuyomi[n]Academy Exorcism Squad of old, is assembled[n]in full.[n]"
   },
   {
    "id": "00029f",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ドームの外と中に分かれてしまって[n]いますけど。[n]",
-   "en": ""
+   "en": "Divided between the inside and the outside of[n]the dome, to be sure.[n]"
   },
   {
    "id": "0002e4",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "あの結界の構造解析は任せてもらおう。[n]",
-   "en": ""
+   "en": "Leave the analysis of the barrier's structure to[n]me.[n]"
   },
   {
    "id": "000320",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "あの結界の構造が分かると？[n]",
-   "en": ""
+   "en": "Are you saying you understand the structure[n]of that barrier?[n]"
   },
   {
    "id": "000352",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "機内でレポートと衛星写真の解析結果を[n]見せてもらった。[n]",
-   "en": ""
+   "en": "I read the reports and the satellite photo[n]analysis on the plane.[n]"
   },
   {
    "id": "00039f",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "見当はついている。[n]",
-   "en": ""
+   "en": "I have a good idea.[n]"
   },
   {
    "id": "0003c9",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "あの結界が発生してから、[n]すでに三日その姿を維持している。[n]",
-   "en": ""
+   "en": "That barrier appeared three days ago and still[n]holds its form.[n]"
   },
   {
    "id": "00041a",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "そのこと自体がヒントだ。[n]",
-   "en": ""
+   "en": "That fact is itself the hint.[n]"
   },
   {
    "id": "00044a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "どういうことですか？[n]",
-   "en": ""
+   "en": "What do you mean?[n]"
   },
   {
    "id": "000476",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "あの結界は、その外側と内側を空間的に、[n]そして、こちらの方が重要だが[n]",
-   "en": ""
+   "en": "The barrier separates outside from inside in[n]space and, more importantly,[n]"
   },
   {
    "id": "0004d1",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "時間的にも分けている。[n]",
-   "en": ""
+   "en": "in time.[n]"
   },
   {
    "id": "0004ff",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "つまり、外側の時間の流れと、[n]内側の時間の流れがズレている。[n]",
-   "en": ""
+   "en": "Meaning time outside and time inside are out[n]of step.[n]"
   },
   {
    "id": "000552",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "中は、外側よりも時間の流れが遅いか、[n]場合によっては流れが止まっている。[n]",
-   "en": ""
+   "en": "Inside, time flows slower than outside. In[n]some cases, it has stopped.[n]"
   },
   {
    "id": "0005b1",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "だから内側からは、限られた験力だけで[n]構築された短期間の結界でありながら[n]",
-   "en": ""
+   "en": "So from the inside, it's a short-term barrier,[n]built with a limited amount of gen power.[n]"
   },
   {
    "id": "000610",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "外側から見ると、その陣が長期間[n]構築され続けていることになる。[n]",
-   "en": ""
+   "en": "Seen from the outside, that formation goes on[n]being built for a long period.[n]"
   },
   {
    "id": "000665",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "なるほど。だが、どうしてそんなことを[n]する必要が？[n]",
-   "en": ""
+   "en": "I see. But why would he need to do such a[n]thing?[n]"
   },
   {
    "id": "0006ae",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "さあな。[n]",
-   "en": ""
+   "en": "Who knows.[n]"
   },
   {
    "id": "0006ce",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "だが、あの外と中を長時間へだてておく[n]必要があるのかもしれない。[n]",
-   "en": ""
+   "en": "He may need to keep outside and inside apart[n]for a long time.[n]"
   },
   {
    "id": "000725",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "何かの儀式か、それとも何かの繋がりを[n]断つためか。[n]",
-   "en": ""
+   "en": "For some ritual. Or to sever some connection.[n]"
   },
   {
    "id": "00076e",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "だが、今必要なのはあの結界の[n]構造解析とその解除だろう？[n]",
-   "en": ""
+   "en": "But what's needed now is to analyze the[n]barrier's structure and undo it. Correct?[n]"
   },
   {
    "id": "0007bd",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "助かる。それで、解析と術の解除には[n]どのぐらいかかる？[n]",
-   "en": ""
+   "en": "That would be a great help. How long will the[n]analysis and the undoing of the spell take?[n]"
   },
   {
    "id": "00080a",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "そうだな、構造解析に四日。[n]",
-   "en": ""
+   "en": "Let's see. Four days for the analysis.[n]"
   },
   {
    "id": "00083c",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "術の解除には、天照郷の鎮守人の力を[n]借りたとして三日というところだ。[n]",
-   "en": ""
+   "en": "Three to undo the spell, assuming the[n]shizumori of Tenshou Village lend their[n]power.[n]"
   },
   {
    "id": "000897",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "一週間か。[n]",
-   "en": ""
+   "en": "One week, then.[n]"
   },
   {
    "id": "0008b9",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "中ではどのぐらい時間が進んでいるのか[n]わかりませんが、心配ですね。[n]",
-   "en": ""
+   "en": "We cannot know how much time is passing[n]inside, but it is worrying.[n]"
   },
   {
    "id": "000912",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "多分、中には[n]あの鬼王もいるはずですから。[n]",
-   "en": ""
+   "en": "That Demon King is most likely in there too,[n]after all.[n]"
   },
   {
    "id": "000953",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あの結界が解けるまでは[n]彼らを助けに行くこともできない・・・[n]",
-   "en": ""
+   "en": "And until that barrier comes down, we can't[n]even go and help them...[n]"
   },
   {
    "id": "0009a6",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "それについてですが、一つ考えが[n]あります。[n]",
-   "en": ""
+   "en": "Regarding that, I have an idea.[n]"
   },
   {
    "id": "000ab9",
    "kind": "place",
    "jp": "対策本部",
-   "en": ""
+   "en": "Crisis Headquarters"
   },
   {
    "id": "000b75",
@@ -276,7 +276,7 @@
    "id": "000fbd",
    "kind": "caption",
    "jp": "月詠学院　西棟",
-   "en": ""
+   "en": "Tsukuyomi - West"
   }
  ]
 }

@@ -6,567 +6,567 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、わたしたちと一緒がいいの？[n][c:610500]は。[n]",
-   "en": ""
+   "en": "Oh my, you want to be with us,[n][c:610500]?[n]"
   },
   {
    "id": "000067",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "じゃあ、七瀬さんと天草さんはわたしと[n]一緒ですねー[n]",
-   "en": ""
+   "en": "Then Nanase-san and Amakusa-san will be[n]together with me, okaaay?[n]"
   },
   {
    "id": "0000b0",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": ""
+   "en": "Good! With that, the casting of our groups is[n]complete![n]"
   },
   {
    "id": "0000ee",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "レストランの予約は５時からだから、[n]時間になったら集まれよ。[n]",
-   "en": ""
+   "en": "The restaurant is booked for five, so assemble[n]when it's time![n]"
   },
   {
    "id": "000141",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーーい。[n]",
-   "en": ""
+   "en": "Okaaay![n]"
   },
   {
    "id": "000163",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うーん、どうしよう。[n]麒一、先に行って並んでいてよね。[n]",
-   "en": ""
+   "en": "Hmm, what to do? Kiichi, go on ahead and get[n]in line for me, would you?[n]"
   },
   {
    "id": "0001b0",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "は、はい。[n]",
-   "en": ""
+   "en": "Y-Yes, ma'am![n]"
   },
   {
    "id": "0001d2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふぅ、結構いろいろ見て回ったわね。[n]さすがに人が多くて、[n]",
-   "en": ""
+   "en": "Whew, we've seen quite a lot, haven't we? It[n]really is crowded, though.[n]"
   },
   {
    "id": "000221",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "並んでる時間が長いけど、[n]あなたたちと一緒だし、飽きないわね。[n]",
-   "en": ""
+   "en": "The lines are long, but I'm with you two, so I[n]never get bored.[n]"
   },
   {
    "id": "000276",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それより、のどが渇いたな。[n]何か買ってくる。ちょっと待ってろ。[n]",
-   "en": ""
+   "en": "Never mind that, I'm parched! I'll go and buy[n]something. Wait right there.[n]"
   },
   {
    "id": "0002cb",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、お願いね。[n]",
-   "en": ""
+   "en": "Fufu, thank you.[n]"
   },
   {
    "id": "0002f3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、楽しんでる[c:610500]？[n]",
-   "en": ""
+   "en": "So, are you having fun,[n][c:610500]?[n]"
   },
   {
    "id": "000323",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしは、てっきり由紀ちゃんか[n]理緒ちゃんを選ぶと思ってたけどなぁ。[n]",
-   "en": ""
+   "en": "I was sure you'd choose Yuki-chan or[n]Rio-chan, you know.[n]"
   },
   {
    "id": "00037e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "もしかして、わたしのこと・・・[n]",
-   "en": ""
+   "en": "Could it be that you're after me...?[n]"
   },
   {
    "id": "0003b4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まさか、槇三郎の方じゃないわよね？[n]",
-   "en": ""
+   "en": "Surely it's not Makisaburou you're after?[n]"
   },
   {
    "id": "0003ee",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、待ってるのもなんだし[n]二人でアレに乗らない？[n]",
-   "en": ""
+   "en": "Say, just waiting around is no fun. Shall the[n]two of us go on that?[n]"
   },
   {
    "id": "000437",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あの観覧車。[n]",
-   "en": ""
+   "en": "That Ferris wheel.[n]"
   },
   {
    "id": "00045b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "この時間なら、結構ムードでると[n]思うわよ。[n]",
-   "en": ""
+   "en": "At this hour, I think it would be quite[n]romantic.[n]"
   },
   {
    "id": "00049a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうね、行きましょう。[n]",
-   "en": ""
+   "en": "All right, let's go.[n]"
   },
   {
    "id": "0004c8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、待たせたな。[n]ちょっとそこのショーを・・・あれ？[n]",
-   "en": ""
+   "en": "Ho, I have returned! There's a show over[n]there we should... Huh?[n]"
   },
   {
    "id": "000515",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "どこ行った？[n]",
-   "en": ""
+   "en": "Where did they go?[n]"
   },
   {
    "id": "000539",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "悪くないわね。[n]街の風景まで見えるわ。[n]",
-   "en": ""
+   "en": "Not bad at all. You can even see out over the[n]city.[n]"
   },
   {
    "id": "000576",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ところで、気分はどう？[n]",
-   "en": ""
+   "en": "By the way, how are you feeling?[n]"
   },
   {
    "id": "0005a4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "何って、男と女が狭いスペースに[n]二人っきりなのよ。[n]",
-   "en": ""
+   "en": "What do I mean? A man and a woman, all[n]alone in a tiny little space.[n]"
   },
   {
    "id": "0005ed",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ちょっとは感じ入るものがないの[n]かしら？[n]",
-   "en": ""
+   "en": "Doesn't that stir up anything in you?[n]"
   },
   {
    "id": "00062c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "なんだか、面白くないわねぇ。[n]",
-   "en": ""
+   "en": "My, you're no fun.[n]"
   },
   {
    "id": "000660",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、キスしましょうか？[n]",
-   "en": ""
+   "en": "Say, shall we kiss?[n]"
   },
   {
    "id": "000690",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、じゃあ目をつぶって。[n]",
-   "en": ""
+   "en": "Oh my. Then close your eyes.[n]"
   },
   {
    "id": "0006c2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "期待させてゴメンね。[n]でも、ここまで。[n]",
-   "en": ""
+   "en": "Sorry for getting your hopes up. But this is as[n]far as it goes.[n]"
   },
   {
    "id": "0006ff",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "続きは、そうねぇ[n]",
-   "en": ""
+   "en": "As for the rest, let me see...[n]"
   },
   {
    "id": "000727",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あなたがもう少し頼りがいのある男に[n]なったらね。[n]",
-   "en": ""
+   "en": "Once you've become a man a girl can rely on[n]a bit more.[n]"
   },
   {
    "id": "00076e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、じゃあ目をつぶって。[n]",
-   "en": ""
+   "en": "Oh my. Then close your eyes.[n]"
   },
   {
    "id": "0007a0",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、かわいい表情が撮れたわ。[n]宝物にしましょうか。[n]",
-   "en": ""
+   "en": "Fufu, I got a picture of such a cute expression.[n]Shall I treasure it?[n]"
   },
   {
    "id": "0007eb",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ダメよ、暴れないの。[n]あぶないでしょう。[n]",
-   "en": ""
+   "en": "No, no, don't struggle. It's dangerous, you[n]know.[n]"
   },
   {
    "id": "00082a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "これは消さないわよ。[n]",
-   "en": ""
+   "en": "I'm not deleting this one.[n]"
   },
   {
    "id": "000856",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、本当にいいの？[n]",
-   "en": ""
+   "en": "Oh? Are you really sure?[n]"
   },
   {
    "id": "000882",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "しちゃうわよ。[n]",
-   "en": ""
+   "en": "I'll do it, you know.[n]"
   },
   {
    "id": "0008a8",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そして、そのことみんなに言っちゃう[n]わよ。[n]",
-   "en": ""
+   "en": "And then I'll tell everybody about it.[n]"
   },
   {
    "id": "0008e9",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、冗談よ。[n]",
-   "en": ""
+   "en": "Fufu, only joking.[n]"
   },
   {
    "id": "00090f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そんなことじゃ、悪い女にダマされ[n]ちゃうわよ。[n]",
-   "en": ""
+   "en": "Carry on like that, and some wicked woman[n]will take you for a ride.[n]"
   },
   {
    "id": "000954",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "しっかりしなさい[c:610500]。[n]",
-   "en": ""
+   "en": "Pull yourself together, [c:610500].[n]"
   },
   {
    "id": "000984",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、そんなに残念そうな顔して。[n]そういうのもかわいいかな。[n]",
-   "en": ""
+   "en": "Oh my, what a disappointed face. I suppose[n]that's cute too, in its way.[n]"
   },
   {
    "id": "0009d7",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、[c:610500]。[n]ちょっと目をつぶって。[n]",
-   "en": ""
+   "en": "Say, [c:610500]. Close your eyes[n]for a second.[n]"
   },
   {
    "id": "000a14",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、ここまで。[n]",
-   "en": ""
+   "en": "Fufu, that's as far as it goes.[n]"
   },
   {
    "id": "000a3c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "続きは、そうねぇ[n]",
-   "en": ""
+   "en": "As for the rest, let me see...[n]"
   },
   {
    "id": "000a64",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あなたがもう少し頼りがいのある男に[n]なったらね。[n]",
-   "en": ""
+   "en": "Once you've become a man a girl can rely on[n]a bit more.[n]"
   },
   {
    "id": "000aab",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、ごめんなさい。[n]",
-   "en": ""
+   "en": "Fufu, I'm sorry.[n]"
   },
   {
    "id": "000ad7",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "からかったのは悪かったわ。[n]",
-   "en": ""
+   "en": "It was mean of me to tease you.[n]"
   },
   {
    "id": "000b09",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "でもね、そういうのを聞き流せる度量も[n]必要よ。[n]",
-   "en": ""
+   "en": "But you know, you also need to be big enough[n]to let that sort of thing slide.[n]"
   },
   {
    "id": "000b4e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "男の子にはね。[n]",
-   "en": ""
+   "en": "If you're a boy, that is.[n]"
   },
   {
    "id": "000b74",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、そんな顔しちゃって。[n]",
-   "en": ""
+   "en": "Oh my, look at that face.[n]"
   },
   {
    "id": "000ba6",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ダメよ、そんなことじゃあ。[n]グズグズと決断力のない男はダメよ。[n]",
-   "en": ""
+   "en": "That won't do at all. A man who dithers and[n]can't make up his mind is no good.[n]"
   },
   {
    "id": "000bfb",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そういうの好きな子もいるみたいだけど[n]わたしは、パスかな。[n]",
-   "en": ""
+   "en": "Some girls seem to like that type, but I think[n]I'll pass.[n]"
   },
   {
    "id": "000c4c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、見てごらん[c:610500]。[n]あの街が、わたしたちが守るべき街。[n]",
-   "en": ""
+   "en": "Look over there, [c:610500]. That[n]city is the one we have to protect.[n]"
   },
   {
    "id": "000c9f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あの街に住む、人たちみんな[n]学校の仲間もその家族も全部あわせて[n]",
-   "en": ""
+   "en": "Everyone who lives there, our friends at[n]school, their families, every last one of[n]them...[n]"
   },
   {
    "id": "000cf4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしたちが守るもの。[n]",
-   "en": ""
+   "en": "They're what we protect.[n]"
   },
   {
    "id": "000d22",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "命をかける価値ある輝きを持ったものが[n]あそこにはいっぱいあふれている。[n]",
-   "en": ""
+   "en": "That place is overflowing with things that[n]shine, things worth staking your life on.[n]"
   },
   {
    "id": "000d7f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そういう風に思ってみると[n]ちがった見方もできるわよ。[n]",
-   "en": ""
+   "en": "Think of it that way, and you might see it in a[n]different light.[n]"
   },
   {
    "id": "000dca",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、[n]",
-   "en": ""
+   "en": "Oh my.[n]"
   },
   {
    "id": "000de8",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まさかやっぱりアイツが目当てなの[n]かしら？[n]",
-   "en": ""
+   "en": "Don't tell me he's the one you're after, after[n]all?[n]"
   },
   {
    "id": "000e29",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、待たせたな。[n]悪い悪い。[n]",
-   "en": ""
+   "en": "Ho, I have returned! My apologies.[n]"
   },
   {
    "id": "000e5e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "もう３０分も経ってるわよ。[n]いったい、どこまで買いに行ったの？[n]",
-   "en": ""
+   "en": "It's been thirty minutes already. Just how far[n]did you go to buy those?[n]"
   },
   {
    "id": "000eb3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それがよ、ちょっとそこのショーを[n]観てたらな、夢中になっちまって。[n]",
-   "en": ""
+   "en": "Well, you see, I stopped to watch the show[n]over there, and it had me spellbound![n]"
   },
   {
    "id": "000f0c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ははは、まぁ飲み物はおれのオゴリだ。[n]それで許してくれ。[n]",
-   "en": ""
+   "en": "Hahaha! Well, the drinks are on me. Forgive[n]me on that account![n]"
   },
   {
    "id": "000f5b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ずいぶん、ぬるくなってるわ。[n]",
-   "en": ""
+   "en": "They've gone awfully lukewarm.[n]"
   },
   {
    "id": "000f8f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "これならやっぱり観覧車に乗っていた[n]方が良かったわね[c:610500]。[n]",
-   "en": ""
+   "en": "We'd have been better off riding the Ferris[n]wheel after all, [c:610500].[n]"
   },
   {
    "id": "000fe2",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "観覧車ってアレか、[n]あのネズミーアイってのか。[n]",
-   "en": ""
+   "en": "Ferris wheel? You mean that thing? That[n]\"Nezumi Eye\"?[n]"
   },
   {
    "id": "001027",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、行くぞ！[n]",
-   "en": ""
+   "en": "Very well, we ride![n]"
   },
   {
    "id": "00104d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、見ろよ操、[c:611000]。[n]",
-   "en": ""
+   "en": "Ho! Look at that, Misao,[n][c:611000]![n]"
   },
   {
    "id": "00107d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "良い景色だぞ。[n]",
-   "en": ""
+   "en": "What a magnificent view![n]"
   },
   {
    "id": "0010a3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ちょ、ちょっと。[n]立ち上がらないで頂戴よ。[n]",
-   "en": ""
+   "en": "H-Hey! Don't stand up, please.[n]"
   },
   {
    "id": "0010e4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ただでさえ狭いんだから。[n]",
-   "en": ""
+   "en": "It's cramped enough in here as it is.[n]"
   },
   {
    "id": "001114",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お、もうちょっとこっちのアングルから[n]見た方がいいかな。[n]",
-   "en": ""
+   "en": "Oh, perhaps it would look better from an[n]angle a little more over here...[n]"
   },
   {
    "id": "001163",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そんなところに登ったらバランスが[n]くずれるわよ。[n]",
-   "en": ""
+   "en": "If you climb up there, you'll throw us off[n]balance.[n]"
   },
   {
    "id": "0011aa",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]止めて。[n]",
-   "en": ""
+   "en": "[c:610500], stop him![n]"
   },
   {
    "id": "0011cd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "くそっ、この窓はもうちょっと開かない[n]のか？[n]",
-   "en": ""
+   "en": "Curses! Won't this window open any wider?[n]"
   },
   {
    "id": "001210",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "きゃーー[c:610500]大丈夫？[n]怪我してない。[n]",
-   "en": ""
+   "en": "Eeeek! [c:610500], are you all[n]right? You're not hurt?[n]"
   },
   {
    "id": "00124d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大丈夫だったら、[n]そこから手を離して頂戴ね。[n]",
-   "en": ""
+   "en": "If you're all right, then kindly take your hand[n]off there.[n]"
   },
   {
    "id": "001290",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そういうのは二人っきりの時に・・・[n]",
-   "en": ""
+   "en": "Save that for when we're alone...[n]"
   },
   {
    "id": "0012ca",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、くそっ。[n]これって止まらないのか？[n]",
-   "en": ""
+   "en": "Argh, curses! Doesn't this thing stop?[n]"
   },
   {
    "id": "001309",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "いい加減にして頂戴！[n]",
-   "en": ""
+   "en": "That is quite enough![n]"
   },
   {
    "id": "001399",

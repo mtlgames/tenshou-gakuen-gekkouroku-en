@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "天照館高校からの交歓学生として[n]歓迎するわ。[n]",
-   "en": "We're glad to have you here as our exchange[n]student from Tenshoukan High.[n]"
+   "en": "We're glad to have you here as our exchange[n]student from Tenshoukan High School.[n]"
   },
   {
    "id": "0000e9",
@@ -34,14 +34,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "表向きは、この月詠学院と[n]君の母校、天照館高校の間の友好と[n]",
-   "en": "is all about friendship between Tsukuyomi[n]Academy and your old school, Tenshoukan[n]High,[n]"
+   "en": "is all about friendship between Tsukuyomi[n]Academy and your old school, Tenshoukan[n]High School,[n]"
   },
   {
    "id": "00017f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "互いの教育課程の内容向上のため[n]ということになってるの。[n]",
-   "en": "and about making the teaching better on both[n]sides.[n]"
+   "en": "and about improving the curriculum at both[n]schools.[n]"
   },
   {
    "id": "0001ce",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "天照館高校執行部にも[r:1:わず]僅かな時間しか[n]在籍していませんので[n]",
-   "en": "and he was only on Tenshoukan High's[n]Executive Committee for a short time,[n]"
+   "en": "and he was only on Tenshoukan High School's[n]Executive Committee for a short time,[n]"
   },
   {
    "id": "000353",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "この月詠学院のＳＧコース、退魔班も、[n]あなたの在籍していた天照館高校執行部[n]",
-   "en": "The SG course here at Tsukuyomi Academy,[n]our Exorcism Squad, is just like your old[n]Tenshoukan High Executive Committee:[n]"
+   "en": "The SG course at Tsukuyomi Academy, the[n]Exorcism Squad, is like your old Executive[n]Committee at Tenshoukan High School:[n]"
   },
   {
    "id": "000416",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あなたの派遣も、天照館高校から[n]月詠学院への援助ということになるわ。[n]",
-   "en": "Sending you here also counts as Tenshoukan[n]High lending Tsukuyomi Academy a hand.[n]"
+   "en": "Sending you here also counts as Tenshoukan[n]High School lending Tsukuyomi Academy a[n]hand.[n]"
   },
   {
    "id": "0007ba",
@@ -202,7 +202,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "天照館高校執行部にも[r:1:わず]僅かな時間しか[n]在籍していませんが[n]",
-   "en": "and he was only on Tenshoukan High's[n]Executive Committee for a short time,[n]"
+   "en": "and he was only on Tenshoukan High School's[n]Executive Committee for a short time,[n]"
   },
   {
    "id": "0008c8",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "その辺りはあなたの天照館とは[n]意見を異にするところね。[n]",
-   "en": "but that's one thing your Tenshoukan and us[n]don't see eye to eye on.[n]"
+   "en": "but that's one thing we don't see eye to eye[n]on with your Tenshoukan.[n]"
   },
   {
    "id": "000af6",
@@ -335,14 +335,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "天魔に唯一対抗できる力のことよ。[n]それは超能力のような術であったり[n]",
-   "en": "It's the only power that works against tenma.[n]For some people it's an art, kind of like ESP.[n]"
+   "en": "It's the only power that works against tenma.[n]For some people it's an art, something like[n]psychic powers.[n]"
   },
   {
    "id": "000e91",
    "kind": "dlg",
    "speaker": "him",
    "jp": "時には武道の達人の技であったりと[n]人によって種類は異なるわ。[n]",
-   "en": "For others it's the technique of a martial arts[n]master. It's different for everyone.[n]"
+   "en": "For others it's the skill of a master martial[n]artist. It's different for everyone.[n]"
   },
   {
    "id": "000ee4",
@@ -391,7 +391,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・・・ほめすぎたかしら。[n]",
-   "en": "...Maybe that was too much of a compliment.[n]"
+   "en": "...Maybe I praised you a little too much.[n]"
   },
   {
    "id": "001094",
@@ -440,7 +440,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "姫宮学長は、[n]僕と同い年のはずですから・・・[n]",
-   "en": "Um, Headmistress Himemiya, you should be[n]the same age as me, so...[n]"
+   "en": "Um, Headmistress Himemiya, I believe you[n]and I are the same age, so...[n]"
   },
   {
    "id": "00127c",
@@ -573,7 +573,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "でも、そういうタイプの男って[n]よく知ってるのよ。[n]",
-   "en": "But believe me, I know your type of guy inside[n]out.[n]"
+   "en": "But believe me, I know guys like you inside[n]out.[n]"
   },
   {
    "id": "00169c",
@@ -748,7 +748,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]が、所属していた[n]天照館高校執行部も[n]",
-   "en": "The Executive Committee you belonged to at[n]Tenshoukan High, [c:610c00],[n]"
+   "en": "The Executive Committee you belonged to at[n]Tenshoukan High School,[n][c:610c00],[n]"
   },
   {
    "id": "001d3d",
@@ -776,7 +776,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "装備や、あとの詳しいことは、[n]教官から聞いてもらうとして[n]",
-   "en": "You'll get the rest from your instructor, your[n]gear and all that.[n]"
+   "en": "Your instructor will fill you in on your gear[n]and all the other details.[n]"
   },
   {
    "id": "001e64",

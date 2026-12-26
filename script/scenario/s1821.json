@@ -277,7 +277,7 @@
    "id": "000f1c",
    "kind": "dlg",
    "jp": "セーブしますか？[n]",
-   "en": ""
+   "en": "Do you want to save?[n]"
   },
   {
    "id": "000f34",
@@ -295,7 +295,7 @@
    "id": "000f53",
    "kind": "caption",
    "jp": "最初から",
-   "en": ""
+   "en": "From the Start"
   }
  ]
 }

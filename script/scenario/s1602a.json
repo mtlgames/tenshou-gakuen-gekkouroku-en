@@ -6,217 +6,217 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よう、[c:600000]。[n]結崎と館脇も一緒か。[n]",
-   "en": ""
+   "en": "Hey, [c:600000]. And you've got Yuuzaki[n]and Tatewaki along, huh?[n]"
   },
   {
    "id": "000055",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おす。また隠し撮りか？[n]",
-   "en": ""
+   "en": "Yo. Sneaking photos of people again?[n]"
   },
   {
    "id": "000083",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ほどほどにしておかないと、[n]いつか捕まるよ？[n]",
-   "en": ""
+   "en": "If you don't keep it within bounds, they'll[n]arrest you one of these days, you know.[n]"
   },
   {
    "id": "0000c6",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "・・・・・お前ら、[n]なんつー人聞きの悪いことを。[n]",
-   "en": ""
+   "en": ".....You guys, that's a heck of a thing to say[n]about a pal.[n]"
   },
   {
    "id": "00010d",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕の写真は報道写真だ。[n]",
-   "en": ""
+   "en": "My photos are photojournalism.[n]"
   },
   {
    "id": "00013b",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "社会的に価値のあるものしか[n]僕は撮影しない。[n]",
-   "en": ""
+   "en": "I only shoot things that are of value to[n]society.[n]"
   },
   {
    "id": "00017e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、あそこ、[n]風でスカートが！！[n]",
-   "en": ""
+   "en": "Whoa, over there! The wind's got her skirt!![n]"
   },
   {
    "id": "0001b5",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "どこだー！[n]どこだー！[n]",
-   "en": ""
+   "en": "Wheeere!? Wheeere!?[n]"
   },
   {
    "id": "0001e2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "冗談だ。[n]",
-   "en": ""
+   "en": "Just kidding.[n]"
   },
   {
    "id": "000202",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そういう冗談やめろ！！[n]",
-   "en": ""
+   "en": "Don't joke about stuff like that!![n]"
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "00024e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もう一回言うけど、ほどほどに[n]しないと捕まるから。ほんとに。[n]",
-   "en": ""
+   "en": "I'll say it once more: keep it within bounds,[n]or you'll be arrested. I mean it.[n]"
   },
   {
    "id": "0002a1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あれ・・？[n]売店の木ノ下さん？[n]",
-   "en": ""
+   "en": "Oh...? Kinoshita-san, from the school store?[n]"
   },
   {
    "id": "0002d6",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あらみなさん、おそろいで。[n]",
-   "en": ""
+   "en": "Oh my, everyone is here together.[n]"
   },
   {
    "id": "000308",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おわ、木ノ下ちゃん。[n]偶然っすねー[n]",
-   "en": ""
+   "en": "Whoa, Kinoshita-chan! What a coincidence,[n]huh?[n]"
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "偶然ですね。[n]",
-   "en": ""
+   "en": "A coincidence indeed.[n]"
   },
   {
    "id": "000365",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "[c:611600]がお一人のときには、[n]よくここでお会いしてますが。[n]",
-   "en": ""
+   "en": "Although, when [c:611600] is[n]alone, we do have the pleasure of meeting[n]here quite often.[n]"
   },
   {
    "id": "0003b1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、マジっすか。[n]",
-   "en": ""
+   "en": "Huh? For real?[n]"
   },
   {
    "id": "0003d9",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あ、その・・[n]偶然、お会いしただけです。[n]",
-   "en": ""
+   "en": "Ah, that is... We merely happened to meet, by[n]pure coincidence.[n]"
   },
   {
    "id": "000418",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたし、学校帰りによく[n]ここへ来ますから・・[n]",
-   "en": ""
+   "en": "I often stop by here on my way home from[n]school, you see...[n]"
   },
   {
    "id": "00045b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]、お前、[n]おれに黙ってそんなことを・・[n]",
-   "en": ""
+   "en": "[c:610100], dude, you did that and[n]never said a word to me...?[n]"
   },
   {
    "id": "00049b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まあまあ、人のプライバシーだから[n]怒らなくても・・[n]",
-   "en": ""
+   "en": "Now, now, that's his private life. There's no[n]need to be angry...[n]"
   },
   {
    "id": "0004e4",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あ、ですが、[n]ここでＳＧコースのみなさんに[n]",
-   "en": ""
+   "en": "Ah, but if I may say so, to have met everyone[n]from the SG course here[n]"
   },
   {
    "id": "000525",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "お会い出来たのは[n][r:2:ぎょうこう]僥倖であるかもしれません。[n]",
-   "en": ""
+   "en": "may well be a most fortuitous turn of events.[n]"
   },
   {
    "id": "000579",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "その・・・[n]おかしなことを言うようですが、[n]",
-   "en": ""
+   "en": "You see... I am terribly sorry if this sounds[n]strange,[n]"
   },
   {
    "id": "0005ba",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あまり良くない気配をこのところ[n]感じるのです。[n]",
-   "en": ""
+   "en": "but of late I have been sensing a presence[n]that is not very good.[n]"
   },
   {
    "id": "0005ff",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "良くない気配・・ですか。[n]",
-   "en": ""
+   "en": "A presence that isn't good, you say...[n]"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・さっき、喫茶店で七瀬さんも[n]同じようなことを言っていたね。[n]",
-   "en": ""
+   "en": "...Nanase-san was saying something similar in[n]the cafe just now, wasn't she?[n]"
   },
   {
    "id": "000684",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい・・[n]なんだか不穏だな。[n]",
-   "en": ""
+   "en": "Hey, hey... This is getting kinda creepy.[n]"
   },
   {
    "id": "0006bb",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "脅かすつもりはありません。[n]ですが・・不安なもので。[n]",
-   "en": ""
+   "en": "It is not my intention to frighten you. It is[n]only that... I am uneasy.[n]"
   },
   {
    "id": "000706",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あの、お役に立てるかわかりませんが、[n]これをどうか・・[n]",
-   "en": ""
+   "en": "Um, I do not know whether it will be of any[n]use to you, but please, if you would, take[n]this...[n]"
   },
   {
    "id": "000753",
@@ -230,56 +230,56 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "みなさん、くれぐれも気をつけて[n]ください。[n]",
-   "en": ""
+   "en": "Everyone, I beg of you, please do be careful.[n]"
   },
   {
    "id": "0007c8",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたしに出来ることなら、[n]お力になりますから。[n]",
-   "en": ""
+   "en": "If there is anything at all that I can do, I shall[n]gladly be of assistance.[n]"
   },
   {
    "id": "00080d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "サンキュー、木ノ下ちゃん。[n]",
-   "en": ""
+   "en": "Thanks, Kinoshita-chan![n]"
   },
   {
    "id": "00083f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、これでも修羅場は[n]くぐってきたからな。[n]",
-   "en": ""
+   "en": "Hey, we've been through hell and back[n]already, y'know.[n]"
   },
   {
    "id": "000880",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今後、なにが起きようと[n]びびったりはしないよ。[n]",
-   "en": ""
+   "en": "Whatever happens from here on out, we're[n]not gonna chicken out.[n]"
   },
   {
    "id": "0008c5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はい。全てが終わったわけでは[n]ないことは、知っていますから。[n]",
-   "en": ""
+   "en": "Indeed. We're well aware that it isn't all over[n]yet.[n]"
   },
   {
    "id": "000918",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "えぇ・・そうですね。[n]",
-   "en": ""
+   "en": "Yes... that is so.[n]"
   },
   {
    "id": "000944",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ですが、くれぐれも[n]ご無理はなさらないように・・[n]",
-   "en": ""
+   "en": "But please, I beg of you, do not push[n]yourselves too hard...[n]"
   },
   {
    "id": "000a1c",

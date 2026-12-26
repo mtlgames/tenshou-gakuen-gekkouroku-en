@@ -6,49 +6,49 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "予想以上に手間取った。急がなくては。[n]",
-   "en": ""
+   "en": "That took more time than I had expected. We[n]must hurry.[n]"
   },
   {
    "id": "000056",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "Ｂ班、[c:610900]の方はうまく[n]やっているかしら。[n]",
-   "en": ""
+   "en": "I wonder if [c:610900] and the[n]rest of Team B are faring well.[n]"
   },
   {
    "id": "000099",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "裏路って言ってたけど、これって本当に[n]道って言えると思う[c:610300]？[n]",
-   "en": ""
+   "en": "They called it a \"back route\", but do you think[n]you can really call this a route,[n][c:610300]?[n]"
   },
   {
    "id": "0000f0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "途中、腹ばいでないと通れない所も[n]あったわよ。[n]",
-   "en": ""
+   "en": "There was even a spot back there where you[n]had to crawl on your belly to get through.[n]"
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんだか急造したって感じね。[n]",
-   "en": ""
+   "en": "It feels like somebody dug it in a hurry.[n]"
   },
   {
    "id": "000169",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なにを言ってるのよ。[n]",
-   "en": ""
+   "en": "Wh-What are you saying?[n]"
   },
   {
    "id": "000199",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "こんな所で。[n]",
-   "en": ""
+   "en": "In a place like this...[n]"
   },
   {
    "id": "0001bd",
@@ -62,21 +62,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まったく・・・[n]さっきの所で服も汚れちゃったし[n]",
-   "en": ""
+   "en": "Honestly... And my clothes got dirty back[n]there, too.[n]"
   },
   {
    "id": "000224",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "少しテンション落ちちゃったわ。[n]",
-   "en": ""
+   "en": "It's kind of brought me down.[n]"
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんで、うれしそうな顔してるのよ。[n]",
-   "en": ""
+   "en": "Why are you looking so happy?[n]"
   },
   {
    "id": "000294",
@@ -90,70 +90,70 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういえば、さっきの所、わたしの[n]すぐ後が[c:610300]だったけど・・・[n]",
-   "en": ""
+   "en": "Come to think of it, back there,[n][c:610300], you were right behind[n]me...[n]"
   },
   {
    "id": "000307",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まさか・・・・・見た？[n]",
-   "en": ""
+   "en": "Don't tell me... you looked?[n]"
   },
   {
    "id": "000335",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まったく、油断も隙もないんだから。[n]",
-   "en": ""
+   "en": "Honestly, I can't let my guard down around[n]you for a second.[n]"
   },
   {
    "id": "00036f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ。[n]服が汚れたんで、怒ってるの？[n]",
-   "en": ""
+   "en": "What? Are you mad because your clothes got[n]dirty?[n]"
   },
   {
    "id": "0003ac",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まったく。[n]",
-   "en": ""
+   "en": "Honestly.[n]"
   },
   {
    "id": "0003ce",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はいはい。[n]ムダ口たたかないで、先に行くわよ。[n]",
-   "en": ""
+   "en": "Yeah, yeah. Quit yapping and let's move on.[n]"
   },
   {
    "id": "000413",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "神経質なんだから。[n]",
-   "en": ""
+   "en": "You're so touchy.[n]"
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ？[n]さっきのところで、服でも汚れた？[n]",
-   "en": ""
+   "en": "What? Did you get your clothes dirty back[n]there or something?[n]"
   },
   {
    "id": "00047e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "テンション下がるからやめてよね。[n]",
-   "en": ""
+   "en": "Cut it out. You're bringing me down.[n]"
   },
   {
    "id": "0004b6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なに、悩んでるのよ。[n]",
-   "en": ""
+   "en": "What are you agonizing over?[n]"
   },
   {
    "id": "0004e2",
@@ -167,56 +167,56 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういえば、さっきの所、わたしの[n]すぐ後が[c:610300]だったけど・・・[n]",
-   "en": ""
+   "en": "Come to think of it, back there,[n][c:610300], you were right behind[n]me...[n]"
   },
   {
    "id": "000555",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まさか・・・・・見た？[n]",
-   "en": ""
+   "en": "Don't tell me... you looked?[n]"
   },
   {
    "id": "000583",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まったく、油断も隙もないんだから。[n]",
-   "en": ""
+   "en": "Honestly, I can't let my guard down around[n]you for a second.[n]"
   },
   {
    "id": "0005bd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さて、この先は少し広くなっている[n]みたいだけど。[n]",
-   "en": ""
+   "en": "Now then, it looks like it opens up a little[n]ahead.[n]"
   },
   {
    "id": "000604",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "誰！？[n]",
-   "en": ""
+   "en": "Who's there!?[n]"
   },
   {
    "id": "000622",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "白面を倒した者たちが来たと聞いたが[n]まさかお前達のことではあるまいな？[n]",
-   "en": ""
+   "en": "I heard that the ones who felled Byakumen[n]had come. Surely that does not mean you?[n]"
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "鬼王！[n]",
-   "en": ""
+   "en": "A Demon King![n]"
   },
   {
    "id": "00069d",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "手合わせしてみれば、わかるか。[n]",
-   "en": ""
+   "en": "If we cross blades, I shall know.[n]"
   },
   {
    "id": "000824",
@@ -228,7 +228,7 @@
    "id": "000d6e",
    "kind": "caption",
    "jp": "洞窟内　裏口",
-   "en": ""
+   "en": "Cave - Back Way In"
   }
  ]
 }

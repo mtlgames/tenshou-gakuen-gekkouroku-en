@@ -1,0 +1,106 @@
+{
+  "styles": {
+    "header": {"font": "KaushanScript-Regular.ttf", "size": 24, "color": [181, 177, 201], "outline": [75, 83, 119, 2]},
+    "burst": {"font": "KaushanScript-Regular.ttf", "size": 18, "narrow": 0.6},
+    "ring": {"font": "KaushanScript-Regular.ttf", "size": 18, "narrow": 0.6, "color": [229, 213, 213], "outline": [229, 213, 213, 4]},
+    "splash": {"font": "KaushanScript-Regular.ttf", "size": 54, "outline": [57, 146, 254, 4], "glow": [57, 146, 254, 7], "shadow": [57, 146, 254, 3, 4]},
+    "turn": {"font": "KaushanScript-Regular.ttf", "size": 25, "color": [255, 255, 255], "color2": [190, 200, 215], "outline": [7, 33, 68, 2], "shadow": [7, 33, 68, 2, 2]},
+    "tile": {"font": "BarlowCondensed-Bold.ttf", "size": 17, "rotate": -90, "narrow": 0.7},
+    "logo": {"font": "KaushanScript-Regular.ttf", "size": 46, "color": [255, 225, 80], "color2": [225, 40, 10], "outline": [50, 8, 0, 3], "glow": [255, 130, 20, 8]}
+  },
+  "pictures": {
+    "0151": [{"replace": "- Battle End -", "box": [4, 2, 192, 36], "style": "header"}],
+    "0152": [{"replace": "- Battle Start -", "box": [4, 2, 192, 36], "style": "header"}],
+    "0194": [
+      {"inpaint": [1, 18, 62, 28], "ink": [[229, 213, 213], [79, 23, 0], [0, 110, 255], [137, 254, 255]], "near": 80, "grow": 3},
+      {"text": "Cover", "box": [1, 16, 62, 32], "style": "ring"},
+      {"text": "Cover", "box": [3, 18, 58, 28], "style": "burst", "color": [170, 255, 255], "color2": [0, 100, 255], "outline": [79, 23, 0, 2]}
+    ],
+    "0195": [
+      {"inpaint": [1, 18, 62, 28], "ink": [[229, 213, 213], [45, 45, 0], [0, 160, 90], [137, 254, 255]], "near": 80, "grow": 3},
+      {"text": "Cover", "box": [1, 16, 62, 32], "style": "ring"},
+      {"text": "Cover", "box": [3, 18, 58, 28], "style": "burst", "color": [170, 255, 255], "color2": [0, 150, 70], "outline": [55, 40, 0, 2]}
+    ],
+    "0196": [
+      {"inpaint": [12, 16, 104, 34], "ink": [[229, 213, 213], [45, 0, 140], [200, 0, 40]], "near": 80, "grow": 3},
+      {"text": "Follow-Up", "box": [10, 14, 108, 36], "style": "ring", "size": 22},
+      {"text": "Follow-Up", "box": [12, 16, 104, 32], "style": "burst", "size": 22, "color": [255, 250, 60], "color2": [255, 40, 0], "outline": [45, 0, 140, 2]}
+    ],
+    "0197": [
+      {"inpaint": [3, 17, 58, 32], "ink": [[229, 213, 213], [60, 0, 0], [230, 20, 0]], "near": 55, "grow": 2},
+      {"text": "Rescue", "box": [1, 16, 62, 32], "style": "ring"},
+      {"text": "Rescue", "box": [3, 18, 58, 28], "style": "burst", "color": [255, 170, 80], "color2": [230, 10, 0], "outline": [60, 0, 0, 2]}
+    ],
+    "0198": [
+      {"inpaint": [17, 0, 30, 64], "ink": [[229, 213, 213], [43, 0, 76], [93, 0, 103], [141, 0, 65]], "near": 70, "grow": 3},
+      {"text": "Challenge", "box": [0, 16, 64, 32], "style": "ring", "size": 16},
+      {"text": "Challenge", "box": [2, 18, 60, 28], "style": "burst", "size": 16, "color": [255, 170, 30], "color2": [255, 100, 20], "outline": [93, 0, 103, 2]}
+    ],
+    "0199": [
+      {"inpaint": [1, 20, 63, 26], "ink": [[229, 213, 213], [40, 0, 110], [0, 140, 255], [150, 255, 255]], "near": 80, "grow": 3},
+      {"text": "Dodge", "box": [1, 16, 62, 32], "style": "ring"},
+      {"text": "Dodge", "box": [3, 18, 58, 28], "style": "burst", "color": [255, 255, 255], "color2": [0, 170, 255], "outline": [40, 0, 110, 2]}
+    ],
+    "0200": [
+      {"inpaint": [2, 18, 62, 32], "ink": [[229, 213, 213], [10, 60, 30], [40, 220, 120], [190, 255, 210]], "near": 80, "grow": 3},
+      {"text": "Healing", "box": [1, 16, 62, 32], "style": "ring"},
+      {"text": "Healing", "box": [3, 18, 58, 28], "style": "burst", "color": [220, 255, 230], "color2": [20, 220, 110], "outline": [10, 60, 30, 2]}
+    ],
+    "0201": [
+      {"inpaint": [2, 14, 60, 34], "ink": [[229, 213, 213], [79, 30, 0], [255, 255, 190]], "near": 80, "grow": 3},
+      {"text": "Cheering", "box": [0, 15, 64, 32], "style": "ring"},
+      {"text": "Cheering", "box": [2, 17, 60, 28], "style": "burst", "color": [255, 255, 220], "color2": [255, 220, 0], "outline": [80, 35, 0, 2]}
+    ],
+    "0287": [
+      {"inpaint": [1, 17, 61, 32], "ink": [[229, 213, 213], [60, 0, 90], [255, 220, 200]], "near": 80, "grow": 3},
+      {"text": "Counter", "box": [1, 16, 62, 32], "style": "ring"},
+      {"text": "Counter", "box": [3, 18, 58, 28], "style": "burst", "color": [255, 255, 235], "color2": [255, 70, 0], "outline": [60, 0, 90, 2]}
+    ],
+    "1724": [
+      {"inpaint": [352, 100, 216, 278], "ink": [[35, 5, 0], [75, 10, 0], [130, 20, 0], [180, 30, 0]], "near": 30, "grow": 7, "within": [[440, 100], [568, 100], [568, 378], [352, 378], [352, 140], [440, 140]], "stripes": 4},
+      {"inpaint": [356, 270, 52, 38], "stripes": 4},
+      {"text": "Tenshou Gakuen\nGekkouroku", "box": [290, 140, 334, 160], "style": "logo", "leading": 58}
+    ],
+    "1725": [{"replace": "End", "box": [2, 8, 92, 76], "font": "KaushanScript-Regular.ttf", "size": 52, "color": [255, 255, 255]}],
+    "1726": [
+      {"inpaint": [3, 3, 18, 36], "ink": [[20, 20, 20], [90, 90, 90]], "near": 65, "grow": 1},
+      {"text": "Joining", "box": [2, 1, 20, 40], "style": "tile", "color": [20, 20, 20]},
+      {"inpaint": [27, 3, 18, 36], "ink": [[30, 0, 0], [80, 10, 10]], "near": 55, "grow": 1},
+      {"text": "Joining", "box": [26, 1, 20, 40], "style": "tile", "color": [30, 0, 0], "shadow": [255, 190, 180, 1, 1]}
+    ],
+    "1729": [
+      {"fill": [174, 125, 12, 14], "color": [190, 20, 20]},
+      {"text": "A", "box": [170, 122, 20, 20], "font": "BarlowCondensed-Bold.ttf", "size": 19, "outline": [10, 10, 10, 2]}
+    ],
+    "1730": [
+      {"stretch": [9, 3, 126, 26], "column": 72},
+      {"text": "Combo Skill", "box": [8, 2, 128, 28], "font": "KaushanScript-Regular.ttf", "size": 22, "shadow": [0, 0, 0, 2, 2]}
+    ],
+    "1733": [{"replace": "Advantage", "box": [0, 0, 64, 24], "font": "KaushanScript-Regular.ttf", "size": 16, "color": [255, 205, 100], "color2": [235, 130, 100], "outline": [4, 3, 3, 2], "narrow": 0.7}],
+    "1735": [{"replace": "Battle Start", "box": [6, 22, 308, 84], "style": "splash"}],
+    "1736": [
+      {"patch": [20, 13, 270, 36], "from": [20, 12], "tile": [270, 1]},
+      {"text": "Ally Squad A Turn", "box": [26, 14, 256, 36], "style": "turn"},
+      {"patch": [20, 85, 270, 36], "from": [20, 84], "tile": [270, 1]},
+      {"text": "Ally Squad B Turn", "box": [26, 86, 256, 36], "style": "turn"},
+      {"patch": [20, 157, 270, 36], "from": [20, 156], "tile": [270, 1]},
+      {"text": "Enemy Squad A Turn", "box": [26, 158, 256, 36], "style": "turn"},
+      {"patch": [20, 229, 270, 36], "from": [20, 228], "tile": [270, 1]},
+      {"text": "Enemy Squad B Turn", "box": [26, 230, 256, 36], "style": "turn"},
+      {"patch": [20, 301, 270, 36], "from": [20, 300], "tile": [270, 1]},
+      {"text": "Enemy Squad C Turn", "box": [26, 302, 256, 36], "style": "turn"},
+      {"patch": [20, 373, 270, 36], "from": [20, 372], "tile": [270, 1]},
+      {"text": "Enemy Squad D Turn", "box": [26, 374, 256, 36], "style": "turn"},
+      {"patch": [20, 445, 270, 36], "from": [20, 444], "tile": [270, 1]},
+      {"text": "Enemy Squad E Turn", "box": [26, 446, 256, 36], "style": "turn"},
+      {"patch": [20, 517, 270, 36], "from": [20, 516], "tile": [270, 1]},
+      {"text": "Ally Squad B Turn", "box": [26, 518, 256, 36], "style": "turn"}
+    ],
+    "1737": [
+      {"clear": [28, 0, 42, 23]},
+      {"text": "Squad", "box": [28, 2, 42, 22], "font": "KaushanScript-Regular.ttf", "size": 16, "outline": [6, 6, 5, 2], "narrow": 0.7},
+      {"clear": [98, 0, 45, 23]},
+      {"text": "Squad", "box": [99, 2, 43, 22], "font": "KaushanScript-Regular.ttf", "size": 16, "outline": [6, 6, 5, 2], "narrow": 0.7}
+    ]
+  }
+}

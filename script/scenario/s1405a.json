@@ -6,224 +6,224 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "どうです、おいしいでしょう？[n]ここのところてん。[n]",
-   "en": ""
+   "en": "Well? Isn't it delicious? The tokoroten here, I[n]mean![n]"
   },
   {
    "id": "000061",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ずるずる。[n]",
-   "en": ""
+   "en": "Sluuurp.[n]"
   },
   {
    "id": "000083",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "行商のところてんかー[n]",
-   "en": ""
+   "en": "Tokoroten from a peddler, huuuh?[n]"
   },
   {
    "id": "0000af",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "おいしー！[n]ずるずる。[n]",
-   "en": ""
+   "en": "Yummyyy! Sluuurp.[n]"
   },
   {
    "id": "0000dc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "すごい。[n]磯の香りがするよ。[n]",
-   "en": ""
+   "en": "Remarkable. It has the scent of the seashore.[n]"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "海藻で作ってるんだね。[n]",
-   "en": ""
+   "en": "That would be the seaweed it is made from.[n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "食べるとすごい爽やか気分。[n]ところてんって最高。[n]",
-   "en": ""
+   "en": "One bite and you feel sooo refreshed![n]Tokoroten's the best![n]"
   },
   {
    "id": "000184",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "えへへ、うれしいな。[n]",
-   "en": ""
+   "en": "Eheheh, I'm so happy to hear that![n]"
   },
   {
    "id": "0001b0",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "天照郷には、おいしい食べ物が[n]他にもいっぱいありますよ。[n]",
-   "en": ""
+   "en": "Tenshou Village has lots and lots of other[n]delicious food too![n]"
   },
   {
    "id": "0001ff",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "これからの季節だと、[n]タヌキ汁が最高ですね。[n]",
-   "en": ""
+   "en": "And with the season that's coming up,[n]nothing beats tanuki stew![n]"
   },
   {
    "id": "000242",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "タヌキ汁・・かあ。[n]タヌキっておいしいの？[n]",
-   "en": ""
+   "en": "Tanuki stew, huuuh... Do tanuki taste good?[n]"
   },
   {
    "id": "000283",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それはですね・・あれ？[n]",
-   "en": ""
+   "en": "Well, you see... Huh?[n]"
   },
   {
    "id": "0002b1",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "わ、[c:610a00]、こんにちは。[n]散歩ですか？[n]",
-   "en": ""
+   "en": "Wow, [c:610a00], hello! Are you[n]out for a walk?[n]"
   },
   {
    "id": "0002ee",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっほー、[c:610600]。[n]",
-   "en": ""
+   "en": "Yoo-hoo, [c:610600]![n]"
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ね、[c:610a00]も[n]タヌキ汁、好きですよね？[n]",
-   "en": ""
+   "en": "You like tanuki stew too, don't you,[n][c:610a00]?[n]"
   },
   {
    "id": "000355",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "えぇ、もう、そこまで[n]思い入れがあるのも[r:1:うなず]頷けます。[n]",
-   "en": ""
+   "en": "Yes, oh yes! I can totally see why it means[n]that much to you![n]"
   },
   {
    "id": "0003ab",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "おいしいですよね。[n]",
-   "en": ""
+   "en": "It's just so delicious![n]"
   },
   {
    "id": "0003d5",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "おいしいですよねー[n]",
-   "en": ""
+   "en": "It's so deliciouuus, isn't it?[n]"
   },
   {
    "id": "0003ff",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "えぇ、もう、思わず[n]笑みが浮かんじゃいますよね。[n]",
-   "en": ""
+   "en": "Yes, oh yes! It puts a smile on your face[n]before you know it![n]"
   },
   {
    "id": "000446",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "おいしいですから。[n]",
-   "en": ""
+   "en": "Because it's so delicious![n]"
   },
   {
    "id": "000470",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "おいしいですよねー[n]",
-   "en": ""
+   "en": "It's so deliciouuus, isn't it?[n]"
   },
   {
    "id": "00049a",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "え、あれ、先輩、タヌキ汁、[n]そんなに嫌いでしたっけ？[n]",
-   "en": ""
+   "en": "Huh? Wait, Senpai, did you always hate[n]tanuki stew that much?[n]"
   },
   {
    "id": "0004e5",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ご、ごめんなさい、[n]知りませんでした・・・ぐすん。[n]",
-   "en": ""
+   "en": "I-I'm sorry! I didn't knooow... Sniffle.[n]"
   },
   {
    "id": "00052e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、あれ、先輩、[n]タヌキ汁、嫌いでした？[n]",
-   "en": ""
+   "en": "H-Huh? Senpai, don't you like tanuki stew?[n]"
   },
   {
    "id": "00056d",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ごめんなさい、[n]知りませんでした・・[n]",
-   "en": ""
+   "en": "I'm sorry! I had no idea...[n]"
   },
   {
    "id": "0005a8",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、あれ、先輩、[n]タヌキ汁、嫌いでした？[n]",
-   "en": ""
+   "en": "H-Huh? Senpai, don't you like tanuki stew?[n]"
   },
   {
    "id": "0005e7",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ごめんなさい、[n]知りませんでした・・[n]",
-   "en": ""
+   "en": "I'm sorry! I had no idea...[n]"
   },
   {
    "id": "000622",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、あれ、先輩、[n]タヌキ汁、嫌いでした？[n]",
-   "en": ""
+   "en": "H-Huh? Senpai, don't you like tanuki stew?[n]"
   },
   {
    "id": "000661",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ごめんなさい、[n]知りませんでした・・[n]",
-   "en": ""
+   "en": "I'm sorry! I had no idea...[n]"
   },
   {
    "id": "00069c",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "深山木先輩と館脇先輩にも[n]食べてほしいなあ。[n]",
-   "en": ""
+   "en": "I'd love for you to try it too, Miyamagi-senpai,[n]Tatewaki-senpai![n]"
   },
   {
    "id": "0006df",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、[n]なんだか食べたくなってきた。[n]",
-   "en": ""
+   "en": "Yup, now I'm kinda starting to want some![n]"
   },
   {
    "id": "00071a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "また来ることもあるだろうから[n]そのときに、ね。[n]",
-   "en": ""
+   "en": "I expect we shall come here again. Let us save[n]it for then.[n]"
   },
   {
    "id": "00075f",
@@ -237,49 +237,49 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[c:610a00]も、[n]ぜひまた来てくださいね！[n]",
-   "en": ""
+   "en": "[c:610a00], you have to come[n]again too, okay!?[n]"
   },
   {
    "id": "0007b5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたし、なんだか[n]食べたくなったよ、タヌキ汁。[n]",
-   "en": ""
+   "en": "Y'knooow, now I kinda want some. Tanuki[n]stew![n]"
   },
   {
    "id": "0007fa",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "おいしいんですよ、ほんとに。[n]",
-   "en": ""
+   "en": "It's delicious, it really is![n]"
   },
   {
    "id": "00082e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[c:610a00]は[n]嫌いかもしれないけど・・[n]",
-   "en": ""
+   "en": "[c:610a00] might not like it, but...[n]"
   },
   {
    "id": "000864",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "また来ることもあるだろうから[n]そのときに挑戦してみたいな。[n]",
-   "en": ""
+   "en": "I expect we shall come here again. I would[n]like to take up the challenge then.[n]"
   },
   {
    "id": "0008b5",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はい！[n]ぜひまた来てください！[n]",
-   "en": ""
+   "en": "Yes! Please, please come again![n]"
   },
   {
    "id": "0008ea",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "おなかいっぱい、[n]ごちそうしますんで！[n]",
-   "en": ""
+   "en": "I'll treat you till you're absolutely stuffed![n]"
   },
   {
    "id": "000995",

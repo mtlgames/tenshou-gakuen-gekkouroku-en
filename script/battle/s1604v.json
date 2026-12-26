@@ -6,42 +6,42 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ほう、こいつはスゴイ。[n]どこから集めたんだ。[n]",
-   "en": ""
+   "en": "Whoa, now that's something. Where'd they[n]round up all of these?[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だ・・だいじょうぶでしょうか？[n]",
-   "en": ""
+   "en": "W-Will we be all right?[n]"
   },
   {
    "id": "000093",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "大丈夫だ。おれがいるからな。[n]それじゃ、油断するなよ、結崎、夕。[n]",
-   "en": ""
+   "en": "We'll be fine. I'm here, after all. Now don't[n]get careless, Yuuzaki, Yuu.[n]"
   },
   {
    "id": "0000ea",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "やつらを一匹も通すな。[n]",
-   "en": ""
+   "en": "Don't let a single one of them through.[n]"
   },
   {
    "id": "000118",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もちろん！[n]",
-   "en": ""
+   "en": "You bet![n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "は、はい！[n]",
-   "en": ""
+   "en": "Y-Yes![n]"
   }
  ]
 }

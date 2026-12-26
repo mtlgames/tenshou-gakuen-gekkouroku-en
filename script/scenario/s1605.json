@@ -6,159 +6,159 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ダメですね。[n]郷司様にも、確認を取ったのですが[n]",
-   "en": ""
+   "en": "It's no use. I also checked with Chief-sama,[n]"
   },
   {
    "id": "00005f",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "やはり、そういう結界の記録はないとの[n]ことです。[n]",
-   "en": ""
+   "en": "but as I expected, there is no record of any[n]such barrier.[n]"
   },
   {
    "id": "0000a6",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "天照郷にも記録がないとなると[n]やっかいだな。[n]",
-   "en": ""
+   "en": "If even Tenshou Village has no record of it,[n]we have a problem.[n]"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "すでに結界の周囲には、[n]",
-   "en": ""
+   "en": "Around the barrier, I already have[n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "解除のための鎮守人を、[n]二十名以上待機させていますが・・・[n]",
-   "en": ""
+   "en": "more than twenty shizumori standing by to[n]undo it...[n]"
   },
   {
    "id": "000168",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "その構造が分からなければ、[n][r:2:かいじゅつ]解術に取りかかることもできません。[n]",
-   "en": ""
+   "en": "However, unless we understand its structure,[n]they cannot even begin.[n]"
   },
   {
    "id": "0001ce",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あの黒いドームみたいなのって、[n]どのぐらいの大きさなのかしら？[n]",
-   "en": ""
+   "en": "That black, dome-like thing, just how large[n]would it be?[n]"
   },
   {
    "id": "000223",
    "kind": "dlg",
    "speaker": "age",
    "jp": "衛星写真にもノイズが入って正確な所は[n]わかりませんが直径は約７００メートル[n]",
-   "en": ""
+   "en": "There's noise on the satellite photos as well,[n]so we can't be exact, but it's about 700 meters[n]across[n]"
   },
   {
    "id": "000284",
    "kind": "dlg",
    "speaker": "age",
    "jp": "高さは３００メートル程度となって[n]います。[n]",
-   "en": ""
+   "en": "and around 300 meters high.[n]"
   },
   {
    "id": "0002c5",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "つまり、月詠学院を丸ごと飲み込んで[n]いることになりますね。[n]",
-   "en": ""
+   "en": "In other words, it has swallowed Tsukuyomi[n]Academy whole.[n]"
   },
   {
    "id": "000316",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "ドームを覆うように人払いの結界を[n]構築してもらった。[n]",
-   "en": ""
+   "en": "I have had a barrier built over the dome to[n]keep people away.[n]"
   },
   {
    "id": "000361",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "一般人の目には映らない、というか[n]気が付かない状態になっているが[n]",
-   "en": ""
+   "en": "The public cannot see it. Or rather, they do[n]not notice it.[n]"
   },
   {
    "id": "0003b8",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "カメラには映る。[n]情報[r:2:いんぺい]隠蔽がいつまで可能なものか。[n]",
-   "en": ""
+   "en": "Cameras, however, do pick it up. I cannot say[n]how long we can keep this concealed.[n]"
   },
   {
    "id": "000410",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "中がどのような状態になっているか[n]気になりますが、[n]",
-   "en": ""
+   "en": "I am concerned about the state of things[n]inside,[n]"
   },
   {
    "id": "000459",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "あれだけ巨大な結界が発生してから、[n]もう三日も維持されています。[n]",
-   "en": ""
+   "en": "but a barrier of that enormous size has now[n]been maintained for three days since it[n]appeared.[n]"
   },
   {
    "id": "0004b0",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "これは尋常な量の験力ではありません。[n]",
-   "en": ""
+   "en": "That takes no ordinary amount of gen power.[n]"
   },
   {
    "id": "0004ec",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "いかに鬼王と言えども、[n]容易に可能な事とは思えません。[n]",
-   "en": ""
+   "en": "Demon King or not, I cannot imagine it is an[n]easy feat.[n]"
   },
   {
    "id": "000539",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "常識外れです。[n]",
-   "en": ""
+   "en": "It defies common sense.[n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "並の術者が力押しした程度では[n]破壊できないでしょう。[n]",
-   "en": ""
+   "en": "I doubt that any average caster could break it[n]by brute force.[n]"
   },
   {
    "id": "0005aa",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "お手上げということ？[n]",
-   "en": ""
+   "en": "You mean we are helpless?[n]"
   },
   {
    "id": "0005d6",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "現段階では。[n]",
-   "en": ""
+   "en": "At this stage, yes.[n]"
   },
   {
    "id": "0006bb",
    "kind": "place",
    "jp": "対策本部",
-   "en": ""
+   "en": "Crisis Headquarters"
   },
   {
    "id": "00093e",
    "kind": "caption",
    "jp": "月詠学院　北門",
-   "en": ""
+   "en": "Tsukuyomi - North"
   }
  ]
 }

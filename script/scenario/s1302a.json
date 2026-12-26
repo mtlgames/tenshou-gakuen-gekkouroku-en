@@ -6,21 +6,21 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "いらっしゃーい！[n]・・って、あれ？[n]",
-   "en": ""
+   "en": "Hey, welcome! ...Wait, huh?[n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "[c:600100]くん！？[n]",
-   "en": ""
+   "en": "[c:600100]-kun!?[n]"
   },
   {
    "id": "000076",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "ひっさしぶりーっ！[n]元気だった！？[n]",
-   "en": ""
+   "en": "Loooong time no see! How've you been!?[n]"
   },
   {
    "id": "0000af",
@@ -118,91 +118,91 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "おぉ、[c:600100]くん！[n]亮くんも！[n]",
-   "en": ""
+   "en": "Hey, it's [c:600100]-kun! And Ryou-kun[n]too![n]"
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "久しぶりっ！[n]",
-   "en": ""
+   "en": "Long time no see![n]"
   },
   {
    "id": "000409",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お久しぶりっす。[n]今日はいろいろ連れてきました。[n]",
-   "en": ""
+   "en": "Yeah, it's been a while, ma'am. I brought a[n]whole bunch of people today.[n]"
   },
   {
    "id": "000450",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はじめまして、[n]",
-   "en": ""
+   "en": "How do you do?[n]"
   },
   {
    "id": "000476",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕ら、[n]月詠学院のＳＧコースのもので・・[n]",
-   "en": ""
+   "en": "We are from the SG course at Tsukuyomi[n]Academy, and...[n]"
   },
   {
    "id": "0004b5",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うんうん、今回の件で[n]来たんだよね？[n]",
-   "en": ""
+   "en": "Yep, yep. You're here about this whole[n]business, right?[n]"
   },
   {
    "id": "0004f0",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "だいたいのところは聞いてるよ。[n]",
-   "en": ""
+   "en": "I've heard most of the story already.[n]"
   },
   {
    "id": "000526",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んで、[n]一之瀬さんは出番ないんすか？[n]",
-   "en": ""
+   "en": "So, uh, don't you get to join in, Ichinose-san?[n]"
   },
   {
    "id": "000561",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "わたしもこれから移動だよ。[n]買い物するならいまのうちにね。[n]",
-   "en": ""
+   "en": "I'm about to head out myself. If you're gonna[n]shop, now's your chance![n]"
   },
   {
    "id": "0005b2",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "よし、ＯＫだね。[n]",
-   "en": ""
+   "en": "All righty, you're good to go![n]"
   },
   {
    "id": "0005da",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お互いがんばりましょう。[n]",
-   "en": ""
+   "en": "Let's both give it our best![n]"
   },
   {
    "id": "00060a",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、[n]高校生には負けらんないよ。[n]",
-   "en": ""
+   "en": "You bet! I can't let a bunch of high schoolers[n]show me up.[n]"
   },
   {
    "id": "000643",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そっちこそ、[n]うちらに遅れをとらないようにね。[n]",
-   "en": ""
+   "en": "You're the ones who'd better not fall behind[n]us![n]"
   },
   {
    "id": "0006ca",

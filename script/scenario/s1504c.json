@@ -6,126 +6,126 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]、[n]結崎くん。[n]",
-   "en": ""
+   "en": "Oh, [c:610f00], Yuuzaki-kun![n]"
   },
   {
    "id": "000049",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ひょっとして、プレゼント選び？[n]",
-   "en": ""
+   "en": "Are you picking out presents, by any chance?[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その通り。[n]",
-   "en": ""
+   "en": "You got it.[n]"
   },
   {
    "id": "0000a1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なかなか決まらないんだよな、[n]これ。[n]",
-   "en": ""
+   "en": "It's super hard to decide, though, y'know?[n]"
   },
   {
    "id": "0000dc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うんうん、悩むよねー[n]喜んでもらいたいもんねー[n]",
-   "en": ""
+   "en": "Mm-hmm, it's a tough one, isn't it? You want[n]them to be happy with it, after all.[n]"
   },
   {
    "id": "000121",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちなみに由紀ちゃんは[n]どんなのが欲しい？[n]",
-   "en": ""
+   "en": "By the way, what kinda stuff would you want,[n]Yuki-chan?[n]"
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし？[n]そうだねえ・・[n]",
-   "en": ""
+   "en": "Me? Hmm, let's see...[n]"
   },
   {
    "id": "00018f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、いま、靴下集めに凝ってるの。[n]かわいい靴下とか、うれしいな。[n]",
-   "en": ""
+   "en": "Oh, I'm really into collecting socks right now.[n]Some cute socks would make me happy.[n]"
   },
   {
    "id": "0001e6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "靴下か。[n]安上がりでいいな。[n]",
-   "en": ""
+   "en": "Socks, huh? Nice and cheap. I like it.[n]"
   },
   {
    "id": "000219",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はは。まあ、[n]参考程度に聞いておいてよ。[n]",
-   "en": ""
+   "en": "Ha ha. Well, just keep it in mind, that's all.[n]"
   },
   {
    "id": "000258",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、それじゃあね。[n]",
-   "en": ""
+   "en": "Okay, see you later![n]"
   },
   {
    "id": "000284",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さて、と。どうする？[n]由紀ちゃんにプレゼント買うか？[n]",
-   "en": ""
+   "en": "So, dude. What do we do? Wanna buy[n]Yuki-chan a present?[n]"
   },
   {
    "id": "0002cd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっか。[n]かわいい靴下が欲しいって言ってたな。[n]",
-   "en": ""
+   "en": "Cool. She said she wanted some cute socks,[n]right?[n]"
   },
   {
    "id": "000312",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "探してみようぜ。[n]",
-   "en": ""
+   "en": "Let's go look for some.[n]"
   },
   {
    "id": "00033a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、見立てはおれに任せろ、[n]由紀ちゃん好みのを選んでやるぜ。[n]",
-   "en": ""
+   "en": "Yeah, leave the picking to me. I'll find some[n]that are totally Yuki-chan's style.[n]"
   },
   {
    "id": "00038f",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『かわいい靴下』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Cute Socks.[n]"
   },
   {
    "id": "0003c5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "Gotcha.[n]"
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んじゃ、[n]もうちょい歩いてみるか・・[n]",
-   "en": ""
+   "en": "Then c'mon, let's walk around a little more...[n]"
   },
   {
    "id": "000463",
@@ -137,13 +137,13 @@
    "id": "00064c",
    "kind": "choice",
    "jp": "買う。",
-   "en": ""
+   "en": "Buy one."
   },
   {
    "id": "000658",
    "kind": "choice",
    "jp": "買わない。",
-   "en": ""
+   "en": "Don't buy one."
   }
  ]
 }

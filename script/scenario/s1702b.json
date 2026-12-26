@@ -6,41 +6,41 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あの、[c:611600]・・[n]これ、役に立つと思います。[n]",
-   "en": ""
+   "en": "Um, [c:611600]... I believe this[n]may be of some use to you.[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "どうかお持ちください。[n]",
-   "en": ""
+   "en": "Please, do take it with you.[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『天運の根付』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Divine Luck Netsuke.[n]"
   },
   {
    "id": "0000bf",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "くれぐれもお気をつけて・・[n]",
-   "en": ""
+   "en": "I beg you to take the very greatest care...[n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたしはここで、お帰りを[n]お待ちしています。[n]",
-   "en": ""
+   "en": "I shall be right here, humbly awaiting your[n]return.[n]"
   },
   {
    "id": "00015c",
    "kind": "place",
    "jp": "売店・地下",
-   "en": "Store - Basement"
+   "en": "School Store - B1"
   },
   {
    "id": "0001df",

@@ -6,35 +6,35 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、なんじゃい[c:600000]、[n]なにか用か。[n]",
-   "en": ""
+   "en": "Oho, what is it, [c:600000]? Need[n]something from me, lad?[n]"
   },
   {
    "id": "000057",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "悪いが、ワシはこれから出かけねば[n]ならんのでのう。[n]",
-   "en": ""
+   "en": "I'm sorry, but I've got to be heading out now,[n]ye see.[n]"
   },
   {
    "id": "0000a0",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "相手しておる時間がないわい。[n]",
-   "en": ""
+   "en": "I've no time to keep ye company.[n]"
   },
   {
    "id": "0000d4",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、[r:1:いくさ]戦に勝ったなら、[n]またここに戻ってこい。[n]",
-   "en": ""
+   "en": "Aye. Once ye've won the battle, come back[n]here again.[n]"
   },
   {
    "id": "000126",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、ではな。[n]",
-   "en": ""
+   "en": "Aye, off with ye, then.[n]"
   },
   {
    "id": "000165",

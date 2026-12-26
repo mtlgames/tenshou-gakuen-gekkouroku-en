@@ -6,217 +6,217 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "やっと本格的に動けるようになると[n]聞いたが、[r:2:くれは]呉羽。[n]",
-   "en": ""
+   "en": "I hear we can at last begin to move in earnest,[n]Kureha.[n]"
   },
   {
    "id": "000070",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "えぇ、南東の方位に設置された４個目の[n]御封地がやっと見つかりました。[n]",
-   "en": ""
+   "en": "Yes. The fourth Seal Site, set in the southeast,[n]has been found at last.[n]"
   },
   {
    "id": "0000cb",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "ずいぶん時間がかかったね。[n]",
-   "en": ""
+   "en": "That took you a looong time.[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "人間どもも、この数百年でずいぶんと[n][r:2:こうかつ]狡猾になったようで。[n]",
-   "en": ""
+   "en": "It would seem the humans have grown rather[n]cunning over these past few centuries.[n]"
   },
   {
    "id": "00015b",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "しかし、その封を破れば[n][r:3:おおたけまる]大嶽丸さまの復活も成りましょう。[n]",
-   "en": ""
+   "en": "But once that seal is broken, the revival of[n]Ootakemaru-sama shall be at hand.[n]"
   },
   {
    "id": "0001bd",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "手を貸すかい？[n]",
-   "en": ""
+   "en": "Want me to lend a hand?[n]"
   },
   {
    "id": "0001e3",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "できましたら。白面さまも、[n]退屈なさっているようですし。[n]",
-   "en": ""
+   "en": "If you would be so kind. You do seem to be[n]rather bored, Byakumen-sama.[n]"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "もちろんさ、君らが止めるものだからね。[n]チョコマカとうるさい鎮守人どもを[n]",
-   "en": ""
+   "en": "Of course I am! You two keep stopping me.[n]Just taking those pesky little shizumori[n]"
   },
   {
    "id": "000291",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "血祭りにあげるだけでは[n]余興にもならない。[n]",
-   "en": ""
+   "en": "and making a bloodbath of them isn't even[n]any fun.[n]"
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "ヒトどもの血がみたくて[n]ウズウズしているよ。[n]",
-   "en": ""
+   "en": "I'm just itching to see some human blood.[n]"
   },
   {
    "id": "000315",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "大嶽丸さまが戻られたら[n]存分に楽しむことはできる。[n]",
-   "en": ""
+   "en": "Once Ootakemaru-sama returns, you may[n]enjoy yourself to your heart's content.[n]"
   },
   {
    "id": "00035e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ここに、その『逃げた天魔』が[n]現れるのね。[n]",
-   "en": ""
+   "en": "So this is where that 'runaway tenma' is going[n]to show up.[n]"
   },
   {
    "id": "00039f",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "えぇ、この近くに潜んでいるのは[n]こちらの調査でわかっています。[n]",
-   "en": ""
+   "en": "Yes. Our investigation has shown that it lurks[n]nearby.[n]"
   },
   {
    "id": "0003f4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "その天魔って何をしたの？[n]",
-   "en": ""
+   "en": "What did this tenma do?[n]"
   },
   {
    "id": "000424",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "天照の鎮守人の討伐隊が、[n]天照郷を襲った天魔のあとを[n]",
-   "en": ""
+   "en": "Tenshou's shizumori sent a hunting party[n]after the tenma that attacked Tenshou[n]Village,[n]"
   },
   {
    "id": "00046f",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "追っていたのですが、[n]逆襲にあい全滅しました。[n]",
-   "en": ""
+   "en": "but it turned upon them, and they were wiped[n]out.[n]"
   },
   {
    "id": "0004b4",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "その時に一人だけ生き残り、[n]郷まで戻った者がいたのですが、[n]",
-   "en": ""
+   "en": "One man alone survived and made his way[n]back to the village.[n]"
   },
   {
    "id": "000505",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "天魔の術により身体を乗っ取られて[n]いたようで・・・[n]",
-   "en": ""
+   "en": "However, it seems his body had been taken[n]over by the tenma's arts...[n]"
   },
   {
    "id": "00054e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "郷の長老を一人殺し、[n]再び逃亡したのです。[n]",
-   "en": ""
+   "en": "He slew one of the village Elders and fled[n]once more.[n]"
   },
   {
    "id": "00058f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふーん、そんなことがね。[n]そりゃ、天照郷も神祇庁を通さずに[n]",
-   "en": ""
+   "en": "Hmm, so that's what happened. No wonder[n]Tenshou Village went around the Divine[n]Affairs Agency[n]"
   },
   {
    "id": "0005e0",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "こちらに直接助力を求めてくるわね。[n]面目が立たないもの。[n]",
-   "en": ""
+   "en": "and came straight to us for help. They'd lose[n]face otherwise.[n]"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん・・・相変わらず、[n]天照郷のやり方は甘いのさ。[n]",
-   "en": ""
+   "en": "Hmph... Tenshou Village. Soft as ever.[n]"
   },
   {
    "id": "000678",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "来ました。[n]",
-   "en": ""
+   "en": "It comes.[n]"
   },
   {
    "id": "00069a",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "のっとった身体はそのままですが、[n]中身はすでに天魔のものです。[n]",
-   "en": ""
+   "en": "The stolen body is unchanged, but what[n]dwells within is already wholly tenma.[n]"
   },
   {
    "id": "0006ef",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "力も上級天魔に近いものがあります。[n]",
-   "en": ""
+   "en": "Its strength, too, comes close to that of a high[n]tenma.[n]"
   },
   {
    "id": "000729",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ここは、人の欲がうずまいています。[n]",
-   "en": ""
+   "en": "Human desires swirl thick in this place.[n]"
   },
   {
    "id": "000763",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "下級な天魔の召喚も考えられますので[n]気をつけてください。[n]",
-   "en": ""
+   "en": "It may well summon lesser tenma. Be on your[n]guard.[n]"
   },
   {
    "id": "0007b2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はい、こちら館脇班。[n]",
-   "en": ""
+   "en": "Yes, this is Tatewaki's team.[n]"
   },
   {
    "id": "0007de",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ターゲットがきたわよ。[n]まずは結界を展開。その後、攻撃。[n]",
-   "en": ""
+   "en": "The target's here. Put up the barrier first,[n]then attack.[n]"
   },
   {
    "id": "00082d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "下級天魔の召喚に気をつけて。[n]",
-   "en": ""
+   "en": "Watch out for any lesser tenma it summons.[n]"
   },
   {
    "id": "000861",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "了解。[n]",
-   "en": ""
+   "en": "Understood.[n]"
   },
   {
    "id": "00096a",
@@ -228,13 +228,13 @@
    "id": "000bd8",
    "kind": "place",
    "jp": "恵比寿ガーデン",
-   "en": ""
+   "en": "Ebisu Garden"
   },
   {
    "id": "000ee0",
    "kind": "caption",
    "jp": "恵比寿ガーデン",
-   "en": ""
+   "en": "Ebisu Garden"
   }
  ]
 }

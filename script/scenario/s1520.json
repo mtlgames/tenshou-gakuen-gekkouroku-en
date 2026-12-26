@@ -6,175 +6,175 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "やったぁ、勝ちだぁ！[n]",
-   "en": ""
+   "en": "Woo-hoo, we won![n]"
   },
   {
    "id": "000046",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "やりましたね、[c:610a00]！[n]",
-   "en": ""
+   "en": "We did it, [c:610a00]![n]"
   },
   {
    "id": "000074",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーー負けたぁーーー[n]",
-   "en": ""
+   "en": "Awww, we looost![n]"
   },
   {
    "id": "0000a0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "次は負けないわよ。[n]",
-   "en": ""
+   "en": "We won't lose next time.[n]"
   },
   {
    "id": "0000ca",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ。[n]ここは、華を持たせておきましょう。[n]",
-   "en": ""
+   "en": "Fufu. Let's allow them their moment of glory.[n]"
   },
   {
    "id": "00010b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やったぁ！勝利！ブイ！[n]",
-   "en": ""
+   "en": "Yaaay! We won! V for victory![n]"
   },
   {
    "id": "000139",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "良い勝負でした。[n]",
-   "en": ""
+   "en": "It was a good match.[n]"
   },
   {
    "id": "000161",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "まぁ、当然の結果かしら。[n]",
-   "en": ""
+   "en": "Well, I suppose it was only to be expected.[n]"
   },
   {
    "id": "000191",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちきしょう・・・負けたぁ・・・[n]",
-   "en": ""
+   "en": "Damn it... We lost...[n]"
   },
   {
    "id": "0001c7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うーん、作戦が悪かったのかなぁ。[n]",
-   "en": ""
+   "en": "Hmm, I wonder if our strategy was at fault.[n]"
   },
   {
    "id": "0001ff",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まぁまぁ、[n]勝負は時の運よ。[n]",
-   "en": ""
+   "en": "Now, now. Victory is all in the luck of the[n]day.[n]"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、もう一回やっても負けないわよ。[n]",
-   "en": ""
+   "en": "We could go again and we still wouldn't lose,[n]though.[n]"
   },
   {
    "id": "00026e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "よおし、今年のカリキュラムはここまで。[n]",
-   "en": ""
+   "en": "Okaaay, that's it for this year's curriculum.[n]"
   },
   {
    "id": "0002ac",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここまでって・・・あと３時間で[n]今年は終わりですよ。[n]",
-   "en": ""
+   "en": "Whaddaya mean, \"for this year\"...? The year's[n]over in three hours, sir.[n]"
   },
   {
    "id": "0002f7",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "はははは。[n]",
-   "en": ""
+   "en": "Hahahaha.[n]"
   },
   {
    "id": "000319",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "みんな、なかなか出てこないね。[n]",
-   "en": ""
+   "en": "They're taking a while to come out, aren't[n]they?[n]"
   },
   {
    "id": "00034f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、ＳＧコースのカリキュラムって[n]大変そうだからな。[n]",
-   "en": ""
+   "en": "Yes, the SG course curriculum looks like a[n]tough one.[n]"
   },
   {
    "id": "00039c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "突然よびだされたり、あっちこっち[n]行かされたり。[n]",
-   "en": ""
+   "en": "Summoned without warning, dispatched here,[n]there and everywhere![n]"
   },
   {
    "id": "0003e3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ＳＧコースって、ホントに[n]特別カリキュラムを作るためだけの[n]",
-   "en": ""
+   "en": "I wonder if the SG course is really just an[n]experimental class...[n]"
   },
   {
    "id": "000434",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "実験クラスってだけなのかなぁ・・・[n]",
-   "en": ""
+   "en": "...for putting together a special curriculum,[n]and nothing more...[n]"
   },
   {
    "id": "00046e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん？まぁ、そうだなぁ・・・[n]",
-   "en": ""
+   "en": "Hm? Well, I suppose so...[n]"
   },
   {
    "id": "0004a0",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お、出てきたぞ。[n]",
-   "en": ""
+   "en": "Oh, here they come![n]"
   },
   {
    "id": "0004c8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、来た来た。[n][c:610f00]！みんなぁ！[n]",
-   "en": ""
+   "en": "Oh, there they are! [c:610f00]![n]Everyone![n]"
   },
   {
    "id": "000501",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、由紀ちゃんだぁ。[n]",
-   "en": ""
+   "en": "Oooh, it's Yuki-chan![n]"
   },
   {
    "id": "00052d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "由紀・・・・・[n]",
-   "en": ""
+   "en": "Yuki...[n]"
   },
   {
    "id": "000553",
@@ -188,231 +188,231 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう待ちかねたぜ。[n]さぁ、さっそく初日の出を見にいくぞ。[n]",
-   "en": ""
+   "en": "Ho, you've kept me waiting! Now, let us be off[n]to see the first sunrise![n]"
   },
   {
    "id": "0005c8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え、ちょっと・・・[n]",
-   "en": ""
+   "en": "Huh? Hey, wait...[n]"
   },
   {
    "id": "0005f2",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "車は用意してある。さぁさぁさぁ、[n]急ぐぞ。[n]",
-   "en": ""
+   "en": "The car stands ready. Come, come, come,[n]make haste![n]"
   },
   {
    "id": "000633",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "このままじゃ間に合わないかも[n]しれないからな。[n]",
-   "en": ""
+   "en": "At this rate we may not make it in time![n]"
   },
   {
    "id": "000678",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まだ夜明けまではずいぶんありますよ。[n]いったい、どこまで行く気なんですか？[n]",
-   "en": ""
+   "en": "There is a good while yet until dawn. Just[n]how far do you intend to go?[n]"
   },
   {
    "id": "0006d9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "つべこべ言うな。[n]",
-   "en": ""
+   "en": "Enough of your quibbling![n]"
   },
   {
    "id": "000701",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まったく、勝手な人だなぁ。[n]",
-   "en": ""
+   "en": "Man, he just does whatever he wants.[n]"
   },
   {
    "id": "000733",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おう、おれの車も出すから[n]分乗していくぞ。[n]",
-   "en": ""
+   "en": "Yo, I'll bring my car around too, so split up[n]and hop in.[n]"
   },
   {
    "id": "000774",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーーー！！流星号ってまだ動くの？[n]",
-   "en": ""
+   "en": "Whaaat!? The Shooting Star still runs?[n]"
   },
   {
    "id": "0007ae",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "バカやろう。[n]失礼なこと言うな。さぁ、行くぞ。[n]",
-   "en": ""
+   "en": "Dummy, watch your mouth. Okay, let's roll.[n]"
   },
   {
    "id": "0007f3",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "いろいろと聞きたいことはあるが、[n]",
-   "en": ""
+   "en": "There are many things I wish to ask you.[n]"
   },
   {
    "id": "00082b",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "まずは呼び出した意図を教えて[n]もらおうか？[n]",
-   "en": ""
+   "en": "First, however, tell me why you called me[n]here.[n]"
   },
   {
    "id": "00086c",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "呼び立てしてすまない。だが、[n]まだ表だっては動けない身なのでね。[n]",
-   "en": ""
+   "en": "I apologize for summoning you. But I am not[n]yet in a position to act openly.[n]"
   },
   {
    "id": "0008c3",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "あなたが生きていることを知ったら[n]喜ぶ者も多いというのに。[n]",
-   "en": ""
+   "en": "A good many people would be glad to know[n]that you are alive.[n]"
   },
   {
    "id": "000914",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "すまないことをしたとは思っている。[n]特に結には・・・[n]",
-   "en": ""
+   "en": "I do regret what I have done to them. To Yui[n]above all...[n]"
   },
   {
    "id": "00095f",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "だが、おれにはやらなければならない[n]ことがある。[n]",
-   "en": ""
+   "en": "But there is something I must do.[n]"
   },
   {
    "id": "0009a6",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "君も同じだろう？[n]",
-   "en": ""
+   "en": "The same is true of you, isn't it?[n]"
   },
   {
    "id": "0009ce",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "必要であれば、その立場さえも[n]踏み越えることができる。[n]",
-   "en": ""
+   "en": "If need be, you are able to step beyond even[n]your own position.[n]"
   },
   {
    "id": "000a1b",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "だから、神祇庁の職員の中でわたしを[n]選んだ？[n]",
-   "en": ""
+   "en": "Is that why you chose me from among the[n]Agency's staff?[n]"
   },
   {
    "id": "000a5e",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "天照郷の鎮守人連と、[n]神祇庁が後ろ盾にある月詠。[n]",
-   "en": ""
+   "en": "The shizumori of Tenshou Village, and[n]Tsukuyomi, with the Divine Affairs Agency[n]behind it.[n]"
   },
   {
    "id": "000aa5",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "その対立が今回のような危機を招いた。[n]",
-   "en": ""
+   "en": "Their conflict is what brought on this crisis.[n]"
   },
   {
    "id": "000ae1",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "君には、そのことがよくわかっている[n]はずだ。[n]",
-   "en": ""
+   "en": "You, of all people, should understand that[n]well.[n]"
   },
   {
    "id": "000b24",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "それで？[n]",
-   "en": ""
+   "en": "And?[n]"
   },
   {
    "id": "000b44",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "天照郷の天魔を鎮めるという考え、[n]月詠の天魔を討つという考え[n]",
-   "en": ""
+   "en": "Tenshou Village believes in quelling tenma.[n]Tsukuyomi believes in destroying them.[n]"
   },
   {
    "id": "000b97",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "その違いが対立が生んだとも言える。[n]",
-   "en": ""
+   "en": "One could say that this difference gave birth[n]to the conflict.[n]"
   },
   {
    "id": "000bd1",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれには他の道があるのではないかと[n]思えてならない。[n]",
-   "en": ""
+   "en": "I cannot help but think there may be another[n]way.[n]"
   },
   {
    "id": "000c1c",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "言うならば、天魔とともに生きると[n]いう選択が。[n]",
-   "en": ""
+   "en": "The choice, so to speak, of living alongside[n]the tenma.[n]"
   },
   {
    "id": "000c61",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "古来より、人は自らに[r:1:あだ]徒なす存在を[n]荒神、鬼、魔として恐れた。[n]",
-   "en": ""
+   "en": "Since ancient times, people have feared[n]whatever did them harm as wild gods, oni and[n]demons.[n]"
   },
   {
    "id": "000cbf",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "そして人は人の領域を魔は魔の領域を[n]互いに犯すことはなかった。[n]",
-   "en": ""
+   "en": "And man kept to man's domain, and demon to[n]demon's. Neither trespassed on the other.[n]"
   },
   {
    "id": "000d14",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "だが、恐れは失われ、[n]",
-   "en": ""
+   "en": "But that fear was lost.[n]"
   },
   {
    "id": "000d40",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "人はこの地上の全てを手に入れたかの[n]ように振る舞うようになった。[n]",
-   "en": ""
+   "en": "People came to behave as though everything[n]on this earth were theirs.[n]"
   },
   {
    "id": "000d97",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "それは、本当に正しいことだろうか？[n]",
-   "en": ""
+   "en": "Is that truly right?[n]"
   },
   {
    "id": "000dd1",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "人と魔の間に新たな約を結べるのでは[n]ないか？そう考えている。[n]",
-   "en": ""
+   "en": "Could a new pact not be made between[n]humans and demons? That is what I am[n]considering.[n]"
   },
   {
    "id": "000e24",
@@ -426,105 +426,105 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "だが、それは神祇庁の考えとは違う。[n]",
-   "en": ""
+   "en": "That, however, is not the position of the[n]Agency.[n]"
   },
   {
    "id": "000e90",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "それではこれまでの戦いが無意味に[n]なってしまう。[n]",
-   "en": ""
+   "en": "It would render every battle we have fought[n]meaningless.[n]"
   },
   {
    "id": "000ed7",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "その永遠に続く血塗られた戦いを[n]終わらせたいと考えている。[n]",
-   "en": ""
+   "en": "I want to put an end to that everlasting,[n]bloodstained battle.[n]"
   },
   {
    "id": "000f28",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "それに、君自身は神祇庁の考えに[n]同意しているとは見えないけどね。[n]",
-   "en": ""
+   "en": "Besides, you don't strike me as someone who[n]agrees with the Agency's position yourself.[n]"
   },
   {
    "id": "000f7f",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "あの夕という天魔の少女を神祇庁に[n]報告しなかったのはなぜだい？[n]",
-   "en": ""
+   "en": "Why did you not report the tenma girl, the[n]one called Yuu, to the Agency?[n]"
   },
   {
    "id": "000fd4",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "天照、月詠、そして神祇庁をも[n]敵に回すかもしれない道だぞ。[n]",
-   "en": ""
+   "en": "That path may make enemies of Tenshou,[n]Tsukuyomi and even the Divine Affairs[n]Agency.[n]"
   },
   {
    "id": "001025",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "必要とあれば、その道を行く。[n]",
-   "en": ""
+   "en": "If need be, I will take it.[n]"
   },
   {
    "id": "001059",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "姿を見せられぬわけだな。[n]",
-   "en": ""
+   "en": "So that is why you cannot show yourself.[n]"
   },
   {
    "id": "001089",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれが目を覚ました時には、あの戦いは[n]すでに終わり月日が流れていた。[n]",
-   "en": ""
+   "en": "By the time I awoke, that battle was already[n]over, and months and years had gone by.[n]"
   },
   {
    "id": "0010e4",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "だからこそ、外から全てを見ることが[n]できた。[n]",
-   "en": ""
+   "en": "That is precisely why I was able to see[n]everything from the outside.[n]"
   },
   {
    "id": "001127",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "今は、おれの考えを理解してくれた[n]仲間もいる。[n]",
-   "en": ""
+   "en": "I now have companions who understand my[n]way of thinking.[n]"
   },
   {
    "id": "00116c",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "君にもその手助けをしてほしい。[n]",
-   "en": ""
+   "en": "I would like you to lend us your help as well.[n]"
   },
   {
    "id": "0011a2",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "もちろん道を違えることは知っている。[n]無理強いはしない。[n]",
-   "en": ""
+   "en": "I am aware, of course, that our paths may[n]differ. I won't force you.[n]"
   },
   {
    "id": "0011f1",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "勝手な男だな。[n]",
-   "en": ""
+   "en": "You are a selfish man.[n]"
   },
   {
    "id": "001217",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "昔から良く言われるよ。[n]",
-   "en": ""
+   "en": "I have been told so for years.[n]"
   },
   {
    "id": "001603",
@@ -536,7 +536,7 @@
    "id": "001a0c",
    "kind": "place",
    "jp": "庵",
-   "en": ""
+   "en": "Hermitage"
   },
   {
    "id": "001e77",

@@ -11,7 +11,7 @@
    "id": "00004f",
    "kind": "choice",
    "jp": "【戦闘１０／相陣連技】",
-   "en": ""
+   "en": "Battle 10: Combo Skills"
   },
   {
    "id": "00006b",
@@ -23,43 +23,43 @@
    "id": "000083",
    "kind": "dlg",
    "jp": "本戦闘より、[n]「相陣連技」を使うことができます[n]",
-   "en": ""
+   "en": "From this battle on, you can use Combo[n]Skills.[n]"
   },
   {
    "id": "0000ba",
    "kind": "dlg",
    "jp": "「相陣連技」とは[n]２人以上のキャラクターが協力して[n]",
-   "en": ""
+   "en": "A Combo Skill is a skill that can only be used[n]"
   },
   {
    "id": "0000f5",
    "kind": "dlg",
    "jp": "初めて、使用することのできる技です[n]",
-   "en": ""
+   "en": "when two or more characters work together.[n]"
   },
   {
    "id": "000121",
    "kind": "dlg",
    "jp": "使用条件はキャラクターの組み合わせと[n]配置、そして、合計消費験力です[n]",
-   "en": ""
+   "en": "It depends on which characters take part,[n]where they stand, and the total gen power it[n]costs.[n]"
   },
   {
    "id": "00016e",
    "kind": "dlg",
    "jp": "また特定の「相陣連技」は[n]物語中に覚えることができます[n]",
-   "en": ""
+   "en": "Certain Combo Skills are learned in the[n]course of the story.[n]"
   },
   {
    "id": "0001ad",
    "kind": "dlg",
    "jp": "条件がそろうとメインコマンドの[n]「相陣連技」が使用できるようになります[n]",
-   "en": ""
+   "en": "When the conditions are met, Combo Skill[n]becomes available among the main[n]commands.[n]"
   },
   {
    "id": "000203",
    "kind": "dlg",
    "jp": "ありがとうございました[n]",
-   "en": "Thank you for reading.[n]"
+   "en": "Thank you.[n]"
   }
  ]
 }

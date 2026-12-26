@@ -5,7 +5,7 @@
    "id": "000047",
    "kind": "dlg",
    "jp": "本階層をクリアしました[n]行を続けますか？[n]",
-   "en": ""
+   "en": "You have cleared this floor. Continue[n]training?[n]"
   },
   {
    "id": "000076",
@@ -17,7 +17,7 @@
    "id": "000082",
    "kind": "choice",
    "jp": "続けない",
-   "en": ""
+   "en": "Don't continue"
   }
  ]
 }

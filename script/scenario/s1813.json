@@ -6,224 +6,224 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やぁ、[c:610200]。[n]めずらしいな。[n]",
-   "en": ""
+   "en": "Hello, [c:610200]. This is unusual.[n]"
   },
   {
    "id": "00004f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "検査の方はまだ続くみたいだね。[n]",
-   "en": ""
+   "en": "It seems your tests are set to continue for a[n]while yet.[n]"
   },
   {
    "id": "000085",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "訓練の方は別になってしまったから[n]光がさびしがっていたよ。[n]",
-   "en": ""
+   "en": "Hikaru was lonely, you know, now that you[n]no longer train with us.[n]"
   },
   {
    "id": "0000d6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "実は、僕なりに君の力[n]『神の器』について調べたり[n]",
-   "en": ""
+   "en": "As a matter of fact, I have been looking into[n]your power, the 'vessel of the gods,'[n]"
   },
   {
    "id": "00011d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "考えてみたんだ。[n]",
-   "en": ""
+   "en": "and giving it some thought, in my own way.[n]"
   },
   {
    "id": "000145",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "古い記録・・・[n]多分、天照郷の頃のものに[n]",
-   "en": ""
+   "en": "In an old record... one that probably dates[n]from the Tenshou Village days,[n]"
   },
   {
    "id": "000184",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "一箇所だけ、[n]『神の器』という記述があった。[n]",
-   "en": ""
+   "en": "In just one place, there was a mention of a[n]\"vessel of the gods.\"[n]"
   },
   {
    "id": "0001c7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "天照郷の地下にあるという、[n]十三連座の中心。[n]",
-   "en": ""
+   "en": "The heart of the Thirteen Linked Seals, said[n]to lie beneath Tenshou Village.[n]"
   },
   {
    "id": "00020a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "鬼王を封じている結界を作った[n]",
-   "en": ""
+   "en": "The barrier sealing the Demon Kings there[n]was created by a shrine maiden[n]"
   },
   {
    "id": "00023e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "シズナと呼ばれる巫女の、[n]呼称の一つとしてね。[n]",
-   "en": ""
+   "en": "called Shizuna, and that was one of the names[n]by which she was known.[n]"
   },
   {
    "id": "000283",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もし彼女が君と同じ力を持つ者だったと[n]したら、あの鬼王は彼女に宿っている[n]",
-   "en": ""
+   "en": "If she had the same power as you, then[n]perhaps that Demon King meant to take what[n]dwelt in her,[n]"
   },
   {
    "id": "0002e2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "魂神を君に移し替えることで[n]十三連座の破壊を狙っていたのかも。[n]",
-   "en": ""
+   "en": "her tamagami, and transfer it into you,[n]thereby destroying the Thirteen Linked Seals.[n]"
   },
   {
    "id": "000337",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だから、きみの験力は[n]失われたかもしれないが・・・[n]",
-   "en": ""
+   "en": "So although your gen power may be gone...[n]"
   },
   {
    "id": "000380",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみが潜在的に持つ力は、[n]危険なものなのかもしれない。[n]",
-   "en": ""
+   "en": "the power that lies latent in you could well be[n]a dangerous one.[n]"
   },
   {
    "id": "0003cd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もちろん、今回みたいに強力な存在の[n]ターゲットになるのかもしれない。[n]",
-   "en": ""
+   "en": "And, naturally, it could make you the target[n]of some powerful being again, just like this[n]time.[n]"
   },
   {
    "id": "000428",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ん、あぁすまない。[n]でも安心してくれていいよ。[n]",
-   "en": ""
+   "en": "Hm? Ah, I'm sorry. You needn't worry,[n]though.[n]"
   },
   {
    "id": "00046d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それが、そのなんだ・・・・[n]",
-   "en": ""
+   "en": "That is to say, well... how shall I put it...[n]"
   },
   {
    "id": "00049f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "その、亮のバカと似たようなこと[n]言うのは嫌なんだけど。[n]",
-   "en": ""
+   "en": "I am loath to say anything resembling what[n]that idiot Ryou would say, but...[n]"
   },
   {
    "id": "0004ec",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕もきみのことは親友だと思って[n]いるからね。[n]",
-   "en": ""
+   "en": "I think of you as my best friend, too.[n]"
   },
   {
    "id": "00052f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "きみがもし、天魔や鬼王に[n]狙われるようなことがあるなら[n]",
-   "en": ""
+   "en": "If tenma or Demon Kings should ever come[n]after you,[n]"
   },
   {
    "id": "00057c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "全力で守ってみせるさ。[n]",
-   "en": ""
+   "en": "I will protect you with everything I have.[n]"
   },
   {
    "id": "0005aa",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あーーミッチーに[c:610600]！[n]こんなところにいたー！！[n]",
-   "en": ""
+   "en": "Aaah, Mitchy and [c:610600]! So[n]this is where you two weeere!![n]"
   },
   {
    "id": "0005f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なに、なにぃ？なんの話してたの。[n]ないしょ話？[n]",
-   "en": ""
+   "en": "What, whaaat? What were you talking about?[n]Is it a secret?[n]"
   },
   {
    "id": "000638",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、なんでもないよ。[n]",
-   "en": ""
+   "en": "I-It was nothing at all.[n]"
   },
   {
    "id": "000664",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あーあやしぃー[n]白状しろー！[n]",
-   "en": ""
+   "en": "Ooh, that's fishyyy! 'Fess uuup![n]"
   },
   {
    "id": "000697",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それだけは絶対にイヤだ。[n]",
-   "en": ""
+   "en": "That is the one thing I absolutely refuse to[n]do.[n]"
   },
   {
    "id": "0006c7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よーし、[c:610600]の方に[n]聞いちゃおうっと。[n]",
-   "en": ""
+   "en": "Okaaay, then I'll just ask[n][c:610600] instead![n]"
   },
   {
    "id": "000706",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、[n]絶対に言っちゃだめだぞ！[n]",
-   "en": ""
+   "en": "[c:610200], you must not tell her[n]under any circumstances![n]"
   },
   {
    "id": "00073c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だめだめ、光スペシャルで白状させ[n]ちゃうぞ。[n]",
-   "en": ""
+   "en": "Nope, nope! I'll make you talk with my Hikaru[n]Special![n]"
   },
   {
    "id": "00077f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "コチョコチョーーって。[n]",
-   "en": ""
+   "en": "Tickle, tickle, tickllle![n]"
   },
   {
    "id": "0007ad",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "に、逃げろ、[c:610200]！！[n]",
-   "en": ""
+   "en": "R-Run for it, [c:610200]!![n]"
   },
   {
    "id": "0007db",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あー、二人とも待てーー！！[n]",
-   "en": ""
+   "en": "Heeey! Get back here, both of youuu!![n]"
   },
   {
    "id": "00088d",
@@ -235,7 +235,7 @@
    "id": "000d47",
    "kind": "dlg",
    "jp": "セーブしますか？[n]",
-   "en": ""
+   "en": "Do you want to save?[n]"
   },
   {
    "id": "000d5f",
@@ -253,7 +253,7 @@
    "id": "000d7e",
    "kind": "caption",
    "jp": "最初から",
-   "en": ""
+   "en": "From the Start"
   }
  ]
 }

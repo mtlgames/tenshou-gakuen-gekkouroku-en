@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "さて、予習予習、っと。[n]うん、お互い頑張ろう。[n]",
-   "en": "Now then, back to my preparation. Yes, let's[n]both do our best.[n]"
+   "en": "Now then, tomorrow's lessons, tomorrow's[n]lessons. Yes, let's both do our best.[n]"
   },
   {
    "id": "0001c1",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮も少しは[c:610200]を[n]見習うといいんだけど・・[n]",
-   "en": "I do wish Ryou would follow[n][c:610200]'s example a little...[n]"
+   "en": "I do wish Ryou would follow your example a[n]little, [c:610200]...[n]"
   },
   {
    "id": "00022c",
@@ -90,7 +90,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮も少しは[c:610200]を[n]見習うといいんだけどね・・[n]",
-   "en": "If only Ryou would follow[n][c:610200]'s example a little,[n]though...[n]"
+   "en": "If only Ryou would follow your example a[n]little, [c:610200]...[n]"
   },
   {
    "id": "000337",
@@ -125,7 +125,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]のような人が[n]いてくれるとうれしいよ。[n]",
-   "en": "so I'm glad to have someone like[n][c:610200] around.[n]"
+   "en": "so I'm glad to have someone like you around,[n][c:610200].[n]"
   },
   {
    "id": "000465",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "な、なんだい、その[n]悲しみに満ちた表情は・・・？[n]",
-   "en": "Wh-Why, may I ask, that look of utter[n]sorrow...?[n]"
+   "en": "Wh-What is it? Why that look of utter[n]sorrow...?[n]"
   },
   {
    "id": "000697",

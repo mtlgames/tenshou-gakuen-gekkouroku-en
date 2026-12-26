@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "東京はどう？[n]好きになれそう？[n]",
-   "en": "How's Tokyo? Do you think you like it here?[n]"
+   "en": "How's Tokyo? Do you think you'll like it here?[n]"
   },
   {
    "id": "00004d",
@@ -111,7 +111,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そのうち、好きになってくれると[n]うれしいな。[n]",
-   "en": "I'd be happy if you came to like it one of these[n]days.[n]"
+   "en": "I hope you'll get to like it here before long.[n]"
   },
   {
    "id": "000391",

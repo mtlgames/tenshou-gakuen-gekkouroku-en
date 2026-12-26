@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わかりましたかー？[n]",
-   "en": ""
+   "en": "Is that cleeear?[n]"
   },
   {
    "id": "00064d",
@@ -508,7 +508,7 @@
    "id": "001758",
    "kind": "dlg",
    "jp": "セーブしますか？[n]",
-   "en": ""
+   "en": "Do you want to save?[n]"
   },
   {
    "id": "001770",
@@ -526,7 +526,7 @@
    "id": "00178f",
    "kind": "caption",
    "jp": "最初から",
-   "en": ""
+   "en": "From the Start"
   }
  ]
 }

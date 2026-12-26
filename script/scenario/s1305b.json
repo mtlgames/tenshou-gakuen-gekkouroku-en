@@ -6,182 +6,182 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、[c:610100]。[n]用事は終わったのか？[n]",
-   "en": ""
+   "en": "Oh hey, [c:610100]. You done[n]with your errand?[n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、僕らもこれから[n]集合場所へむかうところだよ。[n]",
-   "en": ""
+   "en": "Yes, we were just on our way to the meeting[n]point ourselves.[n]"
   },
   {
    "id": "00009c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・通りからも人の姿が[n]消えたね。[n]",
-   "en": ""
+   "en": "...There's nobody left on the streets, either.[n]"
   },
   {
    "id": "0000d5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いよいよ本番だな・・[n]",
-   "en": ""
+   "en": "So it's finally the real thing...[n]"
   },
   {
    "id": "000101",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いつもより多めに気合い入れて[n]いかないとな。[n]",
-   "en": ""
+   "en": "Gotta get even more fired up than usual.[n]"
   },
   {
    "id": "000144",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "頑張ろうぜ、[c:610100]。[n]",
-   "en": ""
+   "en": "Let's do this, [c:610100].[n]"
   },
   {
    "id": "000170",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ギャグだよな？[n]",
-   "en": ""
+   "en": "That's a gag, right?[n]"
   },
   {
    "id": "000196",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ギャグだと思うよ。[n]",
-   "en": ""
+   "en": "I believe it's a gag.[n]"
   },
   {
    "id": "0001c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こんなときでも余裕だな。[n]",
-   "en": ""
+   "en": "Man, you can joke around even at a time like[n]this.[n]"
   },
   {
    "id": "0001f0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "悪趣味なネタだが・・[n]まあ許してやろう。[n]",
-   "en": ""
+   "en": "That one was in pretty bad taste, but... eh, I'll[n]let you off.[n]"
   },
   {
    "id": "00022f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おおよ。[n]ぶちかましてやるさ。[n]",
-   "en": ""
+   "en": "Hell yeah. I'm gonna let 'em have it.[n]"
   },
   {
    "id": "000264",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "余裕だな。[n]頼りにしてるぜ。[n]",
-   "en": ""
+   "en": "Look at you, cool as a cucumber. I'm counting[n]on you, dude.[n]"
   },
   {
    "id": "000297",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おおよ。[n]ぶちかましてやろうぜ。[n]",
-   "en": ""
+   "en": "Hell yeah. Let's go let 'em have it.[n]"
   },
   {
    "id": "0002ce",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、なんだ、[n]なんで怒るんだ？[n]",
-   "en": ""
+   "en": "Whoa, what the? What are you getting mad[n]for?[n]"
   },
   {
    "id": "000305",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、[c:610200]は[n]",
-   "en": ""
+   "en": "Well, I suspect it's because[n][c:610200][n]"
   },
   {
    "id": "00032b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "気合いで戦うタイプ[n]じゃないからだと思う。[n]",
-   "en": ""
+   "en": "is not the type who fights by getting fired up.[n]"
   },
   {
    "id": "00036c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "にしても、怒らなくても・・[n]",
-   "en": ""
+   "en": "Okay, but he didn't have to get mad about it...[n]"
   },
   {
    "id": "00039e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、すげー冷めてる。[n]ノリわりーのな。[n]",
-   "en": ""
+   "en": "Whoa, that was ice-cold. Way to kill the[n]mood, dude.[n]"
   },
   {
    "id": "0003dd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んだよ、[n]テンション低い返事だな・・[n]",
-   "en": ""
+   "en": "C'mon, dude, that's one downer of an[n]answer...[n]"
   },
   {
    "id": "000418",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んだよ、[n]テンション低い返事だな・・[n]",
-   "en": ""
+   "en": "C'mon, dude, that's one downer of an[n]answer...[n]"
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕らは集合場所へむかうよ。[n]",
-   "en": ""
+   "en": "We'll be heading for the meeting point.[n]"
   },
   {
    "id": "000485",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]も[n]準備が終わったらそこで。[n]",
-   "en": ""
+   "en": "We'll see you there when you've finished[n]getting ready, [c:610200].[n]"
   },
   {
    "id": "0004bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んじゃ、あとでな。[n]",
-   "en": ""
+   "en": "'Kay, later.[n]"
   },
   {
    "id": "0004e5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれと道文はもう準備終わったから、[n]集合場所へ行くよ。[n]",
-   "en": ""
+   "en": "Me and Michifumi are all set, so we're[n]heading over to the meeting point.[n]"
   },
   {
    "id": "000532",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前も終わったら来いよ。[n]",
-   "en": ""
+   "en": "Come on over when you're done too, okay?[n]"
   },
   {
    "id": "000562",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、またあとで。[n]",
-   "en": ""
+   "en": "See you later, [c:610200].[n]"
   },
   {
    "id": "0005b0",

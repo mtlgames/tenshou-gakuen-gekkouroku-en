@@ -6,77 +6,77 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ザコを排除しつつ[n]七佐法王の陣の所定の場所へ…[n]",
-   "en": ""
+   "en": "Clear away the small fry as you head for your[n]assigned places in the Dharma King[n]Formation...[n]"
   },
   {
    "id": "00005f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "各自、すみやかに位置についてください。[n]",
-   "en": ""
+   "en": "Everyone, please take up your positions[n]without delay.[n]"
   },
   {
    "id": "00009d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "よし、七佐法王の陣を展開！[n]",
-   "en": ""
+   "en": "Good. Deploying the Dharma King Formation![n]"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:2:ようしん]陽神の[r:2:ほつよう]発用は時に臨んで天に三門[n][r:2:いんしん]陰神の[r:2:ほつよう]発用は時に臨んで地に四戸[n]",
-   "en": ""
+   "en": "The yang gods arise in their hour: three gates[n]in heaven. The yin gods arise in their hour:[n]four doors on earth.[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "神后・微明・勝先・太一・・・・[n]",
-   "en": ""
+   "en": "Jingou, Bimei, Shousen, Taiitsu...[n]"
   },
   {
    "id": "000193",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "天魔！イレギュラー？[n]",
-   "en": ""
+   "en": "Tenma! An irregular?[n]"
   },
   {
    "id": "0001bf",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "大丈夫です。[n]陣の完成を優先してください。[n]",
-   "en": ""
+   "en": "It's all right. Please give priority to[n]completing the formation.[n]"
   },
   {
    "id": "000200",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "で、でも、ミッチー・・・[n]",
-   "en": ""
+   "en": "B-But, Mitchy...[n]"
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うっ・・・みんな、動かないで。[n]このまま陣を完成させる！[n]",
-   "en": ""
+   "en": "Ugh... Everyone, don't move. We're[n]completing the formation as we are![n]"
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ミッション失敗だ。[n]以上でＶＲトレーニング終了とする。[n]",
-   "en": ""
+   "en": "Mission failed. That's the end of VR training.[n]"
   },
   {
    "id": "0002cc",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あがっていいぞ。[n]",
-   "en": ""
+   "en": "You can head out.[n]"
   }
  ]
 }

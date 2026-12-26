@@ -6,49 +6,49 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "間に合ったみたいだな、[n][c:610100]、理緒。[n]",
-   "en": ""
+   "en": "Looks like we made it in time,[n][c:610100], Rio![n]"
   },
   {
    "id": "000057",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "結界は？[n]",
-   "en": ""
+   "en": "What about the barrier?[n]"
   },
   {
    "id": "000077",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "パニックになると困るから、[n]人避けの結界を張ったよ。[n]",
-   "en": ""
+   "en": "We don't need a panic, so I put up a barrier[n]that keeps people away.[n]"
   },
   {
    "id": "0000c2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "野次馬が集まることはないはず。[n]",
-   "en": ""
+   "en": "We shouldn't get any gawkers.[n]"
   },
   {
    "id": "0000f8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それじゃ、いっちょ。[n]",
-   "en": ""
+   "en": "All right, let's do thi--[n]"
   },
   {
    "id": "000124",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いくぞ。[n]",
-   "en": ""
+   "en": "Let's go.[n]"
   },
   {
    "id": "000144",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、合わせてくれよ。[n]",
-   "en": ""
+   "en": "Aw, c'mon, man! Say it with me![n]"
   }
  ]
 }

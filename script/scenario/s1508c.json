@@ -6,21 +6,21 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あぁー、可愛い！[n]",
-   "en": ""
+   "en": "Ohhh, how cute![n]"
   },
   {
    "id": "000042",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "やっぱり、こういうのって[n]天照郷ではないからなぁ・・・[n]",
-   "en": ""
+   "en": "You really can't find things like this in[n]Tenshou Village...[n]"
   },
   {
    "id": "00008f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、総代さんじゃないッスか。[n]",
-   "en": ""
+   "en": "Oh, hey, if it isn't President-san.[n]"
   },
   {
    "id": "0000c3",
@@ -34,49 +34,49 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "な、なにしてるのよ！[n]",
-   "en": ""
+   "en": "Wh-What are you doing here!?[n]"
   },
   {
    "id": "000109",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なにって、[c:610100]と[n]一緒にブラブラと・・・[n]",
-   "en": ""
+   "en": "What? Just wandering around with[n][c:610100]...[n]"
   },
   {
    "id": "00014a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なに見てたんッスか？[n]",
-   "en": ""
+   "en": "So, whatcha looking at, ma'am?[n]"
   },
   {
    "id": "000176",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、イルカのピンブローチ？[n]可愛いじゃないですか。[n]",
-   "en": ""
+   "en": "Ohh, a dolphin pin brooch? Hey, that's pretty[n]cute.[n]"
   },
   {
    "id": "0001c1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そ、そう？[n]",
-   "en": ""
+   "en": "Y-You think so?[n]"
   },
   {
    "id": "0001e3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたしは、ちょっと子供っぽいと[n]思いますわ。[n]",
-   "en": ""
+   "en": "Personally, I find it a trifle childish.[n]"
   },
   {
    "id": "000226",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "校則違反にもなりますし。[n]",
-   "en": ""
+   "en": "It would be against the school rules, besides.[n]"
   },
   {
    "id": "000256",
@@ -90,84 +90,84 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いま、可愛いって言ってた・・・[n]",
-   "en": ""
+   "en": "But she was just calling it cute...[n]"
   },
   {
    "id": "0002b2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ここの視察も終わりましたので[n]わたしは先に失礼します。[n]",
-   "en": ""
+   "en": "My inspection here is complete, so if you[n]would excuse me.[n]"
   },
   {
    "id": "0002ff",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それでは。[n]",
-   "en": ""
+   "en": "Good day to you.[n]"
   },
   {
    "id": "000321",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あら、行っちゃったよ。[n]でも視察って？[n]",
-   "en": ""
+   "en": "Aw, there she goes. Wait, what inspection?[n]"
   },
   {
    "id": "00035e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さて、と。[n]どうする？[n]",
-   "en": ""
+   "en": "So, dude. What do we do?[n]"
   },
   {
    "id": "00038b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "プレゼント、総代さんに買うか？[n]",
-   "en": ""
+   "en": "Wanna buy President-san a present?[n]"
   },
   {
    "id": "0003bf",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだな。[n]",
-   "en": ""
+   "en": "Yeah, let's.[n]"
   },
   {
    "id": "0003e1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時、見てたイルカのピンブローチ。[n]",
-   "en": ""
+   "en": "That dolphin pin brooch she was looking at[n]back then.[n]"
   },
   {
    "id": "00041d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ああ言ってたけど[n]あれって絶対ほしがってたぜ。[n]",
-   "en": ""
+   "en": "She can say what she likes, dude, she totally[n]wanted it.[n]"
   },
   {
    "id": "000462",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『イルカのピンブローチ』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Dolphin Pin Brooch.[n]"
   },
   {
    "id": "0004a0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "Gotcha.[n]"
   },
   {
    "id": "0004c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んじゃ、[n]もうちょい歩いてみるか・・[n]",
-   "en": ""
+   "en": "Then c'mon, let's walk around a little more...[n]"
   },
   {
    "id": "00053e",
@@ -179,13 +179,13 @@
    "id": "00076b",
    "kind": "choice",
    "jp": "買う。",
-   "en": ""
+   "en": "Buy one."
   },
   {
    "id": "000777",
    "kind": "choice",
    "jp": "買わない。",
-   "en": ""
+   "en": "Don't buy one."
   }
  ]
 }

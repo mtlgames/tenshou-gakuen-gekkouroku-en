@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "行きましょう。授業が始まりますよ。[n]",
-   "en": "Let us be going. Class is about to begin.[n]"
+   "en": "We should be going. Class is about to begin.[n]"
   },
   {
    "id": "0003ea",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]は、そんな子じゃないと[n]先生知ってましたー[n]",
-   "en": "Teacher knew you weren't that kind of boy,[n][c:611700]![n]"
+   "en": "Teacher kneeew you weren't that kind of boy,[n][c:611700]![n]"
   },
   {
    "id": "0007bb",
@@ -405,7 +405,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "先生のしゃべり方のテンポには[n]なれておいたほうがいいよ。[n]",
-   "en": "You had better get used to the tempo at[n]which our teacher speaks.[n]"
+   "en": "You had better get used to our teacher's[n]rather leisurely way of speaking.[n]"
   },
   {
    "id": "000e73",

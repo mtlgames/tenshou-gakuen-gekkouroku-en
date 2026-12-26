@@ -6,98 +6,98 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "静かなところですね。[n]",
-   "en": ""
+   "en": "It is a quiet place, isn't it?[n]"
   },
   {
    "id": "000046",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "都会より緑が濃いよね。[n]本物の自然の色、って感じ。[n]",
-   "en": ""
+   "en": "It's a deeper green than in the city. Like, the[n]color of real nature.[n]"
   },
   {
    "id": "00008f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "太陽の光も澄んでるね。[n]空気もおいしいし・・[n]",
-   "en": ""
+   "en": "The sunlight is clearer as well. And the air[n]tastes good...[n]"
   },
   {
    "id": "0000d2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、ね、ね、[n]",
-   "en": ""
+   "en": "Hey, hey, hey![n]"
   },
   {
    "id": "0000f6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]は、[n]東京と天照郷、どっちが好き？[n]",
-   "en": ""
+   "en": "[c:610600], which do you like[n]better, Tokyo or Tenshou Village?[n]"
   },
   {
    "id": "000130",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へぇ、そうなんだ！[n]うれしいなー、へへへ。[n]",
-   "en": ""
+   "en": "Ohhh, you do!? That makes me so happy![n]Heheheh.[n]"
   },
   {
    "id": "000171",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どうして光が喜ぶんだ？[n]",
-   "en": ""
+   "en": "Why should that make you happy, Hikaru?[n]"
   },
   {
    "id": "00019f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え？変かな？[n]",
-   "en": ""
+   "en": "Huh? Is that weird?[n]"
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたし、東京の人だから、[n]そう言われるとうれしいよ。[n]",
-   "en": ""
+   "en": "I'm a Tokyo girl, so it makes me happy when[n]somebody says that.[n]"
   },
   {
    "id": "00020e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、やっぱりそうなんだ・・[n]",
-   "en": ""
+   "en": "Ohh, I guess you would...[n]"
   },
   {
    "id": "000240",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたし、東京も捨てたもんじゃないと[n]思うけど、[n]",
-   "en": ""
+   "en": "I mean, I don't think Tokyo's half bad either,[n]"
   },
   {
    "id": "000285",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でもやっぱり、[n]ふるさとの方がいいよね、うん・・[n]",
-   "en": ""
+   "en": "but your hometown's gotta be the best after[n]all, huh? Yup...[n]"
   },
   {
    "id": "0002cc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そうだよね。[n]比べるものじゃないよね、うん。[n]",
-   "en": ""
+   "en": "Yeah, that's true. It's not something you[n]compare, is it? Nope.[n]"
   },
   {
    "id": "00030f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎はどっちが好きなの？[n]",
-   "en": ""
+   "en": "Which do you like better, Yuuzaki?[n]"
   },
   {
    "id": "00033f",
@@ -111,49 +111,49 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・比べられねーな。[n]どっちも好きだよ。[n]",
-   "en": ""
+   "en": "...Can't compare 'em. I like 'em both.[n]"
   },
   {
    "id": "0003a0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーーん・・[n]意外とまともな答えだね。[n]",
-   "en": ""
+   "en": "Huuuh... That's a surprisingly decent answer.[n]"
   },
   {
    "id": "0003dd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒も九州出身だよな。[n]",
-   "en": ""
+   "en": "You're not from Tokyo either, right, Rio?[n]You're from Kyushu.[n]"
   },
   {
    "id": "00040b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前はどっちが好きなんだ？[n]",
-   "en": ""
+   "en": "Which one do you like better?[n]"
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "えーーー・・・？[n]わかんないよ、そんなの。[n]",
-   "en": ""
+   "en": "Whaaat...? I don't know. How should I know[n]that?[n]"
   },
   {
    "id": "00047e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "考えたこともない。[n]",
-   "en": ""
+   "en": "I've never even thought about it.[n]"
   },
   {
    "id": "0004a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・お前、なんか、[n]どことなく勝手だよな、いつも。[n]",
-   "en": ""
+   "en": "...Y'know, you've always kinda got one rule[n]for you and one for the rest of us.[n]"
   },
   {
    "id": "000535",
@@ -165,19 +165,19 @@
    "id": "000626",
    "kind": "choice",
    "jp": "東京が好き。",
-   "en": ""
+   "en": "I like Tokyo."
   },
   {
    "id": "000638",
    "kind": "choice",
    "jp": "天照郷が好き。",
-   "en": ""
+   "en": "I like Tenshou Village."
   },
   {
    "id": "00064c",
    "kind": "choice",
    "jp": "どっちも好き。",
-   "en": ""
+   "en": "I like them both."
   }
  ]
 }

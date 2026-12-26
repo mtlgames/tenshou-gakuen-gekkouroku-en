@@ -6,175 +6,175 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、こんにちは。[n]お散歩？[n]",
-   "en": ""
+   "en": "Oh my, hello there. Out for a stroll?[n]"
   },
   {
    "id": "00004d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしもここでお散歩中よ。[n]",
-   "en": ""
+   "en": "I'm having a stroll here myself.[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ＳＧコースが始まるまで、[n]ゆっくりしていくわ。[n]",
-   "en": ""
+   "en": "I'm going to take it easy until the SG course[n]starts.[n]"
   },
   {
    "id": "0000c4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、あなたも[n]遅れないようにね。[n]",
-   "en": ""
+   "en": "Yes, and don't you be late either.[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "では、またあとで。[n]",
-   "en": ""
+   "en": "Well then, see you later.[n]"
   },
   {
    "id": "000127",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ヒマなの？[n]",
-   "en": ""
+   "en": "Are you bored?[n]"
   },
   {
    "id": "000149",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "またわたしと[n]二人きりで遊びたい？[n]",
-   "en": ""
+   "en": "Would you like to play with me again, just the[n]two of us?[n]"
   },
   {
    "id": "000180",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "素直なのね。かわいい。[n]",
-   "en": ""
+   "en": "You're so honest. How cute.[n]"
   },
   {
    "id": "0001ae",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "よーし、じゃあ、今回は[n]なにして遊ぼうかしら。[n]",
-   "en": ""
+   "en": "Aaall right, now what shall we play this time?[n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうだ、[n]",
-   "en": ""
+   "en": "I know![n]"
   },
   {
    "id": "000213",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あっちむいてホイ[n]",
-   "en": ""
+   "en": "Rock, Paper, Scissors, Look-That-Way![n]"
   },
   {
    "id": "00023b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "しましょう。[n]",
-   "en": ""
+   "en": "Let's play that.[n]"
   },
   {
    "id": "00025f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたし、すごく得意なの、[n]あっちむいてホイ。[n]",
-   "en": ""
+   "en": "I'm awfully good at it, you know. At[n]Look-That-Way.[n]"
   },
   {
    "id": "0002a2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "よし、負けた方がここから[n]大声で恥ずかしい秘密を叫ぶこと。[n]",
-   "en": ""
+   "en": "Okay, whoever loses has to shout out an[n]embarrassing secret from right here.[n]"
   },
   {
    "id": "0002f3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたし、絶対負けないからね。[n]",
-   "en": ""
+   "en": "I am absolutely not going to lose, you hear?[n]"
   },
   {
    "id": "000327",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あぁ、面白かった。[n]",
-   "en": ""
+   "en": "Ahh, that was fun.[n]"
   },
   {
    "id": "000351",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]にそんな[n]恥ずかしい秘密があっただなんて。[n]",
-   "en": ""
+   "en": "Who would have thought you had such an[n]embarrassing secret, [c:610500]?[n]"
   },
   {
    "id": "000395",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "笑っちゃったわ。[n]",
-   "en": ""
+   "en": "I couldn't help laughing.[n]"
   },
   {
    "id": "0003bd",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "今日のＳＧコースにも気分よく[n]参加出来るわ。[n]",
-   "en": ""
+   "en": "Now I can go to today's SG course in a good[n]mood.[n]"
   },
   {
    "id": "000400",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "このところＶＲトレーニングの[n]設定がきつくなっているけど、[n]",
-   "en": ""
+   "en": "They've been making the VR training settings[n]awfully tough lately...[n]"
   },
   {
    "id": "000451",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "頑張りましょうね。[n]",
-   "en": ""
+   "en": "...but let's do our best, shall we?[n]"
   },
   {
    "id": "00047b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、じゃあ、あとでね。[n]また遊んでね。[n]",
-   "en": ""
+   "en": "Yes, see you later, then. Come play with me[n]again.[n]"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あらそう・・残念だわ。[n]",
-   "en": ""
+   "en": "Oh, I see... What a pity.[n]"
   },
   {
    "id": "0004e8",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "でも、もうすぐ訓練だから[n]仕方がないか。[n]",
-   "en": ""
+   "en": "But it's almost time for training, so I suppose[n]I'll have to forgive you.[n]"
   },
   {
    "id": "000527",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、ではまたあとで。[n]今日もがんばりましょうね。[n]",
-   "en": ""
+   "en": "Yes, see you later, then. Let's do our best[n]again today.[n]"
   },
   {
    "id": "000589",
@@ -186,13 +186,13 @@
    "id": "0006d3",
    "kind": "choice",
    "jp": "遊びたい。",
-   "en": ""
+   "en": "I'd love to."
   },
   {
    "id": "0006e3",
    "kind": "choice",
    "jp": "お断り。",
-   "en": ""
+   "en": "No, thank you."
   }
  ]
 }

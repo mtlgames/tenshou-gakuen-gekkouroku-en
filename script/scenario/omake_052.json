@@ -6,217 +6,217 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わあ、にぎやかだねーー[n]",
-   "en": ""
+   "en": "Wooow, it's so lively![n]"
   },
   {
    "id": "000052",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よその学校の人もいっぱい来てるよ。[n]お祭り、って感じだよね。[n]",
-   "en": ""
+   "en": "There's tons of people from other schools too![n]It's a real festival, huh?[n]"
   },
   {
    "id": "0000a5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]　[n]行きたいとことかある？[n]",
-   "en": ""
+   "en": "[c:610600], is there anywhere you[n]wanna go?[n]"
   },
   {
    "id": "0000d9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのね、光、お化け屋敷に[n]行きたい。[n]",
-   "en": ""
+   "en": "Um, y'know what? Hikaru wants to go to the[n]haunted house![n]"
   },
   {
    "id": "000114",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "伊地知くんたちが作ったんだって。[n]けっこう人気があるみたいだよ。[n]",
-   "en": ""
+   "en": "Ijichi-kun and the others made it. I hear it's[n]super popular![n]"
   },
   {
    "id": "00016b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、じゃあ、[n]急いで行こうよ！[n]",
-   "en": ""
+   "en": "Yup, okay, let's hurry over there![n]"
   },
   {
    "id": "0001a2",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "うぃーっす、[c:600000]。[n]",
-   "en": ""
+   "en": "Heyyy there, [c:600000].[n]"
   },
   {
    "id": "0001ce",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "お、光も一緒か。[n]仲のいいことで。[n]",
-   "en": ""
+   "en": "Ooh, Hikaru's with you too? Cozy, cozy.[n]"
   },
   {
    "id": "000207",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "仲良しだよー[n]",
-   "en": ""
+   "en": "Yup, we're good friends![n]"
   },
   {
    "id": "00022b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ね、もう入っていいの？[n]入り口はそこ？[n]",
-   "en": ""
+   "en": "Hey, can we go in now? Is that the entrance?[n]"
   },
   {
    "id": "000268",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "焦るな。まず説明を聞け。[n]",
-   "en": ""
+   "en": "Not so fast. Hear the rules first.[n]"
   },
   {
    "id": "000298",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "教室を改装してお化け屋敷に[n]してるんだ。[n]",
-   "en": ""
+   "en": "We converted a classroom into this here[n]haunted house.[n]"
   },
   {
    "id": "0002d7",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "教室の教壇側のドアから入って、[n]中の迷路を[r:1:たど]辿り、[n]",
-   "en": ""
+   "en": "You go in through the door by the teacher's[n]platform, follow the maze inside...[n]"
   },
   {
    "id": "000329",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "後ろ側のドアから出る。[n]",
-   "en": ""
+   "en": "...and come out the back door.[n]"
   },
   {
    "id": "000357",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "途中で止まるなよ。[n]後ろがつかえるから。[n]",
-   "en": ""
+   "en": "No stopping along the way. You'll hold up the[n]line behind you.[n]"
   },
   {
    "id": "000396",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "りょーかーい。[n]",
-   "en": ""
+   "en": "Okey-dokey![n]"
   },
   {
    "id": "0003bc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よし、がんばろうね、[n][c:610600]。[n]",
-   "en": ""
+   "en": "All right! Let's do our best,[n][c:610600]![n]"
   },
   {
    "id": "0003f1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うわ・・なにこれ。[n]",
-   "en": ""
+   "en": "Whoa... What is this?[n]"
   },
   {
    "id": "00041b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "真っ暗だよ。[n]なんにも見えない。[n]",
-   "en": ""
+   "en": "It's pitch-black! I can't see a thing.[n]"
   },
   {
    "id": "000452",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、あれ・・・？[n]",
-   "en": ""
+   "en": "H-Huh...?[n]"
   },
   {
    "id": "00047a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]、いる？[n]見えないよ？[n]",
-   "en": ""
+   "en": "[c:610600], are you there? I can't[n]see you![n]"
   },
   {
    "id": "0004a8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ・・[n]",
-   "en": ""
+   "en": "Oh...[n]"
   },
   {
    "id": "0004c6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "い、いたんだね。[n]",
-   "en": ""
+   "en": "Y-You're here after all.[n]"
   },
   {
    "id": "0004ee",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、手、握ってれば安心だよね。[n]よし、頑張って進もう！[n]",
-   "en": ""
+   "en": "Yup, we'll be fine as long as we're holding[n]hands. Okay, onward we go![n]"
   },
   {
    "id": "00053d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、うしろにいたんだ。[n]全然気がつかなかったよー[n]",
-   "en": ""
+   "en": "Whoa, you were behind me! I totally didn't[n]noootice![n]"
   },
   {
    "id": "000584",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "変な冗談やめてよう・・[n]ね、返事して？[n]",
-   "en": ""
+   "en": "Stop it, that's not funnyyy... C'mon, answer[n]me?[n]"
   },
   {
    "id": "0005c1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・いいもん、[n]手探りするから。[n]",
-   "en": ""
+   "en": "...Fiiine. I'll just feel around for you.[n]"
   },
   {
    "id": "0005f8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]、[n]はっけーーん。[n]",
-   "en": ""
+   "en": "[c:610600], found youuu![n]"
   },
   {
    "id": "000624",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へへーーんだ、[n]",
-   "en": ""
+   "en": "Heheee, nyah![n]"
   },
   {
    "id": "00064a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そんなので[n]怖がらないもんねーだ。[n]",
-   "en": ""
+   "en": "You can't scare me with thaaat![n]"
   },
   {
    "id": "000683",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・・ん？[n]・・・他に誰かいるの？[n]",
-   "en": ""
+   "en": "...Hm? ...Is there somebody else here?[n]"
   },
   {
    "id": "0006bc",
@@ -230,63 +230,63 @@
    "kind": "dlg",
    "speaker": "gho",
    "jp": "アンゲロップワァァァァ！！！[n]",
-   "en": ""
+   "en": "ANGELOPPWAAAAAHH!!![n]"
   },
   {
    "id": "000712",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "きゃーーーーーーーーーっ！！[n]",
-   "en": ""
+   "en": "EEEEEEEEEEEEEEEEK!![n]"
   },
   {
    "id": "000746",
    "kind": "dlg",
    "speaker": "gho",
    "jp": "ヒィハァァァァッッ！！[n]",
-   "en": ""
+   "en": "HEEEHAAAAAHH!![n]"
   },
   {
    "id": "000774",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "い、いたたたた・・・[n]なになになんなのいまのぉ！？[n]",
-   "en": ""
+   "en": "O-Owowowow... What, what, what WAS[n]that!?[n]"
   },
   {
    "id": "0007bd",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、あれ？[n][c:610600]・・？[n]",
-   "en": ""
+   "en": "H-Huh? [c:610600]...?[n]"
   },
   {
    "id": "0007ec",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ・・[n]",
-   "en": ""
+   "en": "Oh...[n]"
   },
   {
    "id": "00080a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ご、ごめんごめーーん。[n]",
-   "en": ""
+   "en": "S-Sorry, I'm so sorryyy![n]"
   },
   {
    "id": "000838",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "大丈夫？[n]頭ぶつけなかった？[n]",
-   "en": ""
+   "en": "Are you okay? Did you bump your head?[n]"
   },
   {
    "id": "00086b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光、あわてものだからさーー[n]ごめんね、許してね。[n]",
-   "en": ""
+   "en": "Hikaru's such a klutz, y'know? Sorry! Forgive[n]me, 'kay?[n]"
   },
   {
    "id": "0008b2",
@@ -300,49 +300,49 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、うん、どくよ。[n]",
-   "en": ""
+   "en": "Oh, yeah, I'll get off you![n]"
   },
   {
    "id": "0008fc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたし、重い？[n]重くないよね？[n]",
-   "en": ""
+   "en": "Am I heavy? I'm not heavy, right?[n]"
   },
   {
    "id": "000931",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よう、どうだった？[n]なかなか怖かっただろ？[n]",
-   "en": ""
+   "en": "Hey, how was it? Pretty scary stuff, huh?[n]"
   },
   {
    "id": "000972",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "怖かったよーー[n]",
-   "en": ""
+   "en": "That was so scaryyy![n]"
   },
   {
    "id": "000998",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのお化け、[n]すごいよく出来てたねー[n]",
-   "en": ""
+   "en": "That ghost was super well made, huh?[n]"
   },
   {
    "id": "0009d3",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "驚かすときの掛け声がいいだろ。[n]",
-   "en": ""
+   "en": "And how about that battle cry, right when it[n]jumps you?[n]"
   },
   {
    "id": "000a09",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕が考えたんだ、[n]アンゲロップワァァァ！！って。[n]",
-   "en": ""
+   "en": "I came up with it myself, you know.[n]\"ANGELOPPWAAAHH!!\"[n]"
   },
   {
    "id": "000a50",
@@ -356,56 +356,56 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "意味わかんないけど[n]勢いはあった！[n]",
-   "en": ""
+   "en": "I dunno what it means, but it sure had[n]oomph![n]"
   },
   {
    "id": "000aab",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "ここまで喜んでもらえると[n]作ったかいがあるぜ。[n]",
-   "en": ""
+   "en": "When a customer's this happy, it makes all[n]the work worth it.[n]"
   },
   {
    "id": "000af0",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "なんならもう一回入るか？[n]",
-   "en": ""
+   "en": "Hey, you wanna go in one more time?[n]"
   },
   {
    "id": "000b20",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ううん、もういい！[n]一回で飽きた！[n]",
-   "en": ""
+   "en": "Nope, I'm good! Once was enough, I'm bored[n]of it now![n]"
   },
   {
    "id": "000b59",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "他のとこにも行こうよ、[n][c:610600]。[n]",
-   "en": ""
+   "en": "Let's go see something else,[n][c:610600]![n]"
   },
   {
    "id": "000b90",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "まだまだ面白いとこ[n]ありそうだし。[n]",
-   "en": ""
+   "en": "I bet there's lots and lots more fun stuff.[n]"
   },
   {
    "id": "000bc9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "他のみんなも楽しくやってるのかな。[n]みんな、なにしてるんだろうね。[n]",
-   "en": ""
+   "en": "Are the others all having fun too? I wonder[n]what everybody's doing![n]"
   },
   {
    "id": "000c22",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "一回で飽きたか・・[n]そうか・・・[n]",
-   "en": ""
+   "en": "Bored of it after one go... Huh... I see...[n]"
   }
  ]
 }

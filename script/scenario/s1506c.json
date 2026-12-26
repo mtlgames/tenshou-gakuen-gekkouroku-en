@@ -6,147 +6,147 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・どうした。[n]",
-   "en": ""
+   "en": "...What is it?[n]"
   },
   {
    "id": "000042",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、プレゼント選びに[n]走り回っててな。[n]",
-   "en": ""
+   "en": "Yeah, we've been running all over the place[n]picking out presents.[n]"
   },
   {
    "id": "000081",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "参考までに、お前の希望なんかも[n]聞いちゃおうかな、って。[n]",
-   "en": ""
+   "en": "So, just for reference, I figured I'd ask what[n]you'd like, too.[n]"
   },
   {
    "id": "0000d0",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そんなもの・・・特にない。[n]好きにすればいい。[n]",
-   "en": ""
+   "en": "Nothing... in particular. Do what you want.[n]"
   },
   {
    "id": "000115",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "つれないねえ。[n]",
-   "en": ""
+   "en": "Man, you're cold.[n]"
   },
   {
    "id": "00013b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でもなんかあるだろ？[n]",
-   "en": ""
+   "en": "But there's gotta be something, right?[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "これあったらいいな、[n]って思うものとか・・[n]",
-   "en": ""
+   "en": "Like, something you think it'd be nice to[n]have...[n]"
   },
   {
    "id": "0001a8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "強いてあげれば、[r:3:めくぎぬ]目釘抜きが[n]必要だな。[n]",
-   "en": ""
+   "en": "If I had to name something, I need a mekugi[n]remover.[n]"
   },
   {
    "id": "0001f4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "目釘抜き・・？[n]",
-   "en": ""
+   "en": "A mekugi remover...?[n]"
   },
   {
    "id": "00021a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "刀身と[r:1:つか]柄を固定している[n]目釘を抜く時に使う。[n]",
-   "en": ""
+   "en": "The mekugi is the peg that fixes the blade to[n]the hilt. It's for pulling that out.[n]"
   },
   {
    "id": "000268",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "刀の手入れにはこれが欠かせない。[n]",
-   "en": ""
+   "en": "Can't take care of a sword without one.[n]"
   },
   {
    "id": "0002a0",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "先日、使っていた竹のものを[n]割ってしまって困っている。[n]",
-   "en": ""
+   "en": "Mine was bamboo. I split it the other day. It's[n]been a nuisance.[n]"
   },
   {
    "id": "0002ed",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーーん。ＯＫ。[n]参考までに聞いておくよ。[n]",
-   "en": ""
+   "en": "Hmmm. Okay. I'll keep it in mind, just for[n]reference.[n]"
   },
   {
    "id": "00032e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さて、と。[n]",
-   "en": ""
+   "en": "So, dude.[n]"
   },
   {
    "id": "000350",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どうする？[n]プレゼント、昴生に買うか？[n]",
-   "en": ""
+   "en": "What do we do? Wanna buy Kousei a present?[n]"
   },
   {
    "id": "00038b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっか。[n]目釘抜きをご所望だったな。[n]",
-   "en": ""
+   "en": "Cool. The man wants a mekugi remover,[n]right?[n]"
   },
   {
    "id": "0003c6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんなもん、[n]どこで売ってるんだか・・・[n]",
-   "en": ""
+   "en": "Where do they even sell those things...?[n]"
   },
   {
    "id": "000405",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "探すの、手間取りそうだな。[n]",
-   "en": ""
+   "en": "Looks like it's gonna be a pain to find.[n]"
   },
   {
    "id": "000437",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『目釘抜き』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Mekugi Remover.[n]"
   },
   {
    "id": "000469",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "Gotcha.[n]"
   },
   {
    "id": "000489",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んじゃ、[n]もうちょい歩いてみるか・・[n]",
-   "en": ""
+   "en": "Then c'mon, let's walk around a little more...[n]"
   },
   {
    "id": "000507",
@@ -158,13 +158,13 @@
    "id": "0006ab",
    "kind": "choice",
    "jp": "買う。",
-   "en": ""
+   "en": "Buy one."
   },
   {
    "id": "0006b7",
    "kind": "choice",
    "jp": "買わない。",
-   "en": ""
+   "en": "Don't buy one."
   }
  ]
 }

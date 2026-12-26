@@ -6,119 +6,119 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "大丈夫、光？[n]なにかあったの？[n]",
-   "en": ""
+   "en": "Are you okay, Hikaru? Did something[n]happen?[n]"
   },
   {
    "id": "00004f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うわーーーん、由紀ちゃん。[n]",
-   "en": ""
+   "en": "Waaaaah, Yuki-chan![n]"
   },
   {
    "id": "000081",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光、ミッチーに[n]嫌われちゃったよぉーー[n]",
-   "en": ""
+   "en": "Mitchy hates Hikaru nooow![n]"
   },
   {
    "id": "0000be",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ど、どうしたの？[n]",
-   "en": ""
+   "en": "Wh-What happened?[n]"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのね、あのね、光ね、[n]",
-   "en": ""
+   "en": "Um, um, see, Hikaru was...[n]"
   },
   {
    "id": "000114",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーのこと心配で、[n]言うこときかなかったの。[n]",
-   "en": ""
+   "en": "I was worried about Mitchy, so I didn't do[n]what he told me.[n]"
   },
   {
    "id": "00015b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でもでも、心配だったんだもん。[n]",
-   "en": ""
+   "en": "But, but, I was worried![n]"
   },
   {
    "id": "000191",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーだけじゃなくて、[n]みんなのこと心配なんだもん。[n]",
-   "en": ""
+   "en": "And not just about Mitchy. I worry about[n]everybody![n]"
   },
   {
    "id": "0001de",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "光・・・[n]",
-   "en": ""
+   "en": "Hikaru...[n]"
   },
   {
    "id": "0001fe",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしたの？[n]ＳＧコースで何かあったの？[n]",
-   "en": ""
+   "en": "What's wrong? Did something happen in the[n]SG course?[n]"
   },
   {
    "id": "00023d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "由紀ちゃん・・・わたし・・・・・[n]",
-   "en": ""
+   "en": "Yuki-chan... I.....[n]"
   },
   {
    "id": "000275",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ・・・・・・・・[n]",
-   "en": ""
+   "en": "Ah........[n]"
   },
   {
    "id": "00029f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "光？[n]",
-   "en": ""
+   "en": "Hikaru?[n]"
   },
   {
    "id": "0002bb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ごめんなさい。[n]",
-   "en": ""
+   "en": "I'm sorry.[n]"
   },
   {
    "id": "0002e1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "光・・・・・[n]",
-   "en": ""
+   "en": "Hikaru.....[n]"
   },
   {
    "id": "000305",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]。[n]ちょうど良かった…光のことお願い。[n]",
-   "en": ""
+   "en": "Oh, [c:610f00]. Good timing... Can[n]you look after Hikaru?[n]"
   },
   {
    "id": "00034c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし、先に行ってるから[n]光の話、聞いてあげて・・・[n]",
-   "en": ""
+   "en": "I'll go on ahead, so please, hear her out...[n]"
   },
   {
    "id": "000397",
@@ -132,252 +132,252 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたし、由紀ちゃんにも[n]嫌われちゃったかなぁ？[n]",
-   "en": ""
+   "en": "Do you think Yuki-chan hates me now too?[n]"
   },
   {
    "id": "0003fd",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ありがとう、[c:610600]。[n]",
-   "en": ""
+   "en": "Thank you, [c:610600].[n]"
   },
   {
    "id": "000429",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そうだよね。由紀ちゃんなら、[n]わかってくれてるよね。[n]",
-   "en": ""
+   "en": "You're right. This is Yuki-chan. She[n]understands, doesn't she?[n]"
   },
   {
    "id": "000474",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]って、優しいね。[n]",
-   "en": ""
+   "en": "You're so nice, [c:610600].[n]"
   },
   {
    "id": "00049f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "えーーー・・・・[c:610600]は[n]光が由紀ちゃんに嫌われたの嬉しいの？[n]",
-   "en": ""
+   "en": "Whaaat...? [c:610600], you're[n]happy that Yuki-chan hates Hikaru?[n]"
   },
   {
    "id": "0004f4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ひどいなぁ・・・[n]",
-   "en": ""
+   "en": "That's so meeean...[n]"
   },
   {
    "id": "00051c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そっかぁ・・・[n]",
-   "en": ""
+   "en": "I guess so...[n]"
   },
   {
    "id": "000542",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ＳＧコースのこと秘密にしなくちゃ[n]いけないけど[n]",
-   "en": ""
+   "en": "I know we have to keep the SG course stuff[n]secret,[n]"
   },
   {
    "id": "000587",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "友達に言えない秘密があるって[n]悲しいなぁ・・・[n]",
-   "en": ""
+   "en": "but having secrets you can't tell your friends[n]is really sad...[n]"
   },
   {
    "id": "0005cc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うぅ・・・ごめんなさい。[n]",
-   "en": ""
+   "en": "Uuu... I'm sorry.[n]"
   },
   {
    "id": "0005fc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でもね、わたしやっぱり怖いよ。[n]嫌われちゃうの怖い。[n]",
-   "en": ""
+   "en": "But, you know, I really am scared. I'm scared[n]of people hating me.[n]"
   },
   {
    "id": "000647",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ありがとう・・・[c:610600]。[n]ごめんね、悲しい気分にさせちゃって。[n]",
-   "en": ""
+   "en": "Thank you... [c:610600]. I'm sorry[n]I made you feel sad too.[n]"
   },
   {
    "id": "00069c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そうだよね・・・由紀ちゃん、[n]そんな子じゃないよね・・・[n]",
-   "en": ""
+   "en": "You're right... Yuki-chan's not that kind of[n]girl, is she...?[n]"
   },
   {
    "id": "0006eb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのね、[c:610600]　[n]聞いてくれる？[n]",
-   "en": ""
+   "en": "Hey, [c:610600], will you listen to[n]something?[n]"
   },
   {
    "id": "000722",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "この間の鬼王ってのと戦った時の[n]こと覚えてる？[n]",
-   "en": ""
+   "en": "Remember when we fought that Demon King[n]guy the other day?[n]"
   },
   {
    "id": "000767",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの時、みんなはぐれちゃった[n]じゃない。[n]",
-   "en": ""
+   "en": "We all got split up back then, right?[n]"
   },
   {
    "id": "0007a6",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "さーて、まずはきみたちからだよ。[n]順番に殺してあげるんだから。[n]",
-   "en": ""
+   "en": "Okaaay, let's start with you two! I'm going to[n]kill you all, one by one.[n]"
   },
   {
    "id": "0007fb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "くっ、しつこいヤツだ。[n]",
-   "en": ""
+   "en": "Ngh, he's a persistent one.[n]"
   },
   {
    "id": "000829",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "どーしよーミッチー。[n]",
-   "en": ""
+   "en": "What do we dooo, Mitchy?[n]"
   },
   {
    "id": "000855",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんか、まだみんなにも連絡[n]つかないよ。[n]",
-   "en": ""
+   "en": "I still can't get through to anybody![n]"
   },
   {
    "id": "000894",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ここは僕が食い止める。[n]",
-   "en": ""
+   "en": "I'll hold him off here.[n]"
   },
   {
    "id": "0008c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光は、電波の届くところまで逃げて[n]みんなに連絡をいれるんだ。[n]",
-   "en": ""
+   "en": "Hikaru, you run until you have a signal, then[n]contact the others.[n]"
   },
   {
    "id": "000915",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そんなぁ、だめだよミッチー。[n]あいつ強すぎるよー[n]",
-   "en": ""
+   "en": "Nooo, you can't, Mitchy! He's way too strong![n]"
   },
   {
    "id": "00095c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "つべこべ言わずに行くんだ！[n]",
-   "en": ""
+   "en": "Don't argue with me, just go![n]"
   },
   {
    "id": "00098e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "う、うん。[n]",
-   "en": ""
+   "en": "O-Okay.[n]"
   },
   {
    "id": "0009b0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うぅ、ミッチー大丈夫かなぁ？[n]はやく、みんなをさがさないと。[n]",
-   "en": ""
+   "en": "Uuu, I hope Mitchy's okay... I've gotta find[n]everybody, quick![n]"
   },
   {
    "id": "000a03",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "い、今のって何？[n]もしかして・・・[n]",
-   "en": ""
+   "en": "Wh-What was that just now? Don't tell me...[n]"
   },
   {
    "id": "000a3c",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "ずいぶんときれいな花火だけど、[n]何のマネだい？ふふふ。[n]",
-   "en": ""
+   "en": "What pretty fireworks! But what are they[n]supposed to do? Hee hee hee.[n]"
   },
   {
    "id": "000a89",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "くそっ。[n]",
-   "en": ""
+   "en": "Damn it.[n]"
   },
   {
    "id": "000aa9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "大丈夫？ミッチー？[n]",
-   "en": ""
+   "en": "Mitchy? Are you okay?[n]"
   },
   {
    "id": "000ad3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光？なんで、逃げなかった？[n]",
-   "en": ""
+   "en": "Hikaru? Why didn't you run?[n]"
   },
   {
    "id": "000b05",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "だ、だって心配だったから。[n]",
-   "en": ""
+   "en": "B-Because I was worried about you![n]"
   },
   {
    "id": "000b37",
    "kind": "dlg",
    "speaker": "hkm",
    "jp": "おっと、獲物が増えたみたいだねぇ。[n]ふふふふふ。[n]",
-   "en": ""
+   "en": "Oh, goody, looks like there's more prey now.[n]Hee hee hee hee.[n]"
   },
   {
    "id": "000b7e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それでね、そこに操さん達が来てくれて[n]なんとか逃げられたんだけど・・・[n]",
-   "en": ""
+   "en": "And then Misao-san and the others came, so[n]we got away somehow, but...[n]"
   },
   {
    "id": "000bdb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そのことでミッチーに怒られちゃって、[n]そしてまた、シミュレーターで・・・[n]",
-   "en": ""
+   "en": "Mitchy got mad at me for it, and then it[n]happened again in the simulator...[n]"
   },
   {
    "id": "000c3a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっぱり光って足手まといなのかなぁ。[n]",
-   "en": ""
+   "en": "Maybe Hikaru really does just drag everyone[n]down...[n]"
   },
   {
    "id": "000d1f",

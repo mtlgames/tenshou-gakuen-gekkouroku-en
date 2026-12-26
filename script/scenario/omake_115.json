@@ -6,63 +6,63 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それでは、[n]今月もよろしくお願いします。[n]",
-   "en": ""
+   "en": "Well then, I'll be counting on you again this[n]month.[n]"
   },
   {
    "id": "000063",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "月詠学院から提供の[n]データ受け取りと、実地での確認。[n]",
-   "en": ""
+   "en": "You are to collect the data Tsukuyomi[n]Academy is providing and check things on[n]site.[n]"
   },
   {
    "id": "0000ae",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それから、神祇庁への書簡が[n]ここにあります。[n]",
-   "en": ""
+   "en": "And, um, here is a letter for the Divine Affairs[n]Agency.[n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "これもお願いします。[n]",
-   "en": ""
+   "en": "Please take care of this as well.[n]"
   },
   {
    "id": "00011d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "はい、わかりました。[n]",
-   "en": ""
+   "en": "Yes, sir. Understood.[n]"
   },
   {
    "id": "000149",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "いってらっしゃーい。[n]",
-   "en": ""
+   "en": "Have a safe triiip![n]"
   },
   {
    "id": "000175",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あとは頼みますね、桔梗、麒一。[n]",
-   "en": ""
+   "en": "I leave the rest in your hands, Kikyou, Kiichi.[n]"
   },
   {
    "id": "0001ab",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わかりました。[n]",
-   "en": ""
+   "en": "Understood.[n]"
   },
   {
    "id": "0001d1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "では、さっそく。[n]失礼します若林教官。[n]",
-   "en": ""
+   "en": "I shall be off at once, then. If you will excuse[n]me, Instructor Wakabayashi.[n]"
   },
   {
    "id": "00020e",
@@ -76,14 +76,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "今回はどのようなお土産に[n]なるのでしょうか？[n]",
-   "en": ""
+   "en": "What manner of souvenir shall it be this[n]time, I wonder?[n]"
   },
   {
    "id": "00026f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "それはやっぱり、[n][c:610a00]のご機嫌取り次第ですね！[n]",
-   "en": ""
+   "en": "That all depends on whether[n][c:610a00] can keep her in a good[n]mood![n]"
   },
   {
    "id": "0002b6",
@@ -97,147 +97,147 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "どうして[c:610c00]がお土産と[n]関係があるんだい？[n]",
-   "en": ""
+   "en": "Um, what does [c:610c00] have to[n]do with souvenirs?[n]"
   },
   {
    "id": "000317",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "さーて、次はどこへ行こうか[n][c:610900]。[n]",
-   "en": ""
+   "en": "Nooow then, where shall we go next,[n][c:610900]?[n]"
   },
   {
    "id": "000352",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ほらほら急いで、お土産含めて、[n]あと三軒はまわらないとね。[n]",
-   "en": ""
+   "en": "Come on, hurry! Counting the souvenirs, we[n]still have three more shops to get to.[n]"
   },
   {
    "id": "0003a3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ん？[n]どうしたの？[n]",
-   "en": ""
+   "en": "Hm? What's the matter?[n]"
   },
   {
    "id": "0003cc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "何言ってるの、これも任務のうちよ。[n]",
-   "en": ""
+   "en": "What are you talking about? This is part of[n]the mission, too.[n]"
   },
   {
    "id": "000406",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたは検査があるから、結局[n]もう一年月詠に残ることになったけど[n]",
-   "en": ""
+   "en": "You ended up staying at Tsukuyomi for one[n]more year because of your tests,[n]"
   },
   {
    "id": "00045d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照郷の長老衆からも、定期的に[n]様子を見るように言われてるの。[n]",
-   "en": ""
+   "en": "but Tenshou's Elders have also told me to[n]look in on you regularly.[n]"
   },
   {
    "id": "0004b2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "え？若林教官の仕事じゃないかって？[n]",
-   "en": ""
+   "en": "Hm? Isn't that Instructor Wakabayashi's job,[n]you ask?[n]"
   },
   {
    "id": "0004ec",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "いいの。[n]若林教官もいろいろとお忙しいし・・・[n]",
-   "en": ""
+   "en": "It's fine. Instructor Wakabayashi has so much[n]to do, after all...[n]"
   },
   {
    "id": "000531",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたはＳＧコースからは外れて[n]しまったけれど[n]",
-   "en": ""
+   "en": "You may have been taken off the SG course,[n]"
   },
   {
    "id": "000576",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部のメンバーであるのは[n]変わらないんだからね。[n]",
-   "en": ""
+   "en": "but you are still a member of the Tenshoukan[n]High School Executive Committee.[n]"
   },
   {
    "id": "0005c9",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたしには総代として、[n]あなたの面倒を見る義務があるのよ。[n]",
-   "en": ""
+   "en": "And as President, I have a duty to look after[n]you.[n]"
   },
   {
    "id": "00061a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わかった？[n]",
-   "en": ""
+   "en": "Is that clear?[n]"
   },
   {
    "id": "00063c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう、どうして[c:610900]は[n]唐突にそういうこと言うのよ。[n]",
-   "en": ""
+   "en": "Honestly, why do you always say things like[n]that out of nowhere, [c:610900]?[n]"
   },
   {
    "id": "000687",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "こっちにも心の準備ってものが[n]あるんだから。[n]",
-   "en": ""
+   "en": "A girl needs time to prepare her heart, you[n]know.[n]"
   },
   {
    "id": "0006ca",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わかったわよ。[n]",
-   "en": ""
+   "en": "Oh, all right.[n]"
   },
   {
    "id": "0006f0",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "一ヶ月に一回しか会えないんだから[n]ちょっとぐらいは甘えてもいいでしょ。[n]",
-   "en": ""
+   "en": "We only get to meet once a month. I'm[n]allowed to be a little spoiled, aren't I?[n]"
   },
   {
    "id": "00074d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だめ？そういうのはやっぱり[n]似合わないかなぁ。[n]",
-   "en": ""
+   "en": "No? I suppose that sort of thing doesn't suit[n]me after all...[n]"
   },
   {
    "id": "000792",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "よしよし、ちゃんとわかったみたいね。[n]",
-   "en": ""
+   "en": "Good, good. It seems you understand[n]perfectly.[n]"
   },
   {
    "id": "0007ce",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "じゃあ、今日は思いっきり楽しむわよ。[n]",
-   "en": ""
+   "en": "Then today, we are going to enjoy ourselves[n]to the fullest.[n]"
   },
   {
    "id": "00080a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "一ヶ月に一回しか会えないんだからね。[n]",
-   "en": ""
+   "en": "We only get to meet once a month, after all.[n]"
   },
   {
    "id": "000846",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "一ヶ月に一回しか会えないんだからね。[n]",
-   "en": ""
+   "en": "We only get to meet once a month, after all.[n]"
   },
   {
    "id": "000939",

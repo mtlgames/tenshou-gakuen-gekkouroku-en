@@ -69,7 +69,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "この手はどういう意味？[n]",
-   "en": "And what is this hand supposed to mean?[n]"
+   "en": "And just what is this hand for?[n]"
   },
   {
    "id": "00024c",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ところで、きみ、さっきの戦いで[n]魂神を使ってなかったけど？[n]",
-   "en": "By the way, you. You weren't using a[n]tamagami in that fight just now.[n]"
+   "en": "By the way, you weren't using a tamagami in[n]that fight just now, were you?[n]"
   },
   {
    "id": "00061c",
@@ -216,14 +216,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:2:たまがみ]魂神を知らない？僕達の持つ力。[n]",
-   "en": "You don't know what a tamagami is? It is the[n]power we possess.[n]"
+   "en": "You don't know what a tamagami is? The[n]power we possess,[n]"
   },
   {
    "id": "0006f3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "鎮守人としての役目を果たす[n]『験力』という力の源は[n]",
-   "en": "The gen power with which we carry out our[n]duties as shizumori[n]"
+   "en": "the \"gen power\" with which we carry out our[n]duties as shizumori,[n]"
   },
   {
    "id": "00073c",
@@ -265,14 +265,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "こいつが験力を使えるようになったのは[n]つい最近のことらしくてな。[n]",
-   "en": "Seems it's only very recently that this guy[n]became able to use his gen power.[n]"
+   "en": "Seems it's only just lately that this guy's been[n]able to use his gen power.[n]"
   },
   {
    "id": "0008dc",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その辺りよくわかってないのさ。[n]交歓学生で来たのも特別でね。[n]",
-   "en": "We don't really know the ins and outs of it.[n]His coming here as an exchange student's a[n]special case too.[n]"
+   "en": "He's still pretty hazy on all that. Him coming[n]here as an exchange student's a special case,[n]too.[n]"
   },
   {
    "id": "00092f",
@@ -321,14 +321,14 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:2:たまがみ]魂神を知らない？僕達の持つ力。[n]",
-   "en": "You don't know what a tamagami is? It is the[n]power we possess.[n]"
+   "en": "You don't know what a tamagami is? The[n]power we possess,[n]"
   },
   {
    "id": "000aa1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "鎮守人としての役目を果たす[n]『験力』という力の源は[n]",
-   "en": "The gen power with which we carry out our[n]duties as shizumori[n]"
+   "en": "the \"gen power\" with which we carry out our[n]duties as shizumori,[n]"
   },
   {
    "id": "000aea",
@@ -552,7 +552,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この僕が、結崎といっしょに[n]デコボココンビと呼ばれるとは・・・・[n]",
-   "en": "That I, of all people, should be called one half[n]of an Odd Couple with Yuuzaki...[n]"
+   "en": "That I, of all people, should be called one half[n]of the Odd Couple with Yuuzaki...[n]"
   },
   {
    "id": "0012fe",
@@ -594,7 +594,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "知ってる。昨日会った。[n]初対面であんなことするのはサイテーだ[n]",
-   "en": "I know. I met him yesterday. Pulling[n]something like that on a first meeting is the[n]absolute lowest.[n]"
+   "en": "I know. I met him yesterday. Who does[n]something like that the first time they meet[n]someone? What a jerk.[n]"
   },
   {
    "id": "001472",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "水守先生のことだから、[n]来るのは５分後だと思うけど。[n]",
-   "en": "Though knowing Mizumori-sensei, I expect[n]she will turn up five minutes late.[n]"
+   "en": "Though knowing Mizumori-sensei, I expect it[n]will be another five minutes before she turns[n]up.[n]"
   },
   {
    "id": "001708",
@@ -755,7 +755,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "[c:611000]の歓迎会も兼ねてな、[n]",
-   "en": "To serve also as the welcome party for[n][c:611000],[n]"
+   "en": "By way of a welcome party for[n][c:611000] as well,[n]"
   },
   {
    "id": "00195f",
@@ -776,7 +776,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "去年ありましたっけ？[n]",
-   "en": "Did we have one last year?[n]"
+   "en": "Uh, did we have one last year, sir?[n]"
   },
   {
    "id": "0019f2",
@@ -804,7 +804,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "問題なーし。[n]",
-   "en": "There is no problem whatsoeverrr![n]"
+   "en": "Nooo problem at all![n]"
   },
   {
    "id": "001ac5",
@@ -888,7 +888,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "大丈夫さ。[n]月詠学院映画研究部部長の名にかけて[n]",
-   "en": "Fear not! Upon my name as President of the[n]Tsukuyomi Academy Film Club,[n]"
+   "en": "Fear not! On my honor as President of the[n]Tsukuyomi Academy Film Club,[n]"
   },
   {
    "id": "001d58",
@@ -902,35 +902,35 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "遠慮は必要なーし。[n]",
-   "en": "No need to hold baaack![n]"
+   "en": "No need to be shyyy![n]"
   },
   {
    "id": "001dd1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "遠慮してるんじゃなくて！[n]",
-   "en": "I am not holding back![n]"
+   "en": "I am not being shy![n]"
   },
   {
    "id": "001e01",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "無理だよ、理緒。[n]聞く耳もってない人なんだから。[n]",
-   "en": "It's no use, Rio. The man simply does not[n]have ears to listen with.[n]"
+   "en": "It's no use, Rio. The man simply has no[n]intention of listening.[n]"
   },
   {
    "id": "001e48",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それじゃあ諸君。場所と下準備は、[n]この伊達にまかせてもらって結構。[n]",
-   "en": "Well then, ladies and gentlemen! You may[n]leave the location and the preparations to[n]me, Date.[n]"
+   "en": "Well then, ladies and gentlemen! You may[n]leave the location and the preparations to the[n]great Date![n]"
   },
   {
    "id": "001ea1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "結崎、館脇、[c:611000]、[n]ツマミの調達だけ、こいつでたのむ。[n]",
-   "en": "Yuuzaki, Tatewaki, [c:611000]. All[n]I ask is that you procure the snacks, with this.[n]"
+   "en": "Yuuzaki, Tatewaki, [c:611000]. All[n]I ask of you is to procure the snacks. Here,[n]take this.[n]"
   },
   {
    "id": "001ef0",

@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "今日は最高の花見日よりなのかも。[n]",
-   "en": "This might be the best day there is for[n]blossom viewing.[n]"
+   "en": "This might be the perfect day for blossom[n]viewing.[n]"
   },
   {
    "id": "000268",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、もういいです。[n]",
-   "en": "Uh, yeah, that's okay, sir.[n]"
+   "en": "Uh, yeah, never mind, sir.[n]"
   },
   {
    "id": "000950",
@@ -314,7 +314,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんなこと言ったら、僕も・・・[n]デコボココンビなんて呼ばれて・・・・[n]",
-   "en": "If it comes to that, look at me... They call me[n]one half of an Odd Couple...[n]"
+   "en": "If it comes to that, look at me... They call me[n]one half of the Odd Couple...[n]"
   },
   {
    "id": "000b45",
@@ -370,7 +370,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うむ。少々、計算があわなかったか。[n]鍋の具もつきたし、追加が必要だな。[n]",
-   "en": "Hm. A slight miscalculation on my part. The[n]pot is empty. We require reinforcements.[n]"
+   "en": "Hm. A slight miscalculation on my part. The[n]ingredients have run out. We require[n]reinforcements.[n]"
   },
   {
    "id": "000d64",
@@ -419,7 +419,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よいしょっと、[n]ちょっと買いすぎちゃったかなぁ。[n]",
-   "en": "Upsy-daisy. I guess we bought a little too[n]much, huh?[n]"
+   "en": "Oof, there we go. I guess we bought a little[n]too much, huh?[n]"
   },
   {
    "id": "000f20",
@@ -545,7 +545,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "本当に、もう。[n]別におねだりしたわけじゃないって。[n]",
-   "en": "Honestly, now. It's not like I was begging you[n]for some.[n]"
+   "en": "Honestly, now. It's not like I was asking you[n]to buy me some.[n]"
   },
   {
    "id": "0013b7",
@@ -685,7 +685,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はるばる田舎から大都会東京に出てきて[n]そりゃーー目をみはることばかりさ。[n]",
-   "en": "came all the way from the sticks to the great[n]big city of Tokyo, and lordy, did her eyes pop[n]out![n]"
+   "en": "came all the way from the sticks to the great[n]big city of Tokyo, and my oh my, what a lot to[n]gawk at![n]"
   },
   {
    "id": "0018ec",
@@ -699,7 +699,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "月詠にきてよかったかも。[n]",
-   "en": "so maybe I'm glad I came to Tsukuyomi.[n]"
+   "en": "so I think I'm glad I came to Tsukuyomi.[n]"
   },
   {
    "id": "001963",
@@ -1007,7 +1007,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあお願い、由紀は結崎たちのこと[n]呼びにいって。[n]",
-   "en": "Then I need you to go, Yuki. Get Yuuzaki and[n]Tatewaki.[n]"
+   "en": "Then I need you to go, Yuki. Get Yuuzaki and[n]the others.[n]"
   },
   {
    "id": "002216",

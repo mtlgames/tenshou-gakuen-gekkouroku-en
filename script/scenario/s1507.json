@@ -6,238 +6,238 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "よおし、今日はここまでだ。[n]",
-   "en": ""
+   "en": "Okaaay, that's it for today.[n]"
   },
   {
    "id": "00004c",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はぁはぁ、結構キツイですね。[n]",
-   "en": ""
+   "en": "Hah, hah... This is pretty tough![n]"
   },
   {
    "id": "000080",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "麒一、だらしないこと言ってるんじゃ[n]ないわよ。[n]",
-   "en": ""
+   "en": "Kiichi, I will not have you talking in such a[n]slovenly manner.[n]"
   },
   {
    "id": "0000c5",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "まぁ、ちょっと慣れるまでは大変かも[n]しれないですね。[n]",
-   "en": ""
+   "en": "Well, um, it might be a bit hard on you until[n]you get used to it.[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "とにかく終わり終わりっと。[n]じゃあ、おれダンスの練習に行くんで！[n]",
-   "en": ""
+   "en": "Anyway, we're done, we're done! Okay, I'm off[n]to dance practice![n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あいつの体力は人間ばなれしているな。[n]",
-   "en": ""
+   "en": "His stamina is scarcely human.[n]"
   },
   {
    "id": "0001a3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はい、みなさん集まりましたか？[n]",
-   "en": ""
+   "en": "Okaaay, is everyone here?[n]"
   },
   {
    "id": "0001d9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "夕や昴生まで呼ばれてるってことは[n]映研の集まりってだけじゃないですね。[n]",
-   "en": ""
+   "en": "If even Yuu and Kousei have been called, then[n]this can't be merely a Film Club meeting.[n]"
   },
   {
    "id": "000236",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まさか、また強制撮影旅行とかじゃ[n]ないでしょうね？[n]",
-   "en": ""
+   "en": "Please don't tell me it's another compulsory[n]filming trip.[n]"
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "旅行！？[n]",
-   "en": ""
+   "en": "A trip!?[n]"
   },
   {
    "id": "00029f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うれしそうにするなよ。[n]",
-   "en": ""
+   "en": "Don't sound so happy about it.[n]"
   },
   {
    "id": "0002cd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あー、来た来た。[n]",
-   "en": ""
+   "en": "Aah, here they are, here they are![n]"
   },
   {
    "id": "0002f5",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "映研の部室ってのは、こちらで[n]いいのかしら。[n]",
-   "en": ""
+   "en": "Would this be the Film Club's clubroom?[n]"
   },
   {
    "id": "000338",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "こんにちはー[n]",
-   "en": ""
+   "en": "Hello, everyone![n]"
   },
   {
    "id": "00035c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えっと、[c:610f00]と同じ制服って[n]ことは天照館の生徒さん？[n]",
-   "en": ""
+   "en": "Um, that's the same uniform as[n][c:610f00]'s, so are you students[n]from Tenshoukan?[n]"
   },
   {
    "id": "0003a9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、ＳＧコースの研修で来てるんだ。[n]南宮京香さんと、仁科麒一と・・・[n]",
-   "en": ""
+   "en": "Yeah, they're here to train with the SG[n]course. This is Kyouka Nanguu-san, Kiichi[n]Nishina, and...[n]"
   },
   {
    "id": "000406",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "天照館高校二年　水間谷桔梗。[n]趣味は時代劇のビデオ録画収集。[n]",
-   "en": ""
+   "en": "Kikyou Mimatani, second-year, Tenshoukan[n]High School. My hobby is taping period[n]dramas off the television.[n]"
   },
   {
    "id": "000459",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "好きな食べ物はオムライスと納豆。[n]よろしく。[n]",
-   "en": ""
+   "en": "My favorite foods are omelet rice and natto. I[n]am at your service.[n]"
   },
   {
    "id": "00049c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ど、どうも初めまして。[n]七瀬由紀です。[n]",
-   "en": ""
+   "en": "N-Nice to meet you. I'm Yuki Nanase.[n]"
   },
   {
    "id": "0004d9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ようし、それじゃあ発表するぞ。[n]これを見ろ。[n]",
-   "en": ""
+   "en": "All right, then, the announcement! Behold![n]"
   },
   {
    "id": "00051c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "何？チケット？[n]ずいぶんあるわね。[n]",
-   "en": ""
+   "en": "What are those? Tickets? That's quite a stack.[n]"
   },
   {
    "id": "000555",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "映研の優秀な活動が認められて、[n]姫宮学長からチケットを頂いたのだ。[n]",
-   "en": ""
+   "en": "In recognition of the Film Club's brilliant[n]work, Headmistress Himemiya has bestowed[n]these tickets upon us![n]"
   },
   {
    "id": "0005ae",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ネズミーランド、ご招待券！[n]",
-   "en": ""
+   "en": "Invitations to Nezumi Land![n]"
   },
   {
    "id": "0005e0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "マジで？[n]",
-   "en": ""
+   "en": "For real?[n]"
   },
   {
    "id": "000600",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ネズミーランドって、アレ？[n]テーマパークの？ホント、ホントに？？[n]",
-   "en": ""
+   "en": "Nezumi Land? You mean THAT Nezumi Land?[n]The theme park? Really? Really and truly??[n]"
   },
   {
    "id": "000657",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "南宮先輩・・・[n]",
-   "en": ""
+   "en": "Nanguu-senpai...[n]"
   },
   {
    "id": "00067d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あっ・・えっと、オホン。[n]",
-   "en": ""
+   "en": "Ah... Um, ahem.[n]"
   },
   {
    "id": "0006ad",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "カリキュラムの研究のための研修で[n]来てもらっている南宮さんたちとの[n]",
-   "en": ""
+   "en": "Nanguu-san and her friends have come all[n]this way to study our curriculum...[n]"
   },
   {
    "id": "000706",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "親睦も兼ねてということですのでー[n]わたしが引率で、行くことになりますー[n]",
-   "en": ""
+   "en": "...so it's also a chance for us all to make[n]frieeends. And I'll be taking you there as your[n]chaperone![n]"
   },
   {
    "id": "000763",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えっとーー、数に入ってるわよね。[n]",
-   "en": ""
+   "en": "Ummm, I am included in the count, aren't I?[n]"
   },
   {
    "id": "00079b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しっかし、太っ腹だなぁ。[n]どうなってるんだ？[n]",
-   "en": ""
+   "en": "Man, that's generous, though. What's going[n]on here?[n]"
   },
   {
    "id": "0007de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "槍でも降るか？[n]",
-   "en": ""
+   "en": "Are pigs gonna start flying next?[n]"
   },
   {
    "id": "000804",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ・・・もしかして、ご[r:2:ほうび]褒美かなぁ？[n]",
-   "en": ""
+   "en": "Oh... Do you think maybe it's our reward?[n]"
   },
   {
    "id": "00084b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "シッ。[n]",
-   "en": ""
+   "en": "Shh![n]"
   },
   {
    "id": "000869",
@@ -251,133 +251,133 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そんなわけで、ネズミーランド襲撃日は[n]１２月２４日だ。[n]",
-   "en": ""
+   "en": "And so, the day of our raid on Nezumi Land[n]shall be December 24th![n]"
   },
   {
    "id": "0008d0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それって、クリスマスイブじゃん！[n]",
-   "en": ""
+   "en": "But that's Christmas Eve![n]"
   },
   {
    "id": "000908",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "また勝手に決めちゃってるし。[n]",
-   "en": ""
+   "en": "There he goes, deciding stuff on his own[n]again.[n]"
   },
   {
    "id": "00093c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "この日だけは特別バージョンの[n]パレードがあるんだよ。[n]",
-   "en": ""
+   "en": "On that day, and that day alone, they hold a[n]special version of the parade![n]"
   },
   {
    "id": "000987",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それも一年で一番盛大なヤツがな。[n]",
-   "en": ""
+   "en": "And it's the grandest one of the entire year![n]"
   },
   {
    "id": "0009bf",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "特別バージョン！？[n]",
-   "en": ""
+   "en": "A special version!?[n]"
   },
   {
    "id": "0009e9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ホントだ。[n]",
-   "en": ""
+   "en": "It's the truth![n]"
   },
   {
    "id": "000a0b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ネズミーランドについては[n]ちょっとうるさいのさ。[n]",
-   "en": ""
+   "en": "When it comes to Nezumi Land, I am[n]something of an authority.[n]"
   },
   {
    "id": "000a52",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それに、この中に予定の入ってる奴、[n]一緒に過ごす恋人のいる奴はいるのか？[n]",
-   "en": ""
+   "en": "Besides, does anyone here have plans? Does[n]anyone here have a sweetheart to spend the[n]day with?[n]"
   },
   {
    "id": "000ab1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えっと・・・・・・[n]",
-   "en": ""
+   "en": "Uh......[n]"
   },
   {
    "id": "000adb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それは・・・・・・・[n]",
-   "en": ""
+   "en": "Well, that's.......[n]"
   },
   {
    "id": "000b07",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "実は園内のレストランの席予約も[n]もらってる。[n]",
-   "en": ""
+   "en": "As a matter of fact, we've been given a[n]reservation at a restaurant in the park, too.[n]"
   },
   {
    "id": "000b4a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ネズミーランドでクリスマス会だ。[n]悪くないだろう？[n]",
-   "en": ""
+   "en": "A Christmas party at Nezumi Land! Not bad,[n]eh?[n]"
   },
   {
    "id": "000b93",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ホントに？[n]いいかも、いいかも。[n]",
-   "en": ""
+   "en": "Really? That sounds nice! Really nice![n]"
   },
   {
    "id": "000bca",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "決定な。プレゼント交換もするから[n]ちゃんと用意しておけよな。[n]",
-   "en": ""
+   "en": "Then it's settled! We'll be exchanging[n]presents too, so have yours ready![n]"
   },
   {
    "id": "000c1d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ネズミーランドでクリスマス会かぁ。[n]",
-   "en": ""
+   "en": "A Christmas party at Nezumi Land, huh?[n]"
   },
   {
    "id": "000c57",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょっと、わくわくしてきたな！[n][c:610100]。[n]",
-   "en": ""
+   "en": "Now I'm kinda getting pumped! Right,[n][c:610100]?[n]"
   },
   {
    "id": "000c96",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さっそく、交換用のプレゼントを[n]買いにいこうぜ。[n]",
-   "en": ""
+   "en": "C'mon, let's go buy our presents for the[n]exchange right now![n]"
   },
   {
    "id": "000cdd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こういうのって、[n]待ちきれないんだ、おれ。[n]",
-   "en": ""
+   "en": "I just can't wait when it comes to this kinda[n]stuff.[n]"
   },
   {
    "id": "000f82",
@@ -395,7 +395,7 @@
    "id": "001689",
    "kind": "caption",
    "jp": "学院外・昼",
-   "en": ""
+   "en": "Town - Day"
   }
  ]
 }

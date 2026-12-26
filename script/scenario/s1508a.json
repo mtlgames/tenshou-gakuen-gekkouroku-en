@@ -6,182 +6,182 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、[c:610600]だ。[n]やっほー。元気ー？[n]",
-   "en": ""
+   "en": "Oh, it's [c:610600]! Yoo-hoo![n]How're you doiiing?[n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光はね、ちょっと休憩中なの。[n]",
-   "en": ""
+   "en": "Hikaru's taking a little break right now.[n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "このあと訓練だから、[n]",
-   "en": ""
+   "en": "I've got training after this, see?[n]"
   },
   {
    "id": "0000b3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いまのうちに、思いっきり[n]体を休めておくんだ。[n]",
-   "en": ""
+   "en": "So I'm gonna rest up as hard as I can while[n]I've got the chance![n]"
   },
   {
    "id": "0000f8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、今日もがんばろうね。[n]それじゃ、またあとで。[n]",
-   "en": ""
+   "en": "Yup, let's do our best today too! Okay, see you[n]later![n]"
   },
   {
    "id": "000141",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ねぇねぇ、体力ある？[n]一緒に時計塔に上らない？[n]",
-   "en": ""
+   "en": "Hey, hey, got any energy to spare? Wanna[n]climb the clock tower with me?[n]"
   },
   {
    "id": "000186",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、なんだか体を動かしたいの。[n]ね、いいでしょ？[n]",
-   "en": ""
+   "en": "Yeah, I just kinda feel like moving around.[n]C'mon, pleeease?[n]"
   },
   {
    "id": "0001cd",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え～～～。[n]ノリわる～～～い。[n]",
-   "en": ""
+   "en": "Awwwww. You're no fuuun.[n]"
   },
   {
    "id": "000202",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]って、[n]時々、いきなり冷たくなるよね。[n]",
-   "en": ""
+   "en": "[c:610600], sometimes you go all[n]cold out of nowhere, y'know?[n]"
   },
   {
    "id": "000242",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・いいよ、今度ミッチーと[n]一緒に上るから。[n]",
-   "en": ""
+   "en": "...Fine. I'll climb it with Mitchy next time.[n]"
   },
   {
    "id": "000285",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わーーい。[n]",
-   "en": ""
+   "en": "Yaaay![n]"
   },
   {
    "id": "0002a7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "さすが、[c:610600]。[n]やさしい～～。[n]",
-   "en": ""
+   "en": "That's [c:610600] for you! You're[n]sooo nice![n]"
   },
   {
    "id": "0002de",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、じゃ、行こっ！[n]",
-   "en": ""
+   "en": "Okay, let's gooo![n]"
   },
   {
    "id": "00030a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふぅ、ふぅ・・[n]もうすぐ・・だよ。[n]",
-   "en": ""
+   "en": "Huff, puff... Almost... there...[n]"
   },
   {
    "id": "000343",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やっぱり、何回来ても[n]気持ちいいよね、ここ。[n]",
-   "en": ""
+   "en": "It feels sooo good up here, no matter how[n]many times I come.[n]"
   },
   {
    "id": "000386",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そういえば・・・[n]",
-   "en": ""
+   "en": "Oh, come to think of it...[n]"
   },
   {
    "id": "0003ae",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]と二人きりで[n]ここに来るのってはじめてだね。[n]",
-   "en": ""
+   "en": "[c:610600], this is the first time[n]it's been just the two of us up here, huh?[n]"
   },
   {
    "id": "0003f4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あのね、光、昨日、[n][c:610600]にあげようと思って、[n]",
-   "en": ""
+   "en": "So, um, yesterday Hikaru wanted to give[n][c:610600] something...[n]"
   },
   {
    "id": "000439",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "一生懸命これ作ったの。[n]受け取ってくれるとうれしいな。[n]",
-   "en": ""
+   "en": "...and worked super hard to make this. I'd be[n]really happy if you took it.[n]"
   },
   {
    "id": "000486",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『光のお守り』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained Hikaru's Amulet.[n]"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うんうん、似合う似合う。[n]",
-   "en": ""
+   "en": "Yup, yup! It suits you, it suits you![n]"
   },
   {
    "id": "0004ea",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それ持ってると、きっと[n]いいこといっぱい！だよ。[n]",
-   "en": ""
+   "en": "Hold on to that, and I just know looots of[n]good things will happen![n]"
   },
   {
    "id": "000531",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふあーーあ・・[n]いきなり眠くなってきちゃった。[n]",
-   "en": ""
+   "en": "Fwaaah... I got sleepy all of a sudden.[n]"
   },
   {
    "id": "000576",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "夜遅くまでそれ作ってたから、[n]眠くて・・[n]",
-   "en": ""
+   "en": "I was up till really late making that, so I'm[n]sleepy...[n]"
   },
   {
    "id": "0005b5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも寝ないよ・・[n]・・そんな簡単に・・・[n]",
-   "en": ""
+   "en": "But I won't fall asleep... ...not that easy...[n]"
   },
   {
    "id": "0005f4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・寝・・ない・・よ・[n]",
-   "en": ""
+   "en": "...I'm... not... slee...[n]"
   },
   {
    "id": "000622",
@@ -195,49 +195,49 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふえっ！？[n]",
-   "en": ""
+   "en": "Fweh!?[n]"
   },
   {
    "id": "00066a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ・・・寝てた？[n]",
-   "en": ""
+   "en": "Ah... Was I asleep?[n]"
   },
   {
    "id": "000692",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はは、ごめーーん。[n]",
-   "en": ""
+   "en": "Haha, sorryyy![n]"
   },
   {
    "id": "0006bc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんかつい安心しちゃって、[n]ぐーぐー寝ちゃったぁ。[n]",
-   "en": ""
+   "en": "I guess I just felt so safe, I went and conked[n]right out.[n]"
   },
   {
    "id": "000705",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "最近、いろいろ忙しいから、[n]油断するとつい寝ちゃうんだよねー[n]",
-   "en": ""
+   "en": "Things've been so busy lately, I nod off the[n]second I let my guard down.[n]"
   },
   {
    "id": "000758",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん、ごめんね。[n]もう寝ないよ、絶対。[n]",
-   "en": ""
+   "en": "Yeah, sorry. I won't fall asleep again. No way![n]"
   },
   {
    "id": "000795",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふぁぁ・・・・[n]",
-   "en": ""
+   "en": "Fwaaah...[n]"
   },
   {
    "id": "0007bb",
@@ -258,14 +258,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うにゃ・・・・[n]",
-   "en": ""
+   "en": "Unyaa...[n]"
   },
   {
    "id": "000835",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "むぅ・・・・・[n]",
-   "en": ""
+   "en": "Mmmph...[n]"
   },
   {
    "id": "00085b",
@@ -279,14 +279,14 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それ、ゴボウじゃないよ、[n]",
-   "en": ""
+   "en": "That's not a burdock root...[n]"
   },
   {
    "id": "0008aa",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "木の枝だよ・・[n]",
-   "en": ""
+   "en": "It's a stick...[n]"
   },
   {
    "id": "0008d0",
@@ -299,61 +299,61 @@
    "id": "000e68",
    "kind": "dlg",
    "jp": "『由紀のお守り』を装備した。[n]",
-   "en": ""
+   "en": "Equipped Yuki's Amulet.[n]"
   },
   {
    "id": "000eb0",
    "kind": "dlg",
    "jp": "『レザーウォレト』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Leather Wallet.[n]"
   },
   {
    "id": "000f1d",
    "kind": "dlg",
    "jp": "『兎のチャーム』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Rabbit Charm.[n]"
   },
   {
    "id": "000f65",
    "kind": "dlg",
    "jp": "『光のお守り』を装備した。[n]",
-   "en": ""
+   "en": "Equipped Hikaru's Amulet.[n]"
   },
   {
    "id": "000fc6",
    "kind": "dlg",
    "jp": "『猫のストラップ』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Cat Phone Strap.[n]"
   },
   {
    "id": "00102b",
    "kind": "dlg",
    "jp": "『ＰＴドッグタグ』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Platinum Dog Tag.[n]"
   },
   {
    "id": "001090",
    "kind": "dlg",
    "jp": "『ピーチトワレ』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Peach Perfume.[n]"
   },
   {
    "id": "0010f3",
    "kind": "dlg",
    "jp": "『銀の懐中時計』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Silver Pocket Watch.[n]"
   },
   {
    "id": "001156",
    "kind": "dlg",
    "jp": "『バインドリング』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Bind Ring.[n]"
   },
   {
    "id": "0011bb",
    "kind": "dlg",
    "jp": "『タトゥーシール』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Tattoo Sticker.[n]"
   },
   {
    "id": "001235",
@@ -371,13 +371,13 @@
    "id": "00135c",
    "kind": "choice",
    "jp": "上る。",
-   "en": ""
+   "en": "Go up."
   },
   {
    "id": "0016a2",
    "kind": "choice",
    "jp": "光を起こす。",
-   "en": ""
+   "en": "Wake Hikaru up."
   },
   {
    "id": "0016b4",

@@ -6,238 +6,238 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "ほぉ、ついにその気になったか神の器よ。[n]",
-   "en": ""
+   "en": "Hoh... So you have come round at last, vessel[n]of the gods.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "我は良く知っておる。[n]",
-   "en": ""
+   "en": "Well do I know it.[n]"
   },
   {
    "id": "000084",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "悪神、荒神、その[r:1:たた]祟りを鎮めるため[n]",
-   "en": ""
+   "en": "To quell the curses of evil gods and wild gods,[n]"
   },
   {
    "id": "0000c7",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "人柱、生け贄、多くの名で同族の命を[n]差し出す。[n]",
-   "en": ""
+   "en": "you offer up the lives of your own kind, and[n]many are the names you give it: human pillar,[n]sacrifice...[n]"
   },
   {
    "id": "00010c",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "それが人間の[r:1:さが]性だ。[n]",
-   "en": ""
+   "en": "Such is the nature of humans.[n]"
   },
   {
    "id": "000141",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "貴様は我が[r:2:けんぞく]眷属として迎えてやろう。[n]",
-   "en": ""
+   "en": "You, I shall welcome as one of my kin.[n]"
   },
   {
    "id": "00018a",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "貴様の力は、人間のものではなく[n]我らのものに近い。[n]",
-   "en": ""
+   "en": "Your power is no human's. It is nearer to our[n]own.[n]"
   },
   {
    "id": "0001d3",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "その身に潜む“伊吹”を追い出し、[n]新たな神を受け入れてもらう。[n]",
-   "en": ""
+   "en": "The \"Ibuki\" that lurks in your flesh shall be[n]cast out, and a new god shall you receive.[n]"
   },
   {
    "id": "000228",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "勝手なこと吹いてるんじゃねぇよ。[n]",
-   "en": ""
+   "en": "Quit running your damn mouth![n]"
   },
   {
    "id": "000260",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "誰が、[c:610100]を生け贄にするって[n]言ったんだよ。[n]",
-   "en": ""
+   "en": "Who the hell said we were gonna sacrifice[n][c:610100]!?[n]"
   },
   {
    "id": "0002a5",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "なにを・・・[n]",
-   "en": ""
+   "en": "What...?[n]"
   },
   {
    "id": "0002c9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "人間を見下しているわりに、[n]オツムは弱いんじゃないの？[n]",
-   "en": ""
+   "en": "For someone who looks down on humans,[n]you're not too bright, are you?[n]"
   },
   {
    "id": "000316",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "[c:610600]はー渡さないぞー[n]",
-   "en": ""
+   "en": "You can't haaave [c:610600]![n]"
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "天照郷では同族を見捨てて逃げて[n]いたはずだけどね？[n]",
-   "en": ""
+   "en": "In Tenshou Village, I seem to recall, it was[n]you who abandoned your own kind and ran.[n]"
   },
   {
    "id": "00038a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "絶対、あなたは許しません。[n]",
-   "en": ""
+   "en": "I will never, ever forgive you.[n]"
   },
   {
    "id": "0003bc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もちろん、あの時の決着も[n]つけさせてもらうわよ。[n]",
-   "en": ""
+   "en": "And of course, we shall be settling what we[n]left unfinished that day.[n]"
   },
   {
    "id": "000403",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "右に同じく。[n]",
-   "en": ""
+   "en": "Likewise, as the one to my right.[n]"
   },
   {
    "id": "000427",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[c:610a00]！[n]僕が絶対守って見せますからね！[n]",
-   "en": ""
+   "en": "[c:610a00]! I'll protect you, no[n]matter what![n]"
   },
   {
    "id": "000463",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "見ててください。[n]",
-   "en": ""
+   "en": "Just you watch![n]"
   },
   {
    "id": "00048b",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "ふん、愚か者どもが。[n]",
-   "en": ""
+   "en": "Hmph. Fools, one and all.[n]"
   },
   {
    "id": "0004b7",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "我に勝てると思うか？[n]",
-   "en": ""
+   "en": "Do you think to triumph over me?[n]"
   },
   {
    "id": "0004e3",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "この結界の中では[n]我に傷一つつけることも[r:1:かな]敵わぬこと、[n]",
-   "en": ""
+   "en": "Within this barrier, you cannot leave so much[n]as a scratch upon me.[n]"
   },
   {
    "id": "000539",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "見せたはずだがな。[n]",
-   "en": ""
+   "en": "That, I had thought, you were shown.[n]"
   },
   {
    "id": "000563",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "その神の器に宿る、[n]伊吹の力を持ってしても。[n]",
-   "en": ""
+   "en": "Not even with the power of Ibuki, who dwells[n]in that vessel of the gods.[n]"
   },
   {
    "id": "0005a6",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "座して死を待つぐらいならば、[n]戦いの中での死を選ぶ。[n]",
-   "en": ""
+   "en": "Sooner than sit and wait for death, I'd choose[n]to die fighting.[n]"
   },
   {
    "id": "0005f1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "悪いけどさ、鬼王さん。[n]",
-   "en": ""
+   "en": "Sorry about this, Mister Demon King.[n]"
   },
   {
    "id": "00061f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "うちの生徒はな、[n]物わかりの悪いのがそろってるのさ。[n]",
-   "en": ""
+   "en": "But my students? Not one of 'em knows how[n]to listen to reason.[n]"
   },
   {
    "id": "00066a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あなたを倒し、皆で必ず戻ります。[n]",
-   "en": ""
+   "en": "We will defeat you, and we will all go back[n]together. Without fail.[n]"
   },
   {
    "id": "0006a2",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おう、後ろは気にせんでええで。[n]思いっきりいったりやー[n]",
-   "en": ""
+   "en": "Yup, don't y'all worry none about the rear.[n]Give 'im everythin' ya got![n]"
   },
   {
    "id": "0006ef",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "では、この選択でいいのですね、[n]姫宮学長。[n]",
-   "en": ""
+   "en": "Then this is the choice you wish to make,[n]Headmistress Himemiya?[n]"
   },
   {
    "id": "000730",
    "kind": "dlg",
    "speaker": "him",
    "jp": "もちろんよ。[n]",
-   "en": ""
+   "en": "You bet it is.[n]"
   },
   {
    "id": "000754",
    "kind": "dlg",
    "speaker": "him",
    "jp": "魔を滅する。[n]それが、月詠のやり方！[n]",
-   "en": ""
+   "en": "We destroy evil. That's the Tsukuyomi way![n]"
   },
   {
    "id": "00078f",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "クズどもが・・・・[n]",
-   "en": ""
+   "en": "You scum...[n]"
   },
   {
    "id": "0007b9",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "ならば、枕を並べて[r:1:むくろ]骸をさらすが良い！[n]",
-   "en": ""
+   "en": "Then lie down side by side, and let your[n]corpses rot where they fall![n]"
   },
   {
    "id": "0008d4",
@@ -249,7 +249,7 @@
    "id": "000edb",
    "kind": "caption",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   }
  ]
 }

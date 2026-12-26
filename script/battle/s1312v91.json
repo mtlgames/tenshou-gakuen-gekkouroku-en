@@ -6,84 +6,84 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "この剣気。[n]おまえのようだな。[n]",
-   "en": ""
+   "en": "This sword spirit. It is yours, I see.[n]"
   },
   {
    "id": "00004f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]に何を・・・[n]",
-   "en": ""
+   "en": "What do you want with[n][c:610300]...?[n]"
   },
   {
    "id": "000076",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "黙れ。[n]",
-   "en": ""
+   "en": "Silence.[n]"
   },
   {
    "id": "000094",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ、コレ！[n]身体が動かない？[n]",
-   "en": ""
+   "en": "Wh-What is this!? I can't move![n]"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "黙っていろと言った。[n]",
-   "en": ""
+   "en": "I told you to be silent.[n]"
   },
   {
    "id": "0000fb",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "それ以上さわぐようなら、[n]二度としゃべれぬようにする。[n]",
-   "en": ""
+   "en": "Make any more noise, and I will see to it that[n]you never speak again.[n]"
   },
   {
    "id": "000148",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "良い太刀筋だ。[n]やはり、お前のようだな。[n]",
-   "en": ""
+   "en": "A fine stroke. It was yours, as I thought.[n]"
   },
   {
    "id": "000187",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "我が名は羅生。[n][r:2:もののふ]強者との戦いこそが我が快楽。[n]",
-   "en": ""
+   "en": "My name is Rashou. Battle with the mighty is[n]my one pleasure.[n]"
   },
   {
    "id": "0001d9",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "お前をその強者と認めよう。[n]",
-   "en": ""
+   "en": "I acknowledge you as one of the mighty.[n]"
   },
   {
    "id": "00020b",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "手合わせを所望する。[n]",
-   "en": ""
+   "en": "I would cross swords with you.[n]"
   },
   {
    "id": "000237",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "妙だな。ただの剣気だけではない。[n]",
-   "en": ""
+   "en": "Strange. There is more here than sword spirit[n]alone.[n]"
   },
   {
    "id": "00026f",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "これは？[n]",
-   "en": ""
+   "en": "What is this?[n]"
   }
  ]
 }

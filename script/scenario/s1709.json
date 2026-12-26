@@ -6,84 +6,84 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "丁度よかったな。[n]交代だ。[n]",
-   "en": ""
+   "en": "Good timing. Your shift's over.[n]"
   },
   {
    "id": "000250",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あー昴生ちゃん。[n]待ってたよーーー愛してるよーー[n]",
-   "en": ""
+   "en": "Oh, Kousei-chan! I've been waiting for youuu![n]I love youuu![n]"
   },
   {
    "id": "000297",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "いいから早く行け。[n]",
-   "en": ""
+   "en": "Enough. Just go.[n]"
   },
   {
    "id": "0002c1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もう、昴生ちゃんのイケズー[n]",
-   "en": ""
+   "en": "Aww, Kousei-chan, you big meanie![n]"
   },
   {
    "id": "0002f3",
@@ -111,280 +111,280 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "なぁ、[c:610400]。[n]",
-   "en": ""
+   "en": "Hey, [c:610400].[n]"
   },
   {
    "id": "0003af",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "一度、お前に聞いてみたいことがあった。[n]いいか？[n]",
-   "en": ""
+   "en": "There's something I've wanted to ask you. Do[n]you mind?[n]"
   },
   {
    "id": "0003f6",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは、自らを天魔を斬るための刀だと[n]思い、そうなるべく生きてきた。[n]",
-   "en": ""
+   "en": "I thought of myself as a sword for cutting[n]down tenma. I've lived to become one.[n]"
   },
   {
    "id": "000451",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それだけが、おれの生きる意味だと[n]思っていた。[n]",
-   "en": ""
+   "en": "I thought that was the only meaning my life[n]had.[n]"
   },
   {
    "id": "000496",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "かつて、この月詠学院では遺伝子操作と[n]いう実験が行われていた。[n]",
-   "en": ""
+   "en": "They once ran experiments here at[n]Tsukuyomi. Genetic manipulation.[n]"
   },
   {
    "id": "0004eb",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今の体制・・・姫宮学長に変わる前の[n]頃の話だ。[n]",
-   "en": ""
+   "en": "It was before the current regime... before[n]Headmistress Himemiya took over.[n]"
   },
   {
    "id": "000530",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "遺伝子操作により人工的に験力を発現[n]させる。[n]",
-   "en": ""
+   "en": "They used genetic manipulation to bring out[n]gen power artificially.[n]"
   },
   {
    "id": "000573",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そういったことが行われてきた。[n]",
-   "en": ""
+   "en": "That's the kind of thing that went on here.[n]"
   },
   {
    "id": "0005a9",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "姫宮学長や京羅樹教官、御神教官も[n]その頃の月詠の出身者だ。[n]",
-   "en": ""
+   "en": "The headmistress, Instructor Kyouragi,[n]Instructor Mikami. They all came out of[n]Tsukuyomi in those days.[n]"
   },
   {
    "id": "0005fa",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "遺伝子操作は被験者に験力を与える[n]替わりに代償を求めた。[n]",
-   "en": ""
+   "en": "Genetic manipulation gave its subjects gen[n]power. In return, it demanded a price.[n]"
   },
   {
    "id": "000649",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "皆、その呪いに苦しんだことも[n]知っている。[n]",
-   "en": ""
+   "en": "All of them suffered under that curse. I know[n]that much.[n]"
   },
   {
    "id": "00068a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そして、おれはその遺伝子操作の最後の[n]被験者だ。[n]",
-   "en": ""
+   "en": "And I'm the last subject of that genetic[n]manipulation.[n]"
   },
   {
    "id": "0006d1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれが遺伝子操作を受けたときには、[n]代償が発生することもわかっていたが、[n]",
-   "en": ""
+   "en": "By the time I had the genetic manipulation,[n]they already knew there'd be a price...[n]"
   },
   {
    "id": "000730",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは迷わなかったさ。[n]",
-   "en": ""
+   "en": "I didn't hesitate.[n]"
   },
   {
    "id": "00075e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それで天魔を斬る力が手にはいるならな。[n]",
-   "en": ""
+   "en": "Not if it got me the power to cut down tenma.[n]"
   },
   {
    "id": "00079c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そして、その代償を支払った。[n]",
-   "en": ""
+   "en": "And I paid the price.[n]"
   },
   {
    "id": "0007d0",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今のおれには“涙と恐れ”がない。[n]",
-   "en": ""
+   "en": "I no longer have \"tears and fear.\"[n]"
   },
   {
    "id": "000808",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "正確に言うと、他者に感情移入する[n]能力がない。[n]",
-   "en": ""
+   "en": "To be exact, I'm not capable of feeling for[n]other people.[n]"
   },
   {
    "id": "00084d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "かつては、それを代償だなんて[n]考えなかった。[n]",
-   "en": ""
+   "en": "Back then, I didn't even think of it as a price.[n]"
   },
   {
    "id": "000890",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "むしろ恐れを感じないことを心地良いと[n]さえ思っていた。[n]",
-   "en": ""
+   "en": "If anything, not feeling fear was comfortable.[n]"
   },
   {
    "id": "0008dd",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だが、天魔である夕を[n]お前は守った。[n]",
-   "en": ""
+   "en": "But Yuu is a tenma, and you protected her.[n]"
   },
   {
    "id": "000918",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だが、天魔である夕を[n]結崎やお前はかばった。[n]",
-   "en": ""
+   "en": "But Yuu is a tenma, and you and Yuuzaki[n]stood up for her.[n]"
   },
   {
    "id": "00095b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その意味を理解した時に[n]",
-   "en": ""
+   "en": "When I understood what that meant...[n]"
   },
   {
    "id": "000989",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは自分の失ったものの大きさに[n]やっと気が付いた。[n]",
-   "en": ""
+   "en": "...I finally realized how much I'd lost.[n]"
   },
   {
    "id": "0009d4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]。[n]お前は大きな力を持っている。[n]",
-   "en": ""
+   "en": "[c:610400]. You have a great[n]power.[n]"
   },
   {
    "id": "000a0e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あの鬼王でさえ[r:2:りょうが]凌駕する力を。[n]",
-   "en": ""
+   "en": "A power that surpasses even that Demon[n]King.[n]"
   },
   {
    "id": "000a51",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だが、その力はお前を戦いへと誘った。[n]そして、その力はいつかお前に[n]",
-   "en": ""
+   "en": "But that power drew you into battle. And[n]someday, that power...[n]"
   },
   {
    "id": "000aaa",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "不幸を呼ぶだろう。[n]",
-   "en": ""
+   "en": "...will bring you misfortune.[n]"
   },
   {
    "id": "000ad4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それでも、その時が来ても、[n]",
-   "en": ""
+   "en": "Even so. When that time comes...[n]"
   },
   {
    "id": "000b06",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前は、今のお前と同じでいられると[n]思うか？[n]",
-   "en": ""
+   "en": "...do you think you can still be who you are[n]now?[n]"
   },
   {
    "id": "000b49",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん・・・そうか。[n]",
-   "en": ""
+   "en": "Hmph... I see.[n]"
   },
   {
    "id": "000b73",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そうだろうな。[n]",
-   "en": ""
+   "en": "Figures.[n]"
   },
   {
    "id": "000b99",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こんな時にまで、そんなことを[n]言ってられるお前なら[n]",
-   "en": ""
+   "en": "If you can still talk like that at a time like[n]this...[n]"
   },
   {
    "id": "000be2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "変わらずにいられるだろうな。[n]",
-   "en": ""
+   "en": "...then you probably won't change.[n]"
   },
   {
    "id": "000c16",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "安心したよ。[n]",
-   "en": ""
+   "en": "That's a relief.[n]"
   },
   {
    "id": "000c3a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そうか・・・[n]",
-   "en": ""
+   "en": "I see...[n]"
   },
   {
    "id": "000c5e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その答えを聞いて安心したよ。[n]",
-   "en": ""
+   "en": "That answer puts my mind at ease.[n]"
   },
   {
    "id": "000c92",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "000cb2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "変わらずにいられる自信がある[n]ようだな。[n]",
-   "en": ""
+   "en": "Sounds like you're confident you won't[n]change.[n]"
   },
   {
    "id": "000cf1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "安心したよ。[n]",
-   "en": ""
+   "en": "That's a relief.[n]"
   },
   {
    "id": "000d15",
@@ -398,14 +398,14 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そうやって悩むことができる。[n]",
-   "en": ""
+   "en": "You're able to agonize over it like that.[n]"
   },
   {
    "id": "000d75",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それが、お前の強さなのかもしれないな。[n]",
-   "en": ""
+   "en": "Maybe that's your strength.[n]"
   },
   {
    "id": "000db3",
@@ -419,28 +419,28 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれはお前の剣となろう。[n]お前の盾ともなろう。[n]",
-   "en": ""
+   "en": "I'll be your sword. I'll be your shield, too.[n]"
   },
   {
    "id": "000e15",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だから、頼む。[n]",
-   "en": ""
+   "en": "So I'm asking you.[n]"
   },
   {
    "id": "000e3b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その必要がある時には泣いてくれないか。[n]",
-   "en": ""
+   "en": "When the time comes for tears, will you cry?[n]"
   },
   {
    "id": "000e79",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それを失ってしまった、おれの代わりに。[n]",
-   "en": ""
+   "en": "In place of me. I've lost mine.[n]"
   }
  ]
 }

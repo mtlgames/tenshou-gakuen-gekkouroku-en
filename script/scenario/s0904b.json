@@ -6,147 +6,147 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ここは・・？[n]",
-   "en": ""
+   "en": "What is this place...?[n]"
   },
   {
    "id": "00003e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "いや、答えは言わないでくだされ。[n]当てて見せます。[n]",
-   "en": ""
+   "en": "No, do not tell me the answer. I shall guess it.[n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "うぬぬぬ・・・・[n]",
-   "en": ""
+   "en": "Mmmmm...[n]"
   },
   {
    "id": "0000af",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "コーヒーの匂いがするから・・・[n]喫茶店だ！[n]",
-   "en": ""
+   "en": "I smell coffee, therefore... it is a coffeehouse![n]"
   },
   {
    "id": "0000f0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "見りゃわかるだろうが。[n]",
-   "en": ""
+   "en": "Anybody can see that.[n]"
   },
   {
    "id": "00011e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "動き回ってくたびれたから、[n]一息つけようぜ。[n]",
-   "en": ""
+   "en": "I'm beat from all this running around. Let's[n]take a breather.[n]"
   },
   {
    "id": "000161",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "一息つけましょう。[n]",
-   "en": ""
+   "en": "Let us take a breather.[n]"
   },
   {
    "id": "00018b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]もそれでいいかな？[n]",
-   "en": ""
+   "en": "Is that all right with you too,[n][c:610200]?[n]"
   },
   {
    "id": "0001b6",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ではわたしは[n]冷や茶をいただこうかな。[n]",
-   "en": ""
+   "en": "Then I believe I shall have a cold tea.[n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、わかった。[n]注文はおれに任せろ。[n]",
-   "en": ""
+   "en": "Yeah, gotcha. Leave the ordering to me.[n]"
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕はなにがいい？[n]",
-   "en": ""
+   "en": "What do you want, Yuu?[n]"
   },
   {
    "id": "000258",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、えぇっと、[n]よくわかりません・・[n]",
-   "en": ""
+   "en": "Ah, um, I do not really know...[n]"
   },
   {
    "id": "000293",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっけ。んじゃ、[n]キャラメルラテにしとけ。[n]",
-   "en": ""
+   "en": "Okay. Then go with the caramel latte.[n]"
   },
   {
    "id": "0002d4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "女の子に人気の一品だ。[n]",
-   "en": ""
+   "en": "It's a big hit with the girls.[n]"
   },
   {
    "id": "000302",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、お願いします。[n]",
-   "en": ""
+   "en": "Ah, yes, please.[n]"
   },
   {
    "id": "00032c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ほう。[n]キャラメルラテ。[n]",
-   "en": ""
+   "en": "Hoh. A caramel latte.[n]"
   },
   {
    "id": "00035b",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "やはり、[n]わたしもそれにする。[n]",
-   "en": ""
+   "en": "On second thought, I shall have that as well.[n]"
   },
   {
    "id": "000390",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あいあい、お任せください、[n]お嬢さま方・・[n]",
-   "en": ""
+   "en": "Aye aye, leave it to me, my ladies...[n]"
   },
   {
    "id": "0003d1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そう。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "0003ef",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕も休憩したかったけど、[n]寮に戻るのを優先しようか。[n]",
-   "en": ""
+   "en": "I would have liked a rest myself, but let's put[n]getting back to the dorm first.[n]"
   },
   {
    "id": "00043a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あれ、休まないんですかー？？？[n]",
-   "en": ""
+   "en": "Oh, we are not going to rest???[n]"
   },
   {
    "id": "0004d5",
@@ -158,13 +158,13 @@
    "id": "000649",
    "kind": "choice",
    "jp": "休んでいく。",
-   "en": ""
+   "en": "Let's take a break."
   },
   {
    "id": "00065b",
    "kind": "choice",
    "jp": "休まない。",
-   "en": ""
+   "en": "Let's keep going."
   }
  ]
 }

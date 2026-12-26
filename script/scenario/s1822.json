@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですか。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "000894",
@@ -402,7 +402,7 @@
    "id": "0015c0",
    "kind": "dlg",
    "jp": "セーブしますか？[n]",
-   "en": ""
+   "en": "Do you want to save?[n]"
   },
   {
    "id": "0015d8",
@@ -420,7 +420,7 @@
    "id": "0015f7",
    "kind": "caption",
    "jp": "最初から",
-   "en": ""
+   "en": "From the Start"
   }
  ]
 }

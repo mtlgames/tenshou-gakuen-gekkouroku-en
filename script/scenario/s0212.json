@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "天照郷の田舎に帰りな。[n]",
-   "en": "Go on back to the sticks in Tenshou Village.[n]"
+   "en": "Go on back to the sticks, back to Tenshou[n]Village.[n]"
   },
   {
    "id": "0002a6",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "教官に連絡して、報告と後始末を[n]お願いしておく。[n]",
-   "en": "I'll contact the instructor to report and ask[n]for a cleanup.[n]"
+   "en": "I'll contact the instructor and ask him to[n]handle the report and the cleanup.[n]"
   },
   {
    "id": "00037c",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あぁーーーよかったぁーーー[n]心配したんですよぉーーみんな無事ー？[n]",
-   "en": "Ohhh, thank goodnesss! Teacher was so[n]worrieddd! Is everybody all riiight?[n]"
+   "en": "Ohhh, thank goodness! Teacher was sooo[n]worried! Is everybody all riiight?[n]"
   },
   {
    "id": "0003f9",
@@ -188,7 +188,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんていうか、そういう時に[n]身体が動いちまうっていうか。[n]",
-   "en": "How do I put it... When stuff like that[n]happens, his body just moves on its own.[n]"
+   "en": "How do I put it... When stuff like that[n]happens, he's already movin' before he[n]thinks.[n]"
   },
   {
    "id": "0006fe",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほら、こんなにピンピンしてる。[n]",
-   "en": "See? Fit as a fiddle.[n]"
+   "en": "See? We're totally fine![n]"
   },
   {
    "id": "000950",
@@ -313,7 +313,7 @@
    "id": "000bfc",
    "kind": "place",
    "jp": "花見会場",
-   "en": "Blossom Viewing"
+   "en": "Blossom Viewing Site"
   },
   {
    "id": "0013e5",

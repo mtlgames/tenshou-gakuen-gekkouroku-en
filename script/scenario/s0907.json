@@ -6,55 +6,55 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "中に入りました。[n]ナビゲートをお願いします。[n]",
-   "en": ""
+   "en": "We're inside. Please navigate for us.[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "中央のシャフト部分、[n]その周囲をまわる形でリフトがある。[n]",
-   "en": ""
+   "en": "There's a central shaft, and a lift that runs[n]down goin' round it.[n]"
   },
   {
    "id": "0000ac",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それをつこうて、[n]シャフトの底まで降りてくれ。[n]",
-   "en": ""
+   "en": "Use that to get down to the bottom of the[n]shaft.[n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "シャフトの底に着いたら、[n]そこから横方向にフロアが伸びてる。[n]",
-   "en": ""
+   "en": "Once you hit the bottom, there's a floor[n]stretchin' out sideways from there.[n]"
   },
   {
    "id": "000144",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "シャフトの途中には、配電室や避難用の[n]ゲージがあるけど基本的には一本道や。[n]",
-   "en": ""
+   "en": "There's a power room and some evacuation[n]cages on the way down, but it's basically one[n]straight path.[n]"
   },
   {
    "id": "0001a5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どうも、簡単には通してくれない[n]みたいですよ。[n]",
-   "en": ""
+   "en": "Doesn't look like they're gonna let us through[n]that easy.[n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ありゃりゃーー[n]",
-   "en": ""
+   "en": "Uh-ohhh![n]"
   },
   {
    "id": "00025d",
    "kind": "place",
    "jp": "風の塔内",
-   "en": ""
+   "en": "In the Tower of Wind"
   },
   {
    "id": "0003ee",

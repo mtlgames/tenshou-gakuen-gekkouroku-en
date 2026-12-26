@@ -195,7 +195,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "なんであんたにわたしが[n]怒鳴られなきゃなんないわけ？[n]",
-   "en": "Give me a break. Why do I have to get yelled[n]at by you?[n]"
+   "en": "Give me a break. What gives you the right to[n]yell at me?[n]"
   },
   {
    "id": "000659",
@@ -223,35 +223,35 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、アホでもいいけど、[n]手加減はしてね。[n]",
-   "en": "Yeah, moron's fine by me, but go easy on me.[n]"
+   "en": "Yeah, you can be a moron for all I care, but go[n]easy on me.[n]"
   },
   {
    "id": "00070f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わたし、そんなにきめ細かく[n]ツッコミとかしない人だから。[n]",
-   "en": "I'm not the kind of person who hands out[n]finely tuned comebacks.[n]"
+   "en": "I'm not the type to play straight man to your[n]every little gag.[n]"
   },
   {
    "id": "00075e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "どっちかというと放っておく人だから。[n]",
-   "en": "If anything, I'm the kind who leaves you[n]hanging.[n]"
+   "en": "If anything, I'm the type who just lets you[n]bomb.[n]"
   },
   {
    "id": "00079a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、今後、[n]ボケるときは気をつけてね。[n]",
-   "en": "So yeah, from now on, watch yourself when[n]you play the fool.[n]"
+   "en": "So yeah, from now on, watch yourself when[n]you play the clown.[n]"
   },
   {
    "id": "0007d9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "フォローなしで[n]置き去りにしちゃうから、ね？[n]",
-   "en": "I'll walk off and leave you there with no[n]rescue. Got it?[n]"
+   "en": "I'll walk off and leave you dying up there. Got[n]it?[n]"
   },
   {
    "id": "00081c",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、あんまりややこしいボケに[n]ツッコミとか出来ないから。[n]",
-   "en": "Yeah, I can't do comebacks when the gag's[n]that complicated.[n]"
+   "en": "Yeah, I can't play straight man when the gag's[n]that complicated.[n]"
   },
   {
    "id": "0009b5",
@@ -328,14 +328,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "うん、わたし、[n]",
-   "en": "Yeah, listen, me,[n]"
+   "en": "Yeah, look, here's the thing.[n]"
   },
   {
    "id": "000ab9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんまりややこしいボケに[n]ツッコミとか出来ないから。[n]",
-   "en": "I can't do comebacks when the gag's that[n]complicated.[n]"
+   "en": "I can't play straight man when the gag's that[n]complicated.[n]"
   },
   {
    "id": "000b04",
@@ -384,7 +384,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あぁ、伊達がいるところね。[n]",
-   "en": "Oh, the place where Date is.[n]"
+   "en": "Oh, the one Date's in.[n]"
   },
   {
    "id": "000c50",

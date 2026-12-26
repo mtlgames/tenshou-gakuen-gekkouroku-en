@@ -6,35 +6,35 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "いまよ！四角四境の陣、展開。[n]",
-   "en": ""
+   "en": "Now! Deploy the Four Corners Formation.[n]"
   },
   {
    "id": "00004e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "了解。[n]",
-   "en": ""
+   "en": "Understood.[n]"
   },
   {
    "id": "00006c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "オッケー！[n]",
-   "en": ""
+   "en": "Okaaay![n]"
   },
   {
    "id": "00008e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "いくよーー[n]",
-   "en": ""
+   "en": "Here we gooo![n]"
   },
   {
    "id": "0000b0",
    "kind": "dlg",
    "speaker": "siz",
    "jp": "うぐぉ・・・・・・[n]",
-   "en": ""
+   "en": "Urgh... gaaah...[n]"
   }
  ]
 }

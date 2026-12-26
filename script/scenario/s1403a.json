@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら[c:610500]、[n]あなたも休憩？[n]",
-   "en": ""
+   "en": "Oh my, [c:610500], are you taking[n]a break too?[n]"
   },
   {
    "id": "00004d",
@@ -20,42 +20,42 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大変な仕事だったわね。[n]さすがにもうくたくた。[n]",
-   "en": ""
+   "en": "That was quite the job, wasn't it? Even I'm[n]worn to a frazzle.[n]"
   },
   {
    "id": "0000b4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ここで眠ってしまいそうよ。[n]",
-   "en": ""
+   "en": "I could fall asleep right here, you know.[n]"
   },
   {
    "id": "0000e6",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ならば宿舎に帰ればいいのでは・・[n]",
-   "en": ""
+   "en": "Then why not go back to our lodgings...[n]"
   },
   {
    "id": "00011e",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、そんなのもったいないわよ。[n]",
-   "en": ""
+   "en": "Oh, but that would be such a waste.[n]"
   },
   {
    "id": "000156",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "せっかくの遠征なんですもの、[n]観光もしていかなきゃ。[n]",
-   "en": ""
+   "en": "We've come all this way on an expedition. We[n]simply must do some sightseeing, too.[n]"
   },
   {
    "id": "0001a1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そういうものですか・・[n]",
-   "en": ""
+   "en": "Is that how it works...[n]"
   },
   {
    "id": "000212",

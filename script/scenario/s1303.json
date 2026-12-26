@@ -6,112 +6,112 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "覚悟がいる戦いだな。[n]",
-   "en": ""
+   "en": "This is going to be a battle that takes resolve.[n]"
   },
   {
    "id": "000046",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ・・・[n]",
-   "en": ""
+   "en": "Yeah...[n]"
   },
   {
    "id": "000068",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もちろんよ。[n]",
-   "en": ""
+   "en": "Of course it is.[n]"
   },
   {
    "id": "00008c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "私たちは、そのために[n]ここにいるんだから。[n]",
-   "en": ""
+   "en": "That's what we're here for.[n]"
   },
   {
    "id": "0000cd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そのために、普通の生活を[n]あきらめたんだから・・・[n]",
-   "en": ""
+   "en": "That's what we gave up normal lives for...[n]"
   },
   {
    "id": "000116",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "理緒・・・・・[n]",
-   "en": ""
+   "en": "Rio...[n]"
   },
   {
    "id": "00013c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "理緒ちゃん、どうしたの？[n]気合いはいりすぎ？[n]",
-   "en": ""
+   "en": "Rio-chan, what's wrong? Are you kinda[n]overdoing the fighting spirit?[n]"
   },
   {
    "id": "00017f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、大丈夫、大丈夫。[n]わたしたちも強くなってるもん、[n]",
-   "en": ""
+   "en": "But it's okay, it's okay! We've gotten stronger[n]too, y'know.[n]"
   },
   {
    "id": "0001cc",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "みんなで行けば一発解決だよ。[n]ね、[c:610600]？[n]",
-   "en": ""
+   "en": "If we all go together, we'll fix it in one shot![n]Right, [c:610600]?[n]"
   },
   {
    "id": "00020d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ、もう[c:610600]。[n]こんな時に何よぉーー[n]",
-   "en": ""
+   "en": "Hey, c'mon, [c:610600]! What are[n]you saying at a time like thiiis?[n]"
   },
   {
    "id": "00024a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・見境のない奴だ。[n]",
-   "en": ""
+   "en": "......There's just no stopping him.[n]"
   },
   {
    "id": "000282",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ほらね。[n]",
-   "en": ""
+   "en": "See?[n]"
   },
   {
    "id": "0002a2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・・ふん。[n]",
-   "en": ""
+   "en": ".........Hmph.[n]"
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あれ、[c:610600]もなんだか[n]いつもと違うなぁ。[n]",
-   "en": ""
+   "en": "Huh? [c:610600] seems kinda[n]different from usual too.[n]"
   },
   {
    "id": "000313",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なにかあったの？[n]",
-   "en": ""
+   "en": "Did something happen?[n]"
   },
   {
    "id": "00033b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "何もない！[n]",
-   "en": ""
+   "en": "Nothing happened![n]"
   },
   {
    "id": "00035d",
@@ -125,14 +125,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、わたしたちがやらないと。[n]そのためにわたしたちがいるんだから。[n]",
-   "en": ""
+   "en": "But it has to be us. That's what we're here for.[n]"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうね。[n]",
-   "en": ""
+   "en": "That's true.[n]"
   },
   {
    "id": "000406",
@@ -146,118 +146,118 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "そ、外！！[n]",
-   "en": ""
+   "en": "O-Outside!![n]"
   },
   {
    "id": "000448",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい冗談じゃないぞ。[n]",
-   "en": ""
+   "en": "Whoa, whoa, you gotta be kidding me.[n]"
   },
   {
    "id": "000478",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "確かに、天照郷に着く前に墜落死じゃ[n]冗談ではすまない。[n]",
-   "en": ""
+   "en": "Indeed. If we crashed to our deaths before we[n]even reached Tenshou Village, it would be[n]beyond a joke.[n]"
   },
   {
    "id": "0004c5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おまえら、大丈夫か？[n]",
-   "en": ""
+   "en": "You kids all right?[n]"
   },
   {
    "id": "0004f1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "どうしますか？[n]この状況で戦うのは。[n]",
-   "en": ""
+   "en": "What do we do? Fighting in this situation is...[n]"
   },
   {
    "id": "00052c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わたしの弓ならなんとかいけるかな。[n]",
-   "en": ""
+   "en": "I think I might manage somehow with my[n]bow.[n]"
   },
   {
    "id": "000566",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ここの窓、割っちゃってよ。[n]ここから撃つから。[n]",
-   "en": ""
+   "en": "Smash this window for me, okay? I'll shoot[n]from here![n]"
   },
   {
    "id": "0005ab",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "いや、手近なところに緊急着陸する。[n]",
-   "en": ""
+   "en": "No, we're making an emergency landing at[n]the nearest spot.[n]"
   },
   {
    "id": "0005e5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その間、[r:4:じゅうにがっしょう]十二月将の陣を張って天魔を[n]寄せ付けないようにするんだ。[n]",
-   "en": ""
+   "en": "Until then, set up a Twelve Generals[n]Formation and keep the tenma off us.[n]"
   },
   {
    "id": "000655",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "簡易だが、短時間ならなんとかなる。[n]",
-   "en": ""
+   "en": "It's a makeshift one, but it'll do for a short[n]while.[n]"
   },
   {
    "id": "00068f",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "きゃーーーー！！[n]",
-   "en": ""
+   "en": "Eeeeeek!![n]"
   },
   {
    "id": "0006b7",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お、落ちる？[n]",
-   "en": ""
+   "en": "A-Are we going down?[n]"
   },
   {
    "id": "0006db",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "いや、緊急着陸だ！[n]",
-   "en": ""
+   "en": "No, it's an emergency landing![n]"
   },
   {
    "id": "000705",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "着陸か墜落か微妙なところだなぁ。[n]",
-   "en": ""
+   "en": "Landing or crashing... Kinda hard to tell[n]which, man.[n]"
   },
   {
    "id": "00073d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ムダ口はおしまい。[n]十二月将の陣、いくわよ。[n]",
-   "en": ""
+   "en": "Enough chitchat. Twelve Generals Formation,[n]here we go.[n]"
   },
   {
    "id": "000780",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "詠唱を合わせて・・・[n]",
-   "en": ""
+   "en": "Chant together with me...[n]"
   },
   {
    "id": "000deb",
    "kind": "caption",
    "jp": "天照郷付近の平地",
-   "en": ""
+   "en": "Plain Near Tenshou"
   }
  ]
 }

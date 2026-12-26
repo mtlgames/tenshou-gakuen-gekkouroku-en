@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ヒュー。[n]",
-   "en": ""
+   "en": "Whew.[n]"
   },
   {
    "id": "00003a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "やっぱり天魔の巣だったようだな。[n]親玉もいるはずだから、気をつけろよ。[n]",
-   "en": ""
+   "en": "Looks like it's a tenma nest, all right. Their[n]boss should be in here too, so watch[n]yourselves.[n]"
   },
   {
    "id": "000113",
@@ -25,13 +25,13 @@
    "id": "000135",
    "kind": "choice",
    "jp": "【戦闘６／部隊】",
-   "en": ""
+   "en": "Battle 6: Squads"
   },
   {
    "id": "00014b",
    "kind": "choice",
    "jp": "【戦闘７／部隊長】",
-   "en": ""
+   "en": "Battle 7: Squad Leaders"
   },
   {
    "id": "000163",
@@ -43,79 +43,79 @@
    "id": "000173",
    "kind": "dlg",
    "jp": "行動順番に関わる「部隊」[n]について説明いたします[n]",
-   "en": ""
+   "en": "This section explains squads, which[n]determine the order of action.[n]"
   },
   {
    "id": "0001ac",
    "kind": "dlg",
    "jp": "今後「行動」はユニット単位ではなく[n]「部隊」単位になります[n]",
-   "en": ""
+   "en": "From now on, actions are taken squad by[n]squad instead of unit by unit.[n]"
   },
   {
    "id": "0001ef",
    "kind": "dlg",
    "jp": "部隊内のユニットの行動順番は[n]決まっておらず、[n]",
-   "en": ""
+   "en": "The units within a squad have no fixed order[n]of action.[n]"
   },
   {
    "id": "000226",
    "kind": "dlg",
    "jp": "Ｌ１ボタン／Ｒ１ボタンを使用して、[n]任意に選択できます[n]",
-   "en": ""
+   "en": "Use the L1 and R1 buttons to choose them in[n]any order you like.[n]"
   },
   {
    "id": "000265",
    "kind": "dlg",
    "jp": "戦局にあわせて[n]ユニットの行動順を考えましょう[n]",
-   "en": ""
+   "en": "Think about the best order for your units as[n]the battle unfolds.[n]"
   },
   {
    "id": "0002a3",
    "kind": "dlg",
    "jp": "部隊に関連して「部隊長」[n]について説明いたします[n]",
-   "en": ""
+   "en": "This section explains squad leaders, who are[n]part of the squad system.[n]"
   },
   {
    "id": "0002dc",
    "kind": "dlg",
    "jp": "部隊長ユニットは[n]他の部隊員ユニットに影響を与えます[n]",
-   "en": ""
+   "en": "The squad leader unit influences the other[n]units in the squad.[n]"
   },
   {
    "id": "000319",
    "kind": "dlg",
    "jp": "部隊員ユニットが[n]",
-   "en": ""
+   "en": "When a member of the squad[n]"
   },
   {
    "id": "000333",
    "kind": "dlg",
    "jp": "部隊長ユニットの影響下に入ると[n]さまざまな効果を得るのです[n]",
-   "en": ""
+   "en": "comes under the influence of the squad[n]leader, that unit gains various effects.[n]"
   },
   {
    "id": "000376",
    "kind": "dlg",
    "jp": "これを「部隊長効果」と呼びます[n]",
-   "en": ""
+   "en": "These are called Leader Effects.[n]"
   },
   {
    "id": "00039e",
    "kind": "dlg",
    "jp": "「部隊長効果」は移動時に[n]発生するオーラの中に入ると発動します[n]",
-   "en": ""
+   "en": "A Leader Effect works on units that enter the[n]aura that appears during movement.[n]"
   },
   {
    "id": "0003e5",
    "kind": "dlg",
    "jp": "極端に弱いユニットは[n]部隊長の側で戦うようにしましょう[n]",
-   "en": ""
+   "en": "Have very weak units fight at the squad[n]leader's side.[n]"
   },
   {
    "id": "00042b",
    "kind": "dlg",
    "jp": "ありがとうございました[n]",
-   "en": "Thank you for reading.[n]"
+   "en": "Thank you.[n]"
   }
  ]
 }

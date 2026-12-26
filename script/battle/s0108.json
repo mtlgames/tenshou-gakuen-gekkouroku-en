@@ -6,28 +6,28 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "どうですか？[n]",
-   "en": ""
+   "en": "What do you think?[n]"
   },
   {
    "id": "00003e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "確かに不思議ね。[n]",
-   "en": ""
+   "en": "It's strange, all right.[n]"
   },
   {
    "id": "000066",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ＬＴ値は並以上を示しているのに[n][r:2:たまがみ]魂神の発現は見られない。[n]",
-   "en": ""
+   "en": "His LT value is above average, but there's no[n]sign of a tamagami.[n]"
   },
   {
    "id": "0000c4",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "やはり、そうですか。[n]",
-   "en": ""
+   "en": "So it's just as I thought...[n]"
   }
  ]
 }

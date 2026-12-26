@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "水間谷くんは、もう出発したのですか？[n]",
-   "en": ""
+   "en": "Has Mimatani-kun left already?[n]"
   },
   {
    "id": "000056",
@@ -20,406 +20,406 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "[r:2:ききょう]桔梗のことですから、[n]今朝一番で出発したみたいです。[n]",
-   "en": ""
+   "en": "Knowing Kikyou, I imagine she set off first[n]thing this morning.[n]"
   },
   {
    "id": "0000cb",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "一言あいさつでもしてくれればいいのに。[n]まぁ彼女らしいですね。[n]",
-   "en": ""
+   "en": "She might at least have said goodbye. Ah[n]well, that's just like her.[n]"
   },
   {
    "id": "000120",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ところで、お願いした件[n]どうなりましたか？[n]",
-   "en": ""
+   "en": "By the way, what became of the matter I[n]asked you about?[n]"
   },
   {
    "id": "000161",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "相変わらずです。[n]",
-   "en": ""
+   "en": "The same as ever, I'm afraid.[n]"
   },
   {
    "id": "000189",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "郷司様は賛同してくれているが、[n]長老衆は、おおむね慎重論・・[n]",
-   "en": ""
+   "en": "Chief-sama is on our side, but the Elders are[n]mostly urging caution...[n]"
   },
   {
    "id": "0001dc",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いや、むしろ前の一件があって、[n]月詠と神祇庁に積極的には[n]",
-   "en": ""
+   "en": "No, if anything, because of what happened[n]before, they seem to feel that with Tsukuyomi[n]and the Divine Affairs Agency,[n]"
   },
   {
    "id": "00022b",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "協力すべきではない。と、[n]考えているふしがあります。[n]",
-   "en": ""
+   "en": "we ought not to be too eager to cooperate.[n]That's my impression, at least.[n]"
   },
   {
    "id": "000276",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "前の一件？六年前の戦いのことですか？[n]",
-   "en": ""
+   "en": "What happened before? Do you mean the[n]battle six years ago?[n]"
   },
   {
    "id": "0002b2",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "えぇ。十三の御封地を守る役目は[n]元々、天照郷のものだったのですが、[n]",
-   "en": ""
+   "en": "Yes. Protecting the thirteen Seal Sites was[n]originally the duty of Tenshou Village,[n]"
   },
   {
    "id": "00030b",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "六年前の戦いで、[n]それらが破られました。[n]",
-   "en": ""
+   "en": "but in the battle six years ago, those seals[n]were broken.[n]"
   },
   {
    "id": "00034a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "当時は指導者が違ったとはいえ・・[n]",
-   "en": ""
+   "en": "They did have a different leader at the time,[n]but even so...[n]"
   },
   {
    "id": "000382",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そのうちの幾つかは、[n]月詠が行ったものでした。[n]",
-   "en": ""
+   "en": "Some of them were broken by Tsukuyomi.[n]"
   },
   {
    "id": "0003c7",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "結局六年前は、[n]最後の封を守ることはできたのですが、[n]",
-   "en": ""
+   "en": "In the end, we did manage to protect the last[n]seal six years ago,[n]"
   },
   {
    "id": "000412",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "その後の復旧の時に御封地を守る役目は[n]神祇庁主導で天照郷、月詠が協力して[n]",
-   "en": ""
+   "en": "but when the Seal Sites were restored, the[n]Agency took charge of guarding them, and[n]Tenshou Village and Tsukuyomi[n]"
   },
   {
    "id": "000471",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "行うことになりました。[n]そのことが、面白くないのでしょう。[n]",
-   "en": ""
+   "en": "were left to assist. I suppose that doesn't sit[n]well with them.[n]"
   },
   {
    "id": "0004c2",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "もともと天照郷の家系筋の人たちには、[n]『月詠は分家』、[n]",
-   "en": ""
+   "en": "Many people from the old families of Tenshou[n]Village have always seen Tsukuyomi as 'a[n]branch family',[n]"
   },
   {
    "id": "00050f",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "『天照を割って出て行った者』[n]という考えの人も多いですし。[n]",
-   "en": ""
+   "en": "or as 'the ones who split Tenshou and walked[n]out'.[n]"
   },
   {
    "id": "000560",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "伝統は守るべきですが、[n]",
-   "en": ""
+   "en": "Traditions ought to be upheld, of course,[n]"
   },
   {
    "id": "00058e",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それは過去に囚われるという[n]意味ではありませんのに。[n]",
-   "en": ""
+   "en": "but that hardly means we should be prisoners[n]of the past.[n]"
   },
   {
    "id": "0005d9",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そう言い切れる君がうらやましいですよ。[n]",
-   "en": ""
+   "en": "I envy you, being able to say that so firmly.[n]"
   },
   {
    "id": "000617",
    "kind": "dlg",
    "speaker": "him",
    "jp": "つまり、こちらの再三の協力要請には[n]人は出さないけど、[n]",
-   "en": ""
+   "en": "So in other words, we can ask them for help[n]over and over and they won't send us a soul,[n]"
   },
   {
    "id": "000664",
    "kind": "dlg",
    "speaker": "him",
    "jp": "向こうの仕事は手伝えということね。[n]",
-   "en": ""
+   "en": "but we're supposed to lend a hand with THEIR[n]jobs.[n]"
   },
   {
    "id": "00069e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ふー・・・全く。[n]",
-   "en": ""
+   "en": "Whew... Give me a break.[n]"
   },
   {
    "id": "0006c6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こりゃ、今日はご機嫌ななめですね。[n]",
-   "en": ""
+   "en": "Uh-oh, somebody's in a bad mood today.[n]"
   },
   {
    "id": "000700",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ですね。[n]",
-   "en": ""
+   "en": "She certainly is.[n]"
   },
   {
    "id": "000720",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あーあんたたち、来てたの。[n]",
-   "en": ""
+   "en": "Oh, it's you lot. You're here already?[n]"
   },
   {
    "id": "000752",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ひどいなぁ、自分で呼びつけておいて。[n]おい、[c:610100]も何か言ってやれ。[n]",
-   "en": ""
+   "en": "Aw, that's cold. You're the one who called us![n]C'mon, [c:610100], you tell her[n]too.[n]"
   },
   {
    "id": "0007ad",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はいはい、ありがと。[n]",
-   "en": ""
+   "en": "Yeah, yeah, thanks.[n]"
   },
   {
    "id": "0007d9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:611400]、あんたやっぱり[n]結崎の馬鹿がうつってるんじゃないの？[n]",
-   "en": ""
+   "en": "[c:611400], are you sure you[n]haven't caught Yuuzaki's stupidity?[n]"
   },
   {
    "id": "000829",
    "kind": "dlg",
    "speaker": "him",
    "jp": "天照郷に戻った時に、文句言われるのは[n]イヤよ。[n]",
-   "en": ""
+   "en": "I don't want to hear any complaints when you[n]go back to Tenshou Village.[n]"
   },
   {
    "id": "00086e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "結崎、あんた証明しなさいよ。[n][c:611400]が馬鹿になったのは、[n]",
-   "en": ""
+   "en": "Yuuzaki, you're going to testify for me. If[n][c:611400] has turned into an[n]idiot,[n]"
   },
   {
    "id": "0008bd",
    "kind": "dlg",
    "speaker": "him",
    "jp": "月詠のカリキュラムのせいじゃなくて[n]あんたのせいだって。[n]",
-   "en": ""
+   "en": "it isn't because of Tsukuyomi's curriculum, it's[n]because of you.[n]"
   },
   {
    "id": "00090c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ひっどい、言われようだな。[n]",
-   "en": ""
+   "en": "Man, that's just harsh.[n]"
   },
   {
    "id": "00093e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんた達ねぇ、[n]気安すぎるのよ。[n]",
-   "en": ""
+   "en": "Listen, you two. You're way too chummy with[n]me.[n]"
   },
   {
    "id": "000975",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんで、喜んでるんだ？[n]もしかしてイジめられるのが好きとか？[n]",
-   "en": ""
+   "en": "Dude, why are you happy about it? Don't tell[n]me you like getting picked on?[n]"
   },
   {
    "id": "0009c8",
    "kind": "dlg",
    "speaker": "him",
    "jp": "かわいいわねぇ、そういうの好きよ。[n]",
-   "en": ""
+   "en": "Aren't you cute. I like that sort of thing, you[n]know.[n]"
   },
   {
    "id": "000a02",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ゲッ、学長もそんな趣味なんだ。[n]",
-   "en": ""
+   "en": "Yikes, you're into that too, Headmistress?[n]"
   },
   {
    "id": "000a38",
    "kind": "dlg",
    "speaker": "him",
    "jp": "誰が。[n]冗談よ。[n]",
-   "en": ""
+   "en": "As if. I'm joking.[n]"
   },
   {
    "id": "000a5f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はいはい、悪かったわよ。[n]",
-   "en": ""
+   "en": "Yeah, yeah, my mistake.[n]"
   },
   {
    "id": "000a8f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "とりあえず、頼み事があるの。[n]聞いて頂戴。[n]",
-   "en": ""
+   "en": "Anyway, I've got a favor to ask. Listen up.[n]"
   },
   {
    "id": "000ad0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかった、わかった。[n]そんなに怒るな。[n]",
-   "en": ""
+   "en": "Okay, okay. Don't get so mad.[n]"
   },
   {
    "id": "000b0d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんたが怒っても、[n]あんまり迫力ないけどね。[n]",
-   "en": ""
+   "en": "Not that you're all that scary when you're[n]mad.[n]"
   },
   {
    "id": "000b50",
    "kind": "dlg",
    "speaker": "him",
    "jp": "とりあえず、頼み事があるの。[n]聞いて頂戴。[n]",
-   "en": ""
+   "en": "Anyway, I've got a favor to ask. Listen up.[n]"
   },
   {
    "id": "000b91",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はいはい、悪かったわよ。[n]",
-   "en": ""
+   "en": "Yeah, yeah, my mistake.[n]"
   },
   {
    "id": "000bc1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "とりあえず、頼み事があるの。[n]聞いて頂戴。[n]",
-   "en": ""
+   "en": "Anyway, I've got a favor to ask. Listen up.[n]"
   },
   {
    "id": "000c02",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あーはいはい。[n]そんな目で見ないでよ。[n]",
-   "en": ""
+   "en": "Aaah, all right, all right. Don't look at me[n]with those eyes.[n]"
   },
   {
    "id": "000c3f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "悪かったわ。[n]",
-   "en": ""
+   "en": "I'm sorry, okay?[n]"
   },
   {
    "id": "000c63",
    "kind": "dlg",
    "speaker": "him",
    "jp": "とりあえず、頼み事があるの。[n]聞いて頂戴。[n]",
-   "en": ""
+   "en": "Anyway, I've got a favor to ask. Listen up.[n]"
   },
   {
    "id": "000ca4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ん？[n][c:611400]は、わたしの味方かな。[n]",
-   "en": ""
+   "en": "Hm? So [c:611400] is on my side,[n]is he?[n]"
   },
   {
    "id": "000cdd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "裏切り者ーー[n]",
-   "en": ""
+   "en": "Traitorrr![n]"
   },
   {
    "id": "000d01",
    "kind": "dlg",
    "speaker": "him",
    "jp": "言わないの。[n]",
-   "en": ""
+   "en": "None of that.[n]"
   },
   {
    "id": "000d25",
    "kind": "dlg",
    "speaker": "him",
    "jp": "さてと、あんたたちに頼み事があるの。[n]聞いて頂戴。[n]",
-   "en": ""
+   "en": "Now then, I've got a favor to ask you lot.[n]Listen up.[n]"
   },
   {
    "id": "000d6e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "天照郷から執行部員の一人が、[n]東京に出てくることになってるの。[n]",
-   "en": ""
+   "en": "One of the Committee members from Tenshou[n]Village is coming up to Tokyo.[n]"
   },
   {
    "id": "000dc3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "名前は[r:5:みまたにききょう]水間谷桔梗。[n]",
-   "en": ""
+   "en": "Her name is Kikyou Mimatani.[n]"
   },
   {
    "id": "000e04",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今日の午後、[n]東京駅に着く予定になってるから、[n]",
-   "en": ""
+   "en": "She's due to arrive at Tokyo Station this[n]afternoon,[n]"
   },
   {
    "id": "000e49",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんたたち三馬鹿大将で、[n]出迎えに行って頂戴。[n]",
-   "en": ""
+   "en": "so I want you Three Stooges to go and pick[n]her up.[n]"
   },
   {
    "id": "000e8e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "向こうの話だと、[c:611400]が[n]執行部にいた時期が短いんで、[n]",
-   "en": ""
+   "en": "From what they tell me,[n][c:611400] wasn't on the[n]Committee for very long,[n]"
   },
   {
    "id": "000edb",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんまり面識はないみたいだけど、[n]天照館の制服着てるからわかるでしょ。[n]",
-   "en": ""
+   "en": "so you two hardly know each other. But she'll[n]be wearing a Tenshoukan uniform, so you'll[n]spot her.[n]"
   },
   {
    "id": "000f38",
@@ -433,63 +433,63 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はい！わかりました！[n]",
-   "en": ""
+   "en": "Yes, ma'am! You got it![n]"
   },
   {
    "id": "000f92",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "三馬鹿大将・・・・・[n]",
-   "en": ""
+   "en": "Three Stooges...[n]"
   },
   {
    "id": "000fbe",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "えっと…結崎さん、[c:610800]、[n]わたしもついていって良い？[n]",
-   "en": ""
+   "en": "Um... Yuuzaki-san, [c:610800],[n]may I come along too?[n]"
   },
   {
    "id": "00100b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、もちろんオッケーだ。[n]なぁ[c:610100]。[n]",
-   "en": ""
+   "en": "Sure, totally okay! Right,[n][c:610100]?[n]"
   },
   {
    "id": "00104a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ、東京駅見てみたいのか？[n]",
-   "en": ""
+   "en": "What, you wanna see Tokyo Station?[n]"
   },
   {
    "id": "001080",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・[n]うん、それもありますし・・・[n]",
-   "en": ""
+   "en": "Ah... Yes, there is that too, but...[n]"
   },
   {
    "id": "0010bd",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "みなさんが行くんなら、[n]一緒に行きたいです。[n]",
-   "en": ""
+   "en": "If everyone is going, I would like to go with[n]you.[n]"
   },
   {
    "id": "001100",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よしよし、なんなら東京ばななんでも[n]買ってやろうか？[n]",
-   "en": ""
+   "en": "Atta girl. Tell ya what, want me to buy you a[n]Tokyo Banana?[n]"
   },
   {
    "id": "00114b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ほーら、とっとと行った行った。[n]",
-   "en": ""
+   "en": "Come on, shoo, off you go.[n]"
   },
   {
    "id": "001181",
@@ -503,35 +503,35 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "待ち合わせ時間までずいぶんとあるな。[n]時間が来たら正門に集合でいいな。[n]",
-   "en": ""
+   "en": "There's quite some time before we have to[n]meet her. Let's gather at the main gate when[n]the time comes.[n]"
   },
   {
    "id": "0011fe",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は、ちょっと図書館に行ってくる。[n]",
-   "en": ""
+   "en": "I'm going to drop by the library.[n]"
   },
   {
    "id": "001238",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、んじゃおれと[c:610100]は[n]いっしょにブラブラしてるさ。[n]",
-   "en": ""
+   "en": "'Kay, then me and [c:610100] are[n]gonna go hang out somewhere.[n]"
   },
   {
    "id": "001287",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕もついてくるか？[n]",
-   "en": ""
+   "en": "Yuu, you wanna tag along?[n]"
   },
   {
    "id": "0012b1",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "は、はい！[n]",
-   "en": ""
+   "en": "Y-Yes![n]"
   },
   {
    "id": "0013c5",
@@ -555,7 +555,7 @@
    "id": "001cab",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": "On Campus - Day"
+   "en": "Campus - Day"
   }
  ]
 }

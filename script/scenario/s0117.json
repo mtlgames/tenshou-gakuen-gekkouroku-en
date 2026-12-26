@@ -62,14 +62,14 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "言うならば、東京の平和は[n]お前達三人の肩にかかっている[n]",
-   "en": "In other words, the peace of Tokyo rests on[n]the shoulders[n]"
+   "en": "In other words, the peace of Tokyo rests[n]"
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ってわけさ。アンダスタン？[n]",
-   "en": "of you three. Understand?[n]"
+   "en": "on you boys' shoulders, all three of you.[n]Understand?[n]"
   },
   {
    "id": "0002d6",
@@ -132,7 +132,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "[c:610700]、おまえの母校の[n]天照館高校もこの月詠学院も、[n]",
-   "en": "[c:610700], your old school,[n]Tenshoukan High, and Tsukuyomi Academy[n]here[n]"
+   "en": "[c:610700], your old school,[n]Tenshoukan High School, and Tsukuyomi[n]Academy here[n]"
   },
   {
    "id": "000541",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（お、おい、亮。やめろよ。[n]昔フラれたんだって学長が言ってたよ）[n]",
-   "en": "(H-Hey, Ryou, stop that! According to the[n]headmistress, she dumped him years ago.)[n]"
+   "en": "(H-Hey, Ryou, stop that! The headmistress[n]said she turned him down years ago.)[n]"
   },
   {
    "id": "000955",
@@ -251,7 +251,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "いなければそのまま現地解散。[n]",
-   "en": "If there aren't, we break up right there and go[n]home.[n]"
+   "en": "If there aren't, you're dismissed on the spot.[n]"
   },
   {
    "id": "000a11",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "フラれたのって本当？[n]",
-   "en": "Is it true you got dumped?[n]"
+   "en": "Is it true she turned you down?[n]"
   },
   {
    "id": "000a71",
@@ -412,7 +412,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "天照郷の人間は変わっているのが多いと[n]思っていたけど、きみもそうなのかな。[n]",
-   "en": "I always thought the people of Tenshou[n]Village were an odd lot. I wonder if you are[n]one of them.[n]"
+   "en": "I always did think there were a lot of[n]eccentrics in Tenshou Village. Are you[n]another, I wonder?[n]"
   },
   {
    "id": "000f63",
@@ -447,7 +447,7 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "天照郷の人間は変わっているのが多いと[n]思っていたけど、きみもそうなのかな。[n]",
-   "en": "I always thought the people of Tenshou[n]Village were an odd lot. I wonder if you are[n]one of them.[n]"
+   "en": "I always did think there were a lot of[n]eccentrics in Tenshou Village. Are you[n]another, I wonder?[n]"
   },
   {
    "id": "0010b7",
@@ -531,7 +531,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの、お姉さん。[n]どうして教官のことをフ・・・[n]",
-   "en": "Um, miss? About our instructor, how come[n]you du...[n]"
+   "en": "Um, miss? How come you turned our[n]instructor d...[n]"
   },
   {
    "id": "001406",

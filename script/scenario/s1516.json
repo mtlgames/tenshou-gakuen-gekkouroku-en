@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "じゃあ、わたしと[c:611700]で[n]ペアですね。[n]",
-   "en": ""
+   "en": "Then [c:611700] and I are a pair![n]"
   },
   {
    "id": "000057",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあ、わたしと理緒かな。[n]",
-   "en": ""
+   "en": "Then I guess it's me and Rio.[n]"
   },
   {
    "id": "000089",
@@ -27,174 +27,174 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、これで全部の組み分けができたな。[n]",
-   "en": ""
+   "en": "Good! With that, the casting of our groups is[n]complete![n]"
   },
   {
    "id": "0000ed",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "レストランの予約は５時からだから、[n]時間になったら集まれよ。[n]",
-   "en": ""
+   "en": "The restaurant is booked for five, so assemble[n]when it's time![n]"
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーーい。[n]",
-   "en": ""
+   "en": "Okaaay![n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うーん、どうしよう。[n]麒一、先に行って並んでいてよね。[n]",
-   "en": ""
+   "en": "Hmm, what to do? Kiichi, go on ahead and get[n]in line for me, would you?[n]"
   },
   {
    "id": "0001af",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "は、はい。[n]",
-   "en": ""
+   "en": "Y-Yes, ma'am![n]"
   },
   {
    "id": "0001d1",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うーん、こっちも可愛いなぁ。[n]でもさっきのあっちも良かったしぃー[n]",
-   "en": ""
+   "en": "Mmm, this one's cute tooo. But the one over[n]there was nice, toooo...[n]"
   },
   {
    "id": "000228",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "どっちか決められないなぁ・・・[n]",
-   "en": ""
+   "en": "I just can't deciiide...[n]"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "ねぇ、[c:611700]はー[n]どっちがかわいいと思う？[n]",
-   "en": ""
+   "en": "Saaay, [c:611700], which one do[n]yooou think is cuter?[n]"
   },
   {
    "id": "00029f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そっかぁ・・でも、あっちも良いし・・[n]悩むわぁー[n]",
-   "en": ""
+   "en": "I seeee... But that one's nice too... Oh, what a[n]dilemmaaa.[n]"
   },
   {
    "id": "0002e6",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、[c:610a00]。[n]どうしたんですか、その荷物は・・・[n]",
-   "en": ""
+   "en": "Oh, [c:610a00]! What happened?[n]All that stuff you're carrying...[n]"
   },
   {
    "id": "00032d",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "もしかして、買い物に付き合わされて[n]ますか？[n]",
-   "en": ""
+   "en": "Did you get dragged along on a shopping trip,[n]by any chance?[n]"
   },
   {
    "id": "000370",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "実は僕も・・・[n]",
-   "en": ""
+   "en": "Actually, me too...[n]"
   },
   {
    "id": "000396",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "最初にマスコットキャラの形をした[n]ケーキを食べにいったあとは[n]",
-   "en": ""
+   "en": "First we went to eat cakes shaped like the[n]park mascots, and after that...[n]"
   },
   {
    "id": "0003e9",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ずっとお土産屋さん巡りで、[n]もう一時間も・・・[n]",
-   "en": ""
+   "en": "...it's been one souvenir shop after another,[n]for a whole houuur...[n]"
   },
   {
    "id": "00042e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ってもしかして、[c:610a00]は[n]最初からずっとですか？[n]",
-   "en": ""
+   "en": "Wait, [c:610a00], don't tell me[n]you've been doing this right from the start?[n]"
   },
   {
    "id": "000475",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "もう２時間になりますよ？[n]",
-   "en": ""
+   "en": "That makes two hours already![n]"
   },
   {
    "id": "0004a5",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あーれー？[n][c:611700]、どこに行きましたー？[n]",
-   "en": ""
+   "en": "Huuuh? [c:611700], where did you[n]gooo?[n]"
   },
   {
    "id": "0004e4",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "もしかして、迷子さんになっちゃい[n]ましたかー？[n]",
-   "en": ""
+   "en": "Could it be you've turned into a little lost[n]laaamb?[n]"
   },
   {
    "id": "000529",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "麒一はどこに行ったのよ。[n]女の子にこんなに荷物を持たせて、[n]",
-   "en": ""
+   "en": "Where has Kiichi gone? Making a girl carry[n]all these bags...[n]"
   },
   {
    "id": "00057a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ヒドイわねぇ。[n]",
-   "en": ""
+   "en": "How horrid of him.[n]"
   },
   {
    "id": "0005a0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "もーしかたないですねー[n]迷子放送してもらわないとダメかなー[n]",
-   "en": ""
+   "en": "Oh, there's no helping iiit. Do I have to get[n]them to make a lost child announcemeeent?[n]"
   },
   {
    "id": "0005f1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう、なってないわ。[n]帰ってきたらキツーく問いつめて・・・[n]",
-   "en": ""
+   "en": "Really, he's hopeless. When he gets back, I[n]shall give him a stern talking-to...[n]"
   },
   {
    "id": "000642",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "い、行ったほうが良いみたいですね。[n]",
-   "en": ""
+   "en": "I-I think we'd better go back.[n]"
   },
   {
    "id": "00067c",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "が、がんばりましょう…[c:610a00]。[n]",
-   "en": ""
+   "en": "L-Let's hang in there... [c:610a00].[n]"
   },
   {
    "id": "00089b",
    "kind": "place",
    "jp": "グッズショップ",
-   "en": ""
+   "en": "Gift Shop"
   }
  ]
 }

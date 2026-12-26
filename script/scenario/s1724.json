@@ -6,55 +6,55 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "内側から反応があったって？[n]",
-   "en": ""
+   "en": "There was a reaction from the inside?[n]"
   },
   {
    "id": "00004c",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "あぁ。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "00006a",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "理由はわからないが、内側の結界に[n]負荷が発生している。[n]",
-   "en": ""
+   "en": "Cause unknown. But the barrier is under load[n]from inside.[n]"
   },
   {
    "id": "0000b7",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "今なら外側から負荷をかけることで[n]結界の解除が可能になるかもしれない。[n]",
-   "en": ""
+   "en": "If we apply a load from outside now, we may[n]be able to dispel the barrier.[n]"
   },
   {
    "id": "000114",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "わかった。すぐに鎮守人の方に連絡を…[n]",
-   "en": ""
+   "en": "Understood. I will contact the shizumori at[n]once...[n]"
   },
   {
    "id": "000150",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もう招集の連絡は入れたわ。[n]今度こそ直接対決できるんでしょうね。[n]",
-   "en": ""
+   "en": "I have already sent out the summons. This[n]time we shall get to face them directly, I[n]trust?[n]"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もう待つのはくたびれてしまいましたわ。[n]",
-   "en": ""
+   "en": "I am quite worn out from all this waiting.[n]"
   },
   {
    "id": "00022d",
    "kind": "place",
    "jp": "対策本部",
-   "en": ""
+   "en": "Crisis Headquarters"
   },
   {
    "id": "0003cf",

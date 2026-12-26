@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "お、お前・・・[n][c:600000]か？[n]",
-   "en": ""
+   "en": "Hey, is that... [c:600000]?[n]"
   },
   {
    "id": "00004b",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "おぉ！[n]奇遇だなあ！[n]",
-   "en": ""
+   "en": "Whoa! Small world, pal![n]"
   },
   {
    "id": "000076",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "え、僕？[n]もちろん撮影旅行よ。[n]",
-   "en": ""
+   "en": "Huh, me? I'm on a photo trip, what else?[n]"
   },
   {
    "id": "0000ab",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "飛びきりのスクープのにおいが[n]このあたりでしたもんでな。[n]",
-   "en": ""
+   "en": "I caught a whiff of a red-hot scoop somewhere[n]around here, see.[n]"
   },
   {
    "id": "0000fa",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "いいのが撮れたら、見せてやるよ。[n]僕のスクープ写真、見たいだろ？[n]",
-   "en": ""
+   "en": "If I get something good, I'll let you have a[n]look. You wanna see my scoop photos, right?[n]"
   },
   {
    "id": "00014f",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よし、任せろ。[n]",
-   "en": ""
+   "en": "All right, leave it to me.[n]"
   },
   {
    "id": "000175",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "戻ったら、学校の中庭で[n]待っててくれ。[n]",
-   "en": ""
+   "en": "When you get back, wait for me in the school[n]courtyard.[n]"
   },
   {
    "id": "0001b2",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "成果を見せてやるからよ。[n]",
-   "en": ""
+   "en": "I'll show you what I bagged.[n]"
   },
   {
    "id": "0001e2",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、それじゃとりあえず[n]ここで別れよう。[n]",
-   "en": ""
+   "en": "Okay, let's split up here for now.[n]"
   },
   {
    "id": "000223",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "無事に帰れることを祈っていてくれ。[n]じゃあな。[n]",
-   "en": ""
+   "en": "Pray that I make it home in one piece. See ya,[n]pal.[n]"
   },
   {
    "id": "000268",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そうか・・[n]それなら仕方ない。[n]",
-   "en": ""
+   "en": "Oh... Well, your loss, pal.[n]"
   },
   {
    "id": "00029d",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、僕はまだしばらく[n]ここに潜入していく。[n]",
-   "en": ""
+   "en": "Yeah, I'm staying undercover here for a while[n]yet.[n]"
   },
   {
    "id": "0002e0",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "無事に帰れることを祈っていてくれ。[n]じゃあな。[n]",
-   "en": ""
+   "en": "Pray that I make it home in one piece. See ya,[n]pal.[n]"
   },
   {
    "id": "00034e",
@@ -102,13 +102,13 @@
    "id": "000414",
    "kind": "choice",
    "jp": "見たい。",
-   "en": ""
+   "en": "I want to see them."
   },
   {
    "id": "000422",
    "kind": "choice",
    "jp": "見たくない。",
-   "en": ""
+   "en": "I don't want to see them."
   }
  ]
 }

@@ -6,56 +6,56 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、[c:610300]。[n]見張りの交代時間はまだでしょう。[n]",
-   "en": ""
+   "en": "Oh, [c:610300]. It isn't time to[n]change the watch yet, is it?[n]"
   },
   {
    "id": "000069",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "えっと・・・[n]今、午後７時だからまだ先だよ。[n]",
-   "en": ""
+   "en": "Let's see... It's 7 PM now, so you've still got a[n]while.[n]"
   },
   {
    "id": "0000ac",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "今のうちに寝ておいたらどう？[n]",
-   "en": ""
+   "en": "Why don't you get some sleep while you can?[n]"
   },
   {
    "id": "0000e0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふあああーー光は寝過ぎて、[n]頭ちょっと痛いなぁ・・・[n]",
-   "en": ""
+   "en": "Fwaaaah... Hikaru slept too much. My head[n]kinda hurts...[n]"
   },
   {
    "id": "00012b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "光さん、幸せそうな寝顔してますよね。[n]",
-   "en": ""
+   "en": "You look so happy when you are asleep,[n]Hikaru-san.[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、そう？[n]",
-   "en": ""
+   "en": "Huh, really?[n]"
   },
   {
    "id": "000189",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、自分じゃあ見たこと[n]ないからなぁ。[n]",
-   "en": ""
+   "en": "Hmmm, I've never seen it myself, sooo...[n]"
   },
   {
    "id": "0001ca",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そうだよ。[n]",
-   "en": ""
+   "en": "It's true.[n]"
   },
   {
    "id": "0001ec",
@@ -69,119 +69,119 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さっきの話、気にしない方がいいよ。[n]昴生もイラついているだけだろうし…[n]",
-   "en": ""
+   "en": "Don't let what he said before get to you.[n]Kousei's just on edge, that's all...[n]"
   },
   {
    "id": "00026f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ん？どうした、[c:610400]。[n]ＶＴは電源節約のために使えないぞ。[n]",
-   "en": ""
+   "en": "Hm? What is it, [c:610400]? You[n]can't use the VT Room. We're saving power.[n]"
   },
   {
    "id": "0002c0",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは・・・ここが落ち着くからな。[n]",
-   "en": ""
+   "en": "Me? I... can think straight in here.[n]"
   },
   {
    "id": "0002fa",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]。[n]さっきはすまなかったな。[n]",
-   "en": ""
+   "en": "[c:610400]. About before... I'm[n]sorry.[n]"
   },
   {
    "id": "000330",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "結崎のヤツの言うとおりだ。[n]",
-   "en": ""
+   "en": "It's as Yuuzaki said.[n]"
   },
   {
    "id": "000362",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こんなことで心乱すようでは、[n]まだまだだな。[n]",
-   "en": ""
+   "en": "If something like this can shake me, I've still[n]got a long way to go.[n]"
   },
   {
    "id": "0003a5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "つまり、従来の結界構造とは違うと[n]いうことですか？[n]",
-   "en": ""
+   "en": "In other words, it differs from the structure of[n]a conventional barrier?[n]"
   },
   {
    "id": "0003ee",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そうね。説明では二重構造になっている[n]ということだったわ。[n]",
-   "en": ""
+   "en": "That is right. As it was explained to me, it has[n]a two-layered structure.[n]"
   },
   {
    "id": "00043f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "今まで知られている結界の構造は[n]基本的に平面的なものだったけど、[n]",
-   "en": ""
+   "en": "Every barrier structure known until now has[n]been essentially flat,[n]"
   },
   {
    "id": "000496",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "言わば立体構造のような状態だわ。[n]",
-   "en": ""
+   "en": "but this one is, so to speak,[n]three-dimensional.[n]"
   },
   {
    "id": "0004ce",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむふむ・・・[n]",
-   "en": ""
+   "en": "Hm, hm...[n]"
   },
   {
    "id": "0004f4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そうですね。平面的な結界でも[n]その構造は複雑怪奇です。[n]",
-   "en": ""
+   "en": "Indeed. Even a flat barrier is bewilderingly[n]complex in its structure.[n]"
   },
   {
    "id": "000541",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "印と力のバランスを取るのが難しい。[n]",
-   "en": ""
+   "en": "Striking a balance between the signs and the[n]power is difficult.[n]"
   },
   {
    "id": "00057b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それが立体構造となると、級数的に[n]複雑さは増します。[n]",
-   "en": ""
+   "en": "Make that structure three-dimensional, and[n]the complexity increases exponentially.[n]"
   },
   {
    "id": "0005c6",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむふむ・・・[n]",
-   "en": ""
+   "en": "Hm, hm...[n]"
   },
   {
    "id": "0005ec",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "でも興味深い話だわ。[n]",
-   "en": ""
+   "en": "It is a fascinating subject, though.[n]"
   },
   {
    "id": "000618",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "これを利用すれば、より強力な結界を[n]開発することができるかもしれない。[n]",
-   "en": ""
+   "en": "If we could make use of this, we might be able[n]to develop far stronger barriers.[n]"
   },
   {
    "id": "000675",
@@ -195,105 +195,105 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、[c:610a00]！[n]",
-   "en": ""
+   "en": "Oh, [c:610a00]![n]"
   },
   {
    "id": "0006c7",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あら、[c:610900]。[n]きみも議論に加わってもらえる？[n]",
-   "en": ""
+   "en": "Oh, [c:610900]. Would you care to[n]join our discussion?[n]"
   },
   {
    "id": "00070c",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、やめた方がいいですよー[n]",
-   "en": ""
+   "en": "Um, I really wouldn't if I were youuu.[n]"
   },
   {
    "id": "00073e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "寝付けないんだったら[n]オススメしますけど。[n]",
-   "en": ""
+   "en": "Well, if you're having trouble falling asleep,[n]then I recommend it![n]"
   },
   {
    "id": "00077f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まぁ、こんな状況だから仕方ないけど、[n]ケアは必要ね。[n]",
-   "en": ""
+   "en": "Well, things being what they are, you can't[n]blame them. But they do need looking after.[n]"
   },
   {
    "id": "0007ca",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えぇ、そうなんですよ。[n]",
-   "en": ""
+   "en": "Yes, that's just it.[n]"
   },
   {
    "id": "0007f8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "みんな、ほとんど[n]会話しなくなっちゃってます。[n]",
-   "en": ""
+   "en": "Everyone's almost stopped talking to each[n]other.[n]"
   },
   {
    "id": "00083d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "電源の使用許可をもらって、[n]うちのフィルムを上映したりもしてたが[n]",
-   "en": ""
+   "en": "I obtained permission to use the power, and[n]we have been screening our films,[n]"
   },
   {
    "id": "000894",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "さすがにネタ切れだ。[n]",
-   "en": ""
+   "en": "but even I have run out of material.[n]"
   },
   {
    "id": "0008c0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれでかなり助かりました。[n]",
-   "en": ""
+   "en": "Those really helped a lot, you know.[n]"
   },
   {
    "id": "0008f2",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "もちろんよ、おれ様がメガホンを[n]取ったんだ、当たり前さ。[n]",
-   "en": ""
+   "en": "But of course! The great Date himself sat[n]behind the megaphone. What else would you[n]expect?[n]"
   },
   {
    "id": "000941",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "特に今年の分は大好評だ。[n]",
-   "en": ""
+   "en": "This year's work above all was a smash hit.[n]"
   },
   {
    "id": "000971",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "舞坂先輩。今の状況って、[n]いつまで続くんでしょうか？[n]",
-   "en": ""
+   "en": "Maisaka-senpai, how long do you think things[n]are going to stay like this?[n]"
   },
   {
    "id": "0009bc",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "やっぱり、不安？[n]",
-   "en": ""
+   "en": "So you are worried?[n]"
   },
   {
    "id": "0009e4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "は・・はい。[n]",
-   "en": ""
+   "en": "Y-Yes.[n]"
   },
   {
    "id": "000a08",
@@ -307,203 +307,203 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "今、[c:610f00]が[n]来てませんでしたか？[n]",
-   "en": ""
+   "en": "Wasn't [c:610f00] here just now?[n]"
   },
   {
    "id": "000a5b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]",
-   "en": ""
+   "en": "Hey, [c:610100].[n]"
   },
   {
    "id": "000a81",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なに、バカなこと考えてるんだ、[n][c:610100]。[n]",
-   "en": ""
+   "en": "What kinda dumb idea are you cooking up,[n][c:610100]?[n]"
   },
   {
    "id": "000ac0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえはいつだってそうだ。[n]そうやって、冗談でごまかす。[n]",
-   "en": ""
+   "en": "You're always like this, dude. You crack a[n]joke to dodge the question.[n]"
   },
   {
    "id": "000b0f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "長いつきあいなんだ。[n]",
-   "en": ""
+   "en": "We go way back, you and me.[n]"
   },
   {
    "id": "000b3b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえがそんな顔をしている時、[n]何を考えているか知ってるぜ。[n]",
-   "en": ""
+   "en": "When you get that look on your face, I know[n]exactly what you're thinking.[n]"
   },
   {
    "id": "000b8e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれが[r:2:おやじ]父親と[n]ケンカして家出した時、[n]",
-   "en": ""
+   "en": "That time I had a fight with my dad and ran[n]away from home,[n]"
   },
   {
    "id": "000bd6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの鬼を相手に無言で[n]ケンカふっかけただろ。[n]",
-   "en": ""
+   "en": "you squared up to that ogre without even[n]saying a word, remember?[n]"
   },
   {
    "id": "000c19",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時も、そんな顔してた。[n]",
-   "en": ""
+   "en": "You had that same look on your face back[n]then.[n]"
   },
   {
    "id": "000c4b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "一人でなんか行かせない。[n]",
-   "en": ""
+   "en": "No way am I letting you go alone.[n]"
   },
   {
    "id": "000c7b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "隠そうとしたってムダだぜ。[n]",
-   "en": ""
+   "en": "No use trying to hide it, man.[n]"
   },
   {
    "id": "000cad",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "長いつきあいなんだ。[n]",
-   "en": ""
+   "en": "We go way back, you and me.[n]"
   },
   {
    "id": "000cd9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえがそんな顔をしている時、[n]何を考えているか知ってるぜ。[n]",
-   "en": ""
+   "en": "When you get that look on your face, I know[n]exactly what you're thinking.[n]"
   },
   {
    "id": "000d2c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれが[r:2:おやじ]父親と[n]ケンカして家出した時、[n]",
-   "en": ""
+   "en": "That time I had a fight with my dad and ran[n]away from home,[n]"
   },
   {
    "id": "000d74",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの鬼を相手に無言で[n]ケンカふっかけただろ。[n]",
-   "en": ""
+   "en": "you squared up to that ogre without even[n]saying a word, remember?[n]"
   },
   {
    "id": "000db7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時も、そんな顔してた。[n]",
-   "en": ""
+   "en": "You had that same look on your face back[n]then.[n]"
   },
   {
    "id": "000de9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "一人でなんか行かせない。[n]",
-   "en": ""
+   "en": "No way am I letting you go alone.[n]"
   },
   {
    "id": "000e19",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まったく、いつだってそうだ。[n]",
-   "en": ""
+   "en": "Geez, you're always like this.[n]"
   },
   {
    "id": "000e4d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前はそうやって、[n]一人で背負い込もうとする。[n]",
-   "en": ""
+   "en": "You always try to carry the whole load by[n]yourself.[n]"
   },
   {
    "id": "000e92",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "長いつきあいなんだ。[n]",
-   "en": ""
+   "en": "We go way back, you and me.[n]"
   },
   {
    "id": "000ebe",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえがそんな顔をしている時、[n]何を考えているか知ってるぜ。[n]",
-   "en": ""
+   "en": "When you get that look on your face, I know[n]exactly what you're thinking.[n]"
   },
   {
    "id": "000f11",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれが[r:2:おやじ]父親と[n]ケンカして家出した時、[n]",
-   "en": ""
+   "en": "That time I had a fight with my dad and ran[n]away from home,[n]"
   },
   {
    "id": "000f59",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの鬼を相手に無言で[n]ケンカふっかけただろ。[n]",
-   "en": ""
+   "en": "you squared up to that ogre without even[n]saying a word, remember?[n]"
   },
   {
    "id": "000f9c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの時も、そんな顔してた。[n]",
-   "en": ""
+   "en": "You had that same look on your face back[n]then.[n]"
   },
   {
    "id": "000fce",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "一人でなんか行かせない。[n]",
-   "en": ""
+   "en": "No way am I letting you go alone.[n]"
   },
   {
    "id": "000ffe",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、[c:610100]。[n]",
-   "en": ""
+   "en": "Yo, [c:610100].[n]"
   },
   {
    "id": "001024",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どうした？[n]",
-   "en": ""
+   "en": "What's up?[n]"
   },
   {
    "id": "001046",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁに、結論はすぐに出るって。[n]",
-   "en": ""
+   "en": "C'mon, we'll have an answer in no time.[n]"
   },
   {
    "id": "00107c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "姫宮学長も、結構、熱血派だしなぁ。[n]",
-   "en": ""
+   "en": "Headmistress Himemiya's a pretty[n]hot-blooded type herself, y'know.[n]"
   },
   {
    "id": "0010b6",
@@ -517,84 +517,84 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前がこの月詠学院に来てから[n]いろいろあったジャン。[n]",
-   "en": ""
+   "en": "A whole lot's happened since you came to[n]Tsukuyomi Academy, huh?[n]"
   },
   {
    "id": "00111e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは、この学校が好きだ。[n]",
-   "en": ""
+   "en": "I love this school, man.[n]"
   },
   {
    "id": "001150",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この校庭一つとったって、[n]思い出でいっぱいだぜ。[n]",
-   "en": ""
+   "en": "I mean, just take this field. It's packed with[n]memories.[n]"
   },
   {
    "id": "001197",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "みんな良いやつばかりだしよ。[n]",
-   "en": ""
+   "en": "And everybody here's good people.[n]"
   },
   {
    "id": "0011cb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんかバカなことばかりしてた[n]一年間にも思えるけどよ。[n]",
-   "en": ""
+   "en": "Kinda feels like all we did was goof around[n]for a year, though.[n]"
   },
   {
    "id": "001218",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "泣きたくなるぐらい、[n]思い出でいっぱいってヤツさ。[n]",
-   "en": ""
+   "en": "It's like, there's so many memories I could just[n]about cry.[n]"
   },
   {
    "id": "001261",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この場所が、[n]ここにいるみんなが好きなんだ。[n]",
-   "en": ""
+   "en": "I love this place, and I love everybody who's[n]here.[n]"
   },
   {
    "id": "0012a4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここの空気とか匂いとか、[n]そんな全てを守りたい。[n]",
-   "en": ""
+   "en": "The air, the smell of it, all that stuff. I wanna[n]protect every bit of it.[n]"
   },
   {
    "id": "0012eb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "最後になって、この場所を[n]嫌いにならないために。[n]",
-   "en": ""
+   "en": "So we don't end up hating this place when it[n]comes down to the end.[n]"
   },
   {
    "id": "001332",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だからさ・・・[n]戦おう、[c:610100]。[n]",
-   "en": ""
+   "en": "So c'mon... Let's fight, [c:610100].[n]"
   },
   {
    "id": "001369",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "守ろうぜ。[n]",
-   "en": ""
+   "en": "Let's protect it.[n]"
   },
   {
    "id": "00138b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれたちの学校をさ、みんなをさ。[n]おれたちの手で・・・[n]",
-   "en": ""
+   "en": "Our school, and everybody in it. With our[n]own hands...[n]"
   }
  ]
 }

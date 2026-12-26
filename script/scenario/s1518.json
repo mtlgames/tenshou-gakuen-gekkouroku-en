@@ -6,56 +6,56 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、プレゼント交換も終了したし、[n]",
-   "en": ""
+   "en": "Good! Now that the presents have been[n]exchanged...[n]"
   },
   {
    "id": "000054",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ここで、おれが余興としてマジックを[n]披露しよう。[n]",
-   "en": ""
+   "en": "...allow me to entertain you all with a display[n]of magic![n]"
   },
   {
    "id": "00009b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わーーー[n]",
-   "en": ""
+   "en": "Waaah![n]"
   },
   {
    "id": "0000bb",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "面白そうね。[n]",
-   "en": ""
+   "en": "That sounds amusing.[n]"
   },
   {
    "id": "0000df",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "槇三郎、そんなこと出来たの？[n]",
-   "en": ""
+   "en": "Makisaburou, since when can you do that?[n]"
   },
   {
    "id": "000113",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なーに、リベンジだ。[n]",
-   "en": ""
+   "en": "Heh, this is my rematch![n]"
   },
   {
    "id": "00013f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ここに取り出した１．５リットルの[n]ペットボトル１０本・・・[n]",
-   "en": ""
+   "en": "Here before you I have ten 1.5-liter plastic[n]bottles...[n]"
   },
   {
    "id": "000190",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あー！いつの間に！！[n]",
-   "en": ""
+   "en": "Ahh! When did he get those!?[n]"
   },
   {
    "id": "0001bc",
@@ -69,182 +69,182 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]！結崎くん！館脇くん！[n][r:4:エマージェンシー]緊急事態！止めて！[n]",
-   "en": ""
+   "en": "[c:610f00]! Yuuzaki-kun![n]Tatewaki-kun! Emergency! Stop him![n]"
   },
   {
    "id": "000241",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[r:2:ラジャー]了解！[n]",
-   "en": ""
+   "en": "Roger![n]"
   },
   {
    "id": "00026b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "後始末はごめんだぁー[n]",
-   "en": ""
+   "en": "I refuse to clean up after him agaaain![n]"
   },
   {
    "id": "000297",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "さて、今年のトレーニングの締めくくり。[n]大晦日恒例バーチャル紅白戦や。[n]",
-   "en": ""
+   "en": "Now then, to wrap up this year's trainin', it's[n]the annual New Year's Eve virtual Red[n]Against White battle![n]"
   },
   {
    "id": "0002f4",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おもしろい趣向やろ？[n]",
-   "en": ""
+   "en": "Fun idea, ain't it?[n]"
   },
   {
    "id": "000320",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんで、大晦日までトレーニング[n]なんですか？[n]",
-   "en": ""
+   "en": "Why do we have to train even on New Year's[n]Eve?[n]"
   },
   {
    "id": "000363",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "まぁ、そう言うなや。[n]",
-   "en": ""
+   "en": "Aw, now, don't be like that.[n]"
   },
   {
    "id": "00038f",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "トレーニングが終わったら、[n]みんなで初日の出を拝みに行って、[n]",
-   "en": ""
+   "en": "Once the trainin's done, we're all goin' out to[n]greet the first sunrise together.[n]"
   },
   {
    "id": "0003e2",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "新年を引き締まった気持ちで[n]迎えようっちゅう[r:2:あんばい]塩梅や。[n]",
-   "en": ""
+   "en": "That way we go into the new year with our[n]spirits good and braced. That's the plan, folks.[n]"
   },
   {
    "id": "00043c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "紅白戦。[n]確かに面白い趣向ですね。[n]",
-   "en": ""
+   "en": "Red Against White. Certainly an amusing[n]idea.[n]"
   },
   {
    "id": "000475",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "女性陣が紅組、男性陣が白組ということ[n]ですか？[n]",
-   "en": ""
+   "en": "So the ladies are the red team and the[n]gentlemen the white team?[n]"
   },
   {
    "id": "0004ba",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そんな、歌合戦みたいな・・・[n]",
-   "en": ""
+   "en": "What is this, the New Year's Eve song contest[n]on TV...?[n]"
   },
   {
    "id": "0004ee",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "訓練になるなら、どういう趣向でもいい。[n]",
-   "en": ""
+   "en": "If it's training, I don't care what the idea is.[n]"
   },
   {
    "id": "00052c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そんなぁ、ミッチーと敵味方で[n]戦うことになるのぉ？[n]",
-   "en": ""
+   "en": "Nooo, me and Mitchy have to fight as[n]enemiiies?[n]"
   },
   {
    "id": "000575",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんて・・・なんて、悲しい運命なの[n]かしら。[n]",
-   "en": ""
+   "en": "What a... what a tragic fate this is![n]"
   },
   {
    "id": "0005b8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そんなぁ、[c:610600]と敵味方で[n]戦うことになるのぉ？[n]",
-   "en": ""
+   "en": "Nooo, me and [c:610600] have to[n]fight as enemiiies?[n]"
   },
   {
    "id": "0005ff",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんて・・・なんて、悲しい運命なの[n]かしら。[n]",
-   "en": ""
+   "en": "What a... what a tragic fate this is![n]"
   },
   {
    "id": "000642",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "トレーニングの後は、初詣というのにも[n]行くんですか？[n]",
-   "en": ""
+   "en": "After the training, will we also go to[n]something called the \"first shrine visit\"?[n]"
   },
   {
    "id": "00068d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そう言えば、[n]槇三郎が由紀にも声かけてたから、[n]",
-   "en": ""
+   "en": "Come to think of it, Makisaburou invited Yuki[n]as well.[n]"
   },
   {
    "id": "0006d2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "みんなで一緒に行くことに[n]なるんじゃないのかしら。[n]",
-   "en": ""
+   "en": "So I imagine we'll all end up going together.[n]"
   },
   {
    "id": "00071b",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "初詣の後は、書き初め、初夢、初節句、[n]初笑い、初売り、初がつお、初耳、初孫[n]",
-   "en": ""
+   "en": "Next come the first calligraphy, dream,[n]festival, laugh, sale and bonito, the first I've[n]heard of it, the first grandchild.[n]"
   },
   {
    "id": "00077c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "正月というのは初だらけで非常に[n]忙しいものだ。[n]",
-   "en": ""
+   "en": "The New Year is full of firsts, and thus a most[n]busy time.[n]"
   },
   {
    "id": "0007c1",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "そ、そうなんですか・・・？[n]",
-   "en": ""
+   "en": "I-Is that so...?[n]"
   },
   {
    "id": "0007f3",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "もちろん。[n]",
-   "en": ""
+   "en": "But of course.[n]"
   },
   {
    "id": "000815",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（この人は真顔でよくこんなこと[n]言えるな・・・）[n]",
-   "en": ""
+   "en": "(How does she manage to say such things[n]with a straight face...?)[n]"
   },
   {
    "id": "00085c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さぁさぁスタートだ。[n]",
-   "en": ""
+   "en": "All right, all right, let's get started.[n]"
   },
   {
    "id": "000b6f",

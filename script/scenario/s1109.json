@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おーーーう、[c:611000]かぁーーー[n]",
-   "en": ""
+   "en": "Ohhhhh, [c:611000], is that[n]youuuu?[n]"
   },
   {
    "id": "00004e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんだ・・・もう、朝か？[n]",
-   "en": ""
+   "en": "What...? Is it morning already?[n]"
   },
   {
    "id": "00007e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん、ちがうな・・・・[n]",
-   "en": ""
+   "en": "Mm, no, it's not......[n]"
   },
   {
    "id": "0000aa",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "伊達先輩、調子はどうです・・・[n]ああっ！！[n]",
-   "en": ""
+   "en": "Date-senpai, how's it coming al-- Aaah!![n]"
   },
   {
    "id": "0000eb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "な、なんで倒れてるの？[n]",
-   "en": ""
+   "en": "Wh-Why is he on the floor?[n]"
   },
   {
    "id": "000119",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん・・あぁ・・・・キレイな空が・・・[n]おれは見たんだ・・・映画の神を・・・[n]",
-   "en": ""
+   "en": "Nn... ahh...... What a beautiful sky... I have[n]seen him... the God of Cinema...[n]"
   },
   {
    "id": "00017a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お腹空きすぎて、倒れたってことね。[n]",
-   "en": ""
+   "en": "So he got so hungry he collapsed.[n]"
   },
   {
    "id": "0001b4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まったく、もう。[n]",
-   "en": ""
+   "en": "Honestly![n]"
   },
   {
    "id": "0001dc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "何か買ってくるから、[c:610f00]　[n]伊達先輩をどこかに寝かせてあげて。[n]",
-   "en": ""
+   "en": "I'll go buy him something.[n][c:610f00], could you lay[n]Date-senpai down somewhere?[n]"
   },
   {
    "id": "000233",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ふぅ、生き返ったぞ。[n]すまんな、由紀。[n]",
-   "en": ""
+   "en": "Phew, I live again! I owe you one, Yuki.[n]"
   },
   {
    "id": "000270",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あんまり根を詰めると身体に悪いですよ。[n]",
-   "en": ""
+   "en": "It's bad for you to push yourself so hard, you[n]know.[n]"
   },
   {
    "id": "0002ae",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まぁ、そうだな。[n]今日は久々に寮に戻るか。[n]",
-   "en": ""
+   "en": "Well, true enough. Today I shall return to the[n]dorm, for the first time in ages.[n]"
   },
   {
    "id": "0002ef",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そろそろ風呂にも入りたいしな。[n]",
-   "en": ""
+   "en": "I could do with a bath by now, too.[n]"
   },
   {
    "id": "000325",
@@ -104,63 +104,63 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あー悪いけど、おまえら買い物頼むわ。[n]",
-   "en": ""
+   "en": "Ahh, my apologies, but I have an errand for[n]you two.[n]"
   },
   {
    "id": "000397",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "８ｍｍ用のスプライシングテープな。[n]店の場所はメモわたす。[n]",
-   "en": ""
+   "en": "Splicing tape, for 8mm film. I'll write you a[n]note with where the shop is.[n]"
   },
   {
    "id": "0003e8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "はい。[n]伊達先輩も、ちゃんと寝てくださいね。[n]",
-   "en": ""
+   "en": "Okay. Date-senpai, you make sure you get[n]some proper sleep too.[n]"
   },
   {
    "id": "00042b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あとお風呂も。[n]",
-   "en": ""
+   "en": "And have that bath.[n]"
   },
   {
    "id": "000451",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、わかった、わかった・・・・・・[n]",
-   "en": ""
+   "en": "Yes, yes, I hear you, I hear you......[n]"
   },
   {
    "id": "00048d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "大丈夫かなぁ？[n]",
-   "en": ""
+   "en": "I wonder if he'll be all right...[n]"
   },
   {
    "id": "0004b3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えっと、お買い物はこれでＯＫね。[n]",
-   "en": ""
+   "en": "Let's see, that's everything on the shopping[n]list, right?[n]"
   },
   {
    "id": "0004eb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、これ明日、部室に[n]お願いね。[n]",
-   "en": ""
+   "en": "[c:610f00], could you take this to[n]the clubroom tomorrow?[n]"
   },
   {
    "id": "000523",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、まだ時間あるねぇ。[n]どっか寄ってから帰ろうか？[n]",
-   "en": ""
+   "en": "Hmm, we've still got time. Want to stop off[n]somewhere before we go home?[n]"
   },
   {
    "id": "0005a5",
@@ -178,7 +178,7 @@
    "id": "0009ae",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": "Off Campus - Dusk"
+   "en": "Town - Evening"
   }
  ]
 }

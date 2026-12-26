@@ -6,21 +6,21 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こりゃ、やっかいだな。[n]",
-   "en": ""
+   "en": "Man, this is gonna be a pain.[n]"
   },
   {
    "id": "000048",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "中央部には移動できないので[n]飛び道具か術を使うしかありませんね。[n]",
-   "en": ""
+   "en": "We can't move into the center, so our only[n]option is projectiles or arts.[n]"
   },
   {
    "id": "00009f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "よーし、それなら任せておいて。[n]",
-   "en": ""
+   "en": "Okaaay! Then leave it to me![n]"
   }
  ]
 }

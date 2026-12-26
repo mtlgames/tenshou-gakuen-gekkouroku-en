@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "nat",
    "jp": "あら、あなた達。[n]散歩中？[n]",
-   "en": ""
+   "en": "Oh, hello, you two! Out for a walk?[n]"
   },
   {
    "id": "00004b",
@@ -20,119 +20,119 @@
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "協議の結果待ちですね？[n]遠くからご苦労さまです。[n]",
-   "en": ""
+   "en": "You're waiting for the outcome of the council,[n]are you? Thank you for coming all this way.[n]"
   },
   {
    "id": "0000be",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はい、さっき着いて、[n]いまは時間つぶししてます。[n]",
-   "en": ""
+   "en": "Yes, ma'am. We got here a little while ago,[n]and we're just killing time now.[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "色々ゴタゴタしてるのよねえ。[n]段取りが悪くて申し訳ないわ。[n]",
-   "en": ""
+   "en": "Things are all in a jumble around here, you[n]see. I'm so sorry we're not better organized![n]"
   },
   {
    "id": "000156",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "うしろのみんなも、[n]月詠のＳＧコースの生徒さんね？[n]",
-   "en": ""
+   "en": "And everybody behind you must be students[n]from Tsukuyomi's SG course too, right?[n]"
   },
   {
    "id": "00019f",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "あら、[c:600000]くん。[n]散歩中？[n]",
-   "en": ""
+   "en": "Oh, [c:600000]-kun! Out for a walk?[n]"
   },
   {
    "id": "0001d2",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "協議の結果待ちですね？[n]遠くからご苦労さまです。[n]",
-   "en": ""
+   "en": "You're waiting for the outcome of the council,[n]are you? Thank you for coming all this way.[n]"
   },
   {
    "id": "000219",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "うしろのみんなは・・[n]月詠のＳＧコースの生徒さん？[n]",
-   "en": ""
+   "en": "And everybody behind you... Are they[n]students from Tsukuyomi's SG course?[n]"
   },
   {
    "id": "000262",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はじめまして。[n]ＳＧコースの館脇道文です。[n]",
-   "en": ""
+   "en": "How do you do? I am Michifumi Tatewaki, of[n]the SG course.[n]"
   },
   {
    "id": "0002a3",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "天照館高校教師、[r:4:やまぶきなつこ]山吹夏子です。[n]",
-   "en": ""
+   "en": "I'm Natsuko Yamabuki, and I teach at[n]Tenshoukan High School![n]"
   },
   {
    "id": "0002ee",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "同じく[r:4:いわみはやと]石見隼人です。[n]みなさん、いい表情をしていますね。[n]",
-   "en": ""
+   "en": "As do I. My name is Hayato Iwami. You all[n]have such fine looks on your faces.[n]"
   },
   {
    "id": "000350",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "頼もしい限りです。[n]",
-   "en": ""
+   "en": "It is most encouraging.[n]"
   },
   {
    "id": "00037a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "変なのもいますけど。[n]",
-   "en": ""
+   "en": "Though we've got a weird one in here too.[n]"
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんでおれの顔を[n]見ながら言うんだ？[n]",
-   "en": ""
+   "en": "Why are you looking at ME when you say[n]that?[n]"
   },
   {
    "id": "0003e1",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "京羅樹くんたちも来ているのよね。[n]",
-   "en": ""
+   "en": "Kyouragi-kun and the others are here too,[n]aren't they?[n]"
   },
   {
    "id": "000419",
    "kind": "dlg",
    "speaker": "nat",
    "jp": "今回の作戦、かなり大がかりなものよ。[n]気をつけてね。[n]",
-   "en": ""
+   "en": "This operation's a pretty big one, you know.[n]You be careful![n]"
   },
   {
    "id": "000464",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "くれぐれも命を大事に。[n]",
-   "en": ""
+   "en": "Please, above all, take good care of your lives.[n]"
   },
   {
    "id": "000492",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "無茶は控えることです。[n]私どももサポートしますので。[n]",
-   "en": ""
+   "en": "Do refrain from anything reckless. We will be[n]supporting you as well.[n]"
   },
   {
    "id": "0004dd",
@@ -146,42 +146,42 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ん？[n]",
-   "en": ""
+   "en": "Hm?[n]"
   },
   {
    "id": "00051b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "どしたのミッチー、[n]ぼーーっとして？[n]",
-   "en": ""
+   "en": "What's up, Mitchy? You're spacing ouuut.[n]"
   },
   {
    "id": "000556",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "え？[n]あ、いや、うん・・・[n]",
-   "en": ""
+   "en": "Hm? Oh, no, well, yes...[n]"
   },
   {
    "id": "000587",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いい先生だなあ、と思って・・[n]",
-   "en": ""
+   "en": "I was just thinking what good teachers they[n]are...[n]"
   },
   {
    "id": "0005bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "月詠の教官に[n]聞かせたいセリフだよな。[n]",
-   "en": ""
+   "en": "I'd love for our instructors at Tsukuyomi to[n]hear that one.[n]"
   },
   {
    "id": "0005f8",
    "kind": "dlg",
    "speaker": "iwa",
    "jp": "これこれ・・[n]滅多なことを言わない。[n]",
-   "en": ""
+   "en": "Now, now... You mustn't say such things so[n]lightly.[n]"
   },
   {
    "id": "000694",

@@ -20,6 +20,8 @@ TEXT, BOXES = "work/text.tsv", "docs/boxes.tsv"
 INSERTS = ((re.compile(r"\[c:600500\]"), "m" * 11), (re.compile(r"\[c:61[0-9a-f]*\]"), "m" * 12), (re.compile(r"\[c:60[0-9a-f]*\]"), "m" * 8))
 RUBY = re.compile(r"\(rubi@[^@]*@\d+\)|\(color@\d+\)")
 COMMAND = re.compile(r"\[[^\]]*\]")
+# Names the developers typed where the same line of the parallel battle has the code for what the speaker calls the hero.
+SLIPS = {"（★結崎★）": "[c:610100]", "わかったか、草凪。": "わかったか、[c:610400]。"}
 
 
 def widest(m, group):
@@ -83,6 +85,8 @@ def problems(stem, e):
         yield f"{where}: [n] at the end differs from the Japanese"
     if boxes_px.FORMAT.findall(en) != boxes_px.FORMAT.findall(jp):
         yield f"{where}: %-codes differ from the Japanese"
+    for slip, code in SLIPS.items():
+        jp = jp.replace(slip, code)
     codes = [sorted(set(re.findall(r"\[c:[^\]]*\]", t))) for t in (en, jp)]
     if not set(codes[0]) <= set(codes[1]):
         yield f"{where}: [c:..] codes not in the Japanese: {codes[0]}"

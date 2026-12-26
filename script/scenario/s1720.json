@@ -6,427 +6,427 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、小さいの。[n]交代だぞ。[n]",
-   "en": ""
+   "en": "You there, pipsqueak! Your shift's over![n]"
   },
   {
    "id": "000252",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、伊達先輩！やったー！！[n]って先輩が見張りに立つんですか？[n]",
-   "en": ""
+   "en": "Oh, Date-senpai! Yaaay!! Wait, you're gonna[n]be a lookout, senpai?[n]"
   },
   {
    "id": "0002a5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、まぁ学長に[n]『あんたならなんとかなるでしょう』[n]",
-   "en": ""
+   "en": "Indeed! The headmistress took one look at me[n]and said, \"You'll manage somehow, won't[n]you?\"[n]"
   },
   {
    "id": "0002f0",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんて言われてな。[n]",
-   "en": ""
+   "en": "Or words to that effect.[n]"
   },
   {
    "id": "00031a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よくわからんが、あの変な化け物みたい[n]なのが相手なんだろ。[n]",
-   "en": ""
+   "en": "I don't quite follow it all, but we're up against[n]those weird monster things, right?[n]"
   },
   {
    "id": "00036b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "イザとなったら使えって、[n]変なお札みたいのもらったよ。[n]",
-   "en": ""
+   "en": "She gave me some weird paper charm, too. \"If[n]it comes to the crunch, use this.\"[n]"
   },
   {
    "id": "0003b8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "どうやって使うか、よくわからんがな。[n]",
-   "en": ""
+   "en": "How one uses it, I haven't the foggiest.[n]"
   },
   {
    "id": "0003f4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん。[n]",
-   "en": ""
+   "en": "Hmmm.[n]"
   },
   {
    "id": "000414",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、伊達先輩ならなんとかなる気は[n]するなぁ。[n]",
-   "en": ""
+   "en": "But y'know, I kinda feel like you would[n]manage somehow, Date-senpai.[n]"
   },
   {
    "id": "000459",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それじゃあ先行くねー[n]がんばってね[c:610600]！伊達先輩！[n]",
-   "en": ""
+   "en": "Okay, I'm off, thennn! Good luck,[n][c:610600]! Date-senpai![n]"
   },
   {
    "id": "0004a4",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、転ぶなよ。[n]",
-   "en": ""
+   "en": "Right! Don't trip over your own feet![n]"
   },
   {
    "id": "0004cc",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "しかし、[c:611000]よ。[n]あの壁みたいのってホンモノなのか？[n]",
-   "en": ""
+   "en": "But tell me, [c:611000]. That wall[n]thing. Is it the genuine article?[n]"
   },
   {
    "id": "000519",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんだかファンタスティックな風景で[n]実感がわかないな。[n]",
-   "en": ""
+   "en": "The scenery's so fantastic that none of it feels[n]real to me![n]"
   },
   {
    "id": "000566",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それに、あの化け物とおまえが[n]戦ってるのもな。[n]",
-   "en": ""
+   "en": "And you, doing battle with those monsters![n]That least of all.[n]"
   },
   {
    "id": "0005ab",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "結崎も館脇も、あんなの相手に[n]してんのか。[n]",
-   "en": ""
+   "en": "So Yuuzaki and Tatewaki take on things like[n]that, too?[n]"
   },
   {
    "id": "0005ec",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "この学校は、妙な所があるなとは思って[n]たが、そんな秘密があったとはな。[n]",
-   "en": ""
+   "en": "I always thought this school had its oddities,[n]but a secret like this? Never![n]"
   },
   {
    "id": "000649",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "元の世界に戻ったら、これをネタに[n]一本フィルムを撮ってみるか。[n]",
-   "en": ""
+   "en": "When we get back to the real world, maybe[n]I'll shoot a film out of this material![n]"
   },
   {
    "id": "00069e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それとも、こういうのはやっぱり[n]秘密になったりするのか？[n]",
-   "en": ""
+   "en": "Or is this the sort of thing that has to stay a[n]secret?[n]"
   },
   {
    "id": "0006ed",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "黒ずくめの男がやってきたりしてよ。[n]",
-   "en": ""
+   "en": "With men in black turning up at my door, and[n]so on?[n]"
   },
   {
    "id": "000727",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ん？どうした？[n]",
-   "en": ""
+   "en": "Hm? What's the matter?[n]"
   },
   {
    "id": "00074d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ。[n]",
-   "en": ""
+   "en": "Ah, that.[n]"
   },
   {
    "id": "00076b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お前らがあんなに必死で戦ってるんだ、[n]いずれ元の世界に戻れるのは[n]",
-   "en": ""
+   "en": "You people are fighting for all you're worth.[n]That we'll get back to the real world[n]someday...[n]"
   },
   {
    "id": "0007c2",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "当たり前だろ。[n]",
-   "en": ""
+   "en": "...goes without saying![n]"
   },
   {
    "id": "0007e8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ちょいと時間はかかるかもしれないが、[n]心配はしてないぜ。[n]",
-   "en": ""
+   "en": "It may take a little time, but I'm not worried[n]in the least.[n]"
   },
   {
    "id": "000837",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ？[n]",
-   "en": ""
+   "en": "Whaaat?[n]"
   },
   {
    "id": "000855",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "その顔、冗談とも思えないな。[n]",
-   "en": ""
+   "en": "That face... You're not joking, are you?[n]"
   },
   {
    "id": "000889",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まぁ、おれは度量の広い男だから[n]そういうのを受け入れないことも[n]",
-   "en": ""
+   "en": "Well, I am a man of great magnanimity! I[n]wouldn't go so far as to say...[n]"
   },
   {
    "id": "0008de",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ないがな。[n]",
-   "en": ""
+   "en": "...that I could never accept such a thing.[n]"
   },
   {
    "id": "000900",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まぁ、元の世界に戻るまで待てよ。[n]",
-   "en": ""
+   "en": "But wait until we're back in the real world.[n]"
   },
   {
    "id": "000938",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あの化け物との戦いに勝ったら、[n]その気持ちに応えてやる。[n]",
-   "en": ""
+   "en": "Win your battle against those monsters, and I[n]shall answer those feelings![n]"
   },
   {
    "id": "000987",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "見ろよ、この校舎には生徒がいっぱい[n]取り残されている。[n]",
-   "en": ""
+   "en": "Look around you! This school is full of[n]students who have been left stranded.[n]"
   },
   {
    "id": "0009d4",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "その皆が、お前達を応援してる。[n]勝つことを願っている。[n]",
-   "en": ""
+   "en": "And every last one of them is rooting for you[n]people! They're all praying that you'll win![n]"
   },
   {
    "id": "000a21",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "だから、がんばれ。[n]",
-   "en": ""
+   "en": "So give it everything![n]"
   },
   {
    "id": "000a4b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "心折れないようにな。[n]",
-   "en": ""
+   "en": "And don't let your spirit break.[n]"
   },
   {
    "id": "000a77",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なにを言ってるんだ。[n]",
-   "en": ""
+   "en": "What are you talking about?[n]"
   },
   {
    "id": "000aa3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "当たり前だろ。[n]",
-   "en": ""
+   "en": "...goes without saying![n]"
   },
   {
    "id": "000ac9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんて笑顔してやがるんだよ。[n]",
-   "en": ""
+   "en": "Look at the grin on you![n]"
   },
   {
    "id": "000afd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "戻ったら、もう一本フィルム撮ろうぜ。[n]",
-   "en": ""
+   "en": "When we're back, let's shoot one more film![n]"
   },
   {
    "id": "000b39",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "見ろよ、この校舎には生徒がいっぱい[n]取り残されている。[n]",
-   "en": ""
+   "en": "Look around you! This school is full of[n]students who have been left stranded.[n]"
   },
   {
    "id": "000b86",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "その皆が、お前達を応援してる。[n]勝つことを願っている。[n]",
-   "en": ""
+   "en": "And every last one of them is rooting for you[n]people! They're all praying that you'll win![n]"
   },
   {
    "id": "000bd3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そのことを忘れるな。[n]",
-   "en": ""
+   "en": "Never forget that![n]"
   },
   {
    "id": "000bff",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "心折れないようにな。[n]",
-   "en": ""
+   "en": "And don't let your spirit break.[n]"
   },
   {
    "id": "000c2b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "はは、元気は残ってるようだな。[n]なら、いいさ。[n]",
-   "en": ""
+   "en": "Haha! There's life in you yet, I see. Then all is[n]well![n]"
   },
   {
    "id": "000c70",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "見ろよ、この校舎には生徒がいっぱい[n]取り残されている。[n]",
-   "en": ""
+   "en": "Look around you! This school is full of[n]students who have been left stranded.[n]"
   },
   {
    "id": "000cbd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "その皆が、お前達を応援してる。[n]勝つことを願っている。[n]",
-   "en": ""
+   "en": "And every last one of them is rooting for you[n]people! They're all praying that you'll win![n]"
   },
   {
    "id": "000d0a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そのことを忘れるな。[n]",
-   "en": ""
+   "en": "Never forget that![n]"
   },
   {
    "id": "000d36",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "心折れないようにな。[n]",
-   "en": ""
+   "en": "And don't let your spirit break.[n]"
   },
   {
    "id": "000d62",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "言うなよ、[c:611000]。[n]男だったら泣き言なんて言うな。[n]",
-   "en": ""
+   "en": "Not another word, [c:611000]! A[n]real man does not whine![n]"
   },
   {
    "id": "000dab",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "むしろ一番辛い時には笑っていろ。[n]",
-   "en": ""
+   "en": "No! It's when things are at their very worst[n]that you must laugh![n]"
   },
   {
    "id": "000de3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "見ろよ、この校舎には生徒がいっぱい[n]取り残されている。[n]",
-   "en": ""
+   "en": "Look around you! This school is full of[n]students who have been left stranded.[n]"
   },
   {
    "id": "000e30",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "その皆が、お前達を応援してる。[n]勝つことを願っている。[n]",
-   "en": ""
+   "en": "And every last one of them is rooting for you[n]people! They're all praying that you'll win![n]"
   },
   {
    "id": "000e7d",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そのことを忘れるな。[n]",
-   "en": ""
+   "en": "Never forget that![n]"
   },
   {
    "id": "000ea9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "心折れないようにな。[n]",
-   "en": ""
+   "en": "And don't let your spirit break.[n]"
   }
  ]
 }

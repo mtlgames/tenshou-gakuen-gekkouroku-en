@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "さーてと、それじゃわたしは[n]ＳＧコースの方へ行くね、[c:610300]。[n]",
-   "en": ""
+   "en": "Weeell, I'm off to the SG course, then. See[n]you, [c:610300].[n]"
   },
   {
    "id": "00006d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、昴生。[n]丁度よかった。[n]",
-   "en": ""
+   "en": "Oh, Kousei. Good timing.[n]"
   },
   {
    "id": "00009e",
@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]のガード、[n]今日は昴生の当番だよ。[n]",
-   "en": ""
+   "en": "It's your turn to guard [c:610300][n]today, Kousei.[n]"
   },
   {
    "id": "0000fa",
@@ -41,98 +41,98 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もう、ちゃんとやってよね。[n]",
-   "en": ""
+   "en": "Come on, do it properly, will you?[n]"
   },
   {
    "id": "00014a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "力を失ったとはいえ[n][c:610300]が天魔に狙われる可能性は[n]",
-   "en": ""
+   "en": "Power or no power, tenma could still come[n]after [c:610300].[n]"
   },
   {
    "id": "000193",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まだまだあるんだから。[n]",
-   "en": ""
+   "en": "There's every chance of it.[n]"
   },
   {
    "id": "0001c1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "姫宮学長からも直々で言われてるのよ。[n]",
-   "en": ""
+   "en": "Headmistress Himemiya told us so herself,[n]you know.[n]"
   },
   {
    "id": "0001fd",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "わかってる。[n]",
-   "en": ""
+   "en": "I know.[n]"
   },
   {
    "id": "000221",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "行こうか[c:610400]。[n]帰るんだろう。[n]",
-   "en": ""
+   "en": "Let's go, [c:610400]. You're[n]heading back, aren't you?[n]"
   },
   {
    "id": "000258",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "寄り道をする気はないぞ。[n]",
-   "en": ""
+   "en": "I don't intend to make any detours.[n]"
   },
   {
    "id": "000288",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おい、[c:610400]・・・・・・・[n]",
-   "en": ""
+   "en": "Hey, [c:610400].......[n]"
   },
   {
    "id": "0002ba",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ん・・・あぁ・・・・[n]言っておきたいことがある。[n]",
-   "en": ""
+   "en": "Hm... yeah... There's something I want to tell[n]you.[n]"
   },
   {
    "id": "000301",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは信じてはいないからな。[n]",
-   "en": ""
+   "en": "I don't believe it.[n]"
   },
   {
    "id": "000335",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を斬り、鬼王さえも斬った[n]そのお前の力・・・[n]",
-   "en": ""
+   "en": "That power of yours, that cut down tenma,[n]that cut down even a Demon King...[n]"
   },
   {
    "id": "00037c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それが失われてしまったなどと・・・[n]",
-   "en": ""
+   "en": "I don't believe it's gone...[n]"
   },
   {
    "id": "0003b6",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その身を[r:1:てい]挺してまで皆を守った[n]お前が力を失ってしまったなどと・・・[n]",
-   "en": ""
+   "en": "You put your own body on the line to protect[n]everyone. And you, of all people, lost your[n]power...[n]"
   },
   {
    "id": "00041a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "お前は辛くはないのか？[n]験力を・・・[n]",
-   "en": ""
+   "en": "Doesn't it hurt? Your gen power...[n]"
   },
   {
    "id": "000455",
@@ -146,84 +146,84 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "この気配・・・天魔か。[n]",
-   "en": ""
+   "en": "This presence... A tenma.[n]"
   },
   {
    "id": "00049d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "行くか？[c:610400]。[n]",
-   "en": ""
+   "en": "Are you coming, [c:610400]?[n]"
   },
   {
    "id": "0004c5",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。[n]こんな時にまで、どこまで呑気なんだ。[n]",
-   "en": ""
+   "en": "Hmph. Even at a time like this. How carefree[n]can you get?[n]"
   },
   {
    "id": "000508",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "まぁ、いい。[n]行こう、[c:610400]。[n]",
-   "en": ""
+   "en": "Well, fine. Let's go, [c:610400].[n]"
   },
   {
    "id": "00053d",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "どうせ、放っておくことは[n]できないんだろう。[n]",
-   "en": ""
+   "en": "You couldn't leave it alone anyway, could[n]you?[n]"
   },
   {
    "id": "000580",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "武器ならおれのを貸してやる。[n]",
-   "en": ""
+   "en": "I'll lend you one of my weapons.[n]"
   },
   {
    "id": "0005b4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "まだ験力を使うことはできないだろうが[n]必要ならおれが守るさ。[n]",
-   "en": ""
+   "en": "You may not be able to use your gen power[n]yet. If need be, I'll protect you.[n]"
   },
   {
    "id": "000607",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今はな。[n]",
-   "en": ""
+   "en": "For now.[n]"
   },
   {
    "id": "000627",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そう言うと思った。[n]",
-   "en": ""
+   "en": "I thought you'd say that.[n]"
   },
   {
    "id": "000651",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "行こう、[c:610400]。[n]武器ならおれのを貸してやる。[n]",
-   "en": ""
+   "en": "Let's go, [c:610400]. I'll lend you[n]one of my weapons.[n]"
   },
   {
    "id": "000696",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "まだ験力を使うことはできないだろうが[n]必要ならおれが守るさ。[n]",
-   "en": ""
+   "en": "You may not be able to use your gen power[n]yet. If need be, I'll protect you.[n]"
   },
   {
    "id": "0006e9",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今はな。[n]",
-   "en": ""
+   "en": "For now.[n]"
   },
   {
    "id": "000709",
@@ -237,77 +237,77 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "さっき、言ったはずだ。[n]",
-   "en": ""
+   "en": "I told you just now.[n]"
   },
   {
    "id": "000755",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれはお前が力を失ったなどと[n]信じてはいないと。[n]",
-   "en": ""
+   "en": "I don't believe you've lost your power.[n]"
   },
   {
    "id": "00079c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "確かに、今のお前は験力が使えない。[n]だが戦う力を失ったわけじゃない。[n]",
-   "en": ""
+   "en": "True, you can't use gen power as you are. But[n]you haven't lost the power to fight.[n]"
   },
   {
    "id": "0007f7",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そうだろう？[n]",
-   "en": ""
+   "en": "Have you?[n]"
   },
   {
    "id": "00081b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "行こう[c:610400]。[n]武器ならおれのを貸してやる。[n]",
-   "en": ""
+   "en": "Let's go, [c:610400]. I'll lend you[n]one of my weapons.[n]"
   },
   {
    "id": "00085e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それに、必要ならおれがお前を守るさ。[n]今はな。[n]",
-   "en": ""
+   "en": "And if need be, I'll protect you. For now.[n]"
   },
   {
    "id": "0008a3",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。何を悩む。[n]足手まといになることか？[n]",
-   "en": ""
+   "en": "Hmph. What's there to brood over? Afraid[n]you'll be a burden?[n]"
   },
   {
    "id": "0008e4",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "どうせ、放っておくことは[n]できないんだろう。[n]",
-   "en": ""
+   "en": "You couldn't leave it alone anyway, could[n]you?[n]"
   },
   {
    "id": "000927",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "武器ならおれのを貸してやる。[n]",
-   "en": ""
+   "en": "I'll lend you one of my weapons.[n]"
   },
   {
    "id": "00095b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "まだ験力を使うことはできないだろうが[n]必要ならおれが守るさ。[n]",
-   "en": ""
+   "en": "You may not be able to use your gen power[n]yet. If need be, I'll protect you.[n]"
   },
   {
    "id": "0009ae",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "今はな。[n]",
-   "en": ""
+   "en": "For now.[n]"
   },
   {
    "id": "000a5a",
@@ -325,7 +325,7 @@
    "id": "001106",
    "kind": "dlg",
    "jp": "セーブしますか？[n]",
-   "en": ""
+   "en": "Do you want to save?[n]"
   },
   {
    "id": "00111e",
@@ -343,7 +343,7 @@
    "id": "00113d",
    "kind": "caption",
    "jp": "最初から",
-   "en": ""
+   "en": "From the Start"
   }
  ]
 }

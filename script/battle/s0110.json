@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "次で最後だから、全力でやってみてね。[n]",
-   "en": ""
+   "en": "The next one's the last, so give it everything[n]you've got, okay?[n]"
   },
   {
    "id": "0000e5",
@@ -18,7 +18,7 @@
    "id": "000107",
    "kind": "choice",
    "jp": "【戦闘５／道具】",
-   "en": ""
+   "en": "Battle 5: Items"
   },
   {
    "id": "00011d",
@@ -30,55 +30,55 @@
    "id": "00012d",
    "kind": "dlg",
    "jp": "道具の使用方法を説明いたします[n]",
-   "en": ""
+   "en": "This section explains how to use items.[n]"
   },
   {
    "id": "000155",
    "kind": "dlg",
    "jp": "コマンドの中から[n]「道具」を選択し○ボタンを押します[n]",
-   "en": ""
+   "en": "Select Item from the commands and press the[n]Circle button.[n]"
   },
   {
    "id": "000192",
    "kind": "dlg",
    "jp": "そのユニットが[n]持っている道具が表示されます[n]",
-   "en": ""
+   "en": "The items the unit is carrying are shown.[n]"
   },
   {
    "id": "0001c7",
    "kind": "dlg",
    "jp": "使いたい道具を選び、[n]○ボタンを押します[n]",
-   "en": ""
+   "en": "Choose the item you want to use and press[n]the Circle button.[n]"
   },
   {
    "id": "0001f8",
    "kind": "dlg",
    "jp": "道具に応じた効果範囲が[n]赤色もしくは青色で表示されます[n]",
-   "en": ""
+   "en": "The area the item affects is shown in red or[n]blue.[n]"
   },
   {
    "id": "000237",
    "kind": "dlg",
    "jp": "対象を選んで○ボタンを押します[n]",
-   "en": ""
+   "en": "Choose a target and press the Circle button.[n]"
   },
   {
    "id": "00025f",
    "kind": "dlg",
    "jp": "さっそく、[n]「体復仙丹」を使ってみましょう[n]",
-   "en": ""
+   "en": "Let's try using a Healing Elixir right away.[n]"
   },
   {
    "id": "000292",
    "kind": "dlg",
    "jp": "なお、道具はブリーフィング等の画面で[n]装備しなければ、戦闘で使用できません[n]",
-   "en": ""
+   "en": "Items can only be used in battle if you equip[n]them beforehand, on the briefing screen for[n]example.[n]"
   },
   {
    "id": "0002ec",
    "kind": "dlg",
    "jp": "ありがとうございました[n]",
-   "en": "Thank you for reading.[n]"
+   "en": "Thank you.[n]"
   }
  ]
 }

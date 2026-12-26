@@ -6,427 +6,427 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "お腹の虫が鳴くのが聞こえてるわよ。[n]",
-   "en": ""
+   "en": "I can hear a certain tummy rumbling, you[n]know.[n]"
   },
   {
    "id": "000259",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、操さーん。[n]そんなの鳴いてないですよー[n]",
-   "en": ""
+   "en": "Oh, Misao-saaan! It is not rumbliiing![n]"
   },
   {
    "id": "00029a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、交代よ。[n]",
-   "en": ""
+   "en": "Fufu. Time to switch.[n]"
   },
   {
    "id": "0002c0",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ご飯も用意してくれてるみたいだから[n]早く行きなさい。[n]",
-   "en": ""
+   "en": "They've got a meal ready for you too, so hurry[n]along.[n]"
   },
   {
    "id": "00030b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ホントに？[n]わーい！[n]",
-   "en": ""
+   "en": "Really? Yaaay![n]"
   },
   {
    "id": "000336",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "元気だこと。[n]",
-   "en": ""
+   "en": "Such energy.[n]"
   },
   {
    "id": "00035a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あなたは、どう[c:610500]？[n]元気なくしてはいない？[n]",
-   "en": ""
+   "en": "And how about you, [c:610500]?[n]Not feeling down, are you?[n]"
   },
   {
    "id": "00039f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まぁ、大丈夫よね。あなたなら。[n]",
-   "en": ""
+   "en": "Well, I'm sure you're all right. It's you, after[n]all.[n]"
   },
   {
    "id": "0003d5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしは、そうね。どうかな・・・[n]",
-   "en": ""
+   "en": "As for me... Let's see. I wonder...[n]"
   },
   {
    "id": "00040d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ちょっとだけ昔話につきあって[n]もらえる？[n]",
-   "en": ""
+   "en": "Would you keep me company while I tell you[n]an old story?[n]"
   },
   {
    "id": "00044c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしの家はね、古い神社の家系で[n]まぁ伝統ある家なんだろうけど、[n]",
-   "en": ""
+   "en": "My family has run a shrine for ages and ages.[n]A house with traditions, I suppose you'd say.[n]"
   },
   {
    "id": "0004a3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "天照郷とは別の退魔の家系、[n]神祇庁とも[r:2:えんあさ]縁浅からざる関係で[n]",
-   "en": ""
+   "en": "An exorcist line, separate from Tenshou[n]Village, and with rather close ties to the[n]Agency...[n]"
   },
   {
    "id": "000501",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしも小さい頃から、舞坂家の巫女と[n]しての教育を受けてきたの。[n]",
-   "en": ""
+   "en": "So from the time I was little, I was brought up[n]to be the shrine maiden of the Maisaka[n]family.[n]"
   },
   {
    "id": "000558",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "でも、そういうのって息苦しくて[n]半ば家出みたいな形で、[n]",
-   "en": ""
+   "en": "But I found that sort of thing stifling. So I[n]more or less ran away from home...[n]"
   },
   {
    "id": "0005a5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "この月詠に来たの。[n]",
-   "en": ""
+   "en": "...and came here to Tsukuyomi.[n]"
   },
   {
    "id": "0005cf",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "だからね、家からは良く戻ってこいって[n]うるさく言ってきたり[n]",
-   "en": ""
+   "en": "And so they're forever nagging me to come[n]back home.[n]"
   },
   {
    "id": "000620",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "時には人を頼んで、[n]こっちまで説得に来たこともあって。[n]",
-   "en": ""
+   "en": "Sometimes they've even sent people all the[n]way here to talk me into it.[n]"
   },
   {
    "id": "00066d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そういうのをウルサイと思ってた。[n]",
-   "en": ""
+   "en": "I thought it was all such a nuisance.[n]"
   },
   {
    "id": "0006a5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "でも、こんなことになって[n]",
-   "en": ""
+   "en": "But now that things have come to this...[n]"
   },
   {
    "id": "0006d5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "家のこと、家族のことを心配している[n]自分に気がついたの。[n]",
-   "en": ""
+   "en": "...I've noticed that I'm worried about them.[n]About my home, and my family.[n]"
   },
   {
    "id": "000724",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ゴメンね。[n]",
-   "en": ""
+   "en": "I'm sorry.[n]"
   },
   {
    "id": "000746",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "結崎に聞いたんだけど、[c:610500]は[n]“苗子”で家族がいないんだよね。[n]",
-   "en": ""
+   "en": "Yuuzaki told me you're a \"naeko,\"[n][c:610500]. That you don't have a[n]family.[n]"
   },
   {
    "id": "00079d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "はずかしいけどね、[n]",
-   "en": ""
+   "en": "It's embarrassing to admit, but...[n]"
   },
   {
    "id": "0007c7",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あの壁の外には、[n]もう何もないんじゃないかと考えると[n]",
-   "en": ""
+   "en": "...when I think that there might be nothing[n]left out there beyond that wall...[n]"
   },
   {
    "id": "000812",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "不安と恐怖で身体が震えそうよ・・・[n]",
-   "en": ""
+   "en": "...I'm so anxious and afraid that I could start[n]trembling...[n]"
   },
   {
    "id": "00084c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、ありがとう[c:610500]。[n]",
-   "en": ""
+   "en": "Fufu, thank you, [c:610500].[n]"
   },
   {
    "id": "00087c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ホレちゃいそうよ。[n]",
-   "en": ""
+   "en": "I could fall for you, you know.[n]"
   },
   {
    "id": "0008a6",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、[n]ちょっとだけ目をつぶってくれる？[n]",
-   "en": ""
+   "en": "Say, would you close your eyes for just a[n]moment?[n]"
   },
   {
    "id": "0008e5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "今度は・・・[n]",
-   "en": ""
+   "en": "This time...[n]"
   },
   {
    "id": "000909",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ねぇ、[n]ちょっとだけ目をつぶってくれる？[n]",
-   "en": ""
+   "en": "Say, would you close your eyes for just a[n]moment?[n]"
   },
   {
    "id": "000948",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大丈夫。[n]もう、写真は撮らないわよ。[n]",
-   "en": ""
+   "en": "It's all right. I won't take a picture this time.[n]"
   },
   {
    "id": "000983",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "だから、ね？[n]",
-   "en": ""
+   "en": "So... please?[n]"
   },
   {
    "id": "0009a7",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうねぇ、舞坂家を出て・・・[n]",
-   "en": ""
+   "en": "Let's see. If I left the Maisaka family...[n]"
   },
   {
    "id": "0009db",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:600000]　操ってのはおかしくないかな？[n]",
-   "en": ""
+   "en": "\"Misao [c:600000].\" That wouldn't sound[n]too strange, would it?[n]"
   },
   {
    "id": "000a14",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、冗談よ。[n]そんな心配そうな顔しないで。[n]",
-   "en": ""
+   "en": "Fufu, I'm only teasing. Don't look so worried.[n]"
   },
   {
    "id": "000a57",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "でも、二人で[c:600000]家を作るってのも[n]悪くないかもね？[n]",
-   "en": ""
+   "en": "Still, the two of us starting a [c:600000][n]family of our own... That might not be so bad,[n]hmm?[n]"
   },
   {
    "id": "000aa2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ありがとう。[n]",
-   "en": ""
+   "en": "Thank you.[n]"
   },
   {
    "id": "000ac6",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "その笑顔を見てたら、不安も消えるわね。[n]",
-   "en": ""
+   "en": "When I look at that smile, all my worries melt[n]away.[n]"
   },
   {
    "id": "000b04",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "弱っている女の扱いが上手いわね。[n]ふふ、素質ありかしら？[n]",
-   "en": ""
+   "en": "You certainly know how to handle a woman[n]in a weak moment. Fufu, could it be you have[n]a gift for it?[n]"
   },
   {
    "id": "000b53",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうね。[n]",
-   "en": ""
+   "en": "That's true.[n]"
   },
   {
    "id": "000b73",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしには、あなたたちがいるんだ[n]ものね。[n]",
-   "en": ""
+   "en": "I do have all of you, don't I?[n]"
   },
   {
    "id": "000bb4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "仲間がいる・・・[n]それだけでも勇気を持てるかもね。[n]",
-   "en": ""
+   "en": "I have friends beside me... Maybe that alone[n]is enough to give me courage.[n]"
   },
   {
    "id": "000bfd",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ありがとう、[c:610500]。[n]",
-   "en": ""
+   "en": "Thank you, [c:610500].[n]"
   },
   {
    "id": "000c29",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "・・・・・・・ごめんね。[n]",
-   "en": ""
+   "en": "...I'm sorry.[n]"
   },
   {
    "id": "000c59",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "こんな姿みせちゃって。[n]",
-   "en": ""
+   "en": "For letting you see me like this.[n]"
   },
   {
    "id": "000c87",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ガラじゃないわよね。[n]",
-   "en": ""
+   "en": "It isn't like me at all, is it?[n]"
   },
   {
    "id": "000cb3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "先に戻っていて、[c:610500]。[n]うん、大丈夫よ。[n]",
-   "en": ""
+   "en": "You go on back ahead of me,[n][c:610500]. Yes, I'll be all right.[n]"
   },
   {
    "id": "000cf4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ここで少し風を浴びていたら[n]いつものわたしに戻れると思うから。[n]",
-   "en": ""
+   "en": "If I stand here in the breeze for a bit, I think I[n]can go back to being my usual self.[n]"
   },
   {
    "id": "000d49",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "・・・・・・・ごめんね。[n]",
-   "en": ""
+   "en": "...I'm sorry.[n]"
   },
   {
    "id": "000d79",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "贅沢な話よね。[n]",
-   "en": ""
+   "en": "It's awfully spoiled of me, isn't it?[n]"
   },
   {
    "id": "000d9f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "自分で邪魔に思って離れていながら[n]そんなこと思うなんてね。[n]",
-   "en": ""
+   "en": "I'm the one who found them a bother and left,[n]and now here I am thinking like this.[n]"
   },
   {
    "id": "000df0",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それに、あなたの気持ちも考えて[n]なかった・・[n]",
-   "en": ""
+   "en": "And I didn't even stop to consider your[n]feelings...[n]"
   },
   {
    "id": "000e33",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ごめんね。[n]",
-   "en": ""
+   "en": "I'm sorry.[n]"
   }
  ]
 }

@@ -6,203 +6,203 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "だいじょうぶですわ。[n]退屈しないよう、遊んでさしあげます。[n]",
-   "en": ""
+   "en": "There is no need to worry. I shall play with[n]you, so that you do not get bored.[n]"
   },
   {
    "id": "00006b",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "あの石・・・結界の元でしょうかね？[n]",
-   "en": ""
+   "en": "That stone... Might it be the source of the[n]barrier?[n]"
   },
   {
    "id": "0000a5",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "えぇ、そうですわ。[n]",
-   "en": ""
+   "en": "Why, yes, it is.[n]"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "もちろん手出しは出来ませんけどね、[n]ほほほ。[n]",
-   "en": ""
+   "en": "Not that you can lay a finger on it, of course.[n]Hohoho.[n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふぅ、やっと広いところに出られたわ。[n]",
-   "en": ""
+   "en": "Whew. Finally, some open space.[n]"
   },
   {
    "id": "00014e",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "どうも悪いタイミング、いえ[n]良いタイミングだったみたいですよ。[n]",
-   "en": ""
+   "en": "We seem to have come at a bad time. Or[n]rather, a good one.[n]"
   },
   {
    "id": "0001a3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え、なに？[n]",
-   "en": ""
+   "en": "Huh? What?[n]"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "な、どうしてそんなところから？[n]",
-   "en": ""
+   "en": "Wh-What are you doing coming out of there?[n]"
   },
   {
    "id": "0001fb",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "複雑で迷っているうちに[n]気が付いたらここに出ていました。[n]",
-   "en": ""
+   "en": "It is such a maze that we lost our way, and[n]before we knew it, we had come out here.[n]"
   },
   {
    "id": "00024a",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "都合、わるかったですかね？[n]",
-   "en": ""
+   "en": "Is this an inconvenient moment?[n]"
   },
   {
    "id": "00027c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "こういうこともあろうかと思って[n]二手に分けていたの。[n]",
-   "en": ""
+   "en": "I had a feeling this might happen, so I split us[n]into two groups.[n]"
   },
   {
    "id": "0002c7",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "全ては、計算済みのことよ！[n]",
-   "en": ""
+   "en": "Everything is going exactly as I calculated![n]"
   },
   {
    "id": "0002f9",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "すばらしいです、総代。[n]",
-   "en": ""
+   "en": "Magnificent, President.[n]"
   },
   {
    "id": "000327",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "さすがは１０年に１度の逸材と[n]言われた・・・[n]",
-   "en": ""
+   "en": "That is the talent they say comes but once in[n]ten years for you...[n]"
   },
   {
    "id": "00036a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "や、やめて・・・桔梗。[n]実はそこまでは考えてなかったの。[n]",
-   "en": ""
+   "en": "S-Stop it... Kikyou. To tell the truth, I hadn't[n]thought that far ahead.[n]"
   },
   {
    "id": "0003b9",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "まぁ、いいわ。[n]どうせここまでなんですから。[n]",
-   "en": ""
+   "en": "Well, no matter. This is as far as you go in[n]any case.[n]"
   },
   {
    "id": "0003fc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ちょ、ちょっと！[n]さっき邪魔しないって言ったわよ。[n]",
-   "en": ""
+   "en": "W-Wait just a moment! You said you would[n]not get in our way![n]"
   },
   {
    "id": "000445",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "あら、そうだったかしら？[n]",
-   "en": ""
+   "en": "Oh my, did I?[n]"
   },
   {
    "id": "000475",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "やっぱりムカつく女だわ。[n]",
-   "en": ""
+   "en": "I knew it. That woman is infuriating.[n]"
   },
   {
    "id": "0004a5",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "と、とにかく、結界を作り出している[n]石を優先して破壊しましょう。[n]",
-   "en": ""
+   "en": "A-Anyway, let's concentrate on destroying[n]the stones that are creating the barrier.[n]"
   },
   {
    "id": "0004fc",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "結界が外れれば合流して敵を殲滅[n]できます。[n]",
-   "en": ""
+   "en": "Once the barrier is down, we can join forces[n]and wipe out the enemy.[n]"
   },
   {
    "id": "00053d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょ、ちょっと何だ？[n]",
-   "en": ""
+   "en": "Whoa, whoa, what's going on?[n]"
   },
   {
    "id": "000569",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "地震？[n]いや、なんだか地響きみたいですね。[n]",
-   "en": ""
+   "en": "An earthquake? No, it's more like a rumbling[n]in the ground.[n]"
   },
   {
    "id": "0005aa",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おい、若林。これはアレか？[n]六年前のあの時に、お前らが使って[n]",
-   "en": ""
+   "en": "Hey, Wakabayashi. Is this that thing? The one[n]you people used back then, six years ago,[n]"
   },
   {
    "id": "0005fd",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ここいらを焼き払った[n]『[r:2:しゅしゃ]朱砂の[r:4:えんばくれんさ]焔爆連鎖』というヤツか？[n]",
-   "en": ""
+   "en": "when you burned this whole area to the[n]ground? The \"cinnabar flame-burst chain\"?[n]"
   },
   {
    "id": "00066e",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いえ、それほどの量の朱砂はまだ[n]蓄積されていないはずです。[n]",
-   "en": ""
+   "en": "No, there shouldn't be nearly enough[n]cinnabar built up for that yet.[n]"
   },
   {
    "id": "0006bf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんだか、悲鳴みたいにも聞こえる。[n]イヤな感じ。[n]",
-   "en": ""
+   "en": "It almost sounds like screaming. I don't like[n]it.[n]"
   },
   {
    "id": "000706",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "どちらにしても、ここも天照郷も[n]あまり時間がないみたいね。[n]",
-   "en": ""
+   "en": "Either way, it seems neither this place nor[n]Tenshou Village has much time left.[n]"
   },
   {
    "id": "000757",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "急ぎましょう。[n]",
-   "en": ""
+   "en": "Let us hurry.[n]"
   }
  ]
 }

@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだお前ら、[n]３人がかりで突っ込みやがって。[n]",
-   "en": "What's with you guys? Three against one,[n]c'mon![n]"
+   "en": "What's with you guys? Did all three of you[n]have to jump on me for it!?[n]"
   },
   {
    "id": "0002a7",
@@ -174,7 +174,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかりたくないわよ、そんなの。[n]",
-   "en": "Who'd want to get that?[n]"
+   "en": "I don't want to get it.[n]"
   },
   {
    "id": "0005b9",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかりたくないわよ、そんなの。[n]",
-   "en": "Who'd want to get that?[n]"
+   "en": "I don't want to get it.[n]"
   },
   {
    "id": "00070b",
@@ -258,7 +258,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかりたくないわよ、そんなの。[n]",
-   "en": "Who'd want to get that?[n]"
+   "en": "I don't want to get it.[n]"
   },
   {
    "id": "00085d",
@@ -300,7 +300,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わかりたくないわよ、そんなの。[n]",
-   "en": "Who'd want to get that?[n]"
+   "en": "I don't want to get it.[n]"
   },
   {
    "id": "0009a0",

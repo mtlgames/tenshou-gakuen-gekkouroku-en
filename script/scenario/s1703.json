@@ -6,77 +6,77 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "また天魔が出たって？[n]",
-   "en": ""
+   "en": "The tenma are back?[n]"
   },
   {
    "id": "000046",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、でも今度はさっきまでのような[n]周囲からじゃなくて、[n]",
-   "en": ""
+   "en": "Yes, but this time they aren't coming from all[n]sides as they were before.[n]"
   },
   {
    "id": "000095",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "正門側に大量に集結しているらしい。[n]",
-   "en": ""
+   "en": "They're said to be massing in great numbers[n]at the main gate.[n]"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "走り回らないですむ分、楽かしらね。[n]",
-   "en": ""
+   "en": "Guess it's easier if we don't have to run all[n]over the place.[n]"
   },
   {
    "id": "000109",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "準備はいいか？休養は十分か？[n]相手が正面から来るっていうなら、[n]",
-   "en": ""
+   "en": "Everybody ready? Had enough rest? If they're[n]going to come right in through the front[n]door...[n]"
   },
   {
    "id": "00015e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "こっちもそれなりのもてなしをして[n]やろうじゃないか。[n]",
-   "en": ""
+   "en": "...then let's give them a proper welcome.[n]"
   },
   {
    "id": "0001a9",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "月詠学院退魔班なりのやり方でな。[n]",
-   "en": ""
+   "en": "Tsukuyomi Academy Exorcism Squad style.[n]"
   },
   {
    "id": "0001e1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "オー！！[n]ほら、夕ちゃんも、昴生ちゃんも。[n]",
-   "en": ""
+   "en": "Yeaaah!! C'mon, you too, Yuu-chan! And you,[n]Kousei-chan![n]"
   },
   {
    "id": "000222",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "オーー！？[n]",
-   "en": ""
+   "en": "Y-Yeaaah!?[n]"
   },
   {
    "id": "000244",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おーー・・・？？[n]",
-   "en": ""
+   "en": "Yeah...??[n]"
   },
   {
    "id": "00026c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふふ。[n]それじゃ、行きましょうか。[n]",
-   "en": ""
+   "en": "Fufufu. Well then, shall we go?[n]"
   },
   {
    "id": "000317",
@@ -88,7 +88,7 @@
    "id": "00058c",
    "kind": "caption",
    "jp": "グラウンド",
-   "en": ""
+   "en": "Sports Field"
   }
  ]
 }

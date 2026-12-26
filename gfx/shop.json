@@ -1,0 +1,35 @@
+{
+  "styles": {
+    "button": {"size": 19, "color": [235, 238, 255], "outline": [7, 14, 35, 2], "narrow": 0.7},
+    "yellow": {"size": 16, "color": [254, 254, 176], "outline": [0, 0, 0, 2], "narrow": 0.7},
+    "pink": {"size": 16, "color": [254, 187, 188], "outline": [0, 0, 0, 2], "narrow": 0.7},
+    "hint": {"font": "BarlowCondensed-Bold.ttf", "size": 18, "color": [225, 225, 225], "align": "left"}
+  },
+  "pictures": {
+    "2903": [{"stretch": [18, 6, 100, 36], "column": 16}, {"text": "Quantity", "box": [14, 6, 92, 36], "style": "button", "size": 22, "align": "left"}],
+    "2904": [{"stretch": [11, 3, 58, 26], "column": 10}, {"text": "Equip", "box": [6, 3, 68, 26], "style": "button"}],
+    "2905": [{"stretch": [11, 3, 58, 26], "column": 10}, {"text": "Buy", "box": [6, 3, 68, 26], "style": "button"}],
+    "2906": [{"stretch": [11, 3, 58, 26], "column": 10}, {"text": "Sell", "box": [6, 3, 68, 26], "style": "button"}],
+    "2907": [{"stretch": [11, 3, 58, 26], "column": 10}, {"text": "Exchange", "box": [6, 3, 68, 26], "style": "button", "size": 17}],
+    "2908": [{"stretch": [11, 3, 58, 26], "column": 10}, {"text": "Quit", "box": [6, 3, 68, 26], "style": "button"}],
+    "2911": [{"stretch": [8, 3, 64, 26], "column": 7}, {"text": "Selected", "box": [5, 3, 70, 26], "style": "button", "size": 18}],
+    "2913": [{"replace": "Total", "box": [0, 0, 48, 24], "style": "yellow"}],
+    "2914": [{"replace": "Balance", "box": [0, 0, 48, 24], "style": "pink"}],
+    "2916": [{"replace": "Items", "box": [0, 0, 48, 24], "style": "yellow"}],
+    "2917": [{"replace": "Left", "box": [0, 0, 48, 24], "style": "pink"}],
+    "2918": [
+      {"fill": [356, 12, 140, 24], "color": [0, 0, 0]},
+      {"text": "Cancel Equip", "box": [360, 12, 136, 24], "style": "hint"},
+      {"fill": [568, 12, 68, 24], "color": [0, 0, 0]},
+      {"text": "Buy", "box": [588, 12, 46, 24], "style": "hint"},
+      {"fill": [356, 52, 140, 24], "color": [0, 0, 0]},
+      {"text": "Cancel Item", "box": [360, 52, 136, 24], "style": "hint"},
+      {"fill": [568, 52, 68, 24], "color": [0, 0, 0]},
+      {"text": "Buy", "box": [588, 52, 46, 24], "style": "hint"},
+      {"fill": [356, 92, 140, 24], "color": [0, 0, 0]},
+      {"text": "Cancel Sale", "box": [360, 92, 136, 24], "style": "hint"},
+      {"fill": [568, 92, 68, 24], "color": [0, 0, 0]},
+      {"text": "Sell", "box": [588, 92, 46, 24], "style": "hint"}
+    ]
+  }
+}

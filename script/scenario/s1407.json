@@ -6,336 +6,336 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "この感覚は・・・[n]",
-   "en": ""
+   "en": "This feeling...[n]"
   },
   {
    "id": "000042",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "羅生が敗れたか。[n]ヒトもあなどれぬもののようだな。[n]",
-   "en": ""
+   "en": "So Rashou has fallen. Humans, it seems, are[n]not to be taken lightly.[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "ならば・・・・[n]",
-   "en": ""
+   "en": "In that case...[n]"
   },
   {
    "id": "0000b1",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "それは困るな。[n]まだ、時期が早すぎるんでね。[n]",
-   "en": ""
+   "en": "I can't have you doing that. It's still too early,[n]you see.[n]"
   },
   {
    "id": "0000f4",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "何者だ？[n]",
-   "en": ""
+   "en": "Who goes there?[n]"
   },
   {
    "id": "000114",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "敵でも、味方でもないんだが[n]今のところは敵になる。[n]",
-   "en": ""
+   "en": "Neither an enemy nor an ally. For the[n]moment, though, I'll be an enemy.[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "我を一人で止めると申すか？[n]",
-   "en": ""
+   "en": "You alone would presume to stop me?[n]"
   },
   {
    "id": "00018f",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれ一人では荷が重いが、[n]今日は一人じゃないんでね。[n]",
-   "en": ""
+   "en": "Alone, it would be more than I could handle.[n]But today I'm not alone.[n]"
   },
   {
    "id": "0001da",
    "kind": "dlg",
    "speaker": "man",
    "jp": "それは困るな。[n]まだ、時期が早すぎるんでね。[n]",
-   "en": ""
+   "en": "I can't have you doing that. It's still too early,[n]you see.[n]"
   },
   {
    "id": "00021d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ハァハァハァハァハァハァ・・・[n]もう限界じゃあ。[n]",
-   "en": ""
+   "en": "Hah, hah, hah, hah... I've not an ounce of[n]strength left in me.[n]"
   },
   {
    "id": "000264",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "宝蔵院先輩、もう[r:1:とし]年なんじゃないの？[n]",
-   "en": ""
+   "en": "Houzouin-senpai, sure you're not just getting[n]old?[n]"
   },
   {
    "id": "0002a9",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あれ、でもなんだか次が見あたらない。[n]",
-   "en": ""
+   "en": "Huh? Wait, I don't see any more of 'em.[n]"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "天魔が、退いていく・・・[n]",
-   "en": ""
+   "en": "The tenma are withdrawing...[n]"
   },
   {
    "id": "000315",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ほう、これは。[n]",
-   "en": ""
+   "en": "Well, well. What have we here?[n]"
   },
   {
    "id": "00033b",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "天魔の圧力が急激に弱まっています。[n]",
-   "en": ""
+   "en": "The pressure from the tenma is weakening[n]rapidly.[n]"
   },
   {
    "id": "000375",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "執行部の面々が作戦に成功したので[n]しょうか？[n]",
-   "en": ""
+   "en": "Could it be that the Committee has succeeded[n]in its mission?[n]"
   },
   {
    "id": "0003b8",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "なんにしろ、助かったわい。[n]",
-   "en": ""
+   "en": "Be that as it may, we are saved.[n]"
   },
   {
    "id": "0003ea",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "夕の最低限の手当は済ませましたが、[n]",
-   "en": ""
+   "en": "I've given Yuu the bare minimum of first aid,[n]"
   },
   {
    "id": "000424",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "早く天照郷に戻して、[n]治療をしたほうがいいと思います。[n]",
-   "en": ""
+   "en": "but I think we should get her back to Tenshou[n]Village for proper treatment, and soon.[n]"
   },
   {
    "id": "000471",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そうか。[n]じゃあ、操は夕を連れて・・・[n]",
-   "en": ""
+   "en": "Got it. Then Misao, you take Yuu and...[n]"
   },
   {
    "id": "0004ae",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "きゃあ！[n]",
-   "en": ""
+   "en": "Eeek![n]"
   },
   {
    "id": "0004ce",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こ、これは、さっきより大きいな。[n]",
-   "en": ""
+   "en": "Th-This one is bigger than the last.[n]"
   },
   {
    "id": "000506",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "みんな大丈夫？[n]",
-   "en": ""
+   "en": "Is everyone okay?[n]"
   },
   {
    "id": "00052c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "京羅樹だ。[n]",
-   "en": ""
+   "en": "Kyouragi here.[n]"
   },
   {
    "id": "00054e",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おう、みんな無事か？[n]すぐにそこを出るんや。[n]",
-   "en": ""
+   "en": "Hey, y'all in one piece? Get on outta there,[n]right now.[n]"
   },
   {
    "id": "000591",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "でも、まだ鬼王がもう一人残っています。[n]",
-   "en": ""
+   "en": "But there is still one Demon King left.[n]"
   },
   {
    "id": "0005cf",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "天照郷の方はすでに天魔の姿は[n]消えたんや。[n]",
-   "en": ""
+   "en": "Up here in Tenshou Village, the tenma have[n]already gone and vanished.[n]"
   },
   {
    "id": "000610",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "結奈はんが、天魔の気配を探ったが[n]すでに近くにはおらへん。[n]",
-   "en": ""
+   "en": "Yuina-han went feelin' around for tenma, but[n]there ain't a one left anywhere near.[n]"
   },
   {
    "id": "000661",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それよりも、そこでの戦闘の影響で[n]洞窟の構造がもろくなっているらしい[n]",
-   "en": ""
+   "en": "Bigger problem is, all that fightin' down[n]there's gone and left the cave mighty shaky.[n]"
   },
   {
    "id": "0006bc",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "早く脱出するんや。[n]",
-   "en": ""
+   "en": "Hurry up and get yourselves out.[n]"
   },
   {
    "id": "0006e6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "確かに、さっきまで張りつめていた[n]天魔の気配を今は感じない。[n]",
-   "en": ""
+   "en": "It's true. The air was thick with tenma until[n]just now, and I don't feel them anymore.[n]"
   },
   {
    "id": "000739",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "何かあったのでしょうか？[n]とにかく、夕さんのこともあります。[n]",
-   "en": ""
+   "en": "I wonder if something happened. In any case,[n]there's Yuu-san to think of.[n]"
   },
   {
    "id": "00078c",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "戻って様子を見ましょう。[n]",
-   "en": ""
+   "en": "Let's go back and see how things stand.[n]"
   },
   {
    "id": "0007bc",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "急いだ方がいいかも。[n]",
-   "en": ""
+   "en": "It may be wise to make haste.[n]"
   },
   {
    "id": "0007e8",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そのようだな。[n]",
-   "en": ""
+   "en": "Looks that way.[n]"
   },
   {
    "id": "00080e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "脱出ルートの偵察に行きます！[n]",
-   "en": ""
+   "en": "I'll go scout out an escape route![n]"
   },
   {
    "id": "000842",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕の様子は？[n]",
-   "en": ""
+   "en": "How's Yuu doing?[n]"
   },
   {
    "id": "000866",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大丈夫。[n]今は眠ってるけど安定してきたわ。[n]",
-   "en": ""
+   "en": "She's all right. She's asleep now, but she's[n]stabilizing.[n]"
   },
   {
    "id": "0008a7",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしも、ちょっと気を使いすぎたんで[n]天照郷の方に代わってもらったの。[n]",
-   "en": ""
+   "en": "I overdid it a bit with my own energy, so I had[n]someone from Tenshou take over for me.[n]"
   },
   {
    "id": "000904",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "少し眠りたいわね。[n]",
-   "en": ""
+   "en": "I would love a little sleep.[n]"
   },
   {
    "id": "00092e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光もくたくた・・・・[n]",
-   "en": ""
+   "en": "Hikaru's all pooped out too...[n]"
   },
   {
    "id": "00095a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ヘリコプターが落っこちそうになったり、[n]なんか、いろいろあった一日だったよ。[n]",
-   "en": ""
+   "en": "The helicopter almost fell out of the sky, and,[n]like, sooo much happened today![n]"
   },
   {
    "id": "0009bd",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "部屋を用意します。[n]",
-   "en": ""
+   "en": "I'll have rooms prepared for you.[n]"
   },
   {
    "id": "0009e7",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "街中の方も平静を取り戻してますから[n]そちらへ行かれてもいいかと。[n]",
-   "en": ""
+   "en": "Things have calmed down in town as well, so[n]you might care to go there instead.[n]"
   },
   {
    "id": "000a3e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、なんだか安心したら[n]僕もおなかが空いてきたよ。[n]",
-   "en": ""
+   "en": "Ah, now that I can breathe easy, I find I am[n]getting hungry as well.[n]"
   },
   {
    "id": "000a89",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "よかったら良いお店を紹介しますよ。[n]",
-   "en": ""
+   "en": "If you'd like, I can show you a really good[n]place![n]"
   },
   {
    "id": "000ac3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光も行くー！[n]",
-   "en": ""
+   "en": "Hikaru's coming toooo![n]"
   },
   {
    "id": "000ae7",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、行ってこい。[n]事後処理は大人の仕事だ。[n]",
-   "en": ""
+   "en": "Sure, go on, all of you. Cleaning up afterward[n]is a job for the grown-ups.[n]"
   },
   {
    "id": "000c23",
@@ -353,7 +353,7 @@
    "id": "000e6d",
    "kind": "place",
    "jp": "青龍門",
-   "en": ""
+   "en": "Seiryuu Gate"
   },
   {
    "id": "00118c",

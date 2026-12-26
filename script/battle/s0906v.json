@@ -6,35 +6,35 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "これって？[n]",
-   "en": ""
+   "en": "What is this?[n]"
   },
   {
    "id": "00003c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どうも入り口を塞いでいるようですね。[n]中に入ってもらいたくはないと。[n]",
-   "en": ""
+   "en": "They appear to be blocking the entrance. I[n]take it they would rather we didn't come in.[n]"
   },
   {
    "id": "000097",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なあに、ぶち壊して通る。[n]小細工よりは正面突破。[n]",
-   "en": ""
+   "en": "No biggie, we'll just smash our way through![n]Forget fancy tricks, go right in the front![n]"
   },
   {
    "id": "0000de",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんたのオツムから、高尚な作戦が[n]出てくることは期待してないけどね。[n]",
-   "en": ""
+   "en": "Not that I ever expected a brilliant strategy to[n]come out of that head of yours.[n]"
   },
   {
    "id": "000139",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "出迎えも来たぞ。[n]",
-   "en": ""
+   "en": "Here comes the welcome party.[n]"
   }
  ]
 }

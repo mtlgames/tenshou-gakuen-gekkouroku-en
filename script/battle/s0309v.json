@@ -6,63 +6,63 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだ？[n]",
-   "en": ""
+   "en": "What is it?[n]"
   },
   {
    "id": "00003a",
    "kind": "dlg",
    "speaker": "ten",
    "jp": "タ・・・・タス・・・・タスケテ・・・[n]",
-   "en": ""
+   "en": "H... Hel... Help... me...[n]"
   },
   {
    "id": "000076",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "しゃべった？[n]",
-   "en": ""
+   "en": "Did it just talk?[n]"
   },
   {
    "id": "00009a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんなばかな！[n]",
-   "en": ""
+   "en": "That's absurd![n]"
   },
   {
    "id": "0000c0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この前の天魔みたいに、人間の声を[n]マネているだけじゃないのか？[n]",
-   "en": ""
+   "en": "Isn't it merely imitating a human voice, like[n]that tenma the other day?[n]"
   },
   {
    "id": "000115",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、トドメを！[n]",
-   "en": ""
+   "en": "[c:610200], finish it off![n]"
   },
   {
    "id": "00013c",
    "kind": "dlg",
    "speaker": "ten",
    "jp": "タスケ・・・・[n]",
-   "en": ""
+   "en": "Help...[n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん、逃がしたか。[n]",
-   "en": ""
+   "en": "Hmph. It got away.[n]"
   },
   {
    "id": "00018c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "昴生！[n]",
-   "en": ""
+   "en": "Kousei![n]"
   }
  ]
 }

@@ -6,49 +6,49 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ、[c:610f00]、[n]忘れ物？[n]",
-   "en": ""
+   "en": "Huh? [c:610f00], did you forget[n]something?[n]"
   },
   {
    "id": "000049",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ＳＧコースの人達は[n]ＢＩＴルームに行ったみたいだよ？[n]",
-   "en": ""
+   "en": "I think everybody in the SG course already[n]went to the BIT Room, you know?[n]"
   },
   {
    "id": "000094",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "行かなくていいの？[n]",
-   "en": ""
+   "en": "Don't you have to go?[n]"
   },
   {
    "id": "0000be",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、カリキュラム、[n]頑張ってね。[n]",
-   "en": ""
+   "en": "Mm-hmm. Good luck with your curriculum.[n]"
   },
   {
    "id": "0000f7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]。[n]ちょっといいかな？[n]",
-   "en": ""
+   "en": "Oh, [c:610f00]. Do you have a[n]second?[n]"
   },
   {
    "id": "00012e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、[n]今日の放課後、あいてる？[n]",
-   "en": ""
+   "en": "Um, are you free after school today?[n]"
   },
   {
    "id": "000165",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もしヒマだったら、[n]渋谷で買い物しない？[n]",
-   "en": ""
+   "en": "If you're not busy, do you want to go shopping[n]in Shibuya?[n]"
   },
   {
    "id": "0001a2",
@@ -62,56 +62,56 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、じゃあ、わたし、[n]先に行ってるから。[n]",
-   "en": ""
+   "en": "Okay! Then I'll go on ahead.[n]"
   },
   {
    "id": "000205",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、ＳＧコースが終わったら、[n]渋谷に来てよ。[n]",
-   "en": ""
+   "en": "Mm-hmm, just come to Shibuya once your SG[n]course is done.[n]"
   },
   {
    "id": "00024a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "待ってるからね。[n]絶対来てね。[n]",
-   "en": ""
+   "en": "I'll be waiting for you. You'd better come,[n]okay?[n]"
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ・・・そう。[n]",
-   "en": ""
+   "en": "Oh... Okay.[n]"
   },
   {
    "id": "0002a5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・残念だな。[n]でも仕方ないか。[n]",
-   "en": ""
+   "en": "...That's too bad. But I guess there's no[n]helping it.[n]"
   },
   {
    "id": "0002de",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "忙しそうだもんね。[n]",
-   "en": ""
+   "en": "You do seem pretty busy.[n]"
   },
   {
    "id": "000308",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ううん、気にしてないから。[n]",
-   "en": ""
+   "en": "No, no, don't worry about it.[n]"
   },
   {
    "id": "00033a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "またヒマなときに遊んでね。[n]うん、それじゃあ。[n]",
-   "en": ""
+   "en": "Let's hang out some other time, when you're[n]free. Okay, see you.[n]"
   },
   {
    "id": "000398",
@@ -129,7 +129,7 @@
    "id": "0004e8",
    "kind": "choice",
    "jp": "イヤ。",
-   "en": ""
+   "en": "No."
   }
  ]
 }

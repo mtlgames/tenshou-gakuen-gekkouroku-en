@@ -6,42 +6,42 @@
    "kind": "dlg",
    "speaker": "wom",
    "jp": "あれっ！？[n]あれれっ！？[n]",
-   "en": ""
+   "en": "Huh!? Huh, huh, huuuh!?[n]"
   },
   {
    "id": "000049",
    "kind": "dlg",
    "speaker": "wom",
    "jp": "にゃははははっ！[n]やっぱり[c:600100]くんだっ。[n]",
-   "en": ""
+   "en": "Nyahahahaha! It IS [c:600100]-kun![n]"
   },
   {
    "id": "00008a",
    "kind": "dlg",
    "speaker": "wom",
    "jp": "わーーい、[n][c:600100]くんだ。[n]",
-   "en": ""
+   "en": "Yaaaay, it's [c:600100]-kun![n]"
   },
   {
    "id": "0000bb",
    "kind": "dlg",
    "speaker": "wom",
    "jp": "なーーにーー、そのかお。[n]",
-   "en": ""
+   "en": "Whaaat? What's that faaace?[n]"
   },
   {
    "id": "0000eb",
    "kind": "dlg",
    "speaker": "wom",
    "jp": "ぶーーーっ。[n]おぼえてないの？[n]",
-   "en": ""
+   "en": "Booooo! Don't you remember?[n]"
   },
   {
    "id": "000120",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴だよっ。[r:4:さなだことね]真田琴音！[n]",
-   "en": ""
+   "en": "It's Koto! Kotone Sanada![n]"
   },
   {
    "id": "00015f",
@@ -55,21 +55,21 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "こっちで天照の人に会うのって[n]久しぶりー[n]",
-   "en": ""
+   "en": "Koto hasn't seen anybody from Tenshou here[n]in aaages![n]"
   },
   {
    "id": "0001df",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "にゃはぁ！[n]",
-   "en": ""
+   "en": "Nyahaaa![n]"
   },
   {
    "id": "000201",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴も[c:600100]くんのこと[n]あいしてるよっ。[n]",
-   "en": ""
+   "en": "Koto loooves you too, [c:600100]-kun![n]"
   },
   {
    "id": "00023e",
@@ -97,28 +97,28 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "[c:600100]くんに会えて[n]うれしいよっ。[n]",
-   "en": ""
+   "en": "Koto's so happy to see [c:600100]-kun![n]"
   },
   {
    "id": "00030d",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "おぼえてるよねっ！[n]",
-   "en": ""
+   "en": "You do remember, right![n]"
   },
   {
    "id": "000337",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "そうだよねっ！[n]",
-   "en": ""
+   "en": "Course you do![n]"
   },
   {
    "id": "00035d",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴と[c:600100]くんは[n]おともだちだよね！[n]",
-   "en": ""
+   "en": "'Cause Koto and [c:600100]-kun are[n]friends![n]"
   },
   {
    "id": "000398",
@@ -132,14 +132,14 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わーーい、おこったっ！[n][c:600100]くんがおこった！[n]",
-   "en": ""
+   "en": "Yaaaay, he got mad! [c:600100]-kun got[n]mad![n]"
   },
   {
    "id": "000403",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "にゃははっ！[n][c:600100]くんがきどってる。[n]",
-   "en": ""
+   "en": "Nyahaha! [c:600100]-kun's acting all[n]cool![n]"
   },
   {
    "id": "000440",
@@ -153,14 +153,14 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "てれるなよっ！[n]ぐりぐりぐりっ。[n]",
-   "en": ""
+   "en": "Don't be shy! Noogie, noogie, noogie![n]"
   },
   {
    "id": "0004a9",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "わーーい、[c:600100]くんが[n]おちこんだっ。[n]",
-   "en": ""
+   "en": "Yaaaay, [c:600100]-kun got all mopey![n]"
   },
   {
    "id": "0004e6",
@@ -174,14 +174,14 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "てれるなよっ！[n]ぐりぐりぐりっ。[n]",
-   "en": ""
+   "en": "Don't be shy! Noogie, noogie, noogie![n]"
   },
   {
    "id": "00054f",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "なーにー、そのかおーー？[n]",
-   "en": ""
+   "en": "Heeey, what's that faaaace??[n]"
   },
   {
    "id": "00057f",
@@ -195,14 +195,14 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "てれるなよっ！[n]ぐりぐりぐりっ！[n]",
-   "en": ""
+   "en": "Don't be shy! Noogie, noogie, noogie!![n]"
   },
   {
    "id": "0005e8",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴ね[n]だいがくせいになったの！[n]",
-   "en": ""
+   "en": "Guess what! Koto's a college student now![n]"
   },
   {
    "id": "00061d",
@@ -216,7 +216,7 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "[c:600100]くんも[n]とうきょうにいるんだね！[n]",
-   "en": ""
+   "en": "And [c:600100]-kun's in Tokyo too![n]"
   },
   {
    "id": "000689",
@@ -230,392 +230,392 @@
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うん、これからいっつも[n]",
-   "en": ""
+   "en": "Yup! From now on, aaall the time,[n]"
   },
   {
    "id": "0006db",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "いっしょにあそべるねっ！[n]",
-   "en": ""
+   "en": "we can play together![n]"
   },
   {
    "id": "00070b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、あのさ、琴姉ちゃん。[n]一応、おれもいるんで・・[n]",
-   "en": ""
+   "en": "U-Uh, hey, Koto-neechan? I'm kinda here too,[n]y'know...[n]"
   },
   {
    "id": "000754",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "000770",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "・・・あーーーーーっ！！[n]",
-   "en": ""
+   "en": "...Aaaaaaaah!![n]"
   },
   {
    "id": "0007a0",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "亮くん！？[n]亮くんだ。[n]",
-   "en": ""
+   "en": "Ryou-kun!? It's Ryou-kun![n]"
   },
   {
    "id": "0007cd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、はじめまして、[n]館脇道文です・・[n]",
-   "en": ""
+   "en": "U-Um, how do you do? I'm Michifumi[n]Tatewaki...[n]"
   },
   {
    "id": "00080e",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "はじめましてーーーーっ！！[n]琴なのだーーーーっ！！[n]",
-   "en": ""
+   "en": "How do you dooooo!! Koto is Kotoooo!![n]"
   },
   {
    "id": "000857",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "あっ！！[n]",
-   "en": ""
+   "en": "Ah!![n]"
   },
   {
    "id": "000877",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "[c:600100]くん[n]はっけーーーんっ！！[n]",
-   "en": ""
+   "en": "Koto spotteeeed [c:600100]-kun!![n]"
   },
   {
    "id": "0008ab",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "なにしてんの？？？[n]",
-   "en": ""
+   "en": "Whatcha doing???[n]"
   },
   {
    "id": "0008d5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おぉい、琴姉ちゃん！！[n]",
-   "en": ""
+   "en": "H-Heeey, Koto-neechan!![n]"
   },
   {
    "id": "000907",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だ、誰・・・？[n]",
-   "en": ""
+   "en": "Wh-Who is this...?[n]"
   },
   {
    "id": "00092d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、そうか、道文は初対面だな。[n]",
-   "en": ""
+   "en": "Oh, right, you've never met her, Michifumi.[n]"
   },
   {
    "id": "000963",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "えぇっと、こちら、真田琴音さん。[n]おれらの天照郷での先輩。[n]",
-   "en": ""
+   "en": "Uhhh, this is Kotone Sanada-san. She was our[n]senpai back in Tenshou Village.[n]"
   },
   {
    "id": "0009b4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、はじめまして、[n]館脇道文です・・[n]",
-   "en": ""
+   "en": "U-Um, how do you do? I'm Michifumi[n]Tatewaki...[n]"
   },
   {
    "id": "0009f5",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "はじめましてーーーーっ！！[n]琴なのだーーーーっ！！[n]",
-   "en": ""
+   "en": "How do you dooooo!! Koto is Kotoooo!![n]"
   },
   {
    "id": "000a3e",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴はねえ、[n]",
-   "en": ""
+   "en": "You know whaaat?[n]"
   },
   {
    "id": "000a60",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "[c:600100]くんと一緒に[n]水族館に行きたいのだっ。[n]",
-   "en": ""
+   "en": "Koto wants to go to the aquarium with[n][c:600100]-kun![n]"
   },
   {
    "id": "000aa0",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "だから、亮くんも道文くんも[n]一緒に行くのだっ。[n]",
-   "en": ""
+   "en": "So Ryou-kun and Michifumi-kun are coming[n]with us![n]"
   },
   {
    "id": "000ae5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・これは、おれらに拒否権は[n]ないような・・・[n]",
-   "en": ""
+   "en": "...Something tells me we don't get a say in[n]this...[n]"
   },
   {
    "id": "000b2a",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "よーーし、[n]行くぞーーっ。[n]",
-   "en": ""
+   "en": "Okaaay, let's gooo![n]"
   },
   {
    "id": "000b5b",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "おさかな、[n]いーーっぱい！！[n]",
-   "en": ""
+   "en": "Fishies! Sooo many fishies!![n]"
   },
   {
    "id": "000b8e",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "みんなおいしそうなのだっ。[n]",
-   "en": ""
+   "en": "They all look yummy![n]"
   },
   {
    "id": "000bc0",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "あ、タコはっけーん！！[n]たこ焼きにしたいのだっ！[n]",
-   "en": ""
+   "en": "Ooh, Koto spotted an octopuuus!! Koto wants[n]to make octopus balls![n]"
   },
   {
    "id": "000c07",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うわ、イカはっけーーん！！[n]焼きイカ食べたいのだーっ。[n]",
-   "en": ""
+   "en": "Wooow, Koto spotted a squiiid!! Koto wants[n]to eat grilled squiiid![n]"
   },
   {
    "id": "000c54",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの、一応、ここにいるの[n]観賞用の魚なんですけど・・[n]",
-   "en": ""
+   "en": "Um, strictly speaking, the fish here are meant[n]for looking at...[n]"
   },
   {
    "id": "000c9f",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "おーわー、[n]イルカはっけーーん！[n]",
-   "en": ""
+   "en": "Whoooa, Koto spotted a dolphiiin![n]"
   },
   {
    "id": "000cd6",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "ねぇねぇ[c:600100]くん、[n]",
-   "en": ""
+   "en": "Hey, hey, [c:600100]-kun![n]"
   },
   {
    "id": "000d02",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "イルカってどうやって[n]食べるのーーーーー？？？[n]",
-   "en": ""
+   "en": "How do you eat a dolphiiiiin???[n]"
   },
   {
    "id": "000d45",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "えーーーーーーっ！？[n]",
-   "en": ""
+   "en": "Whaaaaaat!?[n]"
   },
   {
    "id": "000d71",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "食べちゃダメなのかーっ。[n]",
-   "en": ""
+   "en": "You're not allowed to eat iiit?[n]"
   },
   {
    "id": "000da1",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "そうかあ、そうなんだあ、[n]ふーーーん・・[n]",
-   "en": ""
+   "en": "Ohhh, so that's how it is. Hmmmmm...[n]"
   },
   {
    "id": "000de0",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うん！[n]",
-   "en": ""
+   "en": "Yup![n]"
   },
   {
    "id": "000dfe",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴、また一つかしこくなったよ！[n]ありがとう[c:600100]くん！！[n]",
-   "en": ""
+   "en": "Koto got a little bit smarter again! Thank you,[n][c:600100]-kun!![n]"
   },
   {
    "id": "000e4d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "すごい・・！[n]",
-   "en": ""
+   "en": "Incredible...![n]"
   },
   {
    "id": "000e71",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "レベルが違いすぎて[n]突っ込みどころが見つからない・・！[n]",
-   "en": ""
+   "en": "She's on such a different level that I can't find[n]a place to start correcting her...![n]"
   },
   {
    "id": "000ebe",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "あぁ、楽しいなーっ！！[n]",
-   "en": ""
+   "en": "Aaah, this is so much fuuun!![n]"
   },
   {
    "id": "000eec",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "もっともっと[c:600100]くんと[n]遊びたいのだーーーっ。[n]",
-   "en": ""
+   "en": "Koto wants to play with [c:600100]-kun[n]more and mooooore![n]"
   },
   {
    "id": "000f33",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "なにーーーーーっ。[n]頭から丸かじりするのかーーっ。[n]",
-   "en": ""
+   "en": "Whaaaaaat!? You chomp it whole, from the[n]head dowwwn!?[n]"
   },
   {
    "id": "000f7c",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "すごいなあ・・[n]",
-   "en": ""
+   "en": "Wooow...[n]"
   },
   {
    "id": "000fa2",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴、ちょっと無理かもしれないよ。[n]お手本見せて、[c:600100]くん！！[n]",
-   "en": ""
+   "en": "Koto's not sure she can do that. Show Koto[n]how it's done, [c:600100]-kun!![n]"
   },
   {
    "id": "000ff7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、あの、すみません、[n]もちろん冗談ですから・・[n]",
-   "en": ""
+   "en": "U-Um, excuse me, he is joking, of course...[n]"
   },
   {
    "id": "00103e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "イルカは一般的に、[n]食用目的に捕獲されていません。[n]",
-   "en": ""
+   "en": "Dolphins are not generally caught for the[n]purpose of human consumption.[n]"
   },
   {
    "id": "001087",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "あう？[n]",
-   "en": ""
+   "en": "Awoo?[n]"
   },
   {
    "id": "0010a5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、えぇっと、つまり・・[n]",
-   "en": ""
+   "en": "Ah, er, that is to say...[n]"
   },
   {
    "id": "0010d5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "イルカは食べ物じゃない、[n]ってことだな。[n]",
-   "en": ""
+   "en": "Dolphins aren't food. That's what he means.[n]"
   },
   {
    "id": "001114",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、うん、[n]僕が言いたかったのはそれ。[n]",
-   "en": ""
+   "en": "Ah, yes. That's what I was trying to say.[n]"
   },
   {
    "id": "001151",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "そうなのかーー[n]イルカは食べちゃダメなのかーー[n]",
-   "en": ""
+   "en": "Ohhhh! You're not allowed to eat dolphiiins![n]"
   },
   {
    "id": "001196",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うんっ。[n]",
-   "en": ""
+   "en": "Yup![n]"
   },
   {
    "id": "0011b6",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "琴、また一つ新しいことを覚えたぞ。[n]また賢くなったぞ。[n]",
-   "en": ""
+   "en": "Koto learned another new thing! Koto got[n]smarter again![n]"
   },
   {
    "id": "001203",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うんうん、[n]",
-   "en": ""
+   "en": "Yup, yup.[n]"
   },
   {
    "id": "001225",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれもなんだか[n]いいことした気分っすよ。[n]",
-   "en": ""
+   "en": "Now I kinda feel like I did a good deed too.[n]"
   },
   {
    "id": "001264",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "よーし、この調子で[n]もっともっと遊ぶんだーー[n]",
-   "en": ""
+   "en": "Okaaay, let's keep it up and play more and[n]mooore![n]"
   },
   {
    "id": "0012a7",
    "kind": "dlg",
    "speaker": "kot",
    "jp": "うん、よし、行くぞ、亮くん！！[n]",
-   "en": ""
+   "en": "Yup, okay, let's go, Ryou-kun!![n]"
   },
   {
    "id": "0012dd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、お供はおれですか・・[n]",
-   "en": ""
+   "en": "Oh, so I'm the one who gets dragged along...[n]"
   },
   {
    "id": "001394",
@@ -651,19 +651,19 @@
    "id": "001934",
    "kind": "place",
    "jp": "水族館",
-   "en": ""
+   "en": "Aquarium"
   },
   {
    "id": "001a0a",
    "kind": "choice",
    "jp": "食べたらダメ。",
-   "en": ""
+   "en": "You mustn't eat it."
   },
   {
    "id": "001a1e",
    "kind": "choice",
    "jp": "生で丸かじり。",
-   "en": ""
+   "en": "Raw, head first."
   }
  ]
 }

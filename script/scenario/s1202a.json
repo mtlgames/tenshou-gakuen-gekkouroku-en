@@ -6,203 +6,203 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "さすがに活気があるな。[n]せっかくだし、なにか食べようか。[n]",
-   "en": ""
+   "en": "It really is lively. Since we're here, shall we[n]have something to eat?[n]"
   },
   {
    "id": "000069",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、アジア料理研究会が[n]屋台やってる。[n]",
-   "en": ""
+   "en": "Ah, the Asian Cuisine Club is running a stall.[n]"
   },
   {
    "id": "0000a6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あそこは毎年評判の屋台なんだ。[n]",
-   "en": ""
+   "en": "Theirs is highly regarded every year.[n]"
   },
   {
    "id": "0000dc",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そこらのレストランより味がいい、[n]らしい。[n]",
-   "en": ""
+   "en": "It's better than your average restaurant. Or so[n]they say.[n]"
   },
   {
    "id": "00011d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あそこにしようか。[n]",
-   "en": ""
+   "en": "Shall we try that one?[n]"
   },
   {
    "id": "000147",
    "kind": "dlg",
    "speaker": "tei",
    "jp": "いらっしゃいませーー！[n]",
-   "en": ""
+   "en": "Welcooome![n]"
   },
   {
    "id": "000175",
    "kind": "dlg",
    "speaker": "tei",
    "jp": "おすすめはトムヤムラーメン！[n]辛くておいしーですよっ！[n]",
-   "en": ""
+   "en": "Our special today is the tom yum ramen! It's[n]spicy and sooo tasty![n]"
   },
   {
    "id": "0001c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "じゃあ、それ二つ。[n]",
-   "en": ""
+   "en": "Two of those, then.[n]"
   },
   {
    "id": "0001ec",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・あちちち。[n]うわ、スープが真っ赤だ。[n]",
-   "en": ""
+   "en": "...Ow, ow, hot! Good grief, the soup is bright[n]red.[n]"
   },
   {
    "id": "00022d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いただきます。[n]",
-   "en": ""
+   "en": "Well, thank you for the meal.[n]"
   },
   {
    "id": "000253",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ずるずる。[n]",
-   "en": ""
+   "en": "Sluuurp.[n]"
   },
   {
    "id": "000275",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "か、辛いっ！！[n]",
-   "en": ""
+   "en": "S-Spicy!![n]"
   },
   {
    "id": "00029b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、でもおいしい。[n]",
-   "en": ""
+   "en": "Ah, but it's good.[n]"
   },
   {
    "id": "0002c5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いやな辛さじゃないね、これ・・[n]",
-   "en": ""
+   "en": "It isn't an unpleasant sort of heat, is it...[n]"
   },
   {
    "id": "0002fb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "味に膨らみがあるというか・・[n]",
-   "en": ""
+   "en": "One might say the flavor has a certain[n]fullness...[n]"
   },
   {
    "id": "00032f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "スパイスの取り合わせに、[n]深みがあるというか・・[n]",
-   "en": ""
+   "en": "Or that there is a depth to the way the spices[n]are combined...[n]"
   },
   {
    "id": "000376",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "１５世紀のスペイン人やポルトガル人は[n]この、アジアの香辛料のために[n]",
-   "en": ""
+   "en": "In the fifteenth century, it was for these very[n]Asian spices that the Spanish and[n]Portuguese...[n]"
   },
   {
    "id": "0003cf",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "命賭けで海原を渡ったんだよね。[n]そう考えると意義深い味だな。[n]",
-   "en": ""
+   "en": "...risked their lives crossing the oceans. Seen[n]in that light, it's a flavor rich in significance.[n]"
   },
   {
    "id": "000422",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もしもアジアに香辛料が無かったら、[n]大航海時代も遅れていたはずだし、[n]",
-   "en": ""
+   "en": "Had there been no spices in Asia, the Age of[n]Discovery would surely have come later...[n]"
   },
   {
    "id": "00047d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "植民地経営そのものが[n]行われていたかも疑問だね。[n]",
-   "en": ""
+   "en": "...and it's doubtful whether colonial rule[n]would have come about at all.[n]"
   },
   {
    "id": "0004c4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ニッポンの開国だってもっと遅れて、[n]ひょっとすると１９００年代に入っても[n]",
-   "en": ""
+   "en": "Japan would have opened its borders later[n]still, and even into the 1900s, for all we[n]know...[n]"
   },
   {
    "id": "000523",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ちょんまげを結っていたかもしれない。[n]",
-   "en": ""
+   "en": "...we might have gone on wearing our hair in[n]topknots.[n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "このスパイスが無かったら、歴史が[n]大きく変わっていた可能性がある・・[n]",
-   "en": ""
+   "en": "Without these spices, the whole of history[n]might have been drastically different...[n]"
   },
   {
    "id": "0005ba",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん。[n]面白い研究テーマを見つけたぞ。[n]",
-   "en": ""
+   "en": "Yes. I do believe I've found myself a[n]fascinating research topic.[n]"
   },
   {
    "id": "0005f7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "よし、さっそく図書館に・・[n]",
-   "en": ""
+   "en": "Right, off to the library at once...[n]"
   },
   {
    "id": "000629",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・ってゴメン。[n]また自分の世界に入ってしまった。[n]",
-   "en": ""
+   "en": "...Oh, I'm sorry. I got lost in my own little[n]world again.[n]"
   },
   {
    "id": "000672",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "今日はお祭りだからこういうのは[n]無しにしようか。[n]",
-   "en": ""
+   "en": "It's a festival today, so let's do without that[n]sort of thing.[n]"
   },
   {
    "id": "0006b9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "他のみんなはどうしてるのかな。[n]",
-   "en": ""
+   "en": "I wonder what the others are up to.[n]"
   },
   {
    "id": "0006ef",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "時間が来たら視聴覚室に集合する[n]だろうけど・・[n]",
-   "en": ""
+   "en": "I expect they'll all gather in the AV Room[n]when the time comes, but...[n]"
   },
   {
    "id": "000762",

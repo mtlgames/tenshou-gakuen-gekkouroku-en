@@ -6,182 +6,182 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "協議が終わりました。[n]策の概要を説明いたします。[n]",
-   "en": ""
+   "en": "The council has concluded. I shall now[n]explain the outline of our plan.[n]"
   },
   {
    "id": "000061",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "まずは天魔とそれを率いる鬼王の目的は[n]明白。[n]",
-   "en": ""
+   "en": "To begin with, the aim of the tenma and of[n]the Demon Kings who lead them is obvious.[n]"
   },
   {
    "id": "0000a4",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "六年前と同じ天照郷の地下へ通じる[n]洞窟、その先にある天照の柱シズナ。[n]",
-   "en": ""
+   "en": "The cave that leads beneath Tenshou Village,[n]just as six years ago, and at its end Shizuna,[n]the pillar of Tenshou.[n]"
   },
   {
    "id": "0000ff",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それを破れば、この国を守ってる最大の[n]結界、十三連座は崩壊します。[n]",
-   "en": ""
+   "en": "Should they break that, the Thirteen Linked[n]Seals, the greatest barrier protecting this[n]country, will collapse.[n]"
   },
   {
    "id": "000158",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "前の戦いで一時的にその力が失われた[n]だけで、二柱もの鬼王が復活しました。[n]",
-   "en": ""
+   "en": "In the last battle its power was lost only for a[n]time, and that alone was enough to revive[n]two Demon Kings.[n]"
   },
   {
    "id": "0001b7",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もし、この十三連座が崩壊すれば・・・[n]",
-   "en": ""
+   "en": "Were the Thirteen Linked Seals to collapse[n]altogether...[n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "太古からの荒神が全て蘇る？[n]とんでもない話だな。[n]",
-   "en": ""
+   "en": "Every savage god since ancient times comes[n]back to life? That's one hell of a story.[n]"
   },
   {
    "id": "00023a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "鬼王が率いる天魔の数は多く、[n]鬼王自身の力も強大です。[n]",
-   "en": ""
+   "en": "The Demon Kings lead a great many tenma,[n]and the Demon Kings themselves are[n]enormously powerful too.[n]"
   },
   {
    "id": "000287",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、その辺は何度も目の当たりにして[n]いるからイヤってほど知ってるよ。[n]",
-   "en": ""
+   "en": "Yeah, we've seen that part up close plenty of[n]times. We know it better than we'd ever want[n]to.[n]"
   },
   {
    "id": "0002e4",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[r:2:いまいま]忌々しいことに、[n]本来なら討伐にあたる鎮守人たちは[n]",
-   "en": ""
+   "en": "Most vexingly, the shizumori who would[n]ordinarily be the ones to strike them down[n]"
   },
   {
    "id": "000339",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "北の地で敵の[r:2:かんさく]奸策に落ち、[n]いまだ連絡はつかず・・・[n]",
-   "en": ""
+   "en": "fell prey to the enemy's vile scheme in the[n]north, and we have yet to hear from them...[n]"
   },
   {
    "id": "000391",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "今ここにある力は天照郷に残った者達と、[n]あなた方だけです。[n]",
-   "en": ""
+   "en": "The only forces here now are those who[n]remained in Tenshou Village, and yourselves.[n]"
   },
   {
    "id": "0003e2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんか、ひっかかるなぁ・・・[n]",
-   "en": ""
+   "en": "Something about that bothers me...[n]"
   },
   {
    "id": "000416",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "なにか？[n]",
-   "en": ""
+   "en": "Is something the matter?[n]"
   },
   {
    "id": "000436",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "い、いえ。[n]",
-   "en": ""
+   "en": "N-No, ma'am.[n]"
   },
   {
    "id": "000458",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わ！[n]",
-   "en": ""
+   "en": "Eep![n]"
   },
   {
    "id": "000474",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "姫宮学長とは比べものにならないぐらい[n]鋭い眼光。[n]",
-   "en": ""
+   "en": "That glare's waaay sharper than Headmistress[n]Himemiya's.[n]"
   },
   {
    "id": "0004bb",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "コホン。[n]具体的な作戦は私から。[n]",
-   "en": ""
+   "en": "Ahem. I shall explain the operation itself.[n]"
   },
   {
    "id": "0004f2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照郷は理事長と、残った方の力で[n][r:6:きんまじざいけっかい]禁魔自在結界を張り守ります。[n]",
-   "en": ""
+   "en": "The Chairman and those who remain here[n]will raise a Tenma-Warding Barrier to protect[n]Tenshou Village.[n]"
   },
   {
    "id": "000562",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "その間に、わたしたち天照館執行部と[n]月詠学院退魔班混成での攻撃隊を[n]",
-   "en": ""
+   "en": "Meanwhile, we will form two strike teams,[n]mixing our Tenshoukan Executive Committee[n]with Tsukuyomi's Exorcism Squad.[n]"
   },
   {
    "id": "0005bb",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "二つ作り、洞窟の奥へつづく正路と[n]細い裏路から攻め込みます。[n]",
-   "en": ""
+   "en": "They will attack by the main route, which[n]leads deep into the cave, and by a narrow[n]back route.[n]"
   },
   {
    "id": "00060e",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ほぉ、誇り高い天照の長老衆がおれ達に[n]花を持たせてくれるとは思わんかった。[n]",
-   "en": ""
+   "en": "Well, now. Never figured the proud Elders of[n]Tenshou would go and let us have the glory.[n]"
   },
   {
    "id": "00066f",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "郷司様の尽力もありましたが、[n]何よりもあなた方には[n]",
-   "en": ""
+   "en": "We do have Chief-sama's efforts to thank for[n]that, but more than anything,[n]"
   },
   {
    "id": "0006b8",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "鬼王白面を倒したという、[n]実績がありましたから。[n]",
-   "en": ""
+   "en": "it's because you have a real achievement to[n]your names. You defeated the Demon King[n]Byakumen.[n]"
   },
   {
    "id": "0006ff",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もちろん、危険な任務になります。[n]",
-   "en": ""
+   "en": "It will be a dangerous mission, of course.[n]"
   },
   {
    "id": "000737",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ですから、あなた方がよろしければ[n]という話になりますが。[n]",
-   "en": ""
+   "en": "Therefore, we will only proceed if all of you[n]are willing.[n]"
   },
   {
    "id": "000786",
@@ -202,280 +202,280 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだな、そのためにワザワザ来たんだ、[n]今度こそ覚悟を見せてやるさ。[n]",
-   "en": ""
+   "en": "Yeah, that's what we came all the way out[n]here for. This time we'll show 'em what we're[n]made of![n]"
   },
   {
    "id": "000845",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん。[n]わたしたちはそのためにいるんだもの。[n]",
-   "en": ""
+   "en": "Yeah. That's what we're here for.[n]"
   },
   {
    "id": "000888",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "もとから、そのつもりだ。[n]",
-   "en": ""
+   "en": "I meant to from the start.[n]"
   },
   {
    "id": "0008b8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "道文？[n]怖じ気づいているわけじゃないよな。[n]",
-   "en": ""
+   "en": "Michifumi? You're not getting cold feet, are[n]you?[n]"
   },
   {
    "id": "0008f9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ば、ばかなことを。[n]",
-   "en": ""
+   "en": "D-Don't be absurd.[n]"
   },
   {
    "id": "000923",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]が言わなきゃ、[n]僕が言うつもりだったよ。[n]",
-   "en": ""
+   "en": "If [c:610200] hadn't said it, I was[n]going to.[n]"
   },
   {
    "id": "000965",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーが行くなら、[n]光も行ってあげるよ！[n]",
-   "en": ""
+   "en": "If Mitchy's going, then Hikaru's gonna go for[n]him too![n]"
   },
   {
    "id": "0009a6",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あげるってなんだよ。[n]",
-   "en": ""
+   "en": "What do you mean, \"for\" me?[n]"
   },
   {
    "id": "0009d2",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも少しでもみなさんの力に[n]なれるのなら・・・[n]",
-   "en": ""
+   "en": "If I can be of even a little help to everyone,[n]then I would like to...[n]"
   },
   {
    "id": "000a1b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "決まりね。[n]",
-   "en": ""
+   "en": "That settles it.[n]"
   },
   {
    "id": "000a3d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おや、お前らにしては珍しいな。[n]",
-   "en": ""
+   "en": "Oh? That's not like you kids.[n]"
   },
   {
    "id": "000a73",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だが恐れを知るってのは[n]成長した証だな。[n]",
-   "en": ""
+   "en": "But knowing fear is proof that you've grown.[n]"
   },
   {
    "id": "000ab2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やりましょう、教官。[n]わたし達はそのためにいるのですから。[n]",
-   "en": ""
+   "en": "Let's do it, Instructor. That's what we're here[n]for.[n]"
   },
   {
    "id": "000b03",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "もとから、そのつもりだ。[n]",
-   "en": ""
+   "en": "I meant to from the start.[n]"
   },
   {
    "id": "000b33",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだな。[n]",
-   "en": ""
+   "en": "Yeah, let's.[n]"
   },
   {
    "id": "000b55",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前らも、もちろんその気なんだろ[n][c:610100]、道文。[n]",
-   "en": ""
+   "en": "You guys are up for it too, right?[n][c:610100], Michifumi.[n]"
   },
   {
    "id": "000b9c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいおい、シリアスな時に[n]何言ってるんだ？[n]",
-   "en": ""
+   "en": "Whoa, whoa, what are you saying? We're[n]being serious here![n]"
   },
   {
    "id": "000bdd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そう言うと思ったぜ、[c:610100]。[n]",
-   "en": ""
+   "en": "I knew you'd say that, [c:610100].[n]"
   },
   {
    "id": "000c11",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、うれしそうだな[c:610100]。[n]",
-   "en": ""
+   "en": "What's this? You look pretty happy,[n][c:610100].[n]"
   },
   {
    "id": "000c49",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、おれもちょっとわくわくしてる[n]けどな。[n]",
-   "en": ""
+   "en": "Well, I'm kinda pumped up myself.[n]"
   },
   {
    "id": "000c8c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、そんなこと言うなって。[n]",
-   "en": ""
+   "en": "Aw, c'mon, don't be like that.[n]"
   },
   {
    "id": "000cc4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ、心配なのか？[n]",
-   "en": ""
+   "en": "What, are you worried?[n]"
   },
   {
    "id": "000cf0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大丈夫だって、おれがついてるから。[n]",
-   "en": ""
+   "en": "It's gonna be fine, dude. You've got me with[n]you.[n]"
   },
   {
    "id": "000d2a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もちろん、僕も行く。[n]",
-   "en": ""
+   "en": "I'm going too, of course.[n]"
   },
   {
    "id": "000d56",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ミッチーが行くなら、[n]光も行ってあげるよ！[n]",
-   "en": ""
+   "en": "If Mitchy's going, then Hikaru's gonna go for[n]him too![n]"
   },
   {
    "id": "000d97",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あげるってなんだよ。[n]",
-   "en": ""
+   "en": "What do you mean, \"for\" me?[n]"
   },
   {
    "id": "000dc3",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも少しでもみなさんの力に[n]なれるのなら・・・[n]",
-   "en": ""
+   "en": "If I can be of even a little help to everyone,[n]then I would like to...[n]"
   },
   {
    "id": "000e0c",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "決まりね。[n]",
-   "en": ""
+   "en": "That settles it.[n]"
   },
   {
    "id": "000e2e",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "よかった。[n]",
-   "en": ""
+   "en": "I am so glad.[n]"
   },
   {
    "id": "000e50",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それでは、正路から入る班をＡ班、[n]裏路から入る班をＢ班とします。[n]",
-   "en": ""
+   "en": "Then the team entering by the main route[n]will be Team A, and the team entering by the[n]back route will be Team B.[n]"
   },
   {
    "id": "000ea7",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "Ａ班はわたしが率いることにします。[n]",
-   "en": ""
+   "en": "I will be leading Team A.[n]"
   },
   {
    "id": "000ee1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それからＢ班には、[c:610900]に[n]参加してもらいます。[n]",
-   "en": ""
+   "en": "And I would like [c:610900] to[n]join Team B.[n]"
   },
   {
    "id": "000f28",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "状況次第ですが正路がオトリ、裏路が[n]本命になる可能性が高いです。[n]",
-   "en": ""
+   "en": "It depends on how things unfold, but most[n]likely the main route will be the decoy and[n]the back route the real attack.[n]"
   },
   {
    "id": "000f7f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "鬼王と相対した時に、[c:610900]の[n]魂神の力が必要になるかもしれません。[n]",
-   "en": ""
+   "en": "When we face the Demon King, we may need[n]the power of the tamagami that[n][c:610900] has.[n]"
   },
   {
    "id": "000fd8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、あれな。[n]",
-   "en": ""
+   "en": "Oh yeah, that.[n]"
   },
   {
    "id": "000ffe",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まだ自分の力で完全に操れるというわけ[n]ではないのでしょう？[n]",
-   "en": ""
+   "en": "But he still can't fully control it by himself,[n]can he?[n]"
   },
   {
    "id": "00104f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "今度もうまくいけばいいけど・・・[n]",
-   "en": ""
+   "en": "I hope it goes as well this time, too...[n]"
   },
   {
    "id": "001087",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "理緒、おまえは[c:610700]について[n]いてやれ。[n]",
-   "en": ""
+   "en": "Rio, you stick with [c:610700].[n]"
   },
   {
    "id": "0010c6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なんでわたしが。[n]",
-   "en": ""
+   "en": "Wh-Why me?[n]"
   },
   {
    "id": "0010f2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "フォローしてやれ。わかるな。[n]",
-   "en": ""
+   "en": "Back him up. You understand, right?[n]"
   },
   {
    "id": "001126",
@@ -489,28 +489,28 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "では、決まりですね。[n]作戦開始は３時間後になります。[n]",
-   "en": ""
+   "en": "Then it's settled. The operation will begin in[n]three hours.[n]"
   },
   {
    "id": "001193",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それまでに準備と休息を取っていただき[n]",
-   "en": ""
+   "en": "Until then, please get yourselves ready and[n]get some rest.[n]"
   },
   {
    "id": "0011cf",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "時間になりましたら、[n]朱雀大門の方へ集まってください。[n]",
-   "en": ""
+   "en": "When it's time, please gather at Suzaku Gate.[n]"
   },
   {
    "id": "00121c",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それから、[c:610c00]は少々時間を[n]いただけますか？[n]",
-   "en": ""
+   "en": "Also, [c:610c00], could I have a[n]little of your time?[n]"
   },
   {
    "id": "0012bc",
@@ -522,7 +522,7 @@
    "id": "0015dd",
    "kind": "choice",
    "jp": "やろう。",
-   "en": ""
+   "en": "Let's do it."
   },
   {
    "id": "0015eb",

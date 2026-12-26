@@ -6,63 +6,63 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ふん。ウジャウジャいやがる。[n]",
-   "en": ""
+   "en": "Hmph. They're swarming.[n]"
   },
   {
    "id": "00004e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ここは・・絶対通さない。[n]",
-   "en": ""
+   "en": "They're not getting past here... No way.[n]"
   },
   {
    "id": "00007e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "もちろんだ。[n]",
-   "en": ""
+   "en": "Of course not.[n]"
   },
   {
    "id": "0000a2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "[c:610400]、理緒。[n]",
-   "en": ""
+   "en": "[c:610400]. Rio.[n]"
   },
   {
    "id": "0000c5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "何よ？[n]",
-   "en": ""
+   "en": "What?[n]"
   },
   {
    "id": "0000e3",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "背中を預けることになる。[n]頼むぞ。[n]",
-   "en": ""
+   "en": "I'm trusting you with my back. Don't let me[n]down.[n]"
   },
   {
    "id": "00011c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もちろんよ。[n]ここは絶対守る。[n]",
-   "en": ""
+   "en": "Of course not. We're holding this place, no[n]matter what.[n]"
   },
   {
    "id": "000151",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そして、三人とも無事で戻る。[n]",
-   "en": ""
+   "en": "And all three of us are going back alive.[n]"
   },
   {
    "id": "000185",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "絶対によ！[n][c:610300]、昴生！[n]",
-   "en": ""
+   "en": "No matter what! [c:610300],[n]Kousei![n]"
   }
  ]
 }

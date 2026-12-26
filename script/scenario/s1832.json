@@ -417,7 +417,7 @@
    "id": "000fbf",
    "kind": "place",
    "jp": "売店・地下",
-   "en": "Store - Basement"
+   "en": "School Store - B1"
   },
   {
    "id": "0013d4",
@@ -429,7 +429,7 @@
    "id": "00151b",
    "kind": "dlg",
    "jp": "セーブしますか？[n]",
-   "en": ""
+   "en": "Do you want to save?[n]"
   },
   {
    "id": "001533",
@@ -447,7 +447,7 @@
    "id": "001552",
    "kind": "caption",
    "jp": "最初から",
-   "en": ""
+   "en": "From the Start"
   }
  ]
 }

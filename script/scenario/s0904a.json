@@ -6,105 +6,105 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、[c:610500]。[n]どうしたの？[n]",
-   "en": ""
+   "en": "Oh my, [c:610500]. What brings[n]you here?[n]"
   },
   {
    "id": "00004d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ヒマつぶしっす。[n]",
-   "en": ""
+   "en": "Just killing time, ma'am.[n]"
   },
   {
    "id": "000075",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ヒマをつぶしています。[n]",
-   "en": ""
+   "en": "We are killing time.[n]"
   },
   {
    "id": "0000a3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ・・そう。[n]退屈って辛いわよね。[n]",
-   "en": ""
+   "en": "Fufu... I see. Boredom is such a trial, isn't it?[n]"
   },
   {
    "id": "0000de",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "操さんは、なにしてんですか？[n]",
-   "en": ""
+   "en": "What're you up to, Misao-san?[n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "きみにはヒミツ。[n]",
-   "en": ""
+   "en": "From you, it's a secret.[n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]なら[n]教えてあげてもいいかな。[n]",
-   "en": ""
+   "en": "[c:610500], though... I just might[n]tell you.[n]"
   },
   {
    "id": "000172",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、なんスかそれー？[n]",
-   "en": ""
+   "en": "Whoa, what's up with that!?[n]"
   },
   {
    "id": "0001a0",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうそう、今夜、[n]寮でパーティーらしいわね。[n]",
-   "en": ""
+   "en": "Oh, that's right. I hear there's a party at the[n]dorm tonight.[n]"
   },
   {
    "id": "0001e3",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "楽しみましょうね、[n][c:610500]。[n]",
-   "en": ""
+   "en": "Let's enjoy ourselves, [c:610500].[n]"
   },
   {
    "id": "000216",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、なんか本格的に[n]おれ面白くないんすけど・・[n]",
-   "en": ""
+   "en": "Uh, I'm seriously starting to not like where[n]this is going...[n]"
   },
   {
    "id": "00025b",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ヒミツ。[n]",
-   "en": ""
+   "en": "It's a secret.[n]"
   },
   {
    "id": "00027b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ぐおーー、[n]知りてーーー[n]",
-   "en": ""
+   "en": "Gaaaah, I wanna knooow![n]"
   },
   {
    "id": "0002aa",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "それはそうと、今夜、[n]寮でパーティーらしいわね。[n]",
-   "en": ""
+   "en": "Be that as it may, I hear there's a party at the[n]dorm tonight.[n]"
   },
   {
    "id": "0002f1",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "私も行くから、[n]楽しみましょうね、[c:610500]。[n]",
-   "en": ""
+   "en": "I'll be there too, so let's enjoy ourselves,[n][c:610500].[n]"
   },
   {
    "id": "000363",

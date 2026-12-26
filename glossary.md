@@ -298,8 +298,26 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | 大和 | Yamato* | | 魔狼　大和 "Demon Wolf Yamato" | |
 | 凍土 | Itetsuchi* | | 賢梟　凍土 "Wise Owl Itetsuchi" | |
 | 風天丸 | Fuutenmaru | | 神犬　風天丸 "Divine Hound Fuutenmaru" | |
+| 研究会 | Club* | | student clubs: アジア料理研究会 "Asian Cuisine Club", パズル研究会 "Puzzle Club", 児童研究会 "Children's Culture Club" | Society |
+| 大貧民 | Rich Man, Poor Man* | | the card game; its ranks: 大富豪 "millionaire", 大貧民 "pauper" | |
+| 女学生 | Schoolgirl* | | name plate | |
+| 窓口 | Ticket Clerk* | | name plate | |
+| 乗り場 | Boarding Area* | | place plate | |
+| 防護結界 | protective barrier | | | |
+| 拘束結界 | binding barrier | | | |
+| 師範代 | Assistant Master* | | | |
+| 荒神 | wild god* | | | |
+| 初詣 | first shrine visit* | | 初日の出 "first sunrise" | |
+| 謎の空間 | Mysterious Space* | | place plate | |
+| 洞窟 | cave* | | plates: "Cave - Rear Exit", "Cave - Depths", "Cave Entrance" | |
+| 小隊 | platoon* | | | |
+| お札 | paper charm* | | | |
+| 矢立先生 | Yatate-sensei | | school nurse | |
+| ダンディライオン | Dandy Lion | | Ryou mishears "Dandelion" | |
+| アストロツアー | Astro Tour | | Nezumi Land rides: ロックコースター "Rock Coaster", ヘルズマウンテン "Hell's Mountain", ミステリーハウス "Mystery House" | |
 
 ## Decisions from earlier batches
+- System messages: 『X』が使用可能になった "You can now use X."; 『X』を覚えた "Learned X."; Xを装備した "Equipped the X."
 - 琴 (Kotone about herself) -> "Koto"; 光 (Hikaru about herself) -> "Hikaru".
 - Kansai speech (Mikami) -> loose, folksy American, drops his g's ("ain't", "gonna", "goin'"), no single region's dialect.
 - Houzouin says "ye", but "my", never "me own".

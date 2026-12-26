@@ -6,161 +6,161 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ね、部室に戻ろうよ。[n]伊達先輩、待ってるはずだから・・[n]",
-   "en": ""
+   "en": "Hey, let's go back to the clubroom.[n]Date-senpai should be waiting for us...[n]"
   },
   {
    "id": "000067",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・はぁ。[n]学祭もいろいろ大変だよ。[n]",
-   "en": ""
+   "en": "...Phew. A school festival sure is a lot of work,[n]huh?[n]"
   },
   {
    "id": "0000a4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "体力使うなあ。[n]",
-   "en": ""
+   "en": "It really wears you out.[n]"
   },
   {
    "id": "0000ca",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・ね、聞いていい？[n]",
-   "en": ""
+   "en": "...Hey, can I ask you something?[n]"
   },
   {
    "id": "0000f8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って、[n]理緒のこと・・・[n]",
-   "en": ""
+   "en": "[c:610f00], um... about Rio...[n]"
   },
   {
    "id": "00012a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どう思ってるの？[n]",
-   "en": ""
+   "en": "What do you think of her?[n]"
   },
   {
    "id": "000152",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、あの、その、[n]変な意味じゃなくて、[n]",
-   "en": ""
+   "en": "Oh, um, I mean, I'm not asking in a weird[n]way,[n]"
   },
   {
    "id": "00018f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ほら、なんだか[n]仲が良さそうだから・・[n]",
-   "en": ""
+   "en": "it's just, you know, you two seem kind of[n]close...[n]"
   },
   {
    "id": "0001cc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "二人で時計塔に[n]上ったりしてたでしょ？[n]",
-   "en": ""
+   "en": "You went up the clock tower together and[n]everything, didn't you?[n]"
   },
   {
    "id": "000209",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん、[n]盗み見したわけじゃなくて、[n]",
-   "en": ""
+   "en": "Oh, sorry! It's not like I was spying on you,[n]"
   },
   {
    "id": "000248",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "歩いてたら、偶然、[n]見かけちゃったから・・[n]",
-   "en": ""
+   "en": "I was just walking by, and I happened to see[n]you...[n]"
   },
   {
    "id": "000289",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だから、ほら、[n]ちょっと気になって・・[n]",
-   "en": ""
+   "en": "So, you know, I got a little curious...[n]"
   },
   {
    "id": "0002c4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そ、そうだよね、うん。[n]",
-   "en": ""
+   "en": "R-Right, of course. Mm-hmm.[n]"
   },
   {
    "id": "0002f2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、付き合ってたの！？[n]",
-   "en": ""
+   "en": "Huh? You two were going out!?[n]"
   },
   {
    "id": "000320",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ご、ごめん、わたし、[n]なにも知らなかったから・・・[n]",
-   "en": ""
+   "en": "S-Sorry, I didn't know anything about it...[n]"
   },
   {
    "id": "000369",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうなんだ・・[n]付き合ってたんだ・・・[n]",
-   "en": ""
+   "en": "I see... So you've been going out...[n]"
   },
   {
    "id": "0003a6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え？冗談？[n]・・・もう、やめてよ。[n]",
-   "en": ""
+   "en": "Huh? You're joking? ...Oh, come on, don't do[n]that.[n]"
   },
   {
    "id": "0003df",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "本気にしちゃったじゃない。[n]",
-   "en": ""
+   "en": "I took you seriously, you know.[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、え、え？[n]そ、そうなの！？[n]",
-   "en": ""
+   "en": "Huh? Wha...? R-Really!?[n]"
   },
   {
    "id": "000446",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・そうなんだ。[n]",
-   "en": ""
+   "en": "...Oh. I see.[n]"
   },
   {
    "id": "000470",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "知らなかった。[n]へぇーー・・・[n]",
-   "en": ""
+   "en": "I had no idea. Wooow...[n]"
   },
   {
    "id": "0004a5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ごめん・・[n]なんだか変なこと聞いちゃって。[n]",
-   "en": ""
+   "en": "Sorry... for asking you something so weird.[n]"
   },
   {
    "id": "0004e6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも気になってたの。[n]",
-   "en": ""
+   "en": "But it's been on my mind.[n]"
   },
   {
    "id": "000512",
@@ -174,49 +174,49 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・あの、もう一つ、[n]聞いてもいい？[n]",
-   "en": ""
+   "en": "...Um, can I ask you one more thing?[n]"
   },
   {
    "id": "000575",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの・・聞いてもいい？[n]",
-   "en": ""
+   "en": "Um... can I ask you something?[n]"
   },
   {
    "id": "0005a3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "このあいだ、[n]寮でパーティーしたとき、[n]",
-   "en": ""
+   "en": "The other day, when we had that party at the[n]dorm,[n]"
   },
   {
    "id": "0005e0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]と理緒、[n]二人でずっと起きてたよね？[n]",
-   "en": ""
+   "en": "you and Rio stayed up together the whole[n]time, didn't you, [c:610f00]?[n]"
   },
   {
    "id": "00061e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれって・・なにしてたの？[n]",
-   "en": ""
+   "en": "What were you... doing?[n]"
   },
   {
    "id": "00064e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え・・・手品？[n]",
-   "en": ""
+   "en": "Huh...? Magic tricks?[n]"
   },
   {
    "id": "000674",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだ・・・そっか。[n]",
-   "en": ""
+   "en": "Oh... Is that all?[n]"
   },
   {
    "id": "0006a0",
@@ -230,28 +230,28 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、違う違う、[n]変なこと考えてたんじゃなくて・・[n]",
-   "en": ""
+   "en": "Ah, no, no! It's not like I was imagining[n]anything weird...[n]"
   },
   {
    "id": "000703",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・気になってて。[n]",
-   "en": ""
+   "en": "It's just... it was on my mind.[n]"
   },
   {
    "id": "000731",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん・・ごめん。[n]変な人だね、わたし。[n]",
-   "en": ""
+   "en": "Yeah... Sorry. I'm being weird, aren't I?[n]"
   },
   {
    "id": "00076e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・そうだよね。[n]",
-   "en": ""
+   "en": "...Right. Of course.[n]"
   },
   {
    "id": "000798",
@@ -265,154 +265,154 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、違う違う、[n]変なこと考えてたんじゃなくて・・[n]",
-   "en": ""
+   "en": "Ah, no, no! It's not like I was imagining[n]anything weird...[n]"
   },
   {
    "id": "0007fb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・気になってて。[n]",
-   "en": ""
+   "en": "It's just... it was on my mind.[n]"
   },
   {
    "id": "000829",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん・・ごめん。[n]変な人だね、わたし。[n]",
-   "en": ""
+   "en": "Yeah... Sorry. I'm being weird, aren't I?[n]"
   },
   {
    "id": "000866",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "○？＃％■＆！△●￥＠＄！！！[n]",
-   "en": ""
+   "en": "@?#%*&!$+=@#$!!![n]"
   },
   {
    "id": "00089c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そ、そ、そんな・・・[n]",
-   "en": ""
+   "en": "Th-Th-That's...[n]"
   },
   {
    "id": "0008c8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "で、でも、そんなことしたら、あの・・[n]逮捕・・いや退学、あ、いや[n]",
-   "en": ""
+   "en": "B-But if you did a thing like that, um... you'd[n]get arrested... no, expelled, no, I mean...[n]"
   },
   {
    "id": "00091f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ダ、ダメ、ダメ、ダメ！[n]",
-   "en": ""
+   "en": "N-No, no, no! You can't![n]"
   },
   {
    "id": "00094d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、でも、本当に好きだったら[n]",
-   "en": ""
+   "en": "But, but, if you really love each other...[n]"
   },
   {
    "id": "000983",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ…でも、そういう事じゃないって…[n]",
-   "en": ""
+   "en": "Ah... but you just said it isn't like that...[n]"
   },
   {
    "id": "0009bd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの、あの、本当に？[n]",
-   "en": ""
+   "en": "Um, um... for real?[n]"
   },
   {
    "id": "0009e9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え・・・冗談？[n]手品教えてもらっただけ？[n]",
-   "en": ""
+   "en": "Huh...? You're joking? She was only showing[n]you magic tricks?[n]"
   },
   {
    "id": "000a28",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そ・・そうだよね。[n]うん・・・[n]",
-   "en": ""
+   "en": "R-Right, of course. Mm-hmm...[n]"
   },
   {
    "id": "000a5d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも冗談にしてもひどいよ。[n]",
-   "en": ""
+   "en": "But even as a joke, that's just mean.[n]"
   },
   {
    "id": "000a8f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ひどいなぁ・・・[n]本当に・・・[n]",
-   "en": ""
+   "en": "You're so mean... Honestly...[n]"
   },
   {
    "id": "000ac4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "その・・[c:610f00]って、[n]舞坂先輩タイプの色っぽい人、好き？[n]",
-   "en": ""
+   "en": "Um... [c:610f00], do you like sexy[n]girls? You know, like Maisaka-senpai?[n]"
   },
   {
    "id": "000b11",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうだよね。[n]",
-   "en": ""
+   "en": "I thought so.[n]"
   },
   {
    "id": "000b35",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]って[n]そういう人だよね。[n]",
-   "en": ""
+   "en": "That's just the kind of person you are,[n][c:610f00].[n]"
   },
   {
    "id": "000b67",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん・・[n]",
-   "en": ""
+   "en": "Mm-hmm...[n]"
   },
   {
    "id": "000b87",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "やっぱり、ああいう人が[n]タイプなのかな、とか思って。[n]",
-   "en": ""
+   "en": "I was just wondering if maybe someone like[n]her was your type, that's all.[n]"
   },
   {
    "id": "000bd2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "変だね、わたし。[n]・・ごめん、気にしないでね。[n]",
-   "en": ""
+   "en": "I'm being weird, huh? ...Sorry, don't mind me.[n]"
   },
   {
    "id": "000c17",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・そう。[n]",
-   "en": ""
+   "en": "......Oh.[n]"
   },
   {
    "id": "000c3d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "やっぱりそうだよね。[n]ああいう人って、魅力的だよね。[n]",
-   "en": ""
+   "en": "Yeah, I figured. Someone like her really is[n]attractive, isn't she?[n]"
   },
   {
    "id": "000c88",
@@ -426,14 +426,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・そろそろ行こうか。[n]伊達先輩、部室で待ってるし、ね。[n]",
-   "en": ""
+   "en": "...We should get going. Date-senpai's waiting[n]in the clubroom, okay?[n]"
   },
   {
    "id": "000cff",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ごちそうさま・・[n]",
-   "en": ""
+   "en": "Thanks for the treat...[n]"
   },
   {
    "id": "000d4f",
@@ -445,49 +445,49 @@
    "id": "000ed3",
    "kind": "choice",
    "jp": "理緒は友達。",
-   "en": ""
+   "en": "Rio's a friend."
   },
   {
    "id": "000ee5",
    "kind": "choice",
    "jp": "理緒は恋人。",
-   "en": ""
+   "en": "Rio's my girlfriend."
   },
   {
    "id": "000ef7",
    "kind": "choice",
    "jp": "理緒なんか大嫌い。",
-   "en": ""
+   "en": "I can't stand Rio."
   },
   {
    "id": "0010b2",
    "kind": "choice",
    "jp": "手品。",
-   "en": ""
+   "en": "Magic tricks."
   },
   {
    "id": "0010be",
    "kind": "choice",
    "jp": "特に何も。",
-   "en": ""
+   "en": "Nothing much."
   },
   {
    "id": "0010ce",
    "kind": "choice",
    "jp": "エッチなこと。",
-   "en": ""
+   "en": "Something naughty."
   },
   {
    "id": "00133f",
    "kind": "choice",
    "jp": "外見は気にしない。",
-   "en": ""
+   "en": "I don't care about looks."
   },
   {
    "id": "001357",
    "kind": "choice",
    "jp": "ものすごい好き。",
-   "en": ""
+   "en": "I'm crazy about them."
   }
  ]
 }

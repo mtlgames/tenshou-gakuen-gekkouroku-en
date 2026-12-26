@@ -6,273 +6,273 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よし、準備ＯＫと。[n]いいよ由紀。[n]",
-   "en": ""
+   "en": "Okay, everything's ready. Go ahead, Yuki.[n]"
   },
   {
    "id": "000051",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "へへへ、お腹すかせてると思うから[n]急いでねー[n]",
-   "en": ""
+   "en": "Heh heh heh, I bet he's super hungry, so[n]hurryyy![n]"
   },
   {
    "id": "000094",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、じゃあ呼んでくる。[n]",
-   "en": ""
+   "en": "Mm-hmm, I'll go get him, then.[n]"
   },
   {
    "id": "0000c4",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "退院おめでとー！！[n]",
-   "en": ""
+   "en": "Congrats on getting out of the hospitaaal!![n]"
   },
   {
    "id": "0000ee",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "おめでとー！[n]",
-   "en": ""
+   "en": "Congratulations![n]"
   },
   {
    "id": "000112",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "おめでとー！！[n]",
-   "en": ""
+   "en": "Congratulationsss!![n]"
   },
   {
    "id": "000138",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へへっ、さすがは[c:610100]だ。[n]予定より一週間も早い退院だもんな。[n]",
-   "en": ""
+   "en": "Heh heh, that's [c:610100] for ya![n]Out of the hospital a whole week early.[n]"
   },
   {
    "id": "00018d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "体力だけはある。[n]",
-   "en": ""
+   "en": "If there's one thing he's got, it's stamina.[n]"
   },
   {
    "id": "0001b5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お前に言われたくはないだろうな。[n]",
-   "en": ""
+   "en": "I doubt he cares to hear that from you.[n]"
   },
   {
    "id": "0001ed",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "うんうん、良かったです。[n]おめでとうございます[c:610a00]！[n]",
-   "en": ""
+   "en": "Yeah, yeah, I'm so glad! Congratulations,[n][c:610a00]![n]"
   },
   {
    "id": "00023a",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "きっと戻ってきていただけると[n]信じておりました。[n]",
-   "en": ""
+   "en": "I had faith that you would surely come back[n]to us.[n]"
   },
   {
    "id": "000281",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "急に退院の連絡が来たから、[n]大あわてで出てくるはめになったわ。[n]",
-   "en": ""
+   "en": "Word of your discharge came so suddenly that[n]I had to rush out here in a great flurry.[n]"
   },
   {
    "id": "0002d6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "でも、良かった。おめでとう。[n]",
-   "en": ""
+   "en": "But I am glad. Congratulations.[n]"
   },
   {
    "id": "00030a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うんうん、良かった。[n]",
-   "en": ""
+   "en": "Yes, yes, splendid.[n]"
   },
   {
    "id": "000336",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、アンちゃんもブスッとしてないで[n]何か言いな。[n]",
-   "en": ""
+   "en": "You there, young man! Stop sulking and say[n]something![n]"
   },
   {
    "id": "00037f",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ん・・あ、あぁ・・・・[n]その・・・おめでとう。[n]",
-   "en": ""
+   "en": "Hm... Y-Yeah... Well... congratulations.[n]"
   },
   {
    "id": "0003c4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あーら、テレてるの？[n]中学生が告白するんじゃないんだから。[n]",
-   "en": ""
+   "en": "Oh myyy, are you blushing? You're not in[n]junior high confessing your love, you know.[n]"
   },
   {
    "id": "000415",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "な、なにを・・・！[n]",
-   "en": ""
+   "en": "Wh-What are you...![n]"
   },
   {
    "id": "00043f",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ふふ。[n]本当に良かったですね、[c:610800]。[n]",
-   "en": ""
+   "en": "Hee hee. I am truly glad for you,[n][c:610800].[n]"
   },
   {
    "id": "00047c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しかし、[n]大変だったんだぜ、[c:610100]。[n]",
-   "en": ""
+   "en": "Man, but it was rough, [c:610100].[n]"
   },
   {
    "id": "0004b7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前があの後、[n]目を覚まさないもんだからさ[n]",
-   "en": ""
+   "en": "I mean, you wouldn't wake up after all that,[n]"
   },
   {
    "id": "0004f8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒も由紀ちゃんも、何かって言えば[n]お前の心配ばかりでよ[n]",
-   "en": ""
+   "en": "and Rio and Yuki-chan just would not quit[n]worrying about you.[n]"
   },
   {
    "id": "000547",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こっちはすっかり耳にタコが・・・[n]ってイテテ！[n]",
-   "en": ""
+   "en": "They practically talked my ear off, and-- Ow,[n]ow![n]"
   },
   {
    "id": "00058c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "できたタコ、とってあげるわ。[n]",
-   "en": ""
+   "en": "Here, let me take the rest of it off for you.[n]"
   },
   {
    "id": "0005c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "や、やめろ！[n]アイタタタタタ、耳ひっぱるな！[n]",
-   "en": ""
+   "en": "S-Stop! Ow ow ow ow ow, not the ear![n]"
   },
   {
    "id": "000603",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わかったおれが悪かった！[n]",
-   "en": ""
+   "en": "Okay, okay, my bad![n]"
   },
   {
    "id": "000633",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうよ。[n]心配するのは当たり前じゃない。[n]",
-   "en": ""
+   "en": "That's right. Of course we were worried.[n]"
   },
   {
    "id": "000672",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まぁ、そう言うなら[n]僕こそ耳にタコができていいよ。[n]",
-   "en": ""
+   "en": "Well, if we are on that subject, I am the one[n]whose ear was talked off.[n]"
   },
   {
    "id": "0006bb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "亮のやつ、あんなこと言ってて[n]自分が一番心配していたんだ。[n]",
-   "en": ""
+   "en": "Ryou can say what he likes, but he was more[n]worried than anyone.[n]"
   },
   {
    "id": "00070c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "知ってるーー！[n]ほとんど毎日、病院行ってたんでしょ！[n]",
-   "en": ""
+   "en": "I knowww! You went to the hospital almost[n]every day, right!?[n]"
   },
   {
    "id": "000757",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "面会時間ギリギリにいつもくるって[n]看護師さんが言ってた！[n]",
-   "en": ""
+   "en": "The nurse said you always came just before[n]visiting hours were over![n]"
   },
   {
    "id": "0007a6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うそ！バレてんの？[n]",
-   "en": ""
+   "en": "No way! You guys knew?[n]"
   },
   {
    "id": "0007d0",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ふふ。[n]結崎さんってそういう人ですよね。[n]",
-   "en": ""
+   "en": "Hee hee. That is just the sort of person[n]Yuuzaki-san is.[n]"
   },
   {
    "id": "00080f",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "見てなくても、想像は付くわね。[n]",
-   "en": ""
+   "en": "I can picture it without even having seen it.[n]"
   },
   {
    "id": "000845",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あーあ、僕も毎日だって[n]お見舞いに行きたかったのに。[n]",
-   "en": ""
+   "en": "Awww, I wanted to go visit every day, too.[n]"
   },
   {
    "id": "000890",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だからってお百度参りだなんて[n]今どきないわよ。[n]",
-   "en": ""
+   "en": "Even so, nobody makes a hundred shrine[n]visits for a prayer in this day and age.[n]"
   },
   {
    "id": "0008d5",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょ、ちょっとそれは言わないで・・・[n]",
-   "en": ""
+   "en": "W-Wait, please don't tell him about that...[n]"
   },
   {
    "id": "000911",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ、[n]皆に愛されていますな、[c:610b00]。[n]",
-   "en": ""
+   "en": "Hm. You are well loved by all,[n][c:610b00].[n]"
   },
   {
    "id": "00094e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それだけのことを[n]してくれたのだからな・・・[n]",
-   "en": ""
+   "en": "He did enough to earn it...[n]"
   },
   {
    "id": "000991",
@@ -286,259 +286,259 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "学長にクギ刺されているから、[n]詳しくは聞かないが、[n]",
-   "en": ""
+   "en": "The Headmistress has given us a stern[n]warning, so I shall not ask for details,[n]"
   },
   {
    "id": "000a0c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あの時、辺り一面を包んだあの光。[n]",
-   "en": ""
+   "en": "but that light, that day, that wrapped up[n]everything around us...[n]"
   },
   {
    "id": "000a44",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あれって、[n][c:611000]がやったことなんだろ。[n]",
-   "en": ""
+   "en": "That was your doing, [c:611000],[n]was it not?[n]"
   },
   {
    "id": "000a83",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それは・・・・[n]",
-   "en": ""
+   "en": "Well, that's...[n]"
   },
   {
    "id": "000aa9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "大丈夫。[n]誰にも言わないし、[n]",
-   "en": ""
+   "en": "It's okay. We won't tell anyone,[n]"
   },
   {
    "id": "000adc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "多分、あの時あったことは信じて[n]もらえないだろうから[n]",
-   "en": ""
+   "en": "and I don't think anybody would believe what[n]happened back then,[n]"
   },
   {
    "id": "000b27",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "誰にも言えない。[n]",
-   "en": ""
+   "en": "so we can't tell anyone.[n]"
   },
   {
    "id": "000b4f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だけど、あれって[n][c:610f00]の感じがしたよ。[n]",
-   "en": ""
+   "en": "But you know, it felt like you,[n][c:610f00].[n]"
   },
   {
    "id": "000b8e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんとなく、みんなを守ってくれてるん[n]だって、そういう感じがね。[n]",
-   "en": ""
+   "en": "I don't know why, but I had this feeling that[n]you were protecting us all.[n]"
   },
   {
    "id": "000be5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、由紀には素質があるのかもね。[n]",
-   "en": ""
+   "en": "Fufu, Yuki, maybe you've got the gift, too.[n]"
   },
   {
    "id": "000c1f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "素質？[n]",
-   "en": ""
+   "en": "The gift?[n]"
   },
   {
    "id": "000c3d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "さぁさぁ、そろそろ[n]パーティーを始めましょう。[n]",
-   "en": ""
+   "en": "Come, everyone, it is about time we started[n]the party.[n]"
   },
   {
    "id": "000c82",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "準備に時間かかっちゃったから[n]みんな、お腹をすかせてるでしょう。[n]",
-   "en": ""
+   "en": "The preparations took so long that you must[n]all be hungry.[n]"
   },
   {
    "id": "000cd9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう、締め出しくらってたから[n]もう腹の虫が・・・[n]",
-   "en": ""
+   "en": "Yeah, they had us locked outside, so my[n]stomach's been growling like crazy...[n]"
   },
   {
    "id": "000d20",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "その前に乾杯だ。[n]",
-   "en": ""
+   "en": "A toast first.[n]"
   },
   {
    "id": "000d48",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、そうだな。[n]よしみんなグラス持ったか？[n]",
-   "en": ""
+   "en": "Ah, quite so! Now, does everyone have a[n]glass?[n]"
   },
   {
    "id": "000d8b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "当たり前のように音頭とる気ね。[n]",
-   "en": ""
+   "en": "He's going to lead the toast like it's only[n]natural.[n]"
   },
   {
    "id": "000dc1",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そういう人だもん。[n]",
-   "en": ""
+   "en": "That's just how he iiis.[n]"
   },
   {
    "id": "000deb",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よーし！！それじゃあ、[n]",
-   "en": ""
+   "en": "Very well!! Then,[n]"
   },
   {
    "id": "000e19",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まずは我らが月詠学院が守られたこと[n]そして、[n]",
-   "en": ""
+   "en": "first, to the safekeeping of our own[n]Tsukuyomi Academy! And next,[n]"
   },
   {
    "id": "000e5c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "その結果一ヶ月病院送りになった[n][c:611000]の全快を祝して[n]",
-   "en": ""
+   "en": "to the full recovery of [c:611000],[n]who spent a month in the hospital for it![n]"
   },
   {
    "id": "000ea7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おめでとう！！乾杯！！！[n]",
-   "en": ""
+   "en": "Congratulations!! Cheers!!![n]"
   },
   {
    "id": "000ed7",
    "kind": "dlg",
    "speaker": "all",
    "jp": "おめでとう！！！乾杯！！！！[n]",
-   "en": ""
+   "en": "Congratulations!!! Cheers!!!![n]"
   },
   {
    "id": "000f0b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "[c:611300]のやつ、[n]もうすっかりええんか？[n]",
-   "en": ""
+   "en": "So [c:611300]'s all better now, is[n]he?[n]"
   },
   {
    "id": "000f45",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、精密検査を何度も受けさせたが[n]後遺症はないらしい。[n]",
-   "en": ""
+   "en": "Yeah. We've had him go through a bunch of[n]thorough exams. No aftereffects, they say.[n]"
   },
   {
    "id": "000f94",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ただ、二週間も意識不明だったからな、[n]もう少し様子は見させるつもりだ。[n]",
-   "en": ""
+   "en": "He was out cold for two weeks, though, so I[n]plan to keep an eye on him a bit longer.[n]"
   },
   {
    "id": "000ff1",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それで・・・験力の方は？[n]",
-   "en": ""
+   "en": "And... what about his gen power?[n]"
   },
   {
    "id": "001021",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あれから何度かテストをしたけど、[n]今は完全に力を失ってるみたい。[n]",
-   "en": ""
+   "en": "We've tested him a few times since then, but[n]it looks like he's lost it completely.[n]"
   },
   {
    "id": "001078",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "そっかぁ。[n]",
-   "en": ""
+   "en": "That so...[n]"
   },
   {
    "id": "00109a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それって、あいつにとって[n]幸せなんかどうか。[n]",
-   "en": ""
+   "en": "Wonder if that's a happy thing for him or not.[n]"
   },
   {
    "id": "0010dd",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さあな。力を持つことが[n]必ずしも幸せじゃないってことは、[n]",
-   "en": ""
+   "en": "Who knows. Having power doesn't always[n]make you happy.[n]"
   },
   {
    "id": "00112c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれたちも良く知ることさ。[n]",
-   "en": ""
+   "en": "We know that better than anybody.[n]"
   },
   {
    "id": "00115e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "でも、本当に彼が[n]“神の器”であるのなら、[n]",
-   "en": ""
+   "en": "But if he really is a \"vessel of the gods,\"[n]"
   },
   {
    "id": "00119f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "その力を、また必要とされる時が[n]来るのかも知れない。[n]",
-   "en": ""
+   "en": "the time may come when that power is[n]needed again.[n]"
   },
   {
    "id": "0011ea",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それまでは、あいつのことを守ってやる[n]必要があんな。[n]",
-   "en": ""
+   "en": "Till then, we're gonna have to look after him.[n]"
   },
   {
    "id": "001235",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その役目はおれたちのもんじゃない。[n]",
-   "en": ""
+   "en": "That's not our job.[n]"
   },
   {
    "id": "00126f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あいつには、あいつを守ってくれる[n]仲間がいる。[n]",
-   "en": ""
+   "en": "He's got friends who'll do that for him.[n]"
   },
   {
    "id": "0012b4",
@@ -552,14 +552,14 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "多分、しばらくは天魔騒ぎも[n]起きないでしょうから・・・[n]",
-   "en": ""
+   "en": "There probably won't be any tenma trouble[n]for a while, so...[n]"
   },
   {
    "id": "001321",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今は静かに、[n]見守ってあげることにしましょう。[n]",
-   "en": ""
+   "en": "for now, let's just quietly watch over him.[n]"
   },
   {
    "id": "001643",
@@ -571,7 +571,7 @@
    "id": "001cb2",
    "kind": "name",
    "jp": "全員",
-   "en": ""
+   "en": "Everyone"
   },
   {
    "id": "001dd2",
@@ -583,7 +583,7 @@
    "id": "002155",
    "kind": "dlg",
    "jp": "セーブしますか？[n]",
-   "en": ""
+   "en": "Do you want to save?[n]"
   },
   {
    "id": "00216d",
@@ -601,7 +601,7 @@
    "id": "002188",
    "kind": "caption",
    "jp": "最初から",
-   "en": ""
+   "en": "From the Start"
   }
  ]
 }

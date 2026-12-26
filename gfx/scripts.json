@@ -1,0 +1,1651 @@
+{
+ "styles": {
+  "script": {
+   "size": 18,
+   "color": [
+    20,
+    20,
+    20
+   ],
+   "align": "left",
+   "valign": "top",
+   "narrow": 0.8
+  },
+  "banner": {
+   "size": 44,
+   "color": [
+    255,
+    255,
+    255
+   ],
+   "color2": [
+    185,
+    195,
+    240
+   ],
+   "outline": [
+    28,
+    36,
+    90,
+    4
+   ],
+   "glow": [
+    255,
+    255,
+    255,
+    3
+   ],
+   "narrow": 0.65
+  }
+ },
+ "pictures": {
+  "3283": [
+   {
+    "fill": [
+     0,
+     0,
+     640,
+     448
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "fill": [
+     16,
+     35,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     60,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     85,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     110,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     135,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     160,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     185,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     210,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     235,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     260,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     285,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     310,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     335,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     360,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     385,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     410,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "text": "[Script]",
+    "box": [
+     30,
+     16,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "Scene: A mountain path",
+    "box": [
+     160,
+     16,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Youichi",
+    "box": [
+     30,
+     66,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"K-Kaniko! And you too, Kanizaburou!\nHow ever did you know I was here!?\"",
+    "box": [
+     160,
+     66,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kaniko",
+    "box": [
+     30,
+     141,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"When it comes to you, I see through everything!\nFor are we two not in love!\"",
+    "box": [
+     160,
+     141,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kanizaburou",
+    "box": [
+     30,
+     216,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"And the same goes for me!\nWhenever you're in a pinch, I'll come running!\"",
+    "box": [
+     160,
+     216,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Youichi",
+    "box": [
+     30,
+     291,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Y-You two... How very dependable you are!\nI am moved! Deeply moved!\nWaaaaah! Waaaaah!\"",
+    "box": [
+     160,
+     291,
+     456,
+     75
+    ],
+    "style": "script",
+    "leading": 25
+   }
+  ],
+  "3284": [
+   {
+    "fill": [
+     0,
+     0,
+     640,
+     448
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "fill": [
+     16,
+     35,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     60,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     85,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     110,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     135,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     160,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     185,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     210,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     235,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     260,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     285,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     310,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     335,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     360,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     385,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     410,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "text": "Kanizaburou",
+    "box": [
+     30,
+     16,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Ha ha ha!\nDon't cry, you rascal, you!\"",
+    "box": [
+     160,
+     16,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kaniko",
+    "box": [
+     30,
+     91,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Do not cry, my sweet.\"",
+    "box": [
+     160,
+     91,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Youichi",
+    "box": [
+     30,
+     141,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Listen to me, you two!\nThe truth is, I've been dragged into\na most outrageous affair!\nLast night, as I was hurrying home after\nclub practice, there appeared, of all things,\na Crab Alien that emits a mysterious pink ray!\"",
+    "box": [
+     160,
+     141,
+     456,
+     150
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kanizaburou",
+    "box": [
+     30,
+     316,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"What did you saaay!?\nWhat a terrifying tale!\"",
+    "box": [
+     160,
+     316,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kaniko",
+    "box": [
+     30,
+     391,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"I'm scared! Oh, I'm so scared!\"",
+    "box": [
+     160,
+     391,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   }
+  ],
+  "3285": [
+   {
+    "fill": [
+     0,
+     0,
+     640,
+     448
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "fill": [
+     16,
+     35,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     60,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     85,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     110,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     135,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     160,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     185,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     210,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     235,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     260,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     285,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     310,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     335,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     360,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     385,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     410,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "text": "Youichi",
+    "box": [
+     30,
+     16,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"The Crab Alien went snip-snip with\nthe claws on both its arms,\nand this is what it said to me.\n'I'll eat ya, raaah!!!'\nIn my terror, I screamed!\n'Like hell you'll eat meeee!! Uoooooh!!'\nI was so unbearably afraid\nthat I turned my back and ran!\nBut from behind me,\nI heard the Crab Alien's bellow!!\n'Don't run awaaaay! Raaaaah!!!'\nI ran!\nI ran and ran and ran some more...\nI ran all night long, and I ended up here.\nAnd there you have it.\"",
+    "box": [
+     160,
+     16,
+     456,
+     375
+    ],
+    "style": "script",
+    "leading": 25
+   }
+  ],
+  "3286": [
+   {
+    "fill": [
+     0,
+     0,
+     640,
+     448
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "fill": [
+     16,
+     35,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     60,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     85,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     110,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     135,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     160,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     185,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     210,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     235,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     260,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     285,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     310,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     335,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     360,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     385,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     410,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "text": "Kaniko",
+    "box": [
+     30,
+     16,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"How awful it must have beeeen!\"",
+    "box": [
+     160,
+     16,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kanizaburou",
+    "box": [
+     30,
+     41,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"You're safe now. For we are here!\"",
+    "box": [
+     160,
+     41,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Youichi",
+    "box": [
+     30,
+     66,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Thank you, you two... I love you both!\nBut wait. Something is strange here!\nYour names are Kanizaburou and Kaniko.\n\"Kani,\" as in \"crab.\"\nAnd what attacked me was a Crab Alien.\nHah!?\nCould it be that you two...\nare really Crab Aliens!?\"",
+    "box": [
+     160,
+     66,
+     456,
+     200
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kaniko",
+    "box": [
+     30,
+     291,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"I'm impressed that you noticed!\"",
+    "box": [
+     160,
+     291,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kanizaburou",
+    "box": [
+     30,
+     341,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Curses, and we were so close!\nYou really are smart, aren't youuu?\"",
+    "box": [
+     160,
+     341,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   }
+  ],
+  "3287": [
+   {
+    "fill": [
+     0,
+     0,
+     640,
+     448
+    ],
+    "color": [
+     255,
+     255,
+     255
+    ]
+   },
+   {
+    "fill": [
+     16,
+     35,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     60,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     85,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     110,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     135,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     160,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     185,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     210,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     235,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     260,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     285,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     310,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     335,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     360,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     385,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "fill": [
+     16,
+     410,
+     608,
+     1
+    ],
+    "color": [
+     205,
+     205,
+     205
+    ]
+   },
+   {
+    "text": "Youichi",
+    "box": [
+     30,
+     16,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Uoooh, I was nearly fooled!\nThank goodness I'm so smart!\"",
+    "box": [
+     160,
+     16,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kaniko",
+    "box": [
+     30,
+     91,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"I'll eat ya, raaaah!!!\"",
+    "box": [
+     160,
+     91,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Youichi",
+    "box": [
+     30,
+     116,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Like hell you'll eat meeee!\nUoooooh!\"",
+    "box": [
+     160,
+     116,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "* Youichi turns his back on the two and flees.",
+    "box": [
+     160,
+     191,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "Kanizaburou",
+    "box": [
+     30,
+     241,
+     122,
+     25
+    ],
+    "style": "script"
+   },
+   {
+    "text": "\"Don't run awaaaay!!!\nRaaaah!!\"",
+    "box": [
+     160,
+     241,
+     456,
+     50
+    ],
+    "style": "script",
+    "leading": 25
+   },
+   {
+    "text": "* Kanizaburou and Kaniko chase after Youichi.",
+    "box": [
+     160,
+     316,
+     456,
+     25
+    ],
+    "style": "script",
+    "leading": 25
+   }
+  ],
+  "3288": [
+   {
+    "patch": [
+     290,
+     29,
+     68,
+     154
+    ],
+    "from": [
+     358,
+     29
+    ],
+    "tile": [
+     28,
+     154
+    ]
+   },
+   {
+    "inpaint": [
+     290,
+     10,
+     74,
+     19
+    ],
+    "ink": [
+     [
+      28,
+      36,
+      90
+     ],
+     [
+      255,
+      255,
+      255
+     ]
+    ],
+    "near": 45,
+    "grow": 3
+   },
+   {
+    "text": "After School",
+    "box": [
+     290,
+     14,
+     72,
+     170
+    ],
+    "style": "banner",
+    "rotate": -90
+   }
+  ]
+ }
+}

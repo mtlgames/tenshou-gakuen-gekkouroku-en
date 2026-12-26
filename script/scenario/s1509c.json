@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ずいぶん歩き回ったが、[n]まだ決まらないな・・[n]",
-   "en": ""
+   "en": "Man, we've walked all over the place, and you[n]still haven't picked anything...[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]も[n]優柔不断だよな。[n]",
-   "en": ""
+   "en": "[c:610100], you're pretty[n]wishy-washy yourself, y'know that?[n]"
   },
   {
    "id": "00008b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "早く決めないと日が暮れちまうぜ。[n]",
-   "en": ""
+   "en": "C'mon, make up your mind or the sun's gonna[n]go down on us.[n]"
   },
   {
    "id": "0000c3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あー、もういい、わかった。[n]おれが決めてやるよ。[n]",
-   "en": ""
+   "en": "Argh, okay, enough, I get it. I'll pick for you.[n]"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうだな・・[n]お、ここの靴屋、ちょっと見ようぜ。[n]",
-   "en": ""
+   "en": "Let's see... Ooh, a shoe store! Let's take a[n]quick look.[n]"
   },
   {
    "id": "000151",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うん、このスニーカー、いかすよ。[n]よし、これにしろ。[n]",
-   "en": ""
+   "en": "Yeah, these sneakers are cool! All right, go[n]with these.[n]"
   },
   {
    "id": "00019c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、おれが気に入ったからだ。[n]",
-   "en": ""
+   "en": "Why? 'Cause I like 'em, dude.[n]"
   },
   {
    "id": "0001d2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうしないといつまで経っても[n]決められないだろ？[n]",
-   "en": ""
+   "en": "Otherwise you're never gonna decide, right?[n]"
   },
   {
    "id": "000219",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、そうだ、これを買え。[n]",
-   "en": ""
+   "en": "Yeah, that's it, buy these.[n]"
   },
   {
    "id": "00024b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だからいいかげんに決めろってば。[n]",
-   "en": ""
+   "en": "C'mon, I'm telling you, just make up your[n]mind already![n]"
   },
   {
    "id": "000283",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "付き合ってるおれの身にも[n]なってくれ。[n]",
-   "en": ""
+   "en": "Have a heart for the guy who has to tag along[n]with you.[n]"
   },
   {
    "id": "0002c0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "頼むよ、もうこれに決めようぜ、[n]な・・？[n]",
-   "en": ""
+   "en": "I'm begging you, man, let's just go with these,[n]okay...?[n]"
   },
   {
    "id": "0002ff",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『いかすスニーカー』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Cool Sneakers.[n]"
   },
   {
    "id": "000368",

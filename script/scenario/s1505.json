@@ -6,112 +6,112 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:611400]の魂神は完全に発現して[n]いるようね。[n]",
-   "en": ""
+   "en": "It looks like [c:611400]'s[n]tamagami has fully manifested.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "him",
    "jp": "いったい、何があったのかしら？[n]",
-   "en": ""
+   "en": "Whatever could have happened?[n]"
   },
   {
    "id": "00008e",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "先の戦いの最中で、彼、[n]えっと・・・[c:611200]？[n]",
-   "en": ""
+   "en": "In the midst of the last battle, he... Now, what[n]was it... [c:611200]?[n]"
   },
   {
    "id": "0000d1",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "彼は魂神自身と心を通い合わせたって[n]いう話よ。[n]",
-   "en": ""
+   "en": "He is said to have communed with the[n]tamagami itself, heart to heart.[n]"
   },
   {
    "id": "000116",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ただ、敵の攻撃を受けて意識を[n]失っている時に見たことなので[n]",
-   "en": ""
+   "en": "However, he saw this while he lay[n]unconscious from an enemy's attack...[n]"
   },
   {
    "id": "000167",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "どこまで信じられる話かは[n]分からないけど。[n]",
-   "en": ""
+   "en": "...so I cannot say how far the tale is to be[n]believed.[n]"
   },
   {
    "id": "0001a8",
    "kind": "dlg",
    "speaker": "him",
    "jp": "魂神と心を通い合わせる？[n]魂神が意識を持っているということ？[n]",
-   "en": ""
+   "en": "Communed with his tamagami? Are you[n]saying that the tamagami has a mind of its[n]own?[n]"
   },
   {
    "id": "0001fb",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "えぇ、その結果、契約を結んだ[n]ということだったわ。[n]",
-   "en": ""
+   "en": "Yes. And as a result, I am told, the two of[n]them formed a pact.[n]"
   },
   {
    "id": "000244",
    "kind": "dlg",
    "speaker": "him",
    "jp": "魂神は[r:6:セルフイメージ]自分自身の姿が映し出されたもの。[n]",
-   "en": ""
+   "en": "A tamagami is a projection of one's own[n]self-image.[n]"
   },
   {
    "id": "000297",
    "kind": "dlg",
    "speaker": "him",
    "jp": "肉体的姿ではなく精神的な姿の具現化が、[n]験力を生み出すきっかけになる。[n]",
-   "en": ""
+   "en": "Giving form to the self, not of the body but of[n]the spirit, is what sparks the birth of gen[n]power.[n]"
   },
   {
    "id": "0002f4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それが、月詠での定義だわ。[n]天照でも、それは変わらないでしょう？[n]",
-   "en": ""
+   "en": "That's how Tsukuyomi defines it. I take it[n]that's no different at Tenshou?[n]"
   },
   {
    "id": "00034b",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もちろんよ。[n]",
-   "en": ""
+   "en": "But of course.[n]"
   },
   {
    "id": "00036f",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "もともと本家の考えを別家が持ち出した[n]だけの話ですもの、同じで当たり前よ。[n]",
-   "en": ""
+   "en": "It was the main house's idea, and a branch[n]merely made off with it. Naturally it is the[n]same.[n]"
   },
   {
    "id": "0003d0",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "魂神と話をするってのは、[n]自分自身と話すようなもの。[n]",
-   "en": ""
+   "en": "To converse with one's tamagami is much like[n]conversing with oneself.[n]"
   },
   {
    "id": "00041b",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ただ、郷司様は少し違う考えをお持ちの[n]ようだわ。[n]",
-   "en": ""
+   "en": "Chief-sama, however, appears to be of a[n]somewhat different opinion.[n]"
   },
   {
    "id": "000462",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "報告はそれで全てかな？[n]",
-   "en": ""
+   "en": "Now then, is that the whole of your report?[n]"
   },
   {
    "id": "000490",
@@ -125,322 +125,322 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]もやや混乱している所が[n]ありましたが、大体はその通りです。[n]",
-   "en": ""
+   "en": "[c:610c00] was a little confused[n]on some points, but that's more or less how it[n]was.[n]"
   },
   {
    "id": "000502",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "魂神と会話をし、さらに契約を結んだ[n]なんて考えられないわ。[n]",
-   "en": ""
+   "en": "To speak with a tamagami, and even form a[n]pact with it? It is inconceivable.[n]"
   },
   {
    "id": "000553",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "えぇ。でも、確かにその後は魂神を[n]自由に使えるようになっていますから[n]",
-   "en": ""
+   "en": "Yes. But it's true that he has been able to use[n]his tamagami freely ever since...[n]"
   },
   {
    "id": "0005ae",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あながち嘘でもないと思います。[n]",
-   "en": ""
+   "en": "...so I don't think it's entirely untrue, either.[n]"
   },
   {
    "id": "0005e4",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "意識を失った状態でみた夢。[n]",
-   "en": ""
+   "en": "A dream he had while unconscious.[n]"
   },
   {
    "id": "000616",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それがきっかけで今まで存在した心理的[n]なカギが外れたということかしら？[n]",
-   "en": ""
+   "en": "Might that have been what undid some lock[n]upon his mind that had been there until now?[n]"
   },
   {
    "id": "000673",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "さぁ、どうかのぉ。[n]",
-   "en": ""
+   "en": "Well, well, I wonder about that.[n]"
   },
   {
    "id": "00069d",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ただ、ワシは彼の[r:2:かみか]神借りした魂が[n]特別なものだったのかもしれんと[n]",
-   "en": ""
+   "en": "It seems to me, though, that the soul the lad[n]has by god-borrowing may have been a[n]special one...[n]"
   },
   {
    "id": "0006ff",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "思っておる。[n]",
-   "en": ""
+   "en": "...or so I have come to think.[n]"
   },
   {
    "id": "000723",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "それも、[r:2:みこ]神子にも匹敵する力を持った[n]魂ではないかとな。[n]",
-   "en": ""
+   "en": "And more, that it may be a soul with power to[n]rival even that of the Divine Child.[n]"
   },
   {
    "id": "00077b",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "神子・・・天が遣わした救世主。[n]",
-   "en": ""
+   "en": "The Divine Child... The savior sent by heaven.[n]"
   },
   {
    "id": "0007b1",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それに匹敵する力・・・[n]",
-   "en": ""
+   "en": "Power to rival that...[n]"
   },
   {
    "id": "0007df",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "以前もおっしゃっていましたが、[n]神借りとは何なのでしょうか？[n]",
-   "en": ""
+   "en": "You mentioned it once before, but what[n]exactly is god-borrowing?[n]"
   },
   {
    "id": "000832",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "そうじゃのぉ。[n]おぬしらには話してもよいか。[n]",
-   "en": ""
+   "en": "Now, let me see. I suppose there's no harm in[n]telling you young ones.[n]"
   },
   {
    "id": "000875",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "天照郷自身も認めてはおらんが、[n]こういう考えがある。[n]",
-   "en": ""
+   "en": "Tenshou Village itself does not accept it,[n]mind you, but there is this way of thinking.[n]"
   },
   {
    "id": "0008c0",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "人は神から魂の一部を借りて[n]この世に生まれてくる。[n]",
-   "en": ""
+   "en": "People borrow a part of their soul from a god,[n]and so are born into this world.[n]"
   },
   {
    "id": "000909",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "そして、死ぬのは神にその魂を[n]返すだけのことだと。[n]",
-   "en": ""
+   "en": "And to die is merely to give that soul back to[n]the god.[n]"
   },
   {
    "id": "000952",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "時に、自分ではない過去の誰かの[n]記憶を持つ者が現れる。[n]",
-   "en": ""
+   "en": "Now and then there appears someone with[n]the memories of another, someone from the[n]past.[n]"
   },
   {
    "id": "00099f",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "それは同じ神から魂を借り受けたのでは[n]ないかと思っておる。[n]",
-   "en": ""
+   "en": "I suspect it is because the two of them[n]borrowed their souls from the same god.[n]"
   },
   {
    "id": "0009f0",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "仏教で言う輪廻転生に近い考えですわね。[n]",
-   "en": ""
+   "en": "It resembles the Buddhist idea of the cycle of[n]rebirth.[n]"
   },
   {
    "id": "000a2e",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "そうじゃな。まさに転生と言ってもよい。[n]",
-   "en": ""
+   "en": "Just so. You might very well call it rebirth.[n]"
   },
   {
    "id": "000a6c",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "人の魂は神の一部だとしたら、[n]",
-   "en": ""
+   "en": "If the human soul is a part of a god...[n]"
   },
   {
    "id": "000aa0",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "それはたかだか数十年で消え去って[n]しまうようなものではあるまい。[n]",
-   "en": ""
+   "en": "...then surely it is no such thing as would[n]vanish away in a few short decades.[n]"
   },
   {
    "id": "000af7",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "そして、全ての生きとし生けるものが[n]あまねく魂を持ち、[n]",
-   "en": ""
+   "en": "And if every living thing under the sun has a[n]soul...[n]"
   },
   {
    "id": "000b44",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "天魔にも魂があるのだとしたら、[n]",
-   "en": ""
+   "en": "...and if tenma, too, have souls...[n]"
   },
   {
    "id": "000b7a",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "人と天魔の間にどれほどの違いが[n]あるのじゃろうか？[n]",
-   "en": ""
+   "en": "...then how great a difference can there be[n]between humans and tenma, I wonder?[n]"
   },
   {
    "id": "000bc3",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "人と天魔が同じものと？[n]",
-   "en": ""
+   "en": "You mean that humans and tenma are the[n]same?[n]"
   },
   {
    "id": "000bf1",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ほっほっほ、これは口がすべった。[n]",
-   "en": ""
+   "en": "Ho ho ho, now there my tongue ran away[n]with me.[n]"
   },
   {
    "id": "000c29",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "こんなことばかり言っておるから、[n]",
-   "en": ""
+   "en": "It's because I'm forever saying such things,[n]you see...[n]"
   },
   {
    "id": "000c61",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ワシは長老連の中でも、[n][r:2:いたん]異端扱いされるわけじゃな。[n]",
-   "en": ""
+   "en": "...that I'm treated as a heretic, even among[n]the Elders.[n]"
   },
   {
    "id": "000cb7",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "いえ、素敵な考えだと思います。[n]",
-   "en": ""
+   "en": "No, I think it's a lovely idea.[n]"
   },
   {
    "id": "000ced",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "人の魂は神から借りたもの。[n]そして、死はそれを返すということ…[n]",
-   "en": ""
+   "en": "The human soul is borrowed from a god. And[n]death means giving it back...[n]"
   },
   {
    "id": "000d42",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ふーん。神借りかぁ。[n]",
-   "en": ""
+   "en": "Hmm. God-borrowing, huh?[n]"
   },
   {
    "id": "000d6e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それって、つまり私たちはみんな神様の[n]魂の一部を持ってきているということ？[n]",
-   "en": ""
+   "en": "So that would mean every one of us came[n]here carrying a part of a god's soul?[n]"
   },
   {
    "id": "000dcf",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "そういうことになるわね。[n]",
-   "en": ""
+   "en": "That is what it would mean, yes.[n]"
   },
   {
    "id": "000dff",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "現に若林が験力を発現したきっかけは、[n]過去に存在した人の意識、[n]",
-   "en": ""
+   "en": "Indeed, what first awakened Wakabayashi's[n]gen power was the mind of a person who[n]lived in the past...[n]"
   },
   {
    "id": "000e54",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "記憶の再生だったわ。[n]",
-   "en": ""
+   "en": "...and the reliving of that person's memories.[n]"
   },
   {
    "id": "000e80",
    "kind": "dlg",
    "speaker": "him",
    "jp": "記憶の[r:2:こうさ]交叉ね。[n]",
-   "en": ""
+   "en": "Crossed memories.[n]"
   },
   {
    "id": "000eb3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ウチの生徒にもそういう傾向があるのは、[n]すでに判明しているわ。[n]",
-   "en": ""
+   "en": "We've already established that some of our[n]own students show the same tendency.[n]"
   },
   {
    "id": "000f08",
    "kind": "dlg",
    "speaker": "him",
    "jp": "しかし、転生ねぇ・・・[n]",
-   "en": ""
+   "en": "Still, rebirth, huh...?[n]"
   },
   {
    "id": "000f36",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんたの転生前はなんとなく[n]想像できるわね。[n]",
-   "en": ""
+   "en": "I think I can pretty much picture what you[n]were in your past life.[n]"
   },
   {
    "id": "000f79",
    "kind": "dlg",
    "speaker": "him",
    "jp": "意地の悪いママ母ってとこね。[n]",
-   "en": ""
+   "en": "The wicked stepmother, I'd say.[n]"
   },
   {
    "id": "000fad",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "どういう意味かしら？[n]",
-   "en": ""
+   "en": "And what, pray, is that supposed to mean?[n]"
   },
   {
    "id": "000fd9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そういう意味よ。[n]",
-   "en": ""
+   "en": "Exactly what it sounds like.[n]"
   },
   {
    "id": "001001",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "すいません。[n]次のプログラムをお願いできますか？[n]",
-   "en": ""
+   "en": "Excuse me. Could you start the next program[n]for us, please?[n]"
   },
   {
    "id": "001048",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あ、あぁ。ごめんなさい。[n]今、出すわね。[n]",
-   "en": ""
+   "en": "Oh, r-right. Sorry. I'll bring it up now.[n]"
   },
   {
    "id": "001113",

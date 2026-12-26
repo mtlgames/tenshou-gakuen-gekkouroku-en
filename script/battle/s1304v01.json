@@ -6,77 +6,77 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "いいか、ここで足止めされるわけには[n]いかない。[n]",
-   "en": ""
+   "en": "Listen, we can't afford to get pinned down[n]here.[n]"
   },
   {
    "id": "00005f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ヘリを攻撃されないようにするんだ。[n]",
-   "en": ""
+   "en": "Don't let them attack the chopper.[n]"
   },
   {
    "id": "000099",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "壊したら、高そうだしな。[n]",
-   "en": ""
+   "en": "Yeah, bet it'd cost a fortune if we broke it.[n]"
   },
   {
    "id": "0000c9",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "来ます。[n]",
-   "en": ""
+   "en": "They are coming.[n]"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あぁ、ダメーーー[n]",
-   "en": ""
+   "en": "Aaah, nooo![n]"
   },
   {
    "id": "000111",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "しまった。[n]",
-   "en": ""
+   "en": "Damn![n]"
   },
   {
    "id": "000133",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "これで全部？[n]",
-   "en": ""
+   "en": "Is that all of them?[n]"
   },
   {
    "id": "000157",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "みたいね。[n]",
-   "en": ""
+   "en": "It looks that way.[n]"
   },
   {
    "id": "000179",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それで、またコレに乗っていくの？[n]",
-   "en": ""
+   "en": "So, uh, we're getting back in this thing?[n]"
   },
   {
    "id": "0001b1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それしかあるまい。[n]それとも歩くか？[n]",
-   "en": ""
+   "en": "We don't have much choice. Or would you[n]rather walk?[n]"
   },
   {
    "id": "0001ec",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いえ、遠慮させてもらいます。[n]",
-   "en": ""
+   "en": "No, sir, I'll pass on that, thanks.[n]"
   }
  ]
 }

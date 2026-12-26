@@ -6,497 +6,497 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、光丁度よかった。[n]交代の時間だって。[n]",
-   "en": ""
+   "en": "Oh, Hikaru, perfect timing. They say it's time[n]to switch.[n]"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あれ、由紀ちゃんが交代？[n]",
-   "en": ""
+   "en": "Huh? You're taking over, Yuki-chan?[n]"
   },
   {
    "id": "00028e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、本当は結崎くんの番なんだけど[n]見つからなくって、[n]",
-   "en": ""
+   "en": "Well, it's really Yuuzaki-kun's turn, but I[n]couldn't find him...[n]"
   },
   {
    "id": "0002d9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "とりあえずそれまでピンチヒッター[n]",
-   "en": ""
+   "en": "...so I'm pinch-hitting till he shows up.[n]"
   },
   {
    "id": "000311",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーい、それじゃがんばってね。[n][c:610600]、由紀ちゃん！[n]",
-   "en": ""
+   "en": "Okaaay! Good luck, then![n][c:610600], Yuki-chan![n]"
   },
   {
    "id": "00035c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お昼時なのに、[c:610f00]は[n]割を食っちゃったね。[n]",
-   "en": ""
+   "en": "It's lunchtime and you're stuck up here,[n][c:610f00]. You drew the short[n]straw, huh?[n]"
   },
   {
    "id": "00039f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まぁ、あとで温めておいてあげるよ。[n]",
-   "en": ""
+   "en": "Well, I'll warm some up for you later.[n]"
   },
   {
    "id": "0003d9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うーん、それにしてもまだ[n]信じられないな。[n]",
-   "en": ""
+   "en": "Hmm... I still can't believe it, you know.[n]"
   },
   {
    "id": "00041a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ、あの壁。[n]",
-   "en": ""
+   "en": "That. That wall.[n]"
   },
   {
    "id": "000440",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あんなの見てると、これって夢なんじゃ[n]ないのかなぁと思っちゃう。[n]",
-   "en": ""
+   "en": "When I look at it, I start to think maybe this[n]is all a dream.[n]"
   },
   {
    "id": "000497",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それどころか・・・[n]",
-   "en": ""
+   "en": "And that's not even all of it...[n]"
   },
   {
    "id": "0004c1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]ってあんな化け物みたいの[n]と戦っていたんだよね。[n]",
-   "en": ""
+   "en": "[c:610f00], you've been fighting[n]those monster things, haven't you?[n]"
   },
   {
    "id": "00050b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。水守先生には危ないからって[n]言われてたんだけど[n]",
-   "en": ""
+   "en": "Mm-hmm. Mizumori-sensei told me not to,[n]because it's dangerous...[n]"
   },
   {
    "id": "000556",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "こっそり見ちゃった。[n]",
-   "en": ""
+   "en": "...but I sneaked a peek.[n]"
   },
   {
    "id": "000582",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうだよねぇ・・・[n]",
-   "en": ""
+   "en": "Yeah, I guess so...[n]"
   },
   {
    "id": "0005ac",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんか、あの時の[c:610f00]って[n]わたしたちと全然ちがうように見えた。[n]",
-   "en": ""
+   "en": "You know, [c:610f00], back then[n]you looked completely different from the rest[n]of us.[n]"
   },
   {
    "id": "000603",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "えっと、なんて言えばいいのかな。[n]",
-   "en": ""
+   "en": "Um, how should I put it...[n]"
   },
   {
    "id": "00063b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだか、コミックのヒーローみたいで[n]格好良かったよ。[n]",
-   "en": ""
+   "en": "You were like a hero out of a comic book. It[n]was really cool.[n]"
   },
   {
    "id": "000688",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "理緒の言ってたこと、[n]少しわかったかも。[n]",
-   "en": ""
+   "en": "I think maybe I get what Rio was saying now.[n]A little.[n]"
   },
   {
    "id": "0006c7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は、わたしたちの知らない[n]所で、あんな戦いをしているのに[n]",
-   "en": ""
+   "en": "You're out there fighting battles like that,[n][c:610f00], where none of us even[n]know about it...[n]"
   },
   {
    "id": "000719",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしが心配だとか、理解できるとか、[n]バカみたいだよね・・・[n]",
-   "en": ""
+   "en": "...and here I was, going on about being[n]worried, or being able to understand. I'm so[n]silly...[n]"
   },
   {
    "id": "00076c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、あんな風に戦う[c:610f00]の[n]こと見てて思ったの。[n]",
-   "en": ""
+   "en": "But watching you fight like that,[n][c:610f00], I thought something.[n]"
   },
   {
    "id": "0007b5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "バカみたいだけど、[n]危険なことしないで欲しいって・・[n]",
-   "en": ""
+   "en": "It's silly, I know, but... I don't want you to do[n]anything dangerous...[n]"
   },
   {
    "id": "000800",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、[c:610f00]やＳＧコースの[n]みんなには戦う理由があるんだよね。[n]",
-   "en": ""
+   "en": "But you have a reason to fight,[n][c:610f00]. You and everyone in[n]the SG course.[n]"
   },
   {
    "id": "000855",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "今もわたしたちのことを守ってくれて[n]いるんだもの。[n]",
-   "en": ""
+   "en": "I mean, you're protecting us right this minute.[n]"
   },
   {
    "id": "00089e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だからね、わたし思った。[n]",
-   "en": ""
+   "en": "So you know, I thought about it.[n]"
   },
   {
    "id": "0008ce",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしに出来ることってほんの少しかも[n]しれないけど、[n]",
-   "en": ""
+   "en": "There may only be a tiny little bit that I can[n]do...[n]"
   },
   {
    "id": "000919",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、そのほんの少しの分だけでも、[n][c:610f00]の力になれたらなって。[n]",
-   "en": ""
+   "en": "...but even if it's just that tiny little bit, I'd[n]like to be of help to you,[n][c:610f00].[n]"
   },
   {
    "id": "000970",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "まぁ、レトルト温めたりとか、[n]それぐらいかもしれないけどね。[n]",
-   "en": ""
+   "en": "Well, I guess that comes down to heating up[n]ready meals and things like that, though.[n]"
   },
   {
    "id": "0009c3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、ズルイよ。[n]",
-   "en": ""
+   "en": "Oh, that's not fair.[n]"
   },
   {
    "id": "0009eb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと言われたら、[n]決心にぶっちゃうよ。[n]",
-   "en": ""
+   "en": "When you say things like that, I start to[n]waver.[n]"
   },
   {
    "id": "000a2e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、うれしい。[n]",
-   "en": ""
+   "en": "But I'm happy.[n]"
   },
   {
    "id": "000a56",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと言って、ダメだよ。[n]",
-   "en": ""
+   "en": "But you can't say something like that and[n]then...[n]"
   },
   {
    "id": "000a8a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "変なドラマみたいに帰ってこないの[n]とかって。[n]",
-   "en": ""
+   "en": "...never come back, like in some weird TV[n]drama.[n]"
   },
   {
    "id": "000acd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そういうのはナシね。[n]",
-   "en": ""
+   "en": "None of that, okay?[n]"
   },
   {
    "id": "000af9",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だから・・・わたしも好きだから。[n]約束して、無事に帰ってくるって。[n]",
-   "en": ""
+   "en": "Because... I love you, too. So promise me[n]you'll come back safe.[n]"
   },
   {
    "id": "000b52",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それだけが、わたしのお願い。[n]",
-   "en": ""
+   "en": "That's the only thing I ask.[n]"
   },
   {
    "id": "000b86",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、もう一つだけお願いしていい？[n]",
-   "en": ""
+   "en": "Oh, can I ask for just one more thing?[n]"
   },
   {
    "id": "000bbe",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの・・・[n]",
-   "en": ""
+   "en": "Um...[n]"
   },
   {
    "id": "000be0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "無事に戻ってくるって証をくれない？[n]",
-   "en": ""
+   "en": "Could you give me something to prove you'll[n]come back safe?[n]"
   },
   {
    "id": "000c1a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、がんばって。[n]",
-   "en": ""
+   "en": "Mm-hmm. Good luck.[n]"
   },
   {
    "id": "000c44",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしも祈ってる。ＳＧコースの[n]みんなが無事に戻ってくること。[n]",
-   "en": ""
+   "en": "I'll be praying, too. That everyone in the SG[n]course comes back safe.[n]"
   },
   {
    "id": "000c99",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の分は１．５倍[n]祈っておくね。[n]",
-   "en": ""
+   "en": "I'll pray one and a half times as hard for you,[n][c:610f00].[n]"
   },
   {
    "id": "000cd1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だからね、お願い。[n]",
-   "en": ""
+   "en": "So please.[n]"
   },
   {
    "id": "000cfb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "無事に戻ってきてね。[n]",
-   "en": ""
+   "en": "Come back safe, okay?[n]"
   },
   {
    "id": "000d27",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "待っているから。[n]",
-   "en": ""
+   "en": "I'll be waiting.[n]"
   },
   {
    "id": "000d4f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そっかぁ・・・やっぱり、わたしじゃ[n][c:610f00]の力になれないもんね。[n]",
-   "en": ""
+   "en": "I see... I guess I really can't be any help to[n]you, [c:610f00].[n]"
   },
   {
    "id": "000da6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんだか、くやしいなぁ・・・[n]",
-   "en": ""
+   "en": "That kind of hurts, you know...[n]"
   },
   {
    "id": "000dda",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "でも、祈ってる・・・[n]みんなが無事に戻ってくること。[n]",
-   "en": ""
+   "en": "But I'll be praying... That everyone comes[n]back safe.[n]"
   },
   {
    "id": "000e25",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]の分は、１．５倍祈ってる。[n]",
-   "en": ""
+   "en": "I'll pray one and a half times as hard for you,[n][c:610f00].[n]"
   },
   {
    "id": "000e5a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だからね・・・お願い。[n]無事に戻ってきて・・・[n]",
-   "en": ""
+   "en": "So... please. Come back safe...[n]"
   },
   {
    "id": "000e9f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、わたしが決心して、[n]ちゃんとね、[c:610f00]のこと[n]",
-   "en": ""
+   "en": "Oh, come on. I made up my mind that I was[n]going to be good, [c:610f00]...[n]"
   },
   {
    "id": "000ee8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "笑顔で応援しようと思って[n]がんばってるのに[n]",
-   "en": ""
+   "en": "...and cheer you on with a smile, and I'm[n]trying so hard...[n]"
   },
   {
    "id": "000f29",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんで、きみがそんな顔してるの？[n]",
-   "en": ""
+   "en": "...so why are you the one making that face?[n]"
   },
   {
    "id": "000f61",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしの決心まで[n]にぶってきちゃうよぉ・・[n]",
-   "en": ""
+   "en": "Now you've got me wavering, too...[n]"
   },
   {
    "id": "000fa2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあ、こういうのはどう？[n]",
-   "en": ""
+   "en": "Then how about this?[n]"
   },
   {
    "id": "000fd4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしを守るために戦って、っていうの。[n]ダメ？あつかましすぎる？[n]",
-   "en": ""
+   "en": "\"Fight to protect me.\" Like that. No good? Is[n]that asking too much?[n]"
   },
   {
    "id": "00102b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そういうの格好良いじゃない。[n]ヒーローだよ。[n]",
-   "en": ""
+   "en": "Doesn't it sound cool, though? You'd be a[n]hero.[n]"
   },
   {
    "id": "00106e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしは・・・[n]",
-   "en": ""
+   "en": "And me...[n]"
   },
   {
    "id": "001094",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ヒロインになれるかなぁ？[n]",
-   "en": ""
+   "en": "Could I be the heroine, I wonder?[n]"
   },
   {
    "id": "0010c4",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だからがんばって。[n]",
-   "en": ""
+   "en": "So do your best.[n]"
   },
   {
    "id": "0010ee",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの化け物みたいのやっつけて、[n]そして無事に戻ってきて。[n]",
-   "en": ""
+   "en": "Beat those monster things, and then come[n]back safe.[n]"
   },
   {
    "id": "00113d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お願い。[n]",
-   "en": ""
+   "en": "Please.[n]"
   }
  ]
 }

@@ -6,189 +6,189 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000715",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "000766",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "000794",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "0007c2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000821",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00085b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0008b0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "0008dc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おいっすー、光交代だぞ。[n]",
-   "en": ""
+   "en": "Yo! Hikaru, time to switch![n]"
   },
   {
    "id": "00090c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やったーご飯たべてーそれから・・・[n]",
-   "en": ""
+   "en": "Yaaay! I'm gonna eat, and then I'm gonna...[n]"
   },
   {
    "id": "000946",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "すぐ寝たら、牛になるぞ。[n]",
-   "en": ""
+   "en": "Go to bed right after you eat and you'll turn[n]into a cow, y'know.[n]"
   },
   {
    "id": "000976",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そんなことしないよ。[n]",
-   "en": ""
+   "en": "I'm not gonna do that![n]"
   },
   {
    "id": "0009a2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃあ、あとがんばってね[n][c:610600]、亮ちゃん。[n]",
-   "en": ""
+   "en": "Okay, the rest is up to you! Good luck,[n][c:610600], Ryou-chan![n]"
   },
   {
    "id": "0009e5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おう。[n]",
-   "en": ""
+   "en": "You got it.[n]"
   },
   {
    "id": "000a03",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだか変なもんだよなぁ。[n]",
-   "en": ""
+   "en": "It's kinda weird, huh?[n]"
   },
   {
    "id": "000a35",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "学校がヘンテコな壁に囲まれて、[n]外には天魔がウジャウジャいるってのに[n]",
-   "en": ""
+   "en": "There's this freaky wall around the school,[n]and the outside's crawling with tenma...[n]"
   },
   {
    "id": "000a90",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょっとばかりこの状況に慣れてきてる。[n]",
-   "en": ""
+   "en": "...and I'm actually sorta getting used to it.[n]"
   },
   {
    "id": "000ace",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どうだ、[c:610100]。[n]おまえも慣れたか？[n]",
-   "en": ""
+   "en": "How about you, [c:610100]? You[n]used to it yet?[n]"
   },
   {
    "id": "000b09",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いや、験力。力にさ。[n]",
-   "en": ""
+   "en": "Nah, I mean gen power. The power, dude.[n]"
   },
   {
    "id": "000b35",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれはさ、ガキの頃から修行と称して[n]いろいろと訓練を積まされてさ、[n]",
-   "en": ""
+   "en": "Me, I've been put through all kinds of drills[n]since I was a kid. \"Training,\" they called it.[n]"
   },
   {
    "id": "000b8e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それなりにその意味も知ってたけどさ[n]",
-   "en": ""
+   "en": "So I kinda knew what it all meant, y'know?[n]"
   },
   {
    "id": "000bc8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえは、験力が発現して[n]それからすぐに月詠に来てさ。[n]",
-   "en": ""
+   "en": "But you, your gen power showed up and bam,[n]you got shipped off to Tsukuyomi.[n]"
   },
   {
    "id": "000c15",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もう一年近くになるが、考えてるヒマも[n]ないぐらい、いろいろあったからさ。[n]",
-   "en": ""
+   "en": "It's been almost a year now, and so much has[n]happened there's been no time to even think.[n]"
   },
   {
    "id": "000c74",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なぁ、[c:610100]。[n]おまえはなぜ戦ってる？[n]",
-   "en": ""
+   "en": "Hey, [c:610100]. Why do you[n]fight?[n]"
   },
   {
    "id": "000cb1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いや、何のために戦っているんだ？[n]そういうの考えたことないか？[n]",
-   "en": ""
+   "en": "I mean, what are you fighting for? You ever[n]think about stuff like that?[n]"
   },
   {
    "id": "000d06",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれはさ、修行の間ずっとそればかり[n]考えていたよ。[n]",
-   "en": ""
+   "en": "Me, it's all I thought about, the whole time I[n]was training.[n]"
   },
   {
    "id": "000d4f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でもさ、今は・・・守りたいものが[n]できたからな。[n]",
-   "en": ""
+   "en": "But now... I've got something I wanna protect,[n]y'know?[n]"
   },
   {
    "id": "000d96",
@@ -202,77 +202,77 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今の台詞、おれには似合わなかったな。[n]はははははははは。[n]",
-   "en": ""
+   "en": "Man, that line did not suit me at all.[n]Ahahahahahaha![n]"
   },
   {
    "id": "000e01",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でも、今はその理由がおれには[n]しっかりと見えるよ。[n]",
-   "en": ""
+   "en": "But for real, now I can see it. My reason.[n]Clear as day.[n]"
   },
   {
    "id": "000e4a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だからさ・・・あれ、何を言おうと[n]してたんだっけ・・・[n]",
-   "en": ""
+   "en": "So, like... Huh? What was I gonna say again...?[n]"
   },
   {
    "id": "000e97",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、いっか。[n]",
-   "en": ""
+   "en": "Ah, whatever.[n]"
   },
   {
    "id": "000ebd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "とりあえずさ、[n]この戦いは負けられねーなってさ。[n]",
-   "en": ""
+   "en": "Point is, no way are we losing this one.[n]"
   },
   {
    "id": "000f04",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "守ろうぜ、おれたちの学校をさ。[n]",
-   "en": ""
+   "en": "Let's protect it, dude. Our school.[n]"
   },
   {
    "id": "000f3a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれたちの居場所をさ。[n]",
-   "en": ""
+   "en": "The place where we belong.[n]"
   },
   {
    "id": "000f68",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、[c:610100]。[n]今おまえ、妙なこと考えてなかったか？[n]",
-   "en": ""
+   "en": "Hey, [c:610100]. You were just[n]thinking something dumb, weren't you?[n]"
   },
   {
    "id": "000fb1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえはー４月までは月詠生なんだから、[n]ここが、おまえの母校なの。[n]",
-   "en": ""
+   "en": "Listen, you're a Tsukuyomi student till April.[n]That makes this place your school too.[n]"
   },
   {
    "id": "00100a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから、合ってるの。[n]わかったか？ははははははははは。[n]",
-   "en": ""
+   "en": "So I had it right. Got it? Ahahahahahaha![n]"
   },
   {
    "id": "001057",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だからさ、頑張ろうぜ。[n]",
-   "en": ""
+   "en": "So c'mon, let's give it all we've got.[n]"
   },
   {
    "id": "0010b9",

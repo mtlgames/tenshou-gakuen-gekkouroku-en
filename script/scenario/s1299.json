@@ -6,77 +6,77 @@
    "kind": "dlg",
    "speaker": "sei",
    "jp": "あ、そこのおふたりさん！[n]ちょっとちょっと！[n]",
-   "en": ""
+   "en": "Hey, you two over there! C'mere, c'mere![n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "sei",
    "jp": "パズル研究会名物、[n]『スライドパズル』やってんだ。[n]",
-   "en": ""
+   "en": "We're running the Puzzle Club's famous[n]Sliding Puzzle![n]"
   },
   {
    "id": "0000a6",
    "kind": "dlg",
    "speaker": "sei",
    "jp": "ちょっと遊んでってよ。[n]いいモノあげるからさ！[n]",
-   "en": ""
+   "en": "Stay and play a round! There's something[n]good in it for you![n]"
   },
   {
    "id": "0000eb",
    "kind": "dlg",
    "speaker": "sei",
    "jp": "いいね。はい、お二人さん。[n]ごあんなーい。[n]",
-   "en": ""
+   "en": "That's the spirit! Okay, party of two, right this[n]waaay![n]"
   },
   {
    "id": "00012c",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "スライドパズルを開始します[n]",
-   "en": ""
+   "en": "The Sliding Puzzle will now begin.[n]"
   },
   {
    "id": "00015e",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "これが完成図です[n]絵柄を覚えてください[n]",
-   "en": ""
+   "en": "This is the finished picture. Memorize the[n]design.[n]"
   },
   {
    "id": "00019b",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "では、シャッフルします[n]",
-   "en": ""
+   "en": "The pieces will now be shuffled.[n]"
   },
   {
    "id": "0001c9",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "スライドパズル、スタート！[n]",
-   "en": ""
+   "en": "Sliding Puzzle, start![n]"
   },
   {
    "id": "0001fb",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "スタートボタンでリタイア[n]セレクトボタンで完成絵表示[n]",
-   "en": ""
+   "en": "START button: Give up[n]SELECT button: Show the finished picture[n]"
   },
   {
    "id": "000244",
    "kind": "dlg",
    "speaker": "sei",
    "jp": "はいはい、お疲れさん。[n]これ、参加賞ね。[n]",
-   "en": ""
+   "en": "Okay, okay, nice work. Here, a little[n]something for taking part.[n]"
   },
   {
    "id": "000283",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『月光コイン』[c:600300]枚手に入れた[n]",
-   "en": ""
+   "en": "Moonlight Coins obtained: [c:600300][n]"
   },
   {
    "id": "0002bb",
@@ -90,63 +90,63 @@
    "kind": "dlg",
    "speaker": "sei",
    "jp": "これがあると児童研究会の[n]『Ｇ★Ｇマシーン』が遊べるよ。[n]",
-   "en": ""
+   "en": "With these you can play the G★G Machine[n]over at the Children's Culture Club.[n]"
   },
   {
    "id": "00033e",
    "kind": "dlg",
    "speaker": "sei",
    "jp": "ついでだから、遊んでいきな。[n]『Ｇ★Ｇマシーン』でＧＯ！[n]",
-   "en": ""
+   "en": "You're here anyway, so go have a play! G★G[n]Machine, GO![n]"
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "Ｇ★Ｇマシーンを開始します。[n]",
-   "en": ""
+   "en": "The G★G Machine will now begin.[n]"
   },
   {
    "id": "0003c1",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "月光コインを投入する枚数を[n]選んでください。[n]",
-   "en": ""
+   "en": "Choose how many Moonlight Coins to insert.[n]"
   },
   {
    "id": "000402",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "おめでとうございます。[n]『[c:600400]』が当たりました！[n]",
-   "en": ""
+   "en": "Congratulations! You won this prize:[n][c:600400]![n]"
   },
   {
    "id": "00044b",
    "kind": "dlg",
    "speaker": "sei",
    "jp": "お、いいのが出たじゃないか。[n]ラッキーだな。[n]",
-   "en": ""
+   "en": "Ooh, you got a good one! Lucky you![n]"
   },
   {
    "id": "00048e",
    "kind": "dlg",
    "speaker": "sei",
    "jp": "寄ってってくれて、ありがとな。[n]じゃあな！[n]",
-   "en": ""
+   "en": "Thanks for stopping by. See ya![n]"
   },
   {
    "id": "0004cf",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "月光録モードで『スライドパズル』が[n]遊べるようになった[n]",
-   "en": ""
+   "en": "You can now play the Sliding Puzzle in[n]Gekkouroku Mode.[n]"
   },
   {
    "id": "00051c",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "月光録モードで『Ｇ★Ｇマシーン』が[n]遊べるようになった[n]",
-   "en": ""
+   "en": "You can now play the G★G Machine in[n]Gekkouroku Mode.[n]"
   },
   {
    "id": "000595",
@@ -170,19 +170,19 @@
    "id": "0006f1",
    "kind": "choice",
    "jp": "１枚",
-   "en": ""
+   "en": "1 coin"
   },
   {
    "id": "000700",
    "kind": "choice",
    "jp": "３枚",
-   "en": ""
+   "en": "3 coins"
   },
   {
    "id": "00070f",
    "kind": "choice",
    "jp": "５枚",
-   "en": ""
+   "en": "5 coins"
   },
   {
    "id": "000765",

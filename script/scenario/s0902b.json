@@ -6,252 +6,252 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ここが渋谷ですかーー[n]",
-   "en": ""
+   "en": "So this is Shibuyaaa![n]"
   },
   {
    "id": "000046",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ、渋谷・・・[n]",
-   "en": ""
+   "en": "Hm, Shibuya...[n]"
   },
   {
    "id": "00006e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "そういえば確か、南宮総代から[n]頼まれ事があったような・・[n]",
-   "en": ""
+   "en": "Come to think of it, I do believe President[n]Nanguu charged me with some errand...[n]"
   },
   {
    "id": "0000bd",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ん、[c:610b00]、[n]なにかあったかな？[n]",
-   "en": ""
+   "en": "Hm, [c:610b00], does anything[n]come to mind?[n]"
   },
   {
    "id": "0000f4",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・・チョコ？[n]むむ、それだ。思い出した。[n]",
-   "en": ""
+   "en": "....Chocolate? Mm, that is it. I remember.[n]"
   },
   {
    "id": "000137",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "買い物をしなければ。[n]",
-   "en": ""
+   "en": "I must do some shopping.[n]"
   },
   {
    "id": "000163",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "“なんとかかんとか”という店が[n]この街にあるはずなのですが。[n]",
-   "en": ""
+   "en": "A shop called \"Something-or-Other\" ought to[n]be found in this district.[n]"
   },
   {
    "id": "0001b6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんとかかんとか、って[n]それじゃ、わかんねーなぁ。[n]",
-   "en": ""
+   "en": "\"Something-or-Other\"? Well, that doesn't tell[n]us a thing.[n]"
   },
   {
    "id": "0001ff",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、どうした[c:610100]。[n]",
-   "en": ""
+   "en": "Oh, what's up, [c:610100]?[n]"
   },
   {
    "id": "00022b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "“ショコラ・ぺぺ”？[n]",
-   "en": ""
+   "en": "\"Chocolat Pepe\"?[n]"
   },
   {
    "id": "000257",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、あそこか。[n]",
-   "en": ""
+   "en": "Oh yeah, that place.[n]"
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "女の子に何回か連れていかれたから[n]場所は知ってる。[n]",
-   "en": ""
+   "en": "Girls have dragged me there a couple of[n]times, so I know where it is.[n]"
   },
   {
    "id": "0002c8",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おぉ、そうです、[n]その名前です。[n]",
-   "en": ""
+   "en": "Ohh, yes, that is the name.[n]"
   },
   {
    "id": "0002ff",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "南宮総代はその店の[n]",
-   "en": ""
+   "en": "President Nanguu, it seems, desires that[n]shop's[n]"
   },
   {
    "id": "000329",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "“なんとかかんとか”[n]",
-   "en": ""
+   "en": "\"Something-or-Other,\"[n]"
   },
   {
    "id": "000355",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "という品をご所望らしいのですが。[n]",
-   "en": ""
+   "en": "or so the item is called.[n]"
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だからわかんねーって。[n]",
-   "en": ""
+   "en": "Like I said, that tells us nothing.[n]"
   },
   {
    "id": "0003bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "[c:610100]は[n]聞いてないのか？[n]",
-   "en": ""
+   "en": "[c:610100], she didn't tell you?[n]"
   },
   {
    "id": "0003e9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ドラジェとコニャック？[n]",
-   "en": ""
+   "en": "\"Dragee and Cognac\"?[n]"
   },
   {
    "id": "000417",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、たしか・・[n]あの店でも人気あるやつだな。[n]",
-   "en": ""
+   "en": "Oh, right... pretty sure that's one of their[n]popular ones.[n]"
   },
   {
    "id": "00045c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "なかなか頼もしいですな。[n]ではその店へ行きましょう。[n]",
-   "en": ""
+   "en": "You are most dependable. Let us be off to this[n]shop, then.[n]"
   },
   {
    "id": "0004a7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お前が頼りなさすぎだ。[n]ま、しょーがねーな、行くか。[n]",
-   "en": ""
+   "en": "And you're way too UNdependable. Eh,[n]whatever, let's go.[n]"
   },
   {
    "id": "0004f2",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "チョコレート、[n]私も食べたいです。[n]",
-   "en": ""
+   "en": "I would like to eat some chocolate too.[n]"
   },
   {
    "id": "00052b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ついでに僕らの分も[n]買ってみようか。[n]",
-   "en": ""
+   "en": "Perhaps we could buy some for ourselves[n]while we're at it.[n]"
   },
   {
    "id": "000566",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕もちょっと興味あるし。[n]",
-   "en": ""
+   "en": "I'm a little curious myself.[n]"
   },
   {
    "id": "000596",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "うれしいですっ。[n]",
-   "en": ""
+   "en": "I am so happy![n]"
   },
   {
    "id": "0005be",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "総代との約束は果たせそうだ。[n]よしよし。[n]",
-   "en": ""
+   "en": "It seems I shall keep my promise to the[n]President. Good, good.[n]"
   },
   {
    "id": "0005fd",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・・いかん。[n]完全に忘れてしまった。[n]",
-   "en": ""
+   "en": "....This is bad. I have completely forgotten.[n]"
   },
   {
    "id": "00063c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・・メモもないの？[n]",
-   "en": ""
+   "en": "....You didn't write it down?[n]"
   },
   {
    "id": "00066a",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "うむ。ない。[n]不覚・・・・・・[n]",
-   "en": ""
+   "en": "Hm. I did not. A grievous blunder......[n]"
   },
   {
    "id": "00069f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、しょーがねーよ。[n]歩き回ってたら思い出すかもな。[n]",
-   "en": ""
+   "en": "Eh, nothing you can do about it. Maybe it'll[n]come back to you while we walk around.[n]"
   },
   {
    "id": "0006ea",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "せっかく来たんだし、[n]ぶらぶらして行こうぜ。[n]",
-   "en": ""
+   "en": "We came all this way, so let's wander around[n]a bit.[n]"
   },
   {
    "id": "00072d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕も渋谷見物したいだろ？[n]",
-   "en": ""
+   "en": "Yuu, you wanna see Shibuya too, right?[n]"
   },
   {
    "id": "00075d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "したいですっ。[n]",
-   "en": ""
+   "en": "I do![n]"
   },
   {
    "id": "000783",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっし、渋谷なら任せろ。[n]裏の裏まで案内してやるぜ。[n]",
-   "en": ""
+   "en": "All right! Leave Shibuya to me. I'll show you[n]the back alleys behind the back alleys.[n]"
   },
   {
    "id": "0007ce",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あんまり変なとこに[n]行かないようにね・・[n]",
-   "en": ""
+   "en": "Nowhere too strange, if you don't mind...[n]"
   },
   {
    "id": "000872",

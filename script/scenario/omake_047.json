@@ -6,14 +6,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "渡すってなに？[n]もしかしていいもの？[n]",
-   "en": ""
+   "en": "Give us what? Is it something good?[n]"
   },
   {
    "id": "00005f",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんだろ、なんだろ。[n]",
-   "en": ""
+   "en": "What is it, what is iiit?[n]"
   },
   {
    "id": "00008b",
@@ -27,147 +27,147 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これは・・・・[n]",
-   "en": ""
+   "en": "This is...[n]"
   },
   {
    "id": "0000d1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "多分、辛い戦いになるわ。[n]",
-   "en": ""
+   "en": "This will probably be a hard fight.[n]"
   },
   {
    "id": "000101",
    "kind": "dlg",
    "speaker": "him",
    "jp": "だからね、せめて出来ることは全てして[n]あげたいからね。[n]",
-   "en": ""
+   "en": "So I want to do everything for you that I[n]possibly can, at the very least.[n]"
   },
   {
    "id": "00014e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "密かに集めていたのよ。[n]",
-   "en": ""
+   "en": "That's why I've been collecting these on the[n]quiet.[n]"
   },
   {
    "id": "00017c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そして、これは昴生。あなたに。[n]",
-   "en": ""
+   "en": "And this one, Kousei, is for you.[n]"
   },
   {
    "id": "0001b2",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "これは・・・[n]",
-   "en": ""
+   "en": "Is this...?[n]"
   },
   {
    "id": "0001d6",
    "kind": "dlg",
    "speaker": "him",
    "jp": "月詠は、天照郷から分かれ出て生まれた。[n]",
-   "en": ""
+   "en": "Tsukuyomi was born when it split off from[n]Tenshou Village.[n]"
   },
   {
    "id": "000214",
    "kind": "dlg",
    "speaker": "him",
    "jp": "その時に、天照郷を出た家の中には宝具[n]と言える武具を携えてきた家もあった。[n]",
-   "en": ""
+   "en": "Some of the families that left Tenshou Village[n]back then brought along weapons you could[n]call sacred treasures.[n]"
   },
   {
    "id": "000275",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そのうちの一つ、月詠に伝わる剣。[n]",
-   "en": ""
+   "en": "This is one of those: a sword handed down in[n]Tsukuyomi.[n]"
   },
   {
    "id": "0002ad",
    "kind": "dlg",
    "speaker": "him",
    "jp": "魔を斬り、鬼を斬る。月詠の姿を映した[n]ともいえる凶剣『[r:2:ほくしん]北辰　[r:2:はぐん]破軍』。[n]",
-   "en": ""
+   "en": "It cuts down tenma and demons alike. A[n]baleful sword, you might say the very image[n]of Tsukuyomi: \"Hokushin Hagun\".[n]"
   },
   {
    "id": "000324",
    "kind": "dlg",
    "speaker": "him",
    "jp": "長らく封印されてきた剣よ。[n]",
-   "en": ""
+   "en": "It's been kept sealed away for a very long[n]time.[n]"
   },
   {
    "id": "000356",
    "kind": "dlg",
    "speaker": "him",
    "jp": "その力は持つ者の心の力に呼応し、[n]時に強大な力を持つと言われている。[n]",
-   "en": ""
+   "en": "They say its power answers to the strength of[n]its owner's heart, and at times it becomes[n]tremendously strong.[n]"
   },
   {
    "id": "0003b1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "だけど、その心に歪みあれば人に敵する[n]剣にもなりうる。[n]",
-   "en": ""
+   "en": "But if there's anything twisted in that heart,[n]it can turn into a sword that is an enemy to[n]people.[n]"
   },
   {
    "id": "0003fe",
    "kind": "dlg",
    "speaker": "him",
    "jp": "強力で危険な力。[n]",
-   "en": ""
+   "en": "A mighty power, and a dangerous one.[n]"
   },
   {
    "id": "000426",
    "kind": "dlg",
    "speaker": "him",
    "jp": "昴生、これをあなたに託します。[n]",
-   "en": ""
+   "en": "Kousei, I entrust this to you.[n]"
   },
   {
    "id": "00045c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・・・ですが、おれは・・・[n]",
-   "en": ""
+   "en": "......But I'm...[n]"
   },
   {
    "id": "000490",
    "kind": "dlg",
    "speaker": "him",
    "jp": "大丈夫。あなたは変わったわ。[n]",
-   "en": ""
+   "en": "It's all right. You've changed.[n]"
   },
   {
    "id": "0004c4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "いえ変わったというのとは少し違うわね。[n]",
-   "en": ""
+   "en": "No, \"changed\" isn't quite the word for it.[n]"
   },
   {
    "id": "000502",
    "kind": "dlg",
    "speaker": "him",
    "jp": "初めてあなたに会った時に感じた、[n]誰かを守りたいという純粋な想い。[n]",
-   "en": ""
+   "en": "It's what I felt in you the first time we met:[n]that pure wish to protect someone.[n]"
   },
   {
    "id": "00055b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それがあなたには宿っている。[n]",
-   "en": ""
+   "en": "It lives in you.[n]"
   },
   {
    "id": "00058f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今のあなたになら使いこなせるはず。[n]",
-   "en": ""
+   "en": "The way you are now, you should be able to[n]master it.[n]"
   },
   {
    "id": "0005c9",
@@ -181,126 +181,126 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "はい・・・ありがとうございます。[n]期待に応えてみせます。[n]",
-   "en": ""
+   "en": "Yes, ma'am... Thank you. I will live up to your[n]expectations.[n]"
   },
   {
    "id": "00064e",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『北辰　破軍』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Hokushin Hagun.[n]"
   },
   {
    "id": "000682",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ねぇねぇ、もう終わり？[n][c:610600]の分は？[n]",
-   "en": ""
+   "en": "Hey, hey, is that all? What about something[n]for [c:610600]?[n]"
   },
   {
    "id": "0006bf",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それも用意してはいたんだけどね、[n]さっき連絡があって[n]",
-   "en": ""
+   "en": "I did have something ready, but I got a call[n]just a little while ago.[n]"
   },
   {
    "id": "00070a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "天照郷の方でも用意しているようよ。[n]",
-   "en": ""
+   "en": "It seems they've prepared something over in[n]Tenshou Village too.[n]"
   },
   {
    "id": "000744",
    "kind": "dlg",
    "speaker": "him",
    "jp": "多分、[c:611400]に必要となる武具の[n]はず。[n]",
-   "en": ""
+   "en": "It's probably the very weapon[n][c:611400] is going to need.[n]"
   },
   {
    "id": "000781",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おい、エラいデカいのんが[n]校庭に来てんで。[n]",
-   "en": ""
+   "en": "Hey, there's one heck of a big fella sittin' out[n]in the schoolyard.[n]"
   },
   {
    "id": "0007c2",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あんまり時間かけとると騒ぎになんで。[n]急いでくれるか？[n]",
-   "en": ""
+   "en": "If we take too long, there's gonna be a fuss.[n]Mind hurryin' it up?[n]"
   },
   {
    "id": "00080f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "結崎、館脇、昴生、操、理緒、光、夕。[n]そして、[c:611400]。[n]",
-   "en": ""
+   "en": "Yuuzaki, Tatewaki, Kousei, Misao, Rio,[n]Hikaru, Yuu. And [c:611400].[n]"
   },
   {
    "id": "00085c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "みんな無事で戻るように。[n]",
-   "en": ""
+   "en": "Come back safe, every one of you.[n]"
   },
   {
    "id": "00088c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それじゃあ、タカ、御神。お願いね。[n]",
-   "en": ""
+   "en": "All right. Taka, Mikami, I'm counting on you.[n]"
   },
   {
    "id": "0008c6",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『シルバーバレット』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Silver Bullet.[n]"
   },
   {
    "id": "000900",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『シルバーホーク』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Silver Hawk.[n]"
   },
   {
    "id": "000938",
    "kind": "dlg",
    "speaker": "him",
    "jp": "館脇の『シルバーバレット』、[n]光の『シルバーホーク』[n]",
-   "en": ""
+   "en": "Tatewaki gets the Silver Bullet, and Hikaru[n]gets the Silver Hawk.[n]"
   },
   {
    "id": "000983",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ともに特別に儀式を施した弾、矢に[n]なっているわ。[n]",
-   "en": ""
+   "en": "The bullets and the arrows have both been[n]through a special ritual.[n]"
   },
   {
    "id": "0009ca",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの・・・もしかして、これ[n]純銀製ですか？[n]",
-   "en": ""
+   "en": "Um... Would these happen to be pure silver,[n]by any chance?[n]"
   },
   {
    "id": "000a0b",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うわ、すごーい。[n]",
-   "en": ""
+   "en": "Whoa, cooool![n]"
   },
   {
    "id": "000a33",
    "kind": "dlg",
    "speaker": "him",
    "jp": "目玉が飛び出るぐらい高いから[n]ムダ撃ちしないでちょうだいよ。[n]",
-   "en": ""
+   "en": "They cost so much it'd make your eyes pop[n]out, so don't you go wasting any shots.[n]"
   },
   {
    "id": "000a86",
@@ -314,133 +314,133 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "冗談よ。思いっきりやっちゃっていいわ。[n]気にしないで。[n]",
-   "en": ""
+   "en": "Just kidding. Go ahead and let them have it.[n]Don't worry about it.[n]"
   },
   {
    "id": "000af5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "わーい、すごーい。[n]",
-   "en": ""
+   "en": "Yaaay, awesome![n]"
   },
   {
    "id": "000b1f",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『竜王布』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Dragon King Cloth.[n]"
   },
   {
    "id": "000b4f",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『ダークムーンカード』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Dark Moon Card.[n]"
   },
   {
    "id": "000b8b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "結崎の『竜王布』は[n]漢代から伝わる名品、[n]",
-   "en": ""
+   "en": "Yuuzaki's Dragon King Cloth is a masterpiece[n]handed down since the Han dynasty.[n]"
   },
   {
    "id": "000bca",
    "kind": "dlg",
    "speaker": "him",
    "jp": "理緒の『ダークムーンカード』は[n]１４世紀の宮廷占星術師が秘蔵した品[n]",
-   "en": ""
+   "en": "Rio's Dark Moon Card was the secret treasure[n]of a fourteenth-century court astrologer.[n]"
   },
   {
    "id": "000c23",
    "kind": "dlg",
    "speaker": "him",
    "jp": "どちらもいわくありの一品よ。[n]",
-   "en": ""
+   "en": "They're both pieces with quite a history.[n]"
   },
   {
    "id": "000c57",
    "kind": "dlg",
    "speaker": "him",
    "jp": "入手するために、[n]わざわざ海外まで出向いたのよ。[n]",
-   "en": ""
+   "en": "I went all the way overseas to get my hands[n]on them, you know.[n]"
   },
   {
    "id": "000c9e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーん、おれはてっきり[n]遊びに行ってるのかと思ってたぜ。[n]",
-   "en": ""
+   "en": "Huuuh. And here I was sure you were just off[n]having fun.[n]"
   },
   {
    "id": "000ced",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まぁ、それもあるんだけどね。[n]",
-   "en": ""
+   "en": "Well, there was some of that too.[n]"
   },
   {
    "id": "000d21",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "指先に吸い付いてくるよう・・・[n]この手触りは・・・[n]",
-   "en": ""
+   "en": "It's like it clings to my fingertips... The feel of[n]this...[n]"
   },
   {
    "id": "000d6a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それから操にはこれを。[n]",
-   "en": ""
+   "en": "And this is for you, Misao.[n]"
   },
   {
    "id": "000d98",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "これは・・・『[r:3:うずめ]宇受売』[n]",
-   "en": ""
+   "en": "This is... \"Uzume\".[n]"
   },
   {
    "id": "000dd3",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『宇受売』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Uzume.[n]"
   },
   {
    "id": "000e03",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あなたが月詠に入った時にね[n]親父さんから預かったのよ。[n]",
-   "en": ""
+   "en": "Your father left it with me when you entered[n]Tsukuyomi.[n]"
   },
   {
    "id": "000e50",
    "kind": "dlg",
    "speaker": "him",
    "jp": "必要な時にはこれを、と。[n]それが今だろうからね。[n]",
-   "en": ""
+   "en": "He said to give it to you when the time came.[n]I'd say that's now.[n]"
   },
   {
    "id": "000e97",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "似合わないことをする。[n]",
-   "en": ""
+   "en": "That isn't like him at all.[n]"
   },
   {
    "id": "000ec5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そういうもんよ。[n]",
-   "en": ""
+   "en": "That's how it goes with fathers.[n]"
   },
   {
    "id": "000eed",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ありがたく。[n]使わせてもらう。[n]",
-   "en": ""
+   "en": "I accept it gratefully. I'll put it to good use.[n]"
   }
  ]
 }

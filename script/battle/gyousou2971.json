@@ -5,13 +5,13 @@
    "id": "00004e",
    "kind": "dlg",
    "jp": "７１階到達です[n]おめでとうございます[n]",
-   "en": ""
+   "en": "You have reached floor 71. Congratulations![n]"
   },
   {
    "id": "000084",
    "kind": "dlg",
    "jp": "『天、降る刻』が使用可能になりました[n]",
-   "en": ""
+   "en": "When Heaven Falls can now be used.[n]"
   }
  ]
 }

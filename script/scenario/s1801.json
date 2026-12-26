@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "それじゃあ、状況を整理してみましょう。[n]",
-   "en": ""
+   "en": "All right, let's go over where we stand.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "昼夜の進み方がズレてしまっているので[n]わかりにくいが・・・[n]",
-   "en": ""
+   "en": "It's hard to tell, with day and night out of[n]whack, but...[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "時間にして８０時間は、[n]天魔の追加の攻撃はなし。[n]",
-   "en": ""
+   "en": "By the clock, it's been eighty hours without[n]another tenma attack.[n]"
   },
   {
    "id": "0000f0",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "外の壁も変化なしや。[n]",
-   "en": ""
+   "en": "Ain't been no change in the outer wall,[n]neither.[n]"
   },
   {
    "id": "00011c",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "館脇の提案でデジカメで定点撮影して[n]みたが、こっちでもほぼ変化なしや。[n]",
-   "en": ""
+   "en": "We took up Tatewaki's idea and shot it from a[n]fixed spot with a digital camera. Next to no[n]change there, too.[n]"
   },
   {
    "id": "000179",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "食事の方は、一食分の量を７０％に[n]まで減らしていますが、[n]",
-   "en": ""
+   "en": "As for foood, we've cut each meal down to[n]seventy percent, but...[n]"
   },
   {
    "id": "0001c8",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "引き延ばしてもあと三食分程度までが[n]限界です。[n]",
-   "en": ""
+   "en": "even if we stretch it out, about three more[n]meals is all we can manage.[n]"
   },
   {
    "id": "00020d",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "それに、精神的な部分が心配です…[n]",
-   "en": ""
+   "en": "And I'm worried about how everyone's feeling[n]inside, too...[n]"
   },
   {
    "id": "000245",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "七瀬さん達が中心になって、[n]レクリエーションの方法を考えてますが[n]",
-   "en": ""
+   "en": "Nanase-san and the others are taking the lead[n]and thinking up some recreation, but...[n]"
   },
   {
    "id": "00029c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "こういう異常事態ですから・・[n]",
-   "en": ""
+   "en": "with things as strange as they are...[n]"
   },
   {
    "id": "0002d0",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "そろそろ、選択肢を考えるべき時期に[n]入ったと言えますね。[n]",
-   "en": ""
+   "en": "I would say the time has come to start[n]weighing our options.[n]"
   },
   {
    "id": "00031f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい・・・[n]",
-   "en": ""
+   "en": "Hey...[n]"
   },
   {
    "id": "000341",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "結崎！[n]",
-   "en": ""
+   "en": "Yuuzaki![n]"
   },
   {
    "id": "00035f",
@@ -104,28 +104,28 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あの壁を崩せへんかと、何度か験力に[n]よる攻撃を試してもらったんやけど[n]",
-   "en": ""
+   "en": "We had folks try hittin' that wall with gen[n]power a few times, see if it'd come down,[n]"
   },
   {
    "id": "0003ee",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ビクともせーへんかったわ。[n]",
-   "en": ""
+   "en": "but it didn't budge one inch.[n]"
   },
   {
    "id": "000420",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "外での解除は進んでいるはずですが、[n]",
-   "en": ""
+   "en": "They should be making progress with[n]dispelling it from the outside,[n]"
   },
   {
    "id": "00045a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "外と中の時間の進み方の違いが[n]わからないので、いつ救援が来るか…[n]",
-   "en": ""
+   "en": "but we do not know how differently time[n]passes out there, so when help will arrive...[n]"
   },
   {
    "id": "0004b1",
@@ -153,119 +153,119 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんか・・・こういう空気苦手・・・・[n]",
-   "en": ""
+   "en": "I kinda... don't like it when it gets all heavy[n]like this...[n]"
   },
   {
    "id": "000589",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "何か打つ手があればいいのですが・・・[n]",
-   "en": ""
+   "en": "If only there were something we could do...[n]"
   },
   {
    "id": "0005c5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "むずかしいわね・・・[n]",
-   "en": ""
+   "en": "It's a tough one...[n]"
   },
   {
    "id": "0005f1",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "姫宮学長。今、この場での決定権は、[n]あなたにあると思います。[n]",
-   "en": ""
+   "en": "Headmistress Himemiya. As I see it, the right[n]to decide here and now rests with you.[n]"
   },
   {
    "id": "000644",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "決断が必要な時ですよ。[n]",
-   "en": ""
+   "en": "This is a time that calls for a decision.[n]"
   },
   {
    "id": "000672",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかってるわよ。[n]",
-   "en": ""
+   "en": "I know that.[n]"
   },
   {
    "id": "00069a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "悪いけど、一人にして頂戴。[n]",
-   "en": ""
+   "en": "Sorry, but give me some time alone.[n]"
   },
   {
    "id": "0006cc",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あと１２時間は現状維持。[n]見張り忘れないでね。[n]",
-   "en": ""
+   "en": "We hold as we are for another twelve hours.[n]And don't forget to keep watch.[n]"
   },
   {
    "id": "000711",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "戦いの中で命を落とすならまだしも、[n]こういう状態は・・・[n]",
-   "en": ""
+   "en": "Losing our lives in battle would be one thing.[n]But this...[n]"
   },
   {
    "id": "000760",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やめてよ、昴生！[n]命を落とすなんて言い方！[n]",
-   "en": ""
+   "en": "Stop it, Kousei! Don't talk about losing our[n]lives![n]"
   },
   {
    "id": "0007a1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だが、このまま行けば、あの鬼王の言う[n]通り逃げ場もないまま死を待つだけだ。[n]",
-   "en": ""
+   "en": "If this goes on, it'll be as that Demon King[n]said. No way out. Nothing to do but wait for[n]death.[n]"
   },
   {
    "id": "000802",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いい加減にしろよ昴生。[n]",
-   "en": ""
+   "en": "Cut it out already, Kousei.[n]"
   },
   {
    "id": "000830",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "じゃあお前は、[c:610100]に[n]生け贄になれって言うのかよ！[n]",
-   "en": ""
+   "en": "So what, you're telling [c:610100][n]to go be a sacrifice!?[n]"
   },
   {
    "id": "00087b",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "そんなことは言っていない。[n]だが、このままでは・・・[n]",
-   "en": ""
+   "en": "I said no such thing. But at this rate...[n]"
   },
   {
    "id": "0008c6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから、それが言ってるって[n]言うんだよ！[n]",
-   "en": ""
+   "en": "And I'm telling you, that IS saying it![n]"
   },
   {
    "id": "000905",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ちょ、ちょっと、ちょっとぉ・・・[n]",
-   "en": ""
+   "en": "H-Hey, c'mon, you guyyys...[n]"
   },
   {
    "id": "00093d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "結崎さん、剣持さん・・・[n]やめてください。[n]",
-   "en": ""
+   "en": "Yuuzaki-san, Kenmochi-san... Please stop.[n]"
   },
   {
    "id": "00097e",
@@ -286,56 +286,56 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そうだ。争いあってどうするんだ。[n]",
-   "en": ""
+   "en": "Quite right. What good will fighting each[n]other do?[n]"
   },
   {
    "id": "000a12",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんな姿を見たら、[n]あの鬼王は笑うだろうさ。[n]",
-   "en": ""
+   "en": "If that Demon King could see us like this, he[n]would laugh.[n]"
   },
   {
    "id": "000a55",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こんなことで、チームワークを乱して[n]どうする？[n]",
-   "en": ""
+   "en": "What is the sense in ruining our teamwork[n]over something like this?[n]"
   },
   {
    "id": "000a9a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ヤツとの決戦の時にそなえて[n]万全の準備をする。[n]",
-   "en": ""
+   "en": "We make every possible preparation for the[n]decisive battle with him.[n]"
   },
   {
    "id": "000adf",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それが、僕達のやるべきことだ。[n]",
-   "en": ""
+   "en": "That is what we ought to be doing.[n]"
   },
   {
    "id": "000b15",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大丈夫、外からの助けは来る。[n]",
-   "en": ""
+   "en": "It's all right. Help will come from outside.[n]"
   },
   {
    "id": "000b49",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "だからね、[c:610500]。[n]変な考えを起こしちゃだめよ。[n]",
-   "en": ""
+   "en": "So, [c:610500], don't you go[n]getting any funny ideas.[n]"
   },
   {
    "id": "000b90",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わかっていると思うけどね。[n]",
-   "en": ""
+   "en": "Not that I need to tell you that.[n]"
   },
   {
    "id": "000ed5",

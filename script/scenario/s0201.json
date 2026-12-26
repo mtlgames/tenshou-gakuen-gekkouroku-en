@@ -13,7 +13,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "部費けずられちゃうらしいんだよ。[n]うん、緊急事態だからなぁ。[n]",
-   "en": "they're gonna slash the club's budget. Yep, it's[n]a real emergency.[n]"
+   "en": "I hear they're gonna slash the club's budget.[n]Yep, it's a real emergency.[n]"
   },
   {
    "id": "0000c2",
@@ -223,7 +223,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょ、ちょ、ちょっと、[n][c:610f00]の意志を・・・[n]",
-   "en": "W-W-Wait a second, what about what[n][c:610f00] wants...?[n]"
+   "en": "W-W-Wait a second! Doesn't[n][c:610f00] get a say in this...?[n]"
   },
   {
    "id": "0008e2",
@@ -237,7 +237,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "[c:611000]、おまえには[n]才能が宿っている。[n]",
-   "en": "[c:611000], there is talent[n]dwelling in you.[n]"
+   "en": "[c:611000], within you there lies a[n]talent.[n]"
   },
   {
    "id": "00094c",
@@ -433,7 +433,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それに、伊達先輩の押しの強さに[n]勝てるやつはいないし。[n]",
-   "en": "Besides, once Date-senpai starts pushing,[n]nobody can beat him.[n]"
+   "en": "Besides, nobody can stand up to Date-senpai[n]once he gets goin'.[n]"
   },
   {
    "id": "001019",
@@ -538,7 +538,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そんなに喜んでもらえると、[n]おれも嬉しいぜ。[n]",
-   "en": "To see you this delighted delights me as well.[n]"
+   "en": "To see you this happy gladdens my heart as[n]well.[n]"
   },
   {
    "id": "0013a4",
@@ -615,7 +615,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それを、自主映画コンテストに[n]エントリーする。[n]",
-   "en": "That film, we then enter in an independent[n]film contest.[n]"
+   "en": "Then we shall enter it in an independent film[n]contest.[n]"
   },
   {
    "id": "001643",
@@ -671,7 +671,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よーし、新生映画研究部のスタートを[n]祝って・・・[n]",
-   "en": "Very well! To celebrate the launch of the[n]newborn Film Club...[n]"
+   "en": "Very well! To celebrate the rebirth of our[n]Film Club...[n]"
   },
   {
    "id": "00186c",
@@ -763,7 +763,7 @@
    "id": "0029c3",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": "On Campus - Day"
+   "en": "Campus - Day"
   }
  ]
 }

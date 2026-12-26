@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あてが外れたな。[n]",
-   "en": ""
+   "en": "Well, that didn't pan out.[n]"
   },
   {
    "id": "000042",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "仲間の危機で、[n]魂神が発動するかと思ったけど。[n]",
-   "en": ""
+   "en": "I was thinkin' a friend in trouble might set[n]that tamagami off,[n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "その前に、[n]別のやつが発動してもうた。[n]",
-   "en": ""
+   "en": "but somebody else went off first.[n]"
   },
   {
    "id": "0000c4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、それこそイレギュラーだ。[n]",
-   "en": ""
+   "en": "Yeah. Talk about an irregularity.[n]"
   },
   {
    "id": "0000fa",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "光、最後のミッション、[n]なんで動いたんだよ。[n]",
-   "en": ""
+   "en": "Hikaru, in that last mission, why did you[n]move?[n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕は動くなって言ったはずだぞ。[n]",
-   "en": ""
+   "en": "I distinctly told you to stay where you were.[n]"
   },
   {
    "id": "000173",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "え、で、でもミッチーが危なかったし…[n]",
-   "en": ""
+   "en": "Huh? B-But you were in danger, Mitchy...[n]"
   },
   {
    "id": "0001af",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だいたい、ＶＲトレーニングなんだから[n]やられても死ぬわけじゃないのに。[n]",
-   "en": ""
+   "en": "It's VR training, for heaven's sake. Even if I'd[n]been taken down, I wouldn't have died.[n]"
   },
   {
    "id": "00020c",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、でも、それってホンモノだったら[n]死んじゃうってことでしょ。[n]",
-   "en": ""
+   "en": "But, but, that means if it was the real thing,[n]you would've died, right?[n]"
   },
   {
    "id": "000263",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そういう話じゃない。[n]あの時だって・・・[n]",
-   "en": ""
+   "en": "That is not the point. It was the same that[n]other time...[n]"
   },
   {
    "id": "0002a2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "・・・・・・・ミッチー、ごめんなさい。[n]",
-   "en": ""
+   "en": ".......Mitchy, I'm sorry.[n]"
   },
   {
    "id": "0002e0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、光！[n]",
-   "en": ""
+   "en": "Ah, Hikaru![n]"
   },
   {
    "id": "000300",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おい、道文。[n]いっちまったぞ、いいのか。[n]",
-   "en": ""
+   "en": "H-Hey, Michifumi. She just ran off, dude. You[n]okay with that?[n]"
   },
   {
    "id": "000343",
@@ -104,35 +104,35 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お先に失礼します。[n]",
-   "en": ""
+   "en": "If you'll excuse me, I'll be going.[n]"
   },
   {
    "id": "00039f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え？おい、[c:610100]、どうしよう？[n]一体どうしたんだ、急に？[n]",
-   "en": ""
+   "en": "Huh? Hey, [c:610100], what do we[n]do? What the heck's gotten into them all of a[n]sudden?[n]"
   },
   {
    "id": "0003ee",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "な、な、どうしよう？[n]",
-   "en": ""
+   "en": "C-C'mon, what do we do?[n]"
   },
   {
    "id": "00041a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "こういうのは、[n]あんまり周りが騒がない方がいいのよ。[n]",
-   "en": ""
+   "en": "With this sort of thing, it's better if the[n]people around them don't make a fuss.[n]"
   },
   {
    "id": "000465",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そのうち、もとに戻るわ。[n]",
-   "en": ""
+   "en": "They'll be back to normal before you know it.[n]"
   },
   {
    "id": "000495",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・ねぇ、ねぇ[c:610f00]、結崎くん。[n]何かあったの？[n]",
-   "en": ""
+   "en": "...Hey, [c:610f00], Yuuzaki-kun.[n]Did something happen?[n]"
   },
   {
    "id": "0005cc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "え？ん・・まぁ・・・・・・[n]",
-   "en": ""
+   "en": "Huh? Uh... yeah, kinda......[n]"
   },
   {
    "id": "0005fe",
@@ -188,91 +188,91 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、マジメに話してるのに・・[n]",
-   "en": ""
+   "en": "Come on, I'm being serious here...[n]"
   },
   {
    "id": "000658",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そっかぁ・・・[n]",
-   "en": ""
+   "en": "I see...[n]"
   },
   {
    "id": "00067e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いつも、あんなに仲良いのにね。[n]どうしたんだろ？[n]",
-   "en": ""
+   "en": "And they're always so close, too. I wonder[n]what happened?[n]"
   },
   {
    "id": "0006c5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーーん、夫婦ゲンカ？ってとこ？[n]ははは。[n]",
-   "en": ""
+   "en": "Hmmm, a lovers' spat? Somethin' like that?[n]Hahaha.[n]"
   },
   {
    "id": "000706",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・・ごめんなさい。[n]",
-   "en": ""
+   "en": "......I'm sorry.[n]"
   },
   {
    "id": "000738",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そっかぁ・・・わからないけど[n]なにかあったのね・・・[n]",
-   "en": ""
+   "en": "I see... I don't really get it, but something[n]happened, didn't it...?[n]"
   },
   {
    "id": "000783",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "図書館に行ってくる。[n]",
-   "en": ""
+   "en": "I'm going to the library.[n]"
   },
   {
    "id": "0007af",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光も、お散歩。[n]",
-   "en": ""
+   "en": "Hikaru's going for a walk too.[n]"
   },
   {
    "id": "0007d5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーーん、まいったなぁ。[n]空気が重くて、たまらん。[n]",
-   "en": ""
+   "en": "Maaan, this sucks. The mood in here's so[n]heavy, I can't take it.[n]"
   },
   {
    "id": "00081e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちょっと、気になるから光の様子[n]みてくるね。[n]",
-   "en": ""
+   "en": "I'm a little worried, so I'll go check on Hikaru,[n]okay?[n]"
   },
   {
    "id": "000861",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そだ。気になるって言えば、[n]部室にも顔出してみてね。[n]",
-   "en": ""
+   "en": "Oh, right. Speaking of worried, could you look[n]in on the clubroom too?[n]"
   },
   {
    "id": "0008b0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "なんか、伊達先輩。昨日も徹夜で[n]部室に[r:1:こ]籠もってたみたいだから。[n]",
-   "en": ""
+   "en": "It sounds like Date-senpai shut himself up in[n]there all night again yesterday.[n]"
   },
   {
    "id": "00090e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それじゃ、お願いね。[n]",
-   "en": ""
+   "en": "Okay, I'm counting on you.[n]"
   },
   {
    "id": "0009f1",
@@ -296,7 +296,7 @@
    "id": "001239",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": "On Campus - Day"
+   "en": "Campus - Day"
   }
  ]
 }

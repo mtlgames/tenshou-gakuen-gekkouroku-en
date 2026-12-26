@@ -6,56 +6,56 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "こんなものでよろしいかな？[n]淑女紳士の方々。[n]",
-   "en": ""
+   "en": "Is this to your satisfaction, ladies and[n]gentlemen?[n]"
   },
   {
    "id": "00005d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ちょっとサービスしすぎだけどね。[n]",
-   "en": ""
+   "en": "You are being a little too generous, if[n]anything.[n]"
   },
   {
    "id": "000095",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "ほう、素晴らしい。[n]ほめてやるぞ。喜ぶがいい。[n]",
-   "en": ""
+   "en": "Hoh, splendid. I shall praise you. Rejoice.[n]"
   },
   {
    "id": "0000da",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "結構です。[n]",
-   "en": ""
+   "en": "No, thank you.[n]"
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "だが、そろそろ時間のようだ。[n]名残惜しいがここでお別れだ[r:3:じょじょうふ]女丈夫よ。[n]",
-   "en": ""
+   "en": "But the hour has come, it seems. Loath as I[n]am to go, here we part, valiant ladies.[n]"
   },
   {
    "id": "000168",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あ、ちょっと！[n]待ちなさい！[n]",
-   "en": ""
+   "en": "W-Wait! Stop right there![n]"
   },
   {
    "id": "00019b",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "逃げられてしまいましたね。[n]",
-   "en": ""
+   "en": "He has gotten away from us.[n]"
   },
   {
    "id": "0001cd",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "忌々しいわ。[n]",
-   "en": ""
+   "en": "How infuriating.[n]"
   }
  ]
 }

@@ -6,210 +6,210 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "や、[c:610300]。[n]ここで会うのって珍しくない？[n]",
-   "en": ""
+   "en": "Hey, [c:610300]. Not often I run[n]into you here.[n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "こんにちは、[n][c:610800]。[n]",
-   "en": ""
+   "en": "Hello, [c:610800].[n]"
   },
   {
    "id": "000088",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、夕と一緒に勉強してたの。[n]",
-   "en": ""
+   "en": "Yeah, I was studying with Yuu.[n]"
   },
   {
    "id": "0000be",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ＳＧコースはじまるまで、[n]まだ時間あるからさ。[n]",
-   "en": ""
+   "en": "We've still got time before the SG course[n]starts.[n]"
   },
   {
    "id": "000103",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "良かったら、[c:610800]も[n]一緒に勉強しませんか？[n]",
-   "en": ""
+   "en": "If you would like, [c:610800],[n]won't you study with us?[n]"
   },
   {
    "id": "000144",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "そうですか・・・[n]残念です・・[n]",
-   "en": ""
+   "en": "I see... That is too bad...[n]"
   },
   {
    "id": "000179",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "冷たいねー、[c:610300]。[n]付き合ってあげればいいじゃない。[n]",
-   "en": ""
+   "en": "That's cold, [c:610300]. Would it[n]kill you to keep her company?[n]"
   },
   {
    "id": "0001c6",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、いえ、これから特訓ですし・・[n]",
-   "en": ""
+   "en": "Oh, no, we do have training after this...[n]"
   },
   {
    "id": "0001fe",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]にも事情が[n]あるでしょうから・・[n]",
-   "en": ""
+   "en": "I am sure you have your reasons,[n][c:610800]...[n]"
   },
   {
    "id": "000238",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わがまま言って、すみませんでした。[n]",
-   "en": ""
+   "en": "I am sorry for being selfish.[n]"
   },
   {
    "id": "000272",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほんとにいい子だね、夕・・[n]",
-   "en": ""
+   "en": "Yuu, you're such a good kid...[n]"
   },
   {
    "id": "0002a4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、[n]勉強していくんでしょ？[n]",
-   "en": ""
+   "en": "[c:610300], you're going to stay[n]and study, right?[n]"
   },
   {
    "id": "0002d8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "夕の邪魔はしないようにね。[n]",
-   "en": ""
+   "en": "Just don't get in Yuu's way.[n]"
   },
   {
    "id": "00030a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わあ、うれしいです。[n]",
-   "en": ""
+   "en": "Oh, I am so happy![n]"
   },
   {
    "id": "000336",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "夕に教えてあげなよ。[n]わたしも手伝うからさ。[n]",
-   "en": ""
+   "en": "Go on, help Yuu study. I'll pitch in, too.[n]"
   },
   {
    "id": "000379",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よし、じゃあ、勉強開始。[n]",
-   "en": ""
+   "en": "Okay, let's get studying.[n]"
   },
   {
    "id": "0003a9",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わからないとこ、[n]聞いてもいいですか？[n]",
-   "en": ""
+   "en": "May I ask you about the parts I do not[n]understand?[n]"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "知りたいことがたくさん[n]あるんです。[n]",
-   "en": ""
+   "en": "There are so many things I want to know.[n]"
   },
   {
    "id": "000421",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]と一緒に[n]勉強出来るの、幸せです。[n]",
-   "en": ""
+   "en": "I am happy that I can study together with you,[n][c:610800].[n]"
   },
   {
    "id": "00045d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わお。[n][c:610300]、モテモテだね。[n]",
-   "en": ""
+   "en": "Wow. Aren't you popular,[n][c:610300].[n]"
   },
   {
    "id": "000492",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ん、ん～～～・・・[n]疲れた。結構がんばったな。[n]",
-   "en": ""
+   "en": "Mm, mmmmm... I'm beat. We got a lot done.[n]"
   },
   {
    "id": "0004d7",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "そろそろ、ＢＩＴルームに[n]行った方がいいかもしれませんね。[n]",
-   "en": ""
+   "en": "Perhaps we should go to the BIT Room soon.[n]"
   },
   {
    "id": "000528",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そうしようか。[n]よし、じゃ、勉強おしまい。[n]",
-   "en": ""
+   "en": "Yeah, let's. Okay, that's it for studying.[n]"
   },
   {
    "id": "000569",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "お疲れ、[c:610300]。[n]",
-   "en": ""
+   "en": "Nice work, [c:610300].[n]"
   },
   {
    "id": "000591",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "お疲れさまでした。[n]特訓も頑張りましょうね。[n]",
-   "en": ""
+   "en": "Thank you for your hard work. Let us do our[n]best in training, too.[n]"
   },
   {
    "id": "0005d4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "夕は・・[n]まだ勉強してるのか。[n]",
-   "en": ""
+   "en": "Yuu's... still studying, huh?[n]"
   },
   {
    "id": "000609",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "頑張ってるね。[n]",
-   "en": ""
+   "en": "She's working hard.[n]"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "夕っていい子だよね。[n]",
-   "en": ""
+   "en": "Yuu's a good kid, isn't she?[n]"
   },
   {
    "id": "00065b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "素直だし、おとなしいし、[n]かわいいし・・[n]",
-   "en": ""
+   "en": "She's honest, she's quiet, she's cute...[n]"
   },
   {
    "id": "00069a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "みんなに好かれるよね。[n]",
-   "en": ""
+   "en": "No wonder everybody likes her.[n]"
   },
   {
    "id": "0006c8",
@@ -223,35 +223,35 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ねぇ？[c:610300]。[n]",
-   "en": ""
+   "en": "Hey, [c:610300]?[n]"
   },
   {
    "id": "000710",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "女の子ってさ、やっぱり素直で[n]おとなしくてかわいい方がいい？[n]",
-   "en": ""
+   "en": "Is that what guys want in a girl? Honest and[n]quiet and cute?[n]"
   },
   {
    "id": "000761",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "へぇ・・・[n]そうなんだ。[n]",
-   "en": ""
+   "en": "Oh... Is that so.[n]"
   },
   {
    "id": "000790",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふーん。[n]ちょっと意外。[n]",
-   "en": ""
+   "en": "Huh. I'm a little surprised.[n]"
   },
   {
    "id": "0007bf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]って、結崎みたい。[n]",
-   "en": ""
+   "en": "You sound just like Yuuzaki,[n][c:610300].[n]"
   },
   {
    "id": "0007ec",
@@ -265,14 +265,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ＳＧコース、始まるね。[n]そろそろ行こうか。[n]",
-   "en": ""
+   "en": "The SG course is about to start. We should get[n]going.[n]"
   },
   {
    "id": "00084f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え？なに？[n]別に。怒ってないよ。[n]",
-   "en": ""
+   "en": "Huh? What? It's nothing. I'm not mad.[n]"
   },
   {
    "id": "000886",
@@ -286,56 +286,56 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ、わかったような口[n]たたいちゃって。[n]",
-   "en": ""
+   "en": "Listen to you, talking like you know it all.[n]"
   },
   {
    "id": "0008e7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・ま、でも、[n]わたしもそう思うよ、うん。[n]",
-   "en": ""
+   "en": "...Well, but I think so too. Yeah.[n]"
   },
   {
    "id": "00092a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしなんて素直じゃないし、[n]おとなしくもかわいくもないもん。[n]",
-   "en": ""
+   "en": "I mean, I'm not honest, and I'm not quiet, and[n]I'm not cute either.[n]"
   },
   {
    "id": "00097f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・なんとか言いなさいよ。[n]なんで黙ってるのよ。[n]",
-   "en": ""
+   "en": "...Say something, will you? Why'd you go all[n]quiet?[n]"
   },
   {
    "id": "0009c6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・なんで笑ってるの？[n]わたし、おかしい？[n]",
-   "en": ""
+   "en": "...Why are you smiling? Is something funny[n]about me?[n]"
   },
   {
    "id": "000a07",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・変なの。[n]ふん、だ。[n]",
-   "en": ""
+   "en": "...You're weird. Hmph. Whatever.[n]"
   },
   {
    "id": "000a36",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、そろそろＳＧコース始まるね。[n]行こうか。[n]",
-   "en": ""
+   "en": "Oh, the SG course is about to start. Let's go.[n]"
   },
   {
    "id": "000a79",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・ねぇ、なんで笑ってるの？[n]気になるからやめてよ。[n]",
-   "en": ""
+   "en": "...Hey, why are you smiling? It's bugging me,[n]so quit it.[n]"
   },
   {
    "id": "000ae9",
@@ -353,19 +353,19 @@
    "id": "000bd2",
    "kind": "choice",
    "jp": "勉強する",
-   "en": ""
+   "en": "Study"
   },
   {
    "id": "000ec7",
    "kind": "choice",
    "jp": "それがベスト。",
-   "en": ""
+   "en": "That's the ideal girl."
   },
   {
    "id": "000edb",
    "kind": "choice",
    "jp": "魅力は人それぞれ。",
-   "en": ""
+   "en": "Everyone has their own charm."
   }
  ]
 }

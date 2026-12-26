@@ -72,5 +72,12 @@ name that is too wide in narrower letters: the limit already counts on that, but
 For a recurring name or term not in the glossary, pick a form, use it consistently, and report it. Before inventing one, look whether it
 is already translated: `python -X utf8 tools/batches.py find 言葉`.
 
+## Fixing after a review
+When the dispatch names a report `work/tl/review/<name>.md`: check each finding, Minor ones too, against the Japanese. Take the suggestion
+or word it better yourself; turn it down where the reviewer is wrong, the context column says otherwise, or the change would flatten
+a voice. A line that is split over windows: fix the neighbours too. Write `work/tl/fix/<name>.tsv` (`id<TAB>English`, changed lines only,
+from the form in your `.out.tsv`) and run `python -X utf8 tools/batches.py fix work/tl/fix/<name>.tsv --dry` until it prints OK. Never
+without `--dry`: the controller writes it. Report only: rows written, and `DECLINED: id - why`.
+
 ## Report (reply with only this)
 Files written and entry count; then any lines: `NEW TERM: jp -> en`, `UNSURE: id - note`, `LONG: id - note`.

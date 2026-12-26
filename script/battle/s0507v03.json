@@ -6,91 +6,91 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "教官の方もはじまったようだな。[n]",
-   "en": ""
+   "en": "Sounds like the Instructor's side has started.[n]"
   },
   {
    "id": "000050",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こちらは、できるだけ素早く中に入る[n]のが目的だ。[n]",
-   "en": ""
+   "en": "Our job is to get inside. As fast as we can.[n]"
   },
   {
    "id": "000097",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "遅れて足をひっぱるなよ、[c:610400]。[n]",
-   "en": ""
+   "en": "Don't fall behind and drag us down,[n][c:610400].[n]"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "よし。[n]入り口は結界で塞ぐ。[n]",
-   "en": ""
+   "en": "Good. I'll seal the entrance with a barrier.[n]"
   },
   {
    "id": "000102",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "教官との合流を急ぐぞ。[n]",
-   "en": ""
+   "en": "Now hurry. We're joining up with the[n]Instructor.[n]"
   },
   {
    "id": "000130",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "時間がかかりすぎてるな。[n]",
-   "en": ""
+   "en": "This is taking too long.[n]"
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "このままじゃ、間に合わなくなる。[n]",
-   "en": ""
+   "en": "At this rate, we won't make it.[n]"
   },
   {
    "id": "000198",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "教官の方もはじまったようだな。[n]",
-   "en": ""
+   "en": "Sounds like the Instructor's side has started.[n]"
   },
   {
    "id": "0001ce",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "こちらは、できるだけ素早く中に入る[n]のが目的だ。[n]",
-   "en": ""
+   "en": "Our job is to get inside. As fast as we can.[n]"
   },
   {
    "id": "000215",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "よし。[n]入り口は結界で塞ぐ。[n]",
-   "en": ""
+   "en": "Good. I'll seal the entrance with a barrier.[n]"
   },
   {
    "id": "000248",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "教官との合流を急ぐぞ。[n]",
-   "en": ""
+   "en": "Now hurry. We're joining up with the[n]Instructor.[n]"
   },
   {
    "id": "000276",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "時間がかかりすぎてるな。[n]",
-   "en": ""
+   "en": "This is taking too long.[n]"
   },
   {
    "id": "0002a6",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "このままじゃ、間に合わなくなる。[n]",
-   "en": ""
+   "en": "At this rate, we won't make it.[n]"
   }
  ]
 }

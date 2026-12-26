@@ -6,203 +6,203 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "たらいまーーっす。[n]",
-   "en": ""
+   "en": "We're hoooome, ma'am...[n]"
   },
   {
    "id": "000044",
    "kind": "dlg",
    "speaker": "him",
    "jp": "お疲れ様。[n]",
-   "en": ""
+   "en": "Good work out there.[n]"
   },
   {
    "id": "000066",
    "kind": "dlg",
    "speaker": "him",
    "jp": "これで、みんな戻ってきたわね。[n]",
-   "en": ""
+   "en": "Okay, that's everybody back.[n]"
   },
   {
    "id": "00009c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "天魔が引き上げたって本当？[n]",
-   "en": ""
+   "en": "Is it true the tenma pulled out?[n]"
   },
   {
    "id": "0000ce",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、監視カメラも結構壊されたんで、[n]",
-   "en": ""
+   "en": "Yeah. A good few of the security cameras got[n]smashed, so...[n]"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "時計塔で晃ちゃんが見張りに[n]立っているが、今は姿が見えないらしい。[n]",
-   "en": ""
+   "en": "...Kou-chan's up on the clock tower keeping[n]watch. He says there's no sign of them right[n]now.[n]"
   },
   {
    "id": "000163",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "理由はわからないけど、助かったわ。[n]",
-   "en": ""
+   "en": "I don't know why they left, but it's a relief.[n]"
   },
   {
    "id": "00019d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "校内に侵入した天魔を退治するのに[n]走り回って体力の限界だったからね。[n]",
-   "en": ""
+   "en": "We'd been running all over campus cleaning[n]out the tenma that got in. I was about ready[n]to drop.[n]"
   },
   {
    "id": "0001f8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "だが、このままヤツらが静かにしている[n]とは思えない。[n]",
-   "en": ""
+   "en": "They won't stay quiet for long. I don't buy it.[n]"
   },
   {
    "id": "000243",
    "kind": "dlg",
    "speaker": "him",
    "jp": "とりあえずは、現状把握を。[n]水守先生、生徒の避難状況は？[n]",
-   "en": ""
+   "en": "First things first. Let's see where we stand.[n]Mizumori-sensei, how's the evacuation going?[n]"
   },
   {
    "id": "000292",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "え、はい。生徒のうちの[n]２／３は意識を失ったままですが、[n]",
-   "en": ""
+   "en": "Oh, um, yes! Two-thirds of the students are[n]still unconscious, but...[n]"
   },
   {
    "id": "0002e1",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "意識を取り戻した生徒に手伝って[n]もらい、体育館に移動させました。[n]",
-   "en": ""
+   "en": "...the ones who woke up lent us a hand, and[n]we've moved everyone to the gymnasium.[n]"
   },
   {
    "id": "000338",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "保健教師の矢立先生の話では[n]仮死状態に近い状態らしいです。[n]",
-   "en": ""
+   "en": "Yatate-sensei, our school nurse, says it's[n]almost like they're in suspended animation.[n]"
   },
   {
    "id": "000389",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "意識のある生徒は、体育館と時計塔の[n]ホールに移動してもらっています。[n]",
-   "en": ""
+   "en": "And the students who are awake are staying[n]in the gymnasium and the clock tower hall.[n]"
   },
   {
    "id": "0003e4",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "意識を失っているのは、あの壁の影響[n]ですかね？[n]",
-   "en": ""
+   "en": "Do you suppose it is that wall that has made[n]them lose consciousness?[n]"
   },
   {
    "id": "000429",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん？[n]でも光は、全然大丈夫だよー[n]",
-   "en": ""
+   "en": "Hmmm? But Hikaru's totally fiiine![n]"
   },
   {
    "id": "000464",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あの壁は、何らかの結界なんだろう。[n]その結界を構成している験力の影響を[n]",
-   "en": ""
+   "en": "That wall must be a barrier of some kind. And[n]whatever gen power it's made of...[n]"
   },
   {
    "id": "0004c1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "受けていると考えるのが自然だな。[n]",
-   "en": ""
+   "en": "...is getting to them. That'd be the natural[n]way to read it.[n]"
   },
   {
    "id": "0004f9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "では、七瀬さんや伊達先輩のように意識[n]を保っている一般の生徒がいるのは？[n]",
-   "en": ""
+   "en": "Then how do you explain ordinary students[n]who are still conscious, like Nanase-san and[n]Date-senpai?[n]"
   },
   {
    "id": "000558",
    "kind": "dlg",
    "speaker": "him",
    "jp": "月詠の生徒の多くは、[n]験力の発現はしていなくても、[n]",
-   "en": ""
+   "en": "Most of the kids at Tsukuyomi may not have[n]awakened to gen power...[n]"
   },
   {
    "id": "0005a1",
    "kind": "dlg",
    "speaker": "him",
    "jp": "多かれ少なかれ、その素質を持った[n]人間が集められている。[n]",
-   "en": ""
+   "en": "...but we've gathered them here because[n]they've all got the potential, some more than[n]others.[n]"
   },
   {
    "id": "0005f0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ある程度の耐性を持った生徒がいたと[n]いうことね。[n]",
-   "en": ""
+   "en": "So a few of them turned out to have some[n]resistance to it.[n]"
   },
   {
    "id": "000637",
    "kind": "dlg",
    "speaker": "him",
    "jp": "意識を取り戻した生徒はリストアップ[n]しておいた方がいいわね。[n]",
-   "en": ""
+   "en": "We'd better draw up a list of the students[n]who've come around.[n]"
   },
   {
    "id": "00068a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "いいわよ、入って頂戴。[n]",
-   "en": ""
+   "en": "It's okay, come on in.[n]"
   },
   {
    "id": "0006b8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの、食事の準備できたらここに運んで[n]ほしいって、頼まれていたんですけど。[n]",
-   "en": ""
+   "en": "Um, I was asked to bring the food here once it[n]was ready...[n]"
   },
   {
    "id": "000719",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "マジで？[n]",
-   "en": ""
+   "en": "For real?[n]"
   },
   {
    "id": "000739",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "たすかったぁ、腹減りすぎて今の話、[n]半分も理解できてなかったんだ。[n]",
-   "en": ""
+   "en": "We're saved! I was so hungry I didn't get even[n]half of what you guys were saying.[n]"
   },
   {
    "id": "000792",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "レトルト温めただけなんで、味の方は…[n]",
-   "en": ""
+   "en": "I only heated up some ready meals, so I can't[n]promise much for the taste...[n]"
   },
   {
    "id": "0007ce",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大丈夫、大丈夫。[n]今なら何食ってもウマイって。[n]",
-   "en": ""
+   "en": "It's cool, it's cool. Right now anything'd taste[n]great![n]"
   },
   {
    "id": "000813",
@@ -216,175 +216,175 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "このまま、長期戦になるとしたら[n]生徒たちの食事が問題になるな。[n]",
-   "en": ""
+   "en": "If this turns into a long haul, feeding the[n]students is going to be a problem.[n]"
   },
   {
    "id": "00088e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そうね。この学院の地下は、被災時の[n]救援物資備蓄場所にもなっているわ。[n]",
-   "en": ""
+   "en": "Right. The basement here doubles as a[n]storehouse for disaster relief supplies.[n]"
   },
   {
    "id": "0008eb",
    "kind": "dlg",
    "speaker": "him",
    "jp": "この学院の生徒分なら一週間ぐらいは[n]なんとかなるはず。[n]",
-   "en": ""
+   "en": "For our own students, it ought to last us a[n]week or so.[n]"
   },
   {
    "id": "000938",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それより、長引いたら？[n]",
-   "en": ""
+   "en": "And if it drags on longer?[n]"
   },
   {
    "id": "000966",
    "kind": "dlg",
    "speaker": "him",
    "jp": "考えたくないわね。[n]",
-   "en": ""
+   "en": "I'd rather not think about it.[n]"
   },
   {
    "id": "000990",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの壁の意味や、[n]敵の目的がわからない以上、[n]",
-   "en": ""
+   "en": "As long as we don't know what that wall is[n]for, or what the enemy wants...[n]"
   },
   {
    "id": "0009d3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こちらから討って出ることは[n]むずかしそうですね。[n]",
-   "en": ""
+   "en": "...it would seem difficult for us to go on the[n]offensive.[n]"
   },
   {
    "id": "000a1a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今は堅く守って、外からの救援を[n]待ちましょう。[n]",
-   "en": ""
+   "en": "For now we keep our guard up and wait for[n]help from outside.[n]"
   },
   {
    "id": "000a5f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "天照郷や神祇庁が、ただ指をくわえて[n]見ているだけとは思えないわ。[n]",
-   "en": ""
+   "en": "I can't see Tenshou Village or the Agency just[n]sitting there twiddling their thumbs.[n]"
   },
   {
    "id": "000ab6",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ＳＧコースのメンバーは休息を取ったら、[n]交代制で見張りに立つ。[n]",
-   "en": ""
+   "en": "SG course members, once you've had some[n]rest, you'll stand watch in shifts.[n]"
   },
   {
    "id": "000b0b",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "天魔の侵入があった場合は、即座に対処。[n]",
-   "en": ""
+   "en": "If any tenma get in, deal with them on the[n]spot.[n]"
   },
   {
    "id": "000b49",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "防衛の最重要ポイントは生徒のいる[n]体育館と時計塔。[n]",
-   "en": ""
+   "en": "Top priority for defense: the gymnasium and[n]the clock tower, where the students are.[n]"
   },
   {
    "id": "000b92",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そういうことでいいな？[n]",
-   "en": ""
+   "en": "That work for you?[n]"
   },
   {
    "id": "000bc0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "えぇ、それでお願い。[n]",
-   "en": ""
+   "en": "Yeah, let's go with that.[n]"
   },
   {
    "id": "000bec",
    "kind": "dlg",
    "speaker": "him",
    "jp": "意識を取り戻した生徒で、それなりに[n]使えそうだったら武器を提供して。[n]",
-   "en": ""
+   "en": "And if any of the students who woke up look[n]like they can handle themselves, give them a[n]weapon.[n]"
   },
   {
    "id": "000c47",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あくまで、自衛用だけど。[n]",
-   "en": ""
+   "en": "Strictly for self-defense, got it?[n]"
   },
   {
    "id": "000c77",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "わかった。[n]",
-   "en": ""
+   "en": "Got it.[n]"
   },
   {
    "id": "000c99",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "では、我々が今やるべきことは？[n]",
-   "en": ""
+   "en": "So what do we do now?[n]"
   },
   {
    "id": "000ccf",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まずはメシを食って、できるだけ休息を[n]取る。[n]",
-   "en": ""
+   "en": "First, get some food in you. Then rest as much[n]as you can.[n]"
   },
   {
    "id": "000d12",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "寝ててもいいぞ。[n]",
-   "en": ""
+   "en": "You can even sleep.[n]"
   },
   {
    "id": "000d3a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "忙しくなったら、何もできなくなる[n]からな。[n]",
-   "en": ""
+   "en": "Once things get busy, you won't have time for[n]any of it.[n]"
   },
   {
    "id": "000d7b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "とにかくはシャワーを浴びて、着替えを[n]したいわね。[n]",
-   "en": ""
+   "en": "All I want is a shower and a change of[n]clothes.[n]"
   },
   {
    "id": "000dc4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もうドロドロよ。[n]",
-   "en": ""
+   "en": "I'm filthy.[n]"
   },
   {
    "id": "000dec",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "休憩を取ったら、魔術用の[r:2:しょくばい]触媒を揃えて[n]おきたいな。[n]",
-   "en": ""
+   "en": "Once I have rested, I should like to restock[n]the catalysts for my magic.[n]"
   },
   {
    "id": "000e46",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あれだけ連戦になると、すぐにタネ切れ[n]になる。[n]",
-   "en": ""
+   "en": "With that many battles in a row, one runs out[n]of tricks in no time.[n]"
   },
   {
    "id": "000e8b",
@@ -398,7 +398,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの、結崎くん、スゴイ勢いで[n]ご飯食べたら、もう寝ちゃってます。[n]",
-   "en": ""
+   "en": "Um, Yuuzaki-kun wolfed down his food at an[n]incredible speed, and now he's already asleep.[n]"
   },
   {
    "id": "000f6a",
@@ -410,7 +410,7 @@
    "id": "0015e8",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": "On Campus - Day"
+   "en": "Campus - Day"
   }
  ]
 }

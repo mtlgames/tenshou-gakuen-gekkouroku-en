@@ -6,167 +6,167 @@
    "kind": "dlg",
    "speaker": "voi",
    "jp": "聞こえるか・・・[c:600000][c:600100]・・・[n]",
-   "en": ""
+   "en": "Can you hear me... [c:600100][n][c:600000]...[n]"
   },
   {
    "id": "000051",
    "kind": "dlg",
    "speaker": "voi",
    "jp": "聞こえるか？[n]",
-   "en": ""
+   "en": "Can you hear me?[n]"
   },
   {
    "id": "000075",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "我が名は[r:2:いぶき]伊吹。[n]",
-   "en": ""
+   "en": "My name is Ibuki.[n]"
   },
   {
    "id": "0000a8",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "主命により、お前に宿り、[n]お前を守ってきた。[n]",
-   "en": ""
+   "en": "By my lord's command, I have dwelt within[n]you and guarded you.[n]"
   },
   {
    "id": "0000eb",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "事が起こらなければ、我はお前の中で[n]ただ眠りつづけ、お前は平穏な生活を[n]",
-   "en": ""
+   "en": "Had nothing come to pass, I would only have[n]slept on within you, and you[n]"
   },
   {
    "id": "000148",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "続けることができたであろう。[n]",
-   "en": ""
+   "en": "would have been able to go on living a life of[n]peace.[n]"
   },
   {
    "id": "00017c",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "だが運命はそれを許さぬようだ。[n]",
-   "en": ""
+   "en": "But it seems that fate will not allow it.[n]"
   },
   {
    "id": "0001b2",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "お前には我と意志を通じ、[n]我を受け入れる才がある。[n]",
-   "en": ""
+   "en": "You have the gift to share your will with[n]mine, and to receive me.[n]"
   },
   {
    "id": "0001fb",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "だが、そのことにより、[n]お前には、大きな責務が宿り、[n]",
-   "en": ""
+   "en": "Yet because of it, a great duty has come to[n]rest upon you,[n]"
   },
   {
    "id": "000246",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "大きな敵と戦う宿命にある。[n]",
-   "en": ""
+   "en": "and you are destined to battle a great enemy.[n]"
   },
   {
    "id": "000278",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "その宿命を受け入れよ。[n]",
-   "en": ""
+   "en": "Accept that destiny.[n]"
   },
   {
    "id": "0002a6",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "さすれば、我は我が力をお前に[r:1:ゆだ]委ねる事[n]としよう。[n]",
-   "en": ""
+   "en": "Do so, and I shall entrust my power to you.[n]"
   },
   {
    "id": "0002f6",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "怖いか？[n]",
-   "en": ""
+   "en": "Are you afraid?[n]"
   },
   {
    "id": "000316",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "だが、すでにお前は験力を振るい[n]鬼王との戦いに身を投じている。[n]",
-   "en": ""
+   "en": "Yet you already wield gen power, and have[n]cast yourself into battle with the Demon[n]Kings.[n]"
   },
   {
    "id": "00036b",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "運命からは逃れられぬぞ。[n]",
-   "en": ""
+   "en": "You cannot escape your fate.[n]"
   },
   {
    "id": "000399",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "我を受け入れろ。[n]それ意外に道はない。[n]",
-   "en": ""
+   "en": "Accept me. There is no other path.[n]"
   },
   {
    "id": "0003d4",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "我の助力なしでは[n]あの鬼王には[r:1:かな]敵いはせぬぞ。[n]",
-   "en": ""
+   "en": "Without my aid, you are no match for that[n]Demon King.[n]"
   },
   {
    "id": "000420",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "強情だな。[n]それとも、[r:2:だじゃく]惰弱であるか？[n]",
-   "en": ""
+   "en": "You are stubborn. Or is it that you are weak[n]of heart?[n]"
   },
   {
    "id": "000468",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "恐れるな。[n]",
-   "en": ""
+   "en": "Do not fear.[n]"
   },
   {
    "id": "000488",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "仕方あるまい。[n]",
-   "en": ""
+   "en": "It must be done, then.[n]"
   },
   {
    "id": "0004ae",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "器を失うわけにはいかぬ。[n]",
-   "en": ""
+   "en": "I cannot allow the vessel to be lost.[n]"
   },
   {
    "id": "0004de",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "運命を受け入れてもらうぞ！[n]",
-   "en": ""
+   "en": "You will accept your fate![n]"
   },
   {
    "id": "000510",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "そうだ、器の男よ。[n]今この時より、お前が我が主だ。[n]",
-   "en": ""
+   "en": "Yes, man of the vessel. From this moment on,[n]you are my master.[n]"
   },
   {
    "id": "000648",
    "kind": "name",
    "jp": "声",
-   "en": ""
+   "en": "Voice"
   },
   {
    "id": "00069d",
@@ -178,7 +178,7 @@
    "id": "00072f",
    "kind": "choice",
    "jp": "受け入れる。",
-   "en": ""
+   "en": "I accept."
   },
   {
    "id": "000741",

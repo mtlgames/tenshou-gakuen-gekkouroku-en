@@ -6,42 +6,42 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よしっと、これで掃除は終わったかな？[n]",
-   "en": ""
+   "en": "Aaand done! Guess that's the cleaning[n]finished, huh?[n]"
   },
   {
    "id": "000056",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "や、やったぁ。勝ちましたね。[n]",
-   "en": ""
+   "en": "W-We did it! We won![n]"
   },
   {
    "id": "00008a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "麒一、気を抜かない。[n]",
-   "en": ""
+   "en": "Kiichi, do not let your guard down.[n]"
   },
   {
    "id": "0000b6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この天魔たちが現れた因をさがして[n]鎮めなければ。[n]",
-   "en": ""
+   "en": "We must find what caused these tenma to[n]appear, and quell it.[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それに、先ほどのあの強い邪気は[n]この程度の小物ではないはず。[n]",
-   "en": ""
+   "en": "Besides, that powerful malice we felt earlier[n]cannot have come from small fry such as[n]these.[n]"
   },
   {
    "id": "000150",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "わ！な、なんですか？[n]ん？あの少年は・・・[n]",
-   "en": ""
+   "en": "Whoa! Wh-What's that? Huh? That boy...[n]"
   },
   {
    "id": "000191",
@@ -55,133 +55,133 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "新手・・・いえ、この邪気の強さは[n]本命みたいね。[n]",
-   "en": ""
+   "en": "Another one... No, with malice this strong, he[n]must be the one we are after.[n]"
   },
   {
    "id": "000210",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "相手の実力がわかりませんが[n]この邪気の強さ。[n]",
-   "en": ""
+   "en": "We don't know what he's capable of, but[n]malice this strong...[n]"
   },
   {
    "id": "000253",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "みなさん気をつけて下さい。[n]",
-   "en": ""
+   "en": "Everyone, please be careful.[n]"
   },
   {
    "id": "000285",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "うわぁぁぁぁぁ！！！！！[n]",
-   "en": ""
+   "en": "Waaaaaaaah!!!!![n]"
   },
   {
    "id": "0002b5",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "麒一！！[n]",
-   "en": ""
+   "en": "Kiichi!![n]"
   },
   {
    "id": "0002d5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "くそっ・・・・・・[n]",
-   "en": ""
+   "en": "Damn it...[n]"
   },
   {
    "id": "0002ff",
    "kind": "dlg",
    "speaker": "boy",
    "jp": "ふふ・・・・・・・・[n]",
-   "en": ""
+   "en": "Heehee...[n]"
   },
   {
    "id": "00032b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "くっ！[n]",
-   "en": ""
+   "en": "Ngh![n]"
   },
   {
    "id": "000349",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そう何度も・・・[n]執行部員をやらせないわ・・よ！[n]",
-   "en": ""
+   "en": "I will not let you... keep hurting... the[n]members of my Committee![n]"
   },
   {
    "id": "000390",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "南宮くん！[n]このままでは全滅します。[n]",
-   "en": ""
+   "en": "Nanguu-kun! At this rate, we'll all be wiped[n]out![n]"
   },
   {
    "id": "0003cb",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]は、結崎くんを。[n]南宮くんは・・・[n]",
-   "en": ""
+   "en": "[c:610c00], you take Yuuzaki-kun.[n]Nanguu-kun, you...[n]"
   },
   {
    "id": "000407",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だ、だいじょうぶです・・・[n]麒一ぐらいなら・・なんとか・・・[n]",
-   "en": ""
+   "en": "I-I am all right... If it is only Kiichi... I can[n]manage, somehow...[n]"
   },
   {
    "id": "00045a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "頼む。ここは、僕が食い止める。[n]戻って郷司様に知らせてくれ！[n]",
-   "en": ""
+   "en": "Please. I'll hold him off here. Go back and tell[n]Chief-sama![n]"
   },
   {
    "id": "0004ad",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "はい！[n]",
-   "en": ""
+   "en": "Yes, sir![n]"
   },
   {
    "id": "0004cb",
    "kind": "dlg",
    "speaker": "boy",
    "jp": "ふふふ・・・逃げる？[n]そう簡単に逃げられるかな？[n]",
-   "en": ""
+   "en": "Heeheehee... Running away? Do you really[n]think it'll be that easy?[n]"
   },
   {
    "id": "000512",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "くっ・・・・[n]",
-   "en": ""
+   "en": "Ngh...[n]"
   },
   {
    "id": "000536",
    "kind": "dlg",
    "speaker": "boy",
    "jp": "へぇ・・・受け止めたんだぁ。[n]",
-   "en": ""
+   "en": "Ohhh... You blocked it.[n]"
   },
   {
    "id": "00056a",
    "kind": "dlg",
    "speaker": "boy",
    "jp": "でも、いつまでもつのかなぁ？[n]",
-   "en": ""
+   "en": "But I wonder, how long can you keep it up?[n]"
   },
   {
    "id": "00059e",
    "kind": "dlg",
    "speaker": "man",
    "jp": "風牙。[n]",
-   "en": ""
+   "en": "Wind Fang.[n]"
   },
   {
    "id": "000652",

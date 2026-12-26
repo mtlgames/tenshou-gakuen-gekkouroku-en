@@ -6,49 +6,49 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あら、[c:610900]。[n]街へ行ったんじゃないの？[n]",
-   "en": ""
+   "en": "Oh, [c:610900]. Didn't you go into[n]town?[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "夕の様子が気になる？[n]",
-   "en": ""
+   "en": "Are you worried about Yuu?[n]"
   },
   {
    "id": "000085",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そうね、では、お見舞いに[n]行きましょうか。[n]",
-   "en": ""
+   "en": "I see. Then shall we pay her a visit?[n]"
   },
   {
    "id": "0000c6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ついてきて。[n]",
-   "en": ""
+   "en": "Come with me, please.[n]"
   },
   {
    "id": "0000ea",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あら、南宮さんに[c:611200]。[n]お見舞い？[n]",
-   "en": ""
+   "en": "Why, Nanguu-san and [c:611200].[n]Have you come to see the patient?[n]"
   },
   {
    "id": "000125",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ご苦労さまです。[n]",
-   "en": ""
+   "en": "Thank you both for coming.[n]"
   },
   {
    "id": "00014d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "夕さん、[n]こちらで眠ってます・・[n]",
-   "en": ""
+   "en": "Yuu-san is asleep, just over here...[n]"
   },
   {
    "id": "000184",
@@ -62,154 +62,154 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よぉ、[c:610100]。[n]来てたのか。[n]",
-   "en": ""
+   "en": "Hey, [c:610100]. So you came too,[n]huh?[n]"
   },
   {
    "id": "0001dd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、おれはここにつきっきりだ。[n]心配でさ。離れられねーよ。[n]",
-   "en": ""
+   "en": "Yeah, I've been here the whole time. I'm[n]worried, man. No way can I leave her.[n]"
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたも休んだ方がいいわよ。[n]",
-   "en": ""
+   "en": "You ought to get some rest as well, you know.[n]"
   },
   {
    "id": "000264",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "無理。[n]",
-   "en": ""
+   "en": "Can't.[n]"
   },
   {
    "id": "000282",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "眠れないんだ。[n]",
-   "en": ""
+   "en": "I can't sleep.[n]"
   },
   {
    "id": "0002a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "眠ると、夕がどっか[n]行っちまいそうに思えて・・[n]",
-   "en": ""
+   "en": "Feels like if I fall asleep, Yuu's gonna go off[n]somewhere and be gone...[n]"
   },
   {
    "id": "0002ed",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "・・気持ちはわかるけれど、[n]自分の身体もいたわらなきゃ。[n]",
-   "en": ""
+   "en": "...I know how you feel, but, um, you have to[n]take care of yourself too.[n]"
   },
   {
    "id": "00033c",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それでは、きみの方も[n]ふせってしまうよ。[n]",
-   "en": ""
+   "en": "At this rate, you'll end up in a sickbed[n]yourself.[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "無茶をしたい年頃、[n]というやつですわね。[n]",
-   "en": ""
+   "en": "He is at that age when one simply must be[n]reckless, I suppose.[n]"
   },
   {
    "id": "0003ba",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・・・うぅ・・・[n]",
-   "en": ""
+   "en": "......Nnh...[n]"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、大丈夫か？[n]",
-   "en": ""
+   "en": "Hey, you okay?[n]"
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "容態はどうなのですか？[n]",
-   "en": ""
+   "en": "How is her condition?[n]"
   },
   {
    "id": "00043c",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "運び込まれたときよりも[n]ずいぶん落ち着いたよ。[n]",
-   "en": ""
+   "en": "She's much more stable than when they[n]carried her in.[n]"
   },
   {
    "id": "000481",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "時々うなされるのは、[n]夢でも見ているんだろうね。[n]",
-   "en": ""
+   "en": "She moans in her sleep now and then. I[n]suppose she must be dreaming.[n]"
   },
   {
    "id": "0004c8",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "今夜一晩眠れば、[n]持ち直すでしょう。[n]",
-   "en": ""
+   "en": "One good night's sleep and she shall be on[n]the mend.[n]"
   },
   {
    "id": "000503",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "心配はいりませんわ。[n]",
-   "en": ""
+   "en": "There is no cause whatever for concern.[n]"
   },
   {
    "id": "00052f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そうですか・・[n]よかった。[n]",
-   "en": ""
+   "en": "I see... Thank goodness.[n]"
   },
   {
    "id": "000560",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ここは我々に任せて、[n]きみたちももう休んだ方がいい。[n]",
-   "en": ""
+   "en": "You can leave things here to us. You two[n]should get some rest now as well.[n]"
   },
   {
    "id": "0005ab",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えぇ、ではわたし達はこれで。[n]",
-   "en": ""
+   "en": "Yes. Then we shall take our leave.[n]"
   },
   {
    "id": "0005df",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "行きましょう、[n][c:610900]。[n]",
-   "en": ""
+   "en": "Let us go, [c:610900].[n]"
   },
   {
    "id": "00060e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・・・うぅ・・・[n]",
-   "en": ""
+   "en": "......Nnh...[n]"
   },
   {
    "id": "00063a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あ、気がついた。[n]",
-   "en": ""
+   "en": "Ah, she's awake.[n]"
   },
   {
    "id": "000662",
@@ -223,56 +223,56 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]に[n]気づいているようですわ。[n]",
-   "en": ""
+   "en": "She seems to have noticed[n][c:611200].[n]"
   },
   {
    "id": "0006b9",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "[c:611200]、[n]呼びかけなさい。[n]",
-   "en": ""
+   "en": "[c:611200], do call out to her.[n]"
   },
   {
    "id": "0006e5",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わ・・・[n][c:610800]・・だ。[n]",
-   "en": ""
+   "en": "Oh... It is... [c:610800]...[n]"
   },
   {
    "id": "000714",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・[n]",
-   "en": ""
+   "en": "Ah...[n]"
   },
   {
    "id": "000734",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "この手は・・・やっぱり・・[n]",
-   "en": ""
+   "en": "This hand... I knew it...[n]"
   },
   {
    "id": "000766",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]だ・・[n]",
-   "en": ""
+   "en": "It is [c:610800]...[n]"
   },
   {
    "id": "000787",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・握っててください。[n]",
-   "en": ""
+   "en": "...Please keep holding it.[n]"
   },
   {
    "id": "0007b7",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "安心できるから・・・[n]",
-   "en": ""
+   "en": "It makes me feel safe...[n]"
   },
   {
    "id": "0007e3",
@@ -293,84 +293,84 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "・・眠ったようだね。[n]",
-   "en": ""
+   "en": "...She seems to have fallen asleep.[n]"
   },
   {
    "id": "00085b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "容態はどうなのですか？[n]",
-   "en": ""
+   "en": "How is her condition?[n]"
   },
   {
    "id": "000889",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "運び込まれたときよりも[n]ずいぶん落ち着いたよ。[n]",
-   "en": ""
+   "en": "She's much more stable than when they[n]carried her in.[n]"
   },
   {
    "id": "0008ce",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "時々うなされるのは、[n]夢でも見ているんだろうね。[n]",
-   "en": ""
+   "en": "She moans in her sleep now and then. I[n]suppose she must be dreaming.[n]"
   },
   {
    "id": "000915",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "今夜一晩眠れば、[n]持ち直すでしょう。[n]",
-   "en": ""
+   "en": "One good night's sleep and she shall be on[n]the mend.[n]"
   },
   {
    "id": "000950",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "心配はいりませんわ。[n]",
-   "en": ""
+   "en": "There is no cause whatever for concern.[n]"
   },
   {
    "id": "00097c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そうですか・・[n]よかった。[n]",
-   "en": ""
+   "en": "I see... Thank goodness.[n]"
   },
   {
    "id": "0009ad",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "頃合いをみて、[n]きみたちも休んでくれ。[n]",
-   "en": ""
+   "en": "You two should get some rest as well, when[n]you feel it's time.[n]"
   },
   {
    "id": "0009ea",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あの戦いのあとだから、[n]ゆっくり休んだ方がいいよ。[n]",
-   "en": ""
+   "en": "After a battle like that, you really ought to[n]take it easy.[n]"
   },
   {
    "id": "000a33",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes, sir.[n]"
   },
   {
    "id": "000a51",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "[c:610900]が満足するまで[n]看護してから休みます。[n]",
-   "en": ""
+   "en": "I'll rest once [c:610900] is[n]satisfied that she has been looked after.[n]"
   },
   {
    "id": "000a91",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それは長くなりそうですわね。[n]ほほほ・・・[n]",
-   "en": ""
+   "en": "That may take quite some time, I should[n]think. Ohohoho...[n]"
   },
   {
    "id": "000b86",
@@ -382,19 +382,19 @@
    "id": "000c6d",
    "kind": "place",
    "jp": "庵",
-   "en": ""
+   "en": "Hermitage"
   },
   {
    "id": "000f50",
    "kind": "choice",
    "jp": "呼ぶ",
-   "en": ""
+   "en": "Call her name."
   },
   {
    "id": "000f5a",
    "kind": "choice",
    "jp": "手を握って呼ぶ",
-   "en": ""
+   "en": "Hold her hand and call her name."
   }
  ]
 }

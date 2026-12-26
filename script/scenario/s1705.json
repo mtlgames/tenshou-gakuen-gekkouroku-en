@@ -6,259 +6,259 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "こちらの攻撃が全く通じないんじゃ[n]戦いようがないわね。[n]",
-   "en": ""
+   "en": "We can't exactly fight if none of our attacks[n]do anything to him.[n]"
   },
   {
    "id": "000067",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "どうしたものか・・・[n]",
-   "en": ""
+   "en": "What the hell do we do now...[n]"
   },
   {
    "id": "000093",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "聞け人間よ。[n]貴様らに生き延びる道を与えてやろう。[n]",
-   "en": ""
+   "en": "Hear me, humans. I shall grant you a path to[n]survival.[n]"
   },
   {
    "id": "0000dc",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "先ほどの魂神を使った、その少年を[n]差し出せ。[n]",
-   "en": ""
+   "en": "Hand over the boy who used that tamagami[n]just now.[n]"
   },
   {
    "id": "00011f",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "我が命を聞くならば、あの結界を解き[n]我に刃向かった罪も見逃してやろう。[n]",
-   "en": ""
+   "en": "Obey my command, and I shall undo that[n]barrier and overlook the crime of raising your[n]hands against me.[n]"
   },
   {
    "id": "00017c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "少年って、[c:610100]のことか？[n]なんで、そんなことを！[n]",
-   "en": ""
+   "en": "The boy? You mean [c:610100]?[n]Why would you want that!?[n]"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "名は知らぬが、その少年。[n]“神の器”の力を持った少年だ。[n]",
-   "en": ""
+   "en": "His name I know not. That boy, who bears the[n]power of the \"vessel of the gods.\"[n]"
   },
   {
    "id": "000214",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "神の器？[n]",
-   "en": ""
+   "en": "The vessel of the gods?[n]"
   },
   {
    "id": "000234",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "そやつに宿っているのは、[n]貴様らクズどもの持つ魂神とは別物よ。[n]",
-   "en": ""
+   "en": "What dwells in him is no such thing as the[n]tamagami you scum possess.[n]"
   },
   {
    "id": "000289",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "貴様らヒトのちっぽけな命が生み出した[n]神々の魂の切れ端の様な魂神とは違い、[n]",
-   "en": ""
+   "en": "Your tamagami are but scraps of the souls of[n]gods, born of your paltry human lives.[n]"
   },
   {
    "id": "0002ea",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "そやつに宿っているのは、[n]神そのものだ。[n]",
-   "en": ""
+   "en": "What dwells in him is a god itself.[n]"
   },
   {
    "id": "000329",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "そして、その力を受け入れる力こそが[n]“神の器”の力だ。[n]",
-   "en": ""
+   "en": "And the power to receive such might within[n]oneself: that is the power of the \"vessel of the[n]gods.\"[n]"
   },
   {
    "id": "000376",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "[c:610700]の力が、[n]神を受け入れる力だと？[n]",
-   "en": ""
+   "en": "You're saying the power[n][c:610700] has... is the power to[n]take in a god?[n]"
   },
   {
    "id": "0003b0",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "いるのだろう、伊吹。[n]かつては荒神として恐れられた貴様。[n]",
-   "en": ""
+   "en": "You are there, are you not, Ibuki? You, who[n]were once feared as a wild god.[n]"
   },
   {
    "id": "0003ff",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "我と貴様にどれだけの差があろうか？[n]",
-   "en": ""
+   "en": "How great a difference can there be between[n]you and me?[n]"
   },
   {
    "id": "000439",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "冗談じゃないわよ！[n]いきなりワケのわからないこと言って！[n]",
-   "en": ""
+   "en": "Don't give me that! You show up out of[n]nowhere, talking nonsense![n]"
   },
   {
    "id": "000488",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしたちの命と引き替えに[n][c:610300]を引き渡すなんて[n]",
-   "en": ""
+   "en": "Hand over [c:610300] in exchange[n]for our own lives...?[n]"
   },
   {
    "id": "0004d1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなこと！[n]",
-   "en": ""
+   "en": "As if we'd ever do that![n]"
   },
   {
    "id": "0004f5",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "時間はまだある。[n]よく考えるが良い、ヒトよ。[n]",
-   "en": ""
+   "en": "There is time yet. Consider it well, humans.[n]"
   },
   {
    "id": "000538",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "我は長い長い時の間、貴様らヒトを[n]よく見てきている。[n]",
-   "en": ""
+   "en": "Through long, long ages have I watched your[n]kind.[n]"
   },
   {
    "id": "000583",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "そして、貴様らがいつも[n]どんな選択をするか、もな。[n]",
-   "en": ""
+   "en": "And well do I know which choice you always[n]make.[n]"
   },
   {
    "id": "0005cc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ま、待て！[n]",
-   "en": ""
+   "en": "H-Hey, wait![n]"
   },
   {
    "id": "0005ee",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "あれは、貴様らヒトに解ける結界では[n]ないぞ。[n]",
-   "en": ""
+   "en": "That is no barrier that human hands can[n]undo.[n]"
   },
   {
    "id": "000631",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "よく考えるが良い。[n]",
-   "en": ""
+   "en": "Consider it well.[n]"
   },
   {
    "id": "00065b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "くそっ、馬鹿にして・・・[n]",
-   "en": ""
+   "en": "Damn him, he's making fools of us...[n]"
   },
   {
    "id": "00068b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "神の器ぁ？？？[n]何よ、それ？[n]",
-   "en": ""
+   "en": "Vessel of the gods??? What the heck is that?[n]"
   },
   {
    "id": "0006be",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さあな。[n]聞くならおれじゃなくて、ヤツに頼む。[n]",
-   "en": ""
+   "en": "Beats me. If you want to ask someone, ask[n]him, not me.[n]"
   },
   {
    "id": "000703",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "どちらにしても、鬼王大嶽丸が[n]この学院を封鎖した狙いはわかりました。[n]",
-   "en": ""
+   "en": "In any case, we now know why the Demon[n]King Ootakemaru sealed off this academy.[n]"
   },
   {
    "id": "00075e",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "以前の戦いで、鬼王羅生を倒したことに[n]よって[c:610c00]の力に気が付いた。[n]",
-   "en": ""
+   "en": "When the Demon King Rashou was defeated[n]in that earlier battle, he became aware of[n][c:610c00]'s power.[n]"
   },
   {
    "id": "0007b9",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "だが、その力を持つのが誰なのかは[n]分からず、この学院を丸ごと封鎖した。[n]",
-   "en": ""
+   "en": "But he couldn't tell who it was that had that[n]power, so he sealed off the whole academy.[n]"
   },
   {
    "id": "000816",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そういうことではないでしょうか。[n]",
-   "en": ""
+   "en": "Um, I believe that's what happened.[n]"
   },
   {
    "id": "00084e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "鬼王といっしょにいたあの呉羽という女。[n]月詠学院のことを探っていたんだ。[n]",
-   "en": ""
+   "en": "That woman who was with the Demon King.[n]Kureha. She was snooping around Tsukuyomi.[n]"
   },
   {
    "id": "0008ad",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "以前に見たことがある。[n]",
-   "en": ""
+   "en": "I've seen her before.[n]"
   },
   {
    "id": "0008db",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "そういや、そないなことも[n]言っとったなぁ。[n]",
-   "en": ""
+   "en": "Come to think of it, you did say somethin'[n]like that.[n]"
   },
   {
    "id": "00091c",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ずいぶんと入念で大がかりな上に[n]遠回りのことをしています。[n]",
-   "en": ""
+   "en": "It's all terribly thorough, on a very large[n]scale, and rather roundabout besides.[n]"
   },
   {
    "id": "00096d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "よほど、その力を無傷で[n]手に入れたいのでしょう。[n]",
-   "en": ""
+   "en": "He must want that power very badly, and he[n]wants it unharmed.[n]"
   },
   {
    "id": "0009b4",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "どちらにしろ、今は外からの結界の[n][r:2:かいじゅつ]解術を待って、耐えるしかありません。[n]",
-   "en": ""
+   "en": "Either way, all we can do now is hold out and[n]wait for the barrier to be undone from[n]outside.[n]"
   },
   {
    "id": "000a22",
@@ -272,252 +272,252 @@
    "kind": "dlg",
    "speaker": "tak",
    "jp": "大嶽丸の口ぶりでは、こちらが疲れ[n]果てるまで、いたぶり続けることも[n]",
-   "en": ""
+   "en": "From the way Ootakemaru spoke, it would[n]seem he is able to go on tormenting us...[n]"
   },
   {
    "id": "000a9b",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "できるようでした。[n]",
-   "en": ""
+   "en": "...until we drop from exhaustion.[n]"
   },
   {
    "id": "000ac5",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "外での話では、結界の中と外で時間の[n]流れが違っているという予想だったが[n]",
-   "en": ""
+   "en": "Those outside suspected that time flows[n]differently within the barrier and without.[n]"
   },
   {
    "id": "000b22",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "その流れの差もコントロールできるの[n]かもしれない。[n]",
-   "en": ""
+   "en": "It may be that he can control that difference[n]as well.[n]"
   },
   {
    "id": "000b6b",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "つまり、場合によってはこちらの食料が[n]なくなるまで待ち続けるというのも可能[n]",
-   "en": ""
+   "en": "In other words, should it suit him, he could[n]simply wait...[n]"
   },
   {
    "id": "000bcc",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "だということだ。[n]",
-   "en": ""
+   "en": "...until our food runs out.[n]"
   },
   {
    "id": "000bf4",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "場合によっては別の方法を考える必要が[n]あります。[n]",
-   "en": ""
+   "en": "Depending on how matters develop, we may[n]need to consider other methods.[n]"
   },
   {
    "id": "000c3b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おい、[n]ちょっと待てよメガネのおっさん。[n]",
-   "en": ""
+   "en": "H-Hey, hold on a sec, mister four-eyes.[n]"
   },
   {
    "id": "000c7e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まさか、[c:610100]を引き渡す手も[n]あるって言いたいんじゃないだろうな？[n]",
-   "en": ""
+   "en": "You're not trying to say handing over[n][c:610100] is on the table, are[n]you?[n]"
   },
   {
    "id": "000cd7",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "もちろん選択肢としては考えておいて[n]良いと思います。[n]",
-   "en": ""
+   "en": "It would be wise to keep it in mind as one of[n]our options, certainly.[n]"
   },
   {
    "id": "000d22",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そんなー[c:610600]を[n]引き渡すなんてヒドイよー[n]",
-   "en": ""
+   "en": "No waaay! Handing over[n][c:610600] would be so meeean![n]"
   },
   {
    "id": "000d63",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "何されちゃうか、わからないんでしょ？[n]",
-   "en": ""
+   "en": "We don't even know what they'd do to him,[n]right?[n]"
   },
   {
    "id": "000d9f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "仲間を売るなんて選択肢はありません。[n]",
-   "en": ""
+   "en": "Selling out a friend is not an option.[n]"
   },
   {
    "id": "000ddb",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "学院内には我々だけではなく、[n]他の生徒たちもいるようです。[n]",
-   "en": ""
+   "en": "We are not the only ones in this academy.[n]There are other students here as well, I[n]gather.[n]"
   },
   {
    "id": "000e2c",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "中にある食料がつきるまで、あの結界が[n][r:2:かいじゅつ]解術できなければどうなるか？[n]",
-   "en": ""
+   "en": "If the barrier cannot be undone before the[n]food in here is gone, what then?[n]"
   },
   {
    "id": "000e96",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "これは彼らの命もかかった話では[n]ないのですか？[n]",
-   "en": ""
+   "en": "Are their lives not at stake in this as well?[n]"
   },
   {
    "id": "000edb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "で、でもよ！[n]",
-   "en": ""
+   "en": "B-But, c'mon![n]"
   },
   {
    "id": "000eff",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "やめろ、結崎。[n]",
-   "en": ""
+   "en": "Drop it, Yuuzaki.[n]"
   },
   {
    "id": "000f25",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "さすがに、プロの退魔師、鎮守人さまは[n]言うことが違う。[n]",
-   "en": ""
+   "en": "Well, trust a professional exorcist to put it[n]like that. That's our mighty shizumori-sama.[n]"
   },
   {
    "id": "000f72",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だが、[c:610700]を引き渡したら、[n]その先で鬼王が何をしようとするか[n]",
-   "en": ""
+   "en": "But say we do hand over[n][c:610700]. What the Demon King[n]would do after that...[n]"
   },
   {
    "id": "000fc7",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "わからないと思うぜ。[n]",
-   "en": ""
+   "en": "...is anybody's guess.[n]"
   },
   {
    "id": "000ff3",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "鎮守人の使命としては、[n]どっちを取るべきだと思う？[n]",
-   "en": ""
+   "en": "So which way does a shizumori's duty point,[n]do you think?[n]"
   },
   {
    "id": "00103c",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "確かに、それは難しい問題ですね。[n]",
-   "en": ""
+   "en": "That is indeed a difficult question.[n]"
   },
   {
    "id": "001074",
    "kind": "dlg",
    "speaker": "him",
    "jp": "とにかく、まだそんな段階じゃないわ。[n]",
-   "en": ""
+   "en": "Look, we're nowhere near that point yet.[n]"
   },
   {
    "id": "0010b0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今は休息して、[n]次の天魔の襲撃に備えて頂戴。[n]",
-   "en": ""
+   "en": "For now, get some rest and be ready for the[n]next tenma attack.[n]"
   },
   {
    "id": "0010f3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "見張りを立てるのも忘れないでね。[n]",
-   "en": ""
+   "en": "And don't forget to post a lookout.[n]"
   },
   {
    "id": "00112b",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "なぜですか、大嶽丸さま！[n]",
-   "en": ""
+   "en": "Why, Ootakemaru-sama!?[n]"
   },
   {
    "id": "00115b",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "なぜ一度に奴らを血祭りにあげないの[n]ですか？[n]",
-   "en": ""
+   "en": "Why will you not slaughter them all in one[n]stroke?[n]"
   },
   {
    "id": "00119e",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "神の器の少年さえ手に入ればそれで[n]良いのでしょう？[n]",
-   "en": ""
+   "en": "So long as you obtain the boy who is the[n]vessel of the gods, is that not enough?[n]"
   },
   {
    "id": "0011e7",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "あの少年、できたら手駒としたい。[n]",
-   "en": ""
+   "en": "That boy I would have as a piece of my own, if[n]it can be done.[n]"
   },
   {
    "id": "00121f",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "シズナを受け入れる新たな器としてな。[n]",
-   "en": ""
+   "en": "As a new vessel, to receive Shizuna.[n]"
   },
   {
    "id": "00125b",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "今は待てば良い。[n][r:1:きゅう]窮すれば、生け贄を捧げ命乞いをする。[n]",
-   "en": ""
+   "en": "For now, we need but wait. When they are[n]cornered, they will offer up a sacrifice and[n]beg for their lives.[n]"
   },
   {
    "id": "0012b5",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "それがヒトどもの[r:1:さが]性だ。[n]",
-   "en": ""
+   "en": "Such is the nature of humans.[n]"
   },
   {
    "id": "0012ee",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "ですが、それでは[r:2:かたきう]敵討ちには[n]なりません！[n]",
-   "en": ""
+   "en": "But that would be no vengeance at all![n]"
   },
   {
    "id": "00133c",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "敵討ち？[n]",
-   "en": ""
+   "en": "Vengeance?[n]"
   },
   {
    "id": "00135c",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "呉羽、お前も人の世になれて、ヒトに[n]似てきたか？[n]",
-   "en": ""
+   "en": "Kureha. Have you grown so used to the[n]human world that you begin to resemble[n]them?[n]"
   },
   {
    "id": "0013a3",
@@ -531,168 +531,168 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "転移結界で彼らを送り込んでからもう[n]一週間になる。[n]",
-   "en": ""
+   "en": "It has already been a week since we sent them[n]in through the transfer barrier.[n]"
   },
   {
    "id": "00141e",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "構造解析の方はどう？[n]",
-   "en": ""
+   "en": "How is the structural analysis coming along?[n]"
   },
   {
    "id": "00144a",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "難航している。[n]一度、解除を試したが失敗に終わった。[n]",
-   "en": ""
+   "en": "Slow. We attempted to dispel it once. It[n]failed.[n]"
   },
   {
    "id": "001495",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "どうも、当初考えていたよりも複雑な[n]構造になっているようだ。[n]",
-   "en": ""
+   "en": "The structure is more complex than we first[n]assumed.[n]"
   },
   {
    "id": "0014e8",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "結界が二重構造になっている。[n]",
-   "en": ""
+   "en": "The barrier is two-layered.[n]"
   },
   {
    "id": "00151c",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "結界の中心に時間が停止している層が[n]あり、[n]",
-   "en": ""
+   "en": "At the center of the barrier is a layer where[n]time has stopped.[n]"
   },
   {
    "id": "00155d",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "そこから内側と外側に向けて、[n]結界が広がっている。[n]",
-   "en": ""
+   "en": "From there, the barrier extends both inward[n]and outward.[n]"
   },
   {
    "id": "0015a6",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "それで、[n]いつになったら解除できますの？[n]",
-   "en": ""
+   "en": "And when, pray tell, will you be able to dispel[n]it?[n]"
   },
   {
    "id": "0015e5",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "結界の解除には、構造を元にそれを逆転[n]させていく方法。[n]",
-   "en": ""
+   "en": "There are two ways to dispel a barrier. One:[n]work from its structure and reverse it.[n]"
   },
   {
    "id": "001632",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "言わば鍵穴をさぐって鍵を順に開けて[n]いくような方法があるが、[n]",
-   "en": ""
+   "en": "Picking a lock, so to speak. Feel out the[n]keyholes and open them one by one.[n]"
   },
   {
    "id": "001685",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "これは無理なようだ。[n]",
-   "en": ""
+   "en": "That appears to be impossible here.[n]"
   },
   {
    "id": "0016b1",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "中心の時間が止まっている層で、全てが[n]閉じこめられてしまう。[n]",
-   "en": ""
+   "en": "Everything would end up trapped in the[n]center layer, where time has stopped.[n]"
   },
   {
    "id": "001704",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "でしたら？[n]",
-   "en": ""
+   "en": "And the other?[n]"
   },
   {
    "id": "001726",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "もう一つ、鍵穴自身に負荷をかけて[n]鍵穴を壊してしまう方法だ。[n]",
-   "en": ""
+   "en": "Two: put the keyhole itself under load until it[n]breaks.[n]"
   },
   {
    "id": "001779",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "だが、それには一つ条件がいる。[n]",
-   "en": ""
+   "en": "But that has one condition.[n]"
   },
   {
    "id": "0017af",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "条件？[n]",
-   "en": ""
+   "en": "A condition?[n]"
   },
   {
    "id": "0017cd",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "外からは我々と鎮守人の力で行うとして、[n]内側からも負荷をかける必要がある。[n]",
-   "en": ""
+   "en": "We and the shizumori can supply the force[n]from outside. But it needs a load from inside[n]as well.[n]"
   },
   {
    "id": "00182e",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "それも外の力と同等、[n]鎮守人数十人規模の力が必要だ。[n]",
-   "en": ""
+   "en": "Equal to the force outside. The power of[n]several dozen shizumori.[n]"
   },
   {
    "id": "001879",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そして、そのことを知らせる必要も[n]あるな。[n]",
-   "en": ""
+   "en": "And we must also let them know about it.[n]"
   },
   {
    "id": "0018ba",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "転移結界を再び使うには、早くても[n]二週間はかかります。[n]",
-   "en": ""
+   "en": "It will be two weeks, at the earliest, before we[n]can use the transfer barrier again.[n]"
   },
   {
    "id": "001907",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "二週間。[n]",
-   "en": ""
+   "en": "Two weeks.[n]"
   },
   {
    "id": "001927",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "その間に、中ではどれだけの時が経って[n]いるのだろうか？[n]",
-   "en": ""
+   "en": "And how much time will have passed in there[n]by then?[n]"
   },
   {
    "id": "001974",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、[c:610600]。[n]光、これから見張り番なんだー[n]",
-   "en": ""
+   "en": "Oh, [c:610600]! Hikaru's just[n]about to go on lookout duty![n]"
   },
   {
    "id": "0019b5",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "次は[c:610600]の番だから[n]忘れないでねー[n]",
-   "en": ""
+   "en": "You're up next, [c:610600], so[n]don't forgeeet![n]"
   },
   {
    "id": "001a48",

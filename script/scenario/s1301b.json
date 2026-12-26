@@ -6,49 +6,49 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おぉ。[n]用件は終わりましたか。[n]",
-   "en": ""
+   "en": "Ah. Have you finished your business?[n]"
   },
   {
    "id": "00004f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ＳＧコースのみなさんは、[n]",
-   "en": ""
+   "en": "Everyone from the SG course[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "時間まで各々で[n]過ごしておられます。[n]",
-   "en": ""
+   "en": "is spending the time until we leave however[n]they like![n]"
   },
   {
    "id": "0000ba",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "街の方に出ているようですね。[n]",
-   "en": ""
+   "en": "It looks like they've gone out into town.[n]"
   },
   {
    "id": "0000ee",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "決戦のときが迫ってきました。[n]",
-   "en": ""
+   "en": "The hour of the decisive battle draws near.[n]"
   },
   {
    "id": "000122",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "気を抜かずにいきましょう、[n][c:610b00]。[n]",
-   "en": ""
+   "en": "Let us not drop our guard,[n][c:610b00].[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "えぇ、愛とは素晴らしいものです。[n]",
-   "en": ""
+   "en": "Yes. Love is a splendid thing.[n]"
   },
   {
    "id": "000195",
@@ -62,203 +62,203 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "仁科くん、[c:610b00]があなたを[n]愛しているとおっしゃってます。[n]",
-   "en": ""
+   "en": "Nishina-kun, [c:610b00] says that[n]he loves you.[n]"
   },
   {
    "id": "000200",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "え、ちょっとどうして[n]そういうことになってるんですか？[n]",
-   "en": ""
+   "en": "Huh? Wait, how did it turn into THAT!?[n]"
   },
   {
    "id": "00024d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたしは邪魔ものでしょうから、[n]先においとましますね。[n]",
-   "en": ""
+   "en": "I would only be in the way, so I shall take my[n]leave of you two first.[n]"
   },
   {
    "id": "00029a",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、あ、水間谷先輩、[n]どこへ・・・[n]",
-   "en": ""
+   "en": "Ah, w-wait, Mimatani-senpai, where are you[n]going...?[n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "うむ。頼もしいですな。[n]",
-   "en": ""
+   "en": "Hm. Most reassuring.[n]"
   },
   {
    "id": "000301",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おぉ、頼もしい笑み。[n]",
-   "en": ""
+   "en": "Ooh, a reassuring smile.[n]"
   },
   {
    "id": "00032d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "このような状況ごときでは動じない、[n]と。[n]",
-   "en": ""
+   "en": "A mere situation such as this shall not shake[n]you, it says.[n]"
   },
   {
    "id": "00036c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "さすがは[c:610b00]、[n]頼もしい限り。[n]",
-   "en": ""
+   "en": "That is [c:610b00] for you.[n]Reassuring in the extreme.[n]"
   },
   {
    "id": "0003a3",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "うむ。頼もしい。[n]",
-   "en": ""
+   "en": "Hm. Reassuring.[n]"
   },
   {
    "id": "0003cb",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "む・・・？[n]なにか失礼なことでも？[n]",
-   "en": ""
+   "en": "Hm...? Have I given some offense?[n]"
   },
   {
    "id": "000404",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "どうしたんですか、[n][c:610a00]？[n]",
-   "en": ""
+   "en": "What's wrong, [c:610a00]?[n]"
   },
   {
    "id": "000437",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ひょっとして、[n]気が急いておられるのでは？[n]",
-   "en": ""
+   "en": "Could it be that you're getting impatient?[n]"
   },
   {
    "id": "000478",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ。[n]動じてはいないか。[n]",
-   "en": ""
+   "en": "Hm. Unshaken, are you?[n]"
   },
   {
    "id": "0004a9",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "だが礼を失している。[n]",
-   "en": ""
+   "en": "And yet, that was wanting in courtesy.[n]"
   },
   {
    "id": "0004d5",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あの、[c:610a00]、[n]少し様子がおかしいですよ？[n]",
-   "en": ""
+   "en": "Um, [c:610a00]? You're acting a[n]little strange, you know.[n]"
   },
   {
    "id": "000516",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "やはり少々、動じているのでは・・？[n]",
-   "en": ""
+   "en": "Maybe you're a little bit shaken after all...?[n]"
   },
   {
    "id": "000550",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "悲壮なお覚悟。[n]だが、あまり望ましくはない。[n]",
-   "en": ""
+   "en": "A tragic resolve. Yet not a very desirable one.[n]"
   },
   {
    "id": "000593",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "戦う前から悪いことは考えない方が[n]いいです・・はい。[n]",
-   "en": ""
+   "en": "It's better not to think about bad things[n]before we even fight... Yes, it is.[n]"
   },
   {
    "id": "0005de",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "まだなにかしらの迷いがあるか。[n]難しいものだ。[n]",
-   "en": ""
+   "en": "So some doubt remains in you yet. 'Tis a[n]difficult matter.[n]"
   },
   {
    "id": "000623",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ですがやはり、[n]覚悟を決めて戦わねば。[n]",
-   "en": ""
+   "en": "But we really do have to steel ourselves and[n]fight![n]"
   },
   {
    "id": "000660",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "[r:2:しゅんじゅん]逡巡は命取りになります。[n]",
-   "en": ""
+   "en": "Hesitation can cost you your life![n]"
   },
   {
    "id": "0006a0",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "では我々も準備があるので、[n]これにて失礼を。[n]",
-   "en": ""
+   "en": "We too have our preparations to make, so we[n]shall excuse ourselves here.[n]"
   },
   {
    "id": "0006e3",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "頑張りましょうね、[n][c:610a00]。[n]",
-   "en": ""
+   "en": "Let's do our best, [c:610a00]![n]"
   },
   {
    "id": "000716",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "やや不安ですが、[n]",
-   "en": ""
+   "en": "I am somewhat uneasy,[n]"
   },
   {
    "id": "00073e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "本番では気持ちを持ち直していると[n]期待しよう。[n]",
-   "en": ""
+   "en": "but let us hope that you will have rallied your[n]spirits by the time it counts.[n]"
   },
   {
    "id": "000783",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "では我々はこれにて。[n]",
-   "en": ""
+   "en": "Well then, we shall take our leave.[n]"
   },
   {
    "id": "0007af",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はい。お互い頑張りましょうね、[n][c:610a00]。[n]",
-   "en": ""
+   "en": "Yes! Let's both do our best,[n][c:610a00]![n]"
   },
   {
    "id": "0007ee",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "で、では僕も準備がありますので、[n]これで・・・[n]",
-   "en": ""
+   "en": "W-Well, I have to get ready too, so I'll just[n]be...[n]"
   },
   {
    "id": "000833",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、あの、頑張りましょうね、[n]えぇ。[n]",
-   "en": ""
+   "en": "U-Um, let's do our best, okay? Yes.[n]"
   },
   {
    "id": "000893",

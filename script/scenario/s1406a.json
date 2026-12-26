@@ -6,35 +6,35 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あれ、[c:600100]くん！？[n]",
-   "en": ""
+   "en": "Huh? [c:600100]-kun!?[n]"
   },
   {
    "id": "000046",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "ひっさしぶりーっ！[n]元気だった！？[n]",
-   "en": ""
+   "en": "Loooong time no see! How've you been!?[n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "一年ぶりくらい？[n]",
-   "en": ""
+   "en": "Been what, about a year?[n]"
   },
   {
    "id": "0000a7",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "東京行ったっきり連絡くれないから、[n]どうしたのかと思ってたよ。[n]",
-   "en": ""
+   "en": "You went off to Tokyo and never sent word,[n]so I was wondering what'd happened to you![n]"
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "もう、戻ったなら、[n]ここに最初に顔出さないと。[n]",
-   "en": ""
+   "en": "Jeez, if you're back, you gotta show your face[n]here first![n]"
   },
   {
    "id": "000141",
@@ -104,182 +104,182 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そっか、[c:600100]くんも[n]今度の戦いに参加してたんだ。[n]",
-   "en": ""
+   "en": "Oh, so you were in on this last fight too,[n][c:600100]-kun.[n]"
   },
   {
    "id": "000398",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そりゃ大変だったね。[n]",
-   "en": ""
+   "en": "Man, that must've been rough.[n]"
   },
   {
    "id": "0003c4",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、[n]とりあえず買い物してってよ。[n]",
-   "en": ""
+   "en": "Well, anyway, buy something while you're[n]here![n]"
   },
   {
    "id": "0003ff",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "やっほーー！[n]おつかれだったね！[n]",
-   "en": ""
+   "en": "Yo, hey there! Nice work out there![n]"
   },
   {
    "id": "000436",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "[c:600100]くん、[n]すごい活躍だったんでしょ？[n]",
-   "en": ""
+   "en": "[c:600100]-kun, I hear you were really[n]something, huh?[n]"
   },
   {
    "id": "000472",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "偉いねー、うんうん。[n]あたしもなんだかうれしいよ。[n]",
-   "en": ""
+   "en": "Good for you! Yep, yep. Kinda makes me[n]happy too.[n]"
   },
   {
    "id": "0004bb",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "またすぐ東京に戻っちゃうんだよね。[n]",
-   "en": ""
+   "en": "You're heading straight back to Tokyo, right?[n]"
   },
   {
    "id": "0004f5",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "つまんないの。[n]ま、心ゆくまで買い物してって。[n]",
-   "en": ""
+   "en": "What a drag. Well, shop to your heart's[n]content before you go.[n]"
   },
   {
    "id": "00053a",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "次はいつ来れるの？[n]まだわかんない？[n]",
-   "en": ""
+   "en": "When can you come next? Don't know yet?[n]"
   },
   {
    "id": "000575",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そっか。[n]",
-   "en": ""
+   "en": "Gotcha.[n]"
   },
   {
    "id": "000595",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、来たらまた、[n]顔出してよ。[n]",
-   "en": ""
+   "en": "Well, when you do, c'mon by and show your[n]face again.[n]"
   },
   {
    "id": "0005cc",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、東京でもがんばれよー[n]そんじゃーね！[n]",
-   "en": ""
+   "en": "Yep, give it your all in Tokyo too! See ya![n]"
   },
   {
    "id": "00060d",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "結奈のところに何回も[n]行ってくれたんだよね。[n]",
-   "en": ""
+   "en": "You went to see Yuina a bunch of times,[n]didn't you?[n]"
   },
   {
    "id": "000650",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "ありがとう。[n]結奈、[r:2:きんしん]謹慎が解けたんだよ。[n]",
-   "en": ""
+   "en": "Thanks. They've let her go, you know. Yuina's[n]not confined to her home anymore.[n]"
   },
   {
    "id": "00069e",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、そう、[n]結奈が言ってた通り、[n]",
-   "en": ""
+   "en": "Yep, that's right. It's just like Yuina always[n]said.[n]"
   },
   {
    "id": "0006d7",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "九条先輩が生きてたの。[n]",
-   "en": ""
+   "en": "Kujou-senpai was alive.[n]"
   },
   {
    "id": "000705",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "だからもう、結奈は[n]九条家に入らなくていいの。[n]",
-   "en": ""
+   "en": "So now Yuina doesn't have to marry into the[n]Kujou family.[n]"
   },
   {
    "id": "00074a",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "良かったよね、ほんと・・[n]あたしもホッとした。[n]",
-   "en": ""
+   "en": "Isn't that great? Really... It's a load off my[n]mind too.[n]"
   },
   {
    "id": "00078f",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "これからはきっと、[n]いいことがたくさん起きるよ。[n]",
-   "en": ""
+   "en": "From here on, I bet lots of good things are[n]gonna happen.[n]"
   },
   {
    "id": "0007d6",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "これ、わたしからのお礼。[n]役に立ててね。[n]",
-   "en": ""
+   "en": "Here, a thank-you from me. Put it to good[n]use, okay?[n]"
   },
   {
    "id": "000815",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『臨界のたすき』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Threshold Sash.[n]"
   },
   {
    "id": "00084b",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "んで[c:600100]くん、[n]次はいつ来れるの？[n]",
-   "en": ""
+   "en": "So, [c:600100]-kun, when can you come[n]next?[n]"
   },
   {
    "id": "000886",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "まだわかんない？[n]",
-   "en": ""
+   "en": "Don't know yet?[n]"
   },
   {
    "id": "0008ae",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そっか。[n]",
-   "en": ""
+   "en": "Gotcha.[n]"
   },
   {
    "id": "0008ce",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、来たらまた、[n]顔出してよ。[n]",
-   "en": ""
+   "en": "Well, when you do, c'mon by and show your[n]face again.[n]"
   },
   {
    "id": "000905",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、東京でもがんばれよー[n]そんじゃーね！[n]",
-   "en": ""
+   "en": "Yep, give it your all in Tokyo too! See ya![n]"
   },
   {
    "id": "00099c",

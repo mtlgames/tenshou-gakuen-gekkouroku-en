@@ -6,63 +6,63 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "遠方からよくいらっしゃいました。[n]道中、ご無事でしたか？[n]",
-   "en": ""
+   "en": "Welcome, and thank you for coming from so[n]far away. Was your journey a safe one?[n]"
   },
   {
    "id": "000069",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ご無事・・・・・[n]",
-   "en": ""
+   "en": "Safe......[n]"
   },
   {
    "id": "000091",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ちょっとゆれたけどね。[n]",
-   "en": ""
+   "en": "It did get a little bumpy.[n]"
   },
   {
    "id": "0000bf",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、[c:610a00]、お帰りなさい。[n]",
-   "en": ""
+   "en": "Ah, [c:610a00], welcome home![n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "えっと、南宮先輩は今、会議に[n]出席していて来られないんですよ。[n]",
-   "en": ""
+   "en": "Um, Nanguu-senpai is attending the council[n]right now, so she can't come and meet you.[n]"
   },
   {
    "id": "000146",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "天魔の大軍に包囲されていると[n]聞いていたが？[n]",
-   "en": ""
+   "en": "We heard you were surrounded by a massive[n]force of tenma.[n]"
   },
   {
    "id": "000189",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "一度目の攻撃はすでにありましたが、[n]それはなんとか撃退しました。[n]",
-   "en": ""
+   "en": "There has already been a first attack, but we[n]managed to repel it.[n]"
   },
   {
    "id": "0001e0",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ですが、周囲の森の中に[n]多数の気配が潜んでいます。[n]",
-   "en": ""
+   "en": "However, a great many presences are lurking[n]in the woods all around.[n]"
   },
   {
    "id": "000229",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "今は、まだ様子を見ているようです。[n]おやつの時間なのかもしれません。[n]",
-   "en": ""
+   "en": "For now, they appear to be biding their time.[n]Perhaps it is their snack break.[n]"
   },
   {
    "id": "000284",
@@ -76,217 +76,217 @@
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ふーん。[n]",
-   "en": ""
+   "en": "Hmmm.[n]"
   },
   {
    "id": "0002d4",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "本格的に襲ってくるんはこれからなんか、[n]それとも天照郷の結界を恐れとんのか。[n]",
-   "en": ""
+   "en": "So are they fixin' to attack for real later on?[n]Or are they scared of Tenshou Village's[n]barrier?[n]"
   },
   {
    "id": "000337",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "まぁ、少しは時間の猶予がありそうやな。[n]",
-   "en": ""
+   "en": "Well, sounds like we've got ourselves a little[n]time, anyhow.[n]"
   },
   {
    "id": "000375",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "部屋を準備しておいたので、こちらへ[n]どうぞ。[n]",
-   "en": ""
+   "en": "We have prepared a room for you. This way,[n]please.[n]"
   },
   {
    "id": "0003b8",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "つまり、長老たちの間でどうするかの[n]協議が長引いているので待てと。[n]",
-   "en": ""
+   "en": "So the Elders are still arguing over what to[n]do, it's dragging on, and we're supposed to[n]wait.[n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "そうなります。[n]大変ですね。[n]",
-   "en": ""
+   "en": "That is how it stands. What a trial for you.[n]"
   },
   {
    "id": "000444",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "しかし何や、あの郷司のジイさんは[n]物わかり良さそうやったんやけどな。[n]",
-   "en": ""
+   "en": "Funny, though. That old Village Chief of[n]yours struck me as a pretty reasonable fella.[n]"
   },
   {
    "id": "00049f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "天照郷は旧家が多くて、それぞれの家の[n]当主様が集まった会議の中で相談して[n]",
-   "en": ""
+   "en": "Tenshou Village has a lot of old families, and[n]the heads of all of them get together in a[n]council[n]"
   },
   {
    "id": "0004fe",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ものごとを決めてますから、理事長の[n]考えだけでは動けないんです。[n]",
-   "en": ""
+   "en": "to talk things over and decide. So the[n]Chairman can't act on his ideas all by himself![n]"
   },
   {
    "id": "000555",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "長老衆の合議制というわけだな。[n]",
-   "en": ""
+   "en": "So the Elders decide everything by consensus.[n]"
   },
   {
    "id": "00058b",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "お茶でもいれますか？[n]",
-   "en": ""
+   "en": "Shall I make some tea?[n]"
   },
   {
    "id": "0005b7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、お願いしまーす。[n]のどかわいちゃった。[n]",
-   "en": ""
+   "en": "Oh, yes, pleeease! I'm so thirsty.[n]"
   },
   {
    "id": "0005f8",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "僕はちょっと様子みてきますね。[n]",
-   "en": ""
+   "en": "I'll just go and see how it's going![n]"
   },
   {
    "id": "00062e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "こっそり・・・[n]",
-   "en": ""
+   "en": "On the sly...[n]"
   },
   {
    "id": "000654",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "どうぞ。[n]",
-   "en": ""
+   "en": "Here you are.[n]"
   },
   {
    "id": "000674",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、いただきま・・・・[n]",
-   "en": ""
+   "en": "Oh, thanks, don't mind if I...[n]"
   },
   {
    "id": "0006a2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの、桔梗ちゃん。これって、お茶っ葉[n]だらけになってますけど。[n]",
-   "en": ""
+   "en": "Uh, Kikyou-chan? This tea's, like, ninety[n]percent leaves.[n]"
   },
   {
    "id": "0006f7",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "すいません。初めてなもので。[n]",
-   "en": ""
+   "en": "Pardon me. It was my first time.[n]"
   },
   {
    "id": "00072b",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "インスタントコーヒーとは[n]違うんですね。[n]",
-   "en": ""
+   "en": "So it is not done the same way as instant[n]coffee.[n]"
   },
   {
    "id": "00076a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ま、まぁ、飲めないことないよ。[n]",
-   "en": ""
+   "en": "W-Well, it's not like you CAN'T drink it![n]"
   },
   {
    "id": "0007a0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "栄養はありそうだ。[n]",
-   "en": ""
+   "en": "It does look nutritious.[n]"
   },
   {
    "id": "0007ca",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ただいまぁ！[n]",
-   "en": ""
+   "en": "I'm baaack![n]"
   },
   {
    "id": "0007ee",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "どうもまだまだ長引きそうなので、[n]少し待ってもらえって南宮先輩が。[n]",
-   "en": ""
+   "en": "It really does look like it'll take a lot longer,[n]so Nanguu-senpai says to have you wait a[n]little.[n]"
   },
   {
    "id": "000847",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーん。じゃあ天照郷の中を案内するよ。[n]",
-   "en": ""
+   "en": "Huh. Then I'll show you guys around Tenshou[n]Village.[n]"
   },
   {
    "id": "000885",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "中の様子知っておくのも役に立つかも[n]しれないし。[n]",
-   "en": ""
+   "en": "Might come in handy to know our way around[n]the place, too.[n]"
   },
   {
    "id": "0008cc",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "えぇ、なんだか、ここ落ち着きますし[n]見て回りたいです。[n]",
-   "en": ""
+   "en": "Yes. I feel calm here somehow. I would like to[n]look around.[n]"
   },
   {
    "id": "000919",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ん、そういや夕。大丈夫か？[n]天照郷には結界が張られていて・・[n]",
-   "en": ""
+   "en": "Oh yeah, Yuu, are you okay? There's a barrier[n]around Tenshou Village, so...[n]"
   },
   {
    "id": "00096c",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、はい。入るときに仁科さんに、[n]御守り？のようなものをもらいました。[n]",
-   "en": ""
+   "en": "Ah, yes. When we came in, Nishina-san gave[n]me something like... a \"lucky charm\"?[n]"
   },
   {
    "id": "0009c9",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "結界通過の許可札です。[n]郷司さまに作っておいてもらいました。[n]",
-   "en": ""
+   "en": "It's a permit tag for passing through the[n]barrier! I had Chief-sama make it for you[n]ahead of time.[n]"
   },
   {
    "id": "000a1c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なるほどね。[n]それじゃあ行こうか[c:610100]。[n]",
-   "en": ""
+   "en": "Gotcha. Okay, let's get going,[n][c:610100].[n]"
   },
   {
    "id": "000a5b",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、行ってこい。[n]連絡はとれるようにしておけよ。[n]",
-   "en": ""
+   "en": "Yeah, go on. Just make sure we can reach you.[n]"
   },
   {
    "id": "000b48",
@@ -304,7 +304,7 @@
    "id": "001268",
    "kind": "caption",
    "jp": "天照郷・朝",
-   "en": ""
+   "en": "Tenshou - Morning"
   }
  ]
 }

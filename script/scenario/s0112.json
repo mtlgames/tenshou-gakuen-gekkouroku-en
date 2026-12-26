@@ -27,7 +27,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "大事な[r:3:てんしょうごう]天照郷の鎮守人候補ですからね、[n]責任もって預からせてもらうわ。[n]",
-   "en": "He's Tenshou Village's precious shizumori[n]candidate, after all. You can count on me to[n]look after him.[n]"
+   "en": "He's an important shizumori candidate from[n]Tenshou Village, after all. You can count on[n]me to look after him.[n]"
   },
   {
    "id": "00013f",
@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "はいはい、おれがやりまーす。[n]",
-   "en": "Ooh, ooh! Me! I'll do it![n]"
+   "en": "Ooh, ooh! Meee! I'll do it![n]"
   },
   {
    "id": "0001af",
@@ -62,7 +62,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この[r:3:ゆうざきりょう]結崎亮、授業はブッチしました。[n]時に、友情は授業よりも・・・[n]",
-   "en": "I, Ryou Yuuzaki, have ditched class! For there[n]are times when friendship outweighs...[n]"
+   "en": "I, Ryou Yuuzaki, have ditched class! For there[n]are times when friendship comes before[n]class...[n]"
   },
   {
    "id": "0002b3",
@@ -118,7 +118,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、ガキのころからお前はおれに[n]べったりくっついて歩いてたからな。[n]",
-   "en": "Well, ever since we were little kids you've[n]been walking around stuck to me like glue.[n]"
+   "en": "Well, back when we were kids you used to[n]walk around stuck to me like glue.[n]"
   },
   {
    "id": "0004bc",
@@ -230,7 +230,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんたって、ガキの頃からずっと[n]いっしょに遊んでたしな。[n]",
-   "en": "I mean, we've been playing together since we[n]were little kids, right?[n]"
+   "en": "I mean, we were always playing together[n]when we were kids, right?[n]"
   },
   {
    "id": "0008c0",
@@ -307,7 +307,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、[r:2:こっち]月詠でもさ、一心同体で[n]仲良くやっていこうぜ。[n]",
-   "en": "Well, let's be one body and one soul here at[n]Tsukuyomi too, and get along great.[n]"
+   "en": "Here at Tsukuyomi too, let's be joined at the[n]hip and get along great, dude.[n]"
   },
   {
    "id": "000b56",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "その代わり、宿題はまた・・・[n]",
-   "en": "And in return, you do my homework agai...[n]"
+   "en": "And in return, you can do my homework[n]again...[n]"
   },
   {
    "id": "000bbe",
@@ -706,7 +706,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "本当ですって。[n]まだ、わかんない？[n]",
-   "en": "I really am! You still don't remember me?[n]"
+   "en": "I really am, ma'am! C'mon, man, you still[n]don't remember me?[n]"
   },
   {
    "id": "001838",

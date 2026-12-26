@@ -6,280 +6,280 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、[c:610f00]たち、[n]帰ってきた。[n]",
-   "en": ""
+   "en": "Oh, [c:610f00] and the others are[n]back.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ずいぶん集まってるな。[n]",
-   "en": ""
+   "en": "Whoa, that's quite a crowd.[n]"
   },
   {
    "id": "000087",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "寮長がいない、ってだけで[n]すげー騒ぎだ。[n]",
-   "en": ""
+   "en": "The dorm manager's gone and everybody goes[n]nuts.[n]"
   },
   {
    "id": "0000c6",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・なんだこりゃ。[n]なんでこんな大勢いるんだ？[n]",
-   "en": ""
+   "en": "...What the heck? Why are there so many[n]people here?[n]"
   },
   {
    "id": "00010d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "寮長が私用で[n]明日まで帰ってこないの。[n]",
-   "en": ""
+   "en": "The dorm manager's away on some private[n]business. Won't be back till tomorrow.[n]"
   },
   {
    "id": "00014a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから朝まで騒ごう、[n]ってことで。[n]",
-   "en": ""
+   "en": "So we're partying till morning. That's the[n]plan.[n]"
   },
   {
    "id": "000183",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉ、ナイス。[n]んじゃ、バカ騒ぎするか。[n]",
-   "en": ""
+   "en": "Ohhh, nice! Then let's go wild![n]"
   },
   {
    "id": "0001c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕、[n]シャワー浴びて着替えてくるよ。[n]",
-   "en": ""
+   "en": "I'm going to take a shower and get changed.[n]"
   },
   {
    "id": "0001fd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、まだ料理の[n]準備してるところだから大丈夫だよ。[n]",
-   "en": ""
+   "en": "Mm-hmm, go ahead. We're still getting the[n]food ready, so there's time.[n]"
   },
   {
    "id": "000248",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれらも着替えようぜ、[n][c:610100]。[n]",
-   "en": ""
+   "en": "Let's get changed too, [c:610100].[n]"
   },
   {
    "id": "00027f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "長丁場になりそうだ。[n]",
-   "en": ""
+   "en": "Looks like it's gonna be a long night.[n]"
   },
   {
    "id": "0002ab",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はふはふ。[n]ちくわ、熱いです。[n]",
-   "en": ""
+   "en": "Hoff, hoff. The fish cake is hot.[n]"
   },
   {
    "id": "0002e0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふーふーして食べるんだよ、[n]ふーふー[n]",
-   "en": ""
+   "en": "You gotta blow on it before you eat it! Phoo,[n]phoooo![n]"
   },
   {
    "id": "00031b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ダメだ、[n]ふーふーなどするな。[n]",
-   "en": ""
+   "en": "No! There shall be no phoo-phooing![n]"
   },
   {
    "id": "000350",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "男なら熱いまま喰らえ。[n]",
-   "en": ""
+   "en": "A real man devours it piping hot![n]"
   },
   {
    "id": "00037e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "夕は女よ。[n]",
-   "en": ""
+   "en": "Yuu's a girl.[n]"
   },
   {
    "id": "0003a0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "夕ちゃん、女の子です。[n]",
-   "en": ""
+   "en": "Yuu-chan is a girl, senpai.[n]"
   },
   {
    "id": "0003ce",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "夕ちゃんは女の子だよ。[n]",
-   "en": ""
+   "en": "Yuu-chan's a girl, y'know![n]"
   },
   {
    "id": "0003fc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "出た。三連ツッコミ。[n]",
-   "en": ""
+   "en": "There it is. The triple comeback.[n]"
   },
   {
    "id": "000428",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うるさい、黙れ。[n]男でいいんだ、男で。[n]",
-   "en": ""
+   "en": "Silence, all of you! 'Man' will do just fine![n]"
   },
   {
    "id": "000465",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "良くないです。[n]",
-   "en": ""
+   "en": "It will not do.[n]"
   },
   {
    "id": "00048b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "良くないね。[n]",
-   "en": ""
+   "en": "No, it won't.[n]"
   },
   {
    "id": "0004af",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "全然良くない。[n]",
-   "en": ""
+   "en": "It sooo won't do![n]"
   },
   {
    "id": "0004d5",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "はふはふ。[n]このきんちゃく、うまひ。[n]",
-   "en": ""
+   "en": "Hoff, hoff. Thith mochi pouch ith delithiouth.[n]"
   },
   {
    "id": "000510",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "きんちゃくはおれが直々に仕込んだ[n]代物だ。うまくて当然。[n]",
-   "en": ""
+   "en": "I prepared those mochi pouches with my own[n]two hands. Of course they're delicious![n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "大根も、うまひ。[n]",
-   "en": ""
+   "en": "The daikon ith altho delithiouth.[n]"
   },
   {
    "id": "000587",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "バカ野郎！[n]大根はまだ喰うな！！[n]",
-   "en": ""
+   "en": "You fool! Don't eat the daikon yet!![n]"
   },
   {
    "id": "0005be",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ぶ、ぶほっ！[n]",
-   "en": ""
+   "en": "Pff-- bwah![n]"
   },
   {
    "id": "0005e2",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・いきなり怒鳴らんでも[n]良いではないか！[n]",
-   "en": ""
+   "en": "...Must you bellow so without warning!?[n]"
   },
   {
    "id": "000623",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ひゃーー[n]大根、うめーー♪[n]",
-   "en": ""
+   "en": "Whoaaa! This daikon's awesome♪[n]"
   },
   {
    "id": "000654",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "大根はまだ喰うんじゃない！！[n]",
-   "en": ""
+   "en": "I said, don't eat the daikon yet!![n]"
   },
   {
    "id": "000688",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、ほんとだ。[n]大根、すごくおいしい。[n]",
-   "en": ""
+   "en": "Oh, you're right. The daikon's really good.[n]"
   },
   {
    "id": "0006c5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "人の話を聞け！！[n]",
-   "en": ""
+   "en": "LISTEN when I'm talking!![n]"
   },
   {
    "id": "0006ed",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・大根、[n]もうなくなってしまいました・・[n]",
-   "en": ""
+   "en": "...The daikon is already all gone...[n]"
   },
   {
    "id": "000730",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "貴様らぁぁぁ！！[n]",
-   "en": ""
+   "en": "Curse you aaaall!![n]"
   },
   {
    "id": "000758",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "落ち着いて、槇三郎。[n]",
-   "en": ""
+   "en": "Calm down, Makisaburou.[n]"
   },
   {
    "id": "000784",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大根、まだストックが何本か[n]用意してあるわよ。[n]",
-   "en": ""
+   "en": "We still have a few more daikon in reserve,[n]you know.[n]"
   },
   {
    "id": "0007c9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なにぃ？[n]",
-   "en": ""
+   "en": "Whaaat?[n]"
   },
   {
    "id": "0007e9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "でかした。[n]よし、では早速仕込みに入ろう。[n]",
-   "en": ""
+   "en": "Well done! Right, I shall start preparing them[n]at once![n]"
   },
   {
    "id": "00082a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "やっぱり今晩は[n]長丁場になるね・・[n]",
-   "en": ""
+   "en": "It's going to be a long night after all, I see...[n]"
   },
   {
    "id": "000863",
@@ -300,70 +300,70 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、[n]起きてる・・？[n]",
-   "en": ""
+   "en": "[c:610f00], are you awake...?[n]"
   },
   {
    "id": "0008db",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、ごめん、起こしちゃったね。[n]",
-   "en": ""
+   "en": "Oh, sorry, I woke you up.[n]"
   },
   {
    "id": "000911",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん・・昼間のことなんだけど。[n]",
-   "en": ""
+   "en": "Mm... It's about what happened this[n]afternoon.[n]"
   },
   {
    "id": "000947",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんな大した話でもなくて・・・[n]でも一度、聞いておきたいの。[n]",
-   "en": ""
+   "en": "It's not that big a deal or anything... But I[n]want to ask you, just once.[n]"
   },
   {
    "id": "00099a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここにいる人、私と伊達先輩以外、[n]みんなＳＧコースの人だよね。[n]",
-   "en": ""
+   "en": "The people here... Except for me and[n]Date-senpai, they're all in the SG course,[n]right?[n]"
   },
   {
    "id": "0009ef",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・みんな、[n]",
-   "en": ""
+   "en": "...And all of you...[n]"
   },
   {
    "id": "000a15",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ＳＧコースの学課があったあとって、[n]ケガしてることが多くない？[n]",
-   "en": ""
+   "en": "Don't you get hurt an awful lot after your SG[n]classes?[n]"
   },
   {
    "id": "000a6a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ひょっとして、ＳＧコースで[n]危ないことでもやらされてるの？[n]",
-   "en": ""
+   "en": "Are they maybe making you do something[n]dangerous in the SG course?[n]"
   },
   {
    "id": "000abb",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "聞いちゃいけないことだ、って[n]わかってるけど、でも・・・[n]",
-   "en": ""
+   "en": "I know it's something I'm not supposed to ask,[n]but...[n]"
   },
   {
    "id": "000b0a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "心配なの。[n]",
-   "en": ""
+   "en": "I'm worried.[n]"
   },
   {
    "id": "000b2c",
@@ -377,14 +377,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん。[n]",
-   "en": ""
+   "en": "....Mm.[n]"
   },
   {
    "id": "000b7a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・ごめん、心配しすぎだね。[n]そんなこと、あるはずないよね。[n]",
-   "en": ""
+   "en": "...Sorry, I worry too much. There's no way it's[n]anything like that, right?[n]"
   },
   {
    "id": "000bcf",
@@ -398,231 +398,231 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・・そうだよね。[n]私が心配しすぎだよね。[n]",
-   "en": ""
+   "en": "...You're right. I just worry too much, I guess.[n]"
   },
   {
    "id": "000c34",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わかってる、でも・・[n]",
-   "en": ""
+   "en": "I know that, but...[n]"
   },
   {
    "id": "000c60",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・いつもそうやって[n]ごまかすよね。[n]",
-   "en": ""
+   "en": "...You always dodge the question like that.[n]"
   },
   {
    "id": "000c9d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・うん。[n]",
-   "en": ""
+   "en": "...Mm.[n]"
   },
   {
    "id": "000cc1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私が心配しすぎなのかも[n]しれないけど、でも・・[n]",
-   "en": ""
+   "en": "Maybe I'm just worrying too much, but still...[n]"
   },
   {
    "id": "000d06",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・それ、どういう意味？[n]",
-   "en": ""
+   "en": "....What's that supposed to mean?[n]"
   },
   {
    "id": "000d3a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・すぐごまかすよね。[n]",
-   "en": ""
+   "en": "...You're always so quick to dodge the[n]question.[n]"
   },
   {
    "id": "000d6a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "私が心配しすぎなのかも[n]しれないけど、でも・・[n]",
-   "en": ""
+   "en": "Maybe I'm just worrying too much, but still...[n]"
   },
   {
    "id": "000daf",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・ごめん。[n][r:2:せんさく]詮索するつもりはないの。[n]",
-   "en": ""
+   "en": "....Sorry. I don't mean to pry.[n]"
   },
   {
    "id": "000dff",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ただ、[n]どうしても聞いておきたくて。[n]",
-   "en": ""
+   "en": "It's just, I really needed to ask you.[n]"
   },
   {
    "id": "000e3a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、ごめん、[n]心配しすぎたみたい。[n]",
-   "en": ""
+   "en": "....Mm, sorry. I guess I was worrying too[n]much.[n]"
   },
   {
    "id": "000e7d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと、[n]あるはずないよね。でも・・・[n]",
-   "en": ""
+   "en": "There's no way it's anything like that, right?[n]But...[n]"
   },
   {
    "id": "000ebe",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・ごめん。[n][r:2:せんさく]詮索するつもりはないの。[n]",
-   "en": ""
+   "en": "....Sorry. I don't mean to pry.[n]"
   },
   {
    "id": "000f0e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ただ、[n]どうしても聞いておきたくて。[n]",
-   "en": ""
+   "en": "It's just, I really needed to ask you.[n]"
   },
   {
    "id": "000f49",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、ごめん、[n]心配しすぎたみたい。[n]",
-   "en": ""
+   "en": "....Mm, sorry. I guess I was worrying too[n]much.[n]"
   },
   {
    "id": "000f8c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと、[n]あるはずないよね。でも・・・[n]",
-   "en": ""
+   "en": "There's no way it's anything like that, right?[n]But...[n]"
   },
   {
    "id": "000fcd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・ごめん。[n][r:2:せんさく]詮索するつもりはないの。[n]",
-   "en": ""
+   "en": "....Sorry. I don't mean to pry.[n]"
   },
   {
    "id": "00101d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ただ、どうしても聞いておきたくて。[n]",
-   "en": ""
+   "en": "I just really needed to ask you.[n]"
   },
   {
    "id": "001057",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、ごめん、[n]",
-   "en": ""
+   "en": "....Mm, sorry.[n]"
   },
   {
    "id": "001085",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "心配しすぎたみたい。そんなこと、[n]あるはずないよね。でも・・・[n]",
-   "en": ""
+   "en": "I guess I was worrying too much. There's no[n]way it's anything like that, right? But...[n]"
   },
   {
    "id": "0010da",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・ごめん。[n][r:2:せんさく]詮索するつもりはないの。[n]",
-   "en": ""
+   "en": "....Sorry. I don't mean to pry.[n]"
   },
   {
    "id": "00112a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ただ、どうしても聞いておきたくて。[n]",
-   "en": ""
+   "en": "I just really needed to ask you.[n]"
   },
   {
    "id": "001164",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・・うん、ごめん、[n]心配しすぎたみたい。[n]",
-   "en": ""
+   "en": "....Mm, sorry. I guess I was worrying too[n]much.[n]"
   },
   {
    "id": "0011a7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そんなこと、[n]あるはずないよね。でも・・・[n]",
-   "en": ""
+   "en": "There's no way it's anything like that, right?[n]But...[n]"
   },
   {
    "id": "0011e8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・時々、[n]みんなのことがわからなくなる。[n]",
-   "en": ""
+   "en": "...Sometimes I feel like I don't understand any[n]of you anymore.[n]"
   },
   {
    "id": "001229",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・それで、[n]悲しくなったりもするの。[n]",
-   "en": ""
+   "en": "...And then sometimes it makes me sad, too.[n]"
   },
   {
    "id": "001268",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "バカみたいだけど、わたし、[n]一人でそんなこと思って、[n]",
-   "en": ""
+   "en": "It's silly, I know, but I think about it all by[n]myself[n]"
   },
   {
    "id": "0012b3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "落ち込んだりしてる・・[n]",
-   "en": ""
+   "en": "and end up feeling down...[n]"
   },
   {
    "id": "0012e1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・こんなこと、人に言うこと[n]じゃないけど、[n]",
-   "en": ""
+   "en": "...This isn't really the kind of thing you go[n]telling people,[n]"
   },
   {
    "id": "001326",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしても[c:610f00]に[n]聞いてほしかった。[n]",
-   "en": ""
+   "en": "but I just really wanted you to hear it,[n][c:610f00].[n]"
   },
   {
    "id": "001363",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・ごめんね、[n]一人で話しちゃって。[n]",
-   "en": ""
+   "en": "...Sorry for doing all the talking.[n]"
   },
   {
    "id": "0013a0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・うん、もう寝るよ。[n]",
-   "en": ""
+   "en": "...Mm, I'm going to sleep now.[n]"
   },
   {
    "id": "0013d0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・ありがとう。[n]お休み、[c:610f00]。[n]",
-   "en": ""
+   "en": "...Thank you. Good night,[n][c:610f00].[n]"
   },
   {
    "id": "001409",
@@ -636,7 +636,7 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "・・・婆や・・餅を吐け・・・[n]",
-   "en": ""
+   "en": "...Nanny... Spit out the rice cake...[n]"
   },
   {
    "id": "001461",
@@ -650,35 +650,35 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・[c:610300]、[n]起きてる？[n]",
-   "en": ""
+   "en": "...[c:610300], you awake?[n]"
   },
   {
    "id": "0014b4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、ごめん、起こした？[n]",
-   "en": ""
+   "en": "Oh, sorry. Did I wake you?[n]"
   },
   {
    "id": "0014e2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、いま、[n]すごい変な寝言が聞こえたから[n]",
-   "en": ""
+   "en": "Yeah, I just heard somebody talking in their[n]sleep. Something really weird.[n]"
   },
   {
    "id": "001523",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]かな、って思って。[n]",
-   "en": ""
+   "en": "Thought it might be you,[n][c:610300].[n]"
   },
   {
    "id": "001550",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "がんばれ婆や・・[n]もう少しだ・・・[n]",
-   "en": ""
+   "en": "Hold on, Nanny... Just a little more...[n]"
   },
   {
    "id": "001589",
@@ -692,42 +692,42 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、水間谷さんの寝言か。[n]",
-   "en": ""
+   "en": "Oh, it's Mimatani-san talking in her sleep.[n]"
   },
   {
    "id": "0015dd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "みんな寝てるね・・・[n]なんか私、目が覚めちゃった。[n]",
-   "en": ""
+   "en": "Everyone's out cold... I'm kind of wide awake[n]now.[n]"
   },
   {
    "id": "001626",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "見て、結崎の寝顔。[n]悩みなんてなさそうね。[n]",
-   "en": ""
+   "en": "Look at Yuuzaki's face. Not a care in the[n]world.[n]"
   },
   {
    "id": "001667",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "起きたのはいいけど、[n]やることもないね。[n]",
-   "en": ""
+   "en": "I'm up, but there's nothing to do, is there?[n]"
   },
   {
    "id": "0016a6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "トランプがあるけど、[n]２人でやってもつまんないし。[n]",
-   "en": ""
+   "en": "There's a deck of cards, but it's boring with[n]just two.[n]"
   },
   {
    "id": "0016ed",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・・・・・[n]・・・私、手品なんかしないよ。[n]",
-   "en": ""
+   "en": "........ ...I don't do magic tricks, you know.[n]"
   },
   {
    "id": "001734",
@@ -741,126 +741,126 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]がやってよ。[n]そしたら私も見せてあげる。[n]",
-   "en": ""
+   "en": "You do one, [c:610300]. Then I'll[n]show you one too.[n]"
   },
   {
    "id": "00179a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによそれ。[n]ただのシャッフル技じゃない。[n]",
-   "en": ""
+   "en": "What's that? It's just a fancy shuffle.[n]"
   },
   {
    "id": "0017db",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "これしか出来ない？[n]",
-   "en": ""
+   "en": "That's all you can do?[n]"
   },
   {
    "id": "001805",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも手品っていわないよ、[n]そんなの。[n]",
-   "en": ""
+   "en": "Well, nobody calls that a magic trick.[n]"
   },
   {
    "id": "001840",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "シャッフル技ならこれくらい[n]やらなきゃ・・[n]",
-   "en": ""
+   "en": "If you're going to shuffle, you've got to do at[n]least this much...[n]"
   },
   {
    "id": "001881",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "トリック・シャッフル。[n]",
-   "en": ""
+   "en": "The trick shuffle.[n]"
   },
   {
    "id": "0018af",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "切ったと見せかけて、トップのカードは[n]切る前と変えないテクニック。[n]",
-   "en": ""
+   "en": "It looks like you're mixing them, but the top[n]card stays the same as before.[n]"
   },
   {
    "id": "001908",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "フォールス・シャッフル。[n]",
-   "en": ""
+   "en": "The false shuffle.[n]"
   },
   {
    "id": "001938",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "切ったと見せかけて、切る前と[n]同じ配置にカードを戻すテクニック。[n]",
-   "en": ""
+   "en": "It looks like you're mixing them, but every[n]card goes back to exactly where it was.[n]"
   },
   {
    "id": "00198f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・って、やだ。[n]なにしてんの、私。[n]",
-   "en": ""
+   "en": "...Oh, come on. What am I doing?[n]"
   },
   {
    "id": "0019ce",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]が悪いんだよ。[n]あんまり変なことさせないでよね。[n]",
-   "en": ""
+   "en": "This is your fault, [c:610300].[n]Don't make me do weird stuff.[n]"
   },
   {
    "id": "001a18",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・もう寝ようよ。明日、起きたら[n]後片付けしなきゃいけないし。[n]",
-   "en": ""
+   "en": "...Let's just go to sleep. We've got to clean up[n]when we wake up tomorrow.[n]"
   },
   {
    "id": "001a6d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・うん。おやすみ。[n]",
-   "en": ""
+   "en": "...Yeah. Good night.[n]"
   },
   {
    "id": "001a99",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・そうだね。明日、起きたら[n]後片付けしなきゃいけないし。[n]",
-   "en": ""
+   "en": "...You're right. We've got to clean up when we[n]wake up tomorrow.[n]"
   },
   {
    "id": "001aea",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・うん。おやすみ。[n]",
-   "en": ""
+   "en": "...Yeah. Good night.[n]"
   },
   {
    "id": "001b16",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんかいま、[n]すごい変な寝言が聞こえた・・[n]",
-   "en": ""
+   "en": "I think I just heard somebody say something[n]really weird in their sleep...[n]"
   },
   {
    "id": "001b57",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・まあいいや。[n]",
-   "en": ""
+   "en": "...Whatever.[n]"
   },
   {
    "id": "001b81",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・・むにゃ。[n]",
-   "en": ""
+   "en": "....Mmnh.[n]"
   },
   {
    "id": "001ba9",

@@ -6,84 +6,84 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "あん？[n]なによアンタ。[n]",
-   "en": ""
+   "en": "Huh? What do you want?[n]"
   },
   {
    "id": "000047",
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・用はない？[n]面白い冗談ね。[n]",
-   "en": ""
+   "en": "...Nothing? That's a good one.[n]"
   },
   {
    "id": "00007c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ついでに頭が痛くなってきた。[n]",
-   "en": ""
+   "en": "And now I'm getting a headache on top of it.[n]"
   },
   {
    "id": "0000b0",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ねぇ、お願い。[n]ただでさえ色々と問題が多いの。[n]",
-   "en": ""
+   "en": "Look, I'm begging you. I've got more than[n]enough problems as it is.[n]"
   },
   {
    "id": "0000f5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "これ以上困らせないで、ね。[n]",
-   "en": ""
+   "en": "Don't give me any more of them, okay?[n]"
   },
   {
    "id": "000127",
    "kind": "dlg",
    "speaker": "him",
    "jp": "働きはもちろん評価してるわよ。[n]",
-   "en": ""
+   "en": "I do appreciate the work you do, of course.[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんたの力も認めてる。[n]でも、あんまり増長しちゃダメよ？[n]",
-   "en": ""
+   "en": "And I know you've got talent. But don't let it[n]go to your head, got it?[n]"
   },
   {
    "id": "0001ac",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ここは神聖な学長室なの。[n]",
-   "en": ""
+   "en": "This is the headmistress's office. It's sacred[n]ground.[n]"
   },
   {
    "id": "0001dc",
    "kind": "dlg",
    "speaker": "him",
    "jp": "用もないのに入ってきちゃダメ。[n]",
-   "en": ""
+   "en": "You don't come in here without a reason.[n]"
   },
   {
    "id": "000212",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかった？[n]",
-   "en": ""
+   "en": "Got it?[n]"
   },
   {
    "id": "000234",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかったなら、[n]くるりと回ってここから出る！[n]",
-   "en": ""
+   "en": "If you've got it, then turn yourself around and[n]march right out of here![n]"
   },
   {
    "id": "000277",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はぁ、もう・・[n]こんなんで大丈夫かなあ。[n]",
-   "en": ""
+   "en": "Haah, honestly... Are we going to be all right[n]with this kid?[n]"
   },
   {
    "id": "0002b6",
@@ -97,217 +97,217 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "はぁ・・・・・[n]",
-   "en": ""
+   "en": "Haah.....[n]"
   },
   {
    "id": "00030a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はぁぁ・・・・・・[n]",
-   "en": ""
+   "en": "Haaah......[n]"
   },
   {
    "id": "000334",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はぁぁぁぁぁぁぁぁ・・・[n]",
-   "en": ""
+   "en": "Haaaaaaaaah...[n]"
   },
   {
    "id": "000364",
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・例によって、[n]愛の告白のために来たのね？[n]",
-   "en": ""
+   "en": "...Let me guess. You came to confess your love[n]to me, as usual?[n]"
   },
   {
    "id": "0003a9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・すごいわ。[n]",
-   "en": ""
+   "en": "...Amazing.[n]"
   },
   {
    "id": "0003cf",
    "kind": "dlg",
    "speaker": "him",
    "jp": "タカや御神も高校の頃は[n]アホだったけど、[n]",
-   "en": ""
+   "en": "Taka and Mikami were idiots too, back in[n]high school...[n]"
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんたは連中より、[n][r:1:はる]遙か上をいってるわね。[n]",
-   "en": ""
+   "en": "...but you're in a whole different league from[n]those two.[n]"
   },
   {
    "id": "00045a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "んで？[n]",
-   "en": ""
+   "en": "So?[n]"
   },
   {
    "id": "000478",
    "kind": "dlg",
    "speaker": "him",
    "jp": "一人で学長室に乗り込んで、[n]それからどうすんの？[n]",
-   "en": ""
+   "en": "You've stormed the headmistress's office all[n]on your own. Now what are you going to do?[n]"
   },
   {
    "id": "0004bf",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わぁ。[n]",
-   "en": ""
+   "en": "Oh, wow![n]"
   },
   {
    "id": "0004dd",
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:611400]から[n]デートに誘われちゃったぁ。[n]",
-   "en": ""
+   "en": "[c:611400] just asked me out on a[n]daaate![n]"
   },
   {
    "id": "000517",
    "kind": "dlg",
    "speaker": "him",
    "jp": "伊織、ドキドキー[n]",
-   "en": ""
+   "en": "Iori's heart is going pitter-patter![n]"
   },
   {
    "id": "00053f",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なわけないでしょ。[n]",
-   "en": ""
+   "en": "Yeah, right. As if![n]"
   },
   {
    "id": "000569",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あのねえ。[n]なんて言えばいいんだろ。[n]",
-   "en": ""
+   "en": "Listen, you. How am I supposed to put this...?[n]"
   },
   {
    "id": "0005a4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "うーーん・・・[n]",
-   "en": ""
+   "en": "Hmmmm...[n]"
   },
   {
    "id": "0005ca",
    "kind": "dlg",
    "speaker": "him",
    "jp": "アホでもいいけど、[n]人に迷惑をかけない。[n]",
-   "en": ""
+   "en": "\"I can be an idiot, as long as I don't bother[n]other people.\"[n]"
   },
   {
    "id": "000609",
    "kind": "dlg",
    "speaker": "him",
    "jp": "これね。[n]これだわ。[n]",
-   "en": ""
+   "en": "That's it. That's the one.[n]"
   },
   {
    "id": "000634",
    "kind": "dlg",
    "speaker": "him",
    "jp": "復唱しなさい。[n]",
-   "en": ""
+   "en": "Repeat it back to me.[n]"
   },
   {
    "id": "00065a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "アホでもいいけど、[n]人に迷惑をかけない。[n]",
-   "en": ""
+   "en": "\"I can be an idiot, as long as I don't bother[n]other people.\"[n]"
   },
   {
    "id": "000699",
    "kind": "dlg",
    "speaker": "him",
    "jp": "そう。[n]",
-   "en": ""
+   "en": "Right.[n]"
   },
   {
    "id": "0006b7",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それでいいわ。[n]",
-   "en": ""
+   "en": "That'll do.[n]"
   },
   {
    "id": "0006dd",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかったなら、うしろをむいて、[n]はい、帰る！[n]",
-   "en": ""
+   "en": "If you've got it, then face the other way, and[n]off you go home![n]"
   },
   {
    "id": "000720",
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・なによ。[n]なんか文句あるの？[n]",
-   "en": ""
+   "en": "...What? You got a problem with that?[n]"
   },
   {
    "id": "000757",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あーあー、[n]わかったわかった、[n]",
-   "en": ""
+   "en": "Yeah, yeah, all right, I get it.[n]"
   },
   {
    "id": "00078c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんたの働きは認めてるわよ、うん。[n]",
-   "en": ""
+   "en": "I do give you credit for the work you've done.[n]I do.[n]"
   },
   {
    "id": "0007c6",
    "kind": "dlg",
    "speaker": "him",
    "jp": "鬼王を二体も倒したんだもんね・・[n]確かにすごいことよ、うん。[n]",
-   "en": ""
+   "en": "I mean, you did take down two whole Demon[n]Kings... That really is something. It is.[n]"
   },
   {
    "id": "000819",
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・あのねえ、でも、[n]それとこれとは別っていうか・・・[n]",
-   "en": ""
+   "en": "...But listen, that's one thing, and this is[n]another...[n]"
   },
   {
    "id": "000868",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あぁ、もう、うるさい。[n]",
-   "en": ""
+   "en": "Oh, for crying out loud, shut up already![n]"
   },
   {
    "id": "000896",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかった、わかったわよ、[n]一回くらいなら付き合ってあげるから。[n]",
-   "en": ""
+   "en": "All right, all right! I'll go out with you. Once,[n]and that's it.[n]"
   },
   {
    "id": "0008eb",
    "kind": "dlg",
    "speaker": "him",
    "jp": "びーびー言わないでよね、もう。[n]",
-   "en": ""
+   "en": "So quit your whining, will you?[n]"
   },
   {
    "id": "000921",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はいはい、約束は守るってば。[n]仕事になんないわよ、もう・・[n]",
-   "en": ""
+   "en": "Yeah, yeah, I said I'll keep my promise. I can't[n]get any work done like this, honestly...[n]"
   },
   {
    "id": "000972",
@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・・・・・・・・・・[n]・・・・・・・・・・で？[n]",
-   "en": ""
+   "en": "..............................And?[n]"
   },
   {
    "id": "0009e9",
@@ -335,35 +335,35 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・・・・・うん。[n]",
-   "en": ""
+   "en": "......Right.[n]"
   },
   {
    "id": "000a43",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんたが無口なのは[n]よくわかったわ。[n]",
-   "en": ""
+   "en": "You're the silent type. I get the picture.[n]"
   },
   {
    "id": "000a7e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "でもね、わたし、忙しいのよ。[n]",
-   "en": ""
+   "en": "But listen, I'm a busy woman.[n]"
   },
   {
    "id": "000ab2",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はい、ではくるりと回って[n]廊下へ戻る！[n]",
-   "en": ""
+   "en": "Okay, now turn yourself around and get back[n]out in that hallway![n]"
   },
   {
    "id": "000aef",
    "kind": "dlg",
    "speaker": "him",
    "jp": "頼むから邪魔ばっかりしないでよね。[n]",
-   "en": ""
+   "en": "Give me a break and quit getting in my way[n]all the time.[n]"
   },
   {
    "id": "000b42",
@@ -375,13 +375,13 @@
    "id": "000d6c",
    "kind": "choice",
    "jp": "デートに誘う。",
-   "en": ""
+   "en": "Ask her out on a date."
   },
   {
    "id": "000d80",
    "kind": "choice",
    "jp": "無言で見つめる。",
-   "en": ""
+   "en": "Gaze at her in silence."
   }
  ]
 }

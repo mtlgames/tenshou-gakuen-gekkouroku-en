@@ -41,7 +41,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "毎週、主役が罪人の介錯するだけ。[n]話もすごいうっとうしい。[n]",
-   "en": "Every week, the hero beheads some criminal[n]as his second, and that's it. The stories are a[n]drag, too.[n]"
+   "en": "Every week, some criminal commits seppuku[n]and the hero beheads him as his second.[n]That's it. The stories are a drag, too.[n]"
   },
   {
    "id": "000167",
@@ -55,7 +55,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "むしろ必殺じゃなかったら[n]困るというか・・[n]",
-   "en": "If anything, it would be a problem if the kill[n]were not sure...[n]"
+   "en": "If anything, a second whose kills were less[n]than sure would be a problem...[n]"
   },
   {
    "id": "0001ff",
@@ -104,7 +104,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "じゃあ、ここにいるの全員寮生だね。[n]",
-   "en": "Then everybody here is a dorm student.[n]"
+   "en": "Then everybody here lives in the dorm, huh.[n]"
   },
   {
    "id": "000379",

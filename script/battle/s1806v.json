@@ -6,55 +6,55 @@
    "kind": "dlg",
    "speaker": "kju",
    "jp": "なかなか、苦労してるみたいだね。[n]",
-   "en": ""
+   "en": "You seem to be having a hard time of it.[n]"
   },
   {
    "id": "000052",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あ、あんたは・・・[n]",
-   "en": ""
+   "en": "H-Hey, you're...[n]"
   },
   {
    "id": "00007c",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "総代！[n]",
-   "en": ""
+   "en": "President![n]"
   },
   {
    "id": "00009a",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "旧執行部がそろっているんだ、[n]せっかくだから助太刀させてもらう。[n]",
-   "en": ""
+   "en": "The old Committee is all here. I may as well[n]lend you a hand.[n]"
   },
   {
    "id": "0000f1",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "き、きさまは・・・あの時の・・・[n]",
-   "en": ""
+   "en": "Y-You... You are the one from that time...[n]"
   },
   {
    "id": "000129",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "あぁ、富士洞穴では[n]彼と二人だけだったから取り逃がしたが[n]",
-   "en": ""
+   "en": "Yes. In the Fuji cave there were only the two[n]of us, him and me, so we let you get away.[n]"
   },
   {
    "id": "000178",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "今度はそうはいかない。[n]",
-   "en": ""
+   "en": "This time will be different.[n]"
   },
   {
    "id": "0003c7",
    "kind": "dlg",
    "jp": "新たな相陣連技が追加されました[n]",
-   "en": ""
+   "en": "New Combo Skills have been added.[n]"
   }
  ]
 }

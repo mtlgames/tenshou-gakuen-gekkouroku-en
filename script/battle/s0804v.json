@@ -6,28 +6,28 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだ？野犬か？[n]",
-   "en": ""
+   "en": "What the? Stray dogs?[n]"
   },
   {
    "id": "000042",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[r:3:ディンゴ]西洋犬、野生化した犬の子孫だ。[n]",
-   "en": ""
+   "en": "Dingoes. They're descended from dogs that[n]went wild.[n]"
   },
   {
    "id": "000084",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "もともとは、群れをつくったりしない[n]はずだけど・・・[n]",
-   "en": ""
+   "en": "As a rule, they aren't supposed to form packs,[n]however...[n]"
   },
   {
    "id": "0000cf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はやく助けないと！[n]",
-   "en": ""
+   "en": "We've got to save him, now![n]"
   }
  ]
 }

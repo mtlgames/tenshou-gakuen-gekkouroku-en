@@ -5,13 +5,13 @@
    "id": "00004e",
    "kind": "dlg",
    "jp": "５１階到達です[n]おめでとうございます[n]",
-   "en": ""
+   "en": "You have reached floor 51. Congratulations![n]"
   },
   {
    "id": "000084",
    "kind": "dlg",
    "jp": "『ソーマ・マーヤ』が[n]使用可能になりました[n]",
-   "en": ""
+   "en": "Soma Maya can now be used.[n]"
   }
  ]
 }

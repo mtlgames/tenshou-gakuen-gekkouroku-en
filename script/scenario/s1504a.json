@@ -6,224 +6,224 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "よう、[c:610100]。[n]お前も暇つぶしか。[n]",
-   "en": ""
+   "en": "Yo, [c:610100]. You killing time[n]too?[n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "いいところに来たな。[n]",
-   "en": ""
+   "en": "You've come at just the right moment![n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ちょうどいま、[n]議論が白熱していたところだ。[n]",
-   "en": ""
+   "en": "We were in the very midst of a white-hot[n]debate![n]"
   },
   {
    "id": "0000c2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "白熱・・・してないと[n]思うけど・・[n]",
-   "en": ""
+   "en": "White-hot... is not how I would describe it...[n]"
   },
   {
    "id": "0000fb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、[n]おれも白熱したおぼえはない。[n]",
-   "en": ""
+   "en": "Yeah, I don't remember getting white-hot[n]either.[n]"
   },
   {
    "id": "000136",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "いいや、たしかに白熱していた。[n]",
-   "en": ""
+   "en": "No, no! It was white-hot beyond all doubt![n]"
   },
   {
    "id": "00016c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なぁ、[c:611000]、[n]お前に一つ質問する。[n]",
-   "en": ""
+   "en": "Now, [c:611000], I have one[n]question for you![n]"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "メスゴリラにモテモテのゴリラと[n]メスゴリラにモテモテの人間。[n]",
-   "en": ""
+   "en": "A gorilla who's wildly popular with lady[n]gorillas, or a human who's wildly popular[n]with lady gorillas.[n]"
   },
   {
    "id": "0001fa",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "生まれ変わるとしたら[n]どっちがいい？[n]",
-   "en": ""
+   "en": "If you were to be reborn, which would you[n]rather be?[n]"
   },
   {
    "id": "000233",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "000253",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お前はゴリラになりたいのか。[n]変わったヤツだな。[n]",
-   "en": ""
+   "en": "So you want to be a gorilla. What a strange[n]fellow you are![n]"
   },
   {
    "id": "00029a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれは人間を選ぶなあ。[n]",
-   "en": ""
+   "en": "Me, I'd pick the human.[n]"
   },
   {
    "id": "0002c8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いえ、[n]この設問自体に問題があります。[n]",
-   "en": ""
+   "en": "No, there is a problem with the question[n]itself.[n]"
   },
   {
    "id": "000305",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "メスゴリラにモテモテ[n]",
-   "en": ""
+   "en": "\"Wildly popular with lady gorillas.\"[n]"
   },
   {
    "id": "000331",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これが、二つの選択肢に[n]共通しているのがおかしい。[n]",
-   "en": ""
+   "en": "It makes no sense for both of the options to[n]have that in common.[n]"
   },
   {
    "id": "00037a",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "素直に、ゴリラと人間のどっちに[n]生まれ変わりたいか、[n]",
-   "en": ""
+   "en": "Why not simply ask whether one would[n]rather be reborn as a gorilla or a human...[n]"
   },
   {
    "id": "0003c5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "と聞けば良いのでは・・・[n]",
-   "en": ""
+   "en": "...and leave it at that...?[n]"
   },
   {
    "id": "0003f5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うん？そうか？[n]よくわからんな。[n]",
-   "en": ""
+   "en": "Hm? You think so? I don't quite follow.[n]"
   },
   {
    "id": "00042c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "まあ、ただの暇つぶしだ。[n]深く考えるな。[n]",
-   "en": ""
+   "en": "Well, we're merely killing time. Don't think[n]too deeply about it![n]"
   },
   {
    "id": "00046b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういえば、この部室で[n]有意義な話って、したことないっすね。[n]",
-   "en": ""
+   "en": "Now that I think about it, we've never had[n]one meaningful conversation in this[n]clubroom, have we?[n]"
   },
   {
    "id": "0004be",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "貴重な高校時代が[n]こんなところで浪費されていく・・[n]",
-   "en": ""
+   "en": "And so our precious high school years are[n]squandered in a place like this...[n]"
   },
   {
    "id": "000507",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "不毛だ、不毛すぎる。[n]",
-   "en": ""
+   "en": "It's futile. Utterly futile.[n]"
   },
   {
    "id": "000533",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あぁ、だが[c:611000]は[n]生まれ変わったらゴリラになりたい、[n]",
-   "en": ""
+   "en": "Ah, but we now know that if[n][c:611000] were to be reborn...[n]"
   },
   {
    "id": "000580",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ということはわかった。[n]それだけでも良しとしよう。[n]",
-   "en": ""
+   "en": "...he would want to be a gorilla! Let us call[n]that a success in itself![n]"
   },
   {
    "id": "0005c9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しつこいっすね、先輩。[n]",
-   "en": ""
+   "en": "You just don't let go, do you, Senpai?[n]"
   },
   {
    "id": "0005f7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そうか。[n]妥当な答えだな。[n]",
-   "en": ""
+   "en": "I see. A reasonable answer.[n]"
   },
   {
    "id": "000628",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "つまらん。[n]",
-   "en": ""
+   "en": "How boring![n]"
   },
   {
    "id": "00064a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "普通、人間を選ぶよなあ。[n]",
-   "en": ""
+   "en": "I mean, anybody'd pick the human, right?[n]"
   },
   {
    "id": "00067a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "メスゴリラに好かれようが[n]嫌われようが関係ないもんなあ。[n]",
-   "en": ""
+   "en": "Like, who cares if lady gorillas love you or[n]hate you?[n]"
   },
   {
    "id": "0006c9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕はこの設問自体がおかしいと[n]思うけど・・まあいいか。[n]",
-   "en": ""
+   "en": "I find the question itself rather odd... but[n]never mind.[n]"
   },
   {
    "id": "000716",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それにしても不毛だ・・[n]",
-   "en": ""
+   "en": "Even so, how futile this is...[n]"
   },
   {
    "id": "000744",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この部室で過ごす時間は[n]いつも不毛すぎる・・[n]",
-   "en": ""
+   "en": "The hours we spend in this clubroom are[n]always so utterly futile...[n]"
   },
   {
    "id": "0007b8",
@@ -235,13 +235,13 @@
    "id": "0008ea",
    "kind": "choice",
    "jp": "モテモテゴリラ。",
-   "en": ""
+   "en": "The popular gorilla."
   },
   {
    "id": "000900",
    "kind": "choice",
    "jp": "モテモテ人間。",
-   "en": ""
+   "en": "The popular human."
   }
  ]
 }

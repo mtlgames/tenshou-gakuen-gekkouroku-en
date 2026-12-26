@@ -6,210 +6,210 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、[c:610300]。[n]まだ、残っていたんだ。[n]",
-   "en": ""
+   "en": "Oh, [c:610300]. You're still here?[n]"
   },
   {
    "id": "00005f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "今日は検査はないの？[n]そう・・・大変よね。[n]",
-   "en": ""
+   "en": "No tests today? I see... That must be rough.[n]"
   },
   {
    "id": "0000a0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、それでもう一年、[n]月詠に残ることになったんだから[n]",
-   "en": ""
+   "en": "Still, it means you get to stay at Tsukuyomi[n]for another year,[n]"
   },
   {
    "id": "0000ed",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悪くなかったかな。[n]",
-   "en": ""
+   "en": "so maybe it wasn't all bad.[n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし？今日は訓練ないんだ。[n]",
-   "en": ""
+   "en": "Me? I've got no training today.[n]"
   },
   {
    "id": "00014b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それじゃあ・・・[n]",
-   "en": ""
+   "en": "In that case...[n]"
   },
   {
    "id": "000173",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほら、[n]あんたも好きなもの頼んでいいのよ。[n]",
-   "en": ""
+   "en": "Go on, order whatever you like.[n]"
   },
   {
    "id": "0001b4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え？なんで、おごることになるのか[n]って？[n]",
-   "en": ""
+   "en": "Huh? Why are you the one paying?[n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "罰よ。ペナルティ。[n]",
-   "en": ""
+   "en": "It's a punishment. A penalty.[n]"
   },
   {
    "id": "00021d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "何の罰かわからないって？[n]",
-   "en": ""
+   "en": "You don't know what for?[n]"
   },
   {
    "id": "00024d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁ、そんなこともわからないなら[n]罰を上乗せするわよ。[n]",
-   "en": ""
+   "en": "Haah... If you can't even figure that out, I'll[n]add to it.[n]"
   },
   {
    "id": "00029a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふぅ、春になったとはいえ[n]夜は、まだ寒いわねぇ。[n]",
-   "en": ""
+   "en": "Phew... It may be spring, but the nights are[n]still cold.[n]"
   },
   {
    "id": "0002e1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どうしたの？[n]まだ、納得してないってわけ？[n]",
-   "en": ""
+   "en": "What is it? Still not convinced?[n]"
   },
   {
    "id": "000322",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁ…いい加減にしなさいよ、あんた。[n]",
-   "en": ""
+   "en": "Haah... Give me a break, will you?[n]"
   },
   {
    "id": "00035e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんた、自分で言ってたでしょ。[n]わたしの声で戻ってこられたって。[n]",
-   "en": ""
+   "en": "You said it yourself, didn't you? That my[n]voice was what brought you back.[n]"
   },
   {
    "id": "0003b5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "言わば、わたしはあなたの命の恩人なの。[n]",
-   "en": ""
+   "en": "In other words, you owe me your life.[n]"
   },
   {
    "id": "0003f3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "検査で忙しいとはいえ・・・[n]",
-   "en": ""
+   "en": "I know you've been busy with all those tests,[n]but still...[n]"
   },
   {
    "id": "000425",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "その恩人をデートの一つにも誘わない[n]ってどういうことなの？[n]",
-   "en": ""
+   "en": "you never once ask the girl who saved you out[n]on a date. What's that about?[n]"
   },
   {
    "id": "000476",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それに、あの時・・・あんなことまで[n]しておいて。[n]",
-   "en": ""
+   "en": "And besides, back then... After you went and[n]did a thing like that...[n]"
   },
   {
    "id": "0004bd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だから、罰。[n]わかった？[n]",
-   "en": ""
+   "en": "So, it's a punishment. Got it?[n]"
   },
   {
    "id": "0004ec",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もう、マジメなのか奥手なのか[n]わからないけど[n]",
-   "en": ""
+   "en": "Honestly, I can't tell if you're serious or just[n]shy,[n]"
   },
   {
    "id": "00052f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういうのも考え物よね。[n]",
-   "en": ""
+   "en": "but there's such a thing as too much of it.[n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "もう一回言っておく。[n]わかった？[n]",
-   "en": ""
+   "en": "I'll say it one more time. Got it?[n]"
   },
   {
    "id": "000596",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、ごめん。[n]つい条件反射で。[n]",
-   "en": ""
+   "en": "Oh, sorry. That was pure reflex.[n]"
   },
   {
    "id": "0005cb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "でも、いきなりそんなこと言う[n][c:610300]も悪いんだよ。[n]",
-   "en": ""
+   "en": "But it's your fault too, [c:610300],[n]for saying that out of nowhere.[n]"
   },
   {
    "id": "000614",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、良い返事。[n]",
-   "en": ""
+   "en": "Good. That's what I like to hear.[n]"
   },
   {
    "id": "00063c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁ・・・相変わらずだなぁ。[n]",
-   "en": ""
+   "en": "Haah... You never change.[n]"
   },
   {
    "id": "000670",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "素直に『はい』って言ってたら、[n]もうちょっとかわいげがあるのに。[n]",
-   "en": ""
+   "en": "If you'd just come out and said 'yes,' you'd be[n]a little cuter.[n]"
   },
   {
    "id": "0006c7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "忘れないでよね。[n]",
-   "en": ""
+   "en": "Don't you forget it, okay?[n]"
   },
   {
    "id": "0006ef",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは、君と一緒にいられる時が[n]一番幸せなんだってことを。[n]",
-   "en": ""
+   "en": "That I'm happiest when I can be with you.[n]"
   },
   {
    "id": "0007c5",

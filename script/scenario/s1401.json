@@ -6,364 +6,364 @@
    "kind": "dlg",
    "speaker": "ina",
    "jp": "意識が戻ったかい。[n]",
-   "en": ""
+   "en": "You're awake.[n]"
   },
   {
    "id": "000044",
    "kind": "dlg",
    "speaker": "ina",
    "jp": "[c:600000]くんだね。[n]もう大丈夫だ。[n]",
-   "en": ""
+   "en": "You're [c:600000]-kun, aren't you? You're[n]all right now.[n]"
   },
   {
    "id": "000078",
    "kind": "dlg",
    "speaker": "ina",
    "jp": "魂神の力が宿ったことで一時的に[n]体力を失ったんだ。[n]",
-   "en": ""
+   "en": "The power of a tamagami came to dwell in[n]you. It drained your strength for a while.[n]"
   },
   {
    "id": "0000c1",
    "kind": "dlg",
    "speaker": "ina",
    "jp": "君の力は、僕のに似ているから分かる。[n]",
-   "en": ""
+   "en": "I can tell. Your power is a lot like mine.[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "ina",
    "jp": "もう一眠りするといい。[n]ここは安全だ。[n]",
-   "en": ""
+   "en": "Sleep a little more. It's safe here.[n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "きみは？[n]その制服は天照館のもののようだが、[n]",
-   "en": ""
+   "en": "And who might you be? That looks like a[n]Tenshoukan uniform.[n]"
   },
   {
    "id": "00017d",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "執行部のメンバーか？[n]",
-   "en": ""
+   "en": "Are you a member of the Committee?[n]"
   },
   {
    "id": "0001a9",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "なるほど、名は？[n]",
-   "en": ""
+   "en": "I see. And your name?[n]"
   },
   {
    "id": "0001d1",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "そうか、[c:600000][c:600100]か。[n]わたしの名は[r:4:たかとりしょうご]鷹取祥悟。[n]",
-   "en": ""
+   "en": "[c:600100] [c:600000], is it? My name[n]is Shougo Takatori.[n]"
   },
   {
    "id": "00022c",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照館高校の出身だから君の先輩になる。[n]",
-   "en": ""
+   "en": "I graduated from Tenshoukan High School,[n]which makes me your senpai.[n]"
   },
   {
    "id": "00026a",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "残念だけど、わたしは男だよ。[n]それでもいいなら、別だけどね。[n]",
-   "en": ""
+   "en": "I'm sorry to disappoint you, but I am a man. If[n]that doesn't trouble you, of course, it's[n]another matter.[n]"
   },
   {
    "id": "0002bd",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ところで、この[r:4:ぼうごけっかい]防護結界を張ったのは[n]君かい？[n]",
-   "en": ""
+   "en": "By the way, was it you who put up this[n]protective barrier?[n]"
   },
   {
    "id": "000315",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照の結界法で作られた単純なものだが、[n]随分と高い験力が注ぎ込まれていたが。[n]",
-   "en": ""
+   "en": "It's a simple one, made by the Tenshou[n]method, but a remarkable amount of gen[n]power went into it.[n]"
   },
   {
    "id": "000376",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "先輩後輩とはいえ、それはちょっと[n]気安いかな。[n]",
-   "en": ""
+   "en": "Fellow alumni or not, isn't that a touch[n]familiar?[n]"
   },
   {
    "id": "0003bb",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ところで、この[r:4:ぼうごけっかい]防護結界を張ったのは[n]君かい？[n]",
-   "en": ""
+   "en": "By the way, was it you who put up this[n]protective barrier?[n]"
   },
   {
    "id": "000413",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照の結界法で作られた単純なものだが、[n]随分と高い験力が注ぎ込まれていたが。[n]",
-   "en": ""
+   "en": "It's a simple one, made by the Tenshou[n]method, but a remarkable amount of gen[n]power went into it.[n]"
   },
   {
    "id": "000474",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "なんだい、不安だったのかい？[n]でも教官が一緒だったんだろう？[n]",
-   "en": ""
+   "en": "My, my, were you frightened? But you had an[n]instructor with you, didn't you?[n]"
   },
   {
    "id": "0004c7",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それとも、この[r:4:ぼうごけっかい]防護結界を張ったのは[n]君かい？[n]",
-   "en": ""
+   "en": "Or was it you who put up this protective[n]barrier?[n]"
   },
   {
    "id": "00051f",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照の結界法で作られた単純なものだが、[n]随分と高い験力が注ぎ込まれていたが。[n]",
-   "en": ""
+   "en": "It's a simple one, made by the Tenshou[n]method, but a remarkable amount of gen[n]power went into it.[n]"
   },
   {
    "id": "000580",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "まぁずいぶんと間はあいているがね。[n]",
-   "en": ""
+   "en": "Granted, there are a good many years[n]between us.[n]"
   },
   {
    "id": "0005ba",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ところで、この[r:4:ぼうごけっかい]防護結界を張ったのは[n]君かい？[n]",
-   "en": ""
+   "en": "By the way, was it you who put up this[n]protective barrier?[n]"
   },
   {
    "id": "000612",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照の結界法で作られた単純なものだが、[n]随分と高い験力が注ぎ込まれていたが。[n]",
-   "en": ""
+   "en": "It's a simple one, made by the Tenshou[n]method, but a remarkable amount of gen[n]power went into it.[n]"
   },
   {
    "id": "000673",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "どうにも浮世離れした生活が長くて[n]若い子の相手をするのは苦手だな。[n]",
-   "en": ""
+   "en": "I've lived so long away from the everyday[n]world that I'm rather poor at dealing with[n]young people.[n]"
   },
   {
    "id": "0006cc",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ところで、この[r:4:ぼうごけっかい]防護結界を張ったのは[n]君かい？[n]",
-   "en": ""
+   "en": "By the way, was it you who put up this[n]protective barrier?[n]"
   },
   {
    "id": "000724",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照の結界法で作られた単純なものだが、[n]随分と高い験力が注ぎ込まれていたが。[n]",
-   "en": ""
+   "en": "It's a simple one, made by the Tenshou[n]method, but a remarkable amount of gen[n]power went into it.[n]"
   },
   {
    "id": "000785",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "はは、嘘ではないよ。[n]北で任務についていたんだが、[n]",
-   "en": ""
+   "en": "Ha ha, it's no lie. I was on a mission up north.[n]"
   },
   {
    "id": "0007ce",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "もう知っているだろうが[n]鬼王の[r:2:かんけい]奸計にかかってね、[n]",
-   "en": ""
+   "en": "As you'll have heard by now, we fell for a[n]Demon King's ruse.[n]"
   },
   {
    "id": "000824",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ようやっと天照郷まで戻ってきたら[n]すぐに君たちの手助けに駆り出された[n]",
-   "en": ""
+   "en": "And no sooner had I finally made it back to[n]Tenshou Village than I was packed off to lend[n]you all a hand.[n]"
   },
   {
    "id": "00087f",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "というわけさ。[n]",
-   "en": ""
+   "en": "So here I am.[n]"
   },
   {
    "id": "0008a5",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ところで、この[r:4:ぼうごけっかい]防護結界を張ったのは[n]君かい？[n]",
-   "en": ""
+   "en": "By the way, was it you who put up this[n]protective barrier?[n]"
   },
   {
    "id": "0008fd",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照の結界法で作られた単純なものだが、[n]随分と高い験力が注ぎ込まれていたが。[n]",
-   "en": ""
+   "en": "It's a simple one, made by the Tenshou[n]method, but a remarkable amount of gen[n]power went into it.[n]"
   },
   {
    "id": "00095e",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "どうかしたのかい？[n]他の人は見あたらなかったんだが。[n]",
-   "en": ""
+   "en": "Is something the matter? I didn't see anyone[n]else around.[n]"
   },
   {
    "id": "0009a9",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ところで、この[r:4:ぼうごけっかい]防護結界を張ったのは[n]君かい？[n]",
-   "en": ""
+   "en": "By the way, was it you who put up this[n]protective barrier?[n]"
   },
   {
    "id": "000a01",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天照の結界法で作られた単純なものだが、[n]随分と高い験力が注ぎ込まれていたが。[n]",
-   "en": ""
+   "en": "It's a simple one, made by the Tenshou[n]method, but a remarkable amount of gen[n]power went into it.[n]"
   },
   {
    "id": "000a62",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "われわれ以外にも誰かいるということか。[n]しかも、合流する気はないと・・・[n]",
-   "en": ""
+   "en": "So there is someone here besides us. Someone[n]with no intention of joining us, at that...[n]"
   },
   {
    "id": "000ac1",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "000ae1",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "あのレベルの験力は、[n]そうそう見るものではないからな。[n]",
-   "en": ""
+   "en": "Gen power of that level is not something one[n]comes across every day.[n]"
   },
   {
    "id": "000b2e",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "[r:2:みこ]神子レベルのものにも思えたが、[n]気のせいか？[n]",
-   "en": ""
+   "en": "It even struck me as worthy of a Divine Child.[n]Or was that my imagination?[n]"
   },
   {
    "id": "000b79",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "とにかく、先を急ごう。[n]シズナの結界を守る必要がある。[n]",
-   "en": ""
+   "en": "In any case, let's press on. We have to protect[n]Shizuna's barrier.[n]"
   },
   {
    "id": "000bc6",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "われわれ鎮守人も、北の地で一杯[n]くわされてね。[n]",
-   "en": ""
+   "en": "We shizumori were properly had up north,[n]you see.[n]"
   },
   {
    "id": "000c0b",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天魔の侵入を許さない禁魔自在結界。[n]それの裏版のような結界を使われ[n]",
-   "en": ""
+   "en": "You know the Tenma-Warding Barrier, which[n]lets no tenma in. They used something like its[n]reverse on us,[n]"
   },
   {
    "id": "000c64",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "人の身の鎮守人たちが取り残された。[n]",
-   "en": ""
+   "en": "and the shizumori, being human, were left[n]trapped.[n]"
   },
   {
    "id": "000c9e",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "抜け出せてこれたのは、事前に警告を[n]受けていた私とその部下ぐらいだった。[n]",
-   "en": ""
+   "en": "About the only ones who got out were myself[n]and my men, as we'd been warned[n]beforehand.[n]"
   },
   {
    "id": "000cfd",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "二度までも不覚を取った、[n]そのお返しをする必要があるんだ。[n]",
-   "en": ""
+   "en": "That makes twice now that I've been caught[n]off guard. I have to pay them back for it.[n]"
   },
   {
    "id": "000d4e",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "とにかく、先を急ごう。[n]シズナの結界を守る必要がある。[n]",
-   "en": ""
+   "en": "In any case, let's press on. We have to protect[n]Shizuna's barrier.[n]"
   },
   {
    "id": "000d9b",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "北の地でのお返しをする必要があるんだ。[n]",
-   "en": ""
+   "en": "I have to pay them back for what happened[n]up north.[n]"
   },
   {
    "id": "000dd9",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "天魔の侵入を許さない禁魔自在結界。[n]それの裏版のような結界を使われ[n]",
-   "en": ""
+   "en": "You know the Tenma-Warding Barrier, which[n]lets no tenma in. They used something like its[n]reverse on us,[n]"
   },
   {
    "id": "000e32",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "人の身の鎮守人たちが取り残された。[n]",
-   "en": ""
+   "en": "and the shizumori, being human, were left[n]trapped.[n]"
   },
   {
    "id": "000e6c",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "抜け出せてこれたのは、事前に警告を[n]受けていた私とその部下ぐらいだった。[n]",
-   "en": ""
+   "en": "About the only ones who got out were myself[n]and my men, as we'd been warned[n]beforehand.[n]"
   },
   {
    "id": "000ecb",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "それに、御封地で討たれた部下の[n]恨みもある。[n]",
-   "en": ""
+   "en": "And I have my men to avenge as well, the[n]ones cut down at the Seal Site.[n]"
   },
   {
    "id": "000f0e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "また、天魔？[n]",
-   "en": ""
+   "en": "Tenma? Again?[n]"
   },
   {
    "id": "000f32",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]を早く見つけないと[n]いけないって時に！[n]",
-   "en": ""
+   "en": "Now, of all times! When we've got to find[n][c:610300], fast![n]"
   },
   {
    "id": "0010a2",
@@ -405,13 +405,13 @@
    "id": "0014f7",
    "kind": "choice",
    "jp": "見知らぬ人が・・・",
-   "en": ""
+   "en": "There was a stranger..."
   },
   {
    "id": "00150f",
    "kind": "choice",
    "jp": "わかりません。",
-   "en": ""
+   "en": "I don't know."
   },
   {
    "id": "00168b",
@@ -423,7 +423,7 @@
    "id": "001778",
    "kind": "caption",
    "jp": "洞窟　裏口",
-   "en": ""
+   "en": "Cave - Rear Exit"
   }
  ]
 }

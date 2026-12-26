@@ -6,105 +6,105 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "な、なんだよ。こいつら、数多すぎ。[n]",
-   "en": ""
+   "en": "Wh-What the heck? There's way too many of[n]these guys![n]"
   },
   {
    "id": "000054",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どうも、さっきの悲鳴、[n]罠だったみたいだな。[n]",
-   "en": ""
+   "en": "It would appear that scream earlier was a[n]trap.[n]"
   },
   {
    "id": "000097",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "罠って、天魔ってそんな器用なこと[n]できんの？[n]",
-   "en": ""
+   "en": "A trap? Dude, can tenma even pull off[n]something that clever?[n]"
   },
   {
    "id": "0000da",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そう考える方が合理的だ。[n]",
-   "en": ""
+   "en": "It's the more rational assumption.[n]"
   },
   {
    "id": "00010a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おい、ボンクラ三人組。[n]",
-   "en": ""
+   "en": "Hey, Knucklehead Trio.[n]"
   },
   {
    "id": "000138",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれが戻ってくるまで待機って[n]言ったはずだぞ。[n]",
-   "en": ""
+   "en": "I'm pretty sure I told you to wait till I got[n]back.[n]"
   },
   {
    "id": "00017d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "理緒！教官！ナイスタイミング！[n]",
-   "en": ""
+   "en": "Rio! Instructor! Nice timing![n]"
   },
   {
    "id": "0001b3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "ボ・・・ボンクラ三人組・・・・[n]",
-   "en": ""
+   "en": "Kn... Knucklehead Trio...[n]"
   },
   {
    "id": "0001e9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なにやってるのよ。[n]魂神、使ってもいいって。[n]",
-   "en": ""
+   "en": "What are you doing? He says we can use our[n]tamagami.[n]"
   },
   {
    "id": "00022c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "どうも、相手が相手らしいからな。[n]大丈夫だ。後始末は凛に頼んである。[n]",
-   "en": ""
+   "en": "Seeing who we're up against, yeah. Don't[n]worry, I asked Rin to handle the cleanup.[n]"
   },
   {
    "id": "000287",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "思いっきりいっとけ。[n]",
-   "en": ""
+   "en": "Go wild, boys.[n]"
   },
   {
    "id": "0002b3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ありがてぇ。[n]それじゃいっちょ派手にいきますか。[n]",
-   "en": ""
+   "en": "Aw, yeah! Then let's go out there and make[n]some noise![n]"
   },
   {
    "id": "0002fa",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へへ、それじゃあ次は[n][c:610100]の魂神を見せてくれよ。[n]",
-   "en": ""
+   "en": "Heheh. Okay, next up, let's see your[n]tamagami, [c:610100]![n]"
   },
   {
    "id": "000343",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎、前。[n]",
-   "en": ""
+   "en": "Yuuzaki. Eyes front.[n]"
   },
   {
    "id": "000365",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こいつが、さっきの声の正体だな。[n]",
-   "en": ""
+   "en": "So this is what was behind that voice.[n]"
   },
   {
    "id": "000752",
@@ -116,13 +116,13 @@
    "id": "000774",
    "kind": "choice",
    "jp": "【戦闘８／魂神の効果】",
-   "en": ""
+   "en": "Battle 8: Effects of Tamagami"
   },
   {
    "id": "000790",
    "kind": "choice",
    "jp": "【戦闘９／魂神の成長】",
-   "en": ""
+   "en": "Battle 9: Growth of Tamagami"
   },
   {
    "id": "0007ac",
@@ -134,61 +134,61 @@
    "id": "0007bc",
    "kind": "dlg",
    "jp": "「魂神」について説明いたします[n]",
-   "en": ""
+   "en": "This section explains tamagami.[n]"
   },
   {
    "id": "0007e4",
    "kind": "dlg",
    "jp": "「魂神」は神なる力を借りて行う[n]攻撃です[n]",
-   "en": ""
+   "en": "A tamagami is an attack that borrows the[n]power of a god.[n]"
   },
   {
    "id": "000815",
    "kind": "dlg",
    "jp": "他の「技」と同じように[n]験力さえあれば使うことができます[n]",
-   "en": ""
+   "en": "Like any other skill, it can be used as long as[n]you have enough gen power.[n]"
   },
   {
    "id": "000856",
    "kind": "dlg",
    "jp": "「魂神」は特定の条件において[n]自動的に発動してしまいます[n]",
-   "en": ""
+   "en": "Under certain conditions, a tamagami will[n]activate automatically.[n]"
   },
   {
    "id": "000897",
    "kind": "dlg",
    "jp": "自動発動の際には、敵味方関係なく[n]効果を与えてしまうものもあります[n]",
-   "en": ""
+   "en": "Some of them affect friend and foe alike when[n]they activate automatically.[n]"
   },
   {
    "id": "0008e2",
    "kind": "dlg",
    "jp": "魂神の自動発動には気をつけましょう[n]",
-   "en": ""
+   "en": "Be careful of tamagami activating[n]automatically.[n]"
   },
   {
    "id": "000915",
    "kind": "dlg",
    "jp": "「魂神」の中には[n]ユニットの戦い方の傾向にあわせて、[n]",
-   "en": ""
+   "en": "Some tamagami change their abilities[n]"
   },
   {
    "id": "000952",
    "kind": "dlg",
    "jp": "能力を変化させるものがあります[n]",
-   "en": ""
+   "en": "to match the way the unit tends to fight.[n]"
   },
   {
    "id": "00097a",
    "kind": "dlg",
    "jp": "さまざまな戦い方を試して、[n]能力を変化させてみましょう[n]",
-   "en": ""
+   "en": "Try out different ways of fighting and see how[n]their abilities change.[n]"
   },
   {
    "id": "0009c0",
    "kind": "dlg",
    "jp": "ありがとうございました[n]",
-   "en": "Thank you for reading.[n]"
+   "en": "Thank you.[n]"
   }
  ]
 }

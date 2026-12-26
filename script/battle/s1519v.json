@@ -6,35 +6,35 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "さぁ、覚悟は良い？[n]",
-   "en": ""
+   "en": "Now then, are you ready for this?[n]"
   },
   {
    "id": "000044",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "手加減なしでいくわよ。[n]",
-   "en": ""
+   "en": "We shall not be holding back.[n]"
   },
   {
    "id": "000072",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "行くわよ。[n]",
-   "en": ""
+   "en": "Here we come.[n]"
   },
   {
    "id": "000094",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "お、おぉ！[n]",
-   "en": ""
+   "en": "R-Right![n]"
   },
   {
    "id": "0000b6",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "は、はい！[n]",
-   "en": ""
+   "en": "Y-Yes, ma'am![n]"
   },
   {
    "id": "0000d8",
@@ -48,7 +48,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "（紅組の方が気合い勝ちだなぁ）[n]",
-   "en": ""
+   "en": "(Man, the red team's got us beat on fighting[n]spirit already.)[n]"
   }
  ]
 }

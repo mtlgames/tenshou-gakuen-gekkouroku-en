@@ -6,133 +6,133 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よう、[c:600000]。[n]偶然だな。[n]",
-   "en": ""
+   "en": "Hey, [c:600000]. Fancy running into you,[n]pal.[n]"
   },
   {
    "id": "00004b",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕か？[n]あぁ。風の噂を耳にしてな。[n]",
-   "en": ""
+   "en": "Me? Yeah, a little bird told me something.[n]"
   },
   {
    "id": "000084",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "売店の女神、木ノ下陽子さまが[n]",
-   "en": ""
+   "en": "The goddess of the school store, Youko[n]Kinoshita-sama herself...[n]"
   },
   {
    "id": "0000b8",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "学校帰りに時折、ここで[n]ショッピングを楽しむらしい。[n]",
-   "en": ""
+   "en": "...drops by here on her way home now and[n]then to enjoy a little shopping, or so I hear.[n]"
   },
   {
    "id": "000103",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "・・・のだが、[n]見つからないな。[n]",
-   "en": ""
+   "en": "...Only, I can't find her anywhere.[n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "職場を離れた木ノ下さんの素顔を[n]",
-   "en": ""
+   "en": "Kinoshita-san away from work, her true[n]face...[n]"
   },
   {
    "id": "000170",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "ぜひとも僕のファインダーに[n]収めたいんだが・・なかなか難しい。[n]",
-   "en": ""
+   "en": "I've just got to get that in my viewfinder... but[n]she's one tough shot to land.[n]"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そういうわけで、[n]僕はもう少し頑張ってみる。[n]",
-   "en": ""
+   "en": "So that's the story. I'm gonna stick it out a[n]while longer.[n]"
   },
   {
    "id": "000208",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、じゃあ、またな。[n]",
-   "en": ""
+   "en": "Yeah, catch you later, pal.[n]"
   },
   {
    "id": "000236",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あ、[c:611600]。[n]偶然ですね。[n]",
-   "en": ""
+   "en": "Oh, [c:611600]. What a[n]coincidence.[n]"
   },
   {
    "id": "000267",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "寄り道ですか？[n]",
-   "en": ""
+   "en": "Are you stopping by on your way home?[n]"
   },
   {
    "id": "00028d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "えぇ、わたしは例によって、[n]寄り道です。[n]",
-   "en": ""
+   "en": "Yes, I am taking a little detour, as I so often[n]do.[n]"
   },
   {
    "id": "0002cc",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ところで、[c:611600]　[n]いま、お腹すいてますか？[n]",
-   "en": ""
+   "en": "By the way, [c:611600], might you[n]be hungry just now?[n]"
   },
   {
    "id": "00030d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですか。よろしければ[n]食事などいかがかと思ったのですが、[n]",
-   "en": ""
+   "en": "I see. I had thought to ask whether you might[n]care for a meal...[n]"
   },
   {
    "id": "000360",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "それでは仕方がありませんね。[n]",
-   "en": ""
+   "en": "...but in that case, it cannot be helped.[n]"
   },
   {
    "id": "000394",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ＳＧコースの方、[n]頑張ってください。[n]",
-   "en": ""
+   "en": "Please do your best in the SG course.[n]"
   },
   {
    "id": "0003cf",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたしも出来る限り、[n]サポートいたしますので。[n]",
-   "en": ""
+   "en": "I shall support you in every way I am able.[n]"
   },
   {
    "id": "000414",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "はい、それではまた、[n]売店でお会いしましょう。[n]",
-   "en": ""
+   "en": "Yes. Well then, I shall look forward to seeing[n]you again at the store.[n]"
   },
   {
    "id": "000459",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですか。[n]",
-   "en": ""
+   "en": "Is that so?[n]"
   },
   {
    "id": "00047d",
@@ -146,238 +146,238 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですね・・[n]",
-   "en": ""
+   "en": "Let me see...[n]"
   },
   {
    "id": "0004c9",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "その・・・[n]",
-   "en": ""
+   "en": "Um...[n]"
   },
   {
    "id": "0004eb",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "差し出がましいかも[n]しれませんが、[n]",
-   "en": ""
+   "en": "This may be terribly presumptuous of me...[n]"
   },
   {
    "id": "000524",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "よろしかったら、[n]ご一緒にお食事などいかがです？[n]",
-   "en": ""
+   "en": "...but if it is not too much trouble, would you[n]care to join me for a meal?[n]"
   },
   {
    "id": "00056b",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "[c:611600]には[n]日頃よくしていただいていますから、[n]",
-   "en": ""
+   "en": "You are always so very kind to me,[n][c:611600]...[n]"
   },
   {
    "id": "0005ad",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "感謝をあらわしたいのです。[n]",
-   "en": ""
+   "en": "...and I should like to show you my gratitude.[n]"
   },
   {
    "id": "0005df",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・ひょっとして[n]ご迷惑でしょうか？[n]",
-   "en": ""
+   "en": "...Might I perhaps be imposing on you?[n]"
   },
   {
    "id": "000618",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・申し訳ありません。[n]",
-   "en": ""
+   "en": "...I am most terribly sorry.[n]"
   },
   {
    "id": "000646",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "出過ぎたことを[n]してしまいました。[n]",
-   "en": ""
+   "en": "I have gone and overstepped my place.[n]"
   },
   {
    "id": "00067f",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ＳＧコースの方、[n]頑張ってください。[n]",
-   "en": ""
+   "en": "Please do your best in the SG course.[n]"
   },
   {
    "id": "0006ba",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたしも出来る限り、[n]サポートいたしますので。[n]",
-   "en": ""
+   "en": "I shall support you in every way I am able.[n]"
   },
   {
    "id": "0006ff",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "はい、それではまた、[n]売店でお会いしましょう。[n]",
-   "en": ""
+   "en": "Yes. Well then, I shall look forward to seeing[n]you again at the store.[n]"
   },
   {
    "id": "000744",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "よかった。[n]それでは行きましょう。[n]",
-   "en": ""
+   "en": "Oh, I am so glad. Shall we be on our way,[n]then?[n]"
   },
   {
    "id": "00077d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "学校が終わったあと、[n]よくここで食事するんです。[n]",
-   "en": ""
+   "en": "I often take my meals here once school is[n]over.[n]"
   },
   {
    "id": "0007c4",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "値段もこのあたりにしては[n]手頃なので、[n]",
-   "en": ""
+   "en": "The prices are quite reasonable for this[n]neighborhood, you see...[n]"
   },
   {
    "id": "000801",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "食事を用意するのが面倒なときは[n]つい来ちゃいます。[n]",
-   "en": ""
+   "en": "...so whenever preparing a meal feels like a[n]bother, I simply end up here.[n]"
   },
   {
    "id": "00084a",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・なんだか所帯じみた話で[n]すみません。[n]",
-   "en": ""
+   "en": "...I do apologize for such drab, domestic talk.[n]"
   },
   {
    "id": "000889",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "もしかして幻滅しました？[n]",
-   "en": ""
+   "en": "Have I perhaps disillusioned you?[n]"
   },
   {
    "id": "0008b9",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あ・・・はは。[n]",
-   "en": ""
+   "en": "Oh... Ha ha.[n]"
   },
   {
    "id": "0008df",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ご冗談ばかり。[n]",
-   "en": ""
+   "en": "You will have your little joke.[n]"
   },
   {
    "id": "000905",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですか。[n]よかった。[n]",
-   "en": ""
+   "en": "Is that so? I am very glad.[n]"
   },
   {
    "id": "000934",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "こういう話題、好きなのですか。[n]良かった。[n]",
-   "en": ""
+   "en": "Do you enjoy topics of this sort? I am very[n]glad.[n]"
   },
   {
    "id": "000975",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたしもうれしいです。[n]",
-   "en": ""
+   "en": "That makes me happy as well.[n]"
   },
   {
    "id": "0009a3",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですよね。[n]幻滅しますよね。[n]",
-   "en": ""
+   "en": "Yes, of course. Of course I have disillusioned[n]you.[n]"
   },
   {
    "id": "0009da",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "申し訳ありません、[n]どうかお許しください・・[n]",
-   "en": ""
+   "en": "I am most terribly sorry. Please, I beg you to[n]forgive me...[n]"
   },
   {
    "id": "000a1d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですよね。[n]幻滅しますよね。[n]",
-   "en": ""
+   "en": "Yes, of course. Of course I have disillusioned[n]you.[n]"
   },
   {
    "id": "000a54",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですよね。[n]幻滅しますよね。[n]",
-   "en": ""
+   "en": "Yes, of course. Of course I have disillusioned[n]you.[n]"
   },
   {
    "id": "000a8b",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "正直に言って構いません。[n]幻滅しますよね・・[n]",
-   "en": ""
+   "en": "Please do not hesitate to be honest. I have[n]disillusioned you, have I not...?[n]"
   },
   {
    "id": "000ace",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・ＳＧコースのみなさんの[n]成果については聞き及んでいます。[n]",
-   "en": ""
+   "en": "...I have heard a great deal about what[n]everyone in the SG course has accomplished.[n]"
   },
   {
    "id": "000b21",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "大変な役目だと思います。[n]",
-   "en": ""
+   "en": "It must be a very demanding duty.[n]"
   },
   {
    "id": "000b51",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "わたしもできうる限り、[n]お力添えがしたいと思っています。[n]",
-   "en": ""
+   "en": "I should like to lend you my assistance in[n]every way I possibly can.[n]"
   },
   {
    "id": "000ba0",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "ですから、どうかご遠慮なく、[n]お役立てください。[n]",
-   "en": ""
+   "en": "So please do not stand on ceremony, and[n]make whatever use of me you wish.[n]"
   },
   {
    "id": "000be7",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "それがわたしの喜びでもありますから。[n]",
-   "en": ""
+   "en": "For that is a joy to me as well.[n]"
   },
   {
    "id": "000c23",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・はい。[n]今後ともよろしくお願いします。[n]",
-   "en": ""
+   "en": "...Yes. I humbly ask for your continued[n]patronage.[n]"
   },
   {
    "id": "000c64",
@@ -391,21 +391,21 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・なんだか、他に話題も[n]ありませんね・・[n]",
-   "en": ""
+   "en": "...It would seem we have nothing else to talk[n]about, do we...?[n]"
   },
   {
    "id": "000cc7",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "・・出ましょうか。[n]お勘定は任せてください。[n]",
-   "en": ""
+   "en": "...Shall we be going? Please leave the bill to[n]me.[n]"
   },
   {
    "id": "000d0a",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "えぇ、それではまた、[n]学校でお会いしましょう・・[n]",
-   "en": ""
+   "en": "Yes. Well then, I shall see you again at[n]school...[n]"
   },
   {
    "id": "000d87",
@@ -417,25 +417,25 @@
    "id": "000f96",
    "kind": "choice",
    "jp": "満腹です。",
-   "en": ""
+   "en": "I'm full."
   },
   {
    "id": "000fa6",
    "kind": "choice",
    "jp": "空腹です。",
-   "en": ""
+   "en": "I'm hungry."
   },
   {
    "id": "0010c0",
    "kind": "choice",
    "jp": "迷惑です。",
-   "en": ""
+   "en": "Yes, you are."
   },
   {
    "id": "0010d0",
    "kind": "choice",
    "jp": "お食事します。",
-   "en": ""
+   "en": "I'd love to eat with you."
   }
  ]
 }

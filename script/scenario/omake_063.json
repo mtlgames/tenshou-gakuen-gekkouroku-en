@@ -6,259 +6,259 @@
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よう、[c:600000]。[n]ヒマしてんのか？[n]",
-   "en": ""
+   "en": "Hey, [c:600000]. Got time on your hands?[n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "こんなときにスクープでも[n]あれば盛り上がれるんだが、[n]",
-   "en": ""
+   "en": "A nice scoop would really liven things up[n]right about now...[n]"
   },
   {
    "id": "0000a6",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "残念ながらなにもなしだ。[n]",
-   "en": ""
+   "en": "...but sorry to say, I've got nothing.[n]"
   },
   {
    "id": "0000d6",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、いいのが撮れたら[n]教えてやるよ。[n]",
-   "en": ""
+   "en": "Yeah, I'll let you know when I get a good[n]shot.[n]"
   },
   {
    "id": "000113",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "んじゃな。[n]",
-   "en": ""
+   "en": "Later, pal.[n]"
   },
   {
    "id": "000135",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "お、[c:600000]、[n]来たな。[n]",
-   "en": ""
+   "en": "Oh, [c:600000], there you are.[n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、撮れたぜ、[n]すさまじいばかりのスクープが。[n]",
-   "en": ""
+   "en": "Yeah, I got it, all right. One monster of a[n]scoop.[n]"
   },
   {
    "id": "0001a9",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "まさか忘れてないよな？[n]",
-   "en": ""
+   "en": "You haven't forgotten, have you?[n]"
   },
   {
    "id": "0001d7",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "天照郷に僕が潜入したとき、[n]蛍雪寮で会っただろ？[n]",
-   "en": ""
+   "en": "That time I infiltrated Tenshou Village, we[n]met at Keisetsu Dorm, remember?[n]"
   },
   {
    "id": "00021e",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そう、あのあと撮れたスクープ写真だ。[n]",
-   "en": ""
+   "en": "That's right. This is the scoop I shot after[n]that.[n]"
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "さぁ、見てくれ、[n]僕の魂のポートレート！[n]",
-   "en": ""
+   "en": "Here, feast your eyes on it! The portrait of my[n]soul![n]"
   },
   {
    "id": "000299",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "・・・・・ん？[n]",
-   "en": ""
+   "en": ".....Hm?[n]"
   },
   {
    "id": "0002bf",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あああああああっ！？[n]",
-   "en": ""
+   "en": "Aaaaaaaagh!?[n]"
   },
   {
    "id": "0002eb",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "くそっ、なんてこった、[n]風で写真を飛ばされちまった！[n]",
-   "en": ""
+   "en": "Damn it, I don't believe this! The wind blew[n]my photo away![n]"
   },
   {
    "id": "000336",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "まだこの辺りにあるはずだ、[n]探してくれっ。[n]",
-   "en": ""
+   "en": "It's got to be around here somewhere. Help[n]me look![n]"
   },
   {
    "id": "000377",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "おし、でかした、[n][c:600000]！！[n]",
-   "en": ""
+   "en": "Yes! Nice going, [c:600000]!![n]"
   },
   {
    "id": "0003aa",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "それでは改めて。[n]",
-   "en": ""
+   "en": "Now then, let's try that again.[n]"
   },
   {
    "id": "0003d2",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "堪能してくれ、[n]僕の魂のポートレート！！[n]",
-   "en": ""
+   "en": "Drink it in, pal! The portrait of my soul!![n]"
   },
   {
    "id": "000411",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "くそぅ・・・[n]",
-   "en": ""
+   "en": "Damn it...[n]"
   },
   {
    "id": "000435",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "残念ながら、風がどこかへ[n]持ってっちまったようだ。[n]",
-   "en": ""
+   "en": "Sorry to say, it looks like the wind's carried it[n]off somewhere.[n]"
   },
   {
    "id": "00047e",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "・・これも運命だ、[c:600000]。[n]",
-   "en": ""
+   "en": "...That's fate for you, [c:600000].[n]"
   },
   {
    "id": "0004b0",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "すまないが、また次のチャンスを[n]待っていてくれ・・[n]",
-   "en": ""
+   "en": "Sorry, but you'll have to wait for the next[n]chance...[n]"
   },
   {
    "id": "0004f9",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕の顔が気になるか？[n]",
-   "en": ""
+   "en": "Something about my face bothering you?[n]"
   },
   {
    "id": "000525",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "はうっ！？[n]",
-   "en": ""
+   "en": "Hngh!?[n]"
   },
   {
    "id": "000547",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "な、なんだ[c:600000]、[n]その手つきは！？[n]",
-   "en": ""
+   "en": "Wh-What are you doing with those hands,[n][c:600000]!?[n]"
   },
   {
    "id": "000582",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "やめろ！[n]僕にそんな趣味はない！[n]",
-   "en": ""
+   "en": "Stop it! I'm not into that kind of thing![n]"
   },
   {
    "id": "0005b9",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "うわああああああああああっ！！[n]",
-   "en": ""
+   "en": "Uwaaaaaaaaaaagh!![n]"
   },
   {
    "id": "0005ef",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "ちょ、ちょっと待て、[n]すまん、あのな、うん、[n]",
-   "en": ""
+   "en": "W-Wait, hold on, sorry, listen, okay...[n]"
   },
   {
    "id": "000632",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕にそんな趣味はない！[n]",
-   "en": ""
+   "en": "I'm not into that kind of thing![n]"
   },
   {
    "id": "000660",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "どうだ、[n]ダメージを受けるだろ。[n]",
-   "en": ""
+   "en": "Well? Does some damage, doesn't it?[n]"
   },
   {
    "id": "000697",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "僕も受けた。[n]",
-   "en": ""
+   "en": "It did me in, too.[n]"
   },
   {
    "id": "0006bb",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "変な連中だったな。[n]",
-   "en": ""
+   "en": "They were a weird bunch, those guys.[n]"
   },
   {
    "id": "0006e5",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "寒中特訓だとかなんとか言いながら、[n]",
-   "en": ""
+   "en": "They kept going on about midwinter training[n]or something...[n]"
   },
   {
    "id": "00071f",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "雪の上を、ふんどし一丁で[n]転がり回ってたぜ。[n]",
-   "en": ""
+   "en": "...while they rolled around in the snow in[n]nothing but their loincloths.[n]"
   },
   {
    "id": "000762",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "これ以外に成果はないんだ。[n]我ながら不毛だった。[n]",
-   "en": ""
+   "en": "That's all I've got to show for it. What a waste[n]of time, if I do say so myself.[n]"
   },
   {
    "id": "0007a9",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あぁ、次はがんばるから[n]期待してくれ。[n]",
-   "en": ""
+   "en": "Yeah, I'll do better next time. Trust me.[n]"
   },
   {
    "id": "0007e6",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そんじゃあな。[n]",
-   "en": ""
+   "en": "See you around, pal.[n]"
   },
   {
    "id": "00080c",

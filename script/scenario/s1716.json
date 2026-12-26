@@ -6,413 +6,413 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おう、[c:610700]、光、[n]ちゃんとやってるか？[n]",
-   "en": ""
+   "en": "Hey there, [c:610700], Hikaru.[n]You two on the job?[n]"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "居眠りしてるんじゃないだろうなぁ。[n]",
-   "en": ""
+   "en": "You wouldn't be dozing off up here, would[n]you?[n]"
   },
   {
    "id": "000298",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ちがうよ。[n]まだ、居眠りしてないもん。[n]",
-   "en": ""
+   "en": "Nuh-uh! I haven't dozed off yet![n]"
   },
   {
    "id": "0002d5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まだか。[n]",
-   "en": ""
+   "en": "\"Yet,\" huh.[n]"
   },
   {
    "id": "0002f5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "とりあえず、光はおれと交代だ。[n]下で少し休んで来い。[n]",
-   "en": ""
+   "en": "Anyway, Hikaru, I'm taking over from you. Go[n]get some rest downstairs.[n]"
   },
   {
    "id": "000340",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やったーー[n]",
-   "en": ""
+   "en": "Yaaay![n]"
   },
   {
    "id": "000362",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それじゃがんばってねぇー、[n]教官、[c:610600]。[n]",
-   "en": ""
+   "en": "Good luck, thennn! Instructor,[n][c:610600]![n]"
   },
   {
    "id": "0003a3",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おう。[n]",
-   "en": ""
+   "en": "Yeah.[n]"
   },
   {
    "id": "0003c1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "[c:610700]、お前さんは[n]おれとあと一時間つきあってもらうぜ。[n]",
-   "en": ""
+   "en": "[c:610700], you're stuck with me[n]for another hour.[n]"
   },
   {
    "id": "00040d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そういえば、お前が月詠に来てそろそろ[n]一年か？[n]",
-   "en": ""
+   "en": "Come to think of it, it's been about a year[n]since you came to Tsukuyomi, hasn't it?[n]"
   },
   {
    "id": "000452",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "いろいろあったようだが、ついこの前[n]来たばかりのような気がするな。[n]",
-   "en": ""
+   "en": "A lot has happened, but it feels like you got[n]here just the other day.[n]"
   },
   {
    "id": "0004ab",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "年食うと、時間経つのが早くなる[n]ってやつかな。[n]",
-   "en": ""
+   "en": "Guess that's what they mean when they say[n]time flies as you get older.[n]"
   },
   {
    "id": "0004f0",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なぁ、[c:610700]。[n]",
-   "en": ""
+   "en": "Say, [c:610700].[n]"
   },
   {
    "id": "000516",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "天魔と戦うってことに、[n]お前はどんな意味があると考えている？[n]",
-   "en": ""
+   "en": "Fighting tenma. What do you think it means?[n]"
   },
   {
    "id": "000569",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "お前が験力を持ったことは、[n]自ら望んだわけじゃない。[n]",
-   "en": ""
+   "en": "You didn't ask to have gen power.[n]"
   },
   {
    "id": "0005b4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そして、鬼王との戦いで見せた巨大な力、[n]“神の器”か？[n]",
-   "en": ""
+   "en": "And that enormous power you showed us[n]against the Demon King. The \"vessel of the[n]gods,\" was it?[n]"
   },
   {
    "id": "000601",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "アレだって望んだものじゃない。[n]",
-   "en": ""
+   "en": "You didn't ask for that either.[n]"
   },
   {
    "id": "000637",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だが、お前はそれを得て、そして[n]天魔と戦うことを強いられている。[n]",
-   "en": ""
+   "en": "But you've got it, and now you're being made[n]to fight tenma.[n]"
   },
   {
    "id": "00068e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そのことを、お前はどう思う？[n]",
-   "en": ""
+   "en": "How do you feel about that?[n]"
   },
   {
    "id": "0006c2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "前も言わなかったか？[n]",
-   "en": ""
+   "en": "Didn't I tell you this before?[n]"
   },
   {
    "id": "0006ee",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そういうのは、受け付けてないんだ。[n]悪かったな。[n]",
-   "en": ""
+   "en": "I don't take requests of that kind. Sorry, kid.[n]"
   },
   {
    "id": "000735",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、愛のためでもなんでもいいさ。[n]",
-   "en": ""
+   "en": "Well, do it for love, do it for whatever you[n]want.[n]"
   },
   {
    "id": "00076f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "戦うための何かがあるなら、[n]そいつはベターだ。[n]",
-   "en": ""
+   "en": "If you've got something to fight for, that's[n]better.[n]"
   },
   {
    "id": "0007b4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "力がわき上がってくる。[n]",
-   "en": ""
+   "en": "The power comes welling up inside you.[n]"
   },
   {
    "id": "0007e2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "もちろん、験力や神の器とか[n]そんなもんじゃない。[n]",
-   "en": ""
+   "en": "And I don't mean gen power, or that vessel of[n]the gods business.[n]"
   },
   {
    "id": "000829",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まぁ、ラブパワーでもいいけどな。[n]",
-   "en": ""
+   "en": "Hell, call it love power, if you like.[n]"
   },
   {
    "id": "000861",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "お前だって、本当は良いなと思ってる[n]女ぐらいいるんだろう？[n]",
-   "en": ""
+   "en": "Even you must have a girl or two you secretly[n]think is all right, no?[n]"
   },
   {
    "id": "0008b2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "0008d2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "お前にとっては、[n]それは必要な力だったんだな。[n]",
-   "en": ""
+   "en": "So that was a power you needed, huh.[n]"
   },
   {
    "id": "000917",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その強い答えがあれば、[n]おまえは負けはしないさ。[n]",
-   "en": ""
+   "en": "With an answer that strong, you're not going[n]to lose.[n]"
   },
   {
    "id": "00095e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だがな、覚えておくといい。[n]強い力は時に代償を求める。[n]",
-   "en": ""
+   "en": "But remember this, will you? Great power[n]sometimes demands a price.[n]"
   },
   {
    "id": "0009ab",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれは、天魔と戦う力を得るために[n]遺伝子操作の実験を受けた。[n]",
-   "en": ""
+   "en": "To get the power to fight tenma, I underwent[n]an experiment in genetic manipulation.[n]"
   },
   {
    "id": "0009fe",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "昔の月詠ではそういうことが[n]行われていたんだ。[n]",
-   "en": ""
+   "en": "That's the sort of thing they did at[n]Tsukuyomi, back in the day.[n]"
   },
   {
    "id": "000a43",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "その代償に、おれは視覚を失った。[n]",
-   "en": ""
+   "en": "The price was my eyesight.[n]"
   },
   {
    "id": "000a7b",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "残念だが、お前達かわいい生徒の顔を[n]おれは知らないんだ。[n]",
-   "en": ""
+   "en": "It's a shame, but I don't know what my[n]adorable students look like.[n]"
   },
   {
    "id": "000aca",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ぼんやりとしかな。[n]",
-   "en": ""
+   "en": "Nothing more than a blur.[n]"
   },
   {
    "id": "000af4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そのことを悔やんではいない。[n]その代わりにおれは戦う力を得た。[n]",
-   "en": ""
+   "en": "I don't regret it. I got the power to fight in[n]return.[n]"
   },
   {
    "id": "000b49",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "それにな、見えていなくてもな[n]お前達のことはよくわかるからな。[n]",
-   "en": ""
+   "en": "Besides, I may not see you, but I know you lot[n]inside out.[n]"
   },
   {
    "id": "000b9e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "鬼王大嶽丸の力は他の鬼王と比べても[n]別格だ。[n]",
-   "en": ""
+   "en": "Ootakemaru is in a league of his own, even[n]next to the other Demon Kings.[n]"
   },
   {
    "id": "000be1",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれの目にも、ヤツの強大な験力は[n]眩しいぐらい輝いて見える。[n]",
-   "en": ""
+   "en": "Even to my eyes, that massive gen power of[n]his shines so bright it's blinding.[n]"
   },
   {
    "id": "000c34",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "お前達のことは、おれが守ってやると[n]言いたいところだがそうもいくまい。[n]",
-   "en": ""
+   "en": "I'd love to tell you I'll protect you all, but it's[n]not going to be that easy.[n]"
   },
   {
    "id": "000c91",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だからな、教官としてではなく[n]戦友として言っておく。[n]",
-   "en": ""
+   "en": "So I'll say this not as your instructor, but as a[n]comrade in arms.[n]"
   },
   {
    "id": "000cdc",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "この戦い、必ず勝って生きて戻ろうぜ。[n]",
-   "en": ""
+   "en": "Let's win this fight and make it back alive. No[n]matter what.[n]"
   },
   {
    "id": "000d18",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "000d38",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だが今は戦いから逃げることはできない。[n]",
-   "en": ""
+   "en": "But right now there's no running from this[n]fight.[n]"
   },
   {
    "id": "000d76",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "この戦いが終わったら、[n]お前はお前の自由にすればいい。[n]",
-   "en": ""
+   "en": "Once it's over, you're free to do as you please.[n]"
   },
   {
    "id": "000dc3",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なんなら、おれがお前を天照郷から[n]逃がしてやってもいい。[n]",
-   "en": ""
+   "en": "If you like, I'll even help you slip away from[n]Tenshou Village.[n]"
   },
   {
    "id": "000e12",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ツテはあるしな。[n]",
-   "en": ""
+   "en": "I've got the connections.[n]"
   },
   {
    "id": "000e3a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "だが、この戦いだけは余計なことは[n]考えるな。[n]",
-   "en": ""
+   "en": "But for this one fight, put everything else out[n]of your head.[n]"
   },
   {
    "id": "000e7d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あの大嶽丸相手にどこまで出来るか[n]分らんが、全力でお前らを守ってやる。[n]",
-   "en": ""
+   "en": "I can't say how far I'll get against that[n]Ootakemaru, but I'll protect you all with[n]everything I've got.[n]"
   },
   {
    "id": "000eda",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "わかったな。[n]",
-   "en": ""
+   "en": "Understand?[n]"
   }
  ]
 }

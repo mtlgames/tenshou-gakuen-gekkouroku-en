@@ -6,496 +6,496 @@
    "kind": "dlg",
    "speaker": "nas",
    "jp": "以上が郷司様からの言付けです、[n]鷹取隊長。[n]",
-   "en": ""
+   "en": "And that concludes the message from[n]Chief-sama, Captain Takatori.[n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "わかりました。これは、全力を[n]尽くさねばならないようですね。[n]",
-   "en": ""
+   "en": "Understood. It would seem this is going to[n]take everything we have.[n]"
   },
   {
    "id": "0000ae",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "えぇ、天魔・・・いえ、その王たる[n]鬼王が何柱か復活しております。[n]",
-   "en": ""
+   "en": "Yes. Tenma... no, several of the Demon Kings[n]who rule over them have been revived.[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "すでに同じ知らせが四方へと放たれ、[n]遠方の隊はすでに移動を始めています。[n]",
-   "en": ""
+   "en": "The same message has already been sent out[n]in every direction, and the units farthest[n]away are on the move.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "天照郷の率いる鎮守人連のうち、[n]八割が今回の[r:1:いくさ]戦に投入されます。[n]",
-   "en": ""
+   "en": "Of all the shizumori under Tenshou Village's[n]command, eighty percent will be committed[n]to this battle.[n]"
   },
   {
    "id": "0001c6",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "鬼王とは、私も一度相まみえています。[n]その実力は知っているつもりです。[n]",
-   "en": ""
+   "en": "I have faced a Demon King once myself. I[n]believe I know what they are capable of.[n]"
   },
   {
    "id": "000223",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "代償は少なくありませんでしたがね。[n]",
-   "en": ""
+   "en": "Though the lesson did not come cheap.[n]"
   },
   {
    "id": "00025d",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "しかし八割とは・・・[n]",
-   "en": ""
+   "en": "Still, eighty percent...[n]"
   },
   {
    "id": "000289",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "北の地での鬼王の出現は、[n]確実な情報と考えていいのでしょうね。[n]",
-   "en": ""
+   "en": "I take it we may consider this appearance of[n]the Demon Kings in the north to be reliable[n]information?[n]"
   },
   {
    "id": "0002de",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "長老衆の決定ですので・・・ただ・・[n]",
-   "en": ""
+   "en": "It is the decision of the Elders, so... Only...[n]"
   },
   {
    "id": "000318",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "なにかひっかかることでも？[n]",
-   "en": ""
+   "en": "Is something bothering you?[n]"
   },
   {
    "id": "00034a",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "これは、内密にお願いしたいのですが、[n]",
-   "en": ""
+   "en": "I must ask you to keep this in confidence,[n]but...[n]"
   },
   {
    "id": "000386",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "隊長もご存じかと思いますが、[n]神祇庁の主導で月詠の退魔班が[n]",
-   "en": ""
+   "en": "As I am sure you are aware, Captain,[n]Tsukuyomi's Exorcism Squad, led by the[n]Divine Affairs Agency,[n]"
   },
   {
    "id": "0003d7",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "鬼王の一柱を倒した件。[n]あれを長老衆が気にしているようで…[n]",
-   "en": ""
+   "en": "has defeated one of the Demon Kings. That[n]seems to be weighing on the Elders' minds...[n]"
   },
   {
    "id": "000428",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "功をあせっていると？[n]",
-   "en": ""
+   "en": "You mean they are impatient for a triumph of[n]their own?[n]"
   },
   {
    "id": "000454",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "気のせいならばいいのですが。[n]",
-   "en": ""
+   "en": "I do hope I am only imagining it.[n]"
   },
   {
    "id": "000488",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "その直前には、[n]鎮守人に乗り移った天魔が郷に侵入、[n]",
-   "en": ""
+   "en": "Just before that, a tenma possessing a[n]shizumori made its way into the village,[n]"
   },
   {
    "id": "0004d1",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "長老の一人を殺したという[n]話もありましたし、[n]",
-   "en": ""
+   "en": "and, as I heard it, killed one of the Elders.[n]"
   },
   {
    "id": "000514",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "面目をつぶされたと[n]思っているのかもしれませんね。[n]",
-   "en": ""
+   "en": "Perhaps they feel they have lost face.[n]"
   },
   {
    "id": "00055d",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "鷹取隊長。[n]",
-   "en": ""
+   "en": "Captain Takatori.[n]"
   },
   {
    "id": "00057f",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "わかりました。[n]",
-   "en": ""
+   "en": "I understand.[n]"
   },
   {
    "id": "0005a5",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "わたしの、できる範囲で戦力を[n]残すように手配しておきましょう。[n]",
-   "en": ""
+   "en": "I shall arrange to leave some of our forces[n]behind, as far as it is in my power.[n]"
   },
   {
    "id": "0005fa",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ありがとうございます。[n]",
-   "en": ""
+   "en": "You have my gratitude.[n]"
   },
   {
    "id": "000628",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "しかし、那須乃家のオテンバお嬢さんが[n]立派になられたものだ。[n]",
-   "en": ""
+   "en": "My, my. The little tomboy of the Nasuno[n]family has grown into a fine young lady.[n]"
   },
   {
    "id": "00067b",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "あの幼なじみ君とは、[n]仲良くやっているのかい？[n]",
-   "en": ""
+   "en": "And that childhood friend of yours? Are the[n]two of you getting along?[n]"
   },
   {
    "id": "0006c0",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "鷹取先輩！[n]",
-   "en": ""
+   "en": "Takatori-senpai![n]"
   },
   {
    "id": "0006e2",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "はははは。[n]",
-   "en": ""
+   "en": "Ha ha ha ha.[n]"
   },
   {
    "id": "000704",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "でも、鷹取先輩も九条総代の一年上[n]だったのに、もう隊長職にまでなられて[n]",
-   "en": ""
+   "en": "But you were only a year above President[n]Kujou, Takatori-senpai, and here you are, a[n]captain already.[n]"
   },
   {
    "id": "000761",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "ご立派ですわ。[n]",
-   "en": ""
+   "en": "It is most admirable.[n]"
   },
   {
    "id": "000787",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "そうだな。九条君が生きていたら、[n]わたしを追い越して[n]",
-   "en": ""
+   "en": "I suppose so. If Kujou-kun were alive, he[n]might have overtaken me by now[n]"
   },
   {
    "id": "0007d2",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "上役になっていたかもしれないな。[n]",
-   "en": ""
+   "en": "and be giving me my orders.[n]"
   },
   {
    "id": "00080a",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "・・・・・そうですわね。[n]",
-   "en": ""
+   "en": ".....Yes, he might indeed.[n]"
   },
   {
    "id": "00083a",
    "kind": "dlg",
    "speaker": "tak",
    "jp": "ははは。相変わらず、手厳しいな。[n]",
-   "en": ""
+   "en": "Ha ha ha. As merciless as ever, I see.[n]"
   },
   {
    "id": "000872",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うっすーおはよーさーん。[n]",
-   "en": ""
+   "en": "Yooo, mornin', guys.[n]"
   },
   {
    "id": "0008a2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "おはよう、結崎くん、[c:610f00]。[n]",
-   "en": ""
+   "en": "Good morning, Yuuzaki-kun,[n][c:610f00].[n]"
   },
   {
    "id": "0008d6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ん？なんだか眠そうね。[n]",
-   "en": ""
+   "en": "Hm? You look kind of sleepy.[n]"
   },
   {
    "id": "000904",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁー、昨日こいつとゲームで[n]対戦しててさぁ。なぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Yeahhh, me and this guy were up playing[n]versus games last night. Right,[n][c:610100]?[n]"
   },
   {
    "id": "000957",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえなんだって、あんなにゲーム[n]うまいんだ？[n]",
-   "en": ""
+   "en": "Dude, how come you're so good at games,[n]anyway?[n]"
   },
   {
    "id": "00099c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "自分じゃゲーム機もってるわけでも[n]ないのに。[n]",
-   "en": ""
+   "en": "It's not like you've even got a console of your[n]own.[n]"
   },
   {
    "id": "0009df",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "おまえが雑なだけなんじゃないのか？[n]",
-   "en": ""
+   "en": "Is it not simply that you play sloppily?[n]"
   },
   {
    "id": "000a19",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうかなぁ、結構指先とか器用だと[n]思うんだけどなぁ。[n]",
-   "en": ""
+   "en": "Ya think? I figured I was pretty good with my[n]hands, though.[n]"
   },
   {
    "id": "000a64",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぇっ、本当の格闘なら負けないのにな。[n]",
-   "en": ""
+   "en": "Tch. In a real fight I'd never lose to him.[n]"
   },
   {
    "id": "000aa2",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "まぁ、素手ならな。[n]",
-   "en": ""
+   "en": "Well, not bare-handed, perhaps.[n]"
   },
   {
    "id": "000acc",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "大丈夫？[n]なんだか、伊達先輩が今日から[n]",
-   "en": ""
+   "en": "Are you guys going to be okay? Date-senpai[n]was saying that starting today,[n]"
   },
   {
    "id": "000b09",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "映画研究部は緊急態勢だって言ってたよ。[n]また、無理矢理つれてかれちゃうよ。[n]",
-   "en": ""
+   "en": "the Film Club's in a state of emergency. You'll[n]get dragged off again, you know.[n]"
   },
   {
    "id": "000b6a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "緊急態勢ってなんだぁ？[n]",
-   "en": ""
+   "en": "State of emergency? What the heck's that?[n]"
   },
   {
    "id": "000b98",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "多分、アレじゃないの。[n]月詠祭に出品する作品の編集作業。[n]",
-   "en": ""
+   "en": "It's probably that, don't you think? Editing[n]the film we're entering in the Tsukuyomi[n]Festival.[n]"
   },
   {
    "id": "000be7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そういえば、もうそんな季節かぁ。[n]",
-   "en": ""
+   "en": "Now that you mention it, it's that time of year[n]already.[n]"
   },
   {
    "id": "000c1f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そういえば[c:610f00]は[n]月詠祭のこと知らないよね。[n]",
-   "en": ""
+   "en": "Oh, that's right. You don't know about the[n]Tsukuyomi Festival, do you,[n][c:610f00]?[n]"
   },
   {
    "id": "000c68",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、[c:610f00]は[n]すぐにふざけるんだから。[n]",
-   "en": ""
+   "en": "Honestly, [c:610f00], you're[n]always so quick to joke around.[n]"
   },
   {
    "id": "000ca7",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "月詠祭は月詠学院の文化祭なんだけどね、[n]結構、盛大にやるから[n]",
-   "en": ""
+   "en": "The Tsukuyomi Festival is Tsukuyomi[n]Academy's culture festival. It's a pretty grand[n]affair,[n]"
   },
   {
    "id": "000cfa",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここら辺じゃ有名なんだよ。[n]他の学校とかからも見学に来るしね。[n]",
-   "en": ""
+   "en": "so it's famous around here, you know. People[n]even come from other schools to see it.[n]"
   },
   {
    "id": "000d4f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん。[n]",
-   "en": ""
+   "en": "Mm-hmm.[n]"
   },
   {
    "id": "000d6d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "月詠祭は月詠学院の文化祭なんだけどね、[n]結構、盛大にやるから[n]",
-   "en": ""
+   "en": "The Tsukuyomi Festival is Tsukuyomi[n]Academy's culture festival. It's a pretty grand[n]affair,[n]"
   },
   {
    "id": "000dc0",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここら辺じゃ有名なんだよ。[n]他の学校とかからも見学に来るしね。[n]",
-   "en": ""
+   "en": "so it's famous around here, you know. People[n]even come from other schools to see it.[n]"
   },
   {
    "id": "000e15",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "もう、[c:610f00]は月詠祭初めて[n]だから、知らなくて当たり前じゃない。[n]",
-   "en": ""
+   "en": "Come on, [c:610f00], it's your first[n]Tsukuyomi Festival. Of course you don't know[n]about it.[n]"
   },
   {
    "id": "000e6c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "怒らないの。[n]",
-   "en": ""
+   "en": "Don't get mad.[n]"
   },
   {
    "id": "000e90",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "月詠祭は月詠学院の文化祭なんだけどね、[n]結構、盛大にやるから[n]",
-   "en": ""
+   "en": "The Tsukuyomi Festival is Tsukuyomi[n]Academy's culture festival. It's a pretty grand[n]affair,[n]"
   },
   {
    "id": "000ee3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここら辺じゃ有名なんだよ。[n]他の学校とかからも見学に来るしね。[n]",
-   "en": ""
+   "en": "so it's famous around here, you know. People[n]even come from other schools to see it.[n]"
   },
   {
    "id": "000f38",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]は月詠祭初めてだから[n]知らなくてあたりまえだよ。[n]",
-   "en": ""
+   "en": "It's your first Tsukuyomi Festival,[n][c:610f00], so it's only natural[n]you don't know about it.[n]"
   },
   {
    "id": "000f82",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "月詠祭は月詠学院の文化祭なんだけどね、[n]結構、盛大にやるから[n]",
-   "en": ""
+   "en": "The Tsukuyomi Festival is Tsukuyomi[n]Academy's culture festival. It's a pretty grand[n]affair,[n]"
   },
   {
    "id": "000fd5",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ここら辺じゃ有名なんだよ。[n]他の学校とかからも見学に来るしね。[n]",
-   "en": ""
+   "en": "so it's famous around here, you know. People[n]even come from other schools to see it.[n]"
   },
   {
    "id": "00102a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "野郎は、女目当てが多いけどな。[n]うちは、わりとレベル高いから。[n]",
-   "en": ""
+   "en": "The dudes mostly come for the girls, though.[n]Ours are pretty top-class, y'know.[n]"
   },
   {
    "id": "00107f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "出展はクラブごとなんだけど、[n]人気投票もあるから各クラブ張り合って[n]",
-   "en": ""
+   "en": "Each club puts on something of its own, and[n]there's a popularity vote too, so they all try to[n]outdo each other[n]"
   },
   {
    "id": "0010d8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "力を入れてる。[n]",
-   "en": ""
+   "en": "and put a lot into it.[n]"
   },
   {
    "id": "0010fe",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "夏の合宿でとったフィルムも、[n]この月詠祭用なんだよ。[n]",
-   "en": ""
+   "en": "The film we shot at summer camp is for the[n]Tsukuyomi Festival too, you know.[n]"
   },
   {
    "id": "001149",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "撮影は終わってるからあとは[n]編集次第なんだけど完成たのしみだね。[n]",
-   "en": ""
+   "en": "The shooting's done, so now it all depends on[n]the editing. I can't wait to see it finished![n]"
   },
   {
    "id": "0011a0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "伊達先輩、[n]編集の時、下働きさせるのに[n]",
-   "en": ""
+   "en": "Date-senpai makes us do all the menial work[n]while he edits,[n]"
   },
   {
    "id": "0011dd",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "出来上がるまで、[n]僕達にも見せてくれないからなぁ。[n]",
-   "en": ""
+   "en": "and yet he won't let even us see it until it is[n]finished.[n]"
   },
   {
    "id": "001226",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まぁ、昼休みにでも顔出してみるか。[n]",
-   "en": ""
+   "en": "Well, let's go show our faces at lunch break or[n]something.[n]"
   },
   {
    "id": "001362",
    "kind": "place",
    "jp": "森",
-   "en": ""
+   "en": "Forest"
   },
   {
    "id": "0016b2",
@@ -507,7 +507,7 @@
    "id": "001abe",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": "On Campus - Day"
+   "en": "Campus - Day"
   }
  ]
 }

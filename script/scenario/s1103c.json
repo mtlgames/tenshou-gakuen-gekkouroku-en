@@ -6,140 +6,140 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "映画観るの？[n]",
-   "en": ""
+   "en": "Are we going to see a movie?[n]"
   },
   {
    "id": "00003e",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "いまやってるのは、[n]えーっと・・・[n]",
-   "en": ""
+   "en": "What they're showing now is, um...[n]"
   },
   {
    "id": "000077",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "“愛と沈黙の断崖”か。[n]フランスの恋愛映画だね。[n]",
-   "en": ""
+   "en": "\"Cliffs of Love and Silence,\" huh? It's a French[n]love story.[n]"
   },
   {
    "id": "0000be",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "これ、[n]わたしの友達が観たって言ってた。[n]",
-   "en": ""
+   "en": "A friend of mine said she saw this one.[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "官能的っていうか、わりと露骨に[n]エッチなシーンが多いんだって。[n]",
-   "en": ""
+   "en": "She said it's sensual, or, well... there are a lot[n]of pretty explicit sex scenes.[n]"
   },
   {
    "id": "000152",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・観る？[n]",
-   "en": ""
+   "en": "...Do you want to see it?[n]"
   },
   {
    "id": "000174",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "う・・・観るんだ。[n]うん、じゃあチケット買おうよ。[n]",
-   "en": ""
+   "en": "Y-You do, huh? Okay, let's go buy tickets,[n]then.[n]"
   },
   {
    "id": "0001bd",
    "kind": "dlg",
    "speaker": "mad",
    "jp": "申し訳ありませんが・・・[n]",
-   "en": ""
+   "en": "I'm terribly sorry, but...[n]"
   },
   {
    "id": "0001ed",
    "kind": "dlg",
    "speaker": "mad",
    "jp": "こちらの映画は、[n]１８才未満の方は鑑賞出来ません。[n]",
-   "en": ""
+   "en": "no one under the age of eighteen may be[n]admitted to this film.[n]"
   },
   {
    "id": "000236",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、そ、そうですか。[n]わかりました・・[n]",
-   "en": ""
+   "en": "Oh, I-I see. All right...[n]"
   },
   {
    "id": "000273",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・・恥ずかしかった。[n]",
-   "en": ""
+   "en": "...That was so embarrassing.[n]"
   },
   {
    "id": "0002a1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "よく見たらそうだね、Ｒ１８って[n]書いてあるよ。[n]",
-   "en": ""
+   "en": "Now that I look, it's right there. It says[n]\"R-18.\"[n]"
   },
   {
    "id": "0002e6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "他のとこ、行こうか。[n]",
-   "en": ""
+   "en": "Let's go somewhere else.[n]"
   },
   {
    "id": "000312",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうだね。[n]ちょっとイヤだよね。[n]",
-   "en": ""
+   "en": "Yeah. It'd be a little uncomfortable, wouldn't[n]it?[n]"
   },
   {
    "id": "000349",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]が観たい[n]って言ったら、[n]",
-   "en": ""
+   "en": "I didn't know what I was going to do[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしようかと思ってた。[n]",
-   "en": ""
+   "en": "if you said you wanted to see it, {CALL}.[n]"
   },
   {
    "id": "0003ab",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし、苦手だから、[n]こういう映画。[n]",
-   "en": ""
+   "en": "I'm not very good with this kind of movie.[n]"
   },
   {
    "id": "0003e6",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ・・よく見たらＲ１８って[n]書いてあるよ。[n]",
-   "en": ""
+   "en": "Oh... Now that I look, it says \"R-18.\"[n]"
   },
   {
    "id": "000427",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたし達、観れないや。[n]",
-   "en": ""
+   "en": "We couldn't see it anyway.[n]"
   },
   {
    "id": "000455",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うん、他のとこに行こう。[n]",
-   "en": ""
+   "en": "Okay, let's go somewhere else.[n]"
   },
   {
    "id": "00049e",
@@ -151,19 +151,19 @@
    "id": "000558",
    "kind": "choice",
    "jp": "観る。",
-   "en": ""
+   "en": "Let's see it."
   },
   {
    "id": "000564",
    "kind": "choice",
    "jp": "観ない。",
-   "en": ""
+   "en": "Let's not."
   },
   {
    "id": "0005be",
    "kind": "name",
    "jp": "窓口",
-   "en": ""
+   "en": "Ticket Clerk"
   }
  ]
 }

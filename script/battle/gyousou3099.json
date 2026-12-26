@@ -5,13 +5,13 @@
    "id": "000045",
    "kind": "dlg",
    "jp": "９９階到達です[n]おめでとうございます[n]",
-   "en": ""
+   "en": "You have reached floor 99. Congratulations![n]"
   },
   {
    "id": "00007b",
    "kind": "dlg",
    "jp": "新たな相陣連技が追加されました[n]",
-   "en": ""
+   "en": "New Combo Skills have been added.[n]"
   }
  ]
 }

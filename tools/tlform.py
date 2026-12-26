@@ -15,6 +15,7 @@ NAMES = {"[c:600000]": "{FAMILY}", "[c:600100]": "{GIVEN}", "[c:600200]": "{NICK
          "[c:600400]": "{PRIZE}", "[c:600500]": "{PLACE}"}
 RAW = {v: k for k, v in NAMES.items()}
 CALL = re.compile(r"\[c:61[0-9a-f]{4}\]")
+SLIPS = width_gate.SLIPS
 WRAPPED = {"dialogue", "description", "extras text", "profile"}
 
 # Voice codes of the script: who speaks.
@@ -34,7 +35,7 @@ SPEAKERS = {
 
 def readable(text, group):
     """script/ text (Japanese, or its laid-out English) in the translators' form."""
-    for raw, mark in NAMES.items():
+    for raw, mark in (SLIPS | NAMES).items():
         text = text.replace(raw, mark)
     text = CALL.sub("{CALL}", text).replace("[+]", "")
     text = re.sub(r"\(rubi@([^@]*)@\d+\)|\[r:\d+:([^\]]*)\]", lambda m: f"[r:{m[1] or m[2]}]", text)
@@ -46,7 +47,7 @@ def readable(text, group):
 
 def expand(en, jp):
     """Markers back to commands. More {CALL}s than the Japanese has repeat its last one."""
-    calls = CALL.findall(jp)
+    calls = CALL.findall(jp) or [code for slip, fixed in SLIPS.items() if slip in jp for code in CALL.findall(fixed)]
 
     def call(m):
         return m[0] if not calls else calls.pop(0) if len(calls) > 1 else calls[0]
@@ -104,6 +105,7 @@ def _selftest():
     done = layout("Oh, {CALL}, this is a rather long line of text that has to wrap. {FAMILY}-san, right?", "scenario/X", e)
     assert not list(width_gate.problems("scenario/X", {**e, "en": done})), done
     assert done.count("[n]") > 1 and layout(readable(done, "dialogue"), "scenario/X", e) == done, done
+    assert layout("See, {CALL}?", "battle/X", {**e, "jp": "わかったか、草凪。[n]"}) == "See, [c:610400]?[n]"
     assert plain("・・・！？") == "...!?" and plain("はい") is None and plain("ＯＫ？") == "OK?"
     print("selftest ok")
 

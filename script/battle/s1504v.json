@@ -6,49 +6,49 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "まずはＶＴルームの使い方になれて[n]もらう。[n]",
-   "en": ""
+   "en": "First off, you're going to get used to how the[n]VT Room works.[n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "敵はホログラムで、ダメージも仮想の[n]ものだが、それは数値として記録されて[n]",
-   "en": ""
+   "en": "The enemies are holograms and the damage is[n]virtual too, but it's all recorded in numbers.[n]"
   },
   {
    "id": "0000ba",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "一定値を超えたら戦闘から外れてもらう[n]ことになる。[n]",
-   "en": ""
+   "en": "Go over a set value, and you're out of the[n]fight.[n]"
   },
   {
    "id": "000103",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "できるだけ実戦と同等の感覚で行える[n]ように調整されているので、[n]",
-   "en": ""
+   "en": "It's been tuned to feel as close to real combat[n]as we can get it,[n]"
   },
   {
    "id": "000158",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "気を抜かないように。[n]",
-   "en": ""
+   "en": "so don't let your guard down.[n]"
   },
   {
    "id": "000184",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わかりました。[n]",
-   "en": ""
+   "en": "Understood.[n]"
   },
   {
    "id": "0001aa",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "じゃあ、プログラムスタートだ。[n]",
-   "en": ""
+   "en": "Okay, program start.[n]"
   }
  ]
 }

@@ -6,161 +6,161 @@
    "kind": "dlg",
    "speaker": "nis",
    "jp": "こんにちは、[c:610a00]、[n]それに結崎先輩！[n]",
-   "en": ""
+   "en": "Hello, [c:610a00]! And[n]Yuuzaki-senpai![n]"
   },
   {
    "id": "000057",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっす。[n]さっそく渋谷見物か。[n]",
-   "en": ""
+   "en": "Yo! Seeing the sights in Shibuya already,[n]huh?[n]"
   },
   {
    "id": "00008c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "基本だねえ。[n]",
-   "en": ""
+   "en": "Gotta start with the classics, dude.[n]"
   },
   {
    "id": "0000b0",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "はい！[n]一度、見てみたくて！[n]",
-   "en": ""
+   "en": "Yes, sir! I've always wanted to see it![n]"
   },
   {
    "id": "0000e3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉ、存分に堪能してくれ。[n]",
-   "en": ""
+   "en": "Ooh, then knock yourself out![n]"
   },
   {
    "id": "000115",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "でな、いま、プレゼント選びを[n]しているところなんだが、[n]",
-   "en": ""
+   "en": "So hey, we're in the middle of picking out[n]presents right now.[n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "参考までに、お前が欲しいものも[n]聞いていいか。[n]",
-   "en": ""
+   "en": "Just for reference, mind if I ask what you'd[n]want?[n]"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "僕が欲しいものですか？[n]",
-   "en": ""
+   "en": "What I'd want?[n]"
   },
   {
    "id": "0001d5",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そうですね・・[n]",
-   "en": ""
+   "en": "Let me think...[n]"
   },
   {
    "id": "0001fb",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "あ、忍術書が欲しいです。[n]",
-   "en": ""
+   "en": "Oh! I'd like a book of ninja arts![n]"
   },
   {
    "id": "00022b",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "“[r:4:せんかわしゅうこ]千川集湖”[n]っていうんですけど・・[n]",
-   "en": ""
+   "en": "It's called \"Senkawa Shuuko\"...[n]"
   },
   {
    "id": "00027d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだそりゃ。[n]巻物みたいなもんか？[n]",
-   "en": ""
+   "en": "What the heck's that? Like a scroll or[n]something?[n]"
   },
   {
    "id": "0002b8",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "いいえ、マニアックな出版社から[n]出てる書籍です。[n]",
-   "en": ""
+   "en": "No, sir, it's a regular book, from a publisher[n]for real enthusiasts.[n]"
   },
   {
    "id": "0002ff",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "読みたいけど高くて[n]手が出せないんですよね・・[n]",
-   "en": ""
+   "en": "I really want to read it, but it's so expensive I[n]can't afford iiit...[n]"
   },
   {
    "id": "000344",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふーーん。千川集湖、ね。[n]一応、参考までに覚えとくわ。[n]",
-   "en": ""
+   "en": "Hmmm. Senkawa Shuuko, huh? I'll keep it in[n]mind. Y'know, just for reference.[n]"
   },
   {
    "id": "000391",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "さて、と。[n]どうする？[n]",
-   "en": ""
+   "en": "So, dude. What do we do?[n]"
   },
   {
    "id": "0003be",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "プレゼント、仁科に買うか？[n]",
-   "en": ""
+   "en": "Wanna buy Nishina a present?[n]"
   },
   {
    "id": "0003ee",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そっか。[n]忍術書をご所望だったな。[n]",
-   "en": ""
+   "en": "Gotcha. He was after that book of ninja arts,[n]right?[n]"
   },
   {
    "id": "000427",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちと探してみようぜ。[n]",
-   "en": ""
+   "en": "C'mon, let's have a look around for it.[n]"
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "大きめの書店に行けば[n]置いてそうだが・・[n]",
-   "en": ""
+   "en": "One of the bigger bookstores oughta have it,[n]but...[n]"
   },
   {
    "id": "000492",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『千川集湖』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Senkawa Shuuko.[n]"
   },
   {
    "id": "0004c4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そうか。[n]",
-   "en": ""
+   "en": "Gotcha.[n]"
   },
   {
    "id": "0004e4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んじゃ、[n]もうちょい歩いてみるか・・[n]",
-   "en": ""
+   "en": "Then c'mon, let's walk around a little more...[n]"
   },
   {
    "id": "000562",
@@ -172,13 +172,13 @@
    "id": "000736",
    "kind": "choice",
    "jp": "買う。",
-   "en": ""
+   "en": "Buy one."
   },
   {
    "id": "000742",
    "kind": "choice",
    "jp": "買わない。",
-   "en": ""
+   "en": "Don't buy one."
   }
  ]
 }

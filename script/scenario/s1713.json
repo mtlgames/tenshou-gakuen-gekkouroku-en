@@ -6,721 +6,721 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "深山木さん、交代です。[n]",
-   "en": ""
+   "en": "Miyamagi-san, your shift is over.[n]"
   },
   {
    "id": "00024d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、京香さん。[n]やったー、やっとご飯食べられるー[n]",
-   "en": ""
+   "en": "Oh, Kyouka-san! Yaaay, I can finally go eeeat![n]"
   },
   {
    "id": "000294",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もうペコペコだよー[n]",
-   "en": ""
+   "en": "I'm staaarving![n]"
   },
   {
    "id": "0002be",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "七瀬さんが、準備していたから[n]冷めないうちに行ってあげるといいわ。[n]",
-   "en": ""
+   "en": "Nanase-san has a meal prepared. You had[n]best go while it's still hot.[n]"
   },
   {
    "id": "000317",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーい、じゃあ[c:610600]、京香さん。[n]あとお願いしまーす。[n]",
-   "en": ""
+   "en": "Okaaay! It's all yours, then,[n][c:610600], Kyouka-san![n]"
   },
   {
    "id": "000364",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ふふ、彼女いつも元気ね。[n]",
-   "en": ""
+   "en": "Fufu, she is always so lively.[n]"
   },
   {
    "id": "000394",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それに、偉いわ。[n]不安や恐れがあるでしょうに、[n]",
-   "en": ""
+   "en": "And I admire her for it. She must have her[n]worries and fears...[n]"
   },
   {
    "id": "0003d9",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そんなこと外にこれっぽっちも[n]出そうとしない。[n]",
-   "en": ""
+   "en": "...and yet she doesn't let the least bit of it[n]show.[n]"
   },
   {
    "id": "00041e",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "強いわね。[n]",
-   "en": ""
+   "en": "She's strong.[n]"
   },
   {
    "id": "000440",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それを言ったら、あなたもだけどね。[n]",
-   "en": ""
+   "en": "Though if it comes to that, so are you.[n]"
   },
   {
    "id": "00047a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "どう？ご感想は？[n]",
-   "en": ""
+   "en": "Well? How do you find it all?[n]"
   },
   {
    "id": "0004a2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "何って、験力が発現してからすぐに転校、[n]退魔に手をそめて、[n]",
-   "en": ""
+   "en": "All what? Your gen power awakened and you[n]were transferred at once, set to work as an[n]exorcist...[n]"
   },
   {
    "id": "0004f3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "今はこんな所に閉じこめられて、[n]敵の親玉からラブコールを受けてる。[n]",
-   "en": ""
+   "en": "...and now you're locked up in here, receiving[n]love calls from the enemy's ringleader.[n]"
   },
   {
    "id": "00054c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "なかなか、できない体験だと思うけど。[n]",
-   "en": ""
+   "en": "It's not an experience many people get to[n]have, I should think.[n]"
   },
   {
    "id": "000588",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "本当はね、[n]あなたを執行部に引き込んだこと[n]",
-   "en": ""
+   "en": "To tell you the truth, about bringing you into[n]the Committee...[n]"
   },
   {
    "id": "0005c9",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "人手が足りなかったとはいえ、[n]ちょっと後悔してたのよね。[n]",
-   "en": ""
+   "en": "...we were short of hands, I know, but I did[n]rather regret it.[n]"
   },
   {
    "id": "000618",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたしも仁科も、[n]もともと退魔の家の出身だし、[n]",
-   "en": ""
+   "en": "Nishina and I both come from families of[n]exorcists.[n]"
   },
   {
    "id": "00065d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "桔梗はあなたと同じ普通の家の出だけど、[n]幼い頃から剣術に親しんで、[n]",
-   "en": ""
+   "en": "Kikyou is from an ordinary family, like you,[n]but she took up the sword as a little girl...[n]"
   },
   {
    "id": "0006b6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "戦うことにはそれなりの考えがあったと[n]思うけど、あなたは偶然だったからね。[n]",
-   "en": ""
+   "en": "...so I believe she had her own thoughts about[n]fighting. With you, it was simply chance.[n]"
   },
   {
    "id": "000717",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "でも、いつ見てもあなたは[n]なんだか変わらないように見えて。[n]",
-   "en": ""
+   "en": "And yet whenever I look at you, somehow you[n]never seem to change.[n]"
   },
   {
    "id": "000768",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ちょっと不思議だったのよね。[n]",
-   "en": ""
+   "en": "I found it a little mysterious.[n]"
   },
   {
    "id": "00079c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "どう？天魔と戦うことに[n]あなたは意味を見いだせた？[n]",
-   "en": ""
+   "en": "Well? Have you been able to find a meaning[n]in fighting tenma?[n]"
   },
   {
    "id": "0007e5",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "バッ、バカなこと言わないの！[n]",
-   "en": ""
+   "en": "D-Don't be ridiculous![n]"
   },
   {
    "id": "000819",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう・・・[n]",
-   "en": ""
+   "en": "Honestly...[n]"
   },
   {
    "id": "00083b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そういうの慣れてないのよ・・・[n]",
-   "en": ""
+   "en": "I'm not used to that sort of thing...[n]"
   },
   {
    "id": "000871",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "わたし、なんだか怖い女に思われてる[n]のかなぁ、[n]",
-   "en": ""
+   "en": "I wonder if everyone takes me for some kind[n]of scary woman...[n]"
   },
   {
    "id": "0008b6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そんな顔で、面と向かってそんなこと[n]言ってくれたのはあなたが初めてよ。[n]",
-   "en": ""
+   "en": "You're the first one who has ever said such a[n]thing to my face, and with a look like that.[n]"
   },
   {
    "id": "000913",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "これでも、可憐な女子高生。[n]",
-   "en": ""
+   "en": "I'll have you know I'm a delicate high school[n]girl.[n]"
   },
   {
    "id": "000945",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ロマンチックな夢を見ることもある[n]のにね・・・？[n]",
-   "en": ""
+   "en": "I do have romantic dreams now and then, you[n]know...?[n]"
   },
   {
    "id": "00098c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "まぁ、でも夕日の校舎で告白を受ける[n]ってのも、悪くないかなぁ。[n]",
-   "en": ""
+   "en": "Still, a confession at school in the light of the[n]setting sun... I suppose that isn't bad at all.[n]"
   },
   {
    "id": "0009e1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "・・・・・・・・・・・ねぇ。[n]",
-   "en": ""
+   "en": "......Say.[n]"
   },
   {
    "id": "000a15",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう一回言ってくれない？[n]",
-   "en": ""
+   "en": "Would you say it one more time?[n]"
   },
   {
    "id": "000a45",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "え？返事？[n]",
-   "en": ""
+   "en": "Hm? My answer?[n]"
   },
   {
    "id": "000a67",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それは、もう一回言ってくれたら言う。[n]",
-   "en": ""
+   "en": "You'll get it once you've said it one more[n]time.[n]"
   },
   {
    "id": "000aa3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "キャーーーー！！[n]",
-   "en": ""
+   "en": "Eeeeeek!![n]"
   },
   {
    "id": "000acb",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "やっぱり良いかも。[n]ねぇねぇ、もう一回言ってみて、[n]",
-   "en": ""
+   "en": "Oh, I do like that! Come on, say it again![n]"
   },
   {
    "id": "000b14",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "もう一回。[n]",
-   "en": ""
+   "en": "One more time![n]"
   },
   {
    "id": "000b36",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ほらほら、いいじゃない[n]二回も三回も変わらないわよ。[n]",
-   "en": ""
+   "en": "Come now, what's the harm? Twice, three[n]times, it makes no difference![n]"
   },
   {
    "id": "000b81",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "はずかしがらないで。[n]",
-   "en": ""
+   "en": "Don't be shy.[n]"
   },
   {
    "id": "000bad",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そっかぁ。[n]そんな笑顔ができるってことは、[n]",
-   "en": ""
+   "en": "I see. If you can smile like that...[n]"
   },
   {
    "id": "000bee",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "悪いことばかりじゃなかったってことね。[n]",
-   "en": ""
+   "en": "...then it hasn't been all bad, has it?[n]"
   },
   {
    "id": "000c2c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うん。安心した。[n]",
-   "en": ""
+   "en": "Good. That's a relief.[n]"
   },
   {
    "id": "000c54",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "これで、思いっきり戦える。[n]",
-   "en": ""
+   "en": "Now I can fight with all my might.[n]"
   },
   {
    "id": "000c86",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "大丈夫よ、安心して。[n]",
-   "en": ""
+   "en": "It's all right. Set your mind at ease.[n]"
   },
   {
    "id": "000cb2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "約束するわ。[n]",
-   "en": ""
+   "en": "I promise you.[n]"
   },
   {
    "id": "000cd6",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あんな鬼王なんかに、あなたを渡しは[n]しない。[n]",
-   "en": ""
+   "en": "I will not hand you over to the likes of that[n]Demon King.[n]"
   },
   {
    "id": "000d19",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": ""
+   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "000d55",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "まぁ、任せておいて。[n]",
-   "en": ""
+   "en": "Just leave it to me.[n]"
   },
   {
    "id": "000d81",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "その代わり、この戦いが終わったら[n]わたしに付き合ってよね。[n]",
-   "en": ""
+   "en": "In return, when this battle is over, you're to[n]keep me company, is that clear?[n]"
   },
   {
    "id": "000dd2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "こっちはまだまだ、見たことのない[n]スィーツでいっぱいだもん。[n]",
-   "en": ""
+   "en": "This city is still full of sweets I've never even[n]laid eyes on![n]"
   },
   {
    "id": "000e25",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "約束ね、約束。[n]",
-   "en": ""
+   "en": "It's a promise, okay? A promise![n]"
   },
   {
    "id": "000e4b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そうね。[n]信じられる友がいるなら、戦えるわ。[n]",
-   "en": ""
+   "en": "Yes. With friends you can trust, you can fight.[n]"
   },
   {
    "id": "000e8e",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それはわたしも同じ。[n]",
-   "en": ""
+   "en": "It's the same for me.[n]"
   },
   {
    "id": "000eba",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うん。安心した。[n]",
-   "en": ""
+   "en": "Good. That's a relief.[n]"
   },
   {
    "id": "000ee2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "これで、思いっきり戦える。[n]",
-   "en": ""
+   "en": "Now I can fight with all my might.[n]"
   },
   {
    "id": "000f14",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "大丈夫よ、安心して。[n]",
-   "en": ""
+   "en": "It's all right. Set your mind at ease.[n]"
   },
   {
    "id": "000f40",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "約束するわ。[n]",
-   "en": ""
+   "en": "I promise you.[n]"
   },
   {
    "id": "000f64",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あんな鬼王なんかに、あなたを渡しは[n]しない。[n]",
-   "en": ""
+   "en": "I will not hand you over to the likes of that[n]Demon King.[n]"
   },
   {
    "id": "000fa7",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": ""
+   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "000fe3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "まぁ、任せておいて。[n]",
-   "en": ""
+   "en": "Just leave it to me.[n]"
   },
   {
    "id": "00100f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "その代わり、この戦いが終わったら[n]わたしに付き合ってよね。[n]",
-   "en": ""
+   "en": "In return, when this battle is over, you're to[n]keep me company, is that clear?[n]"
   },
   {
    "id": "001060",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "こっちはまだまだ、見たことのない[n]スィーツでいっぱいだもん。[n]",
-   "en": ""
+   "en": "This city is still full of sweets I've never even[n]laid eyes on![n]"
   },
   {
    "id": "0010b3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "約束ね、約束。[n]",
-   "en": ""
+   "en": "It's a promise, okay? A promise![n]"
   },
   {
    "id": "0010d9",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ふふ、自信あるのね。[n]",
-   "en": ""
+   "en": "Fufu, you sound sure of yourself.[n]"
   },
   {
    "id": "001105",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "多分、あなたの見つけたのは正解だと[n]思うわよ。[n]",
-   "en": ""
+   "en": "I expect that what you've found is the right[n]answer.[n]"
   },
   {
    "id": "00114a",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたが見つけたものなんだから。[n]",
-   "en": ""
+   "en": "Because you're the one who found it.[n]"
   },
   {
    "id": "001182",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "うん。安心した。[n]",
-   "en": ""
+   "en": "Good. That's a relief.[n]"
   },
   {
    "id": "0011aa",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "これで、思いっきり戦える。[n]",
-   "en": ""
+   "en": "Now I can fight with all my might.[n]"
   },
   {
    "id": "0011dc",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "大丈夫よ、安心して。[n]",
-   "en": ""
+   "en": "It's all right. Set your mind at ease.[n]"
   },
   {
    "id": "001208",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "約束するわ。[n]",
-   "en": ""
+   "en": "I promise you.[n]"
   },
   {
    "id": "00122c",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あんな鬼王なんかに、あなたを渡しは[n]しない。[n]",
-   "en": ""
+   "en": "I will not hand you over to the likes of that[n]Demon King.[n]"
   },
   {
    "id": "00126f",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": ""
+   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "0012ab",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "まぁ、任せておいて。[n]",
-   "en": ""
+   "en": "Just leave it to me.[n]"
   },
   {
    "id": "0012d7",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "その代わり、この戦いが終わったら[n]わたしに付き合ってよね。[n]",
-   "en": ""
+   "en": "In return, when this battle is over, you're to[n]keep me company, is that clear?[n]"
   },
   {
    "id": "001328",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "こっちはまだまだ、見たことのない[n]スィーツでいっぱいだもん。[n]",
-   "en": ""
+   "en": "This city is still full of sweets I've never even[n]laid eyes on![n]"
   },
   {
    "id": "00137b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "約束ね、約束。[n]",
-   "en": ""
+   "en": "It's a promise, okay? A promise![n]"
   },
   {
    "id": "0013a1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "そうね・・・悪かったと思っているわ。[n]",
-   "en": ""
+   "en": "Yes... I do feel I've done you wrong.[n]"
   },
   {
    "id": "0013dd",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あなたを巻き込むことになってしまった[n]ようだもんね。[n]",
-   "en": ""
+   "en": "It seems we ended up dragging you into all of[n]this.[n]"
   },
   {
    "id": "001428",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "大丈夫よ、安心して。[n]",
-   "en": ""
+   "en": "It's all right. Set your mind at ease.[n]"
   },
   {
    "id": "001454",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "約束するわ。[n]",
-   "en": ""
+   "en": "I promise you.[n]"
   },
   {
    "id": "001478",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あんな鬼王なんかに、あなたを渡しは[n]しない。[n]",
-   "en": ""
+   "en": "I will not hand you over to the likes of that[n]Demon King.[n]"
   },
   {
    "id": "0014bb",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": ""
+   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "0014f7",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だから、もう少しだけ一緒に[n]戦って頂戴。[n]",
-   "en": ""
+   "en": "So please, fight alongside us just a little[n]longer.[n]"
   },
   {
    "id": "001536",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お願いよ。[n]",
-   "en": ""
+   "en": "I'm asking you.[n]"
   },
   {
    "id": "001558",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "迷っているのね。[n]",
-   "en": ""
+   "en": "You're not sure, are you?[n]"
   },
   {
    "id": "001580",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "無理はないわ、命をかけて戦う価値の[n]あるものなんて、そうはないものね。[n]",
-   "en": ""
+   "en": "I don't blame you. There are few things in[n]this world worth risking your life to fight for.[n]"
   },
   {
    "id": "0015dd",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "でも、覚えておいて。[n]",
-   "en": ""
+   "en": "But do remember this.[n]"
   },
   {
    "id": "001609",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "それは、見つかりにくいけどね[n]手の届かない場所にあるわけじゃない。[n]",
-   "en": ""
+   "en": "It may be hard to find, but it isn't somewhere[n]out of your reach.[n]"
   },
   {
    "id": "001662",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "すぐ近くにあるからこそ、[n]見えないものもあるってこと。[n]",
-   "en": ""
+   "en": "Some things you cannot see precisely because[n]they are so close to you.[n]"
   },
   {
    "id": "0016af",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "安心して。[n]",
-   "en": ""
+   "en": "Set your mind at ease.[n]"
   },
   {
    "id": "0016d1",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "約束するわ。[n]",
-   "en": ""
+   "en": "I promise you.[n]"
   },
   {
    "id": "0016f5",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あんな鬼王なんかに、あなたを渡しは[n]しない。[n]",
-   "en": ""
+   "en": "I will not hand you over to the likes of that[n]Demon King.[n]"
   },
   {
    "id": "001738",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照館高校執行部総代の名にかけてね。[n]",
-   "en": ""
+   "en": "On my name as President of the Executive[n]Committee of Tenshoukan High School.[n]"
   },
   {
    "id": "001774",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "だから、もう少しだけ一緒に[n]戦って頂戴。[n]",
-   "en": ""
+   "en": "So please, fight alongside us just a little[n]longer.[n]"
   },
   {
    "id": "0017b3",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "お願いよ。[n]",
-   "en": ""
+   "en": "I'm asking you.[n]"
   }
  ]
 }

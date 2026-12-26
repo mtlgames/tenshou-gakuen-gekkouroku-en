@@ -6,63 +6,63 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ふーん。中も天魔でいっぱいとは、[n]いったいどこから集まってきたんだ？[n]",
-   "en": ""
+   "en": "Hmmm. Tenma wall to wall in here too.[n]Where the heck did they all come from?[n]"
   },
   {
    "id": "000075",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "くっ、ビビらそうたってそうは[n]いかねぇよ。[n]",
-   "en": ""
+   "en": "Ngh... If you're tryin' to spook me, it ain't[n]gonna work![n]"
   },
   {
    "id": "0000b6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょっと、寒気がするわね。[n]",
-   "en": ""
+   "en": "This place gives me the chills.[n]"
   },
   {
    "id": "0000e8",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "間に合ったようだな。[n]",
-   "en": ""
+   "en": "Looks like we made it in time.[n]"
   },
   {
    "id": "000114",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そっちは任せたぞ。[n]",
-   "en": ""
+   "en": "That side's all yours.[n]"
   },
   {
    "id": "00013e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "くそっ、戦いがはじまってる。[n]",
-   "en": ""
+   "en": "Damn. The fight's already started.[n]"
   },
   {
    "id": "000172",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "遅いぞ！そっちは任せた。[n]",
-   "en": ""
+   "en": "You're late! That side's all yours.[n]"
   },
   {
    "id": "0001a2",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ふぅ、これで終わりか？[n]",
-   "en": ""
+   "en": "Whew. Is that the last of them?[n]"
   },
   {
    "id": "0001d0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そのようですね。[n]",
-   "en": ""
+   "en": "So it would seem.[n]"
   },
   {
    "id": "0001f8",
@@ -76,7 +76,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あいつは！？[n]",
-   "en": ""
+   "en": "Who the heck is that!?[n]"
   }
  ]
 }

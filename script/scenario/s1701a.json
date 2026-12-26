@@ -6,144 +6,144 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あれ、[c:610f00]。[n]休憩はいいの？[n]",
-   "en": ""
+   "en": "Oh, [c:610f00]. Shouldn't you be[n]taking a break?[n]"
   },
   {
    "id": "00004f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしは平気だよ。[n]",
-   "en": ""
+   "en": "Me? I'm fine.[n]"
   },
   {
    "id": "000079",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ＳＧコースのみんなに比べたら、[n]このくらいなんでもない。[n]",
-   "en": ""
+   "en": "Compared to what all of you in the SG course[n]are doing, this is nothing.[n]"
   },
   {
    "id": "0000c8",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "聞きたいことは山ほどあるけど、[n]いまはやめておく。[n]",
-   "en": ""
+   "en": "I've got a mountain of questions, you know.[n]But I'll leave them for now.[n]"
   },
   {
    "id": "000111",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "それより、眠ったままのみんなの[n]様子をみてるよ。[n]",
-   "en": ""
+   "en": "I'd rather keep an eye on everyone who's still[n]asleep.[n]"
   },
   {
    "id": "000158",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・がんばろうね、[c:610f00]。[n]みんな無事で戻ろうね。[n]",
-   "en": ""
+   "en": "...Let's do our best, [c:610f00].[n]Let's all get home safe.[n]"
   },
   {
    "id": "0001a1",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "ちゃんと食べて、休憩もとってね。[n]うん、じゃあね。[n]",
-   "en": ""
+   "en": "Make sure you eat, and take your breaks too,[n]okay? Mm-hmm. See you later.[n]"
   },
   {
    "id": "0001ea",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あの・・[c:610f00]、[n]これ。[n]",
-   "en": ""
+   "en": "Um... [c:610f00], here.[n]"
   },
   {
    "id": "000219",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・あなたのために作ったの。[n]気持ち、入れてあるから。[n]",
-   "en": ""
+   "en": "...I made it for you. I put my feelings into it.[n]"
   },
   {
    "id": "000266",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・持っててくれるとうれしい。[n]",
-   "en": ""
+   "en": "...I'd be happy if you kept it with you.[n]"
   },
   {
    "id": "00029c",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『由紀のお守り』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained Yuki's Amulet.[n]"
   },
   {
    "id": "0002d2",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "・・がんばろうね。[n]みんなで、無事に戻ろうね。[n]",
-   "en": ""
+   "en": "...Let's do our best. Let's get home safe, all of[n]us together.[n]"
   },
   {
    "id": "000889",
    "kind": "dlg",
    "jp": "『由紀のお守り』を装備した。[n]",
-   "en": ""
+   "en": "Equipped Yuki's Amulet.[n]"
   },
   {
    "id": "0008d1",
    "kind": "dlg",
    "jp": "『レザーウォレト』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Leather Wallet.[n]"
   },
   {
    "id": "00093e",
    "kind": "dlg",
    "jp": "『兎のチャーム』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Rabbit Charm.[n]"
   },
   {
    "id": "000986",
    "kind": "dlg",
    "jp": "『光のお守り』を装備した。[n]",
-   "en": ""
+   "en": "Equipped Hikaru's Amulet.[n]"
   },
   {
    "id": "0009e7",
    "kind": "dlg",
    "jp": "『猫のストラップ』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Cat Phone Strap.[n]"
   },
   {
    "id": "000a4c",
    "kind": "dlg",
    "jp": "『ＰＴドッグタグ』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Platinum Dog Tag.[n]"
   },
   {
    "id": "000ab1",
    "kind": "dlg",
    "jp": "『ピーチトワレ』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Peach Perfume.[n]"
   },
   {
    "id": "000b14",
    "kind": "dlg",
    "jp": "『銀の懐中時計』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Silver Pocket Watch.[n]"
   },
   {
    "id": "000b77",
    "kind": "dlg",
    "jp": "『バインドリング』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Bind Ring.[n]"
   },
   {
    "id": "000bdc",
    "kind": "dlg",
    "jp": "『タトゥーシール』を装備した。[n]",
-   "en": ""
+   "en": "Equipped the Tattoo Sticker.[n]"
   },
   {
    "id": "000c47",

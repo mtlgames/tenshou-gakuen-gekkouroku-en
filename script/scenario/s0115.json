@@ -321,7 +321,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "この由紀さんは、ダマされないけどねー[n]",
-   "en": "Not this Yuki-san, though. She can't be[n]fooled![n]"
+   "en": "You won't fool this Yuki-san, thooough![n]"
   },
   {
    "id": "000ba2",
@@ -342,7 +342,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "友達まだまだ少ないから[n]友達になってくれると、うれしいな。[n]",
-   "en": "so I still don't have that many friends. I'd be[n]happy if you'd be one.[n]"
+   "en": "so I still don't have that many friends. I'd love[n]it if you'd be my friend.[n]"
   },
   {
    "id": "000c77",
@@ -587,7 +587,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "だいたい、もう一年以上通っている校舎[n]の中で迷うか？[n]",
-   "en": "Besides, who gets lost in a school building he[n]has been attending for over a year?[n]"
+   "en": "Besides, who gets lost in a school he has been[n]attending for over a year?[n]"
   },
   {
    "id": "001549",
@@ -601,7 +601,7 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うんうん。いいかも。[n]雰囲気で言うと・・・[n]",
-   "en": "Mm-hmm, I like it. Going by the feel of you...[n]"
+   "en": "Mm-hmm, I like it. If I go by the impression I[n]get...[n]"
   },
   {
    "id": "0015d3",
@@ -622,7 +622,7 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんでだよー[n]",
-   "en": "How come!?[n]"
+   "en": "How cooome!?[n]"
   },
   {
    "id": "00167a",
@@ -797,7 +797,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "戦力が足りなくて困っているんだ。[n]他のメンバーと同様に、[n]",
-   "en": "We're hurting for manpower here. Same as[n]the other members,[n]"
+   "en": "We're hurting for manpower here. You get[n]the same deal as everybody else:[n]"
   },
   {
    "id": "001cf5",
@@ -818,7 +818,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "死なない程度には、加減するから[n]ノープロブレムだ。[n]",
-   "en": "I go easy enough that it won't kill you, so no[n]problem.[n]"
+   "en": "I'll go easy enough to keep you alive, so no[n]problem.[n]"
   },
   {
    "id": "001db3",
@@ -937,7 +937,7 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "時には『ミッション』で[n]呼び出されることもある。[n]",
-   "en": "But sometimes you'll get called out on a[n]\"mission\".[n]"
+   "en": "But sometimes you'll get called out on a[n]'mission'.[n]"
   },
   {
    "id": "0022be",
@@ -951,7 +951,7 @@
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『通信端末』を受け取った。[n]",
-   "en": "Received the Communicator.[n]"
+   "en": "Obtained the Communicator.[n]"
   },
   {
    "id": "002337",
@@ -1042,7 +1042,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これからか？[n]はぁー、体力だけはケタちがいだな。[n]",
-   "en": "At this hour? Haah... In stamina, if nothing[n]else, you are in a class of your own.[n]"
+   "en": "Starting now? Haah... In stamina, if nothing[n]else, you are in a class of your own.[n]"
   },
   {
    "id": "0026a4",
@@ -1070,7 +1070,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕も図書館によっていくよ。[n]それじゃあ、また明日な[c:610200]。[n]",
-   "en": "I shall be stopping by the library as well.[n]Until tomorrow, then, [c:610200].[n]"
+   "en": "I have a stop to make at the library myself.[n]Until tomorrow, then, [c:610200].[n]"
   },
   {
    "id": "0027bf",
@@ -1177,7 +1177,7 @@
    "id": "00401e",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": "Off Campus - Dusk"
+   "en": "Town - Evening"
   }
  ]
 }

@@ -6,105 +6,105 @@
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら[c:610500]、[n]こんにちは。早かったのね。[n]",
-   "en": ""
+   "en": "Oh my, [c:610500], hello there.[n]You're back early.[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、わたしはこれからお風呂でも[n]入ろうかと思って。[n]",
-   "en": ""
+   "en": "Yes, I was just thinking I might get in the[n]bath.[n]"
   },
   {
    "id": "0000a4",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうだ、[c:610500]、[n]わたしと一緒にお風呂に入る？[n]",
-   "en": ""
+   "en": "I know! [c:610500], would you like[n]to get in the bath with me?[n]"
   },
   {
    "id": "0000e9",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "人に見つかる心配はしなくていいわ。[n]いまなら誰もいないから。[n]",
-   "en": ""
+   "en": "You needn't worry about being seen. There's[n]nobody else here right now.[n]"
   },
   {
    "id": "00013a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わぁ、よかった。[n]助かるわ。[n]",
-   "en": ""
+   "en": "Oh, wonderful! That's such a help.[n]"
   },
   {
    "id": "00016d",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ、今日はわたしが[n]お風呂の掃除当番なの。[n]",
-   "en": ""
+   "en": "Yes, you see, it's my turn to clean the bath[n]today.[n]"
   },
   {
    "id": "0001b0",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "一緒にすみずみまで掃除しましょうね。[n]",
-   "en": ""
+   "en": "Let's scrub every last nook and cranny[n]together, shall we?[n]"
   },
   {
    "id": "0001ec",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "え？なに？[n]他になにを期待していたの？[n]",
-   "en": ""
+   "en": "Hm? What is it? Were you hoping for[n]something else?[n]"
   },
   {
    "id": "000229",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "ふふ、変な子ねえ。[n]じゃ、一緒にがんばりましょう。[n]",
-   "en": ""
+   "en": "Fufu, what a funny boy you are. Come on, let's[n]get to work together.[n]"
   },
   {
    "id": "000272",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "お疲れさま。[n]おかげできれいになったわ。[n]",
-   "en": ""
+   "en": "Good work. It's all nice and clean, thanks to[n]you.[n]"
   },
   {
    "id": "0002b1",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "よかったら、また手伝ってね。[n]",
-   "en": ""
+   "en": "Do help me again sometime, if you like.[n]"
   },
   {
    "id": "0002e5",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "え？もうイヤだ？[n]そんなこと言わずに、ね？[n]",
-   "en": ""
+   "en": "Hm? Never again? Oh, don't be like that.[n]Please?[n]"
   },
   {
    "id": "000326",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "まあ、残念だわ・・・[n]でもわかった。[n]",
-   "en": ""
+   "en": "My, what a pity... But I understand.[n]"
   },
   {
    "id": "000361",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "一人寂しくお風呂に入るわ・・[n]",
-   "en": ""
+   "en": "I'll just get in the bath all by my lonesome...[n]"
   },
   {
    "id": "000395",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あーあ・・一緒に入れたら、[n]たくさん洗ってあげたのに・・[n]",
-   "en": ""
+   "en": "Ahh, me... If only you'd joined me, I would[n]have given you such a good scrubbing...[n]"
   },
   {
    "id": "0003fd",
@@ -116,13 +116,13 @@
    "id": "0004d7",
    "kind": "choice",
    "jp": "入ります。",
-   "en": ""
+   "en": "I'll join you."
   },
   {
    "id": "0004e7",
    "kind": "choice",
    "jp": "それは出来ません。",
-   "en": ""
+   "en": "I couldn't possibly."
   }
  ]
 }

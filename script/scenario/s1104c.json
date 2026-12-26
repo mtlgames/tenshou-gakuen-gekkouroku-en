@@ -6,161 +6,161 @@
    "kind": "dlg",
    "speaker": "rin",
    "jp": "うん？[n]きみらは・・・[n]",
-   "en": ""
+   "en": "Hm? You are...[n]"
   },
   {
    "id": "000047",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あら、なによあんた達。[n]つけてきたの？[n]",
-   "en": ""
+   "en": "Oh, what's this? Did you guys follow us here?[n]"
   },
   {
    "id": "000084",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わ、こんにちは。[n]",
-   "en": ""
+   "en": "Oh, hello![n]"
   },
   {
    "id": "0000ac",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "偶然です、偶然。[n]学祭の買い出しの帰りで・・[n]",
-   "en": ""
+   "en": "It's a coincidence, just a coincidence. We[n]were out shopping for the school festival...[n]"
   },
   {
    "id": "0000ef",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "楽しげだな。[n]",
-   "en": ""
+   "en": "Sounds like fun.[n]"
   },
   {
    "id": "000113",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "おれらが生徒だった頃は、[n]学祭なんか無かったぜ。[n]",
-   "en": ""
+   "en": "Back when we were students, there was no[n]such thing as a school festival.[n]"
   },
   {
    "id": "00015a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイら、[n]まともな高校時代を失っとるからな。[n]",
-   "en": ""
+   "en": "We all missed out on a proper high school[n]life, ya see.[n]"
   },
   {
    "id": "00019d",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "いま必死に取り戻しとるところや。[n]",
-   "en": ""
+   "en": "Now we're workin' like crazy to make up for[n]it.[n]"
   },
   {
    "id": "0001d5",
    "kind": "dlg",
    "speaker": "him",
    "jp": "んなこと言って、[n]あんた充分、楽しんでたでしょうが。[n]",
-   "en": ""
+   "en": "Oh, come off it. You had plenty of fun back[n]then.[n]"
   },
   {
    "id": "000220",
    "kind": "dlg",
    "speaker": "him",
    "jp": "まあいいわ。[n]わたし達はこれからここでごはんなの。[n]",
-   "en": ""
+   "en": "Well, never mind. We're about to have dinner[n]here.[n]"
   },
   {
    "id": "000269",
    "kind": "dlg",
    "speaker": "him",
    "jp": "[c:611400]たちも、[n]部活終わったらさっさと帰りなさい。[n]",
-   "en": ""
+   "en": "[c:611400], you guys go straight[n]home too once your club's done, got it?[n]"
   },
   {
    "id": "0002af",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お邪魔してしまってすみません。[n]すぐ戻ります。[n]",
-   "en": ""
+   "en": "We're sorry for bothering you. We'll head[n]right back.[n]"
   },
   {
    "id": "0002f4",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイは一緒でもええんやけどなあ。[n]",
-   "en": ""
+   "en": "I wouldn't mind ya joinin' us, y'know.[n]"
   },
   {
    "id": "00032c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "じゃあな、[c:610700]。[n]また明日、ＶＴルームで。[n]",
-   "en": ""
+   "en": "See you, [c:610700]. Tomorrow, in[n]the VT Room.[n]"
   },
   {
    "id": "00036f",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ん？なんや[c:611300]。[n]まだなんかあんのんか？[n]",
-   "en": ""
+   "en": "Hm? What is it, [c:611300]?[n]Somethin' else on your mind?[n]"
   },
   {
    "id": "0003b0",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "・・・なに？[n]",
-   "en": ""
+   "en": "...What?[n]"
   },
   {
    "id": "0003d4",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "学長に食事をおごってもらう[n]約束をした？[n]",
-   "en": ""
+   "en": "The headmistress promised to treat you to a[n]meal?[n]"
   },
   {
    "id": "000413",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はぁ？[n]なに言ってんの、あんた。[n]",
-   "en": ""
+   "en": "Huh? What are you talking about?[n]"
   },
   {
    "id": "00044a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わたし、そんな約束・・・・[n]",
-   "en": ""
+   "en": "I never promised any such...[n]"
   },
   {
    "id": "00047c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あ・・・・・・[n]",
-   "en": ""
+   "en": "Oh......[n]"
   },
   {
    "id": "0004a2",
    "kind": "dlg",
    "speaker": "him",
    "jp": "大変なのはあんた達だけじゃないの。[n]わかってるでしょ？[n]",
-   "en": ""
+   "en": "You guys aren't the only ones having a hard[n]time. You know that, right?[n]"
   },
   {
    "id": "0004ef",
    "kind": "dlg",
    "speaker": "him",
    "jp": "わかってるならさっさと戻る！[n]",
-   "en": ""
+   "en": "If you know that, then get back there, on the[n]double![n]"
   },
   {
    "id": "000523",
    "kind": "dlg",
    "speaker": "him",
    "jp": "はいはい、わかったわかった、[n]たまにはごはんでもおごるからさ。[n]",
-   "en": ""
+   "en": "Okay, okay, I get it, I get it. I'll treat you to a[n]meal once in a while.[n]"
   },
   {
    "id": "000578",
@@ -188,259 +188,259 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・そういえば約束したわ・・・[n]",
-   "en": ""
+   "en": "...Now that you mention it, I did promise...[n]"
   },
   {
    "id": "000637",
    "kind": "dlg",
    "speaker": "him",
    "jp": "でもそれ、[n]だいぶ前のことでしょ？[n]",
-   "en": ""
+   "en": "But wasn't that ages ago?[n]"
   },
   {
    "id": "000670",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あんた、[n]よく覚えてたわね・・[n]",
-   "en": ""
+   "en": "I'm amazed you even remembered...[n]"
   },
   {
    "id": "0006a5",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "姫宮の負けだな。[n]生徒との約束は守るべきだ。[n]",
-   "en": ""
+   "en": "You lose, Himemiya. A promise to a student[n]ought to be kept.[n]"
   },
   {
    "id": "0006e8",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あー、はいはい、[n]わかったわかった。[n]",
-   "en": ""
+   "en": "Yeah, yeah, okay, I get it, I get it.[n]"
   },
   {
    "id": "000723",
    "kind": "dlg",
    "speaker": "him",
    "jp": "・・ったく、[n]しょうがないなぁ。[n]",
-   "en": ""
+   "en": "...Sheesh, what am I going to do with you?[n]"
   },
   {
    "id": "00075a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "じゃ、ついてきなさい。[n]",
-   "en": ""
+   "en": "All right, come along.[n]"
   },
   {
    "id": "000788",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、ほんとにいいんですか？[n]",
-   "en": ""
+   "en": "Huh? Is it really okay?[n]"
   },
   {
    "id": "0007ba",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ええよ、ええよ。[n]食事は大勢のが楽しいやろ。[n]",
-   "en": ""
+   "en": "Sure, sure. The more folks at the table, the[n]more fun it is.[n]"
   },
   {
    "id": "0007fd",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "うれしいです！[n]",
-   "en": ""
+   "en": "That makes me so happy![n]"
   },
   {
    "id": "000823",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "バイキング、好きやねん。[n]これ考えたヤツ、天才やで。[n]",
-   "en": ""
+   "en": "I do love me a buffet. Whoever came up with[n]this is a genius.[n]"
   },
   {
    "id": "00086e",
    "kind": "dlg",
    "speaker": "him",
    "jp": "だからって取りすぎ！！[n]",
-   "en": ""
+   "en": "That doesn't mean you can pile it up like[n]that!![n]"
   },
   {
    "id": "00089c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "恥ずかしいからそういうこと[n]やめなさい！[n]",
-   "en": ""
+   "en": "You're embarrassing me, so cut that out![n]"
   },
   {
    "id": "0008db",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんや、こんなん基本やないかい。[n]",
-   "en": ""
+   "en": "Whaddaya mean? This here's just the basics.[n]"
   },
   {
    "id": "000913",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "食い放題なら食わな損やで。[n]なあ凛ちゃん？[n]",
-   "en": ""
+   "en": "When it's all-you-can-eat, ya lose out if ya[n]don't eat. Ain't that right, Rin-chan?[n]"
   },
   {
    "id": "000954",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "知らん。[n]が、とりあえず美味いな。[n]",
-   "en": ""
+   "en": "I wouldn't know. It is good, however, I will[n]say that.[n]"
   },
   {
    "id": "00098d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なぁ凛、そのシチュー、[n]何杯目だ？[n]",
-   "en": ""
+   "en": "Hey, Rin, how many bowls of that stew does[n]that make?[n]"
   },
   {
    "id": "0009c6",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "う、うるさい。[n]腹が減ってはなんとやらだ。[n]",
-   "en": ""
+   "en": "Q-Quiet. An army marches on its... whatever[n]it is.[n]"
   },
   {
    "id": "000a07",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "おいしいです、とっても。[n]ね、[c:610f00]？[n]",
-   "en": ""
+   "en": "It's delicious, it really is. Right,[n][c:610f00]?[n]"
   },
   {
    "id": "000a44",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "いやあ、うれしそうやねえ。[n]満面の笑みやで。[n]",
-   "en": ""
+   "en": "Well now, don't he look happy! He's grinnin'[n]from ear to ear.[n]"
   },
   {
    "id": "000a87",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "だよねー[n]",
-   "en": ""
+   "en": "Isn't it?[n]"
   },
   {
    "id": "000aa7",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ものすごく満足してるな。[n]ま、腹いっぱい食っとけ。[n]",
-   "en": ""
+   "en": "That's one satisfied customer. Well, eat till[n]you're stuffed.[n]"
   },
   {
    "id": "000af0",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "いい学長を持ったな。[n]",
-   "en": ""
+   "en": "You have a good headmistress.[n]"
   },
   {
    "id": "000b1c",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なにが気に入らないってのよ、[n]あんた！！[n]",
-   "en": ""
+   "en": "What the heck is your problem!?[n]"
   },
   {
    "id": "000b5b",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なにが気に入らないってのよ、[n]あんた！！[n]",
-   "en": ""
+   "en": "What the heck is your problem!?[n]"
   },
   {
    "id": "000b9a",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なにが気に入らないってのよ、[n]あんた！！[n]",
-   "en": ""
+   "en": "What the heck is your problem!?[n]"
   },
   {
    "id": "000bd9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "なにが気に入らないってのよ、[n]あんた！！[n]",
-   "en": ""
+   "en": "What the heck is your problem!?[n]"
   },
   {
    "id": "000c18",
    "kind": "dlg",
    "speaker": "him",
    "jp": "おごりなんだから、[n]感謝してよね。[n]",
-   "en": ""
+   "en": "It's my treat, so be grateful.[n]"
   },
   {
    "id": "000c51",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それと、他の連中には内緒よ。[n]",
-   "en": ""
+   "en": "And not a word to the others.[n]"
   },
   {
    "id": "000c85",
    "kind": "dlg",
    "speaker": "him",
    "jp": "あいつらにまでたかられたら、[n]こっちの財布が持たないんだから。[n]",
-   "en": ""
+   "en": "If that bunch starts sponging off me too, my[n]wallet won't survive.[n]"
   },
   {
    "id": "000cda",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わかりました、ヒミツにします。[n]ほんと、今日はラッキーでした。[n]",
-   "en": ""
+   "en": "All right, we'll keep it a secret. We really got[n]lucky today![n]"
   },
   {
    "id": "000d2f",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "・・すごいな、[c:610700]。[n]",
-   "en": ""
+   "en": "...You're really something,[n][c:610700].[n]"
   },
   {
    "id": "000d5d",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "学長におごってもらっているのに、[n]まだ気に入らないことでもあるのか。[n]",
-   "en": ""
+   "en": "The headmistress is treating you, and there's[n]still something you don't like?[n]"
   },
   {
    "id": "000db8",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "・最近の子はわからないな。[n]",
-   "en": ""
+   "en": "...I do not understand young people these[n]days.[n]"
   },
   {
    "id": "000dea",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]、[n]ほ、ほら、素直にありがとう、[n]",
-   "en": ""
+   "en": "[c:610f00], c-come on, you have[n]to be nice[n]"
   },
   {
    "id": "000e24",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "って言わなきゃ・・・[n]",
-   "en": ""
+   "en": "and say thank you...[n]"
   },
   {
    "id": "000e50",
    "kind": "dlg",
    "speaker": "him",
    "jp": "二度とおごらないからね！[n]ふん！[n]",
-   "en": ""
+   "en": "I'm never treating you again! Hmph![n]"
   },
   {
    "id": "000ef3",

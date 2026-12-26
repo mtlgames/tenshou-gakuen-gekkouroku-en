@@ -6,210 +6,210 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おぉ、いいところに来たぞ[n]お前ら。[n]",
-   "en": ""
+   "en": "Ohh, you lot have come at just the right time![n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おれとしたことが[n]ものすごく困っていたところだ。[n]",
-   "en": ""
+   "en": "To my shame, I was in a truly terrible bind.[n]"
   },
   {
    "id": "00009a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "？[n]なんかありました？[n]",
-   "en": ""
+   "en": "Huh? Something happen?[n]"
   },
   {
    "id": "0000c7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "カメラのバッテリーが[n]どこかへ消えてしまった。[n]",
-   "en": ""
+   "en": "The camera's battery has vanished without a[n]trace![n]"
   },
   {
    "id": "00010c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "あれがないと撮影ができん。[n]この部屋の中にあると思うが・・[n]",
-   "en": ""
+   "en": "Without it, we cannot shoot. It should be[n]somewhere in this room...[n]"
   },
   {
    "id": "00015d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わかりました。探しましょう、[n][c:610800]。[n]",
-   "en": ""
+   "en": "Understood. Let us look for it,[n][c:610800].[n]"
   },
   {
    "id": "00019a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "お、それだ！[n]でかした[c:611000]。[n]",
-   "en": ""
+   "en": "Ooh, that's it! Well done,[n][c:611000]![n]"
   },
   {
    "id": "0001cf",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "部室、ちょっとは[n]片づけましょうよ。[n]",
-   "en": ""
+   "en": "C'mon, senpai, how about cleaning up the[n]clubroom a little?[n]"
   },
   {
    "id": "00020a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "考えておこう。[n]",
-   "en": ""
+   "en": "I shall consider it.[n]"
   },
   {
    "id": "000230",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おい[c:611000]、[n]これはおれからの礼だ。[n]",
-   "en": ""
+   "en": "Hey, [c:611000], this is a token of[n]my thanks.[n]"
   },
   {
    "id": "00026b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "とっておいてくれ。[n]",
-   "en": ""
+   "en": "Keep it.[n]"
   },
   {
    "id": "000295",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『翡翠の襟章』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Jade Lapel Pin.[n]"
   },
   {
    "id": "0002c9",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "この部屋、もう少し[n]片づけた方がいいと思います。[n]",
-   "en": ""
+   "en": "I think this room should be cleaned up a little[n]more.[n]"
   },
   {
    "id": "000310",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "だから考えておくと[n]言っているだろうが！[n]",
-   "en": ""
+   "en": "I SAID I'd consider it, didn't I!?[n]"
   },
   {
    "id": "00034f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なぜおれの顔を触る？[n]",
-   "en": ""
+   "en": "Why are you touching my face?[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おれの胸板に、[n]きょ、きょ、興味があるか？[n]",
-   "en": ""
+   "en": "A-A-Are you interested in my manly chest?[n]"
   },
   {
    "id": "0003bc",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それほどおれの胸板が好きか？[n]妙なやつだ。[n]",
-   "en": ""
+   "en": "Do you love my chest that much? What a[n]strange fellow.[n]"
   },
   {
    "id": "0003fd",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "[r:6:フゥゥゥゥァ]Ｆｕｕｕｕｈ！[n]",
-   "en": ""
+   "en": "Fuuuuuuuh![n]"
   },
   {
    "id": "000433",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "・・・おいおい、見事な手際だな。[n]まさにピンポイントだ。[n]",
-   "en": ""
+   "en": "...My, my, what masterly technique. Right on[n]the exact spot![n]"
   },
   {
    "id": "000482",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "だが、いまはカメラの[n]バッテリーを探している。[n]",
-   "en": ""
+   "en": "But right now, we are looking for the[n]camera's battery.[n]"
   },
   {
    "id": "0004c7",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おれのポイントを探しても[n]仕方がない。[n]",
-   "en": ""
+   "en": "There's no use searching for MY spots![n]"
   },
   {
    "id": "000504",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "真面目にやってくれ、頼む。[n]",
-   "en": ""
+   "en": "Do this seriously, I beg you.[n]"
   },
   {
    "id": "000536",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "たしかにそこは[n]人生のバッテリーだ。[n]",
-   "en": ""
+   "en": "True, that is indeed the battery of life.[n]"
   },
   {
    "id": "000571",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "だが、いま探しているのは[n]カメラのバッテリー。[n]",
-   "en": ""
+   "en": "But what we're looking for now is the battery[n]of a CAMERA.[n]"
   },
   {
    "id": "0005b6",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "わかったな？[n]では真面目に探してくれ。[n]",
-   "en": ""
+   "en": "Is that clear? Then search seriously.[n]"
   },
   {
    "id": "0005f3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "やはり見つからんか・・[n]",
-   "en": ""
+   "en": "So it's nowhere to be found after all...[n]"
   },
   {
    "id": "000621",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "仕方がない、部費を投入して[n]新しいものを購入しよう。[n]",
-   "en": ""
+   "en": "Then there's nothing for it. We'll sink the[n]club funds into a new one![n]"
   },
   {
    "id": "00066c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "この部、ただでさえ予算少ないのに[n]痛いっすね。[n]",
-   "en": ""
+   "en": "And this club's budget is tiny enough already.[n]Ouch.[n]"
   },
   {
    "id": "0006b1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ふむ・・・[n]少しは片づけるかな、この部屋。[n]",
-   "en": ""
+   "en": "Hmm... Perhaps I'll clean this room up a little.[n]"
   },
   {
    "id": "0006f2",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、わたし、片づけますよ・・[n]",
-   "en": ""
+   "en": "Ah, I will clean it up...[n]"
   },
   {
    "id": "000726",

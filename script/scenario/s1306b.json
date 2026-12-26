@@ -6,77 +6,77 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あれ、[c:600100]くん？[n]ひょっとして買い物？[n]",
-   "en": ""
+   "en": "Huh, [c:600100]-kun? You here to shop,[n]by any chance?[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あのね、あたし、[n]これから出かけなきゃなんないの。[n]",
-   "en": ""
+   "en": "See, the thing is, I've gotta head out in a sec.[n]"
   },
   {
    "id": "0000a2",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うん、例の件で、[n]あたしも駆り出されるんだ。[n]",
-   "en": ""
+   "en": "Yep, it's that whole business. They're[n]dragging me into it too.[n]"
   },
   {
    "id": "0000e5",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "買い物していく？[n]",
-   "en": ""
+   "en": "You wanna buy something?[n]"
   },
   {
    "id": "00010d",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "どうしてもっていうならお店[n]あけるけど。[n]",
-   "en": ""
+   "en": "If you just gotta have it, I'll open up the shop[n]for you.[n]"
   },
   {
    "id": "00014c",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あ、いらっしゃーい。[n]",
-   "en": ""
+   "en": "Oh, hey, welcome![n]"
   },
   {
    "id": "000178",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "でもごめんなさい、[n]いまはもうお店閉めちゃってて・・[n]",
-   "en": ""
+   "en": "Sorry, though. I've already closed up shop for[n]now...[n]"
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "・・・って、あれ？[n]あんた、[c:600100]くん？[n]",
-   "en": ""
+   "en": "...Wait, huh? Are you [c:600100]-kun?[n]"
   },
   {
    "id": "000202",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "うわーー、久しぶりだねー[n]帰ってきてたんだ？[n]",
-   "en": ""
+   "en": "Whoaaa, it's been ages! You were back in[n]town?[n]"
   },
   {
    "id": "000245",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "なによ、全然あたしのとこに[n]来ないで。[n]",
-   "en": ""
+   "en": "What's the big idea, huh? You never even[n]came to see me![n]"
   },
   {
    "id": "000282",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "戻ったなら、ここに最初に顔出さないと。[n]",
-   "en": ""
+   "en": "If you're back, this is the first place you've[n]gotta show your face![n]"
   },
   {
    "id": "0002c0",
@@ -146,76 +146,76 @@
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "でもごめん、例の件で[n]あたしも駆り出されててさ、[n]",
-   "en": ""
+   "en": "Sorry, though. They're dragging me into that[n]whole business too,[n]"
   },
   {
    "id": "000515",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "お店、もう閉めちゃったよ。[n]",
-   "en": ""
+   "en": "so I've already closed up shop.[n]"
   },
   {
    "id": "000547",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "買い物していく？[n]",
-   "en": ""
+   "en": "You wanna buy something?[n]"
   },
   {
    "id": "00056f",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "どうしてもっていうならお店[n]あけるけど。[n]",
-   "en": ""
+   "en": "If you just gotta have it, I'll open up the shop[n]for you.[n]"
   },
   {
    "id": "0005ae",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "おっけー[n]じゃ、お店あけるね。[n]",
-   "en": ""
+   "en": "Okey-doke! I'll open up the shop, then.[n]"
   },
   {
    "id": "0005e3",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "さて、こうしちゃいられないんだ。[n]急いで出なきゃ。[n]",
-   "en": ""
+   "en": "All right, no time to stand around! I've gotta[n]get going, quick.[n]"
   },
   {
    "id": "00062c",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "そんじゃあね、[c:600100]くん、[n]今日はお互い頑張ろう。[n]",
-   "en": ""
+   "en": "See ya, [c:600100]-kun! Let's both give it[n]our best today![n]"
   },
   {
    "id": "000675",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あ、そう？[n]ほんとに大丈夫？[n]",
-   "en": ""
+   "en": "Oh yeah? You sure you'll be okay?[n]"
   },
   {
    "id": "0006a8",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "よし、それじゃあ、[n]わたしは行くよ。[n]",
-   "en": ""
+   "en": "All right, then I'm off![n]"
   },
   {
    "id": "0006e3",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "今日はお互い、がんばろうね。[n]",
-   "en": ""
+   "en": "Let's both give it our best today, okay?[n]"
   },
   {
    "id": "00075e",
    "kind": "place",
    "jp": "菊宮堂前",
-   "en": ""
+   "en": "Outside Kikumiya-dou"
   },
   {
    "id": "00083d",
@@ -245,13 +245,13 @@
    "id": "000960",
    "kind": "choice",
    "jp": "買い物する。",
-   "en": ""
+   "en": "I'll buy something."
   },
   {
    "id": "000972",
    "kind": "choice",
    "jp": "やめておく。",
-   "en": ""
+   "en": "I'll pass."
   }
  ]
 }

@@ -6,49 +6,49 @@
    "kind": "dlg",
    "speaker": "ten",
    "jp": "イ・・・イタイ・・・・イタ・・・[n]",
-   "en": ""
+   "en": "H... Hurts... It hurts...[n]"
   },
   {
    "id": "000052",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "わかったか、[c:610400]。[n]",
-   "en": ""
+   "en": "Now do you get it, [c:610400]?[n]"
   },
   {
    "id": "00007e",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれたちの戦いは、[n]そんな甘いもんじゃない。[n]",
-   "en": ""
+   "en": "This fight of ours isn't that soft.[n]"
   },
   {
    "id": "0000c1",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "天魔を逃せば、どこかで誰かが襲われる。[n]やつらは、人に害なすだけの存在だ。[n]",
-   "en": ""
+   "en": "Let a tenma go and someone, somewhere,[n]gets attacked. All they do is bring people[n]harm.[n]"
   },
   {
    "id": "000122",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それを叩きつぶす。[n]",
-   "en": ""
+   "en": "So we crush them.[n]"
   },
   {
    "id": "00014c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "それが、月詠の・・・おれのやり方だ。[n]",
-   "en": ""
+   "en": "That's Tsukuyomi's way... My way.[n]"
   },
   {
    "id": "000188",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "昴生・・・・・[n]",
-   "en": ""
+   "en": "Kousei...[n]"
   }
  ]
 }

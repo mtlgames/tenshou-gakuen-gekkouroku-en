@@ -6,217 +6,217 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ちょうど良かった。[n]深山木さん、交代ですよ。[n]",
-   "en": ""
+   "en": "Oh, good timing. Miyamagi-san, it's time to[n]switch.[n]"
   },
   {
    "id": "000262",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、若林教官。[n]ホントに？やったー！[n]",
-   "en": ""
+   "en": "Oh, Instructor Wakabayashi! For real? Yaaay![n]"
   },
   {
    "id": "00029d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "えぇ、嘘じゃありません。[n]どうぞ。[n]",
-   "en": ""
+   "en": "Yes, for real. After you.[n]"
   },
   {
    "id": "0002d6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "はーい！[n]",
-   "en": ""
+   "en": "Okaaay![n]"
   },
   {
    "id": "0002f6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "じゃーがんばってねー[n][c:610600]、若林教官！[n]",
-   "en": ""
+   "en": "Good luck, thennn! [c:610600],[n]Instructor Wakabayashi![n]"
   },
   {
    "id": "000335",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "元気で良い子ですね。[n]",
-   "en": ""
+   "en": "She's a good girl. So full of energy.[n]"
   },
   {
    "id": "000361",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]も、月詠の皆さんと[n]仲良くやっているようですね。[n]",
-   "en": ""
+   "en": "You seem to be getting along well with[n]everyone at Tsukuyomi too,[n][c:610c00].[n]"
   },
   {
    "id": "0003ab",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "最初のうちは、不安とかはありません[n]でしたか？[n]",
-   "en": ""
+   "en": "Um, weren't you anxious at first?[n]"
   },
   {
    "id": "0003f0",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あぁ、そういえば幼なじみの結崎くんが[n]いるんでしたね。[n]",
-   "en": ""
+   "en": "Ah, that's right. Your childhood friend[n]Yuuzaki-kun was here.[n]"
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それなら、大丈夫だったのでしょう。[n]",
-   "en": ""
+   "en": "Then I suppose you were all right.[n]"
   },
   {
    "id": "000477",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "僕は少し心配してましたが[n]ムダに終わって良かった。[n]",
-   "en": ""
+   "en": "I was a little worried about you. I'm glad it[n]turned out to be for nothing.[n]"
   },
   {
    "id": "0004c0",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "では、今はどうですか？[n]",
-   "en": ""
+   "en": "So, um, how are you now?[n]"
   },
   {
    "id": "0004ee",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]が験力を発現したように[n]僕のときも、それは突然でした。[n]",
-   "en": ""
+   "en": "Your gen power awakened without warning,[n][c:610c00]. It was just as sudden[n]in my case.[n]"
   },
   {
    "id": "00053e",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そして、その力をかつての執行部で[n]戦いのために使ってきました。[n]",
-   "en": ""
+   "en": "And I went on to use that power to fight, in[n]the Committee of those days.[n]"
   },
   {
    "id": "000593",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ですが、僕はいつも不安だったんです。[n]",
-   "en": ""
+   "en": "But I was always anxious, you know.[n]"
   },
   {
    "id": "0005cf",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "天魔との戦いは時に命のやり取りにも[n]なります。[n]",
-   "en": ""
+   "en": "A battle with tenma can become a matter of[n]life and death.[n]"
   },
   {
    "id": "000614",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "プロである鎮守人であっても、[n]命を落とすことは少なくない。[n]",
-   "en": ""
+   "en": "Even among the shizumori, who are[n]professionals, it isn't rare for someone to lose[n]their life.[n]"
   },
   {
    "id": "000665",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そんな戦いの場に自分がいることの[n]違和感をいつも感じていました。[n]",
-   "en": ""
+   "en": "I always felt out of place, being somewhere[n]like that.[n]"
   },
   {
    "id": "0006bc",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "きみも、そうなんじゃないかと思って[n]いるんです。[n]",
-   "en": ""
+   "en": "And I've been wondering if it might be the[n]same for you.[n]"
   },
   {
    "id": "000703",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ちがいますか？[n]",
-   "en": ""
+   "en": "Am I wrong?[n]"
   },
   {
    "id": "000729",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "え、えっと・・・[n]",
-   "en": ""
+   "en": "Er, um...[n]"
   },
   {
    "id": "000751",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "僕には、もう心に決めた人がいるから[n]きみの気持ちには応えられない。[n]",
-   "en": ""
+   "en": "My heart already belongs to someone, so I[n]can't return your feelings.[n]"
   },
   {
    "id": "0007aa",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "すみません。[n]",
-   "en": ""
+   "en": "I'm sorry.[n]"
   },
   {
    "id": "0007ce",
@@ -230,133 +230,133 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "冗談・・・だよね？[n]",
-   "en": ""
+   "en": "That was... a joke, right?[n]"
   },
   {
    "id": "000828",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "やはり、そうでしたか。[n]",
-   "en": ""
+   "en": "So it is the same for you.[n]"
   },
   {
    "id": "000856",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "でも、僕は思うんですよ。[n]",
-   "en": ""
+   "en": "But you know, here's what I think.[n]"
   },
   {
    "id": "000886",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そういう気持ちは大切にして良いんじゃ[n]ないかって。[n]",
-   "en": ""
+   "en": "Maybe it's all right to hold on to that feeling.[n]"
   },
   {
    "id": "0008cf",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "僕達、験力を持った人間は[n]天魔と戦う義務があると思います。[n]",
-   "en": ""
+   "en": "I believe those of us who have gen power also[n]have a duty to fight tenma.[n]"
   },
   {
    "id": "000920",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それが可能な人間はあまりに少ない、[n]だから僕達がやらねばならない。[n]",
-   "en": ""
+   "en": "There are far too few people who can do it, so[n]it has to be us.[n]"
   },
   {
    "id": "000979",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうでなければ、多くの人たちの命が[n]おびやかされる。[n]",
-   "en": ""
+   "en": "Otherwise, the lives of a great many people[n]would be in danger.[n]"
   },
   {
    "id": "0009c4",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それを見過ごすことは許されない。[n]",
-   "en": ""
+   "en": "We can't be allowed to look the other way.[n]"
   },
   {
    "id": "0009fc",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "だからといって戦いに疑問を抱き[n]続けることも、悪いことじゃない。[n]",
-   "en": ""
+   "en": "But that doesn't make it wrong to go on[n]having doubts about fighting.[n]"
   },
   {
    "id": "000a53",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "戦いの場に身を置き、[n]これが完全な善ではないと知りながら、[n]",
-   "en": ""
+   "en": "To stand on the battlefield, knowing that this[n]isn't something purely good...[n]"
   },
   {
    "id": "000aa4",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "それでも戦う。[n]",
-   "en": ""
+   "en": "...and to fight all the same.[n]"
   },
   {
    "id": "000aca",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "理不尽ですが、そこに意味はあると…[n]",
-   "en": ""
+   "en": "It's unreasonable. But there is a meaning in[n]it...[n]"
   },
   {
    "id": "000b04",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そう思うようになったんですよ。[n]",
-   "en": ""
+   "en": "That's how I've come to see it.[n]"
   },
   {
    "id": "000b3a",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "最近のことなんですけどね。[n]",
-   "en": ""
+   "en": "Only recently, mind you. Ha ha...[n]"
   },
   {
    "id": "000b6c",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうですか。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "000b90",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "[c:610c00]は強いんでしょうね。[n]",
-   "en": ""
+   "en": "You must be strong, [c:610c00].[n]"
   },
   {
    "id": "000bbf",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "戦いの場に身をおいて、それでも[n]自分を失わぬ強さを持っている。[n]",
-   "en": ""
+   "en": "Even on the battlefield, you have the strength[n]not to lose yourself.[n]"
   },
   {
    "id": "000c14",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "でも、気をつけてください。[n]",
-   "en": ""
+   "en": "But please be careful.[n]"
   },
   {
    "id": "000c46",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "迷いを持たないことは強さですが、[n]時には、それゆえに[r:1:もろ]脆くもなります。[n]",
-   "en": ""
+   "en": "Having no doubts is a strength, but there are[n]times when it also makes you fragile.[n]"
   }
  ]
 }

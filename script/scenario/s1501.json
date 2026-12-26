@@ -6,217 +6,217 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うーーっす、お早う。[n]さすがに寒くなってきたな。[n]",
-   "en": ""
+   "en": "Heyyy, mornin'! Man, it's really starting to[n]get cold, huh?[n]"
   },
   {
    "id": "000061",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "おはよう、結崎くん。[n]",
-   "en": ""
+   "en": "Good morning, Yuuzaki-kun.[n]"
   },
   {
    "id": "00008d",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そうね、もうちょっと布団の中で[n]ぬくぬくしたいって思っちゃう季節ね。[n]",
-   "en": ""
+   "en": "Yeah, it's that time of year when you just[n]want to stay snuggled up in bed a little[n]longer.[n]"
   },
   {
    "id": "0000e8",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光はもうコタツ出したよ。[n]部屋に置いてるの、光専用コタツ。[n]",
-   "en": ""
+   "en": "Hikaru's already got her kotatsu out! It's in[n]my room. Hikaru's own private kotatsu![n]"
   },
   {
    "id": "000139",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "早すぎるだろ・・・[n]",
-   "en": ""
+   "en": "It is far too early for that...[n]"
   },
   {
    "id": "000163",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それはちがうよ、ミッチー。[n]コタツはね、夏が終わったら出して[n]",
-   "en": ""
+   "en": "That's where you're wrong, Mitchy. See, a[n]kotatsu's something you get out when[n]summer ends...[n]"
   },
   {
    "id": "0001b6",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "夏が来るまでは出したままにするもの[n]なの、わかった？[n]",
-   "en": ""
+   "en": "...and then you just leave it out till summer[n]comes back. Got it?[n]"
   },
   {
    "id": "000201",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そんなわけあるか。どうせ、[n]入ったまま寝たりしてるんだろうし。[n]",
-   "en": ""
+   "en": "That cannot possibly be right. I expect you[n]even fall asleep in the thing.[n]"
   },
   {
    "id": "000256",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "なんで知ってるのよ！[n]あーーストーカーしてるね、ミッチー[n]",
-   "en": ""
+   "en": "How do you know that!? Aaah, you've been[n]stalking me, haven't you, Mitchy![n]"
   },
   {
    "id": "0002a5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "誰がそんなことするか。[n]",
-   "en": ""
+   "en": "Who on earth would do such a thing?[n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そういえば、みんなは冬休み[n]どうするの？[n]",
-   "en": ""
+   "en": "Oh, that reminds me. What's everyone doing[n]for winter break?[n]"
   },
   {
    "id": "000312",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いまのところ予定なしだな。[n]",
-   "en": ""
+   "en": "I have no plans as of yet.[n]"
   },
   {
    "id": "000344",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "伊達先輩が突然、妙なこと言い出さない[n]かぎり。[n]",
-   "en": ""
+   "en": "Provided Date-senpai doesn't suddenly come[n]out with some outlandish idea.[n]"
   },
   {
    "id": "000389",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれたちは実家がこっちだからな。[n][c:610100]も天照郷に戻らないで[n]",
-   "en": ""
+   "en": "Well, our families live around here. And[n][c:610100] isn't going back to[n]Tenshou Village...[n]"
   },
   {
    "id": "0003dc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "正月はこっちで迎えるんだろ。[n]",
-   "en": ""
+   "en": "...so you're spending New Year's here with us,[n]right?[n]"
   },
   {
    "id": "000410",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]もこっちでお正月なんだ。[n]",
-   "en": ""
+   "en": "Oh, [c:610f00]'s going to be here[n]for New Year's too.[n]"
   },
   {
    "id": "000443",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "わたしも、今年は残ろうかなぁって[n]思ってるんだ。[n]",
-   "en": ""
+   "en": "I've been thinking maybe I'll stay this year,[n]too.[n]"
   },
   {
    "id": "00048a",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "こっちの初詣とかってスゴイ人混み[n]なんでしょ？[n]",
-   "en": ""
+   "en": "The first shrine visit of the year gets crazy[n]crowded around here, doesn't it?[n]"
   },
   {
    "id": "0004cf",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "１回、見てみようかなって思って。[n]",
-   "en": ""
+   "en": "I kind of want to see it for myself, just once.[n]"
   },
   {
    "id": "000507",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だったら、[c:610100]も由紀ちゃんも[n]正月はおれの家にくればいいよ。[n]",
-   "en": ""
+   "en": "Then you and [c:610100] should[n]both come over to my place for New Year's,[n]Yuki-chan![n]"
   },
   {
    "id": "00055c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ウチ、親戚とか門下生とか来客が多くて[n]正月はお節料理、山ほどつくるんだ。[n]",
-   "en": ""
+   "en": "We get tons of guests, relatives and dojo[n]students and stuff, so we make a mountain of[n]New Year's food.[n]"
   },
   {
    "id": "0005bb",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、昴生おまえも来いよ。[n]",
-   "en": ""
+   "en": "Oh, and you come too, Kousei.[n]"
   },
   {
    "id": "0005ed",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "おれは遠慮する。[n]そういうの苦手なんだ。[n]",
-   "en": ""
+   "en": "I'll pass. Not my kind of thing.[n]"
   },
   {
    "id": "00062c",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちぇっ、まぁ気が向いたら来いよ。[n]",
-   "en": ""
+   "en": "Tch. Well, come by if you feel like it.[n]"
   },
   {
    "id": "000664",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "あぁ。[n]",
-   "en": ""
+   "en": "Yeah.[n]"
   },
   {
    "id": "000682",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "お早う。[n]",
-   "en": ""
+   "en": "Morning.[n]"
   },
   {
    "id": "0006a2",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ねぇねぇ理緒ちゃんは実家、九州だよね。[n]冬休みは帰省するの？[n]",
-   "en": ""
+   "en": "Hey, hey, Rio-chan, your family's in Kyushu,[n]right? Are you going home for winter break?[n]"
   },
   {
    "id": "0006f5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だって、待機・・・[n]いえ、今年は戻らないつもり。[n]",
-   "en": ""
+   "en": "How can I? We're on standby... I mean, no.[n]I'm not going back this year.[n]"
   },
   {
    "id": "00073c",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "じゃあ、みんなでお正月だね。[n]",
-   "en": ""
+   "en": "Then we'll all be together for New Year's![n]"
   },
   {
    "id": "000770",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "お早う。[n]",
-   "en": ""
+   "en": "Morning.[n]"
   },
   {
    "id": "000790",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、理緒・・・・・・[n]",
-   "en": ""
+   "en": "Ah, Rio......[n]"
   },
   {
    "id": "0007bc",
@@ -235,7 +235,7 @@
    "id": "000d0c",
    "kind": "caption",
    "jp": "学院内・昼",
-   "en": "On Campus - Day"
+   "en": "Campus - Day"
   }
  ]
 }

@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんならいまからここで[n]",
-   "en": "Why, we could even hold it here and now.[n]"
+   "en": "Why, if you wish, we could hold, right here[n]and now,[n]"
   },
   {
    "id": "000255",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "オールナイト名作上映会でも[n]開催するか？[n]",
-   "en": "An all-night screening of the great[n]masterpieces! What do you say?[n]"
+   "en": "an all-night screening of the great[n]masterpieces! What do you say?[n]"
   },
   {
    "id": "000294",
@@ -97,7 +97,7 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なら仕方がない。[n]あぁ、また来いよ。じゃあな。[n]",
-   "en": "Then there's nothing for it. Yes, come again.[n]Farewell.[n]"
+   "en": "Then so be it. Yes, come by again. See you![n]"
   },
   {
    "id": "00036e",

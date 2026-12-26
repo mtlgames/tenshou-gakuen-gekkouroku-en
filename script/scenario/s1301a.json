@@ -6,140 +6,140 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ここが[n]天照郷で一番のオシャレスポット、[n]",
-   "en": ""
+   "en": "And here we have the most stylish spot in all[n]of Tenshou Village:[n]"
   },
   {
    "id": "000059",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "『紫陽花』だ。[n]",
-   "en": ""
+   "en": "the Ajisai![n]"
   },
   {
    "id": "00007f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・レトロな雰囲気だな。[n]",
-   "en": ""
+   "en": "...It has a rather retro atmosphere.[n]"
   },
   {
    "id": "0000af",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "レトロっていうか・・・[n]",
-   "en": ""
+   "en": "Retro, or, like...[n]"
   },
   {
    "id": "0000dd",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "そうね。[n]",
-   "en": ""
+   "en": "That's true.[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "古ぼけている・・[n]という方が正確ね。[n]",
-   "en": ""
+   "en": "Shabby... would be the more accurate word.[n]"
   },
   {
    "id": "000138",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "床が傾いています。[n]",
-   "en": ""
+   "en": "The floor is slanted.[n]"
   },
   {
    "id": "000162",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "気のせいだ。[n]",
-   "en": ""
+   "en": "You're imagining things.[n]"
   },
   {
    "id": "000186",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "とりあえずリラックスしろ。[n]",
-   "en": ""
+   "en": "Just relax for now, guys.[n]"
   },
   {
    "id": "0001b8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いまのうちに[n]休息をとっておかなきゃな。[n]",
-   "en": ""
+   "en": "We gotta get some rest in while we still can.[n]"
   },
   {
    "id": "0001f7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "移動ばっかりで疲れたから、[n]ちょっとのんびりしたいよ。[n]",
-   "en": ""
+   "en": "All that traveling wore me out. I wanna take[n]it easy for a bit.[n]"
   },
   {
    "id": "000244",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・くだらん。[n]出るぞ。[n]",
-   "en": ""
+   "en": "...Pointless. We're leaving.[n]"
   },
   {
    "id": "000273",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "もっと有意義なものを見ておくべきだ。[n]",
-   "en": ""
+   "en": "We should be looking at something more[n]worthwhile.[n]"
   },
   {
    "id": "0002ad",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "さんせー[n]ミルクティー飲みたいな。[n]",
-   "en": ""
+   "en": "Yaaay, I'm in! I want a milk tea![n]"
   },
   {
    "id": "0002e6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "チーズケーキ食べたい。[n]",
-   "en": ""
+   "en": "I want cheesecake.[n]"
   },
   {
    "id": "000314",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "抹茶アイスもらおうかしら。[n]",
-   "en": ""
+   "en": "I think I'll have the matcha ice cream.[n]"
   },
   {
    "id": "000346",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "すごい勢いで休憩してるね・・[n]",
-   "en": ""
+   "en": "You're all resting with remarkable vigor...[n]"
   },
   {
    "id": "00037a",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "・・あまりだらけるなよ。[n]",
-   "en": ""
+   "en": "...Don't get too slack.[n]"
   },
   {
    "id": "0003aa",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "賛成。[n]",
-   "en": ""
+   "en": "Agreed.[n]"
   },
   {
    "id": "0003c8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あまりのんびりするわけには[n]いかないよ。[n]",
-   "en": ""
+   "en": "We can't afford to take things too easy.[n]"
   },
   {
    "id": "000407",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、もう既に[n]のんびりしてるのがいる・・・[n]",
-   "en": ""
+   "en": "Ah, some of us are already taking it easy...[n]"
   },
   {
    "id": "0004b7",
@@ -165,13 +165,13 @@
    "id": "0006e2",
    "kind": "choice",
    "jp": "リラックスする。",
-   "en": ""
+   "en": "Let's relax."
   },
   {
    "id": "0006f8",
    "kind": "choice",
    "jp": "よそへ行く。",
-   "en": ""
+   "en": "Let's go somewhere else."
   }
  ]
 }

@@ -6,406 +6,406 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "深山木さーん[n]ご飯の時間ですよーーー[n]",
-   "en": ""
+   "en": "Miyamagi-saaan! It's time to eeeat![n]"
   },
   {
    "id": "00025a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ！[n]カナちゃん！交代？[n]",
-   "en": ""
+   "en": "Oh! Kana-chan! Time to switch?[n]"
   },
   {
    "id": "000289",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "やったー！[n]",
-   "en": ""
+   "en": "Yaaay![n]"
   },
   {
    "id": "0002ab",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーい。[n]あとは、先生が頑張りますからねー[n]",
-   "en": ""
+   "en": "Okaaay! Teacher will do her very best from[n]here on, all riiight?[n]"
   },
   {
    "id": "0002ec",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うん。それじゃあ、がんばってね[n][c:610600]！カナちゃん！[n]",
-   "en": ""
+   "en": "Yup! Good luck, then! [c:610600]![n]Kana-chan![n]"
   },
   {
    "id": "000337",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "はーい。[n]",
-   "en": ""
+   "en": "Okaaay![n]"
   },
   {
    "id": "000357",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]は、先生と一緒に[n]がんばりましょうね。[n]",
-   "en": ""
+   "en": "[c:611700], let's do our best[n]together, you and Teacher, okaaay?[n]"
   },
   {
    "id": "000397",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "えっとぉ、一応学院長にお札を[n]借りてきました。[n]",
-   "en": ""
+   "en": "Let's seee... I did borrow some paper charms[n]from the headmistress, just in case.[n]"
   },
   {
    "id": "0003dc",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "呪文みたいの唱えるんですよね。[n]",
-   "en": ""
+   "en": "You chant a sort of magic spell with them,[n]don't you?[n]"
   },
   {
    "id": "000412",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "メモを取ってきたんで、大丈夫でーす。[n]",
-   "en": ""
+   "en": "I made a note of it, so we'll be juuust fine![n]"
   },
   {
    "id": "00044e",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "あれ？メモは？どこ？[n]ここに入れておいたんですけどぉ・・・[n]",
-   "en": ""
+   "en": "Huh? My note? Where is it? I'm sure I put it[n]in heeere...[n]"
   },
   {
    "id": "00049f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うん、ちゃんと覚えてるから[n]大丈夫でーす。[n]",
-   "en": ""
+   "en": "Mm-hmm, I remember it perfectly, so we'll be[n]juuust fine![n]"
   },
   {
    "id": "0004e0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "どうかしました、[c:611700]？[n]",
-   "en": ""
+   "en": "Is something the matter,[n][c:611700]?[n]"
   },
   {
    "id": "000510",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "天魔のことビックリしてないか、[n]ですかぁ？[n]",
-   "en": ""
+   "en": "Wasn't I surprised about the tenma, you[n]saaay?[n]"
   },
   {
    "id": "000551",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そうですねぇー[n]",
-   "en": ""
+   "en": "Hmmm, let's seee...[n]"
   },
   {
    "id": "000577",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生も月詠学院の教員ですしぃ、[n]ＳＧコースのみんなはほとんど[n]",
-   "en": ""
+   "en": "Teacher does teach at Tsukuyomi Academyyy,[n]and nearly everybody in the SG course...[n]"
   },
   {
    "id": "0005ca",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わたしのクラスじゃないですかぁ。[n]だから一応、知ってましたよぉ。[n]",
-   "en": ""
+   "en": "...is in my very own class, you knowww. So I[n]did know about it, sort ooof.[n]"
   },
   {
    "id": "000621",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "天魔っていうのは見たこともなかったし、[n]",
-   "en": ""
+   "en": "I'd never actually seen any of these tenma,[n]though.[n]"
   },
   {
    "id": "00065f",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "姫宮学長に説明されてもぉ、ちょっと[n]良くわからないとこもあったけどぉ[n]",
-   "en": ""
+   "en": "Even when Headmistress Himemiya explained[n]it to meee, there were some bits I didn't quite[n]get...[n]"
   },
   {
    "id": "0006ba",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "みんなが頑張ってるのは[n]よく知ってまーす。[n]",
-   "en": ""
+   "en": "...but I know very well how hard you're all[n]trying![n]"
   },
   {
    "id": "0006fb",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "でも、体育館にいるみんなは[n]結構、元気なくしちゃってるんです。[n]",
-   "en": ""
+   "en": "But everybody in the gymnasium is feeling[n]pretty down, you see.[n]"
   },
   {
    "id": "000750",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "心配ですぅ。[n]",
-   "en": ""
+   "en": "Teacher's worrieeed.[n]"
   },
   {
    "id": "000774",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]は、大丈夫ですかぁ？[n]",
-   "en": ""
+   "en": "[c:611700], are you all riiight?[n]"
   },
   {
    "id": "0007a3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "元気なくしてないですか？[n]",
-   "en": ""
+   "en": "You're not feeling down, are you?[n]"
   },
   {
    "id": "0007d3",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "わぁ、ありがとう。[n]",
-   "en": ""
+   "en": "Ooh, thank you![n]"
   },
   {
    "id": "0007fd",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生のこと好きって言ってくれるのは[n]うれしいなぁ。[n]",
-   "en": ""
+   "en": "It makes Teacher so happy to hear that you[n]like her![n]"
   },
   {
    "id": "000846",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生も[c:611700]のこと大好き[n]ですよぉ。[n]",
-   "en": ""
+   "en": "Teacher loves you lots and lots too,[n][c:611700]![n]"
   },
   {
    "id": "000881",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うん、結崎くんも館脇くんも天草さんも[n]七瀬さんも、みーんな大好きですぅ。[n]",
-   "en": ""
+   "en": "Mm-hmm! And Yuuzaki-kun, and[n]Tatewaki-kun, and Amakusa-san, and[n]Nanase-san. I love you aaall![n]"
   },
   {
    "id": "0008e0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "だから、元気をなくさないでぇ[n]頑張ってね。[n]",
-   "en": ""
+   "en": "So don't you get dooown, and do your best,[n]okay?[n]"
   },
   {
    "id": "000921",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生はみんなのことが大好き、[n]この学校が大好き。[n]",
-   "en": ""
+   "en": "Teacher loves everybody. And she loves this[n]school.[n]"
   },
   {
    "id": "000968",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "だからね、この学校を守ってくれている[n]ＳＧコースのみんなのこと心配だけど、[n]",
-   "en": ""
+   "en": "So you see, she worries about everyone in the[n]SG course, who's out there protecting it...[n]"
   },
   {
    "id": "0009c9",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってって応援してる。[n]",
-   "en": ""
+   "en": "...but she's cheering for you all. \"You can do[n]it!\"[n]"
   },
   {
    "id": "0009fb",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]もがんばってね。[n]",
-   "en": ""
+   "en": "You do your best too, [c:611700],[n]okay?[n]"
   },
   {
    "id": "000a26",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "応援してるよ。[n]",
-   "en": ""
+   "en": "I'm cheering for you![n]"
   },
   {
    "id": "000a4c",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "良かったですぅ。[n]",
-   "en": ""
+   "en": "I'm so glaaad![n]"
   },
   {
    "id": "000a74",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "うんうん。[c:611700]は笑顔なのが[n]一番にあってるよ。[n]",
-   "en": ""
+   "en": "Yes, yes. A smile suits you best of all,[n][c:611700]![n]"
   },
   {
    "id": "000abb",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生はみんなのことが大好き、[n]この学校が大好き。[n]",
-   "en": ""
+   "en": "Teacher loves everybody. And she loves this[n]school.[n]"
   },
   {
    "id": "000b02",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "だからね、この学校を守ってくれている[n]ＳＧコースのみんなのこと心配だけど、[n]",
-   "en": ""
+   "en": "So you see, she worries about everyone in the[n]SG course, who's out there protecting it...[n]"
   },
   {
    "id": "000b63",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってって応援してる。[n]",
-   "en": ""
+   "en": "...but she's cheering for you all. \"You can do[n]it!\"[n]"
   },
   {
    "id": "000b95",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "[c:611700]もがんばってね。[n]",
-   "en": ""
+   "en": "You do your best too, [c:611700],[n]okay?[n]"
   },
   {
    "id": "000bc0",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "応援してるよ。[n]",
-   "en": ""
+   "en": "I'm cheering for you![n]"
   },
   {
    "id": "000be6",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "そうですかぁ・・・[c:611700]も[n]元気なくなっちゃってますかぁ・・・[n]",
-   "en": ""
+   "en": "I seee... So you're feeling down too,[n][c:611700]...[n]"
   },
   {
    "id": "000c3b",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生、みんなを元気づけられないのかな。[n]ちょっと悲しいですぅ。[n]",
-   "en": ""
+   "en": "Isn't there any way for Teacher to cheer[n]everybody up? It makes me a little saaad.[n]"
   },
   {
    "id": "000c90",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "でもね、先生は応援してるよ。[n]",
-   "en": ""
+   "en": "But you know, Teacher's cheering for you.[n]"
   },
   {
    "id": "000cc4",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "元気になるように、応援してる。[n]",
-   "en": ""
+   "en": "She's cheering for you to feel better.[n]"
   },
   {
    "id": "000cfa",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "先生はみんなのことが大好き、[n]この学校が大好き。[n]",
-   "en": ""
+   "en": "Teacher loves everybody. And she loves this[n]school.[n]"
   },
   {
    "id": "000d41",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "だからね、この学校を守ってくれている[n]ＳＧコースのみんなのこと心配だけど、[n]",
-   "en": ""
+   "en": "So you see, she worries about everyone in the[n]SG course, who's out there protecting it...[n]"
   },
   {
    "id": "000da2",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "がんばってって応援してる。[n]",
-   "en": ""
+   "en": "...but she's cheering for you all. \"You can do[n]it!\"[n]"
   },
   {
    "id": "000dd4",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "だから、[c:611700]もがんばってね。[n]",
-   "en": ""
+   "en": "So do your best, [c:611700], okay?[n]"
   },
   {
    "id": "000e0a",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "応援してるよ。[n]",
-   "en": ""
+   "en": "I'm cheering for you![n]"
   }
  ]
 }

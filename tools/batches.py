@@ -226,7 +226,7 @@ def problems(u, en, terms):
             out.append(f"glossary: {jps[0]} -> {' / '.join(ens)}")
         if hit:
             out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", bare(en))]
-    names = {j for jps, _, _ in terms for j in jps} | {"{FAMILY}", "{GIVEN}", "{NICK}"}
+    names = {j for jps, _, _ in terms for j in jps} - {"鬼王"} | {"{FAMILY}", "{GIVEN}", "{NICK}"}  # 鬼王さま: "my lord Demon King"
     for jp_form, en_form in HONORIFICS.items():
         for m in re.finditer(re.escape(jp_form) + "(?!か[しすせ])", jp):    # さんかする: to take part
             before = jp[:m.start()]

@@ -6,42 +6,42 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "・・・うん？[n]",
-   "en": ""
+   "en": "...Hm?[n]"
   },
   {
    "id": "00003e",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、[c:600000]に[n]結崎か！[n]",
-   "en": ""
+   "en": "Oho, if it isn't [c:600000] and Yuuzaki![n]"
   },
   {
    "id": "00006d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "春以来じゃな！[n]よう来た、よう来た！[n]",
-   "en": ""
+   "en": "Haven't seen ye since spring! Good of ye to[n]come, good of ye to come![n]"
   },
   {
    "id": "0000a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "しばらくぶりです。[n]今回はちょっと野暮用で・・[n]",
-   "en": ""
+   "en": "It's been a while, sir. We've got a little[n]business to take care of this time...[n]"
   },
   {
    "id": "0000ed",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、聞いておる。[n]",
-   "en": ""
+   "en": "Aye, so I've heard.[n]"
   },
   {
    "id": "000117",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うしろの連中は、月詠の[n]ＳＧコースの生徒じゃな？[n]",
-   "en": ""
+   "en": "And that lot behind ye would be students of[n]Tsukuyomi's SG course, eh?[n]"
   },
   {
    "id": "00015e",
@@ -160,105 +160,105 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "まぁ細かいことは良い。[n]",
-   "en": ""
+   "en": "Ah well, never mind the details.[n]"
   },
   {
    "id": "00054a",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ところでうしろの連中は、[n]月詠のＳＧコースの生徒じゃな？[n]",
-   "en": ""
+   "en": "By the by, that lot behind ye would be[n]students of Tsukuyomi's SG course, eh?[n]"
   },
   {
    "id": "000599",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はじめまして。[n]ＳＧコースの館脇道文です。[n]",
-   "en": ""
+   "en": "How do you do? I am Michifumi Tatewaki, of[n]the SG course.[n]"
   },
   {
    "id": "0005da",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ。ワシが宝蔵院鼎じゃ。[n]",
-   "en": ""
+   "en": "Aye. I'm Kanae Houzouin.[n]"
   },
   {
    "id": "00060c",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "今回は負けられぬ[r:1:いくさ]戦じゃからの。[n]おぬしらも気張ってくれ。[n]",
-   "en": ""
+   "en": "This is one battle we can't afford to lose. So I[n]want ye lot to strain with all your might, too.[n]"
   },
   {
    "id": "000668",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・頑張りますけど、[n]気張るのはちょっと。[n]",
-   "en": ""
+   "en": "...We'll do our best, but... straining? Not so[n]much.[n]"
   },
   {
    "id": "0006a9",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "えぇ。[n]気張るのはイヤね。[n]",
-   "en": ""
+   "en": "Quite. I'd rather not strain.[n]"
   },
   {
    "id": "0006da",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "東京の娘はこれだからのう。[n]",
-   "en": ""
+   "en": "That's a Tokyo lass for ye.[n]"
   },
   {
    "id": "00070c",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "人間、いざというときは[n]気張らにゃならん。[n]",
-   "en": ""
+   "en": "When push comes to shove, a body's got to[n]strain![n]"
   },
   {
    "id": "00074d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "気張って、気張って、[n]気張りまくるんじゃ。[n]",
-   "en": ""
+   "en": "Strain, and strain, and then strain some[n]more![n]"
   },
   {
    "id": "00078e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "えぇ、はい、たぶん、[n]言い方が気になるだけだと・・[n]",
-   "en": ""
+   "en": "Er, yes, sir. I suspect it is only the way you put[n]it that bothers them...[n]"
   },
   {
    "id": "0007d7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "先輩も戦うんすか？[n]そりゃ頼もしいっすね。[n]",
-   "en": ""
+   "en": "Are you gonna fight too, senpai? Man, that's[n]good to hear.[n]"
   },
   {
    "id": "000818",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "お主らとはおそらく別行動じゃろうがな。[n]お互い、気合いを入れていくぞ。[n]",
-   "en": ""
+   "en": "Though I reckon we'll be fighting apart from[n]ye. Let's both put our backs into it![n]"
   },
   {
    "id": "000875",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "天魔ごときに遅れをとるなよ。[n]",
-   "en": ""
+   "en": "Don't ye go losing to the likes of tenma![n]"
   },
   {
    "id": "0008a9",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "はい。お忙しいときにどうも[n]ありがとうございました・・[n]",
-   "en": ""
+   "en": "Yes, sir. Thank you very much for your time[n]when you are so busy...[n]"
   },
   {
    "id": "00093a",

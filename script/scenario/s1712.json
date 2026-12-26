@@ -6,119 +6,119 @@
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、天魔の動きなくなっちゃったね。[n]",
-   "en": ""
+   "en": "Hmmm, the tenma have stopped moving[n]around, huh.[n]"
   },
   {
    "id": "000058",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "見張りって言っても、こう何もないと[n]眠くなっちゃうよねぇ。[n]",
-   "en": ""
+   "en": "I know we're on lookout, but when there's[n]this much nothing going on, it makes you[n]sleeepy.[n]"
   },
   {
    "id": "0000a9",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "そう思わない、[c:610600]。[n]",
-   "en": ""
+   "en": "Don't you think so, [c:610600]?[n]"
   },
   {
    "id": "0000d7",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ふああああああ・・・・[n]",
-   "en": ""
+   "en": "Fwaaaaaah...[n]"
   },
   {
    "id": "000105",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あの、変な壁って外の光は通すのかなぁ。[n]なんか夕焼けっぽくなってきたし。[n]",
-   "en": ""
+   "en": "Hey, does that weird wall let in the light from[n]outside? It's starting to look kinda like[n]sunset.[n]"
   },
   {
    "id": "000164",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "うーん、でも時間と合わないよねぇ。[n]",
-   "en": ""
+   "en": "Hmmm, but that doesn't match the time.[n]"
   },
   {
    "id": "00019e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "晩ご飯じゃなくて、次の日のお昼ご飯の[n]時間になっちゃってるよ。[n]",
-   "en": ""
+   "en": "It's not dinnertime, it's already lunchtime the[n]next day![n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "お腹すいてきたなぁ。[n]",
-   "en": ""
+   "en": "I'm getting hungryyy.[n]"
   },
   {
    "id": "00021f",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あの、光さん。[n]見張りの交代に来ました。[n]",
-   "en": ""
+   "en": "Um, Hikaru-san. I have come to take over the[n]lookout.[n]"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "あ、夕ちゃん。[n]なんだよー光さんなんてー[n]",
-   "en": ""
+   "en": "Oh, Yuu-chan! Aww, what's with the[n]\"Hikaru-san\"?[n]"
   },
   {
    "id": "00029d",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光って呼んでって言ってるでしょー[n]",
-   "en": ""
+   "en": "I keep telling you, just call me Hikaruuu![n]"
   },
   {
    "id": "0002d5",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え、あ、はい。[n]",
-   "en": ""
+   "en": "Oh, um, yes.[n]"
   },
   {
    "id": "0002fb",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ほらほら、試しに呼んでみて。[n]",
-   "en": ""
+   "en": "C'mon, c'mon, give it a try![n]"
   },
   {
    "id": "00032f",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "えっと・・・・光？[n]",
-   "en": ""
+   "en": "Um... H-Hikaru?[n]"
   },
   {
    "id": "000359",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、ごめんなさい。[n]",
-   "en": ""
+   "en": "Oh, I am sorry.[n]"
   },
   {
    "id": "000383",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "もう、良いんだって。[n]それじゃお先にー[n]",
-   "en": ""
+   "en": "Aw, I told you, it's fiiine! Okay, I'm off,[n]thennn![n]"
   },
   {
    "id": "0003c0",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "がんばってねぇー[n][c:610600]、夕ちゃん。[n]",
-   "en": ""
+   "en": "Good luuuck, [c:610600],[n]Yuu-chan![n]"
   },
   {
    "id": "0003fb",
@@ -139,84 +139,84 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "光・・・[n]光さんってスゴいですよね。[n]",
-   "en": ""
+   "en": "Hikaru... Hikaru-san is amazing, isn't she?[n]"
   },
   {
    "id": "00048e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "いつも、あんなに明るくって・・・[n]",
-   "en": ""
+   "en": "She is always so bright and cheerful...[n]"
   },
   {
    "id": "0004c6",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも、光さんみたいになりたいです。[n]",
-   "en": ""
+   "en": "I would like to be like Hikaru-san, too.[n]"
   },
   {
    "id": "000504",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、わからなくなるんです・・・[n]",
-   "en": ""
+   "en": "Sometimes I don't know anymore...[n]"
   },
   {
    "id": "00053e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしは天魔として生まれたけれど・・[n]",
-   "en": ""
+   "en": "I was born as a tenma, but...[n]"
   },
   {
    "id": "00057a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "その・・・心は人と同じだと思って[n]います。[n]",
-   "en": ""
+   "en": "Um... I believe that my heart is the same as a[n]human's.[n]"
   },
   {
    "id": "0005bb",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも、あの鬼王さんたちは、[n]人と同じようには見えませんでした・・[n]",
-   "en": ""
+   "en": "But Mister Demon King and the others did[n]not look the same as humans to me...[n]"
   },
   {
    "id": "000612",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ヒトと天魔は全くちがうものなのか・・[n]",
-   "en": ""
+   "en": "Are humans and tenma completely different[n]things...?[n]"
   },
   {
    "id": "00064e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ヒトとして生まれたから、[n]ヒトとしてふるまい[n]",
-   "en": ""
+   "en": "Or do humans act like humans because they[n]were born as humans...[n]"
   },
   {
    "id": "000691",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "天魔として生まれたから、[n]天魔としてふるまっているのか・・[n]",
-   "en": ""
+   "en": "...and tenma act like tenma because they were[n]born as tenma...?[n]"
   },
   {
    "id": "0006e2",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、光さんみたいになりたいです。[n]",
-   "en": ""
+   "en": "I would like to be like Hikaru-san.[n]"
   },
   {
    "id": "00071e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、そんな人になれると[n]思いますか？[n]",
-   "en": ""
+   "en": "Do you think I can become a person like that?[n]"
   },
   {
    "id": "00075d",
@@ -230,154 +230,154 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、ありがとうございます・・・[n]",
-   "en": ""
+   "en": "Th-Thank you very much...[n]"
   },
   {
    "id": "0007b4",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "その・・わたし・・・天魔だけど・・・[n]その言葉、信じていいんですよね・・・[n]",
-   "en": ""
+   "en": "Um... I am... a tenma, but... I can believe those[n]words, can't I...?[n]"
   },
   {
    "id": "000815",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "うれしいです。[n]",
-   "en": ""
+   "en": "I am happy.[n]"
   },
   {
    "id": "00083b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしも、大好きです・・・[n][c:610800]・・・[n]",
-   "en": ""
+   "en": "I love you very much too...[n][c:610800]...[n]"
   },
   {
    "id": "00087a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、笑ってますか？[n]",
-   "en": ""
+   "en": "Oh, are you laughing?[n]"
   },
   {
    "id": "0008a4",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "無理ですかね・・・[n]",
-   "en": ""
+   "en": "Perhaps it is impossible for me...[n]"
   },
   {
    "id": "0008ce",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "はい、がんばります。[n]わたしとってもうれしいんです。[n]",
-   "en": ""
+   "en": "Yes, I will do my best. I am very, very happy.[n]"
   },
   {
    "id": "000919",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "皆さんと一緒にいられるのが。[n]",
-   "en": ""
+   "en": "To be together with everyone.[n]"
   },
   {
    "id": "00094d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]と一緒にいられるのが。[n]",
-   "en": ""
+   "en": "To be together with you,[n][c:610800].[n]"
   },
   {
    "id": "00097e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ありがとうございます・・・[n][c:610800]が応援してくれるなら、[n]",
-   "en": ""
+   "en": "Thank you very much... If you are cheering[n]for me, [c:610800]...[n]"
   },
   {
    "id": "0009cd",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしきっと、そうなれそうな気が[n]します。[n]",
-   "en": ""
+   "en": "...then I feel sure that I can become like that.[n]"
   },
   {
    "id": "000a0e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "力がわいてきます。[n]",
-   "en": ""
+   "en": "It gives me strength.[n]"
   },
   {
    "id": "000a38",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ありがとうございます、[n][c:610800]。[n]",
-   "en": ""
+   "en": "Thank you very much, [c:610800].[n]"
   },
   {
    "id": "000a6f",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "そうですよね・・・・[n]無理かもしれないですね・・・[n]",
-   "en": ""
+   "en": "You are right... Perhaps it is impossible...[n]"
   },
   {
    "id": "000ab8",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ヒトと天魔は同じものじゃないんで[n]しょうね・・[n]",
-   "en": ""
+   "en": "I suppose humans and tenma are not the same[n]thing...[n]"
   },
   {
    "id": "000afd",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも、あきらめたくないんです、わたし。[n]",
-   "en": ""
+   "en": "But I don't want to give up.[n]"
   },
   {
    "id": "000b3b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だって、そばにいたい人がいるから・・[n]",
-   "en": ""
+   "en": "Because there is someone I want to stay[n]beside...[n]"
   },
   {
    "id": "000b77",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、ちがうんです・・・[n]",
-   "en": ""
+   "en": "Oh, that is not what I meant...[n]"
   },
   {
    "id": "000ba5",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしは天魔だけど、それを恨んだり[n]とか、そういうことじゃないんです。[n]",
-   "en": ""
+   "en": "I am a tenma, but I don't resent that, or[n]anything of the kind.[n]"
   },
   {
    "id": "000c02",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ただ、そういう人にあこがれてるんです。[n]",
-   "en": ""
+   "en": "It is only that I look up to people like that.[n]"
   },
   {
    "id": "000c40",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしは、天魔として生きていくけど[n]",
-   "en": ""
+   "en": "I will go on living as a tenma, but...[n]"
   },
   {
    "id": "000c7a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ああいう心を持って生きていきたいと[n]思ってるんです。[n]",
-   "en": ""
+   "en": "...I would like to live with a heart like hers.[n]"
   }
  ]
 }

@@ -6,364 +6,364 @@
    "kind": "dlg",
    "speaker": "dat",
    "jp": "遅いぞ、[c:611000]。[n]もうすぐ上映だ。[n]",
-   "en": ""
+   "en": "You're late, [c:611000]! The film[n]is about to roll![n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "客もかなり集まってきている。[n]ぐずぐずするな。[n]",
-   "en": ""
+   "en": "We've drawn quite a crowd already. No[n]dawdling![n]"
   },
   {
    "id": "000098",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "視聴覚室へ行くぞ。[n]",
-   "en": ""
+   "en": "To the AV Room![n]"
   },
   {
    "id": "0000c2",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よく来た、諸君。[n]",
-   "en": ""
+   "en": "Welcome, ladies and gentlemen![n]"
   },
   {
    "id": "0000ea",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "それではこれより、究極ホラー、[n]",
-   "en": ""
+   "en": "And now, the ultimate in horror...[n]"
   },
   {
    "id": "000120",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "『聖なる闇にささやくものの侵入』[n]を上映する！[n]",
-   "en": ""
+   "en": "...I give you \"Invasion of the Whisperer in[n]Holy Darkness\"![n]"
   },
   {
    "id": "000165",
    "kind": "dlg",
    "speaker": "you",
    "jp": "《洋一セリフ１》[n]",
-   "en": ""
+   "en": "(Youichi: Line 1)[n]"
   },
   {
    "id": "00018d",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "《蟹子セリフ１》[n]",
-   "en": ""
+   "en": "(Kaniko: Line 1)[n]"
   },
   {
    "id": "0001b5",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "《蟹三郎セリフ１》[n]",
-   "en": ""
+   "en": "(Kanizaburou: Line 1)[n]"
   },
   {
    "id": "0001df",
    "kind": "dlg",
    "speaker": "you",
    "jp": "《洋一セリフ２》[n]",
-   "en": ""
+   "en": "(Youichi: Line 2)[n]"
   },
   {
    "id": "000207",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "《蟹三郎セリフ２》[n]",
-   "en": ""
+   "en": "(Kanizaburou: Line 2)[n]"
   },
   {
    "id": "000231",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "《蟹子セリフ２》[n]",
-   "en": ""
+   "en": "(Kaniko: Line 2)[n]"
   },
   {
    "id": "000259",
    "kind": "dlg",
    "speaker": "you",
    "jp": "《洋一セリフ３》[n]",
-   "en": ""
+   "en": "(Youichi: Line 3)[n]"
   },
   {
    "id": "000281",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "《蟹三郎セリフ３》[n]",
-   "en": ""
+   "en": "(Kanizaburou: Line 3)[n]"
   },
   {
    "id": "0002ab",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "《蟹子セリフ３》[n]",
-   "en": ""
+   "en": "(Kaniko: Line 3)[n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "you",
    "jp": "《洋一セリフ４》[n]",
-   "en": ""
+   "en": "(Youichi: Line 4)[n]"
   },
   {
    "id": "0002fb",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "《蟹子セリフ４》[n]",
-   "en": ""
+   "en": "(Kaniko: Line 4)[n]"
   },
   {
    "id": "000323",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "《蟹三郎セリフ４》[n]",
-   "en": ""
+   "en": "(Kanizaburou: Line 4)[n]"
   },
   {
    "id": "00034d",
    "kind": "dlg",
    "speaker": "you",
    "jp": "《洋一セリフ５》[n]",
-   "en": ""
+   "en": "(Youichi: Line 5)[n]"
   },
   {
    "id": "000375",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "《蟹子セリフ５》[n]",
-   "en": ""
+   "en": "(Kaniko: Line 5)[n]"
   },
   {
    "id": "00039d",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "《蟹三郎セリフ５》[n]",
-   "en": ""
+   "en": "(Kanizaburou: Line 5)[n]"
   },
   {
    "id": "0003c7",
    "kind": "dlg",
    "speaker": "you",
    "jp": "《洋一セリフ６》[n]",
-   "en": ""
+   "en": "(Youichi: Line 6)[n]"
   },
   {
    "id": "0003ef",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "《蟹子セリフ６》[n]",
-   "en": ""
+   "en": "(Kaniko: Line 6)[n]"
   },
   {
    "id": "000417",
    "kind": "dlg",
    "speaker": "you",
    "jp": "《洋一セリフ７》[n]",
-   "en": ""
+   "en": "(Youichi: Line 7)[n]"
   },
   {
    "id": "00043f",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "《蟹三郎セリフ６》[n]",
-   "en": ""
+   "en": "(Kanizaburou: Line 6)[n]"
   },
   {
    "id": "000469",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ふははは・・[n]見ろ、大成功だ！[n]",
-   "en": ""
+   "en": "Mwahahaha! Behold, a triumph![n]"
   },
   {
    "id": "00049e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "信じられない・・・[n]",
-   "en": ""
+   "en": "I don't believe it...[n]"
   },
   {
    "id": "0004c8",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "当然といえば当然の結果だが、[n]やはり感慨深いものがあるな。[n]",
-   "en": ""
+   "en": "A foregone conclusion, one might say, and yet[n]I find myself deeply moved.[n]"
   },
   {
    "id": "000519",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "[c:611000]、[n]よくやってくれた。[n]",
-   "en": ""
+   "en": "[c:611000], you did splendid work.[n]"
   },
   {
    "id": "000549",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "これはおれからの謝礼だ。[n]受け取ってくれ。[n]",
-   "en": ""
+   "en": "Take this. A token of my gratitude.[n]"
   },
   {
    "id": "00058a",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『紅玉の襟章』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Ruby Lapel Pin.[n]"
   },
   {
    "id": "0005be",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "よし、映画の成功を記念し、[n]打ち上げは盛大にいくぞ！[n]",
-   "en": ""
+   "en": "All right! To celebrate our film's success, we'll[n]throw a wrap party on an epic scale![n]"
   },
   {
    "id": "000609",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "うぬぅ・・こんなものか。[n]",
-   "en": ""
+   "en": "Grrr... So that's all we get, is it?[n]"
   },
   {
    "id": "000639",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "・・くそう。[n]・・もっと受けると思ったが・・[n]",
-   "en": ""
+   "en": "...Curses! ...I thought it would go over better[n]than that...[n]"
   },
   {
    "id": "00067c",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "・・がっくりきてしまったな。[n]打ち上げくらいは派手にいくか・・[n]",
-   "en": ""
+   "en": "...How very deflating. Let us at least make the[n]wrap party a flashy one...[n]"
   },
   {
    "id": "0006d1",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "こんな・・バカな・・・[n]",
-   "en": ""
+   "en": "This... This can't be...[n]"
   },
   {
    "id": "0006ff",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "屈辱だ・・・[n]耐えられん・・・・[n]",
-   "en": ""
+   "en": "The humiliation... I cannot bear it...[n]"
   },
   {
    "id": "000736",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "ぐぬ・・・[n]ぬおおお・・・・[n]",
-   "en": ""
+   "en": "Grk... Nnnooooooh...[n]"
   },
   {
    "id": "000769",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "・・・[n]・・・・忘れよう。[n]",
-   "en": ""
+   "en": "... ...Let us forget it.[n]"
   },
   {
    "id": "00079a",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "この失敗のことは[n]きれいさっぱり、忘れるのだ。[n]",
-   "en": ""
+   "en": "We shall forget this failure, wipe it clean[n]from our minds![n]"
   },
   {
    "id": "0007df",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "次だ。次がある。[n]次またがんばればいい。[n]",
-   "en": ""
+   "en": "The next one! There's always a next one! We[n]need only do our best next time![n]"
   },
   {
    "id": "00081e",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "[c:611000]、[n]打ち上げは派手にいくぞ！[n]",
-   "en": ""
+   "en": "[c:611000], we're throwing a wrap[n]party with all the trimmings![n]"
   },
   {
    "id": "000854",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "そしてなにもかも[n]全てきれいさっぱり忘れるのだ！[n]",
-   "en": ""
+   "en": "And there we shall forget each and every last[n]bit of it![n]"
   },
   {
    "id": "0008a0",
    "kind": "dlg",
    "speaker": "you",
    "jp": "蟹子！[n]それにお前は……蟹三郎！！[n]",
-   "en": ""
+   "en": "Kaniko! And you... Kanizaburou!![n]"
   },
   {
    "id": "0008db",
    "kind": "dlg",
    "speaker": "you",
    "jp": "なぜここがわかった！？[n]",
-   "en": ""
+   "en": "How did you find this place!?[n]"
   },
   {
    "id": "00090b",
    "kind": "dlg",
    "speaker": "you",
    "jp": "お、お前ら・・・[n]グレート！[n]",
-   "en": ""
+   "en": "Y-You guys... GREAT![n]"
   },
   {
    "id": "000940",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは感動した！！！[n]",
-   "en": ""
+   "en": "I am so moved!!![n]"
   },
   {
    "id": "00096e",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おーーいおいおいおいおい！[n]おーーいおいおいおいおい！！[n]",
-   "en": ""
+   "en": "Boo-hoo-hoo-hoo-hoo![n]Boo-hoo-hoo-hoo-hoo!![n]"
   },
   {
    "id": "0009bf",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おぉ、聞いてくれ！[n]",
-   "en": ""
+   "en": "Ohhh, hear me out![n]"
   },
   {
    "id": "0009eb",
    "kind": "dlg",
    "speaker": "you",
    "jp": "実はおれはとんでもない事件に[n]巻き込まれてしまった！[n]",
-   "en": ""
+   "en": "The truth is, I've been swept up in an[n]unbelievable affair![n]"
   },
   {
    "id": "000a38",
    "kind": "dlg",
    "speaker": "you",
    "jp": "昨夜、部活が終わり[n]家路を急いでいたところ、[n]",
-   "en": ""
+   "en": "Last night, club practice was over, and I was[n]hurrying along the road home...[n]"
   },
   {
    "id": "000a7d",
    "kind": "dlg",
    "speaker": "you",
    "jp": "ピンク色の怪光線を発する[n]カニ星人が現れたのだ！[n]",
-   "en": ""
+   "en": "...when there appeared a Crab Alien, emitting[n]a mysterious pink ray![n]"
   },
   {
    "id": "000ac6",
@@ -440,28 +440,28 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "というわけなのだ。[n]",
-   "en": ""
+   "en": "And that is the whole story![n]"
   },
   {
    "id": "000d7a",
    "kind": "dlg",
    "speaker": "you",
    "jp": "サンキュー、マイフレンド。[n]アンド、マイハニー。[n]",
-   "en": ""
+   "en": "Thank you, my friend! AND, my honey![n]"
   },
   {
    "id": "000dc3",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれはお前らのことが大好きだぜ！[n]",
-   "en": ""
+   "en": "I love you guys![n]"
   },
   {
    "id": "000dfd",
    "kind": "dlg",
    "speaker": "you",
    "jp": "だが、待てよ・・[n]",
-   "en": ""
+   "en": "But wait a minute...[n]"
   },
   {
    "id": "000e27",
@@ -496,14 +496,14 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "うおお、危うく[n]だまされるところだったぜ！[n]",
-   "en": ""
+   "en": "Uoooh, you almost had me fooled there![n]"
   },
   {
    "id": "000f49",
    "kind": "dlg",
    "speaker": "you",
    "jp": "頭が良くてよかったぜ！[n]",
-   "en": ""
+   "en": "Good thing I'm so smart![n]"
   },
   {
    "id": "000f79",
@@ -517,28 +517,28 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "か、かにこ。[n]それに、かにざぶろうも。[n]",
-   "en": ""
+   "en": "K-Kaniko. And. Kanizaburou, too.[n]"
   },
   {
    "id": "000ff6",
    "kind": "dlg",
    "speaker": "you",
    "jp": "どうして、ここが、[n]わかったんだ。[n]",
-   "en": ""
+   "en": "How. Did you know. I was here?[n]"
   },
   {
    "id": "001031",
    "kind": "dlg",
    "speaker": "you",
    "jp": "お、おまえら。[n]なんて、たよりに、なるんだ。[n]",
-   "en": ""
+   "en": "Y-You two. How. Dependable. You are.[n]"
   },
   {
    "id": "001076",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは、かんどう、したぞ。[n]",
-   "en": ""
+   "en": "I am. Very. Moved.[n]"
   },
   {
    "id": "0010aa",
@@ -552,238 +552,238 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "きいてくれよ、おまえら。[n]",
-   "en": ""
+   "en": "Listen to me. You two.[n]"
   },
   {
    "id": "00110e",
    "kind": "dlg",
    "speaker": "you",
    "jp": "じつはおれ、とんでもない、[n]じけんに、まきこまれて、[n]",
-   "en": ""
+   "en": "The truth is. I have been. Dragged into. An[n]outrageous...[n]"
   },
   {
    "id": "00115b",
    "kind": "dlg",
    "speaker": "you",
    "jp": "しまったんだ。[n]",
-   "en": ""
+   "en": "...affair.[n]"
   },
   {
    "id": "001183",
    "kind": "dlg",
    "speaker": "you",
    "jp": "さくや、ぶかつが、おわって、[n]いえじを、いそいでいたら、[n]",
-   "en": ""
+   "en": "Last night. After club. I was hurrying. Home.[n]"
   },
   {
    "id": "0011d4",
    "kind": "dlg",
    "speaker": "you",
    "jp": "なんと、ピンクいろの、[n]かいこうせんを、はっする、[n]",
-   "en": ""
+   "en": "When, of all things. Emitting. A mysterious.[n]Pink. Ray...[n]"
   },
   {
    "id": "00121f",
    "kind": "dlg",
    "speaker": "you",
    "jp": "カニ星人が、あらわれたんだよ。[n]",
-   "en": ""
+   "en": "...a Crab Alien. Appeared.[n]"
   },
   {
    "id": "001257",
    "kind": "dlg",
    "speaker": "you",
    "jp": "カニ星人は、りょううでの、[n]ハサミを、チョキチョキしながら、[n]",
-   "en": ""
+   "en": "The Crab Alien. Went snip-snip. With the[n]claws. On both its arms.[n]"
   },
   {
    "id": "0012ac",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれに、むかって、こう、[n]いった。[n]",
-   "en": ""
+   "en": "And said. To me. The following.[n]"
   },
   {
    "id": "0012e7",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“くうぞ、うらー”[n]",
-   "en": ""
+   "en": "\"I'll eat ya. Raah.\"[n]"
   },
   {
    "id": "001313",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは、きょうふの、あまり、[n]ぜっきょうした。[n]",
-   "en": ""
+   "en": "In my. Terror. I screamed.[n]"
   },
   {
    "id": "00135a",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“くわれて、たまるか。[n]うおー”[n]",
-   "en": ""
+   "en": "\"Like hell. You'll eat me. Uooh.\"[n]"
   },
   {
    "id": "001393",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは、たまらなく、[n]おそろしかったので[n]",
-   "en": ""
+   "en": "I was. Unbearably. Afraid. So...[n]"
   },
   {
    "id": "0013d4",
    "kind": "dlg",
    "speaker": "you",
    "jp": "うしろを、むいて、[n]にげだした。[n]",
-   "en": ""
+   "en": "...I turned. My back. And ran.[n]"
   },
   {
    "id": "00140d",
    "kind": "dlg",
    "speaker": "you",
    "jp": "だが、せなかごしに、[n]カニ星人の、どなりごえが、[n]",
-   "en": ""
+   "en": "But from. Behind me. The Crab Alien's.[n]Bellow...[n]"
   },
   {
    "id": "001456",
    "kind": "dlg",
    "speaker": "you",
    "jp": "きこえた。[n]",
-   "en": ""
+   "en": "...was heard.[n]"
   },
   {
    "id": "00147a",
    "kind": "dlg",
    "speaker": "you",
    "jp": "“にげるな、うらー”[n]",
-   "en": ""
+   "en": "\"Don't run away. Raah.\"[n]"
   },
   {
    "id": "0014a8",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは、にげた。[n]",
-   "en": ""
+   "en": "I. Ran.[n]"
   },
   {
    "id": "0014d2",
    "kind": "dlg",
    "speaker": "you",
    "jp": "にげて、にげて、にげまくって、[n]ひとばんじゅう、にげて、[n]",
-   "en": ""
+   "en": "I ran. And ran. And ran some more. All night.[n]I ran.[n]"
   },
   {
    "id": "001523",
    "kind": "dlg",
    "speaker": "you",
    "jp": "ここに、たどりついた。[n]",
-   "en": ""
+   "en": "And I ended up. Here.[n]"
   },
   {
    "id": "001553",
    "kind": "dlg",
    "speaker": "you",
    "jp": "と、いう、わけだ。[n]",
-   "en": ""
+   "en": "And there. You. Have it.[n]"
   },
   {
    "id": "00157f",
    "kind": "dlg",
    "speaker": "you",
    "jp": "ありがとう、おまえら。[n]",
-   "en": ""
+   "en": "Thank you. You two.[n]"
   },
   {
    "id": "0015af",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは、おまえらの、ことが、[n]だいすき、だぜ。[n]",
-   "en": ""
+   "en": "I love. You two. Very much.[n]"
   },
   {
    "id": "0015f6",
    "kind": "dlg",
    "speaker": "you",
    "jp": "だが、まてよ、[n]なんだか、へんだぞ。[n]",
-   "en": ""
+   "en": "But wait. Something. Is strange.[n]"
   },
   {
    "id": "001633",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おまえらの、なまえは、[n]かにざぶろうと、かにこ。[n]",
-   "en": ""
+   "en": "Your names. Are Kanizaburou. And Kaniko.[n]"
   },
   {
    "id": "00167c",
    "kind": "dlg",
    "speaker": "you",
    "jp": "そして、おれを、おそったのは、[n]カニ星人。[n]",
-   "en": ""
+   "en": "And what. Attacked me. Was a Crab Alien.[n]"
   },
   {
    "id": "0016bf",
    "kind": "dlg",
    "speaker": "you",
    "jp": "は。[n]",
-   "en": ""
+   "en": "Hah.[n]"
   },
   {
    "id": "0016dd",
    "kind": "dlg",
    "speaker": "you",
    "jp": "もしかして、おまえら、しょうたいは、[n]カニ星人じゃ、ないのか。[n]",
-   "en": ""
+   "en": "Could it be. That you two. Are really. Crab[n]Aliens?[n]"
   },
   {
    "id": "001734",
    "kind": "dlg",
    "speaker": "you",
    "jp": "うおお。あやうく、[n]だまされる、ところだった。[n]",
-   "en": ""
+   "en": "Uooh. I was nearly. Fooled.[n]"
   },
   {
    "id": "00177b",
    "kind": "dlg",
    "speaker": "you",
    "jp": "あたまが、よくて、よかった。[n]",
-   "en": ""
+   "en": "Thank goodness. I am. So smart.[n]"
   },
   {
    "id": "0017b1",
    "kind": "dlg",
    "speaker": "you",
    "jp": "くわれて、たまるか。[n]うおー[n]",
-   "en": ""
+   "en": "Like hell. You'll eat me. Uooh.[n]"
   },
   {
    "id": "0017e9",
    "kind": "dlg",
    "speaker": "you",
    "jp": "お、蟹子。[n]蟹三郎も。[n]",
-   "en": ""
+   "en": "Oh, Kaniko. And Kanizaburou too.[n]"
   },
   {
    "id": "001818",
    "kind": "dlg",
    "speaker": "you",
    "jp": "よくここがわかったな。[n]",
-   "en": ""
+   "en": "I'm surprised you found me here.[n]"
   },
   {
    "id": "001848",
    "kind": "dlg",
    "speaker": "you",
    "jp": "さすがだな。[n]感動して泣けてきたよ。[n]",
-   "en": ""
+   "en": "That's you two all over. I'm so touched, I[n]could cry.[n]"
   },
   {
    "id": "001885",
    "kind": "dlg",
    "speaker": "you",
    "jp": "実はおれ、とんでもない事件に[n]巻き込まれたんだ。[n]",
-   "en": ""
+   "en": "So listen, I got mixed up in something crazy.[n]"
   },
   {
    "id": "0018ce",
@@ -797,280 +797,280 @@
    "kind": "dlg",
    "speaker": "you",
    "jp": "ピンク色の怪光線を発する[n]カニ星人が現れてな。[n]",
-   "en": ""
+   "en": "This Crab Alien turned up, giving off some[n]weird pink ray.[n]"
   },
   {
    "id": "001958",
    "kind": "dlg",
    "speaker": "you",
    "jp": "カニ星人はすげー勢いでおれに[n]襲いかかってきた。[n]",
-   "en": ""
+   "en": "The Crab Alien came charging at me like you[n]wouldn't believe.[n]"
   },
   {
    "id": "0019a1",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おれは一晩中逃げて、[n]この山に辿り着いたんだ。[n]",
-   "en": ""
+   "en": "I spent the whole night running, and ended[n]up on this mountain.[n]"
   },
   {
    "id": "0019e8",
    "kind": "dlg",
    "speaker": "you",
    "jp": "サンキュー。[n]",
-   "en": ""
+   "en": "Thanks.[n]"
   },
   {
    "id": "001a0e",
    "kind": "dlg",
    "speaker": "you",
    "jp": "だがちょっと気になるな。[n]",
-   "en": ""
+   "en": "There's one thing bugging me, though.[n]"
   },
   {
    "id": "001a40",
    "kind": "dlg",
    "speaker": "you",
    "jp": "お前らの名前は蟹三郎と蟹子。[n]おれを襲ったのはカニ星人。[n]",
-   "en": ""
+   "en": "You guys are called Kanizaburou and Kaniko.[n]And it was a Crab Alien that attacked me.[n]"
   },
   {
    "id": "001a91",
    "kind": "dlg",
    "speaker": "you",
    "jp": "もしかしてさ、お前らの[n]正体はカニ星人だったりして？[n]",
-   "en": ""
+   "en": "You two wouldn't happen to be Crab Aliens[n]yourselves, would you?[n]"
   },
   {
    "id": "001ade",
    "kind": "dlg",
    "speaker": "you",
    "jp": "おぉ、予想が当たった。[n]",
-   "en": ""
+   "en": "Oh, I guessed right.[n]"
   },
   {
    "id": "001b0e",
    "kind": "dlg",
    "speaker": "you",
    "jp": "うわっ、すげえ怖い。[n]",
-   "en": ""
+   "en": "Whoa, that's really scary.[n]"
   },
   {
    "id": "001b3f",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "おれだって同じだ！[n]",
-   "en": ""
+   "en": "And I'm just the same![n]"
   },
   {
    "id": "001b6b",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "お前がピンチのときにはいつでも[n]駆けつけてやる！[n]",
-   "en": ""
+   "en": "Whenever you're in trouble, I'll come[n]running![n]"
   },
   {
    "id": "001bb4",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "はっはっは。[n]泣くな、バカもの！！[n]",
-   "en": ""
+   "en": "Ha ha ha! No crying, you fool!![n]"
   },
   {
    "id": "001bef",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "なんだと！？[n]それは恐ろしい話だ！！[n]",
-   "en": ""
+   "en": "What did you say!? What a horrifying story!![n]"
   },
   {
    "id": "001c2c",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "もう安心だ！[n]おれたちがいる！！[n]",
-   "en": ""
+   "en": "You're safe now! You've got us!![n]"
   },
   {
    "id": "001c65",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "くそう、[n]あとひといきというところで！！[n]",
-   "en": ""
+   "en": "Damn it! We were just one step away!![n]"
   },
   {
    "id": "001ca6",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "さすがだ、洋一！！[n]",
-   "en": ""
+   "en": "That's Youichi for you!![n]"
   },
   {
    "id": "001cd2",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "逃がさんッッ！！！[n]うおおおおーー！！！[n]",
-   "en": ""
+   "en": "YOU WON'T ESCAPE!!! UOOOOOOH!!![n]"
   },
   {
    "id": "001d16",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "おれだって、おなじさ。[n]",
-   "en": ""
+   "en": "It is. The same. For me.[n]"
   },
   {
    "id": "001d46",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "おまえが、ピンチの、ときには、[n]いつでも、かけつけるぜ。[n]",
-   "en": ""
+   "en": "Whenever. You are in. A pinch. I'll come.[n]Running.[n]"
   },
   {
    "id": "001d97",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "はっはっは。[n]なくなよ、こいつ。[n]",
-   "en": ""
+   "en": "Ha. Ha. Ha. Don't cry. You rascal.[n]"
   },
   {
    "id": "001dd0",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "なんだって。それは、[n]おそろしい、はなしだ。[n]",
-   "en": ""
+   "en": "What did. You say. That is. A terrifying. Tale.[n]"
   },
   {
    "id": "001e15",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "もう、あんしんだ。[n]おれたちが、いるからな。[n]",
-   "en": ""
+   "en": "You're safe. Now. For we. Are here.[n]"
   },
   {
    "id": "001e5a",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "くそう、あと、ひといき、[n]だったのに。[n]",
-   "en": ""
+   "en": "Curses. We were. So close.[n]"
   },
   {
    "id": "001e99",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "さすがに、おまえは、[n]あたまがいいな。[n]",
-   "en": ""
+   "en": "You really. Are. Smart.[n]"
   },
   {
    "id": "001ed8",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "にげるなー[n]うらーー[n]",
-   "en": ""
+   "en": "Don't run awaaay. Raaah.[n]"
   },
   {
    "id": "001f08",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "あぁ、おれもだ。[n]",
-   "en": ""
+   "en": "Yeah, me too.[n]"
   },
   {
    "id": "001f32",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "お前がピンチのときは[n]頑張って駆けつけるぜ。[n]",
-   "en": ""
+   "en": "When you're in trouble, I'll do my best to[n]come running.[n]"
   },
   {
    "id": "001f77",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "ははは。[n]おおげさなヤツだな。[n]",
-   "en": ""
+   "en": "Haha. You're laying it on a bit thick.[n]"
   },
   {
    "id": "001fae",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "ほんとかよ。[n]",
-   "en": ""
+   "en": "You serious?[n]"
   },
   {
    "id": "001fd4",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "ま、安心しな。[n]いまはおれたちがいるさ。[n]",
-   "en": ""
+   "en": "Well, relax. You've got us now.[n]"
   },
   {
    "id": "002015",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "ちっ、あとひといきだったのに。[n]さすがだな。[n]",
-   "en": ""
+   "en": "Tch, we were so close. You're good.[n]"
   },
   {
    "id": "00205a",
    "kind": "dlg",
    "speaker": "kas",
    "jp": "逃がさねーよ！[n]",
-   "en": ""
+   "en": "You're not getting away![n]"
   },
   {
    "id": "002085",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことなら[n]なんでもお見通しよ。[n]",
-   "en": ""
+   "en": "I can see right through you, whatever it is.[n]"
   },
   {
    "id": "0020c4",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "泣かないで、ね？[n]",
-   "en": ""
+   "en": "Don't cry, okay?[n]"
   },
   {
    "id": "0020ee",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "怖いわ・・[n]",
-   "en": ""
+   "en": "I'm scared...[n]"
   },
   {
    "id": "002112",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "・・・大変だったのね。[n]",
-   "en": ""
+   "en": "...That must have been awful.[n]"
   },
   {
    "id": "002142",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "・・よく気づいたわね。[n]",
-   "en": ""
+   "en": "...You noticed, did you?[n]"
   },
   {
    "id": "002172",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "食べるぞ、それー！[n]",
-   "en": ""
+   "en": "I'm going to eat you, here I come![n]"
   },
   {
    "id": "0021a1",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "お見通しだもん。[n]",
-   "en": ""
+   "en": "I see right through you.[n]"
   },
   {
    "id": "0021cb",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あぁ、泣かないで。[n]",
-   "en": ""
+   "en": "Oh, don't cry.[n]"
   },
   {
    "id": "0021f7",
@@ -1084,14 +1084,14 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "そう。[n]",
-   "en": ""
+   "en": "I see.[n]"
   },
   {
    "id": "00223b",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "へぇ。[n]",
-   "en": ""
+   "en": "Huh.[n]"
   },
   {
    "id": "00225b",
@@ -1105,98 +1105,98 @@
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことなら[n]なんでもお見通しだよ！[n]",
-   "en": ""
+   "en": "I can see right through you, no matter what![n]"
   },
   {
    "id": "0022c1",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "だってわたしたち、[n]愛しあっているのだから！！[n]",
-   "en": ""
+   "en": "'Cause you and me, we're in LOVE!![n]"
   },
   {
    "id": "002308",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "泣かないで！[n]マイ・スイート！！[n]",
-   "en": ""
+   "en": "Don't cry! My sweet!![n]"
   },
   {
    "id": "002341",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "わーーー！！[n]怖いよーーーー！！[n]",
-   "en": ""
+   "en": "Waaaaah!! I'm so scaaaared!![n]"
   },
   {
    "id": "00237a",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "大変だったねっ！！[n]",
-   "en": ""
+   "en": "You had it so rough, huh!![n]"
   },
   {
    "id": "0023a6",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "よく気づいたねっ！！[n]",
-   "en": ""
+   "en": "Way to notice, huh!![n]"
   },
   {
    "id": "0023d4",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "食うぞーーー！！[n]うらーー！！！[n]",
-   "en": ""
+   "en": "I'll eat yaaaa!! Raaaaah!!![n]"
   },
   {
    "id": "002410",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "あなたのことは[n]なんでもお見通しだよー[n]",
-   "en": ""
+   "en": "I see right through yooou, no matter whaaat.[n]"
   },
   {
    "id": "00244f",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "だってわたしたち、[n]愛しあっているからー[n]",
-   "en": ""
+   "en": "Because you and I are in looove.[n]"
   },
   {
    "id": "002490",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "泣かないでくださーい。[n]",
-   "en": ""
+   "en": "Please don't cryyy.[n]"
   },
   {
    "id": "0024c0",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "怖いよー[n]怖いよー[n]",
-   "en": ""
+   "en": "I'm scaaared. I'm scaaared.[n]"
   },
   {
    "id": "0024eb",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "大変だったですねー[n]",
-   "en": ""
+   "en": "That must have been very haaard for you.[n]"
   },
   {
    "id": "002517",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "よく気づきましたー[n]",
-   "en": ""
+   "en": "Very good, you noooticed.[n]"
   },
   {
    "id": "002543",
    "kind": "dlg",
    "speaker": "kan",
    "jp": "食べるぞー。うらー[n]",
-   "en": ""
+   "en": "I'm going to eat youuu. Raaah.[n]"
   },
   {
    "id": "0025ef",
@@ -1208,7 +1208,7 @@
    "id": "00269f",
    "kind": "place",
    "jp": "第二視聴覚室",
-   "en": ""
+   "en": "AV Room 2"
   },
   {
    "id": "002b19",

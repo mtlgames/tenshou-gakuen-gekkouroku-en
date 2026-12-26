@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あら、偶然ね。[n]",
-   "en": ""
+   "en": "Oh. Funny meeting you here.[n]"
   },
   {
    "id": "000040",
@@ -20,245 +20,245 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ぶらぶらしてただけ。[n]うん、もうすぐ寮に帰るよ。[n]",
-   "en": ""
+   "en": "Just wandering around. Yeah, I'm heading[n]back to the dorm soon.[n]"
   },
   {
    "id": "0000a7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしが口出すことじゃないけど、[n]早く戻って休んだ方がいいよ。[n]",
-   "en": ""
+   "en": "It's not my place to say, but you should go[n]back early and get some rest.[n]"
   },
   {
    "id": "0000fc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "突然なにがあるかわかんないから。[n]",
-   "en": ""
+   "en": "You never know when something might[n]happen.[n]"
   },
   {
    "id": "000134",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あんまり遊びほうけてると、[n]",
-   "en": ""
+   "en": "If all you ever do is goof off...[n]"
   },
   {
    "id": "000166",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いざという時に役に立たなかったり[n]するからね。[n]",
-   "en": ""
+   "en": "...you might end up being no use when it[n]counts.[n]"
   },
   {
    "id": "0001ab",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、これ、説教だよ。[n]",
-   "en": ""
+   "en": "Yeah, this is a lecture.[n]"
   },
   {
    "id": "0001d9",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悪い？[n]",
-   "en": ""
+   "en": "Got a problem with that?[n]"
   },
   {
    "id": "0001f7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別にいいじゃない、[n]正論なんだから。[n]",
-   "en": ""
+   "en": "What's wrong with it? I'm right, aren't I?[n]"
   },
   {
    "id": "000232",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういうわけで、また明日ね。[n]うん、バイバイ。[n]",
-   "en": ""
+   "en": "So that's that. See you tomorrow. Yeah, bye.[n]"
   },
   {
    "id": "000277",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]は？[n]まだ、ぶらぶらして行くの？[n]",
-   "en": ""
+   "en": "What about you, [c:610300]? Are[n]you going to wander around some more?[n]"
   },
   {
    "id": "0002b1",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "余裕だね。[n]",
-   "en": ""
+   "en": "Must be nice to be so relaxed.[n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし、今日の特訓で疲れたよ。[n]遊び回る元気はないなあ。[n]",
-   "en": ""
+   "en": "Today's training wore me out. I don't have the[n]energy to run around having fun.[n]"
   },
   {
    "id": "000322",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "映画観るくらいなら[n]出来そうだけど・・[n]",
-   "en": ""
+   "en": "I could probably manage a movie, though...[n]"
   },
   {
    "id": "00035d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、そうだね。[n]今日はおとなしく帰るよ。[n]",
-   "en": ""
+   "en": "Yeah, you're right. I'll be good and go home[n]today.[n]"
   },
   {
    "id": "00039e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、わたし、一人で帰るよ。[n]",
-   "en": ""
+   "en": "Oh, I'll go back by myself.[n]"
   },
   {
    "id": "0003d0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、また明日。[n]バイバイ。[n]",
-   "en": ""
+   "en": "Yeah, see you tomorrow. Bye.[n]"
   },
   {
    "id": "000403",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・ま、いいけど。[n]ヒマだし。[n]",
-   "en": ""
+   "en": "...Well, fine. I'm not busy.[n]"
   },
   {
    "id": "000438",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なに観ようか？[n]面白そうなのやってる？[n]",
-   "en": ""
+   "en": "What should we see? Is there anything good[n]on?[n]"
   },
   {
    "id": "000475",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、コメディやってる。[n]笑えそうだね。[n]",
-   "en": ""
+   "en": "Oh, there's a comedy. That could be good for[n]a laugh.[n]"
   },
   {
    "id": "0004b2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よし、これに決定。[n]",
-   "en": ""
+   "en": "Okay, this one it is.[n]"
   },
   {
    "id": "0004dc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "チケット買うよ。[n]",
-   "en": ""
+   "en": "I'm getting the tickets.[n]"
   },
   {
    "id": "000504",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ポップコーンとか食べる人？[n]",
-   "en": ""
+   "en": "Are you the type who eats popcorn and stuff?[n]"
   },
   {
    "id": "000536",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたしは食べないなぁ。[n]",
-   "en": ""
+   "en": "I'm not.[n]"
   },
   {
    "id": "000564",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "パンフレットも買わない人。[n]",
-   "en": ""
+   "en": "I'm also the type who doesn't buy the[n]program.[n]"
   },
   {
    "id": "000596",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あとジュースは外の[n]自販機で買ってから持ち込む人。[n]",
-   "en": ""
+   "en": "And the type who gets her juice from a[n]vending machine outside and sneaks it in.[n]"
   },
   {
    "id": "0005df",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "準備ＯＫ？[n]じゃ、観よう。[n]",
-   "en": ""
+   "en": "All set? Then let's go watch.[n]"
   },
   {
    "id": "000610",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あーー、面白かった。[n]けっこう笑えたね。[n]",
-   "en": ""
+   "en": "Ahh, that was good. It was actually pretty[n]funny.[n]"
   },
   {
    "id": "00064f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、いい気分転換になったよ。[n]最近、いろいろヘビーだったから。[n]",
-   "en": ""
+   "en": "Yeah, that was a nice change of pace. Things[n]have been kind of heavy lately.[n]"
   },
   {
    "id": "0006a6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "気分すっきり。[n]頭も冴えてきて・・[n]",
-   "en": ""
+   "en": "I feel a lot better. My head's getting clearer,[n]too...[n]"
   },
   {
    "id": "0006df",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いいアイディアが浮かんできた。[n]",
-   "en": ""
+   "en": "I just had a good idea.[n]"
   },
   {
    "id": "000715",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『クロウズドＷ』を覚えた。[n]",
-   "en": ""
+   "en": "Learned Closed W.[n]"
   },
   {
    "id": "000747",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ヒマがあったら、[n]また映画観てもいいよ。[n]",
-   "en": ""
+   "en": "If I'm not busy, I wouldn't mind seeing a[n]movie with you again.[n]"
   },
   {
    "id": "000786",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ヒマがあったら、ね。[n]",
-   "en": ""
+   "en": "If I'm not busy, that is.[n]"
   },
   {
    "id": "0007b2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、じゃあ、今日はこれで。[n]",
-   "en": ""
+   "en": "Yeah, so I'll get going for today.[n]"
   },
   {
    "id": "0007e6",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "また明日、学校でね。[n]うん、バイバイ。[n]",
-   "en": ""
+   "en": "See you tomorrow at school. Yeah, bye.[n]"
   },
   {
    "id": "00083c",
@@ -270,13 +270,13 @@
    "id": "0009e3",
    "kind": "choice",
    "jp": "寮に帰る。",
-   "en": ""
+   "en": "Let's go back to the dorm."
   },
   {
    "id": "0009f3",
    "kind": "choice",
    "jp": "一緒に映画を観る。",
-   "en": ""
+   "en": "Let's see a movie together."
   }
  ]
 }

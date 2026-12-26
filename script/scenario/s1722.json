@@ -6,133 +6,133 @@
    "kind": "dlg",
    "speaker": "krh",
    "jp": "羅生さま。この呉羽、かならずや[n]あなたの無念晴らしてみせます・・・[n]",
-   "en": ""
+   "en": "Rashou-sama. I, Kureha, swear to you that I[n]shall avenge your bitter end...[n]"
   },
   {
    "id": "000073",
    "kind": "dlg",
    "speaker": "gak",
    "jp": "キャーーーーー！！！！[n]",
-   "en": ""
+   "en": "Eeeeeeeeek!!!![n]"
   },
   {
    "id": "0000a1",
    "kind": "dlg",
    "speaker": "gak",
    "jp": "な、なに？？？？[n]",
-   "en": ""
+   "en": "Wh-What's that????[n]"
   },
   {
    "id": "0000c9",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんだぁ、またあの変な化け物かぁ？[n]",
-   "en": ""
+   "en": "What now? Those weird monsters again?[n]"
   },
   {
    "id": "000103",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "そ、そうみたい。[n][c:610f00]たちに知らせてくる！[n]",
-   "en": ""
+   "en": "I-It looks like it. I'll go tell[n][c:610f00] and the others![n]"
   },
   {
    "id": "000146",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう、気をつけろよ。[n]こっちはなんとか時間かせいどくよ。[n]",
-   "en": ""
+   "en": "Right! Watch yourself! I'll buy us some time[n]here, one way or another![n]"
   },
   {
    "id": "000195",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "え、時間をかせぐって？[n]",
-   "en": ""
+   "en": "Huh? What do you mean, buy us some time?[n]"
   },
   {
    "id": "0001c3",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "化け物でもバットでぶん殴られたら[n]痛いだろ？[n]",
-   "en": ""
+   "en": "Even a monster's bound to feel it if you[n]clobber him with a bat, no?[n]"
   },
   {
    "id": "000206",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "もらった妙なお札みたいなヤツも[n]巻き付けてあるから[n]",
-   "en": ""
+   "en": "And I've wrapped that weird paper charm[n]they gave me around it...[n]"
   },
   {
    "id": "00024f",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "なんとかなるんじゃねぇのか？[n]",
-   "en": ""
+   "en": "...so I dare say I'll manage somehow![n]"
   },
   {
    "id": "000283",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "き、気をつけてくださいね。[n]",
-   "en": ""
+   "en": "P-Please be careful, okay?[n]"
   },
   {
    "id": "0002b5",
    "kind": "dlg",
    "speaker": "dat",
    "jp": "おう。[n]",
-   "en": ""
+   "en": "Right![n]"
   },
   {
    "id": "0002d3",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今度はなに？[n]",
-   "en": ""
+   "en": "What is it this time?[n]"
   },
   {
    "id": "0002f7",
    "kind": "dlg",
    "speaker": "him",
    "jp": "おちおち、寝てもいられないのぉ？[n]お肌に悪いわ。[n]",
-   "en": ""
+   "en": "Can't a girl get a wink of sleep around here?[n]It's murder on my skin.[n]"
   },
   {
    "id": "00033e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "わからん。[n]見張りからの連絡も入ってない。[n]",
-   "en": ""
+   "en": "No idea. We haven't heard from the lookouts[n]either.[n]"
   },
   {
    "id": "00037f",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "あ、あの。[n]体育館で爆発が！[n]",
-   "en": ""
+   "en": "U-Um! There was an explosion in the[n]gymnasium![n]"
   },
   {
    "id": "0003b2",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "体育館やて？[n]あっちはカメラが生きてたはずやで。[n]",
-   "en": ""
+   "en": "The gymnasium? The cameras over there[n]were s'posed to still be workin'.[n]"
   },
   {
    "id": "0003f9",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ありがとう、七瀬さん。[n]あとはこっちでなんとかするわ。[n]",
-   "en": ""
+   "en": "Thanks, Nanase-san. We'll take it from here.[n]"
   },
   {
    "id": "000446",
    "kind": "dlg",
    "speaker": "him",
    "jp": "タカ、頼むわよ。[n]",
-   "en": ""
+   "en": "Taka, I'm counting on you.[n]"
   },
   {
    "id": "00046e",
@@ -145,25 +145,25 @@
    "id": "00054c",
    "kind": "place",
    "jp": "謎の空間",
-   "en": ""
+   "en": "Mysterious Space"
   },
   {
    "id": "000662",
    "kind": "name",
    "jp": "学生",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "00067b",
    "kind": "name",
    "jp": "学生",
-   "en": ""
+   "en": "Student"
   },
   {
    "id": "000a2a",
    "kind": "caption",
    "jp": "体育館",
-   "en": ""
+   "en": "Gymnasium"
   }
  ]
 }

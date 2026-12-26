@@ -6,56 +6,56 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ、これが銀の鈴・・・・・[n]呪術的シンボルではないようだな。[n]",
-   "en": ""
+   "en": "Hm. So this is the Silver Bell... It does not[n]appear to be a mystic symbol.[n]"
   },
   {
    "id": "00006f",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "しかし、これは鳴るのであろうか？[n]それ以前に銀ではないように見えるが…[n]",
-   "en": ""
+   "en": "But does it ring, I wonder? Indeed, it does not[n]even look to be silver...[n]"
   },
   {
    "id": "0000cc",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "しかし人が多いな。[n]なにか祭事でもあるのか？[n]",
-   "en": ""
+   "en": "What a throng of people. Is there some[n]festival today?[n]"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ・・そういえば昼飯がまだだったな。[n]",
-   "en": ""
+   "en": "Hm... Come to think of it, I have yet to take[n]my midday meal.[n]"
   },
   {
    "id": "00014d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "たしか、婆やが握り飯を作ってくれて[n]いたはずだが・・[n]",
-   "en": ""
+   "en": "If memory serves, Nanny made me some rice[n]balls for the road...[n]"
   },
   {
    "id": "000198",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おーい、見つかったかぁ？[n]",
-   "en": ""
+   "en": "Heeey, you find her yet?[n]"
   },
   {
    "id": "0001c8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "銀の鈴の前にいるって聞いたけど・・・[n]",
-   "en": ""
+   "en": "I heard she would be in front of the Silver[n]Bell...[n]"
   },
   {
    "id": "000204",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あれ・・・・かな？[n]",
-   "en": ""
+   "en": "Would that be... her?[n]"
   },
   {
    "id": "00022e",
@@ -69,14 +69,14 @@
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あの、おにぎり頬張ってる女か？？[n]",
-   "en": ""
+   "en": "What, the girl stuffing her face with a rice[n]ball??[n]"
   },
   {
    "id": "000280",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの・・・天照館からの？[n]",
-   "en": ""
+   "en": "Excuse me... Would you be the one from[n]Tenshoukan?[n]"
   },
   {
    "id": "0002b0",
@@ -90,126 +90,126 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたむぐぅは天照むぐむ[n]執行ぐぐぅ水間むぐぐうむぐぐぐ。[n]",
-   "en": ""
+   "en": "I ammf Mimammf mmf the Tenshou-mmf[n]Execummf Commimmf.[n]"
   },
   {
    "id": "000319",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "よろしくむぐぅぐぅぅ、むぐぐ。[n]",
-   "en": ""
+   "en": "I ammf in your cammf, mmf mmf.[n]"
   },
   {
    "id": "00034f",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あの、全部のみこんでからでいいですよ。[n]",
-   "en": ""
+   "en": "Um, please, finish swallowing first.[n]"
   },
   {
    "id": "00038d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "むぐぅ。[n]",
-   "en": ""
+   "en": "Mmmf.[n]"
   },
   {
    "id": "0003ad",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたしは天照館高校執行部、[n][r:5:みまたにききょう]水間谷桔梗。よろしくお願いいたす。[n]",
-   "en": ""
+   "en": "I am Kikyou Mimatani, of the Tenshoukan[n]High School Executive Committee. I am in[n]your care.[n]"
   },
   {
    "id": "000419",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、月詠学院退魔班、館脇道文です。[n]よろしく。[n]",
-   "en": ""
+   "en": "Ah, Michifumi Tatewaki, Tsukuyomi Academy[n]Exorcism Squad. A pleasure.[n]"
   },
   {
    "id": "00045e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、おにぎりのこと、[n]華麗にスルーしたぞ・・・[n]",
-   "en": ""
+   "en": "Dude, she just totally breezed past the rice[n]ball thing...[n]"
   },
   {
    "id": "0004a5",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ん？その制服は・・・天照館の。[n]つまり・・・・[n]",
-   "en": ""
+   "en": "Hm? That uniform is... Tenshoukan's. Which[n]means...[n]"
   },
   {
    "id": "0004ea",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "つまり・・・[n]",
-   "en": ""
+   "en": "Which means...[n]"
   },
   {
    "id": "00050e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "『こすぷれ』ということですな。[n]ずいぶんと凝った装いだこと。[n]",
-   "en": ""
+   "en": "So this is what they call 'cosplay'. A most[n]elaborate costume, I must say.[n]"
   },
   {
    "id": "000561",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ。わたしも愛している。[n]",
-   "en": ""
+   "en": "Hm. I love you as well.[n]"
   },
   {
    "id": "000593",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "それで、きみが出迎えの交歓学生か？[n]",
-   "en": ""
+   "en": "So then, are you the exchange student, come[n]to meet me?[n]"
   },
   {
    "id": "0005cd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、またスルーされたぞ。[n]",
-   "en": ""
+   "en": "Dude, she breezed right past that one too.[n]"
   },
   {
    "id": "0005ff",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "やはり、そうか。[n]",
-   "en": ""
+   "en": "It is as I thought, then.[n]"
   },
   {
    "id": "000627",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "あ、ちがうのか。[n]",
-   "en": ""
+   "en": "Ah, I am mistaken?[n]"
   },
   {
    "id": "00064f",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ん？交歓学生？[n]",
-   "en": ""
+   "en": "Hm? The exchange student?[n]"
   },
   {
    "id": "000675",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "そーいえば、見覚えがあるような[n]ないような。[n]",
-   "en": ""
+   "en": "Now that you mention it, I may have seen you[n]before. Or I may not.[n]"
   },
   {
    "id": "0006b8",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "執行部にいた？[n]ふむ。南宮総代の弟さん？違う？[n]",
-   "en": ""
+   "en": "You were on the Committee? Hm. President[n]Nanguu's little brother? No?[n]"
   },
   {
    "id": "0006fd",
@@ -223,70 +223,70 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おーー思い出した。思い出した。[n][c:600000]な。ふむ、覚えた。[n]",
-   "en": ""
+   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed to[n]memory.[n]"
   },
   {
    "id": "00076c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "次は忘れない。[n]",
-   "en": ""
+   "en": "I shall not forget next time.[n]"
   },
   {
    "id": "000792",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "絶対知らなかったぞ・・・[n]",
-   "en": ""
+   "en": "She SO had no idea who he was...[n]"
   },
   {
    "id": "0007c2",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "やはり、そうか。[n]",
-   "en": ""
+   "en": "It is as I thought, then.[n]"
   },
   {
    "id": "0007ea",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちがう、ちがう、[n]こいつは天照郷からの交歓学生、[n]",
-   "en": ""
+   "en": "No, no, this guy's the exchange student from[n]Tenshou Village...[n]"
   },
   {
    "id": "000831",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "って知ってるんじゃないの？[n]",
-   "en": ""
+   "en": "Wait, shouldn't you know that?[n]"
   },
   {
    "id": "000863",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "同じ執行部だったんでしょう？[n]",
-   "en": ""
+   "en": "You were on the same Committee, right?[n]"
   },
   {
    "id": "000897",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ん？[n]交歓学生？[n]",
-   "en": ""
+   "en": "Hm? The exchange student?[n]"
   },
   {
    "id": "0008be",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "そーいえば、見覚えがあるような[n]ないような。[n]",
-   "en": ""
+   "en": "Now that you mention it, I may have seen you[n]before. Or I may not.[n]"
   },
   {
    "id": "000901",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "執行部にいた？[n]ふむ。南宮総代の弟さん？違う？[n]",
-   "en": ""
+   "en": "You were on the Committee? Hm. President[n]Nanguu's little brother? No?[n]"
   },
   {
    "id": "000946",
@@ -300,56 +300,56 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おーー思い出した。思い出した。[n][c:600000]な。ふむ、覚えた。[n]",
-   "en": ""
+   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed to[n]memory.[n]"
   },
   {
    "id": "0009b5",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "次は忘れない。[n]",
-   "en": ""
+   "en": "I shall not forget next time.[n]"
   },
   {
    "id": "0009db",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "絶対知らなかったぞ・・・[n]",
-   "en": ""
+   "en": "She SO had no idea who he was...[n]"
   },
   {
    "id": "000a0b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ナイス突っ込み。[n]",
-   "en": ""
+   "en": "Nice comeback.[n]"
   },
   {
    "id": "000a33",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ、ちがうのか。[n]東京の子は扱いがむずかしいのう。[n]",
-   "en": ""
+   "en": "Hm, I am mistaken, then. Tokyo children are[n]a difficult lot to handle.[n]"
   },
   {
    "id": "000a7e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ん？[n]交歓学生？[n]",
-   "en": ""
+   "en": "Hm? The exchange student?[n]"
   },
   {
    "id": "000aa5",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "そーいえば、見覚えがあるような[n]ないような。[n]",
-   "en": ""
+   "en": "Now that you mention it, I may have seen you[n]before. Or I may not.[n]"
   },
   {
    "id": "000ae8",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "執行部にいた？[n]ふむ。南宮総代の弟さん？違う？[n]",
-   "en": ""
+   "en": "You were on the Committee? Hm. President[n]Nanguu's little brother? No?[n]"
   },
   {
    "id": "000b2d",
@@ -363,49 +363,49 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おーー思い出した。思い出した。[n][c:600000]な。ふむ、覚えた。[n]",
-   "en": ""
+   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed to[n]memory.[n]"
   },
   {
    "id": "000b9c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "次は忘れない。[n]",
-   "en": ""
+   "en": "I shall not forget next time.[n]"
   },
   {
    "id": "000bc2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "絶対知らなかったぞ・・・[n]",
-   "en": ""
+   "en": "She SO had no idea who he was...[n]"
   },
   {
    "id": "000bf2",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ、ちがうのか。[n]東京の子は扱いがむずかしいのう。[n]",
-   "en": ""
+   "en": "Hm, I am mistaken, then. Tokyo children are[n]a difficult lot to handle.[n]"
   },
   {
    "id": "000c3d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ん？[n]交歓学生？[n]",
-   "en": ""
+   "en": "Hm? The exchange student?[n]"
   },
   {
    "id": "000c64",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "そーいえば、見覚えがあるような[n]ないような。[n]",
-   "en": ""
+   "en": "Now that you mention it, I may have seen you[n]before. Or I may not.[n]"
   },
   {
    "id": "000ca7",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "執行部にいた？[n]ふむ。南宮総代の弟さん？違う？[n]",
-   "en": ""
+   "en": "You were on the Committee? Hm. President[n]Nanguu's little brother? No?[n]"
   },
   {
    "id": "000cec",
@@ -419,203 +419,203 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "おーー思い出した。思い出した。[n][c:600000]な。ふむ、覚えた。[n]",
-   "en": ""
+   "en": "Ohhh, I remember now, I remember.[n][c:600000], was it? Hm. Committed to[n]memory.[n]"
   },
   {
    "id": "000d5b",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "次は忘れない。[n]",
-   "en": ""
+   "en": "I shall not forget next time.[n]"
   },
   {
    "id": "000d81",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "絶対知らなかったぞ・・・[n]",
-   "en": ""
+   "en": "She SO had no idea who he was...[n]"
   },
   {
    "id": "000db1",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "そっちは？[n]",
-   "en": ""
+   "en": "And you are?[n]"
   },
   {
    "id": "000dd3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、おれは結崎亮。[n]",
-   "en": ""
+   "en": "Oh, me? I'm Ryou Yuuzaki.[n]"
   },
   {
    "id": "000dff",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "んでこっちは、学長の娘・・[n]じゃなかった、妹の姫宮夕。[n]",
-   "en": ""
+   "en": "And this here's the headmistress's daughter...[n]I mean, her little sister, Yuu Himemiya.[n]"
   },
   {
    "id": "000e4c",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・あの、夕です。[n]",
-   "en": ""
+   "en": "Ah... Um, I am Yuu.[n]"
   },
   {
    "id": "000e7a",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ん・・・・・[n]",
-   "en": ""
+   "en": "Hm...[n]"
   },
   {
    "id": "000e9e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "東京には怪異が多いとは聞いていたが、[n]昼の日中に街中を[r:2:かっぽ]闊歩してるとは・・・[n]",
-   "en": ""
+   "en": "I had heard that Tokyo abounds in[n]apparitions, but to think one would stroll the[n]streets in broad daylight...[n]"
   },
   {
    "id": "000f0c",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え・・・わ、わたし・・・？[n]",
-   "en": ""
+   "en": "Huh...? M-Me...?[n]"
   },
   {
    "id": "000f3e",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "しばし動くなよ。[n]太刀筋が外れるから。[n]",
-   "en": ""
+   "en": "Hold still a moment. Lest my blade stray from[n]its line.[n]"
   },
   {
    "id": "000f7b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "わーー、待った待った待った。[n]夕は事情があるんだ。[n]",
-   "en": ""
+   "en": "Whoaaa, wait, wait, wait! There's a story[n]behind Yuu, okay?[n]"
   },
   {
    "id": "000fc4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おびえるから、その刀は戻してくれ。[n]",
-   "en": ""
+   "en": "You're scaring her, so put the sword away,[n]will ya?[n]"
   },
   {
    "id": "000ffe",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ふむ・・・・・事情と。[n]",
-   "en": ""
+   "en": "Hm... A story, you say.[n]"
   },
   {
    "id": "00102c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "これは失礼した。ぺこり。[n]",
-   "en": ""
+   "en": "Then I beg your pardon. Bow.[n]"
   },
   {
    "id": "00105c",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "そ、それより早く行こうぜ・・・[n]僕ら、ずいぶんと目立ってるぞ。[n]",
-   "en": ""
+   "en": "N-Never mind that, let's just go... We're[n]attracting a great deal of attention.[n]"
   },
   {
    "id": "0010b1",
    "kind": "dlg",
    "speaker": "pol",
    "jp": "ちょっと、君たち・・・[n]通報があったんだが。[n]",
-   "en": ""
+   "en": "Excuse me, you kids... We've had a call about[n]you.[n]"
   },
   {
    "id": "0010f4",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あ、いえ、その・・・失礼しまーーす。[n]",
-   "en": ""
+   "en": "Oh, no, uh, we were just... 'Scuse uuus![n]"
   },
   {
    "id": "001130",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ご、ごめんなさい。[n]",
-   "en": ""
+   "en": "I-I am sorry.[n]"
   },
   {
    "id": "00115a",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "こちら、理事長からの書状です。[n]",
-   "en": ""
+   "en": "Here is a letter from the Chairman.[n]"
   },
   {
    "id": "001190",
    "kind": "dlg",
    "speaker": "him",
    "jp": "えっと・・・どれどれ・・・・[n]",
-   "en": ""
+   "en": "Let's see... What have we here...[n]"
   },
   {
    "id": "0011c4",
    "kind": "dlg",
    "speaker": "him",
    "jp": "ふーん。[n]そっちもそっちで苦労してるようね。[n]",
-   "en": ""
+   "en": "Hmm. Sounds like you people have your own[n]share of troubles.[n]"
   },
   {
    "id": "001207",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "えぇ。今回の御封地の一件、[n]",
-   "en": ""
+   "en": "Yes. As for this matter of the Seal Sites,[n]"
   },
   {
    "id": "001239",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "神祇庁と月詠が主導で動いたのを[n]良しとしない意見が多く、[n]",
-   "en": ""
+   "en": "many do not approve that the Divine Affairs[n]Agency and Tsukuyomi took the lead in it.[n]"
   },
   {
    "id": "001288",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "『東京がことを起こしたのだから、[n]東京が決着をつけるべきだ』[n]",
-   "en": ""
+   "en": "'It was Tokyo that began this affair, so it is[n]Tokyo that should end it.'[n]"
   },
   {
    "id": "0012db",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "という流れになっています。[n]",
-   "en": ""
+   "en": "Such is the prevailing mood.[n]"
   },
   {
    "id": "00130d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "わたし自身も、今回は天照郷を襲った[n]天魔を追う名目で来ています。[n]",
-   "en": ""
+   "en": "I myself have come on the pretext of pursuing[n]the tenma that attacked Tenshou Village.[n]"
   },
   {
    "id": "001364",
    "kind": "dlg",
    "speaker": "him",
    "jp": "名目・・・ね。[n]それが終わったら？[n]",
-   "en": ""
+   "en": "Pretext... huh. And once that's done?[n]"
   },
   {
    "id": "00139d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "南宮総代から、それなりの指示は[n]受けています。[n]",
-   "en": ""
+   "en": "I have received certain instructions from[n]President Nanguu.[n]"
   },
   {
    "id": "0013e2",
@@ -629,103 +629,103 @@
    "kind": "dlg",
    "speaker": "him",
    "jp": "それでそっちが追ってる天魔の[n]潜伏先はわかってるのね。[n]",
-   "en": ""
+   "en": "So you know where this tenma you're after is[n]hiding, then.[n]"
   },
   {
    "id": "001453",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "はい。[n]",
-   "en": ""
+   "en": "Yes.[n]"
   },
   {
    "id": "001471",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "明日にでも乗り込む予定です。[n]助力をお願いいたします。[n]",
-   "en": ""
+   "en": "I intend to strike as early as tomorrow. I ask[n]for your aid.[n]"
   },
   {
    "id": "0014be",
    "kind": "dlg",
    "speaker": "him",
    "jp": "了解。[n][c:611400]、館脇、たのむわね。[n]",
-   "en": ""
+   "en": "Got it. [c:611400], Tatewaki, I'm[n]counting on you.[n]"
   },
   {
    "id": "0014f7",
    "kind": "dlg",
    "speaker": "him",
    "jp": "それから、女子寮の方に部屋を[n]用意してもらってあるから、[n]",
-   "en": ""
+   "en": "Also, I've had them get a room ready for you[n]in the girls' dorm,[n]"
   },
   {
    "id": "001546",
    "kind": "dlg",
    "speaker": "him",
    "jp": "今日はそっちに泊まって頂戴。[n]",
-   "en": ""
+   "en": "so you can stay there tonight.[n]"
   },
   {
    "id": "00157a",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "かたじけない。[n]",
-   "en": ""
+   "en": "I am in your debt.[n]"
   },
   {
    "id": "001647",
    "kind": "place",
    "jp": "東京駅",
-   "en": ""
+   "en": "Tokyo Station"
   },
   {
    "id": "0016b1",
    "kind": "name",
    "jp": "女学生",
-   "en": ""
+   "en": "Schoolgirl"
   },
   {
    "id": "0016de",
    "kind": "name",
    "jp": "女学生",
-   "en": ""
+   "en": "Schoolgirl"
   },
   {
    "id": "001710",
    "kind": "name",
    "jp": "女学生",
-   "en": ""
+   "en": "Schoolgirl"
   },
   {
    "id": "001747",
    "kind": "name",
    "jp": "女学生",
-   "en": ""
+   "en": "Schoolgirl"
   },
   {
    "id": "0018e5",
    "kind": "name",
    "jp": "女学生",
-   "en": ""
+   "en": "Schoolgirl"
   },
   {
    "id": "001908",
    "kind": "name",
    "jp": "女学生",
-   "en": ""
+   "en": "Schoolgirl"
   },
   {
    "id": "00193c",
    "kind": "name",
    "jp": "女学生",
-   "en": ""
+   "en": "Schoolgirl"
   },
   {
    "id": "001985",
    "kind": "name",
    "jp": "女学生",
-   "en": ""
+   "en": "Schoolgirl"
   },
   {
    "id": "00214e",
@@ -737,7 +737,7 @@
    "id": "00232f",
    "kind": "caption",
    "jp": "学院外・夕",
-   "en": "Off Campus - Dusk"
+   "en": "Town - Evening"
   }
  ]
 }

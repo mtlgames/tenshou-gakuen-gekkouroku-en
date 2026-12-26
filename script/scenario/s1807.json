@@ -6,343 +6,343 @@
    "kind": "dlg",
    "speaker": "otk",
    "jp": "おのれぇ・・・だが無為には死なぬ・・[n]貴様らクズどもも・・・道連れにぃ！[n]",
-   "en": ""
+   "en": "Curse you... Yet I'll not die in vain... You[n]scum... shall come with meee![n]"
   },
   {
    "id": "000079",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "これは？[n]",
-   "en": ""
+   "en": "What is this?[n]"
   },
   {
    "id": "000099",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "悪あがきを！[n]",
-   "en": ""
+   "en": "He just won't go down quietly![n]"
   },
   {
    "id": "0000bd",
    "kind": "dlg",
    "speaker": "hiw",
    "jp": "空間が歪んでいる・・・[n]残っている結界を収束させる気か・・・[n]",
-   "en": ""
+   "en": "Space is warping... He means to collapse[n]what's left of the barrier...[n]"
   },
   {
    "id": "000110",
    "kind": "dlg",
    "speaker": "rin",
    "jp": "そんなことをしたら・・・[n]",
-   "en": ""
+   "en": "If he does that...[n]"
   },
   {
    "id": "000140",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "よく戦った、[c:600100]。[n]我が遣わされた役目は果たした。[n]",
-   "en": ""
+   "en": "You have fought well, [c:600100]. The[n]task for which I was sent is fulfilled.[n]"
   },
   {
    "id": "00018b",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "その多くはお前のおかげだ。[n]",
-   "en": ""
+   "en": "Much of that is owed to you.[n]"
   },
   {
    "id": "0001bd",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "お前の験力は、お前自身のものではない。[n]",
-   "en": ""
+   "en": "Your gen power is not your own.[n]"
   },
   {
    "id": "0001fb",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "我が宿ったことで現れ出たものに[n]すぎない。[n]",
-   "en": ""
+   "en": "It is but a thing that came forth because I[n]dwelt within you.[n]"
   },
   {
    "id": "00023c",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "だが、他の験力持つ者もまた、[n]その魂に幾ばくかの神を宿している。[n]",
-   "en": ""
+   "en": "Yet the others who hold gen power, they too[n]harbor some small part of a god in their souls.[n]"
   },
   {
    "id": "000293",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "その現れである魂神と験力。[n]",
-   "en": ""
+   "en": "The tamagami and gen power are the signs of[n]it.[n]"
   },
   {
    "id": "0002c5",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "それは、お前と我との関係と[n]近しいものだ。[n]",
-   "en": ""
+   "en": "That is akin to the bond between you and me.[n]"
   },
   {
    "id": "000306",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "役目を終えた我は、お前をこの場から[n]守り、静かに眠りにつくのみだ。[n]",
-   "en": ""
+   "en": "My task is done. I need only guard you from[n]what comes here, and pass quietly into sleep.[n]"
   },
   {
    "id": "00035f",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "だが望むのなら、この[r:2:まがまが]禍々しい気を[n]我が力にて吹き飛ばしてくれよう。[n]",
-   "en": ""
+   "en": "Yet if you wish it, I shall blow away this[n]baleful force with my own power.[n]"
   },
   {
    "id": "0003c7",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "だが、そのためには我を[n]解き放つ必要がある。[n]",
-   "en": ""
+   "en": "But for that, you must set me free.[n]"
   },
   {
    "id": "00040a",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "そして、我を解き放てばお前は[n]力を失うだけでなく、[n]",
-   "en": ""
+   "en": "And if you set me free, not only will you lose[n]your power,[n]"
   },
   {
    "id": "000453",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "その衝撃にお前自身が耐えられぬかも[n]しれない。[n]",
-   "en": ""
+   "en": "but you yourself may not withstand the shock[n]of it.[n]"
   },
   {
    "id": "000498",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "それでも、それを望むか？[n]",
-   "en": ""
+   "en": "Even so, do you wish it?[n]"
   },
   {
    "id": "0004c8",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "それがお前の選択であるのならば[n]仕方あるまい。[n]",
-   "en": ""
+   "en": "If that is your choice, then so be it.[n]"
   },
   {
    "id": "00050d",
    "kind": "dlg",
    "speaker": "nus",
    "jp": "あの患者さんって、[n]例の爆発騒ぎの生き残りって本当？[n]",
-   "en": ""
+   "en": "That patient, is it true he's a survivor of that[n]explosion everyone was talking about?[n]"
   },
   {
    "id": "000558",
    "kind": "dlg",
    "speaker": "nus",
    "jp": "そうみたいよ。なんだか[n]口止めされているみたいだけど。[n]",
-   "en": ""
+   "en": "Seems so. It sounds like we've been told to[n]keep quiet about it, though.[n]"
   },
   {
    "id": "0005a5",
    "kind": "dlg",
    "speaker": "nus",
    "jp": "あの事件自体も[n]よくわからなかったしねぇ。[n]",
-   "en": ""
+   "en": "That whole incident never made much sense,[n]did it?[n]"
   },
   {
    "id": "0005e6",
    "kind": "dlg",
    "speaker": "nus",
    "jp": "すぐにニュースでもやらなく[n]なっちゃったから・・・[n]",
-   "en": ""
+   "en": "The news stopped covering it almost right[n]away, too...[n]"
   },
   {
    "id": "00062f",
    "kind": "dlg",
    "speaker": "nus",
    "jp": "妙な話よね・・・[n]",
-   "en": ""
+   "en": "It's a strange story, isn't it...?[n]"
   },
   {
    "id": "000657",
    "kind": "dlg",
    "speaker": "nus",
    "jp": "記憶喪失なのかもしれないけど、[n]あの子も全然、話をしようとしないし。[n]",
-   "en": ""
+   "en": "Maybe it's amnesia, but the boy won't even[n]try to talk to anyone.[n]"
   },
   {
    "id": "0006b2",
    "kind": "dlg",
    "speaker": "nus",
    "jp": "先生も手を焼いてるわ。[n]",
-   "en": ""
+   "en": "The doctor doesn't know what to do with him[n]either.[n]"
   },
   {
    "id": "0006e0",
    "kind": "dlg",
    "speaker": "nus",
    "jp": "そうねぇ・・・[n]",
-   "en": ""
+   "en": "I can imagine...[n]"
   },
   {
    "id": "000706",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "良かろう。[n]",
-   "en": ""
+   "en": "Very well.[n]"
   },
   {
    "id": "000728",
    "kind": "dlg",
    "speaker": "ibu",
    "jp": "お前がそれを選ぶことは知っておった。[n]",
-   "en": ""
+   "en": "I knew that you would choose this.[n]"
   },
   {
    "id": "000764",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おい[c:610100]。[n]おまえ、何を！[n]",
-   "en": ""
+   "en": "H-Hey, [c:610100]! Dude, what are[n]you doing!?[n]"
   },
   {
    "id": "00079b",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "なんだ、この力は・・・・[n]",
-   "en": ""
+   "en": "What is this power...?[n]"
   },
   {
    "id": "0007cb",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "[c:610500]！待ちなさいっ！！[n]",
-   "en": ""
+   "en": "[c:610500]! Stop right there!![n]"
   },
   {
    "id": "0007f8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "だめっ！！[c:610300]！！！！[n]",
-   "en": ""
+   "en": "Don't!! [c:610300]!!!![n]"
   },
   {
    "id": "000828",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "魂神の暴走？[n]",
-   "en": ""
+   "en": "Is his tamagami running wild?[n]"
   },
   {
    "id": "00084c",
    "kind": "dlg",
    "speaker": "kos",
    "jp": "ちがうな、[n]そんな生やさしいものじゃない・・・[n]",
-   "en": ""
+   "en": "No. This is nothing that tame...[n]"
   },
   {
    "id": "000891",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "待って、[c:610800]！！[n]",
-   "en": ""
+   "en": "Please wait, [c:610800]!![n]"
   },
   {
    "id": "0008bb",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "この歪みを一人で払うなんて、[n]無茶を！！[n]",
-   "en": ""
+   "en": "Clearing away this distortion all alone? That's[n]madness!![n]"
   },
   {
    "id": "0008fa",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "やめてください、[c:610b00]！[n]",
-   "en": ""
+   "en": "Please stop this, [c:610b00]![n]"
   },
   {
    "id": "00092a",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "そんな！[c:610a00]！！[n]",
-   "en": ""
+   "en": "No! [c:610a00]!![n]"
   },
   {
    "id": "000954",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "お願い・・・・[n][c:610f00]・・・・・[n]",
-   "en": ""
+   "en": "Please... [c:610f00]...[n]"
   },
   {
    "id": "00098b",
    "kind": "dlg",
    "speaker": "non",
    "jp": "[c:600000]くん。[n]",
-   "en": ""
+   "en": "[c:600000]-kun.[n]"
   },
   {
    "id": "0009ac",
    "kind": "dlg",
    "speaker": "non",
    "jp": "君はまだ、この坂を越えて[n]行ってはならない。[n]",
-   "en": ""
+   "en": "You must not go beyond this slope. Not yet.[n]"
   },
   {
    "id": "0009ef",
    "kind": "dlg",
    "speaker": "non",
    "jp": "耳を澄ましてごらん。[n]聞こえるはずだ、君を呼ぶ声が・・・[n]",
-   "en": ""
+   "en": "Listen closely. You should be able to hear it,[n]the voice that is calling you...[n]"
   },
   {
    "id": "000e5f",
    "kind": "name",
    "jp": "ナース",
-   "en": ""
+   "en": "Nurse"
   },
   {
    "id": "000e89",
    "kind": "name",
    "jp": "ナース",
-   "en": ""
+   "en": "Nurse"
   },
   {
    "id": "000eb3",
    "kind": "name",
    "jp": "ナース",
-   "en": ""
+   "en": "Nurse"
   },
   {
    "id": "000ee0",
    "kind": "name",
    "jp": "ナース",
-   "en": ""
+   "en": "Nurse"
   },
   {
    "id": "000f0a",
    "kind": "name",
    "jp": "ナース",
-   "en": ""
+   "en": "Nurse"
   },
   {
    "id": "000f37",
    "kind": "name",
    "jp": "ナース",
-   "en": ""
+   "en": "Nurse"
   },
   {
    "id": "000fe0",
    "kind": "dlg",
    "jp": "セーブしますか？[n]",
-   "en": ""
+   "en": "Do you want to save?[n]"
   },
   {
    "id": "000ff8",
@@ -360,13 +360,13 @@
    "id": "001013",
    "kind": "caption",
    "jp": "最初から",
-   "en": ""
+   "en": "From the Start"
   },
   {
    "id": "00192e",
    "kind": "name",
    "jp": "声",
-   "en": ""
+   "en": "Voice"
   }
  ]
 }

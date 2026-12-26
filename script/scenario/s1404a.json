@@ -6,140 +6,140 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉ、[c:600000]ではないか！[n]",
-   "en": ""
+   "en": "Ohh, if it isn't [c:600000]![n]"
   },
   {
    "id": "00004a",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "聞いたぞ、[n]大活躍であったそうだな。[n]",
-   "en": ""
+   "en": "I've heard all about it, lad! They say ye fought[n]like a hero![n]"
   },
   {
    "id": "000085",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、ワシもうかうかしてられん。[n]",
-   "en": ""
+   "en": "Aye, I can't afford to sit around either.[n]"
   },
   {
    "id": "0000bd",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "まだまだ後輩に追い抜かれたくは[n]ないからのぉ。[n]",
-   "en": ""
+   "en": "I'll not have my juniors overtaking me just[n]yet![n]"
   },
   {
    "id": "000102",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ところで、お主らはしばらくこっちで[n]ゆっくりしていくのか？[n]",
-   "en": ""
+   "en": "By the by, will ye all be staying here and[n]taking it easy for a while?[n]"
   },
   {
    "id": "000153",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "そうか・・[n]もう東京に戻るのだな。[n]",
-   "en": ""
+   "en": "I see... So it's back to Tokyo with ye already.[n]"
   },
   {
    "id": "00018c",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うぬ・・[n]",
-   "en": ""
+   "en": "Hrmm...[n]"
   },
   {
    "id": "0001ac",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "実は少しばかり頼みがあるのだが、[n]聞いてくれぬか？[n]",
-   "en": ""
+   "en": "Truth is, I've a wee favor to ask of ye. Will ye[n]hear me out?[n]"
   },
   {
    "id": "0001f3",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "そうか・・・わかった。[n]",
-   "en": ""
+   "en": "I see... Fair enough.[n]"
   },
   {
    "id": "000221",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "いや、なんでもない。[n]気にせんでくれ。[n]",
-   "en": ""
+   "en": "Nay, it's nothing. Don't ye mind me.[n]"
   },
   {
    "id": "00025e",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、東京でも達者でやれよ。[n]ではな・・[n]",
-   "en": ""
+   "en": "Aye, keep hale and hearty in Tokyo, lad.[n]Farewell, then...[n]"
   },
   {
    "id": "00029d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "すまん。助かるわい。[n]",
-   "en": ""
+   "en": "Much obliged. Ye're a great help.[n]"
   },
   {
    "id": "0002c9",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "実はその・・友人から預かった、[n]犬のことなんじゃが・・[n]",
-   "en": ""
+   "en": "Well, ye see... it's about a dog. A friend left[n]him in my care...[n]"
   },
   {
    "id": "000316",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ずいぶん前に行方不明に[n]なってしまっての。[n]",
-   "en": ""
+   "en": "And a good long while ago, he up and went[n]missing on me.[n]"
   },
   {
    "id": "000357",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "かなり捜したのだが、どうもワシは[n]その犬に嫌われておるようで、[n]",
-   "en": ""
+   "en": "I've searched high and low for him, but it[n]seems that dog can't stand the sight of me.[n]"
   },
   {
    "id": "0003ac",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ワシがくると逃げてしまうらしいのだ。[n]",
-   "en": ""
+   "en": "Whenever I come near, he runs off, or so I'm[n]told.[n]"
   },
   {
    "id": "0003e8",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "噂によると、奥津小路の方を[n]うろうろしておるらしいのだが・・・[n]",
-   "en": ""
+   "en": "Rumor has it he's been roaming about over by[n]Okutsu Lane...[n]"
   },
   {
    "id": "00043d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "すまんがお主、[n]ワシの代わりに連れ戻してくれんか？[n]",
-   "en": ""
+   "en": "I hate to ask, lad, but would ye bring him[n]back in my stead?[n]"
   },
   {
    "id": "000486",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うむ、場所へは案内する。[n]こっちじゃ、来てくれ。[n]",
-   "en": ""
+   "en": "Good! I'll show ye to the place. It's this way,[n]come along.[n]"
   },
   {
    "id": "0004cd",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "この辺りにいるはずなんじゃが・・[n]捜してくれるか？[n]",
-   "en": ""
+   "en": "He should be somewhere around here... Will[n]ye look for him?[n]"
   },
   {
    "id": "000516",
@@ -153,7 +153,7 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おぉっ、アル！！[n]生きておったか！！[n]",
-   "en": ""
+   "en": "Ohhh, Al!! Ye're alive, boy!![n]"
   },
   {
    "id": "000575",
@@ -167,21 +167,21 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うぬぅ、心配かけおって！[n]お主のおかげでワシは[n]",
-   "en": ""
+   "en": "Grrr, making me worry like that! Thanks to[n]ye, I had to go to no end of trouble,[n]"
   },
   {
    "id": "0005de",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "余計な着ぐるみを作ったり[n]大変だったのじゃぞ！！[n]",
-   "en": ""
+   "en": "even making a dog costume I'd never have[n]needed otherwise!![n]"
   },
   {
    "id": "000625",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "この、このう・・[n]",
-   "en": ""
+   "en": "Why, ye... ye little...[n]"
   },
   {
    "id": "00064d",
@@ -195,98 +195,98 @@
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "よくやってくれた、[n][c:600000]。[n]",
-   "en": ""
+   "en": "Ye did a fine job, [c:600000].[n]"
   },
   {
    "id": "0006a8",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "これはささやかだが、[n]ワシからの礼じゃ。[n]",
-   "en": ""
+   "en": "It's not much, but here's a token of my[n]thanks.[n]"
   },
   {
    "id": "0006e7",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "良かったら使ってやってくれ。[n]",
-   "en": ""
+   "en": "Put it to use, if it suits ye.[n]"
   },
   {
    "id": "00071b",
    "kind": "dlg",
    "speaker": "sys",
    "jp": "『虎爪の腕輪』を手に入れた。[n]",
-   "en": ""
+   "en": "Obtained the Tiger Claw Armlet.[n]"
   },
   {
    "id": "00074f",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おい、ワシをいじってどうする。[n]アルを捜してくれ。[n]",
-   "en": ""
+   "en": "Oi, what are ye fiddling with me for? Look for[n]Al![n]"
   },
   {
    "id": "000798",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ふおっ！？[n]",
-   "en": ""
+   "en": "Fwoh!?[n]"
   },
   {
    "id": "0007ba",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ふぬっ！？[n]",
-   "en": ""
+   "en": "Hngh!?[n]"
   },
   {
    "id": "0007dc",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "うおおおおおおおお！？[n]",
-   "en": ""
+   "en": "Whooooooaaaa!?[n]"
   },
   {
    "id": "00080a",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "どこを触っとるんじゃい！[n]アルを捜すんじゃ、アルを！[n]",
-   "en": ""
+   "en": "Where d'ye think ye're touching!? It's Al ye're[n]to look for! Al![n]"
   },
   {
    "id": "000855",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ふおおおおおおおおお！？[n]",
-   "en": ""
+   "en": "Fwoooooooohhh!?[n]"
   },
   {
    "id": "000885",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ワシを触ってどうする！[n]アルを捜してくれ！！[n]",
-   "en": ""
+   "en": "What good will touching me do ye!? Look for[n]Al!![n]"
   },
   {
    "id": "0008c8",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "どこを捜しておるかぁぁ！！[n]",
-   "en": ""
+   "en": "Where in blazes are ye lookiiing!?[n]"
   },
   {
    "id": "0008fa",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "そんなとこにおるわけなかろぅぅ！！[n]",
-   "en": ""
+   "en": "As if he'd be in a place like thaaat!![n]"
   },
   {
    "id": "000934",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "頼む、ワシは真剣なんじゃ、[n]真面目にやってくれ、真面目に・・[n]",
-   "en": ""
+   "en": "I beg ye, lad, I'm in earnest here. Do it[n]seriously. Seriously, now...[n]"
   },
   {
    "id": "000987",
@@ -305,13 +305,13 @@
    "id": "000add",
    "kind": "choice",
    "jp": "聞かない。",
-   "en": ""
+   "en": "I'd rather not."
   },
   {
    "id": "000aed",
    "kind": "choice",
    "jp": "聞く。",
-   "en": ""
+   "en": "I'm listening."
   },
   {
    "id": "000c5f",

@@ -6,7 +6,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれ、[c:610300]？[n]偶然だね。[n]",
-   "en": ""
+   "en": "Huh, [c:610300]? What a[n]coincidence.[n]"
   },
   {
    "id": "00004b",
@@ -20,7 +20,7 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別に。[n]時間あったから散歩してただけ。[n]",
-   "en": ""
+   "en": "Nothing much. I had time, so I went for a[n]walk. That's all.[n]"
   },
   {
    "id": "0000a8",
@@ -34,112 +34,112 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、時間あったから散歩中。[n]きれいだね、ここ。[n]",
-   "en": ""
+   "en": "Yeah, I had time, so I'm out for a walk. It's[n]pretty here.[n]"
   },
   {
    "id": "00010f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そういえば、[n]",
-   "en": ""
+   "en": "Come to think of it,[n]"
   },
   {
    "id": "000133",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ヒマな時間に[c:610300]に[n]会うことって多いよね。[n]",
-   "en": ""
+   "en": "I run into [c:610300] a lot when[n]I've got nothing to do.[n]"
   },
   {
    "id": "000176",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・気のせいかな。[n]ていうか、どうでもいいか。[n]",
-   "en": ""
+   "en": "...Maybe I'm imagining it. Whatever. Doesn't[n]matter.[n]"
   },
   {
    "id": "0001bb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "修学旅行のときも一緒だったね。[n]プールでふざけたっけ。[n]",
-   "en": ""
+   "en": "We were together on the school trip, too.[n]Goofing around in the pool.[n]"
   },
   {
    "id": "000208",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あのさ。[n]",
-   "en": ""
+   "en": "Hey.[n]"
   },
   {
    "id": "000228",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "結崎から聞いたんだけど、[n]",
-   "en": ""
+   "en": "Yuuzaki told me something.[n]"
   },
   {
    "id": "000258",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]って、[n]すごく小さい頃に[n]",
-   "en": ""
+   "en": "[c:610300], when you were really[n]little,[n]"
   },
   {
    "id": "00028a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "親から引き離されて、[n]ここに引き取られて、[n]",
-   "en": ""
+   "en": "you were taken away from your parents,[n]brought here,[n]"
   },
   {
    "id": "0002cb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "全然知らない人に、[n]育てられたんだよね。[n]",
-   "en": ""
+   "en": "and raised by total strangers. Right?[n]"
   },
   {
    "id": "00030a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "苗子？[n]っていうの？[n]",
-   "en": ""
+   "en": "A naeko? Is that what it's called?[n]"
   },
   {
    "id": "000335",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よくわからないけど。[n]",
-   "en": ""
+   "en": "I don't really get how it works, though.[n]"
   },
   {
    "id": "000361",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わたし達って、[n]似たもの同士だね。[n]",
-   "en": ""
+   "en": "You and me... we're kind of alike.[n]"
   },
   {
    "id": "00039a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "故郷に帰っても、[n]家族が迎えてくれないなんて。[n]",
-   "en": ""
+   "en": "Even when we go home, there's no family[n]there to meet us.[n]"
   },
   {
    "id": "0003df",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ・・ごめん。[n]あの・・[n]",
-   "en": ""
+   "en": "Ah... Sorry. Um...[n]"
   },
   {
    "id": "00040e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・ゴメン。[n]バカだ、わたし。[n]",
-   "en": ""
+   "en": "...Sorry. I'm such an idiot.[n]"
   },
   {
    "id": "000443",
@@ -167,14 +167,14 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんでもない。[n]呼んだだけ。[n]",
-   "en": ""
+   "en": "Nothing. Just saying your name.[n]"
   },
   {
    "id": "0004e2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なによ、怒らなくていいでしょ。[n]冗談よ、冗談。[n]",
-   "en": ""
+   "en": "What? You don't have to get mad. I'm joking.[n]It's a joke.[n]"
   },
   {
    "id": "000527",
@@ -188,28 +188,28 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]っ！[n]",
-   "en": ""
+   "en": "[c:610300]![n]"
   },
   {
    "id": "00056a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、呼んだだけ。[n]",
-   "en": ""
+   "en": "Yeah, just saying your name.[n]"
   },
   {
    "id": "000594",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふふふ、怒ってる。[n]おもしろーい。[n]",
-   "en": ""
+   "en": "Heheh, you're mad. This is fun.[n]"
   },
   {
    "id": "0005cd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いいじゃん別に。[n]呼びたいから呼んだだけ。[n]",
-   "en": ""
+   "en": "What's wrong with that? I said it because I[n]felt like it.[n]"
   },
   {
    "id": "00060e",
@@ -223,21 +223,21 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ふふふ、おもしろい。[n]",
-   "en": ""
+   "en": "Heheh, you're funny.[n]"
   },
   {
    "id": "000657",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ごめん・・わたし、[n]人の気持ちがわからないんだよ。[n]",
-   "en": ""
+   "en": "Sorry... I just don't understand how people[n]feel.[n]"
   },
   {
    "id": "0006a0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ダメだね、うん。[n]ごめんね、[c:610300]・・[n]",
-   "en": ""
+   "en": "I'm hopeless. Yeah. Sorry,[n][c:610300]...[n]"
   },
   {
    "id": "0006dd",
@@ -251,35 +251,35 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・風が冷たい。[n]もうすぐ冬だね。[n]",
-   "en": ""
+   "en": "...The wind's cold. It'll be winter soon.[n]"
   },
   {
    "id": "000738",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "戻ろうか。[n]風邪ひいちゃいそう。[n]",
-   "en": ""
+   "en": "Let's head back. I'm going to catch a cold.[n]"
   },
   {
    "id": "00076f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "へくしゅん。[n]",
-   "en": ""
+   "en": "Achoo![n]"
   },
   {
    "id": "000793",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほら、さっそく出た。[n]",
-   "en": ""
+   "en": "See? There it is already.[n]"
   },
   {
    "id": "0007bf",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "いいとこだね、天照郷。[n]また来たいな・・[n]",
-   "en": ""
+   "en": "It's a nice place, Tenshou Village. I'd like to[n]come again...[n]"
   },
   {
    "id": "000836",
@@ -291,13 +291,13 @@
    "id": "00099c",
    "kind": "choice",
    "jp": "一人じゃない。",
-   "en": ""
+   "en": "You're not alone."
   },
   {
    "id": "0009b0",
    "kind": "choice",
    "jp": "本当にバカだ。",
-   "en": ""
+   "en": "You really are an idiot."
   }
  ]
 }

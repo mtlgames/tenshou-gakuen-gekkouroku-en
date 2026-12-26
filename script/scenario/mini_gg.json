@@ -17,19 +17,19 @@
    "id": "0000b6",
    "kind": "choice",
    "jp": "１枚",
-   "en": ""
+   "en": "1 coin"
   },
   {
    "id": "0000c5",
    "kind": "choice",
    "jp": "３枚",
-   "en": ""
+   "en": "3 coins"
   },
   {
    "id": "0000d4",
    "kind": "choice",
    "jp": "５枚",
-   "en": ""
+   "en": "5 coins"
   },
   {
    "id": "0000de",
@@ -71,7 +71,7 @@
    "id": "000196",
    "kind": "dlg",
    "jp": "ありがとうございました[n]",
-   "en": "Thank you for reading.[n]"
+   "en": "Thank you.[n]"
   }
  ]
 }

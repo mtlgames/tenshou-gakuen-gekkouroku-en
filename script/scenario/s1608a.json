@@ -6,210 +6,210 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "やだ、なんで結崎が[n]ここにいるの。[n]",
-   "en": ""
+   "en": "Ugh, what's Yuuzaki doing here?[n]"
   },
   {
    "id": "000053",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "会うなり[n]そういうリアクションかよ。[n]",
-   "en": ""
+   "en": "That's the first thing you say when you see[n]me?[n]"
   },
   {
    "id": "00008e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "もっと他にあるだろうが。[n]",
-   "en": ""
+   "en": "There's gotta be something better than that.[n]"
   },
   {
    "id": "0000be",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "偶然だねー、とか[n]なにしてんのー、とか。[n]",
-   "en": ""
+   "en": "Like, \"What a coincidence!\" or \"What're you[n]up to?\"[n]"
   },
   {
    "id": "0000fd",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うるさい。[n]",
-   "en": ""
+   "en": "Shut up.[n]"
   },
   {
    "id": "00011f",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "どんな反応しようがわたしの[n]勝手でしょ。[n]",
-   "en": ""
+   "en": "I'll react any way I want to.[n]"
   },
   {
    "id": "00015e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・って、館脇と[n][c:610300]も一緒か。[n]",
-   "en": ""
+   "en": "...Wait, Tatewaki and [c:610300][n]are here too.[n]"
   },
   {
    "id": "000199",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "きみら、いっつも[n]つるんでない？[n]",
-   "en": ""
+   "en": "Don't you guys ever go anywhere without[n]each other?[n]"
   },
   {
    "id": "0001d0",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "いや、そんな[r:2:ひんぱん]頻繁でも[n]ないと思うけど・・[n]",
-   "en": ""
+   "en": "No, I shouldn't say it's as frequent as all[n]that...[n]"
   },
   {
    "id": "00021e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そういうお前は[n]なにしてんだよ。[n]",
-   "en": ""
+   "en": "So what're you doing here?[n]"
   },
   {
    "id": "000255",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "え、わたし？[n]教えない。[n]",
-   "en": ""
+   "en": "Huh, me? Not telling.[n]"
   },
   {
    "id": "000284",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだそりゃ。[n]",
-   "en": ""
+   "en": "What the heck's that?[n]"
   },
   {
    "id": "0002aa",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "人に知られたくないことでも[n]やってんのか？[n]",
-   "en": ""
+   "en": "What, are you doing something you don't[n]want people to know about?[n]"
   },
   {
    "id": "0002eb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなんじゃないけど、[n]",
-   "en": ""
+   "en": "It's not like that.[n]"
   },
   {
    "id": "000319",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "なんか結崎には教えたくないのよ。[n]なんとなく。[n]",
-   "en": ""
+   "en": "I just don't want to tell you, Yuuzaki. For[n]some reason.[n]"
   },
   {
    "id": "00035e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "どういう理屈だ、それ・・[n]",
-   "en": ""
+   "en": "What kinda logic is that...?[n]"
   },
   {
    "id": "00038e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それじゃ。[n]わたし、行かなきゃ。[n]",
-   "en": ""
+   "en": "See you. I've got to go.[n]"
   },
   {
    "id": "0003c5",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あ、うん。[n]また明日。[n]",
-   "en": ""
+   "en": "Ah, right. See you tomorrow.[n]"
   },
   {
    "id": "0003f2",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん。[c:610300]も、[n]じゃーね。[n]",
-   "en": ""
+   "en": "Yeah. Later, [c:610300].[n]"
   },
   {
    "id": "000425",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、ヒマ？[n]",
-   "en": ""
+   "en": "[c:610300], are you free?[n]"
   },
   {
    "id": "000448",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よかったら買い物[n]つきあってくれない？[n]",
-   "en": ""
+   "en": "If you want, how about coming shopping with[n]me?[n]"
   },
   {
    "id": "000485",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだよ、ただの買い物かよ。[n]",
-   "en": ""
+   "en": "What the heck, it's just shopping?[n]"
   },
   {
    "id": "0004b9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんでおれには教えないで[n][c:610100]には教えるんだ？[n]",
-   "en": ""
+   "en": "How come you won't tell me, but you'll tell[n][c:610100]?[n]"
   },
   {
    "id": "000500",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "細かいなーー[n]いいじゃん、別に。[n]",
-   "en": ""
+   "en": "You're so picky. Who cares?[n]"
   },
   {
    "id": "000537",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "気分の問題だよ。[n]",
-   "en": ""
+   "en": "It depends on my mood.[n]"
   },
   {
    "id": "00055f",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんか、ものすげー、[n]納得いかないが・・[n]",
-   "en": ""
+   "en": "I am so, so not okay with this...[n]"
   },
   {
    "id": "00059e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よし、じゃあ行こう。[n]",
-   "en": ""
+   "en": "Okay, let's go.[n]"
   },
   {
    "id": "0005ca",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "大丈夫、[n]１時間くらいで終わるからさ。[n]",
-   "en": ""
+   "en": "Don't worry, it'll only take about an hour.[n]"
   },
   {
    "id": "000607",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "うん、決定、レッツゴー[n]",
-   "en": ""
+   "en": "Yeah, that's settled. Let's go.[n]"
   },
   {
    "id": "000635",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "理緒、なんだか[n]光なみに強引だね・・[n]",
-   "en": ""
+   "en": "Rio, you're almost as pushy as Hikaru today...[n]"
   },
   {
    "id": "000700",

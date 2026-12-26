@@ -6,83 +6,83 @@
    "kind": "dlg",
    "speaker": "kin",
    "jp": "あの、[c:611600]。[n]大福、食べていただけました？[n]",
-   "en": ""
+   "en": "Excuse me, [c:611600]. Did you by[n]any chance have some of the daifuku?[n]"
   },
   {
    "id": "00005b",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですか。[n]ありがとうございます。[n]",
-   "en": ""
+   "en": "Is that so? Thank you very much indeed.[n]"
   },
   {
    "id": "000096",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "おいしいですよね、あれ。[n]",
-   "en": ""
+   "en": "They truly are delicious, aren't they?[n]"
   },
   {
    "id": "0000c6",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "六本木ヒルズには仕事帰りに[n]よく寄るんです。[n]",
-   "en": ""
+   "en": "I often stop by Roppongi Hills on my way[n]home from work, you see.[n]"
   },
   {
    "id": "000109",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "えぇ、もちろん大福目当てに。[n]",
-   "en": ""
+   "en": "Yes, for the daifuku, of course.[n]"
   },
   {
    "id": "00013d",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "またお会いするかもしれないですね。[n]そのときはまた、おすそわけします。[n]",
-   "en": ""
+   "en": "Perhaps we shall run into each other there[n]again. If so, please allow me to share some[n]more.[n]"
   },
   {
    "id": "00019a",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "えぇ、ＳＧコースのみなさんにも[n]もちろんごちそうしますよ。[n]",
-   "en": ""
+   "en": "Yes, I will of course treat everyone in the SG[n]course as well.[n]"
   },
   {
    "id": "0001eb",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "お役に立てればうれしいですし・・[n]",
-   "en": ""
+   "en": "It would make me happy to be of some use...[n]"
   },
   {
    "id": "000223",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "そうですか・・[n]残念です。[n]",
-   "en": ""
+   "en": "Is that so...? What a pity.[n]"
   },
   {
    "id": "000254",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "余計なことをしてしまい、[n]申し訳ありません。[n]",
-   "en": ""
+   "en": "I am most terribly sorry for having done[n]something so uncalled-for.[n]"
   },
   {
    "id": "000297",
    "kind": "dlg",
    "speaker": "kin",
    "jp": "もう二度とあのようなことは[n]いたしませんのでお許しください・・[n]",
-   "en": ""
+   "en": "I shall never, ever do such a thing again, so I[n]humbly beg your forgiveness...[n]"
   },
   {
    "id": "000305",
    "kind": "place",
    "jp": "売店・地下",
-   "en": "Store - Basement"
+   "en": "School Store - B1"
   },
   {
    "id": "000376",
@@ -94,13 +94,13 @@
    "id": "0003c9",
    "kind": "choice",
    "jp": "おいしかった。",
-   "en": ""
+   "en": "They were delicious."
   },
   {
    "id": "0003dd",
    "kind": "choice",
    "jp": "まずかった。",
-   "en": ""
+   "en": "They were awful."
   },
   {
    "id": "00048c",

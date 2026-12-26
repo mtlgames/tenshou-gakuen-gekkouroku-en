@@ -6,287 +6,287 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "大にぎわいだね。[n]",
-   "en": ""
+   "en": "It's really packed.[n]"
   },
   {
    "id": "00004c",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "よその学校の生徒も来てる。[n]みんなヒマなのね。[n]",
-   "en": ""
+   "en": "There's people from other schools, too. They[n]must all be bored.[n]"
   },
   {
    "id": "000091",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "それじゃどこへ行ってみる？[n]え？・・・お化け屋敷？[n]",
-   "en": ""
+   "en": "So where do you want to go? Huh? ...The[n]haunted house?[n]"
   },
   {
    "id": "0000da",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "別にいいけど、子供っぽいなぁ。[n]ふーん、伊地知がやってるんだ。[n]",
-   "en": ""
+   "en": "I don't mind, but it's kind of childish. Hmm,[n]so Ijichi's running it.[n]"
   },
   {
    "id": "00012f",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "うぃーっす、[c:600000]。[n]",
-   "en": ""
+   "en": "Heyyy there, [c:600000].[n]"
   },
   {
    "id": "00015b",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "お、理緒も一緒か。[n]仲のいいことで。[n]",
-   "en": ""
+   "en": "Ooh, Rio's with you too? Cozy, cozy.[n]"
   },
   {
    "id": "000196",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "そんなんじゃないわよ。[n]",
-   "en": ""
+   "en": "It's nothing like that.[n]"
   },
   {
    "id": "0001c4",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ヒマ人同士で[n]ぶらぶらしてるだけ。[n]",
-   "en": ""
+   "en": "We're just two bored people wandering[n]around.[n]"
   },
   {
    "id": "0001fd",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "あいあい、ま、なんでもいいよ。[n]",
-   "en": ""
+   "en": "Yeah, yeah, whatever you say.[n]"
   },
   {
    "id": "000233",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "お化け屋敷、入るんだろ？[n]",
-   "en": ""
+   "en": "You're going in the haunted house, right?[n]"
   },
   {
    "id": "000263",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "教室を改装して作ったんだ。[n]",
-   "en": ""
+   "en": "We made it out of a converted classroom.[n]"
   },
   {
    "id": "000295",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "中、真っ暗でなにも見えないと[n]思うが、勘で進め。[n]",
-   "en": ""
+   "en": "It's pitch-black in there. You won't see a[n]thing, so just follow your gut.[n]"
   },
   {
    "id": "0002dc",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "怖くなって途中でリタイアするなら[n]戻ってくるといいよ。[n]",
-   "en": ""
+   "en": "If you get too scared and wanna quit halfway,[n]just come on back.[n]"
   },
   {
    "id": "000329",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "誰が。[n]どうせ、たいしたことないんでしょう。[n]",
-   "en": ""
+   "en": "As if. I bet it's nothing special anyway.[n]"
   },
   {
    "id": "00036c",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "どうかな。[n]見てのお楽しみだ。[n]",
-   "en": ""
+   "en": "Who knows? You'll have to see for yourself.[n]"
   },
   {
    "id": "0003a1",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "ま、がんばって[n]行ってらっしゃーい。[n]",
-   "en": ""
+   "en": "Well, good luck in there. Bon voyaaage![n]"
   },
   {
    "id": "0003dc",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・な、なによこれ。[n]真っ暗なだけじゃない。[n]",
-   "en": ""
+   "en": "...Wh-What is this? It's just pitch-black, that's[n]all.[n]"
   },
   {
    "id": "000421",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・バカバカし・・・・・[n]",
-   "en": ""
+   "en": "...This is so stu......[n]"
   },
   {
    "id": "000451",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ねぇ、[c:610300]・・・[n]いるの？[n]",
-   "en": ""
+   "en": "Hey, [c:610300]... Are you there?[n]"
   },
   {
    "id": "000484",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょ、ちょっと[n]ふざけないでよ。[n]",
-   "en": ""
+   "en": "H-Hey, quit fooling around.[n]"
   },
   {
    "id": "0004bb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・ねぇ・・どこ？[n]",
-   "en": ""
+   "en": "...Hey... Where are you?[n]"
   },
   {
    "id": "0004e5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "きゃっ！[n]",
-   "en": ""
+   "en": "Eek![n]"
   },
   {
    "id": "000505",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ、[c:610300]。[n]",
-   "en": ""
+   "en": "Oh. [c:610300].[n]"
   },
   {
    "id": "000529",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "お、脅かさないでよ。[n]",
-   "en": ""
+   "en": "D-Don't scare me like that.[n]"
   },
   {
    "id": "000555",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・は、早く進もうよ。[n]次の人達も待ってるんだから。[n]",
-   "en": ""
+   "en": "...C-Come on, let's keep moving. The next[n]people are waiting.[n]"
   },
   {
    "id": "0005a0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "きゃっ！[n]",
-   "en": ""
+   "en": "Eek![n]"
   },
   {
    "id": "0005c0",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ。後ろにいるんなら[n]すぐ返事しなさいよ。[n]",
-   "en": ""
+   "en": "Wh-What the... If you're right behind me,[n]then answer me already![n]"
   },
   {
    "id": "000609",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ちょ、ちょっと、変な冗談やめてよ。[n]いるんでしょ？[n]",
-   "en": ""
+   "en": "H-Hey, this isn't funny. You're there, aren't[n]you?[n]"
   },
   {
    "id": "000652",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・い、いいわよ。[n]手探りすればわかるし。[n]",
-   "en": ""
+   "en": "...F-Fine. I can just feel around for you.[n]"
   },
   {
    "id": "000695",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ほ、ほらいたじゃないの。[n]",
-   "en": ""
+   "en": "S-See? There you are.[n]"
   },
   {
    "id": "0006c5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、おどかそうと思っても[n]ムダだからね。[n]",
-   "en": ""
+   "en": "[c:610300], trying to scare me is a[n]waste of time, got it?[n]"
   },
   {
    "id": "000705",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "出口、まだかな。[n]",
-   "en": ""
+   "en": "Aren't we at the exit yet?[n]"
   },
   {
    "id": "00072d",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "けっこう、[n]進んだ気がするんだけど。[n]",
-   "en": ""
+   "en": "I feel like we've come pretty far.[n]"
   },
   {
    "id": "000768",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "な、なによ・・・・？[n]",
-   "en": ""
+   "en": "Wh-What...?[n]"
   },
   {
    "id": "000794",
    "kind": "dlg",
    "speaker": "gho",
    "jp": "アンゲロップワァァァァ！！！[n]",
-   "en": ""
+   "en": "ANGELOPPWAAAAAHH!!![n]"
   },
   {
    "id": "0007c8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "キャーーーーッ！！！？[n]",
-   "en": ""
+   "en": "EEEEEEEEEEK!!!?[n]"
   },
   {
    "id": "0007f6",
    "kind": "dlg",
    "speaker": "gho",
    "jp": "ヒィハァァァァッッ！！[n]",
-   "en": ""
+   "en": "HEEEHAAAAAHH!![n]"
   },
   {
    "id": "000824",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ヤダヤダヤダヤダヤダ・・・・[n]",
-   "en": ""
+   "en": "No, no, no, no, no...[n]"
   },
   {
    "id": "000858",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・・[c:610300]、ど、どこ？[n]ねぇ、どこよ！どこにいるのよ！[n]",
-   "en": ""
+   "en": "...[c:610300], wh-where are you?[n]Hey, where? Where are you!?[n]"
   },
   {
    "id": "0008a7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ・・・[n]",
-   "en": ""
+   "en": "Oh...[n]"
   },
   {
    "id": "0008c7",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ご、ごめん・・[n]",
-   "en": ""
+   "en": "S-Sorry...[n]"
   },
   {
    "id": "0008ed",
@@ -300,112 +300,112 @@
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・な、何してるの・・・[n]どいてよ・・・・[n]",
-   "en": ""
+   "en": "...Wh-What are you doing... Get off...[n]"
   },
   {
    "id": "000950",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あ・・・・・・・[n]",
-   "en": ""
+   "en": "Oh......[n]"
   },
   {
    "id": "000978",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "わ、わたしがどかないとね・・・[n]うん。[n]",
-   "en": ""
+   "en": "I-I'm the one who has to get off, huh... Right.[n]"
   },
   {
    "id": "0009b5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "・・バカみたい。[n]",
-   "en": ""
+   "en": "...I feel like an idiot.[n]"
   },
   {
    "id": "0009dd",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "よう、どうだった？[n]なかなか怖かっただろ？[n]",
-   "en": ""
+   "en": "Hey, how was it? Pretty scary stuff, huh?[n]"
   },
   {
    "id": "000a1e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "最っ低！[n]",
-   "en": ""
+   "en": "That was the worst![n]"
   },
   {
    "id": "000a3e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "怖くないし。[n]",
-   "en": ""
+   "en": "It's not even scary.[n]"
   },
   {
    "id": "000a62",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "悪趣味だし。[n]",
-   "en": ""
+   "en": "And it's in bad taste.[n]"
   },
   {
    "id": "000a86",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "全っ然怖くないし。[n]",
-   "en": ""
+   "en": "And it's not scary at ALL.[n]"
   },
   {
    "id": "000ab0",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そうかぁ？[n]",
-   "en": ""
+   "en": "You sure about that?[n]"
   },
   {
    "id": "000ad2",
    "kind": "dlg",
    "speaker": "idi",
    "jp": "そのわりには、結構悲鳴が[n]聞こえていたような・・・[n]",
-   "en": ""
+   "en": "'Cause I could've sworn I heard an awful lot of[n]screaming...[n]"
   },
   {
    "id": "000b1b",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "バ、バカじゃないの。[n]こういうの慣れてるのよ！[n]",
-   "en": ""
+   "en": "A-Are you stupid? I'm used to this kind of[n]thing![n]"
   },
   {
    "id": "000b60",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "[c:610300]、[n]他のところに行こうよ。[n]",
-   "en": ""
+   "en": "[c:610300], let's go somewhere[n]else.[n]"
   },
   {
    "id": "000b94",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "まだ他にも面白いとこあるし。[n]",
-   "en": ""
+   "en": "There's other stuff worth seeing.[n]"
   },
   {
    "id": "000bc8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "ところで他のみんなは[n]どうしてるんだろう。[n]",
-   "en": ""
+   "en": "What's everyone else doing, anyway?[n]"
   },
   {
    "id": "000c09",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "楽しくやってるのかなあ。[n]",
-   "en": ""
+   "en": "Maybe they're off having fun...[n]"
   }
  ]
 }

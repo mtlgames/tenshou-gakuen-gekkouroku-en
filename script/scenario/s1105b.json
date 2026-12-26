@@ -6,105 +6,105 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ん？どうした、忘れ物か？[n]",
-   "en": ""
+   "en": "Hm? What's up, forget something?[n]"
   },
   {
    "id": "00004a",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "なんや、[n][r:1:さ]冴えんツラしとるやないかい。[n]",
-   "en": ""
+   "en": "What's this now? That's one mighty gloomy[n]mug you've got on.[n]"
   },
   {
    "id": "000090",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "青春期特有の悩みやったら、[n]どんと来いや。なんでも答えたる。[n]",
-   "en": ""
+   "en": "If it's them teenage troubles, bring 'em on! I'll[n]answer anything you've got.[n]"
   },
   {
    "id": "0000e3",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "館脇と光の様子はどうだ。[n]ケンカしていたようだが。[n]",
-   "en": ""
+   "en": "How are Tatewaki and Hikaru doing? Looked[n]to me like they were fighting.[n]"
   },
   {
    "id": "00012a",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "・・本当か？チームワークの乱れは[n]退魔に影響するからな。正直に言えよ。[n]",
-   "en": ""
+   "en": "...You sure? Bad teamwork hurts our[n]exorcisms, you know. Give it to me straight.[n]"
   },
   {
    "id": "000187",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ま、チームのことはメンバーに[n]任すのが一番や。[n]",
-   "en": ""
+   "en": "Well, team business is best left to the team.[n]"
   },
   {
    "id": "0001cc",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ワイらは出ていかん方がええやろ。[n]",
-   "en": ""
+   "en": "I reckon us two oughta stay out of it.[n]"
   },
   {
    "id": "000204",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "わかっちゃいるが・・[n]どうも歯がゆくてな。[n]",
-   "en": ""
+   "en": "I know that, but... it's damn frustrating to just[n]sit and watch.[n]"
   },
   {
    "id": "000245",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "頼むぜ、[c:610700]。[n]仲違いはするなよ。[n]",
-   "en": ""
+   "en": "I'm counting on you, [c:610700].[n]No falling out, okay?[n]"
   },
   {
    "id": "000280",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "・・そうか。[n]仲違いだけはさせないようにな。[n]",
-   "en": ""
+   "en": "...I see. Just don't let them have a real[n]falling-out.[n]"
   },
   {
    "id": "0002c3",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "退魔に影響が出てしまう。[n]",
-   "en": ""
+   "en": "It'd end up affecting our exorcisms.[n]"
   },
   {
    "id": "0002f3",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ま、ワイらもケンカはよくしたし。[n]",
-   "en": ""
+   "en": "Aw, well, we had plenty of fights ourselves.[n]"
   },
   {
    "id": "00032b",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "ケンカ出来るだけ仲がいい、[n]ちゅうこっちゃ。[n]",
-   "en": ""
+   "en": "If you're close enough to fight, you're close.[n]That's all there is to it.[n]"
   },
   {
    "id": "00036e",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "お前は気楽でいいな。[n]おれはなにかと胃が痛いよ。[n]",
-   "en": ""
+   "en": "Must be nice, being so easygoing. Me, I've[n]always got something eating at my stomach.[n]"
   },
   {
    "id": "0003b5",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "・・頼んだぜ、[c:610700]。[n]チームワーク優先だ、忘れるなよ。[n]",
-   "en": ""
+   "en": "...I'm counting on you, [c:610700].[n]Teamwork comes first. Don't you forget it.[n]"
   },
   {
    "id": "000429",
@@ -116,13 +116,13 @@
    "id": "0004ea",
    "kind": "choice",
    "jp": "問題なし。",
-   "en": ""
+   "en": "No problems."
   },
   {
    "id": "0004fa",
    "kind": "choice",
    "jp": "ちょっと心配。",
-   "en": ""
+   "en": "I'm a little worried."
   }
  ]
 }

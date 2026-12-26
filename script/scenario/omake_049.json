@@ -6,84 +6,84 @@
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "みなさん、そろいましたね。[n]",
-   "en": ""
+   "en": "It seems everyone is here.[n]"
   },
   {
    "id": "000056",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、大丈夫だ。[n]ちゃんとトイレもすませておいたぜ。[n]",
-   "en": ""
+   "en": "Yep, we're all good. We even made sure to hit[n]the bathroom first.[n]"
   },
   {
    "id": "0000a1",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "一緒になぁ、[c:610100]。[n]",
-   "en": ""
+   "en": "Went together and everything. Right,[n][c:610100]?[n]"
   },
   {
    "id": "0000cd",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "あら、仲良くトイレへ行って[n]愛を確かめてきたようね。[n]",
-   "en": ""
+   "en": "Oh my, so you two went off to the bathroom[n]hand in hand to make sure of your love.[n]"
   },
   {
    "id": "000118",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ちょ、何言ってんだよ、[c:610100]。[n]",
-   "en": ""
+   "en": "Wh-What are you even saying,[n][c:610100]!?[n]"
   },
   {
    "id": "00014e",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "連れションで友情を確かめられるなんて[n]楽なものね。[n]",
-   "en": ""
+   "en": "So all it takes to prove your friendship is[n]taking a leak together. Must be nice to have it[n]so easy.[n]"
   },
   {
    "id": "000197",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "な、何言ってるんだよ！[n]",
-   "en": ""
+   "en": "Wh-What are you saying!?[n]"
   },
   {
    "id": "0001c5",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "何よ、そんなに怒ること？[n]",
-   "en": ""
+   "en": "What? Is that something to get so mad about?[n]"
   },
   {
    "id": "0001f5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "当たり前だ！[n]女の子が『ション』なんて言うな！[n]",
-   "en": ""
+   "en": "Of course it is! Girls aren't supposed to say[n]\"leak\"![n]"
   },
   {
    "id": "00023a",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "はぁ？[n]",
-   "en": ""
+   "en": "Excuse me?[n]"
   },
   {
    "id": "000258",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ははは、怒るな、怒るな。[n]なんだよ、今更、格好つけるなよ。[n]",
-   "en": ""
+   "en": "Hahaha, don't get mad, don't get mad. C'mon,[n]it's a bit late to start acting cool, dude.[n]"
   },
   {
    "id": "0002a9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それとも、格好良いとこ見せておきたい[n]相手でもいるのか？[n]",
-   "en": ""
+   "en": "Or what, is there somebody here you wanna[n]look cool for?[n]"
   },
   {
    "id": "0002f8",
@@ -97,455 +97,455 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "どうも、そういう下品なネタは嫌いな[n]ようだ。[n]",
-   "en": ""
+   "en": "It would appear he dislikes that sort of vulgar[n]joke.[n]"
   },
   {
    "id": "000373",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "へいへい。[n]どうせ、お下品ですよ。[n]",
-   "en": ""
+   "en": "Yeah, yeah. I'm vulgar, so sue me.[n]"
   },
   {
    "id": "0003ac",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ずいぶんと元気だな。[n]",
-   "en": ""
+   "en": "You kids are in high spirits.[n]"
   },
   {
    "id": "0003d8",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "教官も一緒に？[n]",
-   "en": ""
+   "en": "Are you coming with us, Instructor?[n]"
   },
   {
    "id": "0003fe",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "あぁラギーは行くが、ワイはここで[n]お手伝いや。[n]",
-   "en": ""
+   "en": "Yeah, Raggy's goin', but I'm stayin' here to[n]lend a hand.[n]"
   },
   {
    "id": "000443",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "美沙紀の手足となって働いとくで。[n]ワカの代わりにな。[n]",
-   "en": ""
+   "en": "I'm gonna be Misaki's arms and legs. Fillin' in[n]for Waka, see.[n]"
   },
   {
    "id": "00048e",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "あーら、若林の代わりが務まるかしら？[n]",
-   "en": ""
+   "en": "Ohhh? And do you suppose you can fill[n]Wakabayashi's shoes?[n]"
   },
   {
    "id": "0004ca",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "どうかなぁ。ワイはマゾやないし。[n]",
-   "en": ""
+   "en": "Hard to say. I ain't no masochist.[n]"
   },
   {
    "id": "000502",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "な、なにを言っているんですか。[n]とりあえず、僕も[r:2:どうどう]同道します。[n]",
-   "en": ""
+   "en": "Wh-What are you talking about!? Anyway, I'll[n]be going along with you all.[n]"
   },
   {
    "id": "000564",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "あとのことはお願いします。[n]",
-   "en": ""
+   "en": "Please take care of things here.[n]"
   },
   {
    "id": "000596",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "南宮さん、水間谷さん、仁科くん、[n][c:611200]、それに月詠の皆さん。[n]",
-   "en": ""
+   "en": "Nanguu-san, Mimatani-san, Nishina-kun,[n][c:611200], and everyone from[n]Tsukuyomi.[n]"
   },
   {
    "id": "0005eb",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "全員の武運と無事を祈っておりますわ。[n]",
-   "en": ""
+   "en": "I pray for the fortune in battle and the safety[n]of each and every one of you.[n]"
   },
   {
    "id": "000627",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "これは心強い。[n]さーて、いくぜ野郎ども・・じゃないな[n]",
-   "en": ""
+   "en": "Well, that's encouraging. All right, let's move[n]out, you mugs... No, that's not it.[n]"
   },
   {
    "id": "000672",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "ボーイズ＆ガールズ、鬼退治に出発だ。[n]",
-   "en": ""
+   "en": "Boys and girls, we're off to slay some demons.[n]"
   },
   {
    "id": "0006ae",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "さて、そろそろ時間ね。[n]",
-   "en": ""
+   "en": "Now then, it is almost time.[n]"
   },
   {
    "id": "0006dc",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "天地を往来し、万物を司る、[n]大気の英霊たちに願い賜う[n]",
-   "en": ""
+   "en": "O noble spirits of the air, ye who pass[n]between heaven and earth and govern all[n]creation, hear my plea.[n]"
   },
   {
    "id": "000727",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "今、摂理乱るる時…己が魂を解き放ち、[n]古の盟約を果たさん[n]",
-   "en": ""
+   "en": "Now, when the order of the world is in[n]disarray... unbind your souls and fulfill the[n]ancient covenant.[n]"
   },
   {
    "id": "000776",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "その破魔の力を持ちて、[n]全ての邪を祓いたまえ！[n]",
-   "en": ""
+   "en": "With your evil-breaking power, exorcise all[n]that is wicked![n]"
   },
   {
    "id": "0007bb",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "あれは？[n]",
-   "en": ""
+   "en": "What's that?[n]"
   },
   {
    "id": "0007db",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "[r:6:きんまじざいけっかい]禁魔自在結界。[n]",
-   "en": ""
+   "en": "The Tenma-Warding Barrier.[n]"
   },
   {
    "id": "000819",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "通常、天照郷に張られている結界は魔を[n]防ぐというよりも[n]",
-   "en": ""
+   "en": "The barrier that normally surrounds Tenshou[n]Village is not so much meant to keep tenma[n]out[n]"
   },
   {
    "id": "000866",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "天照郷が持つ気を外へと[n]漏らさないためのもの。[n]",
-   "en": ""
+   "en": "as to keep the energy that Tenshou Village[n]holds from leaking away.[n]"
   },
   {
    "id": "0008ab",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "ですが、理事長が張った禁魔自在結界が[n]ある限りは魔の侵入は許されません。[n]",
-   "en": ""
+   "en": "But so long as the Chairman's[n]Tenma-Warding Barrier stands, no tenma will[n]be permitted to enter.[n]"
   },
   {
    "id": "00090a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "それなら、とりあえずあそこは安全って[n]こと？[n]",
-   "en": ""
+   "en": "So that means it's safe in there for now?[n]"
   },
   {
    "id": "00094d",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "いえ、験力の限界もあります。[n]今はまだ天魔の攻撃はありませんが[n]",
-   "en": ""
+   "en": "No, there are limits to his gen power. There[n]has been no tenma attack as yet,[n]"
   },
   {
    "id": "0009a2",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "森に潜んで様子を伺っている天魔たちの[n]本格的な攻撃がはじまったら[n]",
-   "en": ""
+   "en": "but once the tenma lurking in the woods and[n]watching us begin their attack in earnest,[n]"
   },
   {
    "id": "0009f9",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "いつまでもつかわかりません。[n]",
-   "en": ""
+   "en": "I do not know how long it will hold.[n]"
   },
   {
    "id": "000a2d",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "あ、忍者くんが戻ってきた。[n]",
-   "en": ""
+   "en": "Ah, the ninja boy has returned.[n]"
   },
   {
    "id": "000a5f",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "南宮先輩、正路の前に姿はありませんが[n]天魔の気配が大量にあります。[n]",
-   "en": ""
+   "en": "Nanguu-senpai! There's nobody to be seen at[n]the main route, but I can sense loads and[n]loads of tenma![n]"
   },
   {
    "id": "000ab8",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "すでに待ちかまえているようです。[n]",
-   "en": ""
+   "en": "It looks like they're already lying in wait for[n]us![n]"
   },
   {
    "id": "000af0",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "なら、ここから別行動としよう。[n]裏路が本命になるようだな。[n]",
-   "en": ""
+   "en": "Then we split up from here. Looks like the[n]back route's going to be the real attack.[n]"
   },
   {
    "id": "000b41",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "えぇ、ですが敵は正路で待ちかまえて[n]いますから、オトリ役となるとしても[n]",
-   "en": ""
+   "en": "Yes. But the enemy is lying in wait on the[n]main route, so even if it only serves as the[n]decoy,[n]"
   },
   {
    "id": "000b9e",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "正路の方が戦力は必要になると思います。[n]慎重にメンバーを選びましょう。[n]",
-   "en": ""
+   "en": "I believe that is where we will need more[n]strength. Let us choose the members with[n]care.[n]"
   },
   {
    "id": "000bfe",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "むぅ、さすがに老骨には辛いわい。[n]",
-   "en": ""
+   "en": "Hrmm. This is hard on these old bones of[n]mine, I must say.[n]"
   },
   {
    "id": "000c36",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "郷司様、[n]わたしの力が足りないばかりに・・・[n]",
-   "en": ""
+   "en": "Chief-sama, if only my power were not so[n]lacking...[n]"
   },
   {
    "id": "000c79",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ほっほ、[n]結奈がおらねばとうにワシの命はない。[n]",
-   "en": ""
+   "en": "Ho ho. Without you, Yuina, I would have been[n]dead long ago.[n]"
   },
   {
    "id": "000cbe",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "あの時のようにアレがいれば、[n]まだ楽はできたのじゃが。[n]",
-   "en": ""
+   "en": "Now, if that one were here, as in those days,[n]we might have an easier time of it.[n]"
   },
   {
    "id": "000d0b",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "じゃがな、ワシの命つきようとも[n]解きはせぬよ。[n]",
-   "en": ""
+   "en": "But mark my words: though my life run out, I[n]shall not let this barrier fall.[n]"
   },
   {
    "id": "000d50",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "っ・・・・・・・・[n]",
-   "en": ""
+   "en": "Ngh.........[n]"
   },
   {
    "id": "000d7a",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "おおおぉぉぉぉりゃあああああ！！！！[n]",
-   "en": ""
+   "en": "Hrrraaaaaaaaaaaaaagh!!!![n]"
   },
   {
    "id": "000db6",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ふぅ、これで１４っと・・・[n]そっちはどうじゃ？[n]",
-   "en": ""
+   "en": "Whew, that makes fourteen... How goes it on[n]your side?[n]"
   },
   {
    "id": "000dfb",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "こっちは１１やっつけた！！[n]負けてるなぁ。[n]",
-   "en": ""
+   "en": "I got eleven of 'em!! Aw man, I'm losing.[n]"
   },
   {
    "id": "000e3c",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "競争ではありませんわよ。[n]ちなみに、わたくしは１７ですけど。[n]",
-   "en": ""
+   "en": "This is not a competition, you know.[n]Incidentally, I have seventeen.[n]"
   },
   {
    "id": "000e8f",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "しかし、さすがに厳しくなってきたのぉ。[n]次は、どこだ？[n]",
-   "en": ""
+   "en": "It's getting to be hard going, though, I'll grant[n]ye. Where to next?[n]"
   },
   {
    "id": "000edc",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "青龍門にて、結界の破れが[n]できたようです。[n]",
-   "en": ""
+   "en": "It appears that a breach has opened in the[n]barrier at the Seiryuu Gate.[n]"
   },
   {
    "id": "000f1d",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "えーっ！逆側だよ！[n]また、走るのかぁ・・・・・・[n]",
-   "en": ""
+   "en": "Whaaat!? That's the opposite side! We gotta[n]run again...?[n]"
   },
   {
    "id": "000f64",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "これが、かつてわれら鬼王を眠りに[n]つかせ封印したシズナか・・・[n]",
-   "en": ""
+   "en": "So this is Shizuna, who once put us Demon[n]Kings to sleep and sealed us away...[n]"
   },
   {
    "id": "000fb9",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "ヒトの分際で、よくも。[n]",
-   "en": ""
+   "en": "A mere human. How dare she.[n]"
   },
   {
    "id": "000fe7",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "この女、ただの人間だったわけではない[n]ようだな。[n]",
-   "en": ""
+   "en": "This woman, it would seem, was no ordinary[n]human.[n]"
   },
   {
    "id": "00102e",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "かといって我ら天魔とも違う・・・[n]",
-   "en": ""
+   "en": "And yet, neither is she as we tenma are...[n]"
   },
   {
    "id": "001066",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "いや、どちらとも違うのではなく、[n]どちらにも似ておるのか？[n]",
-   "en": ""
+   "en": "Nay. Not unlike both, but rather, akin to[n]both?[n]"
   },
   {
    "id": "0010b7",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "[r:2:めんよう]面妖なこと。[n]",
-   "en": ""
+   "en": "Passing strange.[n]"
   },
   {
    "id": "0010e7",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "大嶽丸さま、今こそこの封印を解き[n]",
-   "en": ""
+   "en": "Ootakemaru-sama, now is the time to undo[n]this seal,[n]"
   },
   {
    "id": "00111f",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "この国に眠る全ての鬼王さまを[n]目覚めさせる時です。[n]",
-   "en": ""
+   "en": "and to awaken every last one of the Demon[n]Kings who slumber in this land.[n]"
   },
   {
    "id": "001168",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "わたしは、その様を想うだけで[n]喜びにうちふるえます。[n]",
-   "en": ""
+   "en": "Merely to imagine the sight of it sets me[n]trembling with joy.[n]"
   },
   {
    "id": "0011b3",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "いや、この封印。[n]複雑にして繊細なる仕上がり・・・[n]",
-   "en": ""
+   "en": "Nay. This seal... Intricate is its making, and[n]delicate...[n]"
   },
   {
    "id": "0011fc",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "われの力のみでは、全てを無に帰して[n]しまうかもしれぬ。[n]",
-   "en": ""
+   "en": "By my power alone, I may well reduce all of it[n]to nothingness.[n]"
   },
   {
    "id": "001249",
    "kind": "dlg",
    "speaker": "krh",
    "jp": "では、羅生さまをお呼びします。[n]",
-   "en": ""
+   "en": "Then I shall summon Rashou-sama.[n]"
   },
   {
    "id": "00127f",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "それに、この女の美しさ・・・[n]砕いてしまうのは惜しい・・・[n]",
-   "en": ""
+   "en": "Moreover, the beauty of this woman... It were[n]a pity to shatter it...[n]"
   },
   {
    "id": "0012d0",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "くそっ、またこれかよ！！[n]",
-   "en": ""
+   "en": "Dammit, not this again!![n]"
   },
   {
    "id": "001300",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "あの女が余裕をみせていたのは、[n]これがあったからね。[n]",
-   "en": ""
+   "en": "So this is why that woman could afford to be[n]so smug.[n]"
   },
   {
    "id": "00134b",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "まったく。[n]",
-   "en": ""
+   "en": "Honestly.[n]"
   },
   {
    "id": "00136d",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "ちょっと偵察してみましたが、ダメです。[n]完全に結界に封じられています。[n]",
-   "en": ""
+   "en": "I scouted around a little, but it's no good. The[n]barrier has us completely sealed off.[n]"
   },
   {
    "id": "0013ca",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "やっぱり内側に結界を維持している石が[n]ありますが、[n]",
-   "en": ""
+   "en": "There's a stone on the inside that keeps the[n]barrier going, just like I thought,[n]"
   },
   {
    "id": "001413",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "近づくルートは見つかりません。[n]",
-   "en": ""
+   "en": "but I can't find any way to get near it.[n]"
   },
   {
    "id": "001449",
@@ -559,182 +559,182 @@
    "kind": "dlg",
    "speaker": "rag",
    "jp": "これを破るしかないわけか。[n]",
-   "en": ""
+   "en": "So breaking through is all we've got, huh?[n]"
   },
   {
    "id": "0014b7",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "全員の験力を集めて、なんとか[n]裂け目を作るしかないな。[n]",
-   "en": ""
+   "en": "We'll have to pool everybody's gen power and[n]rip a hole in it somehow.[n]"
   },
   {
    "id": "001504",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "ですが、この結界に使われている[n]験力の量。[n]",
-   "en": ""
+   "en": "But, um, the amount of gen power that went[n]into this barrier...[n]"
   },
   {
    "id": "001545",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "僕達の験力全てを集めて、[n][r:1:かな]敵うかどうか・・・[n]",
-   "en": ""
+   "en": "Even if we put all of ours together, I don't[n]know that we'd be a match for it...[n]"
   },
   {
    "id": "001593",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それに、ここで験力を[n]使い果たしてしまっては、[n]",
-   "en": ""
+   "en": "Moreover, should we exhaust our gen power[n]here,[n]"
   },
   {
    "id": "0015d8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "この先にいる鬼王と、[n]戦うことができなくなってしまう。[n]",
-   "en": ""
+   "en": "we would be in no state to fight the Demon[n]King who lies ahead.[n]"
   },
   {
    "id": "001625",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "でも、やるしかないんでしょ？[n]なんとかなるよ、やるしかないよ！[n]",
-   "en": ""
+   "en": "But we've gotta do it, right? It'll work out[n]somehow! We just gotta go for it![n]"
   },
   {
    "id": "00167a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、あの・・・・[n]",
-   "en": ""
+   "en": "U-Um...[n]"
   },
   {
    "id": "0016a2",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "なに、夕？[n]",
-   "en": ""
+   "en": "What is it, Yuu?[n]"
   },
   {
    "id": "0016c4",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしが中に入って、あの石を壊します。[n]",
-   "en": ""
+   "en": "I will go inside and break that stone.[n]"
   },
   {
    "id": "001702",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたしは天魔だから・・・[n]この結界も抜けられるはずです。[n]",
-   "en": ""
+   "en": "I am a tenma, so... I should be able to pass[n]through this barrier.[n]"
   },
   {
    "id": "001751",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "対人間用の結界とはいえ、天魔ならば[n]素通りできるとは限らないわ。[n]",
-   "en": ""
+   "en": "It may be a barrier meant for humans, but[n]there's no guarantee a tenma can just stroll[n]through.[n]"
   },
   {
    "id": "0017a8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それに、結界の内側には待ち伏せが[n]あるかもしれない。[n]",
-   "en": ""
+   "en": "Moreover, there may be an ambush waiting[n]inside the barrier.[n]"
   },
   {
    "id": "0017f3",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "危険だ。[n]",
-   "en": ""
+   "en": "It is dangerous.[n]"
   },
   {
    "id": "001813",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "えぇ・・・危険なのはわかっています。[n]",
-   "en": ""
+   "en": "Yes... I understand that it is dangerous.[n]"
   },
   {
    "id": "00184f",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも・・・[n]",
-   "en": ""
+   "en": "But...[n]"
   },
   {
    "id": "001871",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "結崎さんたちの役に立てるなら・・・[n]",
-   "en": ""
+   "en": "If I can be of help to Yuuzaki-san and[n]everyone...[n]"
   },
   {
    "id": "0018ab",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "結崎さん？[n]",
-   "en": ""
+   "en": "Yuuzaki-san, you say?[n]"
   },
   {
    "id": "0018cd",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え、あ、あ、あの・・・・[n]",
-   "en": ""
+   "en": "Huh? Oh, u-um...[n]"
   },
   {
    "id": "0018fd",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "他に手はないようだし、[n]お願いするしかないみたいね。[n]",
-   "en": ""
+   "en": "There seems to be no other way. I'm afraid we[n]shall have to ask it of you.[n]"
   },
   {
    "id": "001948",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、ちょっと待て・・・[n]",
-   "en": ""
+   "en": "Hey, hold on a sec...[n]"
   },
   {
    "id": "001978",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "大丈夫です、結崎さん。[n]わたし、絶対やりとげてみせます。[n]",
-   "en": ""
+   "en": "I will be all right, Yuuzaki-san. I will see this[n]through, no matter what.[n]"
   },
   {
    "id": "0019c7",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕・・・・・・[n]",
-   "en": ""
+   "en": "Yuu...[n]"
   },
   {
    "id": "0019ed",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "えぇ・・・危険なのはわかっています。[n]",
-   "en": ""
+   "en": "Yes... I understand that it is dangerous.[n]"
   },
   {
    "id": "001a29",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも・・・[n]",
-   "en": ""
+   "en": "But...[n]"
   },
   {
    "id": "001a4b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]たちの役に立てるなら・・[n]",
-   "en": ""
+   "en": "If I can be of help to [c:610800][n]and everyone...[n]"
   },
   {
    "id": "001a7e",
@@ -748,343 +748,343 @@
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え、あ、あ、あの・・・・[n]",
-   "en": ""
+   "en": "Huh? Oh, u-um...[n]"
   },
   {
    "id": "001acb",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "他に手はないようだし、[n]お願いするしかないみたいね。[n]",
-   "en": ""
+   "en": "There seems to be no other way. I'm afraid we[n]shall have to ask it of you.[n]"
   },
   {
    "id": "001b16",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "がんばります。[n]",
-   "en": ""
+   "en": "I will do my best.[n]"
   },
   {
    "id": "001b3c",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え・・・そ、そんなこと[n]こんな時に・・・急に言われても・・・[n]",
-   "en": ""
+   "en": "Huh...? Y-You cannot just say such a thing...[n]so suddenly... at a time like this...[n]"
   },
   {
    "id": "001b8f",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "で、でも、うれしいです。[n]が、がんばります。[n]",
-   "en": ""
+   "en": "B-But, it makes me happy. I-I will do my best.[n]"
   },
   {
    "id": "001bd2",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "001bee",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・ごめんなさい。[n]",
-   "en": ""
+   "en": "Oh... I am sorry.[n]"
   },
   {
    "id": "001c1a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]にそんな風に言われるの、[n]慣れてなくって・・・[n]",
-   "en": ""
+   "en": "I am just not used to hearing[n][c:610800] say things like that to[n]me...[n]"
   },
   {
    "id": "001c62",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも、うれしいです。[n]",
-   "en": ""
+   "en": "But I'm happy.[n]"
   },
   {
    "id": "001c8e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]の期待に応えられるように[n]が・・がんばります。[n]",
-   "en": ""
+   "en": "I will d-do my best... so that I can live up to[n]what [c:610800] expects of me.[n]"
   },
   {
    "id": "001cd6",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "え？[n]",
-   "en": ""
+   "en": "Huh?[n]"
   },
   {
    "id": "001cf2",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・は、はい。[n]",
-   "en": ""
+   "en": "Oh... Y-Yes.[n]"
   },
   {
    "id": "001d1c",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]に喜んでもらえるなら[n]",
-   "en": ""
+   "en": "If it will make [c:610800] happy,[n]"
   },
   {
    "id": "001d4b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし、がんばれます。[n]",
-   "en": ""
+   "en": "then I can do my best.[n]"
   },
   {
    "id": "001d79",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "は、はい！[n]",
-   "en": ""
+   "en": "Y-Yes![n]"
   },
   {
    "id": "001d9b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]の期待に応えられるように[n]が・・がんばります。[n]",
-   "en": ""
+   "en": "I will d-do my best... so that I can live up to[n]what [c:610800] expects of me.[n]"
   },
   {
    "id": "001de3",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ありがとうございます、[c:610800]。[n]",
-   "en": ""
+   "en": "Thank you very much, [c:610800].[n]"
   },
   {
    "id": "001e19",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "心配・・してくれてるんですよね。[n]わたし、絶対やりとげてみせます。[n]",
-   "en": ""
+   "en": "You are... worried about me, aren't you? I will[n]see this through, no matter what.[n]"
   },
   {
    "id": "001e72",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "で・・でも・・・・[n]",
-   "en": ""
+   "en": "B-But...[n]"
   },
   {
    "id": "001e9c",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "他に方法がないから・・[n]",
-   "en": ""
+   "en": "There is no other way...[n]"
   },
   {
    "id": "001eca",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "大丈夫です、[n]わたし絶対やりとげてみせます。[n]",
-   "en": ""
+   "en": "I will be all right. I will see this through, no[n]matter what.[n]"
   },
   {
    "id": "001f0d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "危険だってことは、わかっています。[n]",
-   "en": ""
+   "en": "I understand that it is dangerous.[n]"
   },
   {
    "id": "001f47",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "でも必要なんだってことも・・・[n]わかっています。[n]",
-   "en": ""
+   "en": "But I also understand... that it has to be done.[n]"
   },
   {
    "id": "001f8e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "大丈夫です、[n]わたし絶対やりとげてみせます。[n]",
-   "en": ""
+   "en": "I will be all right. I will see this through, no[n]matter what.[n]"
   },
   {
    "id": "001fd1",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "大丈夫です。[n]わたし絶対やりとげてみせます。[n]",
-   "en": ""
+   "en": "I will be all right. No matter what, I will see[n]this through.[n]"
   },
   {
    "id": "002014",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だから、待っていてください。[n]",
-   "en": ""
+   "en": "So please, wait for me.[n]"
   },
   {
    "id": "002048",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "きゃあああ！！[n]",
-   "en": ""
+   "en": "Aaaaah!![n]"
   },
   {
    "id": "00206e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "お、おい、夕！[n]",
-   "en": ""
+   "en": "H-Hey, Yuu![n]"
   },
   {
    "id": "002094",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "だ・・・大丈夫です・・[n]ちょっと、辛いけど・・・[n]",
-   "en": ""
+   "en": "I... I am all right... It is just... a little hard...[n]"
   },
   {
    "id": "0020db",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ハァハァハァ・・・・[n]",
-   "en": ""
+   "en": "Hah, hah, hah...[n]"
   },
   {
    "id": "002107",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "石は・・・？結界の石は・・・[n]",
-   "en": ""
+   "en": "The stone...? Where is the barrier stone...?[n]"
   },
   {
    "id": "00213b",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、あった！[n]これを壊せば・・・・[n]",
-   "en": ""
+   "en": "Ah, there it is! If I break this...[n]"
   },
   {
    "id": "002174",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "天魔でありながら、[n]ヒトの手助けをするか？[n]",
-   "en": ""
+   "en": "You are a tenma, and yet you lend your aid to[n]humans?[n]"
   },
   {
    "id": "0021b5",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、あなたは・・・[n]",
-   "en": ""
+   "en": "Y-You are...[n]"
   },
   {
    "id": "0021df",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "鬼王羅生。天魔を束ねる者だ。[n]何故にお前はヒトと共にあるのだ？[n]",
-   "en": ""
+   "en": "Demon King Rashou, he who leads the tenma.[n]Why do you walk with humans?[n]"
   },
   {
    "id": "002234",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わ、わたし、[n]みなさんに助けてもらって、[n]",
-   "en": ""
+   "en": "E-Everyone... Everyone helped me.[n]"
   },
   {
    "id": "002273",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "天魔のわたしのこと、受け入れてくれて。[n]",
-   "en": ""
+   "en": "I am a tenma, and still they accepted me.[n]"
   },
   {
    "id": "0022b1",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "だが、お前は天魔だ。[n]ヒトとは相容れぬ者だ。[n]",
-   "en": ""
+   "en": "Yet a tenma you remain. You and humans can[n]never be reconciled.[n]"
   },
   {
    "id": "0022f4",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "われに従え、さればその罪を許し、[n]わが[r:2:けんぞく]眷属の末席に座ることを許そう。[n]",
-   "en": ""
+   "en": "Follow me. Do so, and I shall forgive your[n]crime and grant you the lowest seat among[n]my kin.[n]"
   },
   {
    "id": "00235e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "こ、断ったら？[n]",
-   "en": ""
+   "en": "A-And if I refuse?[n]"
   },
   {
    "id": "002384",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "裏切り者には、死の裁きあるのみ。[n]",
-   "en": ""
+   "en": "For traitors, there is only the judgment of[n]death.[n]"
   },
   {
    "id": "0023bc",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "いやです！[n]わたし、みなさんを助けます！[n]",
-   "en": ""
+   "en": "No! I am going to help everyone![n]"
   },
   {
    "id": "0023fb",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "愚かな。[n]",
-   "en": ""
+   "en": "Fool.[n]"
   },
   {
    "id": "00241b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ユウッッッッッ！！！！！！！！！！[n]",
-   "en": ""
+   "en": "YUUUUUUUUUU!!!!!![n]"
   },
   {
    "id": "002455",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "さて、これでお前達には先に進む道が[n]なくなった。[n]",
-   "en": ""
+   "en": "Now then. The way forward is closed to you.[n]"
   },
   {
    "id": "00249c",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "静かに待つのだな。[n]",
-   "en": ""
+   "en": "Wait there in silence,[n]"
   },
   {
    "id": "0024c6",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "全ての鬼王が目覚め、[n]天魔がこの地を支配するその時を[n]",
-   "en": ""
+   "en": "until the hour when every Demon King has[n]awakened and the tenma rule this land.[n]"
   },
   {
    "id": "002511",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "もちろん、貴様ら験力を持つ者は[n]全て生かしてはおけぬがな。[n]",
-   "en": ""
+   "en": "Those of you who wield gen power, of course,[n]cannot be left alive. Not one.[n]"
   },
   {
    "id": "002562",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "そ・・・そんなことさせません・・・[n]",
-   "en": ""
+   "en": "I... I will not let you do that...[n]"
   },
   {
    "id": "00259c",
@@ -1098,658 +1098,658 @@
    "kind": "dlg",
    "speaker": "ras",
    "jp": "さきほどの[r:2:ざんげき]斬撃、手応えは確かにあった。[n]",
-   "en": ""
+   "en": "That slash just now. I felt it strike home,[n]without a doubt.[n]"
   },
   {
    "id": "002615",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "並の天魔ならば、[r:2:こんぱく]魂魄を裂かれて[n]消滅しているはず・・・[n]",
-   "en": ""
+   "en": "Any common tenma would have had its soul[n]torn asunder and vanished...[n]"
   },
   {
    "id": "002671",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わ、わたしにも、[n]なすべきことが見つかったから・・・[n]",
-   "en": ""
+   "en": "I... I have found something that I must do,[n]too...[n]"
   },
   {
    "id": "0026bc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ゆ、夕！[n]大丈夫か？[n]",
-   "en": ""
+   "en": "Y-Yuu! Are you okay!?[n]"
   },
   {
    "id": "0026e7",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・結崎さん・・・・・[n]",
-   "en": ""
+   "en": "Ah... Yuuzaki-san...[n]"
   },
   {
    "id": "002719",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・・ちゃんと、[n]結界壊せたんだ・・・よかった・・・[n]",
-   "en": ""
+   "en": "I... I really did break the barrier... I am so[n]glad...[n]"
   },
   {
    "id": "00276a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "バカやろう、それ以上しゃべるな。[n]いいか、すぐに助けてやる。[n]",
-   "en": ""
+   "en": "Don't talk anymore, dummy. Listen, I'm[n]gonna save you, right now.[n]"
   },
   {
    "id": "0027bd",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "だから安心しろ・・・[n]",
-   "en": ""
+   "en": "So don't you worry, okay...?[n]"
   },
   {
    "id": "0027e9",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ふふ・・・なんか、変ですね・・・[n]",
-   "en": ""
+   "en": "Hehe... It is strange, somehow...[n]"
   },
   {
    "id": "002821",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "結崎さんが心配そうな顔してるの見て、[n]わたし・・・うれしいみたい・・・[n]",
-   "en": ""
+   "en": "Seeing you look so worried, Yuuzaki-san... I[n]think... it makes me happy...[n]"
   },
   {
    "id": "00287e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "おかしい・・・ですよね。[n]",
-   "en": ""
+   "en": "That is... funny, isn't it?[n]"
   },
   {
    "id": "0028ae",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "不覚をとった。[n]だが、ここは通しはしない。[n]",
-   "en": ""
+   "en": "I was caught off guard. But you shall not pass.[n]"
   },
   {
    "id": "0028ef",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "鬼王羅生の名にかけて。[n]",
-   "en": ""
+   "en": "This I swear on the name of Demon King[n]Rashou.[n]"
   },
   {
    "id": "00291d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おい、[c:610100]。[n]これは許せねぇよなぁ。[n]",
-   "en": ""
+   "en": "Hey, [c:610100]. We can't let this[n]one slide, can we?[n]"
   },
   {
    "id": "00295a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おれ、今までモテなくてよ、[n]彼女いない歴１７年よ。[n]",
-   "en": ""
+   "en": "Y'know, I've never been popular, dude.[n]Seventeen years without a girlfriend.[n]"
   },
   {
    "id": "0029a3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それがよ、あんな良い娘に[n]好かれてるみたいなんだぜ。[n]",
-   "en": ""
+   "en": "And now it looks like a girl as sweet as that[n]actually likes me.[n]"
   },
   {
    "id": "0029ee",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "こりゃあ奇跡だ。[n]",
-   "en": ""
+   "en": "That's a damn miracle.[n]"
   },
   {
    "id": "002a16",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "それを、このクソ野郎は[n]斬り捨てやがったんだ。[n]",
-   "en": ""
+   "en": "And this rotten bastard just cut her down like[n]it was nothing.[n]"
   },
   {
    "id": "002a5b",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "許せねぇよなぁ、[c:610100]！！[n]",
-   "en": ""
+   "en": "There's no forgiving that, is there,[n][c:610100]!![n]"
   },
   {
    "id": "002a8d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "あぁ、そうとも！[n]恥ずかしいけど言ってやるぜ！愛だよ！[n]",
-   "en": ""
+   "en": "Yeah, you bet it is! It's embarrassing as hell,[n]but I'll say it! It's love![n]"
   },
   {
    "id": "002ada",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おまえがダチで良かったぜ。[n]このクソ野郎、ブチ殺す！[n]",
-   "en": ""
+   "en": "Man, I'm glad you're my buddy. I'm gonna kill[n]this rotten bastard![n]"
   },
   {
    "id": "002b25",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なに言ってる、[c:610100]！[n]そいつは、こいつをブチ殺してからだ！[n]",
-   "en": ""
+   "en": "What're you talking about,[n][c:610100]!? That can wait till[n]we've killed this guy![n]"
   },
   {
    "id": "002b78",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ほらよ、おれのダチもそう言ってる。[n]",
-   "en": ""
+   "en": "There, you hear that? My buddy says so too.[n]"
   },
   {
    "id": "002bb2",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "このクソ野郎が、[n]てめぇはブチ殺すこと決定だ！！[n]",
-   "en": ""
+   "en": "You rotten bastard, it's settled! You're a dead[n]man!![n]"
   },
   {
    "id": "002bf9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "そう言ってくれると思ったぜ、[n][c:610100]！[n]",
-   "en": ""
+   "en": "I knew you'd say that, [c:610100]![n]"
   },
   {
    "id": "002c36",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "このクソ野郎、ブチ殺すぞ！！[n]",
-   "en": ""
+   "en": "I'll kill you, you rotten bastard!![n]"
   },
   {
    "id": "002c6a",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "これが冷静になんてなれるか！[n]このクソ野郎、ブチ殺す！！[n]",
-   "en": ""
+   "en": "How the hell am I supposed to stay cool!? I'm[n]gonna kill this rotten bastard!![n]"
   },
   {
    "id": "002cb9",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "まだだ、[c:610100]！[n]まずはこいつをブチ殺してからだ！！[n]",
-   "en": ""
+   "en": "Not yet, [c:610100]! First we kill[n]this guy!![n]"
   },
   {
    "id": "002d04",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "迷ってるヒマなんざ、ねぇ！[n]",
-   "en": ""
+   "en": "There's no time to stand around wondering![n]"
   },
   {
    "id": "002d36",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "今すぐ、ここで、[n]このクソ野郎をブチ殺す！！[n]",
-   "en": ""
+   "en": "I'm gonna kill this rotten bastard, right here,[n]right now!![n]"
   },
   {
    "id": "002d79",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ・・・[c:610800]・・・[n]",
-   "en": ""
+   "en": "Ah... [c:610800]...[n]"
   },
   {
    "id": "002da5",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・・ちゃんと、[n]結界壊せたんだ・・・よかった・・・[n]",
-   "en": ""
+   "en": "I... I really did break the barrier... I am so[n]glad...[n]"
   },
   {
    "id": "002df6",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "ふふ・・・なんか、変ですね・・・[n]",
-   "en": ""
+   "en": "Hehe... It is strange, somehow...[n]"
   },
   {
    "id": "002e2e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "[c:610800]が心配そうな顔してるの[n]見て・・・[n]",
-   "en": ""
+   "en": "Seeing [c:610800] look so[n]worried...[n]"
   },
   {
    "id": "002e6a",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わたし・・・うれしいみたい・・・[n]",
-   "en": ""
+   "en": "I think... it makes me happy...[n]"
   },
   {
    "id": "002ea2",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "おかしい・・・ですよね。[n]",
-   "en": ""
+   "en": "That is... funny, isn't it?[n]"
   },
   {
    "id": "002ed2",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "不覚をとった。[n]だが、ここは通しはしない。[n]",
-   "en": ""
+   "en": "I was caught off guard. But you shall not pass.[n]"
   },
   {
    "id": "002f13",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "鬼王羅生の名にかけて。[n]",
-   "en": ""
+   "en": "This I swear on the name of Demon King[n]Rashou.[n]"
   },
   {
    "id": "002f41",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "ふざけんな、夕のことをよくも・・・[n]",
-   "en": ""
+   "en": "Screw you! How could you do that to Yuu...[n]"
   },
   {
    "id": "002f7b",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "天魔はお前達の敵だろう？[n]なぜ悲しみ、なぜ怒る？[n]",
-   "en": ""
+   "en": "Are the tenma not your enemy? Why do you[n]grieve? Why do you rage?[n]"
   },
   {
    "id": "002fc2",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "おれは、おまえを[r:2:もののふ]強者と認めた。[n]",
-   "en": ""
+   "en": "I acknowledged you as a true warrior.[n]"
   },
   {
    "id": "003007",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "その強者が、そのようなことに[n]心動かされるのか？[n]",
-   "en": ""
+   "en": "Would such a warrior let his heart be swayed[n]by a thing like this?[n]"
   },
   {
    "id": "00304c",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "一時の感情に身を任せるか。[n]それがヒトの限界か？[n]",
-   "en": ""
+   "en": "So you surrender to a moment's passion. Is[n]that the limit of humans?[n]"
   },
   {
    "id": "003093",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "くだらんな。[n]それはヒトの身の[r:2:ごうまん]傲慢だ。[n]",
-   "en": ""
+   "en": "Worthless. That is the arrogance of human[n]flesh.[n]"
   },
   {
    "id": "0030df",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "言葉もないか。[n]",
-   "en": ""
+   "en": "Not even a word to offer?[n]"
   },
   {
    "id": "003105",
    "kind": "dlg",
    "speaker": "ras",
    "jp": "おれの買いかぶりだったか？[n]",
-   "en": ""
+   "en": "Did I think too highly of you?[n]"
   },
   {
    "id": "00313a",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "この感覚は・・・[n]",
-   "en": ""
+   "en": "This feeling...[n]"
   },
   {
    "id": "003162",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "羅生が敗れたか。[n]ヒトもあなどれぬもののようだな。[n]",
-   "en": ""
+   "en": "So Rashou has fallen. Humans, it seems, are[n]not to be taken lightly.[n]"
   },
   {
    "id": "0031ab",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "ならば・・・・[n]",
-   "en": ""
+   "en": "In that case...[n]"
   },
   {
    "id": "0031d1",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "それは困るな。[n]まだ、時期が早すぎるんでね。[n]",
-   "en": ""
+   "en": "I can't have you doing that. It's still too early,[n]you see.[n]"
   },
   {
    "id": "003214",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "何者だ？[n]",
-   "en": ""
+   "en": "Who goes there?[n]"
   },
   {
    "id": "003234",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "敵でも、味方でもないんだが[n]今のところは敵になる。[n]",
-   "en": ""
+   "en": "Neither an enemy nor an ally. For the[n]moment, though, I'll be an enemy.[n]"
   },
   {
    "id": "00327d",
    "kind": "dlg",
    "speaker": "otk",
    "jp": "我を一人で止めると申すか？[n]",
-   "en": ""
+   "en": "You alone would presume to stop me?[n]"
   },
   {
    "id": "0032af",
    "kind": "dlg",
    "speaker": "kju",
    "jp": "おれ一人では荷が重いが、[n]今日は一人じゃないんでね。[n]",
-   "en": ""
+   "en": "Alone, it would be more than I could handle.[n]But today I'm not alone.[n]"
   },
   {
    "id": "0032fa",
    "kind": "dlg",
    "speaker": "man",
    "jp": "それは困るな。[n]まだ、時期が早すぎるんでね。[n]",
-   "en": ""
+   "en": "I can't have you doing that. It's still too early,[n]you see.[n]"
   },
   {
    "id": "00333d",
    "kind": "dlg",
    "speaker": "hoz",
    "jp": "ハァハァハァハァハァハァ・・・[n]もう限界じゃあ。[n]",
-   "en": ""
+   "en": "Hah, hah, hah, hah... I've not an ounce of[n]strength left in me.[n]"
   },
   {
    "id": "003384",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "宝蔵院先輩、もう[r:1:とし]年なんじゃないの？[n]",
-   "en": ""
+   "en": "Houzouin-senpai, sure you're not just getting[n]old?[n]"
   },
   {
    "id": "0033c9",
    "kind": "dlg",
    "speaker": "kaz",
    "jp": "あれ、でもなんだか次が見あたらない。[n]",
-   "en": ""
+   "en": "Huh? Wait, I don't see any more of 'em.[n]"
   },
   {
    "id": "003405",
    "kind": "dlg",
    "speaker": "nas",
    "jp": "天魔が、退いていく・・・[n]",
-   "en": ""
+   "en": "The tenma are withdrawing...[n]"
   },
   {
    "id": "003435",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "ほう、これは。[n]",
-   "en": ""
+   "en": "Well, well. What have we here?[n]"
   },
   {
    "id": "00345b",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "天魔の圧力が急激に弱まっています。[n]",
-   "en": ""
+   "en": "The pressure from the tenma is weakening[n]rapidly.[n]"
   },
   {
    "id": "003495",
    "kind": "dlg",
    "speaker": "yui",
    "jp": "執行部の面々が作戦に成功したので[n]しょうか？[n]",
-   "en": ""
+   "en": "Could it be that the Committee has succeeded[n]in its mission?[n]"
   },
   {
    "id": "0034d8",
    "kind": "dlg",
    "speaker": "oot",
    "jp": "なんにしろ、助かったわい。[n]",
-   "en": ""
+   "en": "Be that as it may, we are saved.[n]"
   },
   {
    "id": "00350a",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "夕の最低限の手当は済ませましたが、[n]",
-   "en": ""
+   "en": "I've given Yuu the bare minimum of first aid,[n]"
   },
   {
    "id": "003544",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "早く天照郷に戻して、[n]治療をしたほうがいいと思います。[n]",
-   "en": ""
+   "en": "but I think we should get her back to Tenshou[n]Village for proper treatment, and soon.[n]"
   },
   {
    "id": "003591",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そうか。[n]じゃあ、操は夕を連れて・・・[n]",
-   "en": ""
+   "en": "Got it. Then Misao, you take Yuu and...[n]"
   },
   {
    "id": "0035ce",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "きゃあ！[n]",
-   "en": ""
+   "en": "Eeek![n]"
   },
   {
    "id": "0035ee",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "こ、これは、さっきより大きいな。[n]",
-   "en": ""
+   "en": "Th-This one is bigger than the last.[n]"
   },
   {
    "id": "003626",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "みんな大丈夫？[n]",
-   "en": ""
+   "en": "Is everyone okay?[n]"
   },
   {
    "id": "00364c",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "京羅樹だ。[n]",
-   "en": ""
+   "en": "Kyouragi here.[n]"
   },
   {
    "id": "00366e",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "おう、みんな無事か？[n]すぐにそこを出るんや。[n]",
-   "en": ""
+   "en": "Hey, y'all in one piece? Get on outta there,[n]right now.[n]"
   },
   {
    "id": "0036b1",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "でも、まだ鬼王がもう一人残っています。[n]",
-   "en": ""
+   "en": "But there is still one Demon King left.[n]"
   },
   {
    "id": "0036ef",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "天照郷の方はすでに天魔の姿は[n]消えたんや。[n]",
-   "en": ""
+   "en": "Up here in Tenshou Village, the tenma have[n]already gone and vanished.[n]"
   },
   {
    "id": "003730",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "結奈はんが、天魔の気配を探ったが[n]すでに近くにはおらへん。[n]",
-   "en": ""
+   "en": "Yuina-han went feelin' around for tenma, but[n]there ain't a one left anywhere near.[n]"
   },
   {
    "id": "003781",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "それよりも、そこでの戦闘の影響で[n]洞窟の構造がもろくなっているらしい[n]",
-   "en": ""
+   "en": "Bigger problem is, all that fightin' down[n]there's gone and left the cave mighty shaky.[n]"
   },
   {
    "id": "0037dc",
    "kind": "dlg",
    "speaker": "mik",
    "jp": "早く脱出するんや。[n]",
-   "en": ""
+   "en": "Hurry up and get yourselves out.[n]"
   },
   {
    "id": "003806",
    "kind": "dlg",
    "speaker": "rio",
    "jp": "確かに、さっきまで張りつめていた[n]天魔の気配を今は感じない。[n]",
-   "en": ""
+   "en": "It's true. The air was thick with tenma until[n]just now, and I don't feel them anymore.[n]"
   },
   {
    "id": "003859",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "何かあったのでしょうか？[n]とにかく、夕さんのこともあります。[n]",
-   "en": ""
+   "en": "I wonder if something happened. In any case,[n]there's Yuu-san to think of.[n]"
   },
   {
    "id": "0038ac",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "戻って様子を見ましょう。[n]",
-   "en": ""
+   "en": "Let's go back and see how things stand.[n]"
   },
   {
    "id": "0038dc",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "急いだ方がいいかも。[n]",
-   "en": ""
+   "en": "It may be wise to make haste.[n]"
   },
   {
    "id": "003908",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "そのようだな。[n]",
-   "en": ""
+   "en": "Looks that way.[n]"
   },
   {
    "id": "00392e",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "脱出ルートの偵察に行きます！[n]",
-   "en": ""
+   "en": "I'll go scout out an escape route![n]"
   },
   {
    "id": "003962",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "夕の様子は？[n]",
-   "en": ""
+   "en": "How's Yuu doing?[n]"
   },
   {
    "id": "003986",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "大丈夫。[n]今は眠ってるけど安定してきたわ。[n]",
-   "en": ""
+   "en": "She's all right. She's asleep now, but she's[n]stabilizing.[n]"
   },
   {
    "id": "0039c7",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "わたしも、ちょっと気を使いすぎたんで[n]天照郷の方に代わってもらったの。[n]",
-   "en": ""
+   "en": "I overdid it a bit with my own energy, so I had[n]someone from Tenshou take over for me.[n]"
   },
   {
    "id": "003a24",
    "kind": "dlg",
    "speaker": "mis",
    "jp": "少し眠りたいわね。[n]",
-   "en": ""
+   "en": "I would love a little sleep.[n]"
   },
   {
    "id": "003a4e",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光もくたくた・・・・[n]",
-   "en": ""
+   "en": "Hikaru's all pooped out too...[n]"
   },
   {
    "id": "003a7a",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "ヘリコプターが落っこちそうになったり、[n]なんか、いろいろあった一日だったよ。[n]",
-   "en": ""
+   "en": "The helicopter almost fell out of the sky, and,[n]like, sooo much happened today![n]"
   },
   {
    "id": "003add",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "部屋を用意します。[n]",
-   "en": ""
+   "en": "I'll have rooms prepared for you.[n]"
   },
   {
    "id": "003b07",
    "kind": "dlg",
    "speaker": "kyk",
    "jp": "街中の方も平静を取り戻してますから[n]そちらへ行かれてもいいかと。[n]",
-   "en": ""
+   "en": "Things have calmed down in town as well, so[n]you might care to go there instead.[n]"
   },
   {
    "id": "003b5e",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あぁ、なんだか安心したら[n]僕もおなかが空いてきたよ。[n]",
-   "en": ""
+   "en": "Ah, now that I can breathe easy, I find I am[n]getting hungry as well.[n]"
   },
   {
    "id": "003ba9",
    "kind": "dlg",
    "speaker": "nis",
    "jp": "よかったら良いお店を紹介しますよ。[n]",
-   "en": ""
+   "en": "If you'd like, I can show you a really good[n]place![n]"
   },
   {
    "id": "003be3",
    "kind": "dlg",
    "speaker": "hik",
    "jp": "光も行くー！[n]",
-   "en": ""
+   "en": "Hikaru's coming toooo![n]"
   },
   {
    "id": "003c07",
    "kind": "dlg",
    "speaker": "rag",
    "jp": "あぁ、行ってこい。[n]事後処理は大人の仕事だ。[n]",
-   "en": ""
+   "en": "Sure, go on, all of you. Cleaning up afterward[n]is a job for the grown-ups.[n]"
   },
   {
    "id": "003cd8",

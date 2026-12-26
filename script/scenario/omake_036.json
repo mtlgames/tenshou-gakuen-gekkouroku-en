@@ -6,231 +6,231 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ここが六本木ヒルズですか。[n]おしゃれな場所ですな。[n]",
-   "en": ""
+   "en": "So this is Roppongi Hills. A most fashionable[n]place.[n]"
   },
   {
    "id": "00006d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "すごい。[n]きれいな服がたくさんある。[n]",
-   "en": ""
+   "en": "Amazing. There are so many pretty clothes.[n]"
   },
   {
    "id": "0000a8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "なんだお前、[n]ああいうの着たいのか？[n]",
-   "en": ""
+   "en": "What, you wanna wear that kinda thing?[n]"
   },
   {
    "id": "0000e3",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・・・ちょっとだけ。[n]",
-   "en": ""
+   "en": "......Just a little.[n]"
   },
   {
    "id": "000113",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "僕らには買えない値段なんだよね。[n]試着なら出来るけど。[n]",
-   "en": ""
+   "en": "We could never afford them, I'm afraid. We[n]could try them on, though.[n]"
   },
   {
    "id": "000160",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "試着するだけして、[n]買わないで帰ればいいじゃん。[n]",
-   "en": ""
+   "en": "So just try 'em on and go home without[n]buying anything.[n]"
   },
   {
    "id": "0001a7",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "それ、お店にとっては[n]迷惑なお客だけど・・[n]",
-   "en": ""
+   "en": "The shop would consider us rather a[n]nuisance, you know...[n]"
   },
   {
    "id": "0001e8",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "[c:610200]、どう思う？[n]",
-   "en": ""
+   "en": "[c:610200], what do you think?[n]"
   },
   {
    "id": "00020d",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "やったー[n]",
-   "en": ""
+   "en": "Hooray![n]"
   },
   {
    "id": "00022d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "いいか、いかにも[n]買いそうに見せるんだぞ。[n]",
-   "en": ""
+   "en": "Listen, you gotta look like you're totally[n]gonna buy something.[n]"
   },
   {
    "id": "00026e",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "悩んでるふりとかしろよ？[n]",
-   "en": ""
+   "en": "Like, pretend you can't make up your mind,[n]okay?[n]"
   },
   {
    "id": "00029e",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "やってみます・・・[n]",
-   "en": ""
+   "en": "I will try...[n]"
   },
   {
    "id": "0002c8",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "どれ、では私も流行の衣服に[n]袖を通してみるか。[n]",
-   "en": ""
+   "en": "Well then, I too shall slip my arms into the[n]latest fashions.[n]"
   },
   {
    "id": "00030d",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "うわ、意外だ。[n]こんなの着たいんだ？[n]",
-   "en": ""
+   "en": "Whoa, didn't see that coming. You wanna[n]wear this stuff?[n]"
   },
   {
    "id": "000348",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "バカにしないでいただきたい。[n]",
-   "en": ""
+   "en": "I will thank you not to mock me.[n]"
   },
   {
    "id": "00037c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "これでも天照郷のモガとして[n]通っているのですぞ。[n]",
-   "en": ""
+   "en": "I will have you know that I pass for the moga[n]of Tenshou Village.[n]"
   },
   {
    "id": "0003c3",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "・・・・・モガ？[n]",
-   "en": ""
+   "en": "......Moga?[n]"
   },
   {
    "id": "0003eb",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "・・・モダン・ガールの略だよ。[n]大正時代の流行語だね・・・[n]",
-   "en": ""
+   "en": "...Short for \"modern girl.\" It was a buzzword[n]in the Taishou era...[n]"
   },
   {
    "id": "00043c",
    "kind": "dlg",
    "speaker": "tei",
    "jp": "いらっしゃいませー[n]",
-   "en": ""
+   "en": "Welcome![n]"
   },
   {
    "id": "000466",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "着れましたーー[n]",
-   "en": ""
+   "en": "I have put it ooon![n]"
   },
   {
    "id": "00048c",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "うむ、着心地は良い。[n]",
-   "en": ""
+   "en": "Hm. It is comfortable to wear.[n]"
   },
   {
    "id": "0004b8",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おっけー[n]出て来いよ。[n]",
-   "en": ""
+   "en": "Okay, come on out![n]"
   },
   {
    "id": "0004e5",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "おぉーーーーっ。[n]すげえ。似合ってる。[n]",
-   "en": ""
+   "en": "Whoaaaaa! Awesome. They look great on you.[n]"
   },
   {
    "id": "000522",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "うん、二人とも別人みたいだ。[n]",
-   "en": ""
+   "en": "Yes, you both look like entirely different[n]people.[n]"
   },
   {
    "id": "000556",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "なんだか楽しいです。[n]",
-   "en": ""
+   "en": "This is somehow very fun.[n]"
   },
   {
    "id": "000582",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "新鮮な気分がする。[n]",
-   "en": ""
+   "en": "It is a refreshing feeling.[n]"
   },
   {
    "id": "0005ac",
    "kind": "dlg",
    "speaker": "tei",
    "jp": "お客様、とてもよくお似合いですよ。[n]他にこういうのもいかがですか？[n]",
-   "en": ""
+   "en": "They suit you both wonderfully. Might I[n]interest you in something like this as well?[n]"
   },
   {
    "id": "000605",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "わ、それもかわいい。[n]",
-   "en": ""
+   "en": "Wow, that one is cute too.[n]"
   },
   {
    "id": "000631",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "ぜひにというなら着てもいい。[n]",
-   "en": ""
+   "en": "If you insist, I do not mind wearing it.[n]"
   },
   {
    "id": "000665",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "（態度でけーー）[n]",
-   "en": ""
+   "en": "(Talk about attitude!)[n]"
   },
   {
    "id": "00068d",
    "kind": "dlg",
    "speaker": "haz",
    "jp": "（どうせ買わないのに・・・）[n]",
-   "en": ""
+   "en": "(And we aren't even going to buy anything...)[n]"
   },
   {
    "id": "0006c1",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "よし、着ちゃいますね。[n]",
-   "en": ""
+   "en": "All right, I will put it on.[n]"
   },
   {
    "id": "0006ef",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "む。あっちのやつも捨てがたい。[n]",
-   "en": ""
+   "en": "Mm. That one over there is hard to pass up,[n]too.[n]"
   },
   {
    "id": "000725",
@@ -244,28 +244,28 @@
    "kind": "dlg",
    "speaker": "haz",
    "jp": "あんまり道草食ってても仕方ないよ。[n]急いで戻ろう。[n]",
-   "en": ""
+   "en": "There's no sense in dawdling too long. Let's[n]hurry back.[n]"
   },
   {
    "id": "000790",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "・・・わかりました。[n]",
-   "en": ""
+   "en": "...I understand.[n]"
   },
   {
    "id": "0007bc",
    "kind": "dlg",
    "speaker": "yuz",
    "jp": "また今度、ヒマなとき来ようぜ。[n]",
-   "en": ""
+   "en": "Let's come again sometime when we're free.[n]"
   },
   {
    "id": "0007f2",
    "kind": "dlg",
    "speaker": "yu2",
    "jp": "あ、はい。大丈夫です、[n]しょんぼりしてませんよ。[n]",
-   "en": ""
+   "en": "Ah, yes. I am all right. I am not feeling down[n]at all.[n]"
   },
   {
    "id": "0008d0",
