@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]①総額と残高[n]",
-   "en": "School Store (Sell) 1. Total and Funds[n]"
+   "en": "School Store (Sell)[n]1. Total and Funds[n]"
   },
   {
    "id": "00003d",
@@ -35,7 +35,7 @@
    "id": "000110",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]②アイテムカテゴリー[n]",
-   "en": "School Store (Sell) 2. Item Categories[n]"
+   "en": "School Store (Sell)[n]2. Item Categories[n]"
   },
   {
    "id": "000145",
@@ -89,7 +89,7 @@
    "id": "000339",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]③アイテム番号と総数[n]",
-   "en": "School Store (Sell) 3. Item Number and Total[n]"
+   "en": "School Store (Sell)[n]3. Item Number and Total[n]"
   },
   {
    "id": "00036e",
@@ -107,7 +107,7 @@
    "id": "0003dd",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]④アイテム一覧[n]",
-   "en": "School Store (Sell) 4. Item List[n]"
+   "en": "School Store (Sell)[n]4. Item List[n]"
   },
   {
    "id": "00040c",
@@ -131,7 +131,7 @@
    "id": "0004a5",
    "kind": "dlg",
    "jp": "ショップ画面用売る[n]⑤売るアイテム一覧[n]",
-   "en": "School Store (Sell) 5. List of Items to Sell[n]"
+   "en": "School Store (Sell)[n]5. List of Items to Sell[n]"
   },
   {
    "id": "0004d8",

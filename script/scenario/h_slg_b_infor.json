@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]①戦闘条件[n]",
-   "en": "Briefing Screen (Information) 1.[n]Battle Conditions[n]"
+   "en": "Briefing Screen (Information)[n]1. Battle Conditions[n]"
   },
   {
    "id": "00003d",
@@ -29,7 +29,7 @@
    "id": "0000e1",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]②部隊長ステータス[n]",
-   "en": "Briefing Screen (Information) 2. Squad[n]Leader Statistics[n]"
+   "en": "Briefing Screen (Information)[n]2. Squad Leader Statistics[n]"
   },
   {
    "id": "000116",
@@ -47,7 +47,7 @@
    "id": "000183",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]③部隊員ステータス[n]",
-   "en": "Briefing Screen (Information) 3. Squad[n]Member Statistics[n]"
+   "en": "Briefing Screen (Information)[n]3. Squad Member Statistics[n]"
   },
   {
    "id": "0001b8",
@@ -65,7 +65,7 @@
    "id": "000225",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]④簡易戦闘マップ[n]",
-   "en": "Briefing Screen (Information) 4. Simple[n]Battle Map[n]"
+   "en": "Briefing Screen (Information)[n]4. Simple Battle Map[n]"
   },
   {
    "id": "000258",

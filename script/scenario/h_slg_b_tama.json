@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－魂神[n]①魂神詳細[n]",
-   "en": "Briefing Screen (Tamagami) 1.[n]Tamagami Details[n]"
+   "en": "Briefing Screen (Tamagami)[n]1. Tamagami Details[n]"
   },
   {
    "id": "00003d",
@@ -23,7 +23,7 @@
    "id": "0000a8",
    "kind": "dlg",
    "jp": "ブリーフィング－魂神[n]②コマンド技詳細[n]",
-   "en": "Briefing Screen (Tamagami) 2. Manual[n]Skill Details[n]"
+   "en": "Briefing Screen (Tamagami)[n]2. Manual Skill Details[n]"
   },
   {
    "id": "0000db",
@@ -53,7 +53,7 @@
    "id": "0001cd",
    "kind": "dlg",
    "jp": "ブリーフィング－魂神[n]③自動発動技詳細[n]",
-   "en": "Briefing Screen (Tamagami) 3. Automatic[n]Skill Details[n]"
+   "en": "Briefing Screen (Tamagami)[n]3. Automatic Skill Details[n]"
   },
   {
    "id": "000200",

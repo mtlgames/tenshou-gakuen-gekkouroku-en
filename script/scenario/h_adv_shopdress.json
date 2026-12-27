@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]①総額と残高[n]",
-   "en": "School Store (Equip) 1. Total and Funds[n]"
+   "en": "School Store (Equip)[n]1. Total and Funds[n]"
   },
   {
    "id": "00003d",
@@ -35,7 +35,7 @@
    "id": "00010c",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]②アイテムカテゴリー[n]",
-   "en": "School Store (Equip) 2. Item Categories[n]"
+   "en": "School Store (Equip)[n]2. Item Categories[n]"
   },
   {
    "id": "000141",
@@ -89,7 +89,7 @@
    "id": "000346",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]③アイテム番号と総数[n]",
-   "en": "School Store (Equip) 3. Item Number[n]and Total[n]"
+   "en": "School Store (Equip)[n]3. Item Number and Total[n]"
   },
   {
    "id": "00037b",
@@ -107,7 +107,7 @@
    "id": "0003ea",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]④アイテム一覧[n]",
-   "en": "School Store (Equip) 4. Item List[n]"
+   "en": "School Store (Equip)[n]4. Item List[n]"
   },
   {
    "id": "000419",
@@ -137,7 +137,7 @@
    "id": "0004ee",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]⑤ステータス[n]",
-   "en": "School Store (Equip) 5. Statistics[n]"
+   "en": "School Store (Equip)[n]5. Statistics[n]"
   },
   {
    "id": "00051b",

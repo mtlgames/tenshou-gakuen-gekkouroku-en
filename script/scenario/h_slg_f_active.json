@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]②基本ステータス[n]",
-   "en": "Field Screen (Attack / Skill / Item) 2.[n]Basic Statistics[n]"
+   "en": "Field Screen (Attack / Skill / Item)[n]2. Basic Statistics[n]"
   },
   {
    "id": "000049",
@@ -29,7 +29,7 @@
    "id": "0000da",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]③攻撃／攻撃可能範囲[n]",
-   "en": "Field Screen (Attack / Skill / Item) 3. Attack /[n]Attack Range[n]"
+   "en": "Field Screen (Attack / Skill / Item)[n]3. Attack / Attack Range[n]"
   },
   {
    "id": "000117",
@@ -59,7 +59,7 @@
    "id": "000206",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]⑤対象ＨＰ[n]",
-   "en": "Field Screen (Attack / Skill / Item) 5.[n]Target's HP[n]"
+   "en": "Field Screen (Attack / Skill / Item)[n]5. Target's HP[n]"
   },
   {
    "id": "000239",
@@ -101,7 +101,7 @@
    "id": "00038c",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]④対象基本ステータス[n]",
-   "en": "Field Screen (Attack / Skill / Item) 4. Target's[n]Basic Statistics[n]"
+   "en": "Field Screen (Attack / Skill / Item)[n]4. Target's Basic Statistics[n]"
   },
   {
    "id": "0003c9",
@@ -125,7 +125,7 @@
    "id": "00045a",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]①メインコマンド[n]",
-   "en": "Field Screen (Attack / Skill / Item) 1.[n]Main Commands[n]"
+   "en": "Field Screen (Attack / Skill / Item)[n]1. Main Commands[n]"
   },
   {
    "id": "000493",
@@ -149,7 +149,7 @@
    "id": "000527",
    "kind": "dlg",
    "jp": "○ボタンを押すと、[n]フィールドメニューが開きます[n]",
-   "en": "and press the ○ button to open the field[n]menu.[n]"
+   "en": "and press the ○ button to open the[n]field menu.[n]"
   },
   {
    "id": "000564",

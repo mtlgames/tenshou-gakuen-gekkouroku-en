@@ -63,7 +63,7 @@ BOXES = {
 }
 
 MENU = 255  # a text menu holds that many bytes (0x17FAF8)
-CHARS = {"choice": 39, "card message": MENU, "shop message": MENU, "question": MENU, "description": 159,
+CHARS = {"choice": 38, "card message": MENU, "shop message": MENU, "question": MENU, "description": 159,
          "config help": 39, "chapter place": 18, "form of address": 31, "phrase": 63, "extras text": 650,
          "extras name": 511, "dictionary name": 511, "profile": 511, "album title": 511, "music title": 511}  # buffers of the CSV readers and of the save
 

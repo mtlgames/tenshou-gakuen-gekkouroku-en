@@ -56,7 +56,8 @@ speaker (voice file code, `0805m0160bog` -> `bog`), jp, en.
   - `[c:60NN00]` (verified in game: 04, 05): hero's family name 00, given name 01, nickname 02 (guess), coins won 03,
     prize 04, chosen map place 05.
   - `[c:61NN00]`: what character NN calls the hero: one of his names + a fixed ending (くん, 先輩), both from
-    `embed.bin` by how much NN likes him (verified: a name with its ending prints). NN = the characters in the
+    `embed.bin` by how much NN likes him (verified: a name with its ending prints; name 3 is the full name, which only
+    Nasuno, 12, uses: `asm/text.asm` puts it as "given family"). NN = the characters in the
     file's order, from 1 (guess). So the line must read well with a family name, a given name or a nickname there.
 - `btl/map/*.btl`: every Japanese string is u32 length + string + NUL, no other length or offset field (verified: the
   marker build's longer titles and conditions show).

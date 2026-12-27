@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "情報画面用装備[n]①アイテムカテゴリー[n]",
-   "en": "Information Screen (Equip) 1. Item Categories[n]"
+   "en": "Information Screen (Equip)[n]1. Item Categories[n]"
   },
   {
    "id": "000041",
@@ -53,13 +53,13 @@
    "id": "000200",
    "kind": "dlg",
    "jp": "○ボタンを押すと、[n]道具のリストが表示されます[n]",
-   "en": "and press the ○ button to show a list of[n]items.[n]"
+   "en": "and press the ○ button to show a list[n]of items.[n]"
   },
   {
    "id": "00023e",
    "kind": "dlg",
    "jp": "情報画面用装備[n]②アイテム一覧[n]",
-   "en": "Information Screen (Equip) 2. Item List[n]"
+   "en": "Information Screen (Equip)[n]2. Item List[n]"
   },
   {
    "id": "000269",
@@ -89,7 +89,7 @@
    "id": "000382",
    "kind": "dlg",
    "jp": "情報画面用装備[n]③アイテム詳細[n]",
-   "en": "Information Screen (Equip) 3. Item Details[n]"
+   "en": "Information Screen (Equip)[n]3. Item Details[n]"
   },
   {
    "id": "0003ad",
@@ -107,7 +107,7 @@
    "id": "000416",
    "kind": "dlg",
    "jp": "情報画面用装備[n]④ステータス[n]",
-   "en": "Information Screen (Equip) 4. Statistics[n]"
+   "en": "Information Screen (Equip)[n]4. Statistics[n]"
   },
   {
    "id": "00043f",

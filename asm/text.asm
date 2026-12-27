@@ -228,6 +228,13 @@ NICKNAME    equ 0x12
 .org 0x1944E0                   ; 0x1944E0 (0 family, 1 given, 2 nickname) -> string
     j       hero_name
     nop
+.org 0x13B13C                   ; full name in a line (embed.bin, name 3: Nasuno): "given family", was family, given with no space
+    addiu   a0, zero, 1
+.org 0x13B148
+    move    a0, zero
+.org 0x1E5BD8
+    .ascii  "%s %s%s"           ; the third is the form of address
+    .byte   0
 .org 0x15F9D8                   ; name entry writes them
     jal     hero_field
 .org 0x15F9F8

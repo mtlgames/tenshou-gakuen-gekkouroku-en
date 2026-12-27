@@ -164,8 +164,14 @@ def choice_sheets():
 
 
 def line_sheets():
+    walk = ROOT / "work/qa/walk"
+    choices = {f"{stem}:{e['id']}" for stem, _, doc in batches.load() for e in doc["entries"] if e["kind"] == "choice"}  # they have sheets
+    numbers = (line.split("\t") for line in (walk / "strings.tsv").read_text(encoding="utf-8").splitlines())
+    skip = {f"t{n}" for i, n in numbers if i in choices}
     cells, black = [], 0
-    for path in sorted((ROOT / "work/qa/walk").glob("*/run*/t*.png")):
+    for path in sorted(walk.glob("*/run*/t*.png")):
+        if path.stem in skip:
+            continue
         im = shot(path).crop((0, 320, 640, 480))
         if small(im).max() < 60:  # a script that goes on from another's screen: started alone, it stays behind the title's fade-out
             black += 1

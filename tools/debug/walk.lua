@@ -29,7 +29,7 @@ L.on_exec(PLAY, function()
   pcsx2.write_bytes(PATH, PATHNAME .. "\0")
 end)
 
-local options = 0  -- in the menu being made; a fifth hangs the game (the conditions never let so many through)
+local options = 0  -- in the menu being made; the story's have 5 at most, 8 hang the game (the conditions never let so many through)
 local function go(stream, at)
   while true do
     if pcsx2.read_bytes(at, 2) == "\x11\x01" then  -- an option under a condition (5 bytes, then the text): make it one without
@@ -38,7 +38,7 @@ local function go(stream, at)
     end
     if pcsx2.read_bytes(at, 2) ~= "\x11\0" then break end
     options = options + 1
-    if options <= 4 then break end
+    if options <= 5 then break end
     at = at + 6 + pcsx2.read8(at + 2)  -- over it: the next menu begins with it
   end
   pcsx2.write32(stream + 0x20, at)

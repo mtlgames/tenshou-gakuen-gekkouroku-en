@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－技[n]①技カテゴリーアイコン[n]",
-   "en": "Briefing Screen (Skill) 1. Skill Category Icons[n]"
+   "en": "Briefing Screen (Skill)[n]1. Skill Category Icons[n]"
   },
   {
    "id": "000047",
@@ -41,7 +41,7 @@
    "id": "00015a",
    "kind": "dlg",
    "jp": "ブリーフィング－技[n]②技番号／総数[n]",
-   "en": "Briefing Screen (Skill) 2. Skill Number / Total[n]"
+   "en": "Briefing Screen (Skill)[n]2. Skill Number / Total[n]"
   },
   {
    "id": "000189",
@@ -59,7 +59,7 @@
    "id": "0001ec",
    "kind": "dlg",
    "jp": "ブリーフィング－技[n]③技リスト[n]",
-   "en": "Briefing Screen (Skill) 3. Skill List[n]"
+   "en": "Briefing Screen (Skill)[n]3. Skill List[n]"
   },
   {
    "id": "000217",
@@ -89,7 +89,7 @@
    "id": "000305",
    "kind": "dlg",
    "jp": "ブリーフィング－技[n]④技詳細[n]",
-   "en": "Briefing Screen (Skill) 4. Skill Details[n]"
+   "en": "Briefing Screen (Skill)[n]4. Skill Details[n]"
   },
   {
    "id": "00032e",

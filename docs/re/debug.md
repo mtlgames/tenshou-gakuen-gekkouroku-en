@@ -36,8 +36,8 @@ For QA of a build (`tools/tour.py` says how the parts fit together, and makes th
 - `tools/debug/walk.py ISO`: every script line once, in the game's box (`walk.lua`); a script that didn't change keeps its run.
   `--out work/qa/choices --kind choice --every 1`: every menu of choices, with a picture. Never run two walks into one `--out`.
 - Script commands the walker leans on: `59 w w` waits w frames (`52` does not: it fades the music), `2e01` opens the text
-  window, `15` waits for a button but ends the script when no message came before it, `1100`/`1101` add an option (a menu holds 4;
-  a fifth hangs the game), the next other command opens the menu.
+  window, `15` waits for a button but ends the script when no message came before it, `1100`/`1101` add an option (the story's
+  menus have 5 at most, 8 hang the game; 38 bytes each, the rest is cut), the next other command opens the menu.
 - `desc.lua` (any skill description), `names.lua` (any enemy's name): one text in its own box.
 
 | Scene, presses after it | Shows |

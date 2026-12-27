@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]①総額と残高[n]",
-   "en": "School Store (Buy) 1. Total and Funds[n]"
+   "en": "School Store (Buy)[n]1. Total and Funds[n]"
   },
   {
    "id": "00003d",
@@ -35,7 +35,7 @@
    "id": "000108",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]②アイテムカテゴリー[n]",
-   "en": "School Store (Buy) 2. Item Categories[n]"
+   "en": "School Store (Buy)[n]2. Item Categories[n]"
   },
   {
    "id": "00013d",
@@ -95,7 +95,7 @@
    "id": "000326",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]③アイテム番号と総数[n]",
-   "en": "School Store (Buy) 3. Item Number and Total[n]"
+   "en": "School Store (Buy)[n]3. Item Number and Total[n]"
   },
   {
    "id": "00035b",
@@ -113,7 +113,7 @@
    "id": "0003ca",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]④アイテム一覧[n]",
-   "en": "School Store (Buy) 4. Item List[n]"
+   "en": "School Store (Buy)[n]4. Item List[n]"
   },
   {
    "id": "0003f9",
@@ -143,7 +143,7 @@
    "id": "0004a4",
    "kind": "dlg",
    "jp": "ショップ画面用買う[n]⑤買うアイテム一覧[n]",
-   "en": "School Store (Buy) 5. List of Items to Buy[n]"
+   "en": "School Store (Buy)[n]5. List of Items to Buy[n]"
   },
   {
    "id": "0004d7",

@@ -44,7 +44,9 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - "line" sheets show single lines out of their scene, one after the other, over whatever background was there, with no portrait or
   name, or the last speaker's; battle talk and system lines are drawn in the story's box there: judge the text only;
 - "choices" sheets show menus of choices the same way, some with only part of their options (the tool splits long ones), a few a
-  moment before or after the menu: judge the options that show (spelling, centring, fit), an empty screen is `ok`;
+  moment before or after the menu: judge the options that show (spelling, centring, fit), an empty screen is `ok`, and
+  so is "debag001" (s1508): the original has it, behind a menu that no play gets past;
+- the hero's name, or what a character calls him, alone on the last line (after a comma, or because the player's name may be long);
 - a page of the story that ends in the middle of a sentence where the next page goes on (the original's voice lines are cut so);
 - "pictures" sheets show each redrawn picture by itself at the top left of a black screen, cut to its size (enlarged when small): a
   sheet of buttons, labels or icons as the game stores it, so parts lie close together. The original has the same picture in the

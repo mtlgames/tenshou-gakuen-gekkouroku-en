@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]①名前[n]",
-   "en": "Briefing Screen (Setup) 1. Name[n]"
+   "en": "Briefing Screen (Setup)[n]1. Name[n]"
   },
   {
    "id": "000039",
@@ -23,7 +23,7 @@
    "id": "0000a6",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]②ステータス[n]",
-   "en": "Briefing Screen (Setup) 2. Statistics[n]"
+   "en": "Briefing Screen (Setup)[n]2. Statistics[n]"
   },
   {
    "id": "0000d5",
@@ -77,7 +77,7 @@
    "id": "0002f0",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]③相陣連技[n]",
-   "en": "Briefing Screen (Setup) 3. Combo Skills[n]"
+   "en": "Briefing Screen (Setup)[n]3. Combo Skills[n]"
   },
   {
    "id": "00031d",
@@ -125,7 +125,7 @@
    "id": "0004b0",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]④キャラクターリスト[n]",
-   "en": "Briefing Screen (Setup) 4. Character List[n]"
+   "en": "Briefing Screen (Setup)[n]4. Character List[n]"
   },
   {
    "id": "0004e7",
@@ -161,7 +161,7 @@
    "id": "000612",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]⑤編成ウィンドウ[n]",
-   "en": "Briefing Screen (Setup) 5. Setup Window[n]"
+   "en": "Briefing Screen (Setup)[n]5. Setup Window[n]"
   },
   {
    "id": "000645",
