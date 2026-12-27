@@ -174,6 +174,8 @@ NICKNAME    equ 0x12
     jal     header_name         ; was jal sprintf; a0 = to, a2 = family, a3 = given
 .org 0x17F594
     jal     slot_name
+.org 0x17F5B4
+    addiu   a0, s6, 0x168     ; the level, was 0x108: clear of two names of the widest letters
 
 ; ---- descriptions: lines end at a space ----------------------------------------------------------------------------
 .org 0x155AA4                   ; shop and equipment, items: s2 = text
@@ -217,6 +219,11 @@ NICKNAME    equ 0x12
 .org 0x170D64
     addiu   v0, zero, 1
 
+; ---- the coin counter of the G*G machine: was " coin  %2d", for spaces twice as wide -------------------------------------
+.org 0x1E1D68
+    .ascii  "  coin     %2d"
+    .byte   0
+
 ; ---- the hero's names ----------------------------------------------------------------------------------------------
 .org 0x1944E0                   ; 0x1944E0 (0 family, 1 given, 2 nickname) -> string
     j       hero_name
@@ -238,6 +245,10 @@ NICKNAME    equ 0x12
     addiu   a0, s1, GIVEN
 .org 0x15F84C
     addiu   a0, s1, NICKNAME
+.org 0x15F854                   ; the cursor starts on the last column while the screen fades in, too (zeros: cleared before)
+    addiu   v1, zero, 5
+.org 0x15F884
+    sw      v1, 0x6C(s1)
 .org 0x15FA00
     addiu   a2, s0, GIVEN
 .org 0x15FA10

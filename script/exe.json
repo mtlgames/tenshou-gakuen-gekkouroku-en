@@ -2693,13 +2693,13 @@
    "id": "0e7810",
    "kind": "menu",
    "jp": "装備品",
-   "en": "Gear"
+   "en": "  Gear"
   },
   {
    "id": "0e7818",
    "kind": "menu",
    "jp": "所持品",
-   "en": "Inventory"
+   "en": "  Items"
   },
   {
    "id": "0e789f",

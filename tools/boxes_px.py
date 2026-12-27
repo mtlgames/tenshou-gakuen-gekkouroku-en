@@ -58,7 +58,7 @@ BOXES = {
     "name prompt": (560, 1), "name label": (110, 1), "name menu": (48, 1),
     "condition": (120, 1), "yes or no": (72, 0), "squad menu": (104, 0), "squad text": (240, 1), "squad info": (165, 1),
     "shop message": (456, 0), "card message": (560, 0), "save slot": (130, 1), "save chapter": (110, 1),
-    "save level": (130, 1), "extras menu": (120, 1), "chapter name": (120, 1),
+    "save level": (98, 1), "extras menu": (120, 1), "chapter name": (120, 1),
     "extras locked": (240, 1), "floor label": (72, 1),
 }
 

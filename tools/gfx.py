@@ -8,7 +8,7 @@ gfx/rows.tsv: number, file, offset of the TIM2, picture in it, width, height, gr
 gfx/GROUP.json: {"styles": {name: {text options}}, "pictures": {"NNNN": [steps]}}; the same picture number may be in one group
 only. Steps, in order; a box is [x, y, w, h]:
     {"clear": box}                                transparent
-    {"fill": box, "color": [r, g, b, a]}          one colour
+    {"fill": box, "color": [r, g, b, a]}          one colour; "round": true: only the ellipse in the box
     {"patch": box, "from": [x, y]}                copy the same-sized box at from over it (tiles it if "tile": [w, h])
     {"inpaint": box, "ink": [r, g, b], "near": 60, "grow": 2}   rub out pixels within `near` of a colour of ink (or a list of
                                                   colours), widened by grow; without ink: the whole box; "within": [[x, y], ..]:
@@ -211,7 +211,9 @@ def draw(picture, steps, styles):
         if kind == "clear":
             area[:] = 0
         elif kind == "fill":
-            area[:] = (step["color"] + [255])[:4]
+            v, u = np.ogrid[:h, :w]
+            inside = ((2 * u + 1) / w - 1) ** 2 + ((2 * v + 1) / h - 1) ** 2 <= 1
+            area[inside if step.get("round") else ...] = (step["color"] + [255])[:4]
         elif kind == "patch":
             u, v = step["from"]
             tw, th = step.get("tile", (w, h))

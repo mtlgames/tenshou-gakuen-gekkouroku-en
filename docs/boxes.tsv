@@ -47,7 +47,7 @@ shop message	px		work/qa/boxes/shop/f001380.png	456 px
 card message	px		work/qa/boxes/eye/f001500.png	560 px
 save slot	px		work/qa/boxes/eye/f001500.png	130 px; inside card messages
 save chapter	px		work/qa/boxes/sv3/f002400.png	110 px
-save level	px		work/qa/boxes/sv3/f002400.png	130 px
+save level	px		work/qa/boxes/sv3/f002400.png	98 px
 extras menu	px		work/qa/boxes/extras/f003540.png	120 px
 chapter name	px		work/qa/boxes/extras/f003540.png	120 px
 extras locked	px		work/qa/boxes/lock1/f000840.png	240 px

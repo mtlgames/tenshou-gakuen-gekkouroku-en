@@ -31,14 +31,14 @@
     "2662": [
       {"inpaint": [464, 214, 140, 188], "ink": [[255, 255, 255], [185, 240, 255]], "near": 65, "grow": 4, "stripes": 4},
       {"inpaint": [606, 236, 16, 122], "ink": [220, 245, 255], "near": 90, "grow": 2, "stripes": 4},
-      {"text": "Tenshou Gakuen", "box": [372, 255, 262, 60], "size": 40, "style": "logo"},
-      {"text": "Gekkouroku", "box": [372, 310, 262, 66], "size": 46, "style": "logo"}
+      {"text": "Tenshou Gakuen", "box": [346, 255, 268, 60], "size": 38, "style": "logo"},
+      {"text": "Gekkouroku", "box": [346, 310, 268, 66], "size": 46, "style": "logo"}
     ],
     "2694": [
       {"inpaint": [464, 214, 140, 188], "ink": [[255, 255, 255], [185, 240, 255]], "near": 65, "grow": 4, "stripes": 4},
       {"inpaint": [606, 236, 16, 122], "ink": [220, 245, 255], "near": 90, "grow": 2, "stripes": 4},
-      {"text": "Tenshou Gakuen", "box": [372, 255, 262, 60], "size": 40, "style": "logo"},
-      {"text": "Gekkouroku", "box": [372, 310, 262, 66], "size": 46, "style": "logo"}
+      {"text": "Tenshou Gakuen", "box": [346, 255, 268, 60], "size": 38, "style": "logo"},
+      {"text": "Gekkouroku", "box": [346, 310, 268, 66], "size": 46, "style": "logo"}
     ],
     "2699": [
       {"inpaint": [72, 13, 46, 58], "ink": [[255, 255, 255], [190, 215, 255]], "near": 80, "grow": 2},

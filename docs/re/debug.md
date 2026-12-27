@@ -27,6 +27,18 @@ unlocked the game itself divides by zero at 0x149EA8 (scrollbar of an empty list
 ### Where each kind of text shows (marker build; scenes from a `titlemenu` state)
 
 `bash tools/debug/boxes.sh` plays all of these and leaves the shots `docs/boxes.tsv` names in `work/qa/boxes/`.
+For QA of a build (`tools/tour.py` says how the parts fit together, and makes the sheets):
+
+- `bash tools/debug/boxes.sh ISO OUTDIR`: the same screens of that ISO; then `bash tools/debug/stress.sh ISO OUTDIR`: shop, gear,
+  names and saves with 99 of everything, 999999 yen and the widest names (`stress.lua` writes them into the save block).
+- `tools/tour.py pics ISO OUTDIR`: every redrawn picture and movie (`pics.lua` overwrites the first script with commands
+  that load and show them). The staff roll alone takes 30366 frames.
+- `tools/debug/walk.py ISO`: every script line once, in the game's box (`walk.lua`); a script that didn't change keeps its run.
+  `--out work/qa/choices --kind choice --every 1`: every menu of choices, with a picture. Never run two walks into one `--out`.
+- Script commands the walker leans on: `59 w w` waits w frames (`52` does not: it fades the music), `2e01` opens the text
+  window, `15` waits for a button but ends the script when no message came before it, `1100`/`1101` add an option (a menu holds 4;
+  a fifth hangs the game), the next other command opens the menu.
+- `desc.lua` (any skill description), `names.lua` (any enemy's name): one text in its own box.
 
 | Scene, presses after it | Shows |
 |---|---|

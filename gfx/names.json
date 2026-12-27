@@ -4,7 +4,7 @@
   },
   "pictures": {
     "3301": [{"replace": "Ryou Yuuzaki", "style": "n"}],
-    "3302": [{"replace": "Michifumi Tatewaki", "style": "n"}],
+    "3302": [{"replace": "Michifumi Tatewaki", "style": "n", "size": 29}],
     "3303": [{"replace": "Rio Amakusa", "style": "n"}],
     "3304": [{"replace": "Kousei Kenmochi", "style": "n"}],
     "3305": [{"replace": "Misao Maisaka", "style": "n"}],
@@ -14,7 +14,7 @@
     "3309": [{"replace": "Kyouka Nanguu", "style": "n"}],
     "3310": [{"replace": "Kiichi Nishina", "style": "n"}],
     "3311": [{"replace": "Kikyou Mimatani", "style": "n"}],
-    "3312": [{"replace": "Makoto Wakabayashi", "style": "n"}],
+    "3312": [{"replace": "Makoto Wakabayashi", "style": "n", "size": 29}],
     "3313": [{"replace": "Shougo Takatori", "style": "n"}],
     "3314": [{"replace": "Ayahito Kujou", "style": "n"}],
     "3315": [{"replace": "Yuki Nanase", "style": "n"}],

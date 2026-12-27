@@ -1,0 +1,6 @@
+scenario/s1001_title:000074	Name of a place for the save slot and the floor list; its script is only the title movie of episode 10 and has no command that holds a text on screen. Same box as every "chapter place" (docs/boxes.tsv), width checked by tools/width_gate.py.
+scenario/eye_01:00000a	Seen by hand: the save slot of the stress tour shows it ("Episode 1  Eyecatch", sheet menus/st_save_03). Its script has no command for the line walker to wait at.
+scenario/bgscroll_test:00006c	Test script of the developer that no other script calls; it has no command for the line walker to wait at. Same box as all dialogue, width checked by tools/width_gate.py.
+scenario/bgscroll_test:000106	As the line above: test script, never called.
+scenario/map_test_end:000008	Developer's test script ("End of map test"), named only by map_test.dat; too short for the line walker, which needs room for its own commands. Same box as all dialogue.
+scenario/h_adv_shopchange:000167	Help page that no script names, so the game never opens it; its path is too long for the buffer the line walker swaps scripts in. Same box and form as the "Controls:" lines of the other help pages (h_adv_map, h_adv_shopdress), width checked by tools/width_gate.py.

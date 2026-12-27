@@ -1,6 +1,7 @@
 """Shows every script line once in the game's own box and logs it, for the skill's textcover.py; pictures of some of them.
 
     python -X utf8 tools/debug/walk.py ISO [--out work/qa/walk] [--every 12] [--jobs 4] [STEM...]
+    python -X utf8 tools/debug/walk.py ISO --out work/qa/choices --kind choice --every 1      every choice, with a picture
 
 ISO must hold script/ as it is now. STEM is a file of script/, such as scenario/s0104; none named: all, without those that
 are as in their last run. Each distinct line is shown at its first place only. Writes OUT/strings.tsv (id, number),
@@ -67,6 +68,7 @@ def main():
     ap.add_argument("--out", default="work/qa/walk")
     ap.add_argument("--every", type=int, default=12)
     ap.add_argument("--jobs", type=int, default=4)
+    ap.add_argument("--kind", help="only lines of this kind (choice, ...); give it its own --out")
     ap.add_argument("stems", nargs="*")
     a = ap.parse_intermixed_args()
     out = ROOT / a.out
@@ -78,7 +80,7 @@ def main():
     found = scripts(ROOT / a.iso)
     for u in batches.index().values():
         stem, e = u["places"][0]
-        if stem in found and u["en"]:
+        if stem in found and u["en"] and a.kind in (None, e["kind"]):
             wanted.setdefault(stem, {"stem": stem, "ids": set(), "entries": docs[stem]["entries"]})["ids"].add(e["id"])
             numbers[stem, e["id"]] = int(hashlib.sha1(f"{stem}:{e['id']}".encode()).hexdigest()[:12], 16)  # the same in every build
     assert len(set(numbers.values())) == len(numbers)
@@ -102,22 +104,24 @@ def main():
         if hold is None:
             return f"{stem}: no wait command, {sum(len(r[0]) for r in rows)} lines not shown"
         shutil.rmtree(run, ignore_errors=True)
-        run.mkdir(parents=True)
+        run.mkdir(parents=True, exist_ok=True)  # Windows may still hold the folder it was told to delete
         widest = max(rows, key=lambda r: r[2] - r[1])
+        options = {e["id"] for e in wanted[stem]["entries"] if e["kind"] == "choice"}
         lines = []
         for n, row in enumerate(rows):
-            shot = int(n % a.every == a.every // 2 or row is widest)
-            lines.append(f"{numbers[stem, row[0][0]]:x} {row[1]:x} {row[2]:x} c {shot}\n")
+            kind = "m" if row[0][0] in options else "c"
+            shot = int(n % a.every == a.every // 2 or row is widest or kind == "m")
+            lines.append(f"{numbers[stem, row[0][0]]:x} {row[1]:x} {row[2]:x} {kind} {shot}\n")
         # the strings of one command (the options of a choice) are drawn together
         ids = {f"{numbers[stem, r[0][0]]:x}": r[0] for r in rows}
-        shown, last = [], ""
+        shown, last, early = [], "", []
         while lines:                                # a line may leave the script stuck: go on with the next one from a new start
             part = run / f"run{len(rows) - len(lines)}"
-            part.mkdir()
+            part.mkdir(exist_ok=True)
             (part / "items.txt").write_text("".join(lines), encoding="utf-8", newline="\n")
             r = subprocess.run([*EMU, a.iso, "--out", part, "--state-in", menu / "menu.p2s", "--script", "tools/debug/walk.lua",
                                 "--var", f"ITEMS=[[{(part / 'items.txt').as_posix()}]]", "--var", f"PATHNAME='out/{name}'",
-                                "--var", f"HOLD='{hold:x}'", "--frames", str(3000 + 200 * len(lines)), "--timeout", "3000"],
+                                "--var", f"HOLD='{hold:x}'", *early, "--frames", str(3000 + 200 * len(lines)), "--timeout", "3000"],
                                cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
             text = (part / "log.txt").read_text(encoding="utf-8", errors="replace") if (part / "log.txt").exists() else ""
             got = [s for s in text.splitlines() if s.startswith(("TEXT ", "STUCK "))]
@@ -126,12 +130,16 @@ def main():
                 break
             if not got:                             # not even the first line
                 last = (text.splitlines() or [r.stderr[-200:]])[-1]
+                if not early:
+                    early = ["--var", "EARLY=1"]
+                    continue
                 lines = lines[1:]
                 if len(lines) < len(rows) - 1:
                     break
                 continue
             at = next(k for k, s in enumerate(lines) if s.split()[0] == got[-1].split()[1])
-            lines = lines[at + 1:]
+            # stuck behind another line, such as a choice still open: try it once more, first after a new start
+            lines = lines[at if at and got[-1].startswith("STUCK ") and got[-1].replace("STUCK", "TEXT") not in got else at + 1:]
         (run / "log.txt").write_text("".join(f"TEXT {numbers[stem, i]:x}\n" for n in shown for i in ids[n]),
                                      encoding="utf-8", newline="\n")
         if missing := [ids[f"{numbers[stem, r[0][0]]:x}"][0] for r in rows if f"{numbers[stem, r[0][0]]:x}" not in set(shown)]:

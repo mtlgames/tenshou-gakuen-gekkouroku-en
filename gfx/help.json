@@ -697,7 +697,7 @@
     "grow": 2
    },
    {
-    "text": "Old Schoolhouse",
+    "text": "Old School Building",
     "box": [
      318,
      117,
@@ -847,7 +847,7 @@
     "grow": 2
    },
    {
-    "text": "Headmistress Office",
+    "text": "Headmistress's Office",
     "box": [
      449,
      179,
@@ -2162,7 +2162,7 @@
     "column": 425
    },
    {
-    "text": "Attack Bane Incense",
+    "text": "Attack Bane",
     "box": [
      331,
      165,
@@ -2219,7 +2219,7 @@
     "column": 576
    },
    {
-    "text": "Full Healing Elixir",
+    "text": "Full Elixir",
     "box": [
      487,
      140,
@@ -2862,7 +2862,7 @@
     "column": 576
    },
    {
-    "text": "Full Healing Elixir",
+    "text": "Full Elixir",
     "box": [
      487,
      140,
@@ -3635,20 +3635,12 @@
     "style": "btn"
    },
    {
-    "inpaint": [
-     294,
-     86,
-     64,
-     15
-    ],
-    "ink": [
-     0,
-     0,
-     0
-    ],
-    "near": 130,
-    "grow": 1
+    "fill": [292, 85, 72, 11],
+    "color": [255, 255, 255]
    },
+   {"fill": [292, 96, 44, 2], "color": [255, 255, 255]},
+   {"fill": [336, 96, 17, 1], "color": [255, 255, 255]},
+   {"fill": [353, 96, 11, 2], "color": [255, 255, 255]},
    {
     "text": "Briefing",
     "box": [
@@ -7601,171 +7593,36 @@
     "style": "uic"
    },
    {
-    "inpaint": [
-     478,
-     93,
-     12,
-     10
-    ],
-    "ink": [
-     0,
-     0,
-     0
-    ],
-    "near": 130,
-    "grow": 1
+    "fill": [472, 91, 24, 7],
+    "color": [255, 255, 255]
    },
    {
     "text": "Skill",
-    "box": [
-     476,
-     91,
-     26,
-     13
-    ],
+    "box": [472, 89, 30, 12],
     "style": "uik",
-    "size": 11
+    "size": 9
    },
-   {
-    "stretch": [
-     477,
-     103,
-     62,
-     12
-    ],
-    "column": 470
-   },
-   {
-    "text": "Trigger Condition",
-    "box": [
-     477,
-     103,
-     62,
-     12
-    ],
-    "style": "uic",
-    "size": 11
-   },
-   {
-    "stretch": [
-     490,
-     113,
-     62,
-     12
-    ],
-    "column": 553
-   },
-   {
-    "text": "Vajra Ratnakuta",
-    "box": [
-     490,
-     113,
-     62,
-     12
-    ],
-    "style": "uic",
-    "size": 11
-   },
-   {
-    "stretch": [
-     556,
-     113,
-     34,
-     12
-    ],
-    "column": 553
-   },
-   {
-    "text": "Kusanagi",
-    "box": [
-     556,
-     113,
-     34,
-     12
-    ],
-    "style": "uic",
-    "size": 11
-   },
-   {
-    "stretch": [
-     596,
-     157,
-     30,
-     12
-    ],
-    "column": 594
-   },
-   {
-    "text": "Kyouragi",
-    "box": [
-     596,
-     157,
-     30,
-     12
-    ],
-    "style": "uic",
-    "size": 11
-   },
-   {
-    "stretch": [
-     574,
-     186,
-     50,
-     11
-    ],
-    "column": 626
-   },
-   {
-    "text": "Vajra Ratnakuta",
-    "box": [
-     574,
-     186,
-     50,
-     11
-    ],
-    "style": "uic",
-    "size": 11
-   },
-   {
-    "stretch": [
-     568,
-     195,
-     58,
-     10
-    ],
-    "column": 626
-   },
-   {
-    "text": "[Metal/Mid/Area]",
-    "box": [
-     568,
-     195,
-     58,
-     10
-    ],
-    "style": "uic",
-    "size": 11
-   },
-   {
-    "stretch": [
-     556,
-     204,
-     70,
-     11
-    ],
-    "column": 626
-   },
-   {
-    "text": "Two-element combo art",
-    "box": [
-     556,
-     204,
-     70,
-     11
-    ],
-    "style": "uic",
-    "size": 11
-   }
+   {"fill": [539, 91, 24, 8], "color": [0, 0, 0]},
+   {"text": "Character", "box": [538, 89, 28, 12], "style": "ui", "size": 8},
+   {"fill": [577, 91, 13, 8], "color": [0, 0, 0]},
+   {"text": "Select", "box": [577, 89, 20, 12], "style": "ui", "size": 8},
+   {"inpaint": [489, 104, 25, 9]},
+   {"text": "Trigger Condition", "box": [489, 102, 62, 12], "style": "ui", "size": 9},
+   {"inpaint": [489, 113, 42, 8]},
+   {"inpaint": [543, 113, 14, 8]},
+   {"text": "Vajra Ratnakuta", "box": [489, 111, 54, 12], "style": "ui", "size": 9},
+   {"text": "Kusanagi", "box": [546, 111, 34, 12], "style": "ui", "size": 9},
+   {"inpaint": [565, 143, 20, 9]},
+   {"text": "Kyouragi", "box": [556, 141, 38, 12], "style": "uic", "size": 9},
+   {"inpaint": [476, 169, 18, 7]},
+   {"inpaint": [548, 167, 26, 7]},
+   {"text": "Vajra Ratnakuta", "box": [549, 164, 54, 12], "style": "ui", "size": 9},
+   {"inpaint": [545, 175, 6, 7]},
+   {"inpaint": [566, 175, 7, 7]},
+   {"inpaint": [591, 175, 7, 7]},
+   {"inpaint": [544, 181, 64, 5]},
+   {"fill": [544, 188, 64, 8], "color": [24, 20, 28]},
+   {"text": "Two-element combo", "box": [546, 186, 60, 11], "style": "ui", "size": 8}
   ],
   "3294": [
    {
@@ -11226,51 +11083,29 @@
     "style": "ui"
    },
    {
-    "inpaint": [
-     462,
-     118,
-     164,
-     15
-    ],
-    "ink": [
-     255,
-     255,
-     255
-    ],
-    "near": 120,
-    "grow": 2
+    "fill": [465, 120, 142, 15],
+    "color": [8, 8, 12]
    },
    {
     "text": "Normal: Amakusa's fallen",
     "box": [
-     462,
-     118,
-     164,
+     466,
+     119,
+     141,
      16
     ],
     "style": "ui"
    },
    {
-    "inpaint": [
-     462,
-     133,
-     164,
-     15
-    ],
-    "ink": [
-     255,
-     255,
-     255
-    ],
-    "near": 120,
-    "grow": 2
+    "fill": [465, 138, 142, 14],
+    "color": [8, 8, 12]
    },
    {
     "text": "angel tamagami",
     "box": [
-     462,
-     133,
-     164,
+     466,
+     136,
+     141,
      16
     ],
     "style": "ui"
@@ -12003,7 +11838,7 @@
     "stretch": [
      194,
      305,
-     264,
+     251,
      99
     ],
     "column": 197
@@ -12478,6 +12313,18 @@
     ],
     "align": "left"
    },
+   {"fill": [106, 166, 29, 29], "round": true, "color": [45, 140, 35]},
+   {"fill": [161, 208, 29, 29], "round": true, "color": [225, 45, 25]},
+   {"fill": [144, 271, 29, 29], "round": true, "color": [130, 78, 48]},
+   {"fill": [70, 272, 29, 29], "round": true, "color": [205, 160, 45]},
+   {"fill": [49, 208, 29, 29], "round": true, "color": [35, 95, 215]},
+   {"fill": [105, 223, 30, 30], "round": true, "color": [232, 213, 238]},
+   {"fill": [515, 265, 29, 29], "round": true, "color": [45, 140, 35]},
+   {"fill": [570, 306, 29, 29], "round": true, "color": [225, 45, 25]},
+   {"fill": [553, 369, 29, 29], "round": true, "color": [130, 78, 48]},
+   {"fill": [479, 369, 29, 29], "round": true, "color": [205, 160, 45]},
+   {"fill": [458, 306, 29, 29], "round": true, "color": [35, 95, 215]},
+   {"fill": [514, 319, 30, 30], "round": true, "color": [232, 213, 238]},
    {
     "inpaint": [
      108,
