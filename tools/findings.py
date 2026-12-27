@@ -1,6 +1,7 @@
-"""Findings of the batch reviews (work/tl/review/*.md) that nobody settled: the English is still what the reviewer read, and
-docs/findings.tsv gives no reason to keep it. A line with two or more Critical or Important findings needs its row there even
-when it changed: the new wording may answer only one of them.
+"""Findings of the batch reviews (work/tl/review/*.md) that nobody settled. A Critical or Important one is settled by a reason in
+docs/findings.tsv, or by the review agent's second look at the line as it is now (`tools/review.py settle` ->
+docs/settled.tsv: id, digest of that English, why); that the line changed is not enough, as the change may be about something
+else. A Minor is settled when the line changed or docs/findings.tsv has a reason.
 
     python -X utf8 tools/findings.py [critical|important|minor]     the open ones: severity, id, report:line (exit 1 if any,
                                                 or if a report has an id that is no line of the script or no finding at all)
@@ -16,6 +17,7 @@ from pathlib import Path
 import batches
 
 REASONS = batches.ROOT / "docs/findings.tsv"
+SETTLED = batches.ROOT / "docs/settled.tsv"
 POLISH = batches.ROOT / "docs/polish.md"
 STORY = batches.ROOT / "work/qa/story/reports"
 MARK = "## Minors of the batch and story reviews (written by `tools/findings.py polish`)"
@@ -61,19 +63,23 @@ def reasons():
     return {tuple(r[:2]): r[2] for r in batches.read_tsv(REASONS)[1:] if len(r) == 3 and r[2].strip()} if REASONS.exists() else {}
 
 
+def judged():
+    """{id: digest of the English that the second look (tools/review.py settle) found to answer all its findings}"""
+    return {r[0]: r[1] for r in batches.read_tsv(SETTLED)[1:]} if SETTLED.exists() else {}
+
+
 def unsettled(entries):
     """[(severity, id, "report.md:line")]"""
-    kept, out = reasons(), []
+    kept, answered, out = reasons(), judged(), []
     for hashes in sorted((batches.TL / "review").glob("*.pairs.hashes")):
         report = hashes.with_name(hashes.name.removesuffix(".pairs.hashes") + ".md")
         if not report.exists():
             continue
         read = {r[0]: r[1] for r in batches.read_tsv(hashes)}
-        found = parse(report.read_text(encoding="utf-8"))
-        grave = [i for level, i, _ in found if level != "minor"]
-        for level, i, n in found:
-            same = i in entries and read.get(i) == batches.digest(entries[i]["en"])
-            if (same or level != "minor" and grave.count(i) > 1) and (level, i) not in kept:
+        for level, i, n in parse(report.read_text(encoding="utf-8")):
+            now = batches.digest(entries[i]["en"]) if i in entries else None
+            open_ = read.get(i) == now if level == "minor" else answered.get(i) != now
+            if open_ and (level, i) not in kept:
                 out.append((level, i, f"{report.name}:{n}"))
     return list(dict.fromkeys(out))
 

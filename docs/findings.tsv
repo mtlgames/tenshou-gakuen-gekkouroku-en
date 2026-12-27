@@ -108,36 +108,11 @@ important	prm/sysitm:0027be	The first game's name for it, and one name has one s
 important	prm/sysskl:006ba8	The first game's name for it, and one name has one spelling in both games (D9, D12)
 important	prm/sysskl:006a48	The first game's name for it, and one name has one spelling in both games (D9, D12)
 important	prm/sysskl:009b51	Its box holds two lines: no wording with 'blade' or '-style' fits beside 'Great naginata'
-important	prm/sysskl:009e53	Reads "Secret Butterfly's breath" now. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:009e53	Names the tamagami category and the Secret Butterfly now; its breath doesn't fit beside them. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
 important	prm/sysskl:009e7a	Names the Secret Butterfly and Automatic now; 'heals all' stands for both sides' HP, which doesn't fit
-important	prm/sysskl:009ef3	Reads "Secret Butterfly's dust" now. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
 important	prm/sysskl:009f18	Names the Secret Butterfly and Automatic now; 'all' stands for both sides, which doesn't fit
 important	prm/sysskl:00a131	Now Fire/Mid/One: the skill's shape code is 2 (sysskl.dat byte 13), shared by 18 Mid/One skills and by no area skill; 'body doubles' and 'Godspeed' are gone too
-important	prm/sysskl:00a2a4	Says 'boosts' for 強化 now. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:00a2cb	Says 'boost' for 強化 now; 'all' stands for both sides, which doesn't fit. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:00aa1c	Names the Demon Wolf now. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:00aa41	Names the Demon Wolf now; 'all' stands for both sides, which doesn't fit. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
 important	prm/sysskl:00d1ed	Both answered: 'Automatic', and 'Launches a preemptive strike on foes'
-important	prm/sysskl:007a86	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:007ad4	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:007b22	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:007ed1	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:007f23	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:008340	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
-important	prm/sysskl:008369	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
-important	prm/sysskl:008392	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:008771	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
-important	prm/sysskl:00879c	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
-important	prm/sysskl:008819	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:008c86	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:009005	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:009051	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:0090a1	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:009460	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:0094ae	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:009803	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:009ea3	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
-important	prm/sysskl:00a6f9	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
 important	prm/sysskl:008708	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
 important	prm/sysskl:008e8e	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
 important	prm/sysskl:008eb9	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
@@ -212,3 +187,25 @@ minor	omake/person_01:000d59	Fixed: the heading stands on its own line, with an 
 minor	omake/person_01:001c68	Fixed: the heading stands on its own line, with an empty line after it
 minor	omake/term_01:0025af	Fixed: the heading stands on its own line, with an empty line after it
 minor	omake/term_01:0026a5	Fixed: the heading stands on its own line, with an empty line after it
+important	prm/sysskl:008340	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows; the tamagami label is spelled out now
+important	prm/sysskl:008369	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows; the tamagami label is spelled out now
+important	prm/sysskl:008771	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows; the tamagami label is spelled out now
+important	prm/sysskl:00879c	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows; the tamagami label is spelled out now
+important	prm/sysskl:008d86	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:008db1	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:00cf8b	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/syschr:002460	A name in a menu is in title case like all the others; tenma is lowercase in running text
+important	prm/sysitm:003319	England's victory doesn't fit: the box holds two lines and 'For Miyamagi' must stay; the war and the nation are named
+important	h_adv_b_status:00018c	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	h_slg_b_skill:000363	Pow and Gen are the labels on the skill screen (24 pixel cells); each is explained on its own line now
+important	prm/sysskl:00c60c	Has the hand and its victims now; 'perpetual' and the bog don't fit the two lines beside them
+important	battle/s1003v01:000bc0	The template is fixed and the name is the menu's (prm/sysskl:006f2c), with the light now; the formation doesn't fit
+important	prm/sysitm:0024ff	Staff and 'Refined' for 改 now; 'Jointed' doesn't fit the 168 pixels, condensed letters included
+important	prm/sysskl:0065c2	Staff and 'Refined' for 改 now; 'Jointed' doesn't fit the 168 pixels, condensed letters included
+important	prm/sysitm:004f74	'Command range' runs into a third line; 'widening a leader's command' says what the fan does
+important	prm/sysskl:00777f	Wooden sword now; three verbs run into a third line: 'purges' stands for 祓い鎮め, 'seals' for 封じる
+important	prm/sysskl:00a39d	The three feet are the blade's now; 'temper line' runs into a third line
+important	s0305:0008b7	Old Schoolhouse is the whole building's name in 15 letters: the line that opens a chapter's place holds 18 bytes, and both labels read alike
+important	s0305:000f35	Old Schoolhouse is the whole building's name in 15 letters: the line that opens a chapter's place holds 18 bytes, and both labels read alike
+important	h_slg_b_tama:00018d	Automatic is spelled out, and script/ breaks the line between the two definitions (review files show a break as a space)
+important	prm/sysitm:003184	The invented superlative is gone and the two torsos are cut; the sword grade and 'in one stroke' run into a third line

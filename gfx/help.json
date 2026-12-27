@@ -11291,7 +11291,7 @@
     "grow": 2
    },
    {
-    "text": "Manual: Merciful light",
+    "text": "Manual Tamagami: Merciful",
     "box": [
      462,
      188,
@@ -11316,7 +11316,7 @@
     "grow": 2
    },
    {
-    "text": "restores ally HP",
+    "text": "light restores ally HP",
     "box": [
      462,
      204,
@@ -11341,7 +11341,7 @@
     "grow": 2
    },
    {
-    "text": "Auto: Merciful light restores",
+    "text": "Automatic Tamagami: Merciful",
     "box": [
      462,
      270,
@@ -11366,7 +11366,7 @@
     "grow": 2
    },
    {
-    "text": "HP on both sides",
+    "text": "light restores HP to all",
     "box": [
      462,
      286,

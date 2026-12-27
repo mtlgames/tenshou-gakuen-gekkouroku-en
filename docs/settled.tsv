@@ -1,0 +1,757 @@
+id	digest	why
+aut00_test:0005ec	268c69ce4b	Main hall and exterior omitted: “Main Hall Front” specifies both.
+battle/gyousou2731:000084	bc2163b21b	Incorrect unlock template: Uses the required “You can now use” wording.
+battle/gyousou2851:000084	9585cdefce	Incorrect unlock template: Uses the required “You can now use” wording.
+battle/gyousou2971:000084	2ef7971b83	Incorrect unlock template: Uses the required “You can now use” wording.
+battle/s0204v02:0007e4	5a989e0031	God confused with attack: “A tamagami attack” distinguishes the technique from the god.
+battle/s0306v:000164	b63eb72926	Missing accusation: “You let it get away” explicitly assigns responsibility.
+battle/s0326v01:00007e	4faf0b3a92	Opaque rebuke: “Can't afford to go soft” clearly condemns naive mercy.
+battle/s0326v:00007c	4faf0b3a92	Opaque rebuke: “Can't afford to go soft” clearly condemns naive mercy.
+battle/s0403v01:00056a	50650f79cb	Lost sing-song cruelty: “Wonderrr” and “uuup” restore the drawn-out taunt.
+battle/s0709v:00014c	77136a10d5	Flattened teasing warning: “Soft spot” conveys affection while “taking it a bit too far” delivers the warning.
+battle/s0x01_01v:00113e	21b2dff7fc	Reversed condemnation: “How convenient for you” conveys sarcastic disapproval.
+battle/s1003v01:000290	99accdffe7	Premature identification: “Looked ... just like me” establishes resemblance while leaving identity unresolved.
+battle/s1003v01:000324	0a8e2bcb3e	Awkward resemblance distinction: “Certainly my face” naturally identifies the familiar appearance.
+battle/s1003v01:000a6a	109dcf7d13	Lost protective meaning: “Saves lives” explicitly conveys active protection.
+battle/s1003v01:000b52	735885c90a	Lost tentative question: “Maybe... we could” and the question mark restore uncertainty.
+battle/s1003v01:000b8a	d2165dca9f	Unlock template and missing sword: Uses the required template and restores “Sword” in the matching menu name.
+battle/s1005v01:000207	93afabb062	Ambiguous final repayment: “Pay you back for last time” clearly references their previous encounter.
+battle/s1005v01:00049d	898f6c18ab	Missing draining mechanism: “Can't drain all of it” explicitly describes incomplete absorption.
+battle/s1105v01:000193	d8041f2f96	Misleading tenma classification: “The curveball” naturally recalls Kyouragi's earlier warning.
+battle/s1312v:00001a	90558e8ad7	Recognition mistaken for ownership: “You are the one” identifies the sought opponent.
+battle/s1312v:000148	9b4af2084e	Recognition mistaken for ownership: “It is you, as I thought” confirms the opponent's identity.
+battle/s1404v01:000327	9eea1d38f4	Mangled deadpan compliment: “But of course” and the once-in-ten-years praise restore the grandiose delivery.
+battle/s1406v:000085	770557218b	Understated murderous rage: “Go to hell, you bastard” restores the furious dismissal.
+battle/s1608v:0000e3	cb834f0042	Distrust replacing confidence: “I'm counting on you” directly expresses trust.
+battle/s1608v:00011c	f098485ef2	Awkward negative acceptance: “You can count on it” gives unequivocal reassurance.
+battle/testtamagamup01:0000a8	92b4108af1	Abbreviated divine title: Restores the glossary's full “Divine Messenger Shiratori.”
+exe:0de028	2b6a3930a5	Missing Tsukishima: “Tsukishima Marine Park” gives the full venue name.
+exe:0df8a8	9d1f31f59d	Abbreviated Information: “Information” is spelled out.
+exe:0df908	55a80cc1a7	Abbreviated Squad Information: “Squad Information” is spelled out.
+exe:0df9b0	88b399f368	Abbreviated Information: “Information” is spelled out.
+exe:0e0238	6e66ce11ac	Missing card insertion warning: Card checking now prohibits both insertion and removal.
+exe:0e0328	1c75d5a7f0	Missing card insertion warning: Formatting now prohibits both insertion and removal.
+exe:0e0458	b8909a644f	Missing card insertion warning: Game data creation now prohibits both insertion and removal.
+exe:0e0588	6858110481	Missing card insertion warning: Game data loading now prohibits both insertion and removal.
+exe:0e0748	e16750bc83	Missing card insertion warning: Game data saving now prohibits both insertion and removal.
+exe:0e08b8	08789a3bc7	Missing card insertion warning: Saving now prohibits both insertion and removal.
+exe:0e0980	fa85a7644e	Missing card insertion warning: Suspended battle data loading now prohibits both insertion and removal.
+exe:0e0a08	368a80a841	Missing card insertion warning: Suspended battle data deletion now prohibits both insertion and removal.
+exe:0e0a60	057887e523	Missing card insertion warning: Extras data saving now prohibits both insertion and removal.
+exe:0e2300	3e8460b559	Unclear people and places distinction: “People/Sites” distinguishes people from locations.
+exe:0e74a0	9723420dab	Ambiguous given-name field: “Given Name” identifies the intended field.
+exe:0e74b8	f912e83368	Misleading symbols keyboard label: “!?#” illustrates the symbols available.
+exe:0e74c0	6d8c9b124d	Unclear blank-space command: “Space” clearly identifies the keyboard command.
+exe:0e74c8	f6fdbe48dc	Abbreviated Delete: “Delete” is spelled out.
+exe:0e7a30	8c846b6abb	Unclear supporting-character category: “Supporting” identifies the category without abbreviation.
+h_adv_b_aisho:000010	a3b56aee50	Wrong screen name: Uses “Information Screen.”
+h_adv_b_dress:000010	d6d70f4c1e	Wrong screen name: Uses “Information Screen.”
+h_adv_b_dress:00023e	43f00cdf68	Wrong screen name: Uses “Information Screen.”
+h_adv_b_dress:000382	4145474cbf	Wrong screen name: Uses “Information Screen.”
+h_adv_b_dress:000416	557d159845	Wrong screen name and abbreviated Stats: Uses “Information Screen” and “Statistics.”
+h_adv_b_dress:000476	23a8e83f7e	Abbreviated stats: Uses “statistics” in full.
+h_adv_b_status:000010	8e29dd06a2	Wrong screen name: Uses “Information Screen.”
+h_adv_b_status:0000a6	4620804d7d	Wrong screen name and abbreviated Stats: Uses “Information Screen” and “Basic Statistics.”
+h_adv_b_status:00013c	d31ff29365	Wrong screen name and abbreviated Stats: Uses “Information Screen” and “Basic Statistics.”
+h_adv_b_status:00020f	e1049cb6a5	Wrong screen name and abbreviated Stats: Uses “Information Screen” and “Statistics.”
+h_adv_b_status:000259	23a8e83f7e	Abbreviated stats: Uses “statistics” in full.
+h_adv_b_status:0002dd	19ed6c00fb	Ailment rarity versus susceptibility: “Less likely” conveys reduced probability as resistance increases.
+h_adv_shopdress:0004ee	24e6e087f2	Abbreviated Stats: Uses “Statistics” in full.
+h_adv_shopdress:000571	21def13010	Abbreviated stats: Uses “statistics” in full.
+h_adv_shopdress:0005ba	3e76f9fc4a	Abbreviated stat: Uses “statistic” in full.
+h_adv_shopsell:000212	c801696d78	Equipped items confused with Gear: “Sell equipped items” correctly identifies what is being sold.
+h_slg_b_hensei:0000a6	780ad2a8fd	Abbreviated Stats: Uses “Statistics” in full.
+h_slg_b_hensei:0001a0	3c9dae5bd6	Abbreviated stats: Uses “statistics” in full.
+h_slg_b_infor:000010	c4a1d5de8b	Abbreviated Info: Uses “Information” in full.
+h_slg_b_infor:0000e1	6a16808c07	Abbreviated Info and Stats: Uses “Information” and “Statistics” in full.
+h_slg_b_infor:000131	30822be38f	Abbreviated stats: Uses “statistics” in full.
+h_slg_b_infor:000183	dc1e99ed7c	Abbreviated Info and Stats: Uses “Information” and “Statistics” in full.
+h_slg_b_infor:0001d3	d0d118e0da	Abbreviated stats: Uses “statistics” in full.
+h_slg_b_infor:000225	3e0043b676	Abbreviated Info: Uses “Information” in full.
+h_slg_b_tama:0001cd	8225959dfb	Abbreviated Automatic: “Automatic Skill Details” spells out Automatic.
+h_slg_b_tama:00026c	ebb1cf16bd	Abbreviated Automatic: “Automatic skills” uses the full word.
+h_slg_f_active:000010	038abcf3d0	Abbreviated Statistics: The heading now reads “Basic Statistics.”
+h_slg_f_active:0000ad	c67181bd96	Abbreviated Statistics: The explanation now uses “basic statistics.”
+h_slg_f_active:000299	3d336b731f	Missing HP explanation: “HP (health)” supplies the meaning of 体力.
+h_slg_f_active:00038c	26d7efc5b6	Abbreviated Statistics: The heading now reads “Target's Basic Statistics.”
+h_slg_f_active:000429	b2e94f711e	Abbreviated Statistics: The explanation now uses “basic statistics.”
+h_slg_f_hoka:000112	1070691d95	Allegedly unauthorized MVP abbreviation: The glossary explicitly accepts “MVP” for 功労者.
+h_slg_f_move:00040e	ab694586f5	Abbreviated Statistics: The heading now reads “Basic Statistics.”
+map/b0502:0001a1	6234380bb5	Reaching the trail exit: “Reach the trail's exit” states the correct condition.
+map/b0504:0001a3	fd46766d02	Reaching the hall exit: “Reaches the hall's exit” states the correct condition.
+map/b1401:00015f	aeb63b6638	Abbreviated professional title: “Professional Exorcists” spells out the full title.
+map/b1601:0001be	45ec8fc214	Missing East Wing entrance: “East Wing door” specifies the entrance.
+map/b1603:0001be	3ca739d30d	Missing West Wing entrance: “West Wing door” specifies the entrance.
+omake/album_05:00005c	bda7420180	Omitted screenplay: “Script for” explicitly identifies the screenplay.
+omake/album_06:000017	0a603beb14	Misleading preference idiom: “Each with Their Own...” preserves the unfinished thought.
+omake/album_10:000035	10ce6e3f5a	Shortened place name: Restores Roppongi Hills in full.
+omake/bgm_00:00008e	8b696881e1	Missing campus distinction: “In and Out” restores both locations for spring.
+omake/bgm_00:0000a7	8e8bd2d452	Missing campus distinction: “In and Out” restores both locations for summer.
+omake/bgm_00:0000c0	76d17c092f	Missing campus distinction: “In and Out” restores both locations for autumn.
+omake/bgm_00:0000da	836f53beb9	Missing campus distinction: “In and Out” restores both locations for winter.
+omake/bgm_01:00005a	b6fe7f5e79	Implausible reading of 行: “Training” conveys the intended disciplinary sense.
+omake/gg:00001c	36873ee68d	Missing given name: Full name restored as Yakumo Kusanagi.
+omake/gg:000049	361ba49cb2	Missing given name: Full name restored as Ryou Yuuzaki.
+omake/gg:000076	2c562d9fc2	Missing given name: Full name restored as Michifumi Tatewaki.
+omake/gg:00009b	499847405f	Missing given name: Full name restored as Rio Amakusa.
+omake/gg:0000c2	be084f6f8c	Missing given name: Full name restored as Kousei Kenmochi.
+omake/gg:0000ef	bc200019d6	Missing given name: Full name restored as Misao Maisaka.
+omake/gg:000122	d72b14a87c	Missing given name: Full name restored as Hikaru Miyamagi.
+omake/gg:000151	54a0eef687	Missing given name: Full name restored as Takashi Kyouragi.
+omake/gg:000162	19e7614fa4	Philosophical misreading of ニヒル: “Coolly cynical” describes his demeanor.
+omake/gg:0001ab	c899527916	Missing given name: Full name restored as Kyouka Nanguu.
+omake/gg:0001d7	3443acc93f	Missing given name: Full name restored as Kiichi Nishina.
+omake/gg:0001fb	c710a4d43f	Missing given name: Full name restored as Kikyou Mimatani.
+omake/gg:00022b	5270898d09	Missing given name: Full name restored as Makoto Wakabayashi.
+omake/gg:000238	5da0d94cfb	Lost Makoto wordplay: Explicitly connects his name to sincerity.
+omake/gg:000255	ef2b8b7da3	Missing given name: Full name restored as Shougo Takatori.
+omake/gg:000281	bfcb7f4e1f	Missing given name: Full name restored as Yuki Nanase.
+omake/gg:0002a9	a6ca1d818b	Missing given name: Full name restored as Kana Mizumori.
+omake/gg:000568	b1a1ff43e2	Lost samurai challenge: “Now, an honorable duel!” restores the formal challenge.
+omake/gg:000597	dffaf75227	Awkward phrasing and lost wordplay: Makoto puts his sincerity into the blow, linking both meanings.
+omake/gg:000695	99b10cadeb	Missing given name: Full name restored as Rika Mikado.
+omake/gg:0006c8	3b3a656dd2	Missing given name: Full name restored as Ayahito Kujou.
+omake/gg:00070f	ef571120e0	Blade praised instead of skill: “Finely honed swordplay” praises swordsmanship.
+omake/gg:000880	12da66f009	Series confused with village: “Tenshou Gakuen” identifies the series.
+omake/gg:0008e8	608ac72422	Series confused with village: “Tenshou Gakuen” identifies the series.
+omake/person_00:000196	c1e6755410	Belief presented as fact: “Thought essential” restores the qualification.
+omake/person_00:00101e	4cdda2fb5d	Missing surname: First mention gives Kousei Kenmochi in full.
+omake/person_00:001181	ccae9e5f8c	Shortened organization name: “Student Executive Committee Head” restores the full organization and role.
+omake/person_00:0012fd	c5f1f2541d	Negotiation misrepresented as confrontation: “Shrewd negotiator” and “bargain with” convey her negotiating ability.
+omake/person_00:0013e1	fa580e1095	Shortened organization name: Restores Student Executive Committee in full.
+omake/person_00:001595	7c3fb306a9	Missing organization: “Student Executive Committee Councilor” identifies both organization and role.
+omake/person_00:0015e0	0c486b126e	Ancestry attributed to dojo: Her family has Tenshou Village ancestry and runs the Kyoto dojo.
+omake/person_01:00098b	cac22ff787	Rin's seniority: "Senior post" establishes her authority despite being new.
+omake/person_01:001014	b5ff251a03	Coerced marriage into the Kujou family: "Tried to force her to marry into the family" restores both details.
+omake/person_02:000054	1c138d41a9	Missing Divine title: "Divine Messenger Shiratori" matches the glossary.
+omake/person_02:000678	f8e831c804	Missing Divine title: "Divine Hound Fuutenmaru" matches the glossary.
+omake/person_03:0001de	23a50fc119	Committee's school affiliation: "Tenshoukan's Committee" identifies the school.
+omake/person_03:000310	c1bcaa71f7	Deliberate sacrifice of Byakumen: "Sacrificial pawn" makes the intended sacrifice explicit.
+omake/term_00:000fe8	7553a9e865	Full student-government name: Both “High School” and “Student” are restored.
+omake/term_00:001002	9fad2ea806	Incomplete institution name: "Tenshoukan High School Student Executive Committee" restores both omissions.
+omake/term_00:001e9f	174fa455af	Tendency overstated as universal: "Generally score high" allows exceptions.
+omake/term_01:00082d	ebc51691e9	Second's ritual role: Explicitly describes the second beheading the villain during seppuku.
+omake/term_01:000920	a92d8dbb19	Wrong martial art: "Shorinji Kempo" identifies the correct discipline.
+omake/term_01:001836	2bbe583f30	Incorrect silver purity: The bullet's purity is now 99.999%.
+omake/term_01:001951	1ac2d87924	Incorrect silver purity: The arrow shaft's purity is now 99.999%.
+omake/term_01:002595	126591d35f	Incorrect subtitle and lost joke: "A Hundred Beheadings in Edo" restores the glossary subtitle and joke.
+omake/term_01:002685	5b5d783e60	Missing parody subtitle: The complete glossary subtitle “The Second Blooms in the Northland” is restored.
+omake/term_02:00083d	859afa739c	Unsupported ownership: Ayame is identified as manager.
+omake/term_02:000d82	523eec3a05	Abbreviated distance and ambiguous destination: "5 kilometers" spells out the unit and "the island's deepest level" identifies the destination.
+omake_009:0000c9	4b968224b6	Disappearance overstated, formal tone: “It seems his whereabouts are unknown” restores uncertainty and formal phrasing.
+omake_037:001112	9c7d358df2	Invented comparison, missing も: “I know him pretty well myself” conveys familiarity and inclusion without comparison.
+prm/syschr:00241e	ee7aadbd94	Lost mandala wordplay: Earth Mandala restores the motif.
+prm/syschr:002425	19246a8176	Lost mandala wordplay: Wood Mandala restores the motif.
+prm/syschr:00242c	a5bf98e824	Lost mandala wordplay: Water Mandala restores the motif.
+prm/sysitm:002368	33f60ed971	FRP abbreviation: Fiberglass removes the abbreviation.
+prm/sysitm:00243f	8ee6d2ced5	Unsigned blade: Unsigned replaces Nameless.
+prm/sysitm:00244a	7213c46b93	Missing smith's title: Izuminokami includes the full title.
+prm/sysitm:002455	0c925b2805	Missing smith's title: Izuminokami includes the full title.
+prm/sysitm:002464	4c514d04d5	Missing smith's title: Izuminokami includes the full title.
+prm/sysitm:002538	41ac9acbca	Scarlet color and straight blade: “Scarlet” restores the color, and “Chokuto” denotes a straight sword.
+prm/sysitm:00254c	7bf79cf01f	Unsigned blade: Unsigned replaces Nameless.
+prm/sysitm:00256b	0d77630c62	Missing Bishuu: Bishuu is restored.
+prm/sysitm:0026e0	c2fd26d59d	Distinctive copper-gold alloy: Shakudou identifies the alloy.
+prm/sysitm:002755	c9260f1f94	Missing violet color: Violet Lightning restores the color.
+prm/sysitm:002787	aa186f5dd0	Exceptional luck lost: Great Luck restores the intended meaning.
+prm/sysitm:0029ad	c9aa070cf0	Shortened monjayaki: Monjayaki is written in full.
+prm/sysitm:002b1d	d22f3a56c1	Missing tonic designation: Tonic is restored.
+prm/sysitm:002c82	72248e9936	Fierce attack mistranslated: Fierce Strike removes the unsupported toxicity.
+prm/sysitm:002d47	b5eec44fea	Incorrect dragon reading: Souryuu replaces Seiryuu.
+prm/sysitm:002dcb	3280590a60	Missing exorcism: Exorcise, quell and seal are all distinct.
+prm/sysitm:002dee	09696ff4da	Spiritual power and divine host: “Spirit-powered” conveys the power, and “host to a deity” restores the staff's role.
+prm/sysitm:002e7e	42972494fe	Unsupported glass fibers: Fiber-reinforced plastic leaves the fiber type unspecified.
+prm/sysitm:002fa5	9911154ba1	Missing divine empowerment: Bears a goddess's power conveys the magical property.
+prm/sysitm:003020	bb001ef2ad	Magical bullet and divine empowerment: The god's magic explicitly empowers the bullet.
+prm/sysitm:003138	392b2e9a3d	Misassigned smith's epithet: Osaka Masamune now describes Kunisada II.
+prm/sysitm:00339e	b1ac06075d	Misidentified naginata design: Shizuka type correctly names the design.
+prm/sysitm:0033f0	907f7c745a	Period mistaken for origin: Kamakura-era establishes the historical period.
+prm/sysitm:00341b	3102af1c87	Missing protective purpose: Sanskrit ward conveys the inscription's protective function.
+prm/sysitm:003448	aaa0d7dd0d	Unsigned blade: Unsigned replaces Nameless.
+prm/sysitm:003538	44a8b4d7b5	Temper line and blade length: Both the three-foot blade and its fine temper line are explicit.
+prm/sysitm:0035fa	0977a0a5a9	Supernatural beast omitted: Demon beast conveys its supernatural nature.
+prm/sysitm:003f2d	f552954e7c	Missing ruby identification: Ruby clarifies what pigeon's blood describes.
+prm/sysitm:004007	0eb00168b0	Cuffs mistaken for cuff links: Cuff links identifies the correct accessory.
+prm/sysitm:005018	cfad13c4a4	Drop probability versus quantity: “Raises item drop chances” explicitly describes probability.
+prm/sysskl:005e34	6443337635	Lost Kusanagi wordplay: “Kusanagi Cut” restores the shared pronunciation.
+prm/sysskl:005e3f	68224e489c	Lost Kusanagi wordplay: “Kusanagi Cut” restores the shared pronunciation.
+prm/sysskl:005e4a	ad926bc078	Lost Kusanagi wordplay: “Kusanagi Cut” restores the shared pronunciation.
+prm/sysskl:005e6e	1c138d41a9	Missing Divine: “Divine Messenger Shiratori” matches the glossary.
+prm/sysskl:005eb5	33f60ed971	Abbreviated material name: “Fiberglass” replaces the material acronym with a spelled-out name.
+prm/sysskl:0060af	259239ef10	Unnecessary number abbreviation: “Te Deum I” removes “No.”
+prm/sysskl:0060be	4f8da26c42	Unnecessary number abbreviation: “Te Deum II” removes “No.”
+prm/sysskl:0060cd	58c24e26a0	Unnecessary number abbreviation: “Te Deum III” removes “No.”
+prm/sysskl:00628a	7213c46b93	Incomplete swordsmith title: “Izuminokami” restores the full title.
+prm/sysskl:006295	0c925b2805	Incomplete swordsmith title: “Izuminokami” restores the full title.
+prm/sysskl:0062a4	4c514d04d5	Incomplete swordsmith title: “Izuminokami” restores the full title.
+prm/sysskl:00635d	5d38c50e3b	Missing Demon and comic attack name: “Demon Wolf's Bite” restores the epithet and removes the comic “Crunch.”
+prm/sysskl:0063d8	35989fc90c	Missing pulling action: “Bridge Pull” restores the action.
+prm/sysskl:00640a	49fda38084	Missing sakaki leaves: “Sakaki Leaves” explicitly names them.
+prm/sysskl:006415	d559c71785	Missing heavenly imagery: “Sky Dragon” conveys 天.
+prm/sysskl:006602	31c92b38a3	Abbreviated billiards technique: “6-Ball Combination Shot” expands both shortened terms.
+prm/sysskl:00660d	102c644669	Abbreviated billiards technique: “7-Ball Combination Shot” expands both shortened terms.
+prm/sysskl:006727	b531665ca4	Untranslated upgrade marker: “Refined” conveys the improved version.
+prm/sysskl:006785	4ceec1f5c4	Missing sweeping technique: “Eightfold Sweep” restores the base technique.
+prm/sysskl:0067ef	41ac9acbca	Straight sword designation: “Chokuto” identifies the straight sword.
+prm/sysskl:006833	1951eaf637	Lost ninja reference: “Leaf Hokage” restores the likely reference.
+prm/sysskl:00683e	e6f73afc55	Lost ninja reference: “Leaf Hokage II” restores the likely reference.
+prm/sysskl:00684d	e34729ac8e	Lost ninja reference: “Leaf Hokage III” restores the likely reference.
+prm/sysskl:0068fc	0d77630c62	Missing regional designation: “Bishuu” restores the region.
+prm/sysskl:006959	b44035c152	Missing numbered formation: “Seven Formation Sword” restores 陣.
+prm/sysskl:006960	df61873854	Missing numbered formation: “Eight Formation Sword” restores 陣.
+prm/sysskl:006967	ad6ac4374e	Missing numbered formation: “Nine Formation Sword” restores 陣.
+prm/sysskl:006b39	042fd3b5c6	Incorrect shadow imagery: “Shadow” directly conveys 影.
+prm/sysskl:006bce	f8e831c804	Missing Divine: “Divine Hound Fuutenmaru” matches the glossary.
+prm/sysskl:006e6e	4852acace0	Missing sword component: “Sword Dance” restores 剣舞.
+prm/sysskl:006eac	934c17bae6	Missing flurry of strikes: “Barrage” conveys repeated attacks.
+prm/sysskl:006ecb	e6ea50468c	Single flash, twin strikes and formation: “Twin” now modifies “Strike,” and “Array” conveys the formation.
+prm/sysskl:006ef5	58780aec96	Form versus formation: “Formation” restores the established terminology.
+prm/sysskl:006f0b	363852c22c	Missing conquest and formation: “Conquest Formation” restores both disputed meanings.
+prm/sysskl:006f94	b06df05960	Falling versus setting: “Never Fall” restores the intended imagery.
+prm/sysskl:00703a	d22f3a56c1	Missing tonic designation: “Tonic” explicitly restores the designation.
+prm/sysskl:0077f2	f0f22f37f4	Invented metal and missing sword: Identifies a sword of unknown material.
+prm/sysskl:007a86	ef0bfdafa8	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:007aa9	086e333d70	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:007ad4	0c1cdfa966	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:007af7	48fdb551a4	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:007b22	932f21d9de	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:007b47	ea025d4bac	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:007b93	efd536c0c9	Unapproved FRP abbreviation: Uses "fiberglass" without an abbreviation.
+prm/sysskl:007d48	0290b43181	Missing knockback: "Fling nearby foes" conveys the knockback.
+prm/sysskl:007d73	bc677944e8	Missing knockback: "Fling nearby foes" conveys the knockback.
+prm/sysskl:007ed1	edf425e8ec	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:007ef6	84191fbfd0	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:007f23	02fd384553	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:007f46	53b66088a1	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:008009	214de1c7c4	Goddess's identity and awkward phrasing: “Bullets of the goddess of vengeance” naturally identifies her divine role.
+prm/sysskl:0082b9	06dc686ba2	Unapproved EM abbreviation: "Magnetic waves" removes the abbreviation.
+prm/sysskl:008392	f5e17c22a0	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:0083b5	c3e2452be5	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:008451	fe5e339895	Abbreviated manufacturing origin: “Made in America” explicitly identifies the origin without abbreviation.
+prm/sysskl:008478	b0fd49ab2c	Abbreviated manufacturing origin: “American-made” explicitly identifies the origin without abbreviation.
+prm/sysskl:0084eb	6247c00c54	Origin of playing cards: Explicitly identifies playing cards as what originated here.
+prm/sysskl:008819	41c4a105de	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:008842	7dba51348e	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:008894	234cbc39d5	Misassigned Osaka Masamune epithet: The epithet now directly modifies Kunisada II.
+prm/sysskl:008bdc	43b5dea0d8	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:008c05	56504984db	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:008c32	f1efd46ce4	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:008c5b	86c9d51303	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:008c86	a4e944f1df	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:008caf	8cfa2bcd1d	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:009005	0c80fce07f	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:00902a	95ad49fbca	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:009051	c07954f759	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:009078	9fc7359198	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:0090a1	16a3e5e2df	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:0090c6	1359181be1	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:009187	1846556e92	Missing longbow distinction: Explicitly identifies a longbow.
+prm/sysskl:0091b4	ee874002be	Missing throne recipient: Identifies the bearer as the future king.
+prm/sysskl:009460	ae0bf2503e	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:009485	e42f588b51	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:0094ae	11f2d0869e	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:0094d3	f9c5be458c	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:009548	b2a358274e	Joints confused with sections: The cue now splits into sections.
+prm/sysskl:009803	b9dff5648c	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:00982e	437c565ef4	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:009ba1	1794a264ec	Sanskrit inscription and location: “Sanskrit-carved blade” identifies the inscription and places it on the blade.
+prm/sysskl:009ea3	f110191e1d	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:009eca	53488ae4d3	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:009ef3	ad449ee11d	Secret Butterfly and tamagami category: Restores "Secret Butterfly" and identifies manual tamagami activation.
+prm/sysskl:009f41	ad3a62920a	Unsigned sword: "Unsigned" correctly conveys the missing maker's inscription.
+prm/sysskl:009f97	f68c62ff9e	Engraved guard design: The fire dragon is explicitly carved on the guard.
+prm/sysskl:00a0df	fc491f310e	Misleading speed and doubles: "Doubles attack at blinding speed" resolves both ambiguities.
+prm/sysskl:00a256	5cfb55dd5e	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:00a27b	124e90dd81	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:00a2a4	5ee4e07f68	Enhancement and tamagami category: "Boosts" conveys enhancement and the header identifies manual tamagami activation.
+prm/sysskl:00a2cb	bdc86682c9	Enhancement and automatic tamagami category: "Boost" conveys enhancement and the header spells out automatic tamagami activation.
+prm/sysskl:00a65b	0b347280f7	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:00a680	e1a501abbd	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:00a6a9	3f3ff3393e	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:00a6d0	5421964eb9	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:00a6f9	3d8a4ae296	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:00a71e	8f1f726463	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:00aa1c	3165525462	Demon Wolf and tamagami category: Restores "Demon Wolf" and identifies manual tamagami activation.
+prm/sysskl:00aa41	0a66cf1017	Demon Wolf and automatic tamagami category: Restores "Demon Wolf" and spells out automatic tamagami activation.
+prm/sysskl:00ad43	66f3a62e18	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:00ad66	559a2f9dc8	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:00aedf	b18f0f8d34	Guaranteed instant death: "Can kill instantly" expresses possibility.
+prm/sysskl:00af35	1d4a4e95cc	Guaranteed instant death: "Can kill instantly" expresses possibility.
+prm/sysskl:00b068	e709e20c4b	Missing tamagami category: "Manual Tamagami" identifies category and activation mode.
+prm/sysskl:00b093	026356e625	Missing tamagami category and abbreviated Auto: "Automatic Tamagami" supplies both in full.
+prm/sysskl:00b580	887ae9d812	Missing Oni Form status: Explicitly names Oni Form.
+prm/sysskl:00b5d4	532fc67b07	Missing Oni Form status: Explicitly names Oni Form.
+prm/sysskl:00b628	a539cf769a	Missing Oni Form status: Explicitly names Oni Form.
+prm/sysskl:00bf3d	2f5a78b9e5	Single-use protection unclear: "Fully protects allies once" makes the limitation clear.
+prm/sysskl:00c637	e86033ed88	Mental oppression and paralysis: "Crushes minds, paralyzes" conveys mental assault and paralysis.
+prm/sysskl:00cf3b	e4c103e229	Abbreviated auto skill: "Automatic skill" is written in full.
+prm/sysskl:00cfaa	17ab9d3693	Abbreviated auto skill: "Automatic skill" is written in full.
+prm/sysskl:00cfd1	3f879262b1	Abbreviated auto skill: "Automatic skill" is written in full.
+prm/sysskl:00d11a	42256d391a	Abbreviated Auto: The header spells out "Automatic."
+prm/sysskl:00d143	945d2695d7	Abbreviated Auto: The header spells out "Automatic."
+prm/sysskl:00d16e	3d9bb6203f	Abbreviated Auto: The header spells out "Automatic."
+prm/sysskl:00d1c4	065bf9e944	Abbreviated Auto: The header spells out "Automatic."
+prm/sysskl:00d216	ed2f12db7f	Abbreviated Auto: The header spells out "Automatic."
+prm/sysskl:00d241	f653639d66	Abbreviated Auto: The header spells out "Automatic."
+prm/sysskl:00d266	888ba22e72	Abbreviated Auto: The header spells out "Automatic."
+prm/sysskl:00d28b	f2170b1824	Abbreviated Auto: The header spells out "Automatic."
+s0101a:00020c	6e2f1c1609	Receiving versus telling jokes: "Don't know how to handle a joking declaration of love" conveys discomfort receiving it.
+s0104:0000a6	1c813acb0d	Abbreviated school name: Uses "Tenshoukan High School" in full.
+s0104:00012e	9f1ae04a86	Abbreviated school name: Uses "Tenshoukan High School" in full.
+s0104:00017f	1fc129454b	Curriculum versus teaching quality: Explicitly refers to improving the curriculum at both schools.
+s0104:0002f9	e22dbd3da4	Abbreviated school name: Uses the full possessive "Tenshoukan High School's."
+s0104:0003b5	1499ec116e	Abbreviated school name: Uses "Tenshoukan High School" in full.
+s0104:00075f	046847679e	Abbreviated school name: Uses "Tenshoukan High School" in full.
+s0104:000870	e22dbd3da4	Abbreviated school name: Uses the full possessive "Tenshoukan High School's."
+s0104:000e38	3ba7cef17f	Narrow and abbreviated ESP: "Psychic powers" restores the broader meaning without abbreviation.
+s0104:001cff	1e2361af82	Abbreviated school name: Uses "Tenshoukan High School" in full.
+s0104:001e15	c33a724376	Explaining versus issuing equipment: "Fill you in on your gear" clearly describes an explanation.
+s0104b:00025d	35c2333573	Echoing the hero's question: "What do I mean" makes Yuki's echo explicit.
+s0106:000388	47068b6c24	Ambiguous None element: "The None element is unaffected" clearly identifies the exempt element.
+s0106:0003bb	17ff001529	Reciprocal elemental weaknesses: "As a weakness" clarifies what the reverse relationship means.
+s0106:0004b2	174534c6b3	Assumed instructions were read: "Thank you" works whether the player read or declined them.
+s0106b:0001b1	2b6a3930a5	Missing location in park name: "Tsukishima Marine Park" restores the full name.
+s0112:000247	7c8fc68abf	Missing comparison with class: "Friendship comes before class" restores the punchline.
+s0112:000461	46cf957893	Childhood behavior implied ongoing: "Back when we were kids" and "used to" confine it to childhood.
+s0112:000871	defce6350e	Childhood contact implied uninterrupted: "Were always playing together when we were kids" confines the activity to childhood.
+s0112:000afe	e5b8026022	Overly solemn friendship phrasing: "Joined at the hip" and "dude" convey casual, enthusiastic friendship.
+s0113:000273	edd64c3e38	Misused idiom and lost rebuff: "So much for our budding friendship" preserves the bud pun and expresses rejection.
+s0117:0004f9	f53535a278	Abbreviated school name: Uses "Tenshoukan High School" in full.
+s0202:00056c	85724cccf0	Wrong judge: “They” makes others responsible for lumping the two together.
+s0203a:000225	b606b43bac	Comedy reference obscured: “Play straight man” restores the comedy routine.
+s0204b:00008d	0565ddc788	Wrong martial art: Names Shorinji Kempo explicitly.
+s0205:0006b1	e5d268cac2	Tamagami equated with power: The unfinished phrase introduces the power without equating it with the tamagami.
+s0205:0006f3	bae28bfb86	Missing technical introduction: “Gen power” explicitly names the power introduced in the preceding line.
+s0205:0008dc	4a1087a73f	Wrong subject of ignorance: “He's still pretty hazy” assigns the uncertainty to the hero.
+s0205:0019c6	1dcb630312	Lost comic politeness: “Uh” and “sir” restore the hesitant, respectful challenge.
+s0205:001da7	b53ba394e1	Polite refusal misunderstood: “No need to be shyyy!” establishes Date's mistaken assumption.
+s0205:001dd1	d0ee10a3c6	Polite refusal misunderstood: “I am not being shy!” directly rejects Date's assumption.
+s0205b:000116	1f27f62658	Unclear ritual role: Explicitly connects seppuku with the hero's duty as second.
+s0205b:0001be	1cc053a0cf	Awkward title wordplay: “A second whose kills were less than sure” restores the title joke through dry understatement.
+s0206a:00070f	65a61c7a5c	Straight-man joke obscured: Explicitly refuses to play straight man to every gag.
+s0206a:00075e	d504178516	Comedy routine obscured: “Lets you bomb” clearly conveys letting a joke fail.
+s0206a:00079a	19a77cfe06	Comedy routine obscured: “Play the clown” continues the established comedy routine.
+s0206a:0007d9	0573711c90	Comedy routine obscured: “Leave you dying up there” conveys abandoning a failing performer.
+s0206a:000a93	c8e5dc4093	Broken English opening: “Yeah, look, here's the thing” introduces the explanation naturally.
+s0206a:000ab9	0d55476a75	Unnatural comedy reference: “Play straight man” clearly identifies her role in the gag.
+s0209b:00008b	5bcb7e3b21	Dig mistaken for sarcasm: “Don't take digs at the guy” establishes the intended objection.
+s0209b:000122	3d9673f0da	Lost repeated dig: “A dig as well” echoes Ryou's wording and exposes his inadvertent insult.
+s0210:00268a	a2969bcb40	Missing venue: “Site” restores the location meaning of 会場.
+s0212:000335	e76259bd9c	Wrong reporting responsibility: Rio explicitly asks the instructor to handle both tasks.
+s0301:000ba9	3daab429dd	Ghost placed inside demolished building: “Ghost of” expresses association without placing it inside.
+s0301b:00028b	a48b1993eb	Implied insult weakened: “Figures...” supplies the dismissive insinuation.
+s0301b:0008d6	45f094094a	Missing third-person self-reference: Hikaru refers to herself by name.
+s0302:00001a	50fb149434	Ghost placed inside demolished building: “Ghost of” expresses association without placing it inside.
+s0302:000de6	189b5eb050	Kansai narrowed to Osaka: “Kansai folks” restores the correct region.
+s0302:0010bf	79a248cb92	Unwarranted identification of doubter: Passive wording leaves the doubting party unspecified.
+s0302:0012ed	58f0e991cb	Unnatural punishment calque: “Some kinda punishment” conveys the joke naturally.
+s0302:001f8d	f8dd060a1c	Missing name repetition: Both `{CALL}` occurrences are present, restoring the setup.
+s0302:0044e6	a070805564	Inconsistent location plate: “Campus - Evening” matches the glossary.
+s0305:0007a4	6a09c93290	Detection mistaken for physical reaction: “They've found something” assigns detection to the familiars.
+s0305c:0001b4	8903cb9c81	Wrong photography profession: “Press photographer” clearly identifies still photography.
+s0306a:000411	319086b2bf	Sleep deprivation exaggerated: “Short on sleep” conveys insufficient sleep.
+s0306c:0002b1	926631f451	Wealth confused with celebrity: “Rich guys” conveys wealth and removes the abbreviation.
+s0307:0003f6	6ac97d246e	Literal sleep idiom: “Spouting nonsense” restores Kousei's contempt.
+s0307:0005f8	f88ee2c796	Lost insult and pronoun shift: “Its nonsense” dismisses Tenshou's philosophy and keeps the reference consistent.
+s0310:0003f6	6ac97d246e	Literal sleep idiom: “Spouting nonsense” restores Kousei's contempt.
+s0311:00040f	7c387fdfcc	Relay as star attraction: “The main event” identifies the relay itself as the attraction.
+s0312:001102	b36437972f	Abbreviated class name: “Gym class” removes the initials and naturally conveys physical education.
+s0316:000419	c78a8fb5b1	Competitiveness versus poor sportsmanship: “Hates losing” conveys competitiveness without implying bad behavior.
+s0317:000133	a6580bafad	Incorrect running course: “Around the school grounds” restores the outdoor course.
+s0318:000073	358c40c702	Question attributed to Ryou: “You wanna know” explicitly echoes the hero's question.
+s0318:0003f4	68d62c3966	Wrong beneficiary and quantity: “The bread all for myself” makes Ryou the sole beneficiary without claiming all the bread.
+s0324:000128	5c7e65b55f	Wasted effort versus backfiring: “Spinning their wheels” conveys effort without progress.
+s0324:000549	0436765b1d	Crucial timing and invented habit: “Right when it counted” restores the timing, and “always” is gone.
+s0325:000161	e4ad7bc452	Lost pain and embarrassment joke: “Hurt to look at” restores the double meaning and Ijichi's eagerness to photograph it.
+s0327:0004f5	a087f87c08	Unsupported runner gender: “We” leaves the individual runner's gender unspecified.
+s0327:00157c	a693be1f51	Personal relief broadened to festival: “I got through it in one piece” restores Michifumi's personal relief.
+s0401:001f42	d3fda408a7	Emotional instability narrowed to nervousness: “Your mood's kinda all over the place” restores the teasing observation about mood swings.
+s0401e:000377	aa346612cb	Lost casual politeness: “Ma'am” adds deference to Ryou's casual introduction.
+s0401e:00064d	64b7e24661	Missing shared social blunder: “Either” restores the implication that Ryou also misread the room.
+s0401e:0011a3	0af3456e8e	Lost agreement and deferential delivery: “Sooo” and “don'tcha think, ma'am?” restore the drawn-out, casually polite appeal for agreement.
+s0402:000143	886ae088f7	Incorrect transfer of responsibility: “Please do stand by” explicitly limits Houzouin's role.
+s0402b:0002e0	e56a5343cc	Invented warning during introduction: “Charmed, I am sure” restores a formal introductory courtesy.
+s0402c:00021e	1698aa8c14	Concern mistaken for leniency: “Fuss over us” conveys solicitous care.
+s0402c:0002ee	3fe4259a66	Lost skeptical politeness: “Sir” restores deference while the stretched vowels retain exaggerated skepticism.
+s0404a:000055	9be80da020	Houzouin's inconsistent pronoun: “Ye are” restores his prescribed voice.
+s0404a:000224	15f8201d8b	Houzouin's inconsistent pronoun: “Ye, lad” restores his prescribed voice.
+s0404a:0002a7	4d3c04784e	Houzouin's inconsistent pronoun: “Ye've” restores his prescribed voice.
+s0404b:00001a	36e36f06aa	Houzouin's inconsistent pronoun: “Ye lads” restores his prescribed voice.
+s0404b:00012b	2413cc2038	Houzouin's inconsistent pronoun: “Ye lads” restores his prescribed voice.
+s0404b:000160	a8b8415708	Houzouin's inconsistent pronoun: “Ye are” restores his prescribed voice.
+s0404b:000757	fe5764f0cd	Houzouin's inconsistent pronoun: “Ye lads” restores his prescribed voice.
+s0405a:0003e7	c243d96a78	Implied first meeting with Yuina: “Went to see Yuina” describes a visit to someone already known.
+s0405a:000523	dfdcf034b4	Implied first meeting with Yuina: “Been to see Yuina yet” asks about the current visit.
+s0405b:00051f	1d42bf7996	Overhearers mistaken for participants: “They were talking” correctly attributes the conversation to others.
+s0405c:000119	d629343a98	Shortened school name: “Tenshoukan High School” supplies the full name.
+s0405d:0002b7	d7becc6f3f	Compliment's ambiguity lost: “How beautiful” leaves the subject unspecified.
+s0405d:0002fa	4a576981d2	Compliment's ambiguity lost: “My, how beautiful” leaves the subject unspecified.
+s0406a:0016d0	47c2aa466a	Premature disclosure of house arrest: “Under orders to stay at home” preserves the initial disciplinary explanation.
+s0406a:001ab6	154f6fffbc	Lost distinction between restrictions and confinement: The correction progresses from orders to stay home to outright house arrest.
+s0406c:000735	731e2d72cd	Lost greeting and sloppy politeness: “Ma'am” and “Afternoooon!” restore the attempted courtesy and recognizable greeting.
+s0406c:001221	5139437695	Incorrect fish species: “Horse mackerel” identifies the correct fish.
+s0406d:000529	d7980ce3dc	Premature tautological punchline: “It's Kotooo!” restores the self-introduction and saves the joke for later.
+s0406d:0015e1	d628ab1232	Interrupted comparison: “sa--” cuts Ryou off before he finishes saying “same.”
+s0407b:0000ba	1d5df2c603	Sloppy politeness: “Oh, hey!” and “ma'am” combine informality with respect.
+s0407b:000683	7f2e5dce49	Respect for elders: “Right? Got it, sir” restores casual deference.
+s0407b:0006c0	1c7d711326	Excitement and politeness: “Man, I'd love to” conveys enthusiasm and “sir” restores respect.
+s0407d:0000f1	1922fd8681	Yuina's personal responsibility: “I had to go and bring up” idiomatically expresses self-reproach for her own action.
+s0407d:00085e	8614c44ecb	Missing love reference: Ryou explicitly mentions “Love” while awkwardly explaining the wording.
+s0501a:0001f3	0be56bc797	Invented nostalgia: The appeal rests on their shared SG course membership.
+s0501a:0007ab	19ef319e5c	Collective punishment: “Mess up what we do” conveys disruption to SG activities.
+s0501a:000800	d8efa25a7f	Yuuzaki's absence: “Losing him makes no difference” specifically addresses his absence.
+s0501a:000849	64ce46357d	Apparent dispensability: “I make no difference!?” expresses outrage at being considered dispensable.
+s0501b:0002d7	93e6a16e57	Outrage versus disbelief: “I can't believe you!” idiomatically expresses outrage at his behavior.
+s0501c:0004ea	19df264d14	Scope of “too”: “{CALL} also says” clearly attaches agreement to the hero.
+s0502c:00067f	b24f4117cd	Quick-tempered father idiom: “Always blowing his top” conveys habitual angry outbursts.
+s0502c:0007c6	724e2d73bd	Insensitive orphan reference: “Grew up without your folks” accurately describes his upbringing.
+s0502c:000b1b	8a548c3bca	Insensitive orphan reference: “Grew up without your folks” removes the absolute claim.
+s0502c:000c33	a7e8146a6f	Emotional worry: “Worry about it” restores the emotional meaning.
+s0502c:000c91	28a1620ae9	Sincere gratitude: Ryou sincerely thanks his friend for sharing his worries.
+s0504:000330	f0ebc1c8e3	Sloppy politeness: “Help us out, sir” combines casual speech with respect.
+s0504:000640	637394e181	Implied killing: “Get the tenma under control” conveys suppression without implying death.
+s0504:000a16	75e427cfcc	Underachievers and quotation marks: “Worst students” avoids implying withdrawal, and the rumor uses single quotes.
+s0504:000ea6	cbd287b15f	Figurative meaning of chord: “As in ‘strike a chord’” supplies the figurative context.
+s0511:000098	e7947bfb98	Mikami's dialect: “Goin'” restores his characteristic dropped ending.
+s0511:000159	82ec89e61c	Drawing attention inside: “Look” directs attention to something happening inside.
+s0511:000210	1c7caf839e	Asking after Kyouragi: “Is Instructor Kyouragi...” asks about him in the third person.
+s0511:00035e	fe6e70bb65	Inexperienced rookies: “Greenhorns” conveys inexperience without the cute imagery.
+s0511:00072b	52554fdc93	Resolve versus readiness: “Whether you've got the resolve” explicitly conveys determination.
+s0599:000550	c59007eff1	Favors and attendance: An ordinary favor is enough, and Ryou explicitly predicts she'll come.
+s0599:000990	0a000f9fac	Broken seal referent: “One had its seal broken” identifies the seal as what broke.
+s0601:001a5b	aa7e059ea6	Unnecessary sauce specificity: The request now simply asks for sauce.
+s0601:0025d5	4ccad3bfa7	Interrupted denial: “Do n--” clearly begins a denial before the interruption.
+s0601:0030d3	0cc2ed7ed0	Invented hill: Hosing the mud down the drain makes the clogging concern intelligible.
+s0601:003507	200a829009	Fleeting information-packed shot: “Single instant” and “one shot, packed to bursting” restore the timing, terminology and enthusiasm.
+s0603:0001d6	41657cc4ae	Abbreviated title: “President” gives the title in full.
+s0604:000c42	118f303e22	Rhyming accusation: “Peeper” and “creeper” restore the childish rhyme and accusation of perversion.
+s0604:00118e	69b0d9ad86	Prematurely specified object: “See anything?” leaves what he saw unspecified.
+s0610:000872	3548ceae1c	Unclear emotional cost: "Feel yucky for nothing" clearly conveys needless distress.
+s0610:000978	e883b32343	Missing self-reference: "Hikaru gets it" restores her characteristic self-reference.
+s0610:0013d5	8e2482d6e9	Missing self-reference: "Hikaru's a girl too" preserves her vulnerable self-reference.
+s0610:001835	1be1b0303d	Invented reprimand: "Made sure to bring two" conveys preparation without scolding.
+s0611:000048	711716832f	Pluralized honorific: "Little tenma-chan" preserves affection and the invariant plural.
+s0611:000095	feca6d1eb6	Pluralized honorific: "The tenma-chan" keeps the affectionate honorific unchanged.
+s0611:0000e6	4f47e017d1	Lost moral misgivings: Hikaru questions their own wrongdoing and repeats "bad."
+s0620:000287	22de158781	Astonishment mistaken for fear: "Dumbstruck" conveys the twist's intended surprise.
+s0620:0010ab	0ddf3767c3	Astonishment mistaken for fear: "Were you dumbstruck?" restores Date's confident callback.
+s0701b:0008ef	cc570d6721	Misplaced comeback: "The jokes just write themselves" captures Ryou's amused observation.
+s0702:000f3b	b4b3c9609f	Lost greeting and stretch: "Afternoooon" restores the drawn-out, casually polite greeting.
+s0703:000586	f529df5b0f	Backup mistaken for exclusion: "Playing backup" makes the squad's supporting role clear.
+s0703:000769	37e1580b3f	Blurred exorcism distinction: "Exorcise" explicitly identifies Tsukuyomi's approach.
+s0703:00097e	97319e96ce	Blurred exorcism distinction: "Exorcise" explicitly identifies Tsukuyomi's approach.
+s0703b:0002fc	7ab52ea954	Unnatural happiness calque: "A blessing" naturally expresses Rio's question.
+s0704b:0000ee	39442d8975	Joke-telling versus discomfort: "No good with these joke confessions of yours" conveys difficulty handling them.
+s0704b:000e58	f54f2c02c2	Implied partial discovery: "Keep looking on my own" conveys continuing the search.
+s0706:0008a2	467ce0a0c3	Indirect address: "You're telling me that, {CALL}" addresses the hero directly.
+s0706:000f4b	60d41e35c4	Misattributed supernatural perception: "The ones I hear" explicitly identifies Rio as the listener.
+s0707b:0001c0	3afb643f5d	Mistranslated photographic term: "Once-in-a-lifetime shot" conveys a rare photograph.
+s0708:00071e	2bcc70c7e4	Competing tenma terminology: "High tenma" matches the glossary.
+s0708:000750	096d68d9b9	Opaque hostility calque: "Does not seem inherently hostile toward us" clarifies Rin's assessment.
+s0708b:000255	60831e05ca	Unwarranted financial implication: "Stretched pretty thin ourselves" conveys general strain.
+s0710:000489	2798d84f94	Added malicious intent: "If they hurt people" makes actual harm the criterion.
+s0801:0005c6	991dbbd828	Lost Mikami dialect: "Down in" and "ain't it?" restore his folksy delivery.
+s0801:00060f	ee65df980b	Lost Mikami dialect: "Gonna" restores his characteristic informal speech.
+s0801:0008d9	b0cdcc4803	Missing younger-sister distinction: "Little sister" and its syllabic repetition restore the emphatic correction.
+s0801:0016d4	17b3cd7ec4	Missing younger-sister distinction: The choice explicitly says "little sister."
+s0801a:0004bc	20c2fd84c1	Reversed escort relationship: "Thank you for escorting us" establishes the hero's role.
+s0802:0002ad	484d683567	Unrecognizable broken English: "Whea" makes "where" recognizable while retaining the mispronunciation.
+s0802:0005e9	374aa68446	Disguise challenge sounded complimentary: "Speaking Japanese yourselves" calls out the pair's pretense.
+s0802:00092f	de7c6d9f5d	Untranslated throwing cries: "Take that! And that!" conveys playful pillow throwing.
+s0802:000d00	445d366950	Lost romantic teasing and dialect: "Gettin' mighty interested in the ladies" restores both.
+s0802a:000237	bb5ce2f16d	Missing ready admission: "Came right out and said you can" makes the hero's immediate acknowledgment explicit.
+s0802a:0003ea	9863724d37	Facial appearance versus reluctance: "Obviously miserable about iiit" identifies his openly displayed reluctance.
+s0802b:0008b8	ec9a4cde8b	Lost foreign-language performance: "Who is this Mister Date?" restores Bogey's affected questioning.
+s0802b:000a39	90d19082ca	Lost affected swimming remark: "This drifter" gives the swimming announcement Bogey's theatrical persona.
+s0803:00091a	29dfcb3b9a	Overly formal complaint: "Why the hell" restores Kousei's blunt irritation.
+s0803a:000861	afd4ed3d07	Implied physical collision: “Go for it” conveys trying the approach.
+s0803b:000238	3b8e77be26	Reversed individual differences: “Everybody's different” states the intended meaning clearly.
+s0803b:0003c4	d00789960e	Lost folksy skepticism: “Huh?” and “I dunno...” restore Mikami's skeptical voice.
+s0803b:000792	d2e8a102c4	Indecision versus clear answer: “Give me a straight answer” demands clarity.
+s0804b:0006c6	ba33f1396e	Request narrowed to Bogey: “Leaving this to you” leaves the task implicit.
+s0805:0004ba	74ff6e7e65	Invented verbal response: “Looks like” conveys apparent willingness without claiming speech.
+s0805:0011a5	cbcf90dca6	Missing honorific: “Chief-san” restores the honorific.
+s0805:001567	f0dc86d88e	Overgeneralized family expectations: “What they're hoping for” refers back to his family.
+s0805:001614	e9233d5780	Skeptical acknowledgment: “Yeah. I guess so” restores subdued reflection.
+s0805:001b91	58abc4df75	Missing honorific: “Chief-san” restores the honorific.
+s0805:0024fa	8c7624bca4	Missing honorific: “Chief-san” restores the honorific.
+s0805:003086	38e03b6568	Wrong target of persecution: The believers are explicitly persecuted for their faith.
+s0805:0031bc	4ba5f4e163	Unclear self-sacrifice warning: “Must not sacrifice yourself” makes the warning explicit.
+s0805:0038cd	d841b8effc	Wrong addressee: “Sir” addresses the male chief.
+s0805:0050a7	052ad752a4	Physical versus personal growth: “A bigger man” conveys greater maturity.
+s0805a:000612	4208c77165	Photograph already taken: “I got” confirms the photographer obtained the shot.
+s0805b:0008c4	a5553e76fc	Understated astonishment: “Wooow...” restores the drawn-out exclamation.
+s0806:0006e3	4d10b01f54	Missing honorific: “Chief-san” restores the honorific.
+s0806a:000349	3cb873c05e	Objective observation and joined words: “Level-headed look” conveys objectivity, and the word-joining error is gone.
+s0806a:0004b6	3ddcbe0184	Awkward stylization and joined words: “Doll the koala up nice and cute” conveys enhanced cuteness and restores spacing.
+s0806a:000555	dd546c3148	Joined words: “And take” is correctly separated.
+s0806a:00073a	9a7ca8c9c8	Joined words: “And what's” is correctly separated.
+s0806a:000a1a	a0945c7baa	Joined words: “And here” is correctly separated.
+s0901:000412	9156b7bcad	Joint responsibility understated: Tenshou Village and Tsukuyomi are the subjects of the joint guarding duty.
+s0901:000471	c2f78975f5	Joint responsibility understated: “Guard them jointly, with the Agency in charge” restores both roles.
+s0901:00086e	4cd0bb3fee	Conditional accusation: “Turned into an idiot” states the accusation as fact.
+s0901:0008bd	77d0fe4789	Conditional accusation: “Because of YOU” completes the unconditional accusation.
+s0901b:000a0b	367e1a08e7	Timing of injuries: “Come back ... hurt” establishes their injured condition upon return.
+s0902a:000a53	36e83ab066	Wrong people departing: “Sneaking off somewhere” comments on the departing pair.
+s0902b:0003e9	e762e603fb	Invented combined product: “Dragees and cognac” presents two separate selections.
+s0902b:000417	97da283531	Incorrect singular reference: “Those are” explicitly refers to multiple selections.
+s0903:00015b	591b9d989b	Revival merely imminent: “Shall rise again” makes revival the stated consequence.
+s0903:000232	0e498db8e6	Cumbersome phrasing and childish cruelty: “Just slaughtering those pesky little shizumori” expresses casual cruelty directly.
+s0903:000291	b5e28ae37c	Lost childish cruelty: “Keep me amuuused” restores Byakumen's petulant delight in violence.
+s0903:00054e	f080a37dbb	Wrong agent of killing: “Through him, the tenma” explicitly distinguishes the killer from its host.
+s0903b:000c6a	b063d56af6	Mizumori's sing-song delivery: "Okaaay" restores her drawn-out delivery.
+s0903b:000eef	9f9dbb74a2	Ryou's sloppy politeness: "For real, ma'am?" combines casual surprise with deference.
+s0903b:000f72	98b5837a2c	Ryou's excited politeness: "Man" and "ma'am" restore his enthusiastic, informal deference.
+s0903b:0010e7	b7bb1a16f2	Mizumori's sing-song delivery: "You knooow" restores the drawn-out ending.
+s0903b:001233	2afac3ca66	Mizumori's sing-song delivery: "Suuure" restores her exaggerated instructional tone.
+s0903b:0012a8	5656e770b9	Mizumori's sing-song delivery: "Aaall" restores her drawn-out delivery.
+s0903b:00132e	fa6c982ac8	Mizumori's sing-song delivery: "Teeeams" restores the drawn-out ending.
+s0903b:0013b6	7a9b5c0de9	Mizumori's sing-song delivery: "Aaand" restores her playful announcement.
+s0903b:00154a	44c9001f51	Mizumori's sing-song delivery: "Okaaay" restores her playful instructional tone.
+s0903b:001dfe	73642aadd3	Mizumori's sing-song delivery: The closing "okaaay?" restores her mannerism.
+s0903b:00239f	b4d6174d1c	Mizumori's sing-song delivery: "Okaaay" restores her playful instructional tone.
+s0905:000327	1747495b5c	Invented dispute over recipients of pity: “Arguing over pity” removes the suggestion of competing recipients.
+s0905:000a57	b0ffa8fc38	Blade's actual target: "Cuts only the tenma" explicitly distinguishes the possessing tenma from its human host.
+s0x03e_aut00:000403	98c10dbfff	Unclear name reversal and reading: Explains Mikado as “Tei” and demonstrates Tei-ri-ka becoming Ka-ri-tei without presenting the full name in Japanese order.
+s1002:000251	5ee4e6e757	Incorrectly recent encounter: "That time" removes the implication of a recent meeting.
+s1002:000608	65c577f50f	Previous possession versus new targets: “Again, like last time” modifies using high tenma, with the squad members introduced as proposed targets.
+s1002:0014b9	ce9b62dc2d	Kousei's use of quelling: "Quells" follows the glossary for 討魔, and "MY" emphasizes Kousei's distinctive approach.
+s1002:0033a2	959fae1996	Missing room designation: "Ruined Tower Room" explicitly identifies a room.
+s1004:000065	550b687f39	Hikaru's mocking baby talk: "Itty-bitty boy" restores the infantilizing mockery.
+s1004:00050a	ea975b459c	Cute insulting nickname: "Creepy-chan" restores the insult and incongruous honorific.
+s1004:000e28	a3a8110bbb	Michifumi's defiant commitment: "We'll give it everything we've got" conveys determination.
+s1004:00127d	2913882f04	Ryou's mocking nickname: "Freaky-kun" restores the nickname and cheeky honorific.
+s1004:00150c	043e1e53d1	Byakumen's repeated threat: "I won't, I WON'T!!" restores his escalating tantrum.
+s1008:0006c6	33cdab0b58	Demon King terminology: "One Demon King" restores the established term.
+s1008:000a2d	c422e329f9	Demon and Buddha wordplay: "You never know" conveys uncertainty, and the literal demon punchline survives without the invented box.
+s1008:0010d9	837faf6d4b	Invented household responsibility: "You stay right here" simply tells Nishina to stay behind.
+s1008:001171	0cebb8af6a	Kyouka's personal rejection: "We don't need you" explicitly singles Nishina out.
+s1101:000aa2	8a18ae02de	Reversed bare-handed condition: "If it were bare-handed, I'll grant you that" clearly makes the concession conditional.
+s1102:00001a	76fb0753d1	Ryou's drawl and deference: "Heeey" restores the drawl, and "sir" adds deference to his casual greeting.
+s1102:000abe	17a0cf6bca	Kyouragi's overly genteel greeting: "Yo" and "alive and kicking" restore his gruff familiarity.
+s1102c:00082e	32b3c16d8f	Ryou's willingness to try: "Can't hurt to try" restores his cheerful nothing-to-lose attitude.
+s1104:00008b	4b379c7a7f	Possession and Mikami's register: “{CALL}'s tamagami” clarifies possession, and “Ain't no two ways about it” restores his voice.
+s1104a:000bb6	bd9004a3c0	Ryou's casual politeness: “Ma'am” restores deference while keeping the casual protest.
+s1104a:000cdc	5010b264f5	Ryou's casual politeness: “Ma'am” restores the polite ending.
+s1104c:000113	9bd51edc75	Scope of festival claim: “We never had” limits the claim to their own school experience.
+s1105a:000209	69e8421761	Abbreviated form of address: “Sensei” replaces “Teach” and preserves the Japanese address.
+s1105a:00025f	c4f61084fe	Mizumori's self-reference: “Teacherrr” restores her characteristic third-person self-reference.
+s1105a:0006a6	cdbf59297c	Mizumori's self-reference: “Teacherrr” consistently preserves her self-reference.
+s1105b:00032b	7b9869e2c4	Tautological reassurance: Fighting is now presented as evidence of their closeness.
+s1105c:0002f2	f54310774a	Ongoing relationship: “Are a couple” clearly describes a current relationship.
+s1105c:0009e9	46c085b48f	Teaching versus performing tricks: “Teaching you magic tricks” explicitly conveys instruction.
+s1106:0007af	8f6c0c7e8f	Scope of “too”: “Too” now applies to going out, with the walk specified separately.
+s1107:00035d	9783fb641a	Combat intensity and spell quotation: “Shut up!” restores the force, and 'CSS' has quotation marks.
+s1108:000114	9ec666bea5	Hikaru's grammatical person: The continuation uses “she” and “her” consistently.
+s1108:00069c	4b418647f1	Implied answer from silent hero: “That's right, isn't it...?” reads as self-reassurance without attributing a reply.
+s1110:000ee8	29b9f30c88	Missing emotional repetition: “I have to get stronger” restores the complete insistence.
+s1110:001cc3	68fee22ace	Taking-life-easy wordplay: “Take life easy” sets up Michifumi's matching retort.
+s1110:001d02	4aec94a785	Carefree attitude and wordplay: “You take it far too easy” echoes Ryou and targets his attitude.
+s1111:000320	10006168d7	Hikaru's grammatical person: “Hikaru” and “she” maintain third person throughout.
+s1111:0005eb	02371d6142	Abbreviated class title: “Class representative” spells out the full term.
+s1111:000b21	c049860191	Distinct friendship wishes: “With each other” and “with her” distinguish both wishes in third person.
+s1111:000b6c	a3b4b27a72	Extended sentence's grammatical person: “She'd,” “she's,” and “she” maintain the preceding third-person perspective.
+s1111:000c90	48286e4f53	Hikaru's explicit self-reference: “Hikaru” and “she” replace both first-person references.
+s1111:000eef	9bd6b3e4cf	Hikaru's grammatical person: “Hikaru's friend” and “she quits” maintain third person.
+s1111:001bba	26bf0b0360	Purpose of risking oneself: “To do it” refers back to helping her friends and removes the purposeless idiom.
+s1114:0006da	c880f91c9e	Generic grilled-meat treat: “Treat everyone to barbecue” conveys a recognizable celebratory meal.
+s1202a:000069	3da6d6a513	Glossary club name: “Asian Cuisine Club” matches the glossary exactly.
+s1203:000789	823a6a4ba0	Yuu's longing versus jealousy: “I would rather like that, too” expresses her own innocent wish for closeness.
+s1203:0011e9	d718e222d0	Tenshou versus Tenshoukan: “Tenshou” matches the glossary entry for 天照.
+s1203:0012b7	9bb5bd9c60	Place name and patronizing address: “Kids from Tenshou” corrects both the place name and the overly formal “children.”
+s1203:001646	b025ba5dc6	Kyouka's childish defensiveness: “I did too get” restores the emphatic, childish protest.
+s1203:0033e3	b92a0671e0	Teasing about romantic interests: “Can't settle on just one fella” clearly teases her about liking several boys.
+s1203:0037c7	8b75de1f2e	Teasing admiration: “I've got to hand it to you” conveys amused approval.
+s1205:0002d2	1a05576b0a	Ryou's casual politeness: “Whoa, back up” conveys disbelief while “sir” restores deference.
+s1205:000b92	a96b593e3b	Awkward joined sentence: “The way so many people live” supplies a grammatical subject for the continuation.
+s1205:0014e5	a9bfb5188b	Unintended personal rebuke: “That's not it” corrects Yuki's interpretation without blaming her.
+s1205:0017a7	2c729de93b	Successful screening: “Going off without a hitch” celebrates the screening's successful completion.
+s1205a:0005b6	fe54ae41c4	Answer already given: “Could've answered sooner” acknowledges that he answered.
+s1210:00135a	1d4600213d	Ambiguous refusal: “I won't. Be eaten.” preserves both refusal and wooden delivery.
+s1210:001633	6b7a7c5e5d	Crab-name wordplay: “Kani. As in. Crab.” explicitly explains the shared name element.
+s1210:0017b1	cb3b9afd91	Ambiguous refusal: “I won't. Be eaten.” makes the refusal clear despite the pauses.
+s1210:001a40	b9c5d7bcb6	Crab-name wordplay: “Kani, as in crab” connects both names to the Crab Alien.
+s1210:002085	ec4373fec3	Romantic familiarity: “When it comes to you, nothing escapes me” conveys attentiveness without implying deception.
+s1210:0021a1	590237ade5	Romantic familiarity: “Nothing escapes me” conveys awareness without accusing him of deception.
+s1210:002280	b45f2a6d58	Romantic familiarity: “Nothing EVER escapes me” emphasizes her knowledge of him without suggesting deceit.
+s1210:002410	cc3cce1ca4	Romantic familiarity: “When it comes to yooou, nothing escapes meee” preserves playful familiarity without implying deceit.
+s1299:00005d	55352ffce0	Puzzle Club terminology: Uses the glossary's “Puzzle Club.”
+s1299:0002ef	7b547fa243	Children's Culture Club terminology: Uses the glossary's “Children's Culture Club.”
+s1303:00024a	268e23a8db	Indiscriminate flirting: “He'll hit on just anybody” restores Rio's pointed insult.
+s1304a:0000be	bad6c0ae96	Teacher's gender: “Yessir” correctly addresses the male teacher.
+s1305:0004fe	3f17344719	Village decision-making authority: “We can't act on the Chairman's say-so alone” correctly places the restriction on the village.
+s1306:0000a4	6e5d84f0d8	Shizuna as sole target: Shizuna is identified as the objective, with the cave describing her location.
+s1306:0001f3	f1e92c0e56	Wild gods and alarm: “Wild gods” restores the established term and “nightmare” conveys alarm.
+s1306:000965	aaf16b7020	Hikaru's playful favor: “Do him a favor and go too” explicitly frames accompanying Mitchy as a favor.
+s1306:0009a6	b8e53ac6f1	Michifumi's indignation: His objection directly challenges the word “favor.”
+s1307:000798	f62bdcad03	Present acquaintance: “I know” establishes present acquaintance, while “once” modifies their protection of the village.
+s1307:0007d4	02b0eab765	Present acquaintance: “Who saved” describes past deeds within the present-tense statement of acquaintance.
+s1307b:0002e8	8e66d64964	Unintended sexual innuendo: “Being too relaxed” clearly expresses the warning without innuendo.
+s1308:0001eb	a580929b4a	Crude expression and quotation marks: The full expression 'taking a leak' appears in single quotes.
+s1308:00061d	0dfaa529f1	Gendered address: “Men” supplies the reason for Kyouragi's immediate correction.
+s1308:00071d	33c81ee271	Caster's covenant vow: “I unbind my soul, to fulfill” makes the caster personally undertake the covenant.
+s1308:000ae6	98d8491dc1	Route versus offensive: “Where we'll make our real push” identifies the route as the location of the offensive.
+s1308a:0002c3	133e52a4f6	Question about mission focus: “Your head's in this too, right?” directly asks about his concentration.
+s1310a:0012f6	4ccddda2f4	Emotional present tense: “I knew it... He's alive” restores present-tense relief and conviction.
+s1310a:001a9c	ba7d156197	Overly literal reunion promise: “Never going away again” naturally promises continued presence.
+s1311:000d6e	2e19ec5428	Cave location terminology: Uses the exact glossary wording “Cave - Rear Exit.”
+s1313:0001b2	204099fb13	Communication versus merged wills: “Commune with me” clearly expresses the gift of communication.
+s1313:000510	2477e1704d	Hero's identity as vessel: “O vessel” addresses the hero as the vessel without revealing the gods.
+s1401:000376	dd8112cc84	Senior-junior relationship: “Your senpai” restores the hierarchy behind the joke.
+s1402a:000a51	47acca3916	Hero's involvement in nursing: “We shall stay and nurse her” until {CALL} is ready to leave makes his involvement clear.
+s1403:000056	31daae0a17	Wrong recipient of praise: “Ye haven't lost your touch” directs the compliment at Kazuki.
+s1403:0002a9	c674781757	Premature arrival and plural caves: “Set out for the cave” conveys departure toward a single cave.
+s1405:000482	d7d656f398	Lost reversal of reasoning: He rejects the idea that she differs from both and considers resemblance to both.
+s1405:000618	30e28e5350	Danger of acting alone: “Were I to attempt it alone” makes destruction a possible consequence of the attempt.
+s1405:001d39	3e9825dc5a	Understated anger and lost refrain: “We can't forgive this” establishes the stronger recurring refrain.
+s1405:001e77	19c50cc9f8	Overly composed refrain: Repeats “We can't forgive this” with an emphatic double exclamation.
+s1405:001f41	8d6623d8e6	Softened murderous fury: “Killed this bastard” restores Ryou's hostility.
+s1405:0020d5	bcd0385631	Softened murderous fury: “Kill this bastard” matches the fury of the other branch.
+s1405:0024af	1978e9fb72	Misplaced emphasis on flesh: “Arrogance of humans” attributes the arrogance directly to people.
+s1406a:0006d7	0b0cbbeda3	Kujou's continuing survival: “Been alive all along” establishes that he remains alive.
+s1407:0008a7	35dcc400ac	Implied supernatural exertion: “Wore myself out ... looking after her” identifies caregiving as the cause.
+s1408:000299	7bfe1256c8	Manifestation of gen power: “Expected my gen power to show up” conveys its expected emergence.
+s1408:000439	8b77f7f0ba	Resolve and quotation marks: Explicitly says “resolve to fight” and uses single quotation marks.
+s1501:000389	20af45c03c	Inconsistent direct address: “You're” addresses {CALL} directly from the outset.
+s1501:0003dc	07233e5ea1	Inconsistent direct address: “You'll” maintains second-person address across both lines.
+s1501b:00114a	608a2556fa	Missing sibling age reversal: “His kid sister” establishes that the sister looks younger.
+s1501c:00010e	79c1545471	Lost deference to Date: “Senpai” restores respectful address to his senior.
+s1501c:0001ad	4ba78f0125	Lost deference and drawn-out imitation: “Sir” conveys respect and “Maaan” restores the stretch.
+s1502:000d15	074a2cf232	Reluctant favor after persuasion: “If you insist” and “I guess I've got no choice” convey her reluctant concession.
+s1502:000ed6	1c8003f27e	Hero's support for going: “{CALL} says we should go, too” conveys his agreement with the group.
+s1502:0011e5	f07abc3025	Lost romantic teasing: “Trying to impress the girls” restores Misao's insinuation.
+s1502b:0008df	a2d4c34d9b	Missing love confession: “You love me, you say?” explicitly identifies the confession she dismisses.
+s1502b:000ba0	46f67992e1	Suggestive offer of assistance: “Call upon me whenever I may be of help” removes the suggestive undertone.
+s1502b:000c23	0d13e539a4	Commercialized personal support: “Go on relying on me” expresses continued personal support.
+s1503:000309	bed469f174	Lost sloppy politeness: The casual greeting and “somethin'” paired with “Headmistress” and “ma'am” restore the mix.
+s1503:00085b	92a2c0bb42	Overconfident diagnosis: “Don't tell me” conveys anxious speculation about the aftereffects.
+s1503:001179	e2db4c76b3	Lost straight-man comedy: “Which part to take issue with first” restores his dilemma over which remark to challenge.
+s1504a:00046b	15d6731bda	Ryou's sloppy politeness: “Y'know” and “sir” combine casual speech with deference.
+s1505:0008c0	1146a7c183	Ownership of the borrowed soul: “A part of a god's soul” makes the source explicit.
+s1505:000dff	6cfdda2680	Reawakening of consciousness: “Reawakening of the mind” restores the missing process.
+s1505:000e54	94173c7edb	Reawakening of memories: “And the memories” shares “reawakening” with the preceding line.
+s1505a:000213	4f3bdfee30	Inconsistent game name: Uses the same full game name as 00025f.
+s1505a:00025f	278bd1205f	Abbreviated game name: Repeats the full “Rock, Paper, Scissors, Look That Way” name.
+s1505c:000661	d6af3d5850	Abbreviated item name: “Monjayaki Spatula” uses the full dish name.
+s1507:000080	559cb5a966	Misplaced reprimand: “Whining” directly identifies Kiichi's complaining.
+s1507:000406	90df4b6a5f	Missing tape collection: “Collecting period dramas I tape” includes both activities.
+s1507a:00065b	7e0b528c47	Emotional openness: “She's so open” establishes the intended quality.
+s1507a:000710	15b8896ddf	Emotional openness: “Open” repeats the quality Rio admires.
+s1507a:00092a	1ab66ab38b	Rio's guarded feelings: “I can't open up like that” conveys emotional difficulty without implying dishonesty.
+s1508:00024c	47c704206c	Kyouka's excitement over sweets: Conversational wording and emphatic urgency restore her excitement.
+s1509:000ad2	5683714c57	Apparent rejection of hero: “That stuff and I” directs the excuse toward the attraction.
+s1511:0002ff	12dbeb3013	Yuu's hesitant withdrawal: “If you would rather not” clearly lets the others decline.
+s1515:0004be	8e1d81fb07	Invented invitation: “I stopped to watch” explains Date's delay.
+s1516:0005f1	e28825c1be	Forceful questioning and emphasis: “Veeery pointed questions” restores both interrogation and drawn-out emphasis.
+s1517:001375	ad8c614594	Abbreviated Dandy Lion: Uses the full name “Dandy Lion.”
+s1517:0015e1	127e5bd5a1	Abbreviated dish name: Uses “monjayaki” in full.
+s1517:001ad4	3813fbb2d4	Kyouka's coy change of voice: “Ohhh” and “I guess I'll just have to” convey delighted, playful reluctance.
+s1517:003741	0ab8d780de	Abbreviated equipment name: Uses the full “Monjayaki Spatula.”
+s1518:00071b	2937a1a66e	Repeated firsts and child's festival: Every example repeats “first,” and “baby's first festival” identifies the childhood occasion.
+s1520:001089	1e3ee2a6c8	Unsupported elapsed duration: “Time had moved on” leaves the duration unspecified.
+s1602:00014a	7a23650d3b	Abbreviated Saint and shared proclamation: Spells out “Saint” and retains the shared proclamation.
+s1602:0003b4	f10cb6738f	Abbreviated Saint and shared proclamation: Spells out “Saint” and echoes Ryou's proclamation.
+s1602:000566	c7f470fa79	Ambiguous return-gift comparison: “As big as Mitchy's” clearly compares the expected gifts.
+s1602:001389	c09e95a29c	Emotional distance obscured: “Live in worlds that far apart” expresses Yuki's emotional concern.
+s1602:001705	a5ab737017	Deliberate anxiety: “I guess I'll mull it over” conveys tentative reflection.
+s1602:0020c0	e27e307f7f	Rashou's grammatical role: “Do that to Rashou-sama” makes him the target.
+s1602:0032f5	19afd21465	Romantic confession weakened: “Isn't just courtesy chocolate” implies feelings beyond social obligation.
+s1602a:0000c6	a883aeb3b5	Reputational protest: “Making me sound like some kind of creep” restores Ijichi's objection.
+s1602a:000308	dc23018951	Ryou's sloppy politeness: “Huh, ma'am?” combines informality with deference.
+s1602a:0003b1	9f9dbb74a2	Ryou's sloppy politeness: “For real, ma'am?” restores his casual deference.
+s1603:000643	96515ed2cb	Repeated noun callback: “Anomaly” establishes the shared noun.
+s1603:000663	30ca027bfa	Repeated noun callback: Repeats Himemiya's “anomaly.”
+s1603:000720	9f00482c80	Ungrammatical verbal callback: “That ‘anomaly’” completes the callback grammatically.
+s1603:000775	c7b9bc5346	Mikami's Kansai register: “Gettin' everybody out” restores his folksy speech.
+s1603:0011c6	af65c09da7	Yuu's drawn-out complaint: “So very haaard...” restores the prolonged emotional delivery.
+s1603:00148a	23f7fabe3d	Ambiguous decision to fight: Explicitly says “no choice but to fight.”
+s1603:0034b7	52d9e65118	Missing east wing: "Academy East Wing" restores the landmark using the glossary wording.
+s1603a:0001e6	74bc382780	Order arrival: "Here ya go!" announces delivery.
+s1605:000117	a3786a0f09	Incorrect minimum: "At least twenty" includes twenty.
+s1605:00093e	28486b129a	Missing north gate: "Academy North Gate" restores the landmark using the glossary wording.
+s1606a:001225	a2f10c4397	Ryou's casual politeness: "Kinda" and "ma'am" convey both informality and respect.
+s1606a:001a1e	8f7f3c00ff	Premature punchline: "Just chomp it raw" removes the head-first interpretation.
+s1607:000552	bd35c1e21d	Possibility of stopped time: "May even have stopped" expresses uncertainty about this barrier.
+s1607:000610	eb8cbeadf5	Formation's continued existence: "Stays up" conveys persistence without implying ongoing construction.
+s1607:000fbd	b63c849072	Missing west wing: "Academy West Wing" restores the landmark using the glossary wording.
+s1607a:00006e	105521cbbd	Familiar address and politeness: "Headmistress, ma'am" and "miss" restore direct, casually respectful address without mentioning the Agency.
+s1608a:000607	a9be66766d	Enthusiastic imitation: "Let's gooo!" restores Hikaru's exaggerated delivery.
+s1609:0000ff	8e3187f5a3	Mikami's folksy reassurance: "Don'tcha worry" restores his distinctive voice.
+s1609:00046b	189c0af524	Mikami's formal delivery: "Ain't it?" restores his folksy speech.
+s1609:000a51	d0913fb5be	Unnatural directional agreement: “The same as the one on my right” conveys agreement and preserves the directional setup.
+s1609:00105c	a30c5316a5	Paired directional punchline: The matching “The same as” construction extends the deadpan response to both sides.
+s1702:0002e1	5e76670324	Who was evacuated: "Them" refers back to the unconscious students, with those who woke up identified as helpers.
+s1702:000558	ad4cc1b539	Scope of majority: "Most" now applies to students selected for their potential.
+s1702:0005a1	3671ed7793	Universal potential claim: "Some more than others" qualifies the majority, and awakening remains optional.
+s1705:000289	96bdc6945d	Divine-soul comparison and modifier attachment: “As mere scraps” restores the comparison, and the birth phrase directly modifies tamagami.
+s1705:000439	9d54b9a6ab	Invented sudden arrival: "All of a sudden" now describes the nonsense being spoken.
+s1705:0011e7	a6eb196459	Intention to control the boy: "My pawn" makes his intended exploitation explicit.
+s1708:000690	a0bdc5463e	Condescending protection: "Doing them a favor" restores Rio's patronizing attitude.
+s1708:000989	91e71273ce	Romantic remark and readiness: "Saying you love me like it's nothing" makes both explicit.
+s1709:0005a9	20c7569793	Missing Himemiya name: "Headmistress Himemiya" restores her full name and title.
+s1709:0006d1	e31f112c99	Knowledge of the price: "I knew" establishes Kousei's awareness before undergoing the procedure.
+s1709:000808	169a280dad	Imprecise emotional limitation: "Can't empathize" identifies the specific lost ability.
+s1709:000b99	00d9ff0bdc	Obscured romantic remark: "Talk about love at a time like this" makes the romantic subject and dry reaction apparent.
+s1709:000e79	629b3c5e84	Awkward plea to cry for him: "In my place. I can't anymore" conveys the request directly and quietly.
+s1710:000418	a9d7046958	Hypothetical consequences of defeat: "Who'd be done for" conveys potential harm extending beyond the squad.
+s1710:000546	093d17ad40	Romantic evasion: "Saying you love me to dodge the question" makes both affection and evasion explicit.
+s1710:00092d	98fffc4ef6	Encouragement became a boast: “Keep on fighting” makes his promise a source of strength.
+s1711:000a57	d55e490c48	Variable surname article: “Our very own” works with any surname.
+s1712:0005bb	3fddaae3cd	Collective Demon Kings and apparent nature: “Those Demon Kings” addresses the group collectively, and “seem” conveys their apparent nature.
+s1713:0004f3	8c6d620a19	Literal love-call idiom: “Paying court to you” restores the romantic teasing.
+s1714:000a4b	75e816791b	Interrupted love confession: “Love y--” interrupts the declaration itself before completion.
+s1715:000428	3415fd3837	Rival-friend wordplay: The switch from “formidable foe” to “worthy friend” preserves the joke without explaining it.
+s1715:000c23	6f74637a51	Branch-dependent transition: Removing “then” lets the sentence follow either branch.
+s1716:000861	08b98644d9	Diluted romantic teasing: “A girl you've got your eye on” conveys a single romantic interest.
+s1718:00084b	15ee806572	Psychological trauma: “A scarred mind” makes the psychological injury clear.
+s1718:000b32	074ab0b4f8	Destruction of people under Mikami's protection: “Destroyin' the very folks” makes the human victims explicit.
+s1719:000da6	47aa57fb6c	Frustration at helplessness: “I kind of hate that” expresses frustration with her inability to help.
+s1719:000e9f	d657a69572	Invented promise of good behavior: “Made up my mind” now leads directly into her actual resolution.
+s1719:000ee8	50014a1b69	Misplaced emphasis: “Properly” now modifies cheering him on with a smile.
+s1722:00024f	cb983c0528	Genteel register and lost question: “I'll manage somehow, won't I!?” restores the breezy rhetorical question.
+s1724:00006a	273ba7a297	Location of barrier strain: “A load on the inner barrier” identifies the affected barrier.
+s1802:0002b6	0071ba7004	Emotional comfort: “Calms me down” conveys the reassurance he finds there.
+s1802:0008e8	ba27662fcb	Filmmaking idiom: “Directed them” accurately conveys Date's boast.
+s1802:000ab6	ed9987fe32	Missing flirtation: “Joke about lovin' me” explicitly acknowledges the hero's flirtation.
+s1802:000bcc	4cd35edbff	Identity of the ogre: “Old man of mine” identifies the ogre as Ryou's father.
+s1802:0012e1	07b26186e4	Personal confession and redundancy: “I” restores Ryou's perspective, and “at the very end” simplifies the ending.
+s1803:000141	a27683d7d4	Subordinate relationship: “My retainers” establishes service under Ootakemaru.
+s1803:0006a2	5ea4bb33fe	Regional dialect caricature: Removing “y'all” and the double negative leaves broadly folksy speech.
+s1803:000754	4462db929c	Tsukuyomi's doctrine: “We destroy tenma” explicitly identifies the supernatural enemies.
+s1803a:000416	ecdd16ccaa	Childish phrasing weakened plea: “Never, ever... You just mustn't” restores the repeated, emphatic plea.
+s1805:00035f	d74841a6b7	Servants' hierarchy: “Our retainers” establishes their subordinate status.
+s1805:0003b9	66d81aa07c	Contemptuous lowest rank: “The lowest of the low” delivers the insult within the established hierarchy of retainers.
+s1805:000ad0	f42aae9370	Skipping university classes: “Ditched her college classes” clearly means missing classes to come.
+s1805:000b08	510dabf9db	Dojo closure and lost voice: His personal absence is explicit, and “I tell ye” restores his voice.
+s1805:000dc5	53814d6485	Missing age comparison: “Compared to you” restores the personal jab at Rin.
+s1807:000306	fa8327c4a0	Immediate danger: “This peril” refers to the present danger without inventing an approaching threat.
+s1808:000862	fd7b0c0633	Relief sounded celebratory: “I'm so glaaad!” conveys emotional relief at his awakening.
+s1808:000975	18b37307cf	Personal plea diluted: “Came back to me” restores Yuu's personal connection.
+s1808:0009b1	9aa716d7ee	Personal plea diluted: “Really did come back to me” reinforces Yuu's personal relief.
+s1808:000ebc	6235262229	Anguish sounded like inconvenience: “Don't you do this to me” conveys a desperate personal plea.
+s1808:001038	7bd18e96f2	Plea sounded observational: “Open your eyes” makes the urgent appeal explicit.
+s1809:0001ed	e8a349223a	Dismissive agreement: "Mm-hmm" and "so, so glad" convey sincere enthusiasm.
+s1809:000e19	28e320ade2	Academy's rescue: "The saving of" celebrates the completed rescue.
+s1809:000f94	2efe1b89cc	Delegated observation: "Have them keep an eye on him" restores the causative.
+s1809:00109a	9fefb3d98a	Unnatural phrasing and flattened dialect: "Gonna be happier that way" restores natural, folksy speech.
+s1811:0004e2	0920abe2a6	Propriety versus sincerity: "Too proper or just shy" restores the intended contrast.
+s1814:0003b6	34615f7288	Disbelief about lost power: "I don't believe" explicitly rejects the loss.
+s1815:0006ec	e4fbd2c913	Third-person reference: "Introduce you" addresses the hero directly.
+s1816:0002b4	b4d0ccb2d6	Premature disclosure of affection's object: “Hikaru looooves...” leaves the object unstated for the next line.
+s1817:0006fd	52f7356cd0	Yuu answering herself: The line ends with her question and leaves the response open.
+s1819:0002a0	00bb8b7506	Red Point wordplay: “Failing red mark” establishes the connection between the grade and “Red Point.”
+s1819:000451	98e354b629	Assigned tutoring: "I'll have him drill you" restores Kyouka's arrangement.
+s1820:000307	59e46080a7	Impersonal confession: Kikyou directly delivers "I love you" with a deliberate deadpan pause.
+s1820:000373	b833cf570b	Premature truancy reveal: The first line now mentions only the journey and its purpose.
+s1820:0003b4	4a4abc518b	Delayed truancy punchline: Slipping out of class is revealed in the second line.
+s1821:000203	57e6e03955	Literal chest idiom: Lending a shoulder conveys emotional support when crying.
+s1821:0008a0	b2027f61a7	Missing swordsmanship: "Sword practice" explicitly identifies the training.
+s1824:000461	b2027f61a7	Missing swordsmanship: "Sword practice" explicitly identifies the training.
+s1825:000c4c	05c1ab9541	Invented obligation: "What happened to you" acknowledges the consequences of their inadequacy.
+s1826:000503	c8a5157d06	Official assistance impossible: "The Agency cannot help you" clearly distinguishes official and personal help.
+s1827:00064d	eb8f6ac4ad	Hero sounding like a teacher: "Just as much energy as you" compares their enthusiasm.
+s1827:000845	2521784b9b	Hero sounding like a teacher: "Just as much energy as you" compares their enthusiasm.
+s1828:000193	91bee7fc7b	Houzouin dropping his g: "Coming" restores the full ending.
+s1831:000392	326bcf9613	Obscured deliberate intent: "Every intention of it" makes Kyouka's intent explicit.
+s1831:0003c0	334244f49c	Lost comic echo: "Every intention" directly echoes Kikyou's wording.
+shop_s01:00004a	edf249e0a0	Abbreviated and unsupported basement level: “Basement” removes both the abbreviation and the invented level.

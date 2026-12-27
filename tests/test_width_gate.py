@@ -7,6 +7,7 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import arc  # noqa: E402
+import batches  # noqa: E402
 import boxes_px  # noqa: E402
 import build  # noqa: E402
 import marker  # noqa: E402
@@ -40,6 +41,24 @@ def test_a_marker_the_japanese_has_no_command_for_is_refused(monkeypatch):
     monkeypatch.setattr(boxes_px, "entries", lambda: [("scenario/s1819", e)])
     with pytest.raises(ValueError, match="CALL"):
         build.script_texts()
+
+
+def test_a_starred_term_binds_a_line_that_is_nothing_else():
+    entries, terms = batches.index(), batches.glossary()
+    assert any("Cheering" in p for p in batches.problems(entries["prm/sysskl:007735"], "Cheer", terms))
+    assert not batches.problems(entries["prm/sysskl:007735"], "Cheering", terms)
+    talk = {**entries["prm/sysskl:007735"], "jp": "応援するよ！"}
+    assert not batches.problems(talk, "I'll root for you!", terms)
+
+
+def test_the_category_of_a_tamagami_skill_is_condensed():
+    e = {"id": "009ea3", "kind": "desc", "jp": "【魂・自】範囲内の敵味方が完全防御となる"}
+    e["en"] = tlform.layout("Automatic Tamagami: Gives both sides in range a full guard", "prm/sysskl", e)
+    assert not list(width_gate.problems("prm/sysskl", e))
+    label = width_gate.font.condensed("Automatic Tamagami:")
+    assert width_gate.fitted("prm/sysskl", e) == e["en"].replace("Automatic Tamagami:", label)
+    ordinary = {**e, "en": "Automatic: Heals an ally"}
+    assert width_gate.fitted("prm/sysskl", ordinary) == ordinary["en"]
 
 
 def test_a_wide_name_is_stored_condensed():

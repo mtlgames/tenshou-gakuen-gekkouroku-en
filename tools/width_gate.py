@@ -19,6 +19,7 @@ TEXT, BOXES = "work/text.tsv", "docs/boxes.tsv"
 # What the game fills in, at its widest: the chosen place, the hero's name and form of address, a name of his or a prize
 INSERTS = ((re.compile(r"\[c:600500\]"), "m" * 11), (re.compile(r"\[c:61[0-9a-f]*\]"), "m" * 12), (re.compile(r"\[c:60[0-9a-f]*\]"), "m" * 8))
 RUBY = re.compile(r"\(rubi@[^@]*@\d+\)|\(color@\d+\)")
+TAMAGAMI = re.compile(r"^(Manual|Automatic) Tamagami:")
 COMMAND = re.compile(r"\[[^\]]*\]")
 PLACEHOLDER = re.compile(r"\{[^}]*\}?")  # a translators' marker that tlform.expand could not fill
 # Names the developers typed where the same line of the parallel battle has the code for what the speaker calls the hero.
@@ -32,9 +33,16 @@ def widest(m, group):
     return "0" * int(re.sub(r"\D", "", m[0]) or 3)
 
 
+def tagged(text):
+    """The category of a tamagami skill's description goes into the condensed letters: it leaves the two lines to the skill."""
+    return TAMAGAMI.sub(lambda m: font.condensed(m[0]), text)
+
+
 def shown(line, group=""):
     """The line as drawn, with wide names in place of the codes."""
-    line = boxes_px.FORMAT.sub(lambda m: widest(m, group), RUBY.sub("", line))
+    if group == "description":
+        line = tagged(line)
+    line =boxes_px.FORMAT.sub(lambda m: widest(m, group), RUBY.sub("", line))
     for code, wide in INSERTS:
         line = code.sub(wide, line)
     return COMMAND.sub("", line)
@@ -64,6 +72,8 @@ def fitted(stem, e):
     """The English as the build stores it: a name or menu line too wide for its box goes into the condensed letters."""
     box, en = boxes_px.box(stem, e), e["en"]
     lines = en.split("[n]")
+    if box and box.group == "description":
+        return tagged(en)
     if box and box.group in CONDENSED and en.isascii() and "%" not in en and not any("[" in line for line in lines):
         return "[n]".join(font.condensed(line) if font.measure(line) > box.width else line for line in lines)
     return en

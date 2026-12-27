@@ -11,7 +11,10 @@ run() { # name, state it starts from, scene, frames, frames between shots, press
   local n=$1 st=$2 sc=$3 f=$4 ev=$5 af=$6; shift 6
   emu $n --state-in $O/$st.p2s $WARP --var FROM_MENU=1 --var "SCENE='$sc'" --var "AFTER='$af'" --frames $f --shot-every $ev --state-out $O/$n.p2s "$@"
 }
-at() { python -X utf8 tools/debug/offset.py $M $1 | tr -d ' '; }  # scene of an offset in the original script
+at() {  # scene of an offset in the original script; build/original.iso (the identity build) holds that script itself
+  [ "$ISO" = build/original.iso ] && echo "str_$1" || python -X utf8 tools/debug/offset.py $M $1 | tr -d ' '
+}
+ISO=$1
 
 emu menu $WARP --var "SCENE='titlemenu'" --frames 2900 --shot-every 100 --state-out $O/menu.p2s
 ( run b0502 menu $(at s0505_170) 4000 60 '600 circle*16/100'

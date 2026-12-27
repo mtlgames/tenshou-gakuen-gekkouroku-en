@@ -791,7 +791,7 @@
    "id": "00635d",
    "kind": "item",
    "jp": "魔狼の噛砕",
-   "en": "Demon Wolf's Crunch"
+   "en": "Demon Wolf's Bite"
   },
   {
    "id": "006368",
@@ -803,7 +803,7 @@
    "id": "006373",
    "kind": "item",
    "jp": "魔狼の噛砕",
-   "en": "Demon Wolf's Crunch"
+   "en": "Demon Wolf's Bite"
   },
   {
    "id": "00637e",
@@ -815,7 +815,7 @@
    "id": "006389",
    "kind": "item",
    "jp": "魔狼の噛砕",
-   "en": "Demon Wolf's Crunch"
+   "en": "Demon Wolf's Bite"
   },
   {
    "id": "006394",
@@ -1133,7 +1133,7 @@
    "id": "0065c2",
    "kind": "item",
    "jp": "秘節棍・羅刹改",
-   "en": "Refined Rakshasa Cue"
+   "en": "Refined Rakshasa Staff"
   },
   {
    "id": "0065d6",
@@ -1493,7 +1493,7 @@
    "id": "0067ef",
    "kind": "item",
    "jp": "緋龍の直刀",
-   "en": "Scarlet Dragon Sword"
+   "en": "Scarlet Dragon Chokuto"
   },
   {
    "id": "0067fa",
@@ -2711,7 +2711,7 @@
    "id": "006ecb",
    "kind": "item",
    "jp": "一閃双撃陣",
-   "en": "Flash Twin Strike"
+   "en": "Flash Twin Strike Array"
   },
   {
    "id": "006ed6",
@@ -2747,7 +2747,7 @@
    "id": "006f0b",
    "kind": "item",
    "jp": "日照剣征陣",
-   "en": "Sunlit Sword Formation"
+   "en": "Sunlit Conquest Formation"
   },
   {
    "id": "006f16",
@@ -2765,7 +2765,7 @@
    "id": "006f2c",
    "kind": "item",
    "jp": "友光活刀陣",
-   "en": "Friends' Life Blade"
+   "en": "Friends' Light Life Blade"
   },
   {
    "id": "006f37",
@@ -3815,7 +3815,7 @@
    "id": "00777f",
    "kind": "desc",
    "jp": "【武器・近】邪を祓い鎮め、封じる木刀",
-   "en": "Weapon/Near: Wood blade[n]to exorcise, quell, seal evil"
+   "en": "Weapon/Near: Wooden[n]sword: purges, seals evil"
   },
   {
    "id": "0077a4",
@@ -3833,7 +3833,7 @@
    "id": "0077f2",
    "kind": "desc",
    "jp": "【武器・近】材質不明の鋭利な諸刃の御剣",
-   "en": "Weapon/Near: Two-edged,[n]keen, material unknown"
+   "en": "Weapon/Near: Two-edged[n]sword, material unknown"
   },
   {
    "id": "007819",
@@ -3929,37 +3929,37 @@
    "id": "007a86",
    "kind": "desc",
    "jp": "【魂・コ】神なる姿の白鳥が敵を攻撃",
-   "en": "Manual: Shiratori in[n]divine form attacks foes"
+   "en": "Manual Tamagami: Divine[n]Shiratori attacks foes"
   },
   {
    "id": "007aa9",
    "kind": "desc",
    "jp": "【魂・自】神なる姿の白鳥が敵味方問わず攻撃",
-   "en": "Automatic: Shiratori's[n]divine form attacks all"
+   "en": "Automatic Tamagami: Divine[n]Shiratori attacks all"
   },
   {
    "id": "007ad4",
    "kind": "desc",
    "jp": "【魂・コ】白鳥が敵の全能力を下げる",
-   "en": "Manual: Shiratori lowers[n]all enemy stats"
+   "en": "Manual Tamagami: Shiratori[n]lowers all enemy stats"
   },
   {
    "id": "007af7",
    "kind": "desc",
    "jp": "【魂・自】白鳥が敵味方問わず全能力を下げる",
-   "en": "Automatic: Shiratori[n]lowers both sides' stats"
+   "en": "Automatic Tamagami: Shiratori[n]lowers both sides' stats"
   },
   {
    "id": "007b22",
    "kind": "desc",
    "jp": "【魂・コ】白鳥の飛翔が敵を天へと返す",
-   "en": "Manual: Shiratori's flight[n]sends foes to heaven"
+   "en": "Manual Tamagami: Shiratori's[n]flight sends foes to heaven"
   },
   {
    "id": "007b47",
    "kind": "desc",
    "jp": "【魂・自】白鳥の飛翔が敵味方問わず天へと返す",
-   "en": "Automatic: Shiratori's[n]flight sends all to heaven"
+   "en": "Automatic Tamagami: Shiratori's[n]flight sends all to heaven"
   },
   {
    "id": "007b74",
@@ -4091,37 +4091,37 @@
    "id": "007ed1",
    "kind": "desc",
    "jp": "【魂・コ】焔使いの獣が敵を麻痺させる",
-   "en": "Manual: The fire-wielding[n]beast paralyzes foes"
+   "en": "Manual Tamagami: Fire-wielding[n]beast paralyzes foes"
   },
   {
    "id": "007ef6",
    "kind": "desc",
    "jp": "【魂・自】焔使いの獣が敵味方問わず麻痺させる",
-   "en": "Automatic: Fire-wielding[n]beast paralyzes both sides"
+   "en": "Automatic Tamagami: Flame beast[n]paralyzes both sides"
   },
   {
    "id": "007f23",
    "kind": "desc",
    "jp": "【魂・コ】炎虎の猛火が敵を狂わせる",
-   "en": "Manual: Enko's raging fire[n]drives foes mad"
+   "en": "Manual Tamagami: Enko's raging[n]fire drives foes mad"
   },
   {
    "id": "007f46",
    "kind": "desc",
    "jp": "【魂・自】炎虎の猛火が敵味方問わず狂わせる",
-   "en": "Automatic: Enko's raging[n]fire drives both sides mad"
+   "en": "Automatic Tamagami: Enko's fire[n]drives both sides mad"
   },
   {
    "id": "007f71",
    "kind": "desc",
    "jp": "【魂・コ】焔使いの獣が敵を麻痺させる",
-   "en": "Manual: The fire-wielding[n]beast paralyzes foes"
+   "en": "Manual Tamagami: Fire-wielding[n]beast paralyzes foes"
   },
   {
    "id": "007f96",
    "kind": "desc",
    "jp": "【魂・自】焔使いの獣が敵味方問わず麻痺させる",
-   "en": "Automatic: Fire-wielding[n]beast paralyzes both sides"
+   "en": "Automatic Tamagami: Flame beast[n]paralyzes both sides"
   },
   {
    "id": "007fc3",
@@ -4139,7 +4139,7 @@
    "id": "008009",
    "kind": "desc",
    "jp": "【武器・中】復讐の女神の力が込められた弾丸",
-   "en": "Weapon/Mid: Bullets of a[n]vengeance goddess's power"
+   "en": "Weapon/Mid: Bullets of[n]the goddess of vengeance"
   },
   {
    "id": "008034",
@@ -4253,37 +4253,37 @@
    "id": "008340",
    "kind": "desc",
    "jp": "【魂・コ】金の力を操り体力・瞬発力を奪う",
-   "en": "Manual: Metal power[n]steals HP and Speed"
+   "en": "Manual Tamagami: Metal power[n]steals HP and Speed"
   },
   {
    "id": "008369",
    "kind": "desc",
    "jp": "【魂・自】敵味方問わず体力・瞬発力を奪う",
-   "en": "Automatic: Steals HP and[n]Speed from both sides"
+   "en": "Automatic Tamagami: Steals HP[n]and Speed from both sides"
   },
   {
    "id": "008392",
    "kind": "desc",
    "jp": "【魂・コ】金気の魔術で感応力アップ",
-   "en": "Manual: Metal magic[n]raises Sense"
+   "en": "Manual Tamagami: Metal magic[n]raises Sense"
   },
   {
    "id": "0083b5",
    "kind": "desc",
    "jp": "【魂・自】金気の魔術で敵味方感応力アップ",
-   "en": "Automatic: Metal magic[n]raises both sides' Sense"
+   "en": "Automatic Tamagami: Metal magic[n]raises both sides' Sense"
   },
   {
    "id": "0083de",
    "kind": "desc",
    "jp": "【魂・コ】金の力を操り体力・瞬発力を奪う",
-   "en": "Manual: Metal power[n]steals HP and Speed"
+   "en": "Manual Tamagami: Metal power[n]steals HP and Speed"
   },
   {
    "id": "008407",
    "kind": "desc",
    "jp": "【魂・自】敵味方問わず体力・瞬発力を奪う",
-   "en": "Automatic: Steals HP and[n]Speed from both sides"
+   "en": "Automatic Tamagami: Steals HP[n]and Speed from both sides"
   },
   {
    "id": "008430",
@@ -4295,13 +4295,13 @@
    "id": "008451",
    "kind": "desc",
    "jp": "【武器・中】米国製マジシャン用トランプ",
-   "en": "Weapon/Mid: American[n]cards for magicians"
+   "en": "Weapon/Mid: Magic show[n]cards made in America"
   },
   {
    "id": "008478",
    "kind": "desc",
    "jp": "【武器・中】米国製の滑らかな高級トランプ",
-   "en": "Weapon/Mid: Smooth,[n]high-grade American cards"
+   "en": "Weapon/Mid: Smooth, fine[n]American-made cards"
   },
   {
    "id": "0084a1",
@@ -4415,37 +4415,37 @@
    "id": "008771",
    "kind": "desc",
    "jp": "【魂・コ】味方に慈悲の光を浴びせて体力回復",
-   "en": "Manual: Merciful light[n]restores ally HP"
+   "en": "Manual Tamagami: Merciful light[n]restores ally HP"
   },
   {
    "id": "00879c",
    "kind": "desc",
    "jp": "【魂・自】敵味方問わず慈悲の光で体力回復",
-   "en": "Automatic: Merciful light[n]restores both sides' HP"
+   "en": "Automatic Tamagami: Merciful[n]light restores HP to all"
   },
   {
    "id": "0087c5",
    "kind": "desc",
    "jp": "【魂・コ】味方に慈悲の光を浴びせて体力回復",
-   "en": "Manual: Merciful light[n]restores ally HP"
+   "en": "Manual Tamagami: Merciful light[n]restores ally HP"
   },
   {
    "id": "0087f0",
    "kind": "desc",
    "jp": "【魂・自】敵味方問わず慈悲の光で体力回復",
-   "en": "Automatic: Merciful light[n]restores both sides' HP"
+   "en": "Automatic Tamagami: Merciful[n]light restores HP to all"
   },
   {
    "id": "008819",
    "kind": "desc",
    "jp": "【魂・コ】堕天使の息吹が敵に毒素を見舞う",
-   "en": "Manual: A fallen angel's[n]breath poisons foes"
+   "en": "Manual Tamagami: A fallen[n]angel's breath poisons foes"
   },
   {
    "id": "008842",
    "kind": "desc",
    "jp": "【魂・自】堕天使の息吹が敵味方に毒素を見舞う",
-   "en": "Automatic: A fallen angel's[n]breath poisons both sides"
+   "en": "Automatic Tamagami: Fallen[n]angel's breath poisons all"
   },
   {
    "id": "00886f",
@@ -4577,37 +4577,37 @@
    "id": "008bdc",
    "kind": "desc",
    "jp": "【魂・コ】荒れ狂う狼の木気の牙が敵を襲う",
-   "en": "Manual: A raging wolf's[n]wood aura fangs rend foes"
+   "en": "Manual Tamagami: Raging wolf's[n]wood fangs rend foes"
   },
   {
    "id": "008c05",
    "kind": "desc",
    "jp": "【魂・自】荒れ狂う狼の木気の牙が敵味方を襲う",
-   "en": "Automatic: Raging wolf's[n]wood fangs rend all"
+   "en": "Automatic Tamagami: Raging[n]wolf's wood fangs rend all"
   },
   {
    "id": "008c32",
    "kind": "desc",
    "jp": "【魂・コ】魔狼の力により味方の全能力向上",
-   "en": "Manual: Demon Wolf's[n]power raises all ally stats"
+   "en": "Manual Tamagami: Demon Wolf's[n]power raises all ally stats"
   },
   {
    "id": "008c5b",
    "kind": "desc",
    "jp": "【魂・自】魔狼の力により敵味方の全能力向上",
-   "en": "Automatic: Demon Wolf[n]raises both sides' stats"
+   "en": "Automatic Tamagami: Demon Wolf[n]raises both sides' stats"
   },
   {
    "id": "008c86",
    "kind": "desc",
    "jp": "【魂・コ】必殺の一撃を帯びた牙が敵を襲う",
-   "en": "Manual: Fangs of certain[n]death strike foes"
+   "en": "Manual Tamagami: Fangs of[n]certain death strike foes"
   },
   {
    "id": "008caf",
    "kind": "desc",
    "jp": "【魂・自】必殺の一撃を帯びた牙が敵味方を襲う",
-   "en": "Automatic: Certain-death[n]fangs strike both sides"
+   "en": "Automatic Tamagami: Deadly[n]fangs strike both sides"
   },
   {
    "id": "008cdc",
@@ -4739,37 +4739,37 @@
    "id": "009005",
    "kind": "desc",
    "jp": "【魂・コ】周囲の味方の験力を回復する",
-   "en": "Manual: Restores the gen[n]of nearby allies"
+   "en": "Manual Tamagami: Restores the[n]gen of nearby allies"
   },
   {
    "id": "00902a",
    "kind": "desc",
    "jp": "【魂・自】周囲の敵味方の験力を回復する",
-   "en": "Automatic: Restores gen to[n]both sides nearby"
+   "en": "Automatic Tamagami: Restores[n]gen to both sides nearby"
   },
   {
    "id": "009051",
    "kind": "desc",
    "jp": "【魂・コ】水の力が味方の攻撃力を上げる",
-   "en": "Manual: The power of[n]water raises ally Attack"
+   "en": "Manual Tamagami: The power of[n]water raises ally Attack"
   },
   {
    "id": "009078",
    "kind": "desc",
    "jp": "【魂・自】水の力が敵味方の攻撃力を上げる",
-   "en": "Automatic: Water's power[n]raises both sides' Attack"
+   "en": "Automatic Tamagami: Water raises[n]both sides' Attack"
   },
   {
    "id": "0090a1",
    "kind": "desc",
    "jp": "【魂・コ】呪印を秘めた水が敵の技封印",
-   "en": "Manual: Curse-marked[n]water seals enemy skills"
+   "en": "Manual Tamagami: Curse-marked[n]water seals enemy skills"
   },
   {
    "id": "0090c6",
    "kind": "desc",
    "jp": "【魂・自】呪印を秘めた水が敵味方の技封印",
-   "en": "Automatic: Cursed water[n]seals both sides' skills"
+   "en": "Automatic Tamagami: Cursed[n]water seals all skills"
   },
   {
    "id": "0090ef",
@@ -4901,37 +4901,37 @@
    "id": "009460",
    "kind": "desc",
    "jp": "【魂・コ】水獣が敵を眠りへと誘う攻撃",
-   "en": "Manual: The water beast[n]lures foes to sleep"
+   "en": "Manual Tamagami: The water[n]beast lures foes to sleep"
   },
   {
    "id": "009485",
    "kind": "desc",
    "jp": "【魂・自】水獣が敵味方を眠りへと誘う攻撃",
-   "en": "Automatic: Water beast[n]lures both sides to sleep"
+   "en": "Automatic Tamagami: Water beast[n]lures both sides to sleep"
   },
   {
    "id": "0094ae",
    "kind": "desc",
    "jp": "【魂・コ】咆哮が味方の感応力を上げる",
-   "en": "Manual: A roar raises[n]ally Sense"
+   "en": "Manual Tamagami: A roar raises[n]ally Sense"
   },
   {
    "id": "0094d3",
    "kind": "desc",
    "jp": "【魂・自】咆哮が敵味方の感応力を上げる",
-   "en": "Automatic: A roar raises[n]both sides' Sense"
+   "en": "Automatic Tamagami: A roar[n]raises both sides' Sense"
   },
   {
    "id": "0094fa",
    "kind": "desc",
    "jp": "【魂・コ】水獣が敵を眠りへと誘う攻撃",
-   "en": "Manual: The water beast[n]lures foes to sleep"
+   "en": "Manual Tamagami: The water[n]beast lures foes to sleep"
   },
   {
    "id": "00951f",
    "kind": "desc",
    "jp": "【魂・自】水獣が敵味方を眠りへと誘う攻撃",
-   "en": "Automatic: Water beast[n]lures both sides to sleep"
+   "en": "Automatic Tamagami: Water beast[n]lures both sides to sleep"
   },
   {
    "id": "009548",
@@ -5063,13 +5063,13 @@
    "id": "009803",
    "kind": "desc",
    "jp": "【魂・コ】神雷を浴びた敵に麻痺効果を与える",
-   "en": "Manual: Divine lightning[n]paralyzes the foes it hits"
+   "en": "Manual Tamagami: Divine[n]lightning paralyzes foes"
   },
   {
    "id": "00982e",
    "kind": "desc",
    "jp": "【魂・自】雷神の加護で次ターンより２回行動可",
-   "en": "Automatic: Thunder god:[n]act twice from next turn"
+   "en": "Automatic Tamagami: Thunder[n]god: 2 acts from next turn"
   },
   {
    "id": "00985f",
@@ -5255,7 +5255,7 @@
    "id": "009ba1",
    "kind": "desc",
    "jp": "【武器・中】刀身の横に梵字が刻まれた大薙刀",
-   "en": "Weapon/Mid: Great[n]naginata, Sanskrit on side"
+   "en": "Weapon/Mid: Naginata,[n]Sanskrit-carved blade"
   },
   {
    "id": "009bcc",
@@ -5363,37 +5363,37 @@
    "id": "009e53",
    "kind": "desc",
    "jp": "【魂・コ】秘蝶の息吹が味方の体力を回復",
-   "en": "Manual: Secret Butterfly's[n]breath restores ally HP"
+   "en": "Manual Tamagami: Secret[n]Butterfly restores ally HP"
   },
   {
    "id": "009e7a",
    "kind": "desc",
    "jp": "【魂・自】秘蝶の息吹が敵味方の体力を回復",
-   "en": "Automatic: Secret[n]Butterfly's breath heals all"
+   "en": "Automatic Tamagami: Secret[n]Butterfly's breath heals all"
   },
   {
    "id": "009ea3",
    "kind": "desc",
    "jp": "【魂・コ】範囲内の味方が完全防御となる",
-   "en": "Manual: Gives allies in[n]range a full guard"
+   "en": "Manual Tamagami: Gives allies in[n]range a full guard"
   },
   {
    "id": "009eca",
    "kind": "desc",
    "jp": "【魂・自】範囲内の敵味方が完全防御となる",
-   "en": "Automatic: Gives both[n]sides in range a full guard"
+   "en": "Automatic Tamagami: Gives both[n]sides in range a full guard"
   },
   {
    "id": "009ef3",
    "kind": "desc",
    "jp": "【魂・コ】秘蝶の粉で敵の防御力を低下",
-   "en": "Manual: Secret Butterfly's[n]dust lowers enemy Defense"
+   "en": "Manual Tamagami: Secret[n]Butterfly saps foe Defense"
   },
   {
    "id": "009f18",
    "kind": "desc",
    "jp": "【魂・自】秘蝶の粉で敵味方の防御力を低下",
-   "en": "Automatic: Secret[n]Butterfly saps all Defense"
+   "en": "Automatic Tamagami: Secret[n]Butterfly saps all Defense"
   },
   {
    "id": "009f41",
@@ -5411,7 +5411,7 @@
    "id": "009f97",
    "kind": "desc",
    "jp": "【武器・近】鍔に火龍の紋様が刻まれている直刀",
-   "en": "Weapon/Near: Sword with[n]a fire dragon on its guard"
+   "en": "Weapon/Near: Sword, fire[n]dragon carved on guard"
   },
   {
    "id": "009fc4",
@@ -5525,37 +5525,37 @@
    "id": "00a256",
    "kind": "desc",
    "jp": "【魂・コ】古狸の幻術で敵を混乱へ誘う",
-   "en": "Manual: Old Tanuki's[n]illusion confuses foes"
+   "en": "Manual Tamagami: Old Tanuki's[n]illusion confuses foes"
   },
   {
    "id": "00a27b",
    "kind": "desc",
    "jp": "【魂・自】古狸の幻術で敵味方を混乱へ誘う",
-   "en": "Automatic: Old Tanuki's[n]magic confuses both sides"
+   "en": "Automatic Tamagami: Old Tanuki's[n]magic confuses both sides"
   },
   {
    "id": "00a2a4",
    "kind": "desc",
    "jp": "【魂・コ】古狸の強化術で敵を鬼人化する",
-   "en": "Manual: Old Tanuki boosts[n]foes into Oni Form"
+   "en": "Manual Tamagami: Old Tanuki[n]boosts foes into Oni Form"
   },
   {
    "id": "00a2cb",
    "kind": "desc",
    "jp": "【魂・自】古狸の強化術で敵味方を鬼人化する",
-   "en": "Automatic: Old Tanuki's[n]boost puts all in Oni Form"
+   "en": "Automatic Tamagami: Old Tanuki's[n]boost puts all in Oni Form"
   },
   {
    "id": "00a2f6",
    "kind": "desc",
    "jp": "【魂・コ】古狸の幻術で敵を混乱へ誘う",
-   "en": "Manual: Old Tanuki's[n]illusion confuses foes"
+   "en": "Manual Tamagami: Old Tanuki's[n]illusion confuses foes"
   },
   {
    "id": "00a31b",
    "kind": "desc",
    "jp": "【魂・自】古狸の幻術で敵味方を混乱へ誘う",
-   "en": "Automatic: Old Tanuki's[n]magic confuses both sides"
+   "en": "Automatic Tamagami: Old Tanuki's[n]magic confuses both sides"
   },
   {
    "id": "00a344",
@@ -5579,7 +5579,7 @@
    "id": "00a39d",
    "kind": "desc",
    "jp": "【武器・近】上品な刃文を持つ刀身３尺の大太刀",
-   "en": "Weapon/Near: Three-foot[n]oodachi, fine temper line"
+   "en": "Weapon/Near: Oodachi:[n]3-foot blade, fine temper"
   },
   {
    "id": "00a3ca",
@@ -5687,37 +5687,37 @@
    "id": "00a65b",
    "kind": "desc",
    "jp": "【魂・コ】妖兎の金術で敵の瞬発力低下",
-   "en": "Manual: Spirit Hare metal[n]art lowers enemy Speed"
+   "en": "Manual Tamagami: Spirit Hare[n]metal art lowers foe Speed"
   },
   {
    "id": "00a680",
    "kind": "desc",
    "jp": "【魂・自】妖兎の金術で敵味方の瞬発力低下",
-   "en": "Automatic: Spirit Hare's[n]metal art lowers all Speed"
+   "en": "Automatic Tamagami: Spirit Hare's[n]metal art lowers all Speed"
   },
   {
    "id": "00a6a9",
    "kind": "desc",
    "jp": "【魂・コ】妖兎の金術で味方の瞬発力強化",
-   "en": "Manual: Spirit Hare metal[n]art raises ally Speed"
+   "en": "Manual Tamagami: Spirit Hare[n]metal art raises ally Speed"
   },
   {
    "id": "00a6d0",
    "kind": "desc",
    "jp": "【魂・自】妖兎の金術で敵味方の瞬発力強化",
-   "en": "Automatic: Spirit Hare's[n]metal art raises all Speed"
+   "en": "Automatic Tamagami: Spirit Hare's[n]metal art raises all Speed"
   },
   {
    "id": "00a6f9",
    "kind": "desc",
    "jp": "【魂・コ】強烈な金気で敵を麻痺させる",
-   "en": "Manual: Fierce metal aura[n]paralyzes foes"
+   "en": "Manual Tamagami: Fierce metal[n]aura paralyzes foes"
   },
   {
    "id": "00a71e",
    "kind": "desc",
    "jp": "【魂・自】強烈な金気で敵味方を麻痺させる",
-   "en": "Automatic: Fierce metal[n]aura paralyzes both sides"
+   "en": "Automatic Tamagami: Fierce metal[n]aura paralyzes both sides"
   },
   {
    "id": "00a747",
@@ -5849,13 +5849,13 @@
    "id": "00aa1c",
    "kind": "desc",
    "jp": "【魂・コ】魔狼の邪眼が敵を死へと導く",
-   "en": "Manual: Demon Wolf's evil[n]eye leads foes to death"
+   "en": "Manual Tamagami: Demon Wolf's[n]evil eye leads foes to death"
   },
   {
    "id": "00aa41",
    "kind": "desc",
    "jp": "【魂・自】魔狼の邪眼が敵味方を眠りへと誘う",
-   "en": "Automatic: Demon Wolf's[n]evil eye lulls all to sleep"
+   "en": "Automatic Tamagami: Demon[n]Wolf's evil eye lulls all"
   },
   {
    "id": "00aa6c",
@@ -6011,13 +6011,13 @@
    "id": "00ad43",
    "kind": "desc",
    "jp": "【魂・コ】賢梟の博識により験力回復",
-   "en": "Manual: Wise Owl's[n]learning restores gen"
+   "en": "Manual Tamagami: Wise Owl's[n]learning restores gen"
   },
   {
    "id": "00ad66",
    "kind": "desc",
    "jp": "【魂・自】賢梟の羽音が敵の技を封印する",
-   "en": "Automatic: Wise Owl's[n]wings seal enemy skills"
+   "en": "Automatic Tamagami: Wise Owl's[n]wings seal enemy skills"
   },
   {
    "id": "00ad8d",
@@ -6173,13 +6173,13 @@
    "id": "00b068",
    "kind": "desc",
    "jp": "【魂・コ】神犬の雄叫びが全能力を向上させる",
-   "en": "Manual: Divine Hound's[n]howl raises all stats"
+   "en": "Manual Tamagami: Divine Hound[n]howl raises all stats"
   },
   {
    "id": "00b093",
    "kind": "desc",
    "jp": "【魂・自】神犬の牙が数多の敵を噛み殺す",
-   "en": "Automatic: Divine Hound's[n]fangs kill many a foe"
+   "en": "Automatic Tamagami: Divine[n]Hound fangs kill many foes"
   },
   {
    "id": "00b0ba",
@@ -6959,7 +6959,7 @@
    "id": "00c60c",
    "kind": "desc",
    "jp": "【水・遠／複】常闇の手が毒の沼へと人を導く",
-   "en": "Water/Far/Area: Endless[n]dark leads to poison bog"
+   "en": "Water/Far/Area: Dark[n]hand lures foes to poison"
   },
   {
    "id": "00c637",

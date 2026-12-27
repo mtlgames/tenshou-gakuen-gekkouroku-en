@@ -101,7 +101,7 @@
    "id": "000363",
    "kind": "dlg",
    "jp": "選択している技の詳細を表しています[n]効：効力／攻撃、回復等　験：消費験力[n]",
-   "en": "Shows the details of the selected skill. Pow:[n]power (attack, healing, etc.) Gen: gen[n]power used[n]"
+   "en": "Shows the details of the selected skill.[n]Pow: power (attack, healing, etc.)[n]Gen: gen power used[n]"
   },
   {
    "id": "0003b8",

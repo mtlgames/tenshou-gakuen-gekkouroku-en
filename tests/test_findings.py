@@ -47,15 +47,22 @@ def test_a_report_that_cannot_be_read_is_an_error():
     assert findings.unreadable("### Important\n- `s0406c:000057d`: a digit too many", {"s0406c:00057d": {}})
 
 
-def test_a_changed_line_with_two_findings_still_needs_its_row(monkeypatch, tmp_path):
-    """The prose of 00a131 changed, but not the label that the second finding was about."""
+def test_a_changed_line_is_not_settled_by_the_change(monkeypatch, tmp_path):
+    """"HP" became "all HP" in 00cf8b for another reason; the finding was about "HP"."""
     folder = tmp_path / "review"
     folder.mkdir()
-    (folder / "b1.md").write_text("### Important\n- `exe:0000aa`: the prose\n- `exe:0000aa`: the label\n- `exe:0000ab`: once\n", encoding="utf-8")
-    (folder / "b1.pairs.hashes").write_text("exe:0000aa\told\nexe:0000ab\told\n", encoding="utf-8")
+    (folder / "b1.md").write_text("### Important\n- `exe:0000aa`: HP is an abbreviation\n### Minor\n- `exe:0000ab`: stiff\n", encoding="utf-8")
+    old = batches.digest("Restores 25% of HP")
+    (folder / "b1.pairs.hashes").write_text(f"exe:0000aa\t{old}\nexe:0000ab\t{old}\n", encoding="utf-8")
     monkeypatch.setattr(batches, "TL", tmp_path)
+    monkeypatch.setattr(findings, "SETTLED", tmp_path / "settled.tsv")
     monkeypatch.setattr(findings, "reasons", dict)
-    entries = {"exe:0000aa": {"en": "new"}, "exe:0000ab": {"en": "new"}}
-    assert findings.unsettled(entries) == [("important", "exe:0000aa", "b1.md:2"), ("important", "exe:0000aa", "b1.md:3")]
-    monkeypatch.setattr(findings, "reasons", lambda: {("important", "exe:0000aa"): "both answered"})
+    entries = {i: {"en": "Restores 25% of all HP"} for i in ("exe:0000aa", "exe:0000ab")}
+    still = [("important", "exe:0000aa", "b1.md:2")]
+    assert findings.unsettled(entries) == still
+    findings.SETTLED.write_text(f"id\tdigest\twhy\nexe:0000aa\t{batches.digest('Restores 25% of all HP')}\tanswered\n", encoding="utf-8")
+    assert findings.unsettled(entries) == []
+    entries["exe:0000aa"] = {"en": "Restores 25% of the HP"}    # changed after the second look
+    assert findings.unsettled(entries) == still
+    monkeypatch.setattr(findings, "reasons", lambda: {("important", "exe:0000aa"): "HP is the label on the bars"})
     assert findings.unsettled(entries) == []

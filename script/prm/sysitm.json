@@ -251,7 +251,7 @@
    "id": "0024ff",
    "kind": "item",
    "jp": "秘節棍・羅刹改",
-   "en": "Refined Rakshasa Cue"
+   "en": "Refined Rakshasa Staff"
   },
   {
    "id": "00250e",
@@ -293,7 +293,7 @@
    "id": "002538",
    "kind": "item",
    "jp": "緋龍の直刀",
-   "en": "Scarlet Dragon Sword"
+   "en": "Scarlet Dragon Chokuto"
   },
   {
    "id": "002543",
@@ -1499,7 +1499,7 @@
    "id": "002dee",
    "kind": "desc",
    "jp": "霊威が宿る神霊の依りつかれる杖　主人公用",
-   "en": "Mystic staff that hosts a[n]divine spirit. For the hero"
+   "en": "Spirit-powered staff, host[n]to a deity. For the hero"
   },
   {
    "id": "002e17",
@@ -1583,7 +1583,7 @@
    "id": "003020",
    "kind": "desc",
    "jp": "生死を司る神の力が込められた魔弾　館脇用",
-   "en": "Magic bullet of the life and[n]death god. For Tatewaki"
+   "en": "Bullet with life and death[n]god's magic. For Tatewaki"
   },
   {
    "id": "003049",
@@ -1643,7 +1643,7 @@
    "id": "003184",
    "kind": "desc",
    "jp": "十ニ代目兼定が鍛えた二つ胴の大業物　剣持用",
-   "en": "Kanesada XII's two-body[n]cutter. For Kenmochi"
+   "en": "Kanesada XII blade, cuts[n]two torsos. For Kenmochi"
   },
   {
    "id": "0031af",
@@ -1787,7 +1787,7 @@
    "id": "003538",
    "kind": "desc",
    "jp": "上品な刃文を持つ刀身３尺の大太刀　水間谷用",
-   "en": "Three-foot oodachi, fine[n]temper line. For Mimatani"
+   "en": "Oodachi: 3-foot blade, fine[n]temper line. For Mimatani"
   },
   {
    "id": "003563",
@@ -2849,7 +2849,7 @@
    "id": "004f74",
    "kind": "desc",
    "jp": "部隊長の指揮範囲を広げる扇　対象：単体",
-   "en": "Fan that extends a leader's[n]reach. Target: one"
+   "en": "Fan widening a leader's[n]command. Target: one"
   },
   {
    "id": "004f9b",

@@ -551,7 +551,11 @@ wrap_to:                        ; the same, a1 = width. Changes t0-t7.
 @@two:
     lbu     t1, 1(a0)
     beqz    t1, @@done
-    addiu   t5, t5, 24
+    move    t6, ra
+    jal     narrow_advance
+    addiu   v0, zero, 24
+    move    ra, t6
+    addu    t5, t5, v0
     addiu   a0, a0, 1
 @@add:
     slt     t1, a1, t5

@@ -78,7 +78,7 @@
   "tamagami07": {
     "still": 84,
     "plate": {
-      "base": 39, "from": 32, "full": 40, "flash": 56, "at": [320, 340],
+      "base": 39, "from": 31, "full": 40, "flash": 56, "at": [320, 340],
       "holes": [{"box": [0, 300, 150, 148]}],
       "layers": [{"at": 45, "box": [0, 300, 150, 148]}]
     },

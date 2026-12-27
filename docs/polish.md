@@ -260,7 +260,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `omake/term_01:002022`: kept “Book of Hieroglyphic Figures A practical alchemy book, published anonymously in the late 18th century by an alchemist from western France. Its many allegorical pictures make complex methods easy to understand.”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
 - [x] `omake/term_01:00210a`: reworded, was “Senkawa Shuuko[n][n]A ninjutsu manual compiled in the late 17th century by the founder of Mamiya-style ninjutsu. Historians whisper that it may be a plagiarism of the Iga ninja manual 'Bansenshuukai'.”, now “Senkawa Shuuko A ninjutsu manual compiled in the late 17th century by the founder of Mamiya-style ninjutsu. Its title means 'A Thousand Rivers Fill a Lake'. Historians whisper that it was plagiarized from the Iga manual 'Bansenshuukai', 'Ten Thousand Rivers Fill the Sea'.”
 - [x] `omake/term_01:0025af`: kept “Sure-Kill Second: A Hundred Beheadings in Edo[n][n]The first film version of 'Sure-Kill Second'. To fit 100 beheadings into a running time of 110 minutes, there is a beheading scene about once a minute.”: Fixed: the heading stands on its own line, with an empty line after it
-- [x] `omake/term_01:0026a5`: kept “Sure-Kill Second: The Second Blooms in the Northern Land[n][n]The latest 'Sure-Kill Second'. It was an ambitious work with elements of romance. The fans say that no one can watch the last scene, in which he beheads his lover, without tears.”: Fixed: the heading stands on its own line, with an empty line after it
+- [x] `omake/term_01:0026a5`: kept “Sure-Kill Second: The Second Blooms in the Northland[n][n]The latest 'Sure-Kill Second'. It was an ambitious work with elements of romance. The fans say that no one can watch the last scene, in which he beheads his lover, without tears.”: Fixed: the heading stands on its own line, with an empty line after it
 - [x] `omake/term_02:000565`: reworded, was “Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. Former headmaster of Tsukuyomi Academy. He schemed up the Neo Genome Project with the ambition of becoming king of the True Century, but Asuka Inami and his friends put an end to it.”, now “Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. Former headmaster of Tsukuyomi Academy. He plotted the Neo Genome Project with the ambition of becoming king of the True Century, but Asuka Inami and his friends put an end to it.”
 - [x] `omake/term_02:0009c7`: kept “Okutsu Lane[n][n]Tenshou Village's main street. It is lined with all kinds of shops, and Ajisai stands here, too.”: The reviewer confirms the text follows the glossary
 - [x] `omake/term_02:000c97`: reworded, was “Mt. Souyou[n][n]The mountain climbed in the orienteering at the summer camp.”, now “Mt. Souyou[n][n]The mountain the students climbed when they went orienteering at the summer camp.”
@@ -399,15 +399,15 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `prm/sysskl:00861e`: reworded, was “Water/Mid/One: Cures ally status ailments”, now “Water/Mid/One: Cures an ally's status ailments”
 - [x] `prm/sysskl:008969`: reworded, was “None/Mid/Area: Jaw uppercut lowers all stats”, now “None/Mid/Area: Uppercut to the jaw lowers all stats”
 - [x] `prm/sysskl:0089c3`: reworded, was “Wood/Mid/Area: Jaw uppercut lowers all stats”, now “Wood/Mid/Area: Uppercut to the jaw lowers all stats”
-- [x] `prm/sysskl:008bdc`: reworded, was “Manual: Raging wolf's wood aura fangs rend foes”, now “Manual: A raging wolf's wood aura fangs rend foes”
-- [x] `prm/sysskl:008c05`: reworded, was “Auto: Raging wolf's wood aura fangs rend both sides”, now “Automatic: Raging wolf's wood fangs rend all”
+- [x] `prm/sysskl:008bdc`: reworded, was “Manual: Raging wolf's wood aura fangs rend foes”, now “Manual Tamagami: Raging wolf's wood fangs rend foes”
+- [x] `prm/sysskl:008c05`: reworded, was “Auto: Raging wolf's wood aura fangs rend both sides”, now “Automatic Tamagami: Raging wolf's wood fangs rend all”
 - [x] `prm/sysskl:008d86`: reworded, was “Water/Mid/One: Tones of water aura restore HP”, now “Water/Mid/One: Watery tones restore HP”
 - [x] `prm/sysskl:008db1`: reworded, was “Water/Far/One: Tones of water aura restore HP”, now “Water/Far/One: Watery tones restore HP”
 - [x] `prm/sysskl:008f0f`: reworded, was “Water/Mid/One: Special bell that lures to sleep”, now “Water/Mid/One: Special bell lulls the foe to sleep”
 - [x] `prm/sysskl:008f84`: reworded, was “Water/Near/One: Slams down tones of water aura”, now “Water/Near/One: Strikes with tones of water aura”
 - [x] `prm/sysskl:008faf`: reworded, was “Wood/Near/One: Slams down tones of wood aura”, now “Wood/Near/One: Strikes with tones of wood aura”
 - [x] `prm/sysskl:008fda`: reworded, was “Fire/Near/One: Slams down tones of fire aura”, now “Fire/Near/One: Strikes with tones of fire aura”
-- [x] `prm/sysskl:00902a`: reworded, was “Auto: Restores the gen of both sides nearby”, now “Automatic: Restores gen to both sides nearby”
+- [x] `prm/sysskl:00902a`: reworded, was “Auto: Restores the gen of both sides nearby”, now “Automatic Tamagami: Restores gen to both sides nearby”
 - [x] `prm/sysskl:00925c`: reworded, was “Water/Far/Area: Rains countless arrows in range”, now “Water/Far/Area: Rains countless arrows down”
 - [x] `prm/sysskl:009617`: reworded, was “None/Mid/Area: The balls shot fly about wildly”, now “None/Mid/Area: Balls fly wildly in every direction”
 - [x] `prm/sysskl:00963e`: reworded, was “Metal/Far/Area: The balls shot fly about wildly”, now “Metal/Far/Area: Balls fly wildly in every direction”
@@ -429,11 +429,11 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `prm/sysskl:00a5e6`: reworded, was “Metal/Mid/Area: Ganryuu thrust that advances”, now “Metal/Mid/Area: Advancing Ganryuu thrust”
 - [x] `prm/sysskl:00a60d`: reworded, was “Water/Mid/Area: Ganryuu thrust that advances”, now “Water/Mid/Area: Advancing Ganryuu thrust”
 - [x] `prm/sysskl:00a634`: reworded, was “Wood/Mid/Area: Ganryuu thrust that advances”, now “Wood/Mid/Area: Advancing Ganryuu thrust”
-- [x] `prm/sysskl:00a65b`: reworded, was “Manual: Spirit hare metal art lowers enemy Speed”, now “Manual: Spirit Hare metal art lowers enemy Speed”
-- [x] `prm/sysskl:00a680`: reworded, was “Auto: Spirit hare metal art lowers both sides' Speed”, now “Automatic: Spirit Hare's metal art lowers all Speed”
-- [x] `prm/sysskl:00a6a9`: reworded, was “Manual: Spirit hare metal art raises ally Speed”, now “Manual: Spirit Hare metal art raises ally Speed”
-- [x] `prm/sysskl:00a6d0`: reworded, was “Auto: Spirit hare metal art raises both sides' Speed”, now “Automatic: Spirit Hare's metal art raises all Speed”
-- [x] `prm/sysskl:00ad66`: reworded, was “Auto: Wise owl wingbeats seal enemy skills”, now “Automatic: Wise Owl's wings seal enemy skills”
+- [x] `prm/sysskl:00a65b`: reworded, was “Manual: Spirit hare metal art lowers enemy Speed”, now “Manual Tamagami: Spirit Hare metal art lowers foe Speed”
+- [x] `prm/sysskl:00a680`: reworded, was “Auto: Spirit hare metal art lowers both sides' Speed”, now “Automatic Tamagami: Spirit Hare's metal art lowers all Speed”
+- [x] `prm/sysskl:00a6a9`: reworded, was “Manual: Spirit hare metal art raises ally Speed”, now “Manual Tamagami: Spirit Hare metal art raises ally Speed”
+- [x] `prm/sysskl:00a6d0`: reworded, was “Auto: Spirit hare metal art raises both sides' Speed”, now “Automatic Tamagami: Spirit Hare's metal art raises all Speed”
+- [x] `prm/sysskl:00ad66`: reworded, was “Auto: Wise owl wingbeats seal enemy skills”, now “Automatic Tamagami: Wise Owl's wings seal enemy skills”
 - [x] `prm/sysskl:00adef`: reworded, was “Wood/Mid/One: Swift cut that dashes past the foe”, now “Wood/Mid/One: Swift cut in a dash past the foe”
 - [x] `prm/sysskl:00b1d9`: reworded, was “Wood/Mid/One: Showers foes with wood aura”, now “Wood/Mid/One: Showers the foe with wood aura”
 - [x] `prm/sysskl:00b227`: reworded, was “Water/Mid/One: Showers foes with water aura”, now “Water/Mid/One: Showers the foe with water aura”
@@ -1842,7 +1842,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `s1819:00056c`: reworded, was “What nonsense are you two talking? Now come along, we're going!”, now “What are you two playing at? Now come along, we're going!”
 - [x] `s1819:00069a`: reworded, was “Um, wait, why are you holding my arm...?”, now “Um, wait, why are you holding my hand...?”
 - [x] `s1820:00006d`: reworded, was “From the first of the films, "Sure-Kill Second: A Hundred Beheadings in Edo,"”, now “From the first of the films, 'Sure-Kill Second: A Hundred Beheadings in Edo,'”
-- [x] `s1820:0000b2`: reworded, was “to the very last, "Sure-Kill Second: The Second Blooms in the Northern Land,"”, now “to the very last, 'Sure-Kill Second: The Second Blooms in the Northern Land,'”
+- [x] `s1820:0000b2`: reworded, was “to the very last, "Sure-Kill Second: The Second Blooms in the Northern Land,"”, now “to the very last, 'Sure-Kill Second: The Second Blooms in the Northland,'”
 - [x] `s1820:0002a6`: reworded, was “Ohh.......”, now “Ohh...”
 - [x] `s1820:00041e`: reworded, was “let us enjoy a dream come true: twenty straight hours of "Sure-Kill Second."”, now “let us enjoy a dream come true: twenty straight hours of 'Sure-Kill Second.'”
 - [x] `s1820:0004c4`: reworded, was “Pray let me see that smile to your heart's content.”, now “Pray let me see that smile to my heart's content.”

@@ -179,7 +179,7 @@ def has_term(jp, term):
 
 def glossary():
     """[(JP forms, EN forms, avoid forms)] from glossary.md's | JP | EN | max | notes | Avoid | tables. An EN cell that
-    ends in "*" is for the translators' list only: not enforced."""
+    ends in "*" is enforced only where the line is nothing but the term (a skill's name, not the word in dialogue)."""
     rows = []
     for line in GLOSSARY.read_text(encoding="utf-8").splitlines() if GLOSSARY.exists() else []:
         cells = [c.strip() for c in line.strip().strip("|").split("|")]
@@ -225,7 +225,8 @@ def problems(u, en, terms):
     jp_text, en_text = TOKEN.sub("", jp), bare(en).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_text, j) for j in jps)
-        if hit and not ens[0].endswith("*") and not any(e.lower() in en_text for e in ens):
+        whole = jp_text.strip() in jps
+        if hit and (whole or not ens[0].endswith("*")) and not any(e.rstrip("*").lower() in en_text for e in ens):
             out.append(f"glossary: {jps[0]} -> {' / '.join(ens)}")
         if hit:
             out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", bare(en))]

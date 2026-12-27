@@ -105,7 +105,7 @@ is advice the check tool doesn't enforce.
 | 夏子 | Natsuko | | | |
 | 菊宮 | Kikumiya | | F, shopkeeper | |
 | 大津 | Ootsu | | M, old, Village Chief | |
-| 森 | Mori* | | M, former headmaster of Tsukuyomi (also the word "forest") | |
+| 森 | Mori* / Forest | | M, former headmaster of Tsukuyomi (also the word "forest") | |
 | 法眼 | Hougen | | M, Demon King | Hogen |
 | シズナ | Shizuna | | F, the sleeping pillar under Tenshou | |
 | アル | Al* | | the dog | Aru |
@@ -233,7 +233,7 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | ヒメさま | Hime-sama | | | |
 | 第１話 | Episode 1 | | every 第N話 "Episode N", 次の話 "next episode" | Chapter |
 | 学院内・昼 | Campus - Day* | | chapter plates (18 letters): 学院内 "Campus", 学院外 "Town", 天照郷 "Tenshou"; 昼 "Day", 夕 "Evening", 夜 "Night", 朝 "Morning" | |
-| 部室 | clubroom* | | plate "Film Club Room", "Club Room" | |
+| 部室 | clubroom* / Club Room | | plate "Film Club Room", "Club Room" | |
 | 寮長 | dorm manager* | | | |
 | 合宿 | training camp* | | | |
 | 学年主任 | head of the year* | | Mizumori: "head of our year" | |
@@ -271,7 +271,7 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | パン食い競争 | bread-eating race* | | | |
 | パン食いマスター | Bread-Eating Master | | キング "Bread-Eating King" | |
 | ダブルブレッドキャッチ | Double Bread Catch | | 秘技 "secret art" | |
-| 必殺介錯人 | Sure-Kill Second | | TV period drama: a "second" beheads the one who commits seppuku. 大江戸百介錯 "A Hundred Beheadings in Edo", 北の大地に咲く介錯 "The Second Blooms in the Northern Land" | |
+| 必殺介錯人 | Sure-Kill Second | | TV period drama: a "second" beheads the one who commits seppuku. 大江戸百介錯 "A Hundred Beheadings in Edo", 北の大地に咲く介錯 "The Second Blooms in the Northland" | |
 | 少林フーリガン | Shaolin Hooligan | | film | |
 | 愛と沈黙の断崖 | Cliffs of Love and Silence | | film | |
 | 聖なる闇にささやくものの侵入 | Invasion of the Whisperer in Holy Darkness | | Date's film | |
@@ -309,7 +309,7 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | 防護結界 | protective barrier | | | |
 | 拘束結界 | binding barrier | | | |
 | 師範代 | Assistant Master* | | | |
-| 荒神 | wild god* | | | |
+| 荒神 | wild god* / Koujin | | Koujin in skill names | |
 | 初詣 | first shrine visit* | | 初日の出 "first sunrise" | |
 | 謎の空間 | Mysterious Space* | | place plate | |
 | 洞窟 | cave* | | plates: "Cave - Rear Exit", "Cave - Depths", "Cave Entrance" | |
