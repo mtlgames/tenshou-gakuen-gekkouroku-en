@@ -7,7 +7,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] Phase 6 review of d39eeea, Minor 2 (this list named no ids): fixed, the list below names each.
 - [x] Phase 6 review of d39eeea, Minor 3 (`docs/status.md` contradicted itself): fixed, rewritten.
 
-## Minors of the batch reviews (written by `tools/findings.py polish`)
+## Minors of the batch and story reviews (written by `tools/findings.py polish`)
 
 - [x] `0801a_fake:00001a`: reworded, was “Showing the first free time.”, now “Displaying the first free-time period.”
 - [x] `0801b_fake:00001a`: reworded, was “Showing the second free time.”, now “Displaying the second free-time period.”
@@ -71,9 +71,9 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `exe:0e1f40`: reworded, was “Gained %3d training”, now “Gained %3d Training”
 - [x] `exe:0e2060`: reworded, was “Watch the event scenes you have seen so far.”, now “View the event scenes you have seen so far.”
 - [x] `exe:0e21b0`: reworded, was “Sounds”, now “SE Gallery”
-- [x] `exe:0e7268`: reworded, was “Kouwaen Garden”, now “Kouwaen”
+- [x] `exe:0e7268`: kept “Kouwaen Garden”: The first game's name for it, and one name has one spelling in both games (D9, D12)
 - [x] `exe:0e74b0`: reworded, was “End”, now “OK”
-- [x] `exe:0e7970`: reworded, was “Reward”, now “Reward Money”
+- [x] `exe:0e7970`: kept “Reward”: The first game's name for it, and one name has one spelling in both games (D9, D12)
 - [x] `file_a:000008`: reworded, was “Text of file A. Next button: go to the previous script.”, now “Text of file A. Press Next for the previous script.”
 - [x] `file_b:000008`: reworded, was “Text of file B. Next button: go to the previous script.”, now “Text of file B. Press Next for the previous script.”
 - [x] `h_adv_b_aisho:0000e6`: reworded, was “gets along well with at that point in time.”, now “gets along well with at the moment.”
@@ -227,7 +227,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `omake/person_01:00098b`: reworded, was “Rin Houshou Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Her record made her the Divine Affairs Agency's main link to the academy. Though nearly a newcomer, she holds a post, in part because she has gen power herself.”, now “Rin Houshou Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Her record made her the Divine Affairs Agency's main link to the academy. She already holds a senior post, though nearly a newcomer, in part because she has gen power herself.”
 - [x] `omake/person_01:000b90`: reworded, was “Akasaka Shrine Shrine Maiden[n][n][n][n]December 31 Capricorn / Type B”, now “Shrine Maiden of Akasaka Shrine[n][n][n][n]December 31 Capricorn / Type B”
 - [x] `omake/person_01:000d08`: reworded, was “Tsukuyomi Academy General Course Class 1-B Assistant Homeroom Teacher, SG Course Teacher July 4 Cancer / Type O”, now “Tsukuyomi Academy General Course Class 1-B Assistant Homeroom Teacher SG Course Teacher[n][n]July 4 Cancer / Type O”
-- [x] `omake/person_01:000d59`: reworded, was “Kou Mikami Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. After university he was hired by the academy as a teacher.”, now “Kou Mikami[n][n]Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. After university he was hired by the academy as a teacher.”
+- [x] `omake/person_01:000d59`: kept “Kou Mikami[n][n]Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. After university he was hired by the academy as a teacher.”: Fixed: the heading stands on its own line, with an empty line after it
 - [x] `omake/person_01:000dff`: reworded, was “The gene manipulation experiment later made his gen power run wild. Since then he avoids fighting himself and mostly works in support.”, now “The gene manipulation experiment later made his gen power run wild. Since then he refrains from fighting in person and mostly works in support.”
 - [x] `omake/person_01:000f49`: reworded, was “Yuina Shinokami[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. She fought beside Inami and the others as Councilor of Tenshoukan's Executive Committee, and after President Ayahito Kujou fell, she took up his will and fought to the end.”, now “Yuina Shinokami[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. She fought beside Inami and the others as Councilor of Tenshoukan's Executive Committee, and after President Ayahito Kujou fell, she carried on his mission and fought to the end.”
 - [x] `omake/person_01:001075`: reworded, was “But she never bent her will. She still waits in Tenshou Village for Kujou, who goes his own way, and there is no sorrow in her face.”, now “But her resolve never wavered. She still waits in Tenshou Village for Kujou, who goes his own way, and there is no sorrow in her face.”
@@ -239,7 +239,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `omake/person_01:0018fa`: reworded, was “Tenshou Village Village Chief”, now “Chief of Tenshou Village”
 - [x] `omake/person_01:001a6f`: reworded, was “Shougo Takatori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. He was President before Ayahito Kujou, who held the office in that game. In those days people spoke of 'Kujou the hard, Takatori the soft'. He has strong gen power.”, now “Shougo Takatori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. He was President before Ayahito Kujou, who held the office in that game. In those days people spoke of 'Kujou for force, Takatori for finesse'. He has strong gen power.”
 - [x] `omake/person_01:001b8f`: reworded, was “He works hard to rebuild the shizumori, who suffered badly in the battle with Ootakemaru. Now he has left Tenshou Village and acts alone. Rumor has it that he is on a secret mission to track down Ayahito Kujou.”, now “He works hard to rebuild the shizumori organization, which was badly hit in the battle with Ootakemaru. Now he has left Tenshou Village and acts alone. Rumor has it that he is on a secret mission to track down Ayahito Kujou.”
-- [x] `omake/person_01:001c68`: reworded, was “Nagi Hikawa Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Now at a biochemical research institute in America.”, now “Nagi Hikawa[n][n]Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Now at a biochemical research institute in America.”
+- [x] `omake/person_01:001c68`: kept “Nagi Hikawa[n][n]Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Now at a biochemical research institute in America.”: Fixed: the heading stands on its own line, with an empty line after it
 - [x] `omake/person_02:0003d0`: reworded, was “Indra[n][n]Divine being-type tamagami with Kyouragi as its host.”, now “Indra[n][n]Tamagami in the form of a divine being, with Kyouragi as its host.”
 - [x] `omake/person_02:000440`: reworded, was “Secret Butterfly Youki[n][n]Butterfly person-type tamagami with Nanguu as its host.”, now “Secret Butterfly Youki[n][n]Tamagami in the form of a butterfly person, with Nanguu as its host.”
 - [x] `omake/person_03:000061`: reworded, was “Byakumen[n][n]One of the two Demon Kings who revived when the Koushin Tenma Incident, the battle of the previous game, Tenshou Gakuen Gensouroku, weakened the Thirteen Linked Seals. He looks like a child, but he is cruel by nature and kills for fun. It could be said that he best shows what the Demon Kings are as gods of evil.”, now “Byakumen[n][n]In the previous game, Tenshou Gakuen Gensouroku, the Koushin Tenma Incident weakened the Thirteen Linked Seals. He is one of the two Demon Kings who revived as a result. He looks like a child, but he is cruel by nature and kills for fun. It could be said that he best shows what the Demon Kings are as gods of evil.”
@@ -259,8 +259,8 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `omake/term_01:001c45`: reworded, was “Hokushin Hagun[n][n]One of the treasures handed down by a family that split from Tenshou Village and founded Tsukuyomi. It has immense power, but is said to be a cursed sword that harms people if the heart is warped. The Himemiya kept it sealed.”, now “Hokushin Hagun One of the treasures handed down by a family that split from Tenshou Village and founded Tsukuyomi. It has immense power, but is said to be a cursed sword that harms people if its wielder's heart is warped. The Himemiya kept it sealed.”
 - [x] `omake/term_01:002022`: kept “Book of Hieroglyphic Figures A practical alchemy book, published anonymously in the late 18th century by an alchemist from western France. Its many allegorical pictures make complex methods easy to understand.”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
 - [x] `omake/term_01:00210a`: reworded, was “Senkawa Shuuko[n][n]A ninjutsu manual compiled in the late 17th century by the founder of Mamiya-style ninjutsu. Historians whisper that it may be a plagiarism of the Iga ninja manual 'Bansenshuukai'.”, now “Senkawa Shuuko A ninjutsu manual compiled in the late 17th century by the founder of Mamiya-style ninjutsu. Its title means 'A Thousand Rivers Fill a Lake'. Historians whisper that it was plagiarized from the Iga manual 'Bansenshuukai', 'Ten Thousand Rivers Fill the Sea'.”
-- [x] `omake/term_01:0025af`: reworded, was “Sure-Kill Second: A Hundred Beheadings in Edo The first film version of 'Sure-Kill Second'. To fit 100 beheadings into a running time of 110 minutes, there is a beheading scene about once a minute.”, now “Sure-Kill Second: A Hundred Beheadings in Edo[n][n]The first film version of 'Sure-Kill Second'. To fit 100 beheadings into a running time of 110 minutes, there is a beheading scene about once a minute.”
-- [x] `omake/term_01:0026a5`: reworded, was “Sure-Kill Second: The Second Blooms in the Northern Land The latest 'Sure-Kill Second'. It was an ambitious work with elements of romance. The fans say that no one can watch the last scene, in which he beheads his lover, without tears.”, now “Sure-Kill Second: The Second Blooms in the Northern Land[n][n]The latest 'Sure-Kill Second'. It was an ambitious work with elements of romance. The fans say that no one can watch the last scene, in which he beheads his lover, without tears.”
+- [x] `omake/term_01:0025af`: kept “Sure-Kill Second: A Hundred Beheadings in Edo[n][n]The first film version of 'Sure-Kill Second'. To fit 100 beheadings into a running time of 110 minutes, there is a beheading scene about once a minute.”: Fixed: the heading stands on its own line, with an empty line after it
+- [x] `omake/term_01:0026a5`: kept “Sure-Kill Second: The Second Blooms in the Northern Land[n][n]The latest 'Sure-Kill Second'. It was an ambitious work with elements of romance. The fans say that no one can watch the last scene, in which he beheads his lover, without tears.”: Fixed: the heading stands on its own line, with an empty line after it
 - [x] `omake/term_02:000565`: reworded, was “Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. Former headmaster of Tsukuyomi Academy. He schemed up the Neo Genome Project with the ambition of becoming king of the True Century, but Asuka Inami and his friends put an end to it.”, now “Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. Former headmaster of Tsukuyomi Academy. He plotted the Neo Genome Project with the ambition of becoming king of the True Century, but Asuka Inami and his friends put an end to it.”
 - [x] `omake/term_02:0009c7`: kept “Okutsu Lane[n][n]Tenshou Village's main street. It is lined with all kinds of shops, and Ajisai stands here, too.”: The reviewer confirms the text follows the glossary
 - [x] `omake/term_02:000c97`: reworded, was “Mt. Souyou[n][n]The mountain climbed in the orienteering at the summer camp.”, now “Mt. Souyou[n][n]The mountain the students climbed when they went orienteering at the summer camp.”
@@ -310,11 +310,11 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `prm/sysitm:0028cb`: reworded, was “Thrush Glass Bead”, now “White's Thrush Glass Bead”
 - [x] `prm/sysitm:00297d`: reworded, was “Scope Sight”, now “Telescopic Sight”
 - [x] `prm/sysitm:002a7f`: reworded, was “Bind Ring”, now “Binding Ring”
-- [x] `prm/sysitm:002ad5`: reworded, was “Full Elixir”, now “Full Healing Elixir”
-- [x] `prm/sysitm:002af2`: reworded, was “Full Heal Water”, now “Full Healing Water”
-- [x] `prm/sysitm:002b7a`: reworded, was “Attack Bane”, now “Attack Bane Incense”
-- [x] `prm/sysitm:002b9a`: reworded, was “Defense Bane”, now “Defense Bane Incense”
-- [x] `prm/sysitm:002baa`: reworded, was “Speed Bane”, now “Speed Bane Incense”
+- [x] `prm/sysitm:002ad5`: kept “Full Elixir”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysitm:002af2`: kept “Full Heal Water”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysitm:002b7a`: kept “Attack Bane”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysitm:002b9a`: kept “Defense Bane”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysitm:002baa`: kept “Speed Bane”: The first game's name for it, and one name has one spelling in both games (D9, D12)
 - [x] `prm/sysitm:002f01`: reworded, was “Cloth said to come from a dragon's neck. For Yuuzaki”, now “Cloth said to have bound a dragon's neck. For Yuuzaki”
 - [x] `prm/sysitm:002fcc`: reworded, was “Cruel bullet said to kill without fail. For Tatewaki”, now “Deadly bullet said to kill without fail. For Tatewaki”
 - [x] `prm/sysitm:0030f0`: reworded, was “Said to be the first playing cards. For Amakusa”, now “Said to be where playing cards began. For Amakusa”
@@ -362,7 +362,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `prm/sysskl:0065e1`: reworded, was “Secret Joint Five”, now “Secret Art: Fifth Joint”
 - [x] `prm/sysskl:0065ec`: reworded, was “Secret Joint Six”, now “Secret Art: Sixth Joint”
 - [x] `prm/sysskl:006797`: reworded, was “Still Lull”, now “Still Air”
-- [x] `prm/sysskl:006a58`: reworded, was “Clear Eye Grace”, now “Clear Eyes: Grace”
+- [x] `prm/sysskl:006a58`: kept “Clear Eye Grace”: The first game's name for it, and one name has one spelling in both games (D9, D12)
 - [x] `prm/sysskl:006aab`: reworded, was “Fathom Twin Strike”, now “1-Fathom Twin Strike”
 - [x] `prm/sysskl:006aca`: reworded, was “Fathom Twin Wall”, now “1-Fathom Twin Wall”
 - [x] `prm/sysskl:006da0`: reworded, was “Jealousy”, now “Envy”
@@ -370,13 +370,110 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `prm/sysskl:006e11`: reworded, was “Grudge Fire Wave”, now “Vengeful Fire Wave”
 - [x] `prm/sysskl:006e1f`: reworded, was “Grudge Cold Wave”, now “Vengeful Frost Wave”
 - [x] `prm/sysskl:006e2d`: reworded, was “Grudge Earth Wave”, now “Vengeful Earth Wave”
-- [x] `prm/sysskl:006ff2`: reworded, was “Full Elixir”, now “Full Healing Elixir”
-- [x] `prm/sysskl:00700f`: reworded, was “Full Heal Water”, now “Full Healing Water”
-- [x] `prm/sysskl:007097`: reworded, was “Attack Bane”, now “Attack Bane Incense”
+- [x] `prm/sysskl:006ff2`: kept “Full Elixir”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysskl:00700f`: kept “Full Heal Water”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysskl:007097`: kept “Attack Bane”: The first game's name for it, and one name has one spelling in both games (D9, D12)
 - [x] `prm/sysskl:0070a7`: reworded, was “Sense Bane”, now “Sense Bane Incense”
-- [x] `prm/sysskl:0070b7`: reworded, was “Defense Bane”, now “Defense Bane Incense”
-- [x] `prm/sysskl:0070c7`: reworded, was “Speed Bane”, now “Speed Bane Incense”
-- [x] `prm/sysskl:007735`: reworded, was “Cheering”, now “Cheer”
+- [x] `prm/sysskl:0070b7`: kept “Defense Bane”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysskl:0070c7`: kept “Speed Bane”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysskl:0072bc`: reworded, was “5-Claw Dragon Flute”, now “Five-Claw Dragon Flute”
+- [x] `prm/sysskl:0072c7`: reworded, was “Bolt Needle Play”, now “Dance of Bolt Needles”
+- [x] `prm/sysskl:0072fd`: reworded, was “Tree Calamity Feast”, now “Feast of Blighted Trees”
+- [x] `prm/sysskl:007306`: reworded, was “Heaven & Earth Gods”, now “Gods of Sky & Earth”
+- [x] `prm/sysskl:00730f`: reworded, was “Moonlit Eye Fire”, now “Moonlit Gaze of Fire”
+- [x] `prm/sysskl:007735`: kept “Cheering”: The first game's name for it, and one name has one spelling in both games (D9, D12)
+- [x] `prm/sysskl:0077a4`: reworded, was “Weapon/Near: Staff that divine spirits dwell in”, now “Weapon/Near: Staff in which divine spirits dwell”
+- [x] `prm/sysskl:0079ff`: reworded, was “Wood/Mid/Area: Art: colorful boughs strike foes”, now “Wood/Mid/Area: Colorful boughs strike foes”
+- [x] `prm/sysskl:007c00`: reworded, was “Weapon/Near: Cloth once wound on a dragon's neck”, now “Weapon/Near: Cloth that wrapped a dragon's neck”
+- [x] `prm/sysskl:007c46`: reworded, was “Fire/Mid/Area: Dance move that kicks foes up”, now “Fire/Mid/Area: Dance kick that launches foes”
+- [x] `prm/sysskl:007cc7`: reworded, was “None/Near/Area: Physical leg sweep ahead”, now “None/Near/Area: Physical sweep of foes' legs ahead”
+- [x] `prm/sysskl:007cf2`: reworded, was “Fire/Near/Area: Physical leg sweep ahead”, now “Fire/Near/Area: Physical sweep of foes' legs ahead”
+- [x] `prm/sysskl:007d1d`: reworded, was “Fire/Mid/Area: Physical leg sweep ahead”, now “Fire/Mid/Area: Physical sweep of foes' legs ahead”
+- [x] `prm/sysskl:00805d`: reworded, was “Weapon/Mid: Rifle made of the holy metal, silver”, now “Weapon/Mid: Rifle made of silver, the holy metal”
+- [x] `prm/sysskl:00808a`: reworded, was “Weapon/Mid: Magic shot of a god of life and death”, now “Weapon/Mid: Magic bullet of a god of life and death”
+- [x] `prm/sysskl:0081b9`: reworded, was “Metal/Far/Area: Unleashes several metal energies”, now “Metal/Far/Area: Unleashes bursts of metal aura”
+- [x] `prm/sysskl:008234`: reworded, was “Metal/Mid/One: Metal aura cross: paralyzes”, now “Metal/Mid/One: Cross of metal aura paralyzes”
+- [x] `prm/sysskl:008261`: reworded, was “Water/Mid/One: Water aura cross: brings sleep”, now “Water/Mid/One: Cross of water aura brings sleep”
+- [x] `prm/sysskl:00828e`: reworded, was “Wood/Mid/One: Wood aura cross: kills at once”, now “Wood/Mid/One: Cross of wood aura kills at once”
+- [x] `prm/sysskl:00859d`: reworded, was “Earth/Near/One: Full guard by earth aura and cards”, now “Earth/Near/One: Earth aura and cards guard fully”
+- [x] `prm/sysskl:00861e`: reworded, was “Water/Mid/One: Cures ally status ailments”, now “Water/Mid/One: Cures an ally's status ailments”
+- [x] `prm/sysskl:008969`: reworded, was “None/Mid/Area: Jaw uppercut lowers all stats”, now “None/Mid/Area: Uppercut to the jaw lowers all stats”
+- [x] `prm/sysskl:0089c3`: reworded, was “Wood/Mid/Area: Jaw uppercut lowers all stats”, now “Wood/Mid/Area: Uppercut to the jaw lowers all stats”
+- [x] `prm/sysskl:008bdc`: reworded, was “Manual: Raging wolf's wood aura fangs rend foes”, now “Manual: A raging wolf's wood aura fangs rend foes”
+- [x] `prm/sysskl:008c05`: reworded, was “Auto: Raging wolf's wood aura fangs rend both sides”, now “Automatic: Raging wolf's wood fangs rend all”
+- [x] `prm/sysskl:008d86`: reworded, was “Water/Mid/One: Tones of water aura restore HP”, now “Water/Mid/One: Watery tones restore HP”
+- [x] `prm/sysskl:008db1`: reworded, was “Water/Far/One: Tones of water aura restore HP”, now “Water/Far/One: Watery tones restore HP”
+- [x] `prm/sysskl:008f0f`: reworded, was “Water/Mid/One: Special bell that lures to sleep”, now “Water/Mid/One: Special bell lulls the foe to sleep”
+- [x] `prm/sysskl:008f84`: reworded, was “Water/Near/One: Slams down tones of water aura”, now “Water/Near/One: Strikes with tones of water aura”
+- [x] `prm/sysskl:008faf`: reworded, was “Wood/Near/One: Slams down tones of wood aura”, now “Wood/Near/One: Strikes with tones of wood aura”
+- [x] `prm/sysskl:008fda`: reworded, was “Fire/Near/One: Slams down tones of fire aura”, now “Fire/Near/One: Strikes with tones of fire aura”
+- [x] `prm/sysskl:00902a`: reworded, was “Auto: Restores the gen of both sides nearby”, now “Automatic: Restores gen to both sides nearby”
+- [x] `prm/sysskl:00925c`: reworded, was “Water/Far/Area: Rains countless arrows in range”, now “Water/Far/Area: Rains countless arrows down”
+- [x] `prm/sysskl:009617`: reworded, was “None/Mid/Area: The balls shot fly about wildly”, now “None/Mid/Area: Balls fly wildly in every direction”
+- [x] `prm/sysskl:00963e`: reworded, was “Metal/Far/Area: The balls shot fly about wildly”, now “Metal/Far/Area: Balls fly wildly in every direction”
+- [x] `prm/sysskl:009889`: reworded, was “Earth/Mid/One: Poison smoke from the ground”, now “Earth/Mid/One: Poison smoke rises from the earth”
+- [x] `prm/sysskl:0098df`: reworded, was “Earth/Mid/Area: Poison smoke from the ground”, now “Earth/Mid/Area: Poison smoke rises from the earth”
+- [x] `prm/sysskl:009a8d`: reworded, was “Wood/Mid/One: Wood aura lures foes to sleep”, now “Wood/Mid/One: Wood aura lulls the foe to sleep”
+- [x] `prm/sysskl:009bda`: reworded, was “Earth/Far/One: Earth aura strikes foes ahead”, now “Earth/Far/One: Earth aura strikes the foe ahead”
+- [x] `prm/sysskl:009c4f`: reworded, was “None/Near/Area: Poison attack of earth's miasma”, now “None/Near/Area: Earth's miasma poisons foes”
+- [x] `prm/sysskl:009c78`: reworded, was “Earth/Mid/One: Poison attack of earth's miasma”, now “Earth/Mid/One: Earth's miasma poisons the foe”
+- [x] `prm/sysskl:009cca`: reworded, was “Earth/Mid/One: Earth aura halves the foe ahead”, now “Earth/Mid/One: Earth aura cleaves the foe ahead”
+- [x] `prm/sysskl:009cf5`: reworded, was “Metal/Mid/One: Metal aura halves the foe ahead”, now “Metal/Mid/One: Metal aura cleaves the foe ahead”
+- [x] `prm/sysskl:009d20`: reworded, was “Water/Mid/One: Water aura halves the foe ahead”, now “Water/Mid/One: Water aura cleaves the foe ahead”
+- [x] `prm/sysskl:009da1`: reworded, was “Earth/Mid/Area: Swung naginata's shock wave”, now “Earth/Mid/Area: Shock wave of a swung naginata”
+- [x] `prm/sysskl:009fc4`: reworded, was “Weapon/Near: Shuriken lit by the friction of air”, now “Weapon/Near: Shuriken that ignites by air friction”
+- [x] `prm/sysskl:009ffb`: reworded, was “None/Mid/One: Rapid fire of countless shuriken”, now “None/Mid/One: Rapid-fires countless shuriken”
+- [x] `prm/sysskl:00a024`: reworded, was “None/Far/One: Rapid fire of countless shuriken”, now “None/Far/One: Rapid-fires countless shuriken”
+- [x] `prm/sysskl:00a04d`: reworded, was “Fire/Far/One: Rapid fire of countless shuriken”, now “Fire/Far/One: Rapid-fires countless shuriken”
+- [x] `prm/sysskl:00a1db`: reworded, was “Earth/Mid/Area: Earth aura scrapes off Defense”, now “Earth/Mid/Area: Earth aura wears down Defense”
+- [x] `prm/sysskl:00a5e6`: reworded, was “Metal/Mid/Area: Ganryuu thrust that advances”, now “Metal/Mid/Area: Advancing Ganryuu thrust”
+- [x] `prm/sysskl:00a60d`: reworded, was “Water/Mid/Area: Ganryuu thrust that advances”, now “Water/Mid/Area: Advancing Ganryuu thrust”
+- [x] `prm/sysskl:00a634`: reworded, was “Wood/Mid/Area: Ganryuu thrust that advances”, now “Wood/Mid/Area: Advancing Ganryuu thrust”
+- [x] `prm/sysskl:00a65b`: reworded, was “Manual: Spirit hare metal art lowers enemy Speed”, now “Manual: Spirit Hare metal art lowers enemy Speed”
+- [x] `prm/sysskl:00a680`: reworded, was “Auto: Spirit hare metal art lowers both sides' Speed”, now “Automatic: Spirit Hare's metal art lowers all Speed”
+- [x] `prm/sysskl:00a6a9`: reworded, was “Manual: Spirit hare metal art raises ally Speed”, now “Manual: Spirit Hare metal art raises ally Speed”
+- [x] `prm/sysskl:00a6d0`: reworded, was “Auto: Spirit hare metal art raises both sides' Speed”, now “Automatic: Spirit Hare's metal art raises all Speed”
+- [x] `prm/sysskl:00ad66`: reworded, was “Auto: Wise owl wingbeats seal enemy skills”, now “Automatic: Wise Owl's wings seal enemy skills”
+- [x] `prm/sysskl:00adef`: reworded, was “Wood/Mid/One: Swift cut that dashes past the foe”, now “Wood/Mid/One: Swift cut in a dash past the foe”
+- [x] `prm/sysskl:00b1d9`: reworded, was “Wood/Mid/One: Showers foes with wood aura”, now “Wood/Mid/One: Showers the foe with wood aura”
+- [x] `prm/sysskl:00b227`: reworded, was “Water/Mid/One: Showers foes with water aura”, now “Water/Mid/One: Showers the foe with water aura”
+- [x] `prm/sysskl:00b275`: reworded, was “Earth/Mid/One: Showers foes with earth aura”, now “Earth/Mid/One: Showers the foe with earth aura”
+- [x] `prm/sysskl:00b2bf`: reworded, was “Metal/Near/Area: Bursts gathered metal aura”, now “Metal/Near/Area: Explodes gathered metal aura”
+- [x] `prm/sysskl:00b30d`: reworded, was “Fire/Near/Area: Bursts gathered fire aura”, now “Fire/Near/Area: Explodes gathered fire aura”
+- [x] `prm/sysskl:00b35b`: reworded, was “Wood/Near/Area: Bursts gathered wood aura”, now “Wood/Near/Area: Explodes gathered wood aura”
+- [x] `prm/sysskl:00b388`: reworded, was “Water/Near/One: Crush by sharp fangs, strong jaws”, now “Water/Near/One: Crushes with fangs and strong jaws”
+- [x] `prm/sysskl:00b3b3`: reworded, was “Water/Mid/Area: Sharp horns extend and paralyze”, now “Water/Mid/Area: Horns grow, pierce and paralyze”
+- [x] `prm/sysskl:00b3de`: reworded, was “Metal/Near/One: Crush by sharp fangs, strong jaws”, now “Metal/Near/One: Crushes with fangs and strong jaws”
+- [x] `prm/sysskl:00b409`: reworded, was “Metal/Mid/Area: Sharp horns extend and paralyze”, now “Metal/Mid/Area: Horns grow, pierce and paralyze”
+- [x] `prm/sysskl:00b434`: reworded, was “Wood/Near/One: Crush by sharp fangs, strong jaws”, now “Wood/Near/One: Crushes with fangs and strong jaws”
+- [x] `prm/sysskl:00b45f`: reworded, was “Wood/Mid/Area: Sharp horns extend and paralyze”, now “Wood/Mid/Area: Horns grow, pierce and paralyze”
+- [x] `prm/sysskl:00b5a9`: reworded, was “Fire/Mid/Area: Sends fire aura riding on tones”, now “Fire/Mid/Area: Sends tones carrying fire aura”
+- [x] `prm/sysskl:00b5fd`: reworded, was “Water/Mid/Area: Sends water aura riding on tones”, now “Water/Mid/Area: Sends tones carrying water aura”
+- [x] `prm/sysskl:00b651`: reworded, was “Wood/Mid/Area: Sends wood aura riding on tones”, now “Wood/Mid/Area: Sends tones carrying wood aura”
+- [x] `prm/sysskl:00b9d6`: reworded, was “Metal/Near/One: Ghost blade upcut seals foe skills”, now “Metal/Near/One: Rising ghost blade seals skills”
+- [x] `prm/sysskl:00ba2e`: reworded, was “Wood/Near/One: Ghost blade upcut seals foe skills”, now “Wood/Near/One: Rising ghost blade seals skills”
+- [x] `prm/sysskl:00ba86`: reworded, was “Earth/Near/One: Ghost blade upcut seals foe skills”, now “Earth/Near/One: Rising ghost blade seals skills”
+- [x] `prm/sysskl:00bc03`: reworded, was “Earth/Mid/Area: Miasma poison attack all around”, now “Earth/Mid/Area: Spreads poison miasma all around”
+- [x] `prm/sysskl:00bc51`: reworded, was “Wood/Mid/Area: Miasma poison attack all around”, now “Wood/Mid/Area: Spreads poison miasma all around”
+- [x] `prm/sysskl:00bc9f`: reworded, was “Water/Mid/Area: Miasma poison attack all around”, now “Water/Mid/Area: Spreads poison miasma all around”
+- [x] `prm/sysskl:00beba`: reworded, was “Wood/Far/Area: Wood aura wave seals foe skills”, now “Wood/Far/Area: Wave of wood seals enemy skills”
+- [x] `prm/sysskl:00bee7`: reworded, was “Fire/Near/Area: Physical combo of dance action”, now “Fire/Near/Area: Physical combo of dance moves”
+- [x] `prm/sysskl:00bf6a`: reworded, was “Wood/Near/Area: Physical combo of a Wood pair”, now “Wood/Near/Area: Physical combo by two Wood allies”
+- [x] `prm/sysskl:00c16a`: reworded, was “Fire/Mid/Area: Art combo: friendship(?) ablaze”, now “Fire/Mid/Area: Art combo ablaze with friendship(?)”
+- [x] `prm/sysskl:00c466`: reworded, was “Metal/Near/One: Flute blow thick with metal aura”, now “Metal/Near/One: Strike with a metal-charged flute”
+- [x] `prm/sysskl:00c58b`: reworded, was “Wood/Far/Area: Demon power masses wood aura”, now “Wood/Far/Area: Demonic power gathers wood aura”
+- [x] `prm/sysskl:00c5b6`: reworded, was “Earth/Mid/Area: Demon power masses earth aura”, now “Earth/Mid/Area: Demonic power gathers earth aura”
+- [x] `prm/sysskl:00c664`: reworded, was “Weapon/Near: Flame-clad whip, kept as a hobby”, now “Weapon/Near: Flaming whip, kept just for fun”
+- [x] `prm/sysskl:00cf3b`: reworded, was “Amakusa: The auto skill 'Dodge' takes effect”, now “Amakusa: Automatic skill Dodge takes effect”
+- [x] `prm/sysskl:00cf8b`: reworded, was “Maisaka: Restores 25％ of[n]HP”, now “Maisaka: Restores 25％ of[n]all HP”
+- [x] `prm/sysskl:00cfaa`: reworded, was “Miyamagi: The auto skill 'Follow-Up' takes effect”, now “Miyamagi: Automatic skill Follow-Up takes effect”
+- [x] `prm/sysskl:00cfd1`: reworded, was “Kyouragi: The auto skill 'Cover' takes effect”, now “Kyouragi: Automatic skill Cover takes effect”
+- [x] `prm/sysskl:00d05b`: reworded, was “Mimatani: Raises the[n]critical rate by 50％”, now “Mimatani: Raises the[n]critical hit rate by 50％”
+- [x] `prm/sysskl:00d143`: reworded, was “Auto Skill: Counters hard after an enemy attack”, now “Automatic: Strikes back hard after an enemy attack”
+- [x] `prm/sysskl:00d16e`: reworded, was “Auto Skill: Takes the blow for an attacked ally”, now “Automatic: Takes a blow meant for an ally”
+- [x] `prm/sysskl:00d216`: reworded, was “Auto Skill: Acts as a decoy to draw the foes' eyes”, now “Automatic: Draws enemy attention as a decoy”
+- [x] `prm/sysskl:00d266`: reworded, was “Auto Skill: Heals an attacked ally”, now “Automatic: Heals an ally who was attacked”
+- [x] `prm/sysskl:00d28b`: reworded, was “Auto Skill: Raises all parameters of allies”, now “Automatic: Raises all stats of allies”
 - [x] `s0101:000933`: reworded, was “Oh, and I vote for Mitchy too.”, now “Oh, and "Mitchy" gets my vote too.”
 - [x] `s0101a:0006af`: reworded, was “Dude, you seriously can't take a hit.”, now “Dude, you really can't take much, huh?”
 - [x] `s0101a:0007a5`: reworded, was “It seems to me that you are the one wasting his... Well, never mind.”, now “It seems to me that you are the one wasting yours... Well, never mind.”
@@ -682,6 +779,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `s0406b:000854`: reworded, was “No. It is your wish.”, now “No. It is your wishful thinking.”
 - [x] `s0406b:000d28`: reworded, was “What... What pigheaded obstinacy...”, now “What... What blind obstinacy...”
 - [x] `s0406c:00001a`: reworded, was “Heyyy, afternoon!”, now “Afternoooon!”
+- [x] `s0406c:00057d`: reworded, was “We were invited over for our lunch break...”, now “We were called over in the middle of our lunch break...”
 - [x] `s0406c:000879`: reworded, was “Well, y'know, he's at that age where the urges just won't stay down.”, now “Well, y'know, he's at that age where he just can't help blurting out "I love you."”
 - [x] `s0406c:000f9d`: reworded, was “You sure look like you're having fun eating.”, now “You sure know how to enjoy a meal, huh?”
 - [x] `s0406c:00187e`: reworded, was “Are you not toying with words and leading us all a merry dance to hide that you put yourself first?”, now “Are you not playing with words and toying with all of us, to hide that you put yourself first?”

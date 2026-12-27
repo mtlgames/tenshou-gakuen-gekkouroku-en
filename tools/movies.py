@@ -12,11 +12,19 @@ NAME is the file without .pss, such as sojin01. A recipe is {"keep": reason}, {"
              for lettering that flies over the whole picture. Needs "still"; "erase" is not used
     "pan"    {"base": F, "above": N, "rows": [[F, top, bottom], ...], "free": Y, "from": F, "full": F}: the same where no frame is
              clean: frame base with those rows of other frames (matched by the art above row Y) and N rows more on top, as a slow pan
+    "plate"  {"base": F, "from": F, "full": F, ...}: the same where the art moves behind the lettering: from "from" (the last frame
+             before the lettering) the picture turns into one still picture, by "full", that shrinks slowly until "still":
+             frame base without its "holes" ([{"box", "ink", "near", "grow"}], as in "erase"), filled from the "layers"
+             [{"at": F, "box", "match": the box whose art is lined up (without it: the layer's own place), and the ink that is
+             lettering there too, "blend": true to take over the light around the hole}], first one first; what no layer has is made up from its surroundings.
+             "thin": {"at": F, "share": .9, "box"}: base is that much of itself over frame F (someone who fades in).
+             "flash": F, "at": [x, y]: a flash of light there from that frame
     "erase"  [{"box": [x, y, w, h], "from": F, "to": F, "at": F (the frame that shows the letters), "ink": [[r, g, b], ...],
              "near": 60, "grow": 3}]: fills in the pixels of those colours; without "ink" the whole box.
              "at": "each" looks for the colours in every frame anew (letters that move; mind what else has those colours).
              "ground": F takes them from that frame instead (a ground that stands still); "fill": [r, g, b] paints them
     "text"   [{"from": F, "full": F, "to": F, "gone": F, and the text options of tools/gfx.py}]: fades in and out
+    "shows"  the title of a skill movie that the original already has in Latin letters (check holds titles against the skill menu)
 Frames count from 0. Colours and boxes are those of the 640x448 picture (shown at 4:3)."""
 import hashlib
 import importlib
@@ -111,6 +119,74 @@ def panned(n, recipe, shown):
     return cv2.addWeighted(picture, a := ramp(n, pan["from"], pan["full"]), picture, 0, 255 * (1 - a))
 
 
+def lined_up(picture, on, box):
+    """picture moved so that its art in box lies where on has it."""
+    find, (x, y, w, h) = cv2.SIFT_create(), box
+    seen = np.zeros((H, W), np.uint8)
+    seen[y:y + h, x:x + w] = 255
+    (at, a), (to, b) = (find.detectAndCompute(cv2.cvtColor(p, cv2.COLOR_RGB2GRAY), seen) for p in (picture, on))
+    pairs = [m for m, n in cv2.BFMatcher().knnMatch(a, b, 2) if m.distance < .7 * n.distance]
+    move, fit = cv2.estimateAffinePartial2D(np.float32([at[m.queryIdx].pt for m in pairs]), np.float32([to[m.trainIdx].pt for m in pairs]))
+    if move is None or fit.sum() < 12:
+        raise ValueError(f"the art in {box} has too little in common")
+    return cv2.warpAffine(picture, move, (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
+
+
+def plated(shown, plate):
+    """The still picture of "plate"."""
+    out = shown[plate["base"]].astype(np.float32)
+    if thin := plate.get("thin"):
+        x, y, w, h = thin["box"]
+        under = lined_up(shown[thin["at"]], shown[plate["base"]], thin.get("match", [0, 0, W, H])).astype(np.float32)
+        out[y:y + h, x:x + w] = ((out - under * (1 - thin["share"])) / thin["share"])[y:y + h, x:x + w]
+        out = np.clip(out, 0, 255)
+    hole = np.zeros((H, W), np.uint8)
+
+    def inked(picture, step):
+        x, y, w, h = step["box"]
+        m = np.zeros((H, W), np.uint8)
+        m[y:y + h, x:x + w] = gfx.ink_mask(picture[y:y + h, x:x + w], {"grow": 3, **step})
+        return m
+    for step in plate.get("holes", []):
+        hole |= inked(shown[plate["base"]], step)
+    for step in plate.get("layers", []):
+        x, y, w, h = step["box"]
+        there = shown[step["at"]]
+        if "match" in step:
+            there = lined_up(there, shown[plate["base"]], step["match"])
+        use = np.zeros((H, W), np.uint8)
+        use[y:y + h, x:x + w] = 1
+        use &= hole & (1 - inked(there, step) if "ink" in step else 1)
+        if step.get("blend"):                                   # in the light of its new surroundings
+            x, y, w, h = cv2.boundingRect(use)
+            out = cv2.seamlessClone(there, out.astype(np.uint8), use * 255, (x + w // 2, y + h // 2), cv2.NORMAL_CLONE).astype(np.float32)
+        else:
+            share = cv2.GaussianBlur(cv2.dilate(use, np.ones((5, 5), np.uint8)).astype(np.float32), (0, 0), 2)[:, :, None]  # soft edges
+            out = out * (1 - share) + there * share
+        hole &= 1 - use
+    out = np.clip(out + .5, 0, 255).astype(np.uint8)
+    if not hole.any():
+        return out
+    made = cv2.inpaint(out, hole, 5, cv2.INPAINT_TELEA)
+    share = cv2.GaussianBlur(hole.astype(np.float32), (0, 0), 3)[:, :, None]         # soft, as if in the lettering's glow
+    return np.clip(made * (1 - share) + cv2.GaussianBlur(made, (0, 0), 9) * share + .5, 0, 255).astype(np.uint8)
+
+
+def stilled(n, recipe, shown):
+    """Picture n of a movie redrawn as the still picture of "plate"."""
+    plate = recipe["plate"]
+    big = 1.03 - .03 * (n - plate["from"]) / (recipe["still"] - plate["from"])
+    picture = cv2.warpAffine(shown["plate"], cv2.getRotationMatrix2D((W / 2, H / 2), 0, big), (W, H), flags=cv2.INTER_CUBIC)
+    a = ramp(n, plate["from"] + 1, plate["full"])
+    picture = cv2.addWeighted(picture, a, shown[plate["from"]], 1 - a, 0)
+    if n >= plate["flash"]:
+        (x, y), light = plate["at"], np.exp((plate["flash"] - n) / 5)
+        yy, xx = np.mgrid[:H, :W]
+        light = light * np.exp(-((xx - x) / 220) ** 2 - ((yy - y) / 120) ** 2)[:, :, None]
+        picture = np.clip(picture + (255 - picture.astype(np.float32)) * light + .5, 0, 255).astype(np.uint8)
+    return picture
+
+
 def faded(old, picture, white, was):
     """picture blurred and whitened as the movie's last picture `was` is in its frame `old`."""
     def fade(p, blur):
@@ -142,8 +218,9 @@ def edit(frame, n, recipe, masks, shown):
     if (still := recipe.get("still")) is not None and n > still:
         dark, was = (np.percentile(f.max(2), 1) for f in (old, shown[still]))
         white = max(0, (dark - was) / (255 - was))
-    if "slow" in recipe or "pan" in recipe:
-        redrawn, first = (slowed, recipe["slow"][0]) if "slow" in recipe else (panned, recipe["pan"]["from"])
+    if how := next((k for k in ("slow", "pan", "plate") if k in recipe), None):
+        redrawn = {"slow": slowed, "pan": panned, "plate": stilled}[how]
+        first = recipe["slow"][0] if how == "slow" else recipe[how]["from"]
         if n <= first:
             return None
         new = redrawn(min(n, still), recipe, shown)
@@ -200,6 +277,8 @@ def frames_of(recipe):
         want |= set(range(recipe["slow"][0], recipe["slow"][1] + 1))
     if "pan" in recipe:
         want |= {recipe["pan"]["base"], *(p[0] for p in recipe["pan"]["rows"])}
+    if plate := recipe.get("plate"):
+        want |= {plate["base"], plate["from"], *(s["at"] for s in plate.get("layers", [])), *([plate["thin"]["at"]] if "thin" in plate else [])}
     return want
 
 
@@ -213,6 +292,8 @@ def ready(name, recipe):
             shown = {f: rgb(raw[f - min(want)]) for f in want}
     if "pan" in recipe:
         shown["joined"] = joined(shown, recipe["pan"])
+    if "plate" in recipe:
+        shown["plate"] = plated(shown, recipe["plate"])
     return shown, [mask(shown, s) for s in recipe.get("erase", [])]
 
 
@@ -292,6 +373,11 @@ def made():
             if "keep" not in all_[r.get("same", name)]}
 
 
+def title_of(recipe):
+    """The skill's name as the movie shows it: drawn by the recipe, or already Latin in the original ("shows")."""
+    return recipe.get("shows") or " ".join(t["text"] for t in recipe.get("text", []) if t.get("style") in ("kind", "name", "tamagami"))
+
+
 def check():
     all_, bad = recipes(), []
     bad += [f"{n}: no recipe" for n in movies() if n not in all_]
@@ -300,10 +386,11 @@ def check():
             bad.append(f"{name}: not the same file as {r['same']}")
         for t in r["text"]:
             gfx.lettering(t)                                # raises when the text doesn't fit
-    menu = {e["en"] for e in json.loads((ROOT / "script/prm/sysskl.json").read_text("utf-8"))["entries"]}
-    bad += [f"{name}: {t['text']!r} is no name of the skill menu" for part in ("skills", "combos")
-            for name, r in json.loads((RECIPES / f"{part}.json").read_text("utf-8")).items() if name != "styles"
-            for t in r.get("text", []) if t.get("style") == "name" and t["text"] not in menu]
+    menu = {e["en"].casefold() for e in json.loads((ROOT / "script/prm/sysskl.json").read_text("utf-8"))["entries"]}
+    for part in ("skills", "combos", "tamagami"):
+        for name, r in json.loads((RECIPES / f"{part}.json").read_text("utf-8")).items():
+            if name != "styles" and "same" not in r and (title := title_of(r)).casefold() not in menu:
+                bad.append(f"{name}: its title, {title!r}, is no name of the skill menu")
     grey = np.full(SIZE, 128, np.uint8)
     step = {"box": [10, 10, 40, 20], "from": 3, "fill": [255, 0, 0]}
     rec, m = {"erase": [step]}, [np.ones((20, 40), np.uint8)]

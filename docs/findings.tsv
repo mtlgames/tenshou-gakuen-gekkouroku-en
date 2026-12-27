@@ -103,3 +103,112 @@ minor	s0903:00046f	This half of the sentence already is the suggested text; the 
 minor	s1110:000a3d	Fixed in the line before, which carries the finding
 minor	s1505:0006ff	Fixed in the line before, which carries the finding
 minor	s1803a:0003ee	Fixed in the line before, which carries the finding
+important	prm/sysitm:00239a	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:0027be	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006ba8	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006a48	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:009b51	Its box holds two lines: no wording with 'blade' or '-style' fits beside 'Great naginata'
+important	prm/sysskl:009e53	Reads "Secret Butterfly's breath" now. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:009e7a	Names the Secret Butterfly and Automatic now; 'heals all' stands for both sides' HP, which doesn't fit
+important	prm/sysskl:009ef3	Reads "Secret Butterfly's dust" now. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:009f18	Names the Secret Butterfly and Automatic now; 'all' stands for both sides, which doesn't fit
+important	prm/sysskl:00a131	Now Fire/Mid/One: the skill's shape code is 2 (sysskl.dat byte 13), shared by 18 Mid/One skills and by no area skill; 'body doubles' and 'Godspeed' are gone too
+important	prm/sysskl:00a2a4	Says 'boosts' for 強化 now. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:00a2cb	Says 'boost' for 強化 now; 'all' stands for both sides, which doesn't fit. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:00aa1c	Names the Demon Wolf now. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:00aa41	Names the Demon Wolf now; 'all' stands for both sides, which doesn't fit. Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:00d1ed	Both answered: 'Automatic', and 'Launches a preemptive strike on foes'
+important	prm/sysskl:007a86	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:007ad4	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:007b22	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:007ed1	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:007f23	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:008340	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:008369	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:008392	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:008771	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:00879c	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic. HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:008819	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:008c86	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:009005	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:009051	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:0090a1	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:009460	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:0094ae	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:009803	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:009ea3	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:00a6f9	Automatic is spelled out now; the category is left out: the box holds two lines, and 'Manual tamagami skill:' alone fills one. Only tamagami skills carry Manual or Automatic
+important	prm/sysskl:008708	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:008e8e	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:008eb9	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:009a0c	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:009a62	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:009dcc	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:00ac53	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:00aca5	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:00bf95	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysskl:00c043	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	omake/gg:0003f5	Both findings are one: it reads Kousei Kenmochi now, as the picture and caption say
+important	s0106:000279	Answered as suggested: the explanation alone, as sentences
+important	s0106:0002df	Answered as suggested: the explanation alone, as sentences
+important	s0106:000347	Answered as suggested: the explanation alone, as sentences
+important	s0115:001ca6	Answered: 'You get the same deal as everybody else:' compares nobody wrongly
+important	s0117:0008fe	Answered as suggested: 'turned down', nothing about dating
+important	s0117:000a45	Answered as suggested: 'turned down', nothing about dating
+important	s0117:0013c1	Answered as suggested: 'turned down', nothing about dating
+important	s0304b:0001a0	Answered as suggested: tsukudani, no kelp
+important	s0304b:000259	Answered as suggested: tsukudani, no kelp
+important	s0304b:000307	Answered as suggested: tsukudani, no kelp
+important	s0305c:000126	Answered: 'one beautiful look' that crosses their faces
+important	s0305c:00016f	Answered: 'just for an instant', the look and not the women; 'etch' keeps 刻みこむ
+important	s1512:000bc0	Answered: one can't get enough, the other has had more than enough
+important	s1512:000c0b	Answered: one can't get enough, the other has had more than enough
+important	s0402a:0007f9	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	omake/term_02:000a39	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	exe:0e7998	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:0027a8	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:0027b3	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:0027c9	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:00688a	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006895	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006a79	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006b60	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006b69	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006b72	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006b92	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:006b9d	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:002b66	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:007083	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:002bba	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:0070d7	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:002bce	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:0070eb	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:002bf2	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:00710f	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:002c16	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:007133	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:002c3a	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:007157	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysitm:002c5e	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	prm/sysskl:00717b	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	exe:0e7268	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	exe:0e7970	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysitm:002ad5	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysskl:006ff2	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysitm:002af2	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysskl:00700f	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysitm:002b7a	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysskl:007097	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysitm:002b9a	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysskl:0070b7	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysitm:002baa	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysskl:0070c7	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysskl:006a58	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	prm/sysskl:007735	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	exe:0e1e68	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	exe:0e1f30	The first game's name for it, and one name has one spelling in both games (D9, D12)
+important	h_slg_f_hoka:000010	The first game's name for it, and one name has one spelling in both games (D9, D12)
+minor	omake/person_01:000d59	Fixed: the heading stands on its own line, with an empty line after it
+minor	omake/person_01:001c68	Fixed: the heading stands on its own line, with an empty line after it
+minor	omake/term_01:0025af	Fixed: the heading stands on its own line, with an empty line after it
+minor	omake/term_01:0026a5	Fixed: the heading stands on its own line, with an empty line after it

@@ -168,7 +168,7 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | 藍碧台 | Ranpeki Heights | | | |
 | 紫陽花 | Ajisai* | | family restaurant; else the flower "hydrangea" | |
 | 菊宮堂 | Kikumiya-dou | | the shop | |
-| 興和苑 | Kouwaen | | garden | |
+| 興和苑 | Kouwaen Garden | | garden | |
 | 奥津小路 | Okutsu Lane | | | |
 | 蛍雪寮 | Keisetsu Dorm | | | |
 | 明神館 | Myoujinkan | | the home where naeko grow up | |
@@ -318,6 +318,45 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | 矢立先生 | Yatate-sensei | | school nurse | |
 | ダンディライオン | Dandy Lion / Dandelion | | Ryou mishears "Dandelion" | |
 | アストロツアー | Astro Tour | | Nezumi Land rides: ロックコースター "Rock Coaster", ヘルズマウンテン "Hell's Mountain", ミステリーハウス "Mystery House" | |
+
+## Names shared with the first game (its spelling, D9 and D12; checked by `tools/batches.py`)
+
+| JP | EN | max | notes | Avoid |
+|---|---|---|---|---|
+| 久盛乃手甲 | Kumori Gauntlets | | first game's name | |
+| 雄鈴　紅葉 | Maple Bell (M) | | first game's name | |
+| 雄鈴　水仙 | Narcissus Bell (M) | | first game's name | |
+| 雌鈴　桜花 | Sakura Bell (F) | | first game's name | |
+| 雌鈴　紫陽花 | Ajisai Bell (F) | | first game's name | |
+| 攻退香 | Attack Bane | | first game's name | |
+| 防退香 | Defense Bane | | first game's name | |
+| 瞬退香 | Speed Bane | | first game's name | |
+| 体復超仙丹 | Full Elixir | | first game's name | |
+| 体復超仙水 | Full Heal Water | | first game's name | |
+| 風魔封煙 | Wind Smoke | | first game's name | |
+| 火魔封煙 | Fire Smoke | | first game's name | |
+| 土魔封煙 | Earth Smoke | | first game's name | |
+| 雷魔封煙 | Bolt Smoke | | first game's name | |
+| 水魔封煙 | Water Smoke | | first game's name | |
+| 全昇超香 | Grand Incense | | first game's name | |
+| 全退超香 | Grand Bane | | first game's name | |
+| 龍痺　抜 | Wyrm Draw | | first game's name | |
+| 龍痺　薙 | Wyrm Reap | | first game's name | |
+| 龍痺　落 | Wyrm Drop | | first game's name | |
+| 心眼印　閉 | Mind's Eye: Shut | | first game's name | |
+| 心眼印　寂 | Mind's Eye: Still | | first game's name | |
+| 心眼印　閃 | Mind's Eye: Flash | | first game's name | |
+| 必殺搦手印 | Killer Gate Seal | | first game's name | |
+| 全開搦手印 | Full Gate Seal | | first game's name | |
+| 毒瓶割　豪 | Venom Splitter X | | first game's name | |
+| 晴眼　恵 | Clear Eye Grace | | first game's name | |
+| 晴眼　恵　弐 | Clear Eye Grace II | | first game's name | |
+| 魔狼の一瞥 | Wolf's Glare | | first game's name | |
+| ５コンビＳ | 5 Combo S | | first game's name | |
+| 応援 | Cheering* | | first game's name | |
+| 女生徒 | Girl Student* | | first game's name | |
+| 功労者 | MVP* | | first game's name | |
+| 報奨金 | Reward | | first game's name | |
 
 ## Decisions from earlier batches
 - System messages: 『X』が使用可能になった "You can now use X."; 『X』を覚えた "Learned X."; Xを装備した "Equipped the X."

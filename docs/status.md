@@ -2,12 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Its check, `tools/gate.py`, is written but has not been run to the end.
-- **Phase 6 passed (2026-12-27), again after the review of d39eeea:** every line is English and in a batch review, no
-  finding is open, all 21 chapters pass the story review, 285 pictures and 85 movies are redrawn (115 pictures kept).
-  Check: `tools/batches.py check`. It now also fails on a line no batch review covers and on an open finding.
-  - Findings that were declined, with the reason: `docs/findings.tsv`. Every Minor by id: `docs/polish.md`, rewritten by
-    `tools/findings.py polish` ("reworded" = the line changed after the finding, not that anyone compared the two).
+- **Phase:** 8. QA in the emulator: not started.
+- **Phase 7 passed (2026-12-27):** `tools/gate.py` exits 0 on `build/gekkouroku_en.iso`: tests, phase 6's check, widths, a
+  build that reads itself back, every changed byte accounted for, no Japanese in 1095 files, boots. It runs independent
+  steps together (about 5 min); don't edit `tools/`, `script/` or `gfx/` while it runs.
+  - A new hook in `asm/text.asm` needs its address in `tools/patch_ranges.txt`, or the audit fails (six of the name entry's
+    were missing). Only booting was checked here: no redrawn picture or movie of this session was seen in the emulator.
+- **Phase 6 passed (2026-12-27), again after the review of 4e79415:** every line is English and in a batch review, no
+  finding is open, all 21 chapters pass the story review, 287 pictures and 85 movies are redrawn (113 pictures kept).
+  Check: `tools/batches.py check`. It also fails on a line no batch review covers, an open finding and a report whose
+  findings can't be read.
+  - Findings that were declined or need a word, with the reason: `docs/findings.tsv`. A line with two or more Critical or
+    Important findings needs its row there even when it changed. Every Minor of the batch and story reviews by id:
+    `docs/polish.md`, rewritten by `tools/findings.py polish` ("reworded" = the line changed after the finding, not that
+    anyone compared the two). One ID typo in `work/tl/review/b040+b041.md` was corrected in the report itself.
+  - Names of the first game keep its spelling, short ones too (D12); `glossary.md`, "Names shared with the first game".
+  - All 15 summon movies were looked at as encoded (title coming in, standing, fading): no Japanese left.
   - A `{CALL}`-style marker left in a line now fails lint and the build (it printed as typed in six messages).
   - Seen on the built disc: the six `{CALL}` messages as compiled, and the three Mizuchi names in the battle's name box
     (`tools/debug/names.lua`, which puts any enemy's name on the tutorial battle's enemy; not met in their own battle).
@@ -28,7 +38,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   hour on a loaded machine; `--resume` reuses proven states.
 - **Phase 0, 1 passed (2026-12-26):** tool chain in `tools/`; recon in `docs/re/` (archives and obfuscation, script
   bytecode, encoding, fonts, graphics and movie survey).
-- **Next:** phase 7: run `tools/gate.py` and settle what it reports. Then phase 8: every line shown once by `tools/debug/walk.py` (new, untested), menus by `tools/debug/boxes.sh ISO OUT`,
+- **Next:** phase 8: every line shown once by `tools/debug/walk.py` (new, untested), menus by `tools/debug/boxes.sh ISO OUT`,
   the same tour on the original disc, verdicts by codex (`vqa.py`); then phase 9: `tools/release.py`,
   README's placeholders, playtests.
 - **Tools:** `tools/arc.py` (extract to `work/arc`), `tools/scr.py` (parse scripts), `tools/extract.py` (text),
@@ -45,4 +55,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Smoke takes ~15 s alone, over 2 min when other repos keep the machine at 100% CPU.
 - **Open bugs:** none.
 - **Waiting on the user** (nothing holds work up): defaults to confirm or change: font PT Serif Bold and three lines of
-  dialogue (D10); hero's default name Yakumo Kusanagi, nickname Yakumon (D11).
+  dialogue (D10); hero's default name Yakumo Kusanagi, nickname Yakumon (D11);
+  names shared with the first game keep its short forms, such as "Maple Bell (M)" and "MVP" (D12).

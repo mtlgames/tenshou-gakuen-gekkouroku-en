@@ -28,6 +28,7 @@ Colours the picture's palette lacks: nearest one, unless a step {"palette": "new
 import json
 import struct
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
@@ -332,13 +333,14 @@ def english(number, row, steps, styles):
 def patches(changed):
     """{OUT.BIN entry name: its bytes with every redrawn picture}, in all the copies of each picture on the disc.
     changed: the entries that are new already (same form)."""
-    todo, table = {}, rows()
-    for number, (steps, styles) in recipes().items():
-        row = table[number]
-        data = file(row["file"])
-        o = place(data, row)
-        old = data[o:o + struct.unpack_from("<I", data, o)[0]]
-        todo[old] = english(number, row, steps, styles)[0]
+    todo, table, found = {}, rows(), recipes()
+    with ProcessPoolExecutor(4) as pool:
+        made = pool.map(english, found, [table[n] for n in found], *zip(*found.values()), chunksize=8) if found else ()
+        for number, (new, _) in zip(found, made):
+            row = table[number]
+            data = file(row["file"])
+            o = place(data, row)
+            todo[data[o:o + struct.unpack_from("<I", data, o)[0]]] = new
     out = {}
     if todo:
         for name in entries()[0]:

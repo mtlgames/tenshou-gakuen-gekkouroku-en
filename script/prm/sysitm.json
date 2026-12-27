@@ -77,7 +77,7 @@
    "id": "00239a",
    "kind": "item",
    "jp": "久盛乃手甲",
-   "en": "Hisamori Gauntlets"
+   "en": "Kumori Gauntlets"
   },
   {
    "id": "0023a5",
@@ -659,25 +659,25 @@
    "id": "0027a8",
    "kind": "item",
    "jp": "雄鈴　紅葉",
-   "en": "Maple Bell (Male)"
+   "en": "Maple Bell (M)"
   },
   {
    "id": "0027b3",
    "kind": "item",
    "jp": "雌鈴　桜花",
-   "en": "Cherry Bell (Female)"
+   "en": "Sakura Bell (F)"
   },
   {
    "id": "0027be",
    "kind": "item",
    "jp": "雄鈴　水仙",
-   "en": "Narcissus Bell (Male)"
+   "en": "Narcissus Bell (M)"
   },
   {
    "id": "0027c9",
    "kind": "item",
    "jp": "雌鈴　紫陽花",
-   "en": "Hydrangea Bell (Female)"
+   "en": "Ajisai Bell (F)"
   },
   {
    "id": "0027d6",
@@ -1037,7 +1037,7 @@
    "id": "002ad5",
    "kind": "item",
    "jp": "体復超仙丹",
-   "en": "Full Healing Elixir"
+   "en": "Full Elixir"
   },
   {
    "id": "002ae0",
@@ -1055,7 +1055,7 @@
    "id": "002af2",
    "kind": "item",
    "jp": "体復超仙水",
-   "en": "Full Healing Water"
+   "en": "Full Heal Water"
   },
   {
    "id": "002afd",
@@ -1139,7 +1139,7 @@
    "id": "002b66",
    "kind": "item",
    "jp": "全昇超香",
-   "en": "Grand All-Stat Incense"
+   "en": "Grand Incense"
   },
   {
    "id": "002b6f",
@@ -1151,7 +1151,7 @@
    "id": "002b7a",
    "kind": "item",
    "jp": "攻退香",
-   "en": "Attack Bane Incense"
+   "en": "Attack Bane"
   },
   {
    "id": "002b81",
@@ -1175,7 +1175,7 @@
    "id": "002b9a",
    "kind": "item",
    "jp": "防退香",
-   "en": "Defense Bane Incense"
+   "en": "Defense Bane"
   },
   {
    "id": "002ba1",
@@ -1187,7 +1187,7 @@
    "id": "002baa",
    "kind": "item",
    "jp": "瞬退香",
-   "en": "Speed Bane Incense"
+   "en": "Speed Bane"
   },
   {
    "id": "002bb1",
@@ -1199,7 +1199,7 @@
    "id": "002bba",
    "kind": "item",
    "jp": "全退超香",
-   "en": "All-Stat Bane Incense"
+   "en": "Grand Bane"
   },
   {
    "id": "002bc3",
@@ -1211,7 +1211,7 @@
    "id": "002bce",
    "kind": "item",
    "jp": "風魔封煙",
-   "en": "Wind Sealing Smoke"
+   "en": "Wind Smoke"
   },
   {
    "id": "002bd7",
@@ -1235,7 +1235,7 @@
    "id": "002bf2",
    "kind": "item",
    "jp": "火魔封煙",
-   "en": "Fire Sealing Smoke"
+   "en": "Fire Smoke"
   },
   {
    "id": "002bfb",
@@ -1259,7 +1259,7 @@
    "id": "002c16",
    "kind": "item",
    "jp": "土魔封煙",
-   "en": "Earth Sealing Smoke"
+   "en": "Earth Smoke"
   },
   {
    "id": "002c1f",
@@ -1283,7 +1283,7 @@
    "id": "002c3a",
    "kind": "item",
    "jp": "雷魔封煙",
-   "en": "Lightning Sealing Smoke"
+   "en": "Bolt Smoke"
   },
   {
    "id": "002c43",
@@ -1307,7 +1307,7 @@
    "id": "002c5e",
    "kind": "item",
    "jp": "水魔封煙",
-   "en": "Water Sealing Smoke"
+   "en": "Water Smoke"
   },
   {
    "id": "002c67",

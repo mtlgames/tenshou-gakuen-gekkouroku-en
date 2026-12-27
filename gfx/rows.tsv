@@ -60,8 +60,8 @@ number	file	offset	picture	width	height	group	keep
 1838	scr/bg/abg190.tm2	0x0	0	800	1016	scenery	
 1859	scr/bg/abg250.tm2	0x0	0	800	560	scenery	
 1928	scr/bg/abg450.tm2	0x0	0	800	560	scenery	
-1964	scr/bg/abg550.tm2	0x0	0	800	560	scenery	calligraphy as art on a wall
-1965	scr/bg/abg550b.tm2	0x0	0	800	560	scenery	calligraphy as art on a wall
+1964	scr/bg/abg550.tm2	0x0	0	800	560	scenery	
+1965	scr/bg/abg550b.tm2	0x0	0	800	560	scenery	
 1966	scr/bg/abg560.tm2	0x0	0	800	560	scenery	no writing
 1967	scr/bg/abg570.tm2	0x0	0	800	560	scenery	
 1976	scr/bg/abg600a.tm2	0x0	0	800	560	scenery	

@@ -49,10 +49,11 @@ illegible background signs, lanterns and shop banners (1788, 1809, 1839-1885, 19
 | `staffroll.pss` | scrolling staff and cast credits (English per D3), logo |
 | `syomove.pss`, `waowari_01-18`, `watitle_01-18` | episode title cards (`第N話` + title), logo |
 | `sojin01-15, 17, 19, 20, 22, 23, 26-30` | combination attack names (subtitle, name, kana reading) |
-| `tamagami01-15` | summoned-spirit name cards |
+| `tamagami01-15` | summoned-spirit name cards: a big title and its reading, lying on art that drifts behind them. Redrawn with a `plate` recipe (`gfx/movies/tamagami.json`), which rebuilds the art under the lettering; `tamagami08` says "Indra" in the original already |
 | `bumper`, `class`, `dome-off`, `dome-on`, `sports`, `sojin16` | none |
 
 Text shown only between sampled frames (1-4 s apart) would be missed.
-Replacing video means re-encoding MPEG-2 and remuxing with the audio: unproven, spike it early in phase 6.
+Movies are re-encoded and remuxed with their sound by `tools/movies.py` (recipes in `gfx/movies/`). To check one, look at the
+frames of the encoded file (`work/gfx/movies/`) as the title comes in, stands and fades.
 
 Also unchecked: `*.bt2` battle backgrounds that hold no TIM2 (the sweep only decodes TIM2), `tensho.ct`.

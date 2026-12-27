@@ -203,7 +203,7 @@
    "id": "005ee7",
    "kind": "item",
    "jp": "久盛乃手甲",
-   "en": "Hisamori Gauntlets"
+   "en": "Kumori Gauntlets"
   },
   {
    "id": "005ef2",
@@ -1157,7 +1157,7 @@
    "id": "0065f7",
    "kind": "item",
    "jp": "５コンビＳ",
-   "en": "5-Ball Combination Shot"
+   "en": "5 Combo S"
   },
   {
    "id": "006602",
@@ -1583,13 +1583,13 @@
    "id": "00688a",
    "kind": "item",
    "jp": "必殺搦手印",
-   "en": "Deadly Rear Gate Seal"
+   "en": "Killer Gate Seal"
   },
   {
    "id": "006895",
    "kind": "item",
    "jp": "全開搦手印",
-   "en": "Full-Power Rear Gate Seal"
+   "en": "Full Gate Seal"
   },
   {
    "id": "0068a0",
@@ -1853,7 +1853,7 @@
    "id": "006a48",
    "kind": "item",
    "jp": "毒瓶割　豪",
-   "en": "Mighty Venom Splitter"
+   "en": "Venom Splitter X"
   },
   {
    "id": "006a53",
@@ -1865,13 +1865,13 @@
    "id": "006a58",
    "kind": "item",
    "jp": "晴眼　恵",
-   "en": "Clear Eyes: Grace"
+   "en": "Clear Eye Grace"
   },
   {
    "id": "006a61",
    "kind": "item",
    "jp": "晴眼　恵　弐",
-   "en": "Clear Eyes: Grace II"
+   "en": "Clear Eye Grace II"
   },
   {
    "id": "006a6e",
@@ -1883,7 +1883,7 @@
    "id": "006a79",
    "kind": "item",
    "jp": "魔狼の一瞥",
-   "en": "Demon Wolf's Glare"
+   "en": "Wolf's Glare"
   },
   {
    "id": "006a88",
@@ -2021,19 +2021,19 @@
    "id": "006b60",
    "kind": "item",
    "jp": "龍痺　抜",
-   "en": "Numbing Dragon Draw"
+   "en": "Wyrm Draw"
   },
   {
    "id": "006b69",
    "kind": "item",
    "jp": "龍痺　薙",
-   "en": "Numbing Dragon Sweep"
+   "en": "Wyrm Reap"
   },
   {
    "id": "006b72",
    "kind": "item",
    "jp": "龍痺　落",
-   "en": "Numbing Dragon Drop"
+   "en": "Wyrm Drop"
   },
   {
    "id": "006b7b",
@@ -2057,19 +2057,19 @@
    "id": "006b92",
    "kind": "item",
    "jp": "心眼印　閉",
-   "en": "Mind's Eye Seal: Shut"
+   "en": "Mind's Eye: Shut"
   },
   {
    "id": "006b9d",
    "kind": "item",
    "jp": "心眼印　寂",
-   "en": "Mind's Eye Seal: Still"
+   "en": "Mind's Eye: Still"
   },
   {
    "id": "006ba8",
    "kind": "item",
    "jp": "心眼印　閃",
-   "en": "Mind's Eye Seal: Flash"
+   "en": "Mind's Eye: Flash"
   },
   {
    "id": "006bb3",
@@ -2771,7 +2771,7 @@
    "id": "006f37",
    "kind": "item",
    "jp": "大自然の戦士",
-   "en": "Warriors of Nature"
+   "en": "Power of Nature"
   },
   {
    "id": "006f44",
@@ -2825,7 +2825,7 @@
    "id": "006ff2",
    "kind": "item",
    "jp": "体復超仙丹",
-   "en": "Full Healing Elixir"
+   "en": "Full Elixir"
   },
   {
    "id": "006ffd",
@@ -2843,7 +2843,7 @@
    "id": "00700f",
    "kind": "item",
    "jp": "体復超仙水",
-   "en": "Full Healing Water"
+   "en": "Full Heal Water"
   },
   {
    "id": "00701a",
@@ -2927,7 +2927,7 @@
    "id": "007083",
    "kind": "item",
    "jp": "全昇超香",
-   "en": "Grand All-Stat Incense"
+   "en": "Grand Incense"
   },
   {
    "id": "00708c",
@@ -2939,7 +2939,7 @@
    "id": "007097",
    "kind": "item",
    "jp": "攻退香",
-   "en": "Attack Bane Incense"
+   "en": "Attack Bane"
   },
   {
    "id": "00709e",
@@ -2963,7 +2963,7 @@
    "id": "0070b7",
    "kind": "item",
    "jp": "防退香",
-   "en": "Defense Bane Incense"
+   "en": "Defense Bane"
   },
   {
    "id": "0070be",
@@ -2975,7 +2975,7 @@
    "id": "0070c7",
    "kind": "item",
    "jp": "瞬退香",
-   "en": "Speed Bane Incense"
+   "en": "Speed Bane"
   },
   {
    "id": "0070ce",
@@ -2987,7 +2987,7 @@
    "id": "0070d7",
    "kind": "item",
    "jp": "全退超香",
-   "en": "All-Stat Bane Incense"
+   "en": "Grand Bane"
   },
   {
    "id": "0070e0",
@@ -2999,7 +2999,7 @@
    "id": "0070eb",
    "kind": "item",
    "jp": "風魔封煙",
-   "en": "Wind Sealing Smoke"
+   "en": "Wind Smoke"
   },
   {
    "id": "0070f4",
@@ -3023,7 +3023,7 @@
    "id": "00710f",
    "kind": "item",
    "jp": "火魔封煙",
-   "en": "Fire Sealing Smoke"
+   "en": "Fire Smoke"
   },
   {
    "id": "007118",
@@ -3047,7 +3047,7 @@
    "id": "007133",
    "kind": "item",
    "jp": "土魔封煙",
-   "en": "Earth Sealing Smoke"
+   "en": "Earth Smoke"
   },
   {
    "id": "00713c",
@@ -3071,7 +3071,7 @@
    "id": "007157",
    "kind": "item",
    "jp": "雷魔封煙",
-   "en": "Lightning Sealing Smoke"
+   "en": "Bolt Smoke"
   },
   {
    "id": "007160",
@@ -3095,7 +3095,7 @@
    "id": "00717b",
    "kind": "item",
    "jp": "水魔封煙",
-   "en": "Water Sealing Smoke"
+   "en": "Water Smoke"
   },
   {
    "id": "007184",
@@ -3797,7 +3797,7 @@
    "id": "007735",
    "kind": "item",
    "jp": "応援",
-   "en": "Cheer"
+   "en": "Cheering"
   },
   {
    "id": "00773b",
@@ -3815,7 +3815,7 @@
    "id": "00777f",
    "kind": "desc",
    "jp": "【武器・近】邪を祓い鎮め、封じる木刀",
-   "en": "Weapon/Near: Sword to[n]exorcise, quell, seal evil"
+   "en": "Weapon/Near: Wood blade[n]to exorcise, quell, seal evil"
   },
   {
    "id": "0077a4",
@@ -3911,19 +3911,19 @@
    "id": "0079ff",
    "kind": "desc",
    "jp": "【木・中／複】色とりどりの枝が敵を襲う術攻撃",
-   "en": "Wood/Mid/Area: Art:[n]colorful boughs strike foes"
+   "en": "Wood/Mid/Area: Colorful[n]boughs strike foes"
   },
   {
    "id": "007a2c",
    "kind": "desc",
    "jp": "【木・中／複】色とりどりの枝が敵を襲う術攻撃",
-   "en": "Wood/Mid/Area: Art:[n]colorful boughs strike foes"
+   "en": "Wood/Mid/Area: Colorful[n]boughs strike foes"
   },
   {
    "id": "007a59",
    "kind": "desc",
    "jp": "【木・中／複】色とりどりの枝が敵を襲う術攻撃",
-   "en": "Wood/Mid/Area: Art:[n]colorful boughs strike foes"
+   "en": "Wood/Mid/Area: Colorful[n]boughs strike foes"
   },
   {
    "id": "007a86",
@@ -3935,7 +3935,7 @@
    "id": "007aa9",
    "kind": "desc",
    "jp": "【魂・自】神なる姿の白鳥が敵味方問わず攻撃",
-   "en": "Auto: Shiratori in divine[n]form attacks both sides"
+   "en": "Automatic: Shiratori's[n]divine form attacks all"
   },
   {
    "id": "007ad4",
@@ -3947,7 +3947,7 @@
    "id": "007af7",
    "kind": "desc",
    "jp": "【魂・自】白鳥が敵味方問わず全能力を下げる",
-   "en": "Auto: Shiratori lowers all[n]stats of both sides"
+   "en": "Automatic: Shiratori[n]lowers both sides' stats"
   },
   {
    "id": "007b22",
@@ -3959,7 +3959,7 @@
    "id": "007b47",
    "kind": "desc",
    "jp": "【魂・自】白鳥の飛翔が敵味方問わず天へと返す",
-   "en": "Auto: Shiratori's flight[n]sends both sides to heaven"
+   "en": "Automatic: Shiratori's[n]flight sends all to heaven"
   },
   {
    "id": "007b74",
@@ -4097,7 +4097,7 @@
    "id": "007ef6",
    "kind": "desc",
    "jp": "【魂・自】焔使いの獣が敵味方問わず麻痺させる",
-   "en": "Auto: The fire-wielding[n]beast paralyzes both sides"
+   "en": "Automatic: Fire-wielding[n]beast paralyzes both sides"
   },
   {
    "id": "007f23",
@@ -4109,7 +4109,7 @@
    "id": "007f46",
    "kind": "desc",
    "jp": "【魂・自】炎虎の猛火が敵味方問わず狂わせる",
-   "en": "Auto: Enko's raging fire[n]drives both sides mad"
+   "en": "Automatic: Enko's raging[n]fire drives both sides mad"
   },
   {
    "id": "007f71",
@@ -4121,7 +4121,7 @@
    "id": "007f96",
    "kind": "desc",
    "jp": "【魂・自】焔使いの獣が敵味方問わず麻痺させる",
-   "en": "Auto: The fire-wielding[n]beast paralyzes both sides"
+   "en": "Automatic: Fire-wielding[n]beast paralyzes both sides"
   },
   {
    "id": "007fc3",
@@ -4259,7 +4259,7 @@
    "id": "008369",
    "kind": "desc",
    "jp": "【魂・自】敵味方問わず体力・瞬発力を奪う",
-   "en": "Auto: Steals HP and Speed[n]from both sides"
+   "en": "Automatic: Steals HP and[n]Speed from both sides"
   },
   {
    "id": "008392",
@@ -4271,7 +4271,7 @@
    "id": "0083b5",
    "kind": "desc",
    "jp": "【魂・自】金気の魔術で敵味方感応力アップ",
-   "en": "Auto: Metal magic raises[n]both sides' Sense"
+   "en": "Automatic: Metal magic[n]raises both sides' Sense"
   },
   {
    "id": "0083de",
@@ -4283,7 +4283,7 @@
    "id": "008407",
    "kind": "desc",
    "jp": "【魂・自】敵味方問わず体力・瞬発力を奪う",
-   "en": "Auto: Steals HP and Speed[n]from both sides"
+   "en": "Automatic: Steals HP and[n]Speed from both sides"
   },
   {
    "id": "008430",
@@ -4421,7 +4421,7 @@
    "id": "00879c",
    "kind": "desc",
    "jp": "【魂・自】敵味方問わず慈悲の光で体力回復",
-   "en": "Auto: Merciful light[n]restores both sides' HP"
+   "en": "Automatic: Merciful light[n]restores both sides' HP"
   },
   {
    "id": "0087c5",
@@ -4433,7 +4433,7 @@
    "id": "0087f0",
    "kind": "desc",
    "jp": "【魂・自】敵味方問わず慈悲の光で体力回復",
-   "en": "Auto: Merciful light[n]restores both sides' HP"
+   "en": "Automatic: Merciful light[n]restores both sides' HP"
   },
   {
    "id": "008819",
@@ -4445,7 +4445,7 @@
    "id": "008842",
    "kind": "desc",
    "jp": "【魂・自】堕天使の息吹が敵味方に毒素を見舞う",
-   "en": "Auto: A fallen angel's[n]breath poisons both sides"
+   "en": "Automatic: A fallen angel's[n]breath poisons both sides"
   },
   {
    "id": "00886f",
@@ -4583,7 +4583,7 @@
    "id": "008c05",
    "kind": "desc",
    "jp": "【魂・自】荒れ狂う狼の木気の牙が敵味方を襲う",
-   "en": "Auto: A raging wolf's wood[n]aura fangs rend both sides"
+   "en": "Automatic: Raging wolf's[n]wood fangs rend all"
   },
   {
    "id": "008c32",
@@ -4595,7 +4595,7 @@
    "id": "008c5b",
    "kind": "desc",
    "jp": "【魂・自】魔狼の力により敵味方の全能力向上",
-   "en": "Auto: Demon Wolf raises[n]all stats of both sides"
+   "en": "Automatic: Demon Wolf[n]raises both sides' stats"
   },
   {
    "id": "008c86",
@@ -4607,7 +4607,7 @@
    "id": "008caf",
    "kind": "desc",
    "jp": "【魂・自】必殺の一撃を帯びた牙が敵味方を襲う",
-   "en": "Auto: Fangs of certain[n]death strike both sides"
+   "en": "Automatic: Certain-death[n]fangs strike both sides"
   },
   {
    "id": "008cdc",
@@ -4745,7 +4745,7 @@
    "id": "00902a",
    "kind": "desc",
    "jp": "【魂・自】周囲の敵味方の験力を回復する",
-   "en": "Auto: Restores gen to both[n]sides nearby"
+   "en": "Automatic: Restores gen to[n]both sides nearby"
   },
   {
    "id": "009051",
@@ -4757,7 +4757,7 @@
    "id": "009078",
    "kind": "desc",
    "jp": "【魂・自】水の力が敵味方の攻撃力を上げる",
-   "en": "Auto: The power of water[n]raises both sides' Attack"
+   "en": "Automatic: Water's power[n]raises both sides' Attack"
   },
   {
    "id": "0090a1",
@@ -4769,7 +4769,7 @@
    "id": "0090c6",
    "kind": "desc",
    "jp": "【魂・自】呪印を秘めた水が敵味方の技封印",
-   "en": "Auto: Curse-marked water[n]seals both sides' skills"
+   "en": "Automatic: Cursed water[n]seals both sides' skills"
   },
   {
    "id": "0090ef",
@@ -4799,7 +4799,7 @@
    "id": "009187",
    "kind": "desc",
    "jp": "【武器・遠／単】百年戦争で英国が使用した長弓",
-   "en": "Weapon/Far/One: English[n]Hundred Years' War bow"
+   "en": "Weapon/Far/One: Hundred[n]Years' War longbow"
   },
   {
    "id": "0091b4",
@@ -4907,7 +4907,7 @@
    "id": "009485",
    "kind": "desc",
    "jp": "【魂・自】水獣が敵味方を眠りへと誘う攻撃",
-   "en": "Auto: The water beast[n]lures both sides to sleep"
+   "en": "Automatic: Water beast[n]lures both sides to sleep"
   },
   {
    "id": "0094ae",
@@ -4919,7 +4919,7 @@
    "id": "0094d3",
    "kind": "desc",
    "jp": "【魂・自】咆哮が敵味方の感応力を上げる",
-   "en": "Auto: A roar raises both[n]sides' Sense"
+   "en": "Automatic: A roar raises[n]both sides' Sense"
   },
   {
    "id": "0094fa",
@@ -4931,7 +4931,7 @@
    "id": "00951f",
    "kind": "desc",
    "jp": "【魂・自】水獣が敵味方を眠りへと誘う攻撃",
-   "en": "Auto: The water beast[n]lures both sides to sleep"
+   "en": "Automatic: Water beast[n]lures both sides to sleep"
   },
   {
    "id": "009548",
@@ -5069,7 +5069,7 @@
    "id": "00982e",
    "kind": "desc",
    "jp": "【魂・自】雷神の加護で次ターンより２回行動可",
-   "en": "Auto: Thunder god's grace:[n]2 actions from next turn"
+   "en": "Automatic: Thunder god:[n]act twice from next turn"
   },
   {
    "id": "00985f",
@@ -5255,7 +5255,7 @@
    "id": "009ba1",
    "kind": "desc",
    "jp": "【武器・中】刀身の横に梵字が刻まれた大薙刀",
-   "en": "Weapon/Mid: Great[n]naginata cut with Sanskrit"
+   "en": "Weapon/Mid: Great[n]naginata, Sanskrit on side"
   },
   {
    "id": "009bcc",
@@ -5369,7 +5369,7 @@
    "id": "009e7a",
    "kind": "desc",
    "jp": "【魂・自】秘蝶の息吹が敵味方の体力を回復",
-   "en": "Auto: Secret Butterfly[n]restores both sides' HP"
+   "en": "Automatic: Secret[n]Butterfly's breath heals all"
   },
   {
    "id": "009ea3",
@@ -5381,7 +5381,7 @@
    "id": "009eca",
    "kind": "desc",
    "jp": "【魂・自】範囲内の敵味方が完全防御となる",
-   "en": "Auto: Gives both sides in[n]range a full guard"
+   "en": "Automatic: Gives both[n]sides in range a full guard"
   },
   {
    "id": "009ef3",
@@ -5393,7 +5393,7 @@
    "id": "009f18",
    "kind": "desc",
    "jp": "【魂・自】秘蝶の粉で敵味方の防御力を低下",
-   "en": "Auto: Secret Butterfly dust[n]lowers both sides' Defense"
+   "en": "Automatic: Secret[n]Butterfly saps all Defense"
   },
   {
    "id": "009f41",
@@ -5411,7 +5411,7 @@
    "id": "009f97",
    "kind": "desc",
    "jp": "【武器・近】鍔に火龍の紋様が刻まれている直刀",
-   "en": "Weapon/Near: Straight[n]sword, fire dragon guard"
+   "en": "Weapon/Near: Sword with[n]a fire dragon on its guard"
   },
   {
    "id": "009fc4",
@@ -5483,7 +5483,7 @@
    "id": "00a131",
    "kind": "desc",
    "jp": "【火・近／中】神速で繰り出される分身攻撃",
-   "en": "Fire/Near/Area: Doubles[n]attack at blinding speed"
+   "en": "Fire/Mid/One: Doubles[n]attack at blinding speed"
   },
   {
    "id": "00a15a",
@@ -5531,19 +5531,19 @@
    "id": "00a27b",
    "kind": "desc",
    "jp": "【魂・自】古狸の幻術で敵味方を混乱へ誘う",
-   "en": "Auto: Old Tanuki's illusion[n]confuses both sides"
+   "en": "Automatic: Old Tanuki's[n]magic confuses both sides"
   },
   {
    "id": "00a2a4",
    "kind": "desc",
    "jp": "【魂・コ】古狸の強化術で敵を鬼人化する",
-   "en": "Manual: Old Tanuki's art[n]puts foes in Oni Form"
+   "en": "Manual: Old Tanuki boosts[n]foes into Oni Form"
   },
   {
    "id": "00a2cb",
    "kind": "desc",
    "jp": "【魂・自】古狸の強化術で敵味方を鬼人化する",
-   "en": "Auto: Old Tanuki's art puts[n]both sides in Oni Form"
+   "en": "Automatic: Old Tanuki's[n]boost puts all in Oni Form"
   },
   {
    "id": "00a2f6",
@@ -5555,7 +5555,7 @@
    "id": "00a31b",
    "kind": "desc",
    "jp": "【魂・自】古狸の幻術で敵味方を混乱へ誘う",
-   "en": "Auto: Old Tanuki's illusion[n]confuses both sides"
+   "en": "Automatic: Old Tanuki's[n]magic confuses both sides"
   },
   {
    "id": "00a344",
@@ -5693,7 +5693,7 @@
    "id": "00a680",
    "kind": "desc",
    "jp": "【魂・自】妖兎の金術で敵味方の瞬発力低下",
-   "en": "Auto: Spirit Hare metal art[n]lowers both sides' Speed"
+   "en": "Automatic: Spirit Hare's[n]metal art lowers all Speed"
   },
   {
    "id": "00a6a9",
@@ -5705,7 +5705,7 @@
    "id": "00a6d0",
    "kind": "desc",
    "jp": "【魂・自】妖兎の金術で敵味方の瞬発力強化",
-   "en": "Auto: Spirit Hare metal art[n]raises both sides' Speed"
+   "en": "Automatic: Spirit Hare's[n]metal art raises all Speed"
   },
   {
    "id": "00a6f9",
@@ -5717,7 +5717,7 @@
    "id": "00a71e",
    "kind": "desc",
    "jp": "【魂・自】強烈な金気で敵味方を麻痺させる",
-   "en": "Auto: Fierce metal aura[n]paralyzes both sides"
+   "en": "Automatic: Fierce metal[n]aura paralyzes both sides"
   },
   {
    "id": "00a747",
@@ -5855,7 +5855,7 @@
    "id": "00aa41",
    "kind": "desc",
    "jp": "【魂・自】魔狼の邪眼が敵味方を眠りへと誘う",
-   "en": "Auto: Demon Wolf's evil[n]eye lulls all to sleep"
+   "en": "Automatic: Demon Wolf's[n]evil eye lulls all to sleep"
   },
   {
    "id": "00aa6c",
@@ -6017,7 +6017,7 @@
    "id": "00ad66",
    "kind": "desc",
    "jp": "【魂・自】賢梟の羽音が敵の技を封印する",
-   "en": "Auto: Wise Owl's wingbeat[n]seals enemy skills"
+   "en": "Automatic: Wise Owl's[n]wings seal enemy skills"
   },
   {
    "id": "00ad8d",
@@ -6179,7 +6179,7 @@
    "id": "00b093",
    "kind": "desc",
    "jp": "【魂・自】神犬の牙が数多の敵を噛み殺す",
-   "en": "Auto: Divine Hound's[n]fangs kill many a foe"
+   "en": "Automatic: Divine Hound's[n]fangs kill many a foe"
   },
   {
    "id": "00b0ba",
@@ -6737,7 +6737,7 @@
    "id": "00bf3d",
    "kind": "desc",
    "jp": "【土・近／複】１度味方を完全防御する術系連技",
-   "en": "Earth/Near/Area: Art[n]combo: one full ally guard"
+   "en": "Earth/Near/Area: Combo[n]fully protects allies once"
   },
   {
    "id": "00bf6a",
@@ -6959,7 +6959,7 @@
    "id": "00c60c",
    "kind": "desc",
    "jp": "【水・遠／複】常闇の手が毒の沼へと人を導く",
-   "en": "Water/Far/Area: Dark[n]hand leads to a poison bog"
+   "en": "Water/Far/Area: Endless[n]dark leads to poison bog"
   },
   {
    "id": "00c637",
@@ -7289,7 +7289,7 @@
    "id": "00cf8b",
    "kind": "desc",
    "jp": "【舞坂】体力の２５％を回復する",
-   "en": "Maisaka: Restores 25％ of[n]HP"
+   "en": "Maisaka: Restores 25％ of[n]all HP"
   },
   {
    "id": "00cfaa",
@@ -7379,7 +7379,7 @@
    "id": "00d1ed",
    "kind": "desc",
    "jp": "【自動】敵に対して先制攻撃をしかける能力",
-   "en": "Automatic: Strikes foes[n]before they can act"
+   "en": "Automatic: Launches a[n]preemptive strike on foes"
   },
   {
    "id": "00d216",

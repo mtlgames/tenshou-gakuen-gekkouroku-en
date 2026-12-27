@@ -1373,13 +1373,13 @@
    "id": "0e1e68",
    "kind": "menu",
    "jp": "功労者特典を選択してください",
-   "en": "Please choose the Top Performer's bonus."
+   "en": "Please choose the MVP's bonus."
   },
   {
    "id": "0e1f30",
    "kind": "menu",
    "jp": "功労者特典",
-   "en": "Top Performer Bonus"
+   "en": "MVP Bonus"
   },
   {
    "id": "0e1f40",
@@ -2123,7 +2123,7 @@
    "id": "0e7268",
    "kind": "menu",
    "jp": "興和苑",
-   "en": "Kouwaen"
+   "en": "Kouwaen Garden"
   },
   {
    "id": "0e7290",
@@ -2723,7 +2723,7 @@
    "id": "0e7970",
    "kind": "menu",
    "jp": "報奨金",
-   "en": "Reward Money"
+   "en": "Reward"
   },
   {
    "id": "0e7988",
@@ -2735,7 +2735,7 @@
    "id": "0e7998",
    "kind": "menu",
    "jp": "功労者",
-   "en": "Top Performer"
+   "en": "MVP"
   },
   {
    "id": "0e79a8",

@@ -50,6 +50,22 @@
       {"text": "Kisarazu", "box": [281, 61, 84, 27], "font": "PT_Serif-Web-Bold.ttf", "size": 22, "color": [120, 145, 165]},
       {"text": "Mainline Toll Gate", "box": [372, 66, 96, 22], "font": "BarlowCondensed-Bold.ttf", "size": 16, "color": [110, 135, 155], "narrow": 0.6}
     ],
+    "1964": [
+      {"inpaint": [318, 44, 172, 72], "ink": [[60, 86, 86], [80, 106, 106]], "near": 24, "grow": 2, "within": [[321, 72], [490, 44], [490, 95], [321, 113]]},
+      {"text": "Clear Wind, Bright Moon", "box": [321, 42, 170, 76], "font": "KaushanScript-Regular.ttf", "size": 26, "color": [58, 80, 80], "rotate": 8},
+      {"inpaint": [303, 230, 16, 138], "ink": [[62, 88, 90], [74, 98, 100]], "near": 18, "grow": 2, "within": [[304, 231], [318, 231], [318, 367], [304, 367]]},
+      {"text": "Firm and Decisive", "box": [300, 222, 22, 152], "font": "KaushanScript-Regular.ttf", "size": 18, "color": [50, 72, 74], "rotate": -90},
+      {"inpaint": [575, 250, 26, 174], "ink": [[68, 94, 96], [82, 106, 108]], "near": 18, "grow": 2},
+      {"text": "Calm and Composed", "box": [573, 236, 32, 200], "font": "KaushanScript-Regular.ttf", "size": 26, "color": [66, 84, 82], "rotate": -90}
+    ],
+    "1965": [
+      {"inpaint": [298, 32, 206, 48], "ink": [[72, 92, 88], [92, 112, 108]], "near": 26, "grow": 2},
+      {"text": "Clear Wind, Bright Moon", "box": [294, 31, 212, 48], "font": "KaushanScript-Regular.ttf", "size": 28, "color": [66, 84, 82]},
+      {"inpaint": [113, 212, 26, 146], "ink": [[70, 98, 96], [84, 110, 111]], "near": 14, "grow": 2, "within": [[114, 213], [137, 213], [137, 356], [114, 356]]},
+      {"text": "Firm and Decisive", "box": [109, 206, 34, 160], "font": "KaushanScript-Regular.ttf", "size": 24, "color": [66, 84, 82], "rotate": -90},
+      {"inpaint": [667, 212, 27, 146], "ink": [[70, 98, 96], [84, 110, 111]], "near": 14, "grow": 2, "within": [[668, 213], [692, 213], [692, 356], [668, 356]]},
+      {"text": "Calm and Composed", "box": [664, 206, 34, 160], "font": "KaushanScript-Regular.ttf", "size": 24, "color": [66, 84, 82], "rotate": -90}
+    ],
     "1967": [
       {"inpaint": [272, 38, 70, 66], "ink": [[20, 14, 10], [35, 24, 16]], "near": 24, "grow": 2},
       {"inpaint": [364, 50, 66, 66], "ink": [[20, 14, 10], [35, 24, 16]], "near": 24, "grow": 2},
