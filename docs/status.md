@@ -6,6 +6,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase 7 passed (2026-12-27):** `tools/gate.py` exits 0 on `build/gekkouroku_en.iso`: tests, phase 6's check, widths, a
   build that reads itself back, every changed byte accounted for, no Japanese in 1095 files, boots. It runs independent
   steps together (about 5 min); don't edit `tools/`, `script/` or `gfx/` while it runs.
+  - The harness runs checks with an invalid stdin: a `subprocess.run` that captures output needs `stdin=subprocess.DEVNULL`
+    or it dies with WinError 6 (fixed in `gate.py`, `check.py`, `exe.py`; the gate exits 0 that way too).
   - A new hook in `asm/text.asm` needs its address in `tools/patch_ranges.txt`, or the audit fails (six of the name entry's
     were missing). Only booting was checked here: no redrawn picture or movie of this session was seen in the emulator.
 - **Phase 6 passed (2026-12-27), again after the review of 4e79415:** every line is English and in a batch review, no

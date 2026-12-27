@@ -172,7 +172,8 @@ def assemble(data, work):
     widths.write_bytes(bytes(font.widths()))
     names = [a for k, p in (("IN", source), ("OUT", out), ("SEGMENT", segment), ("WIDTH_FILE", widths))
              for a in ("-strequ", k, p.resolve().as_posix())]
-    run = subprocess.run([ARMIPS, "asm/text.asm", *names], capture_output=True, text=True, cwd=ROOT)
+    run = subprocess.run([ARMIPS, "asm/text.asm", *names], capture_output=True, text=True, cwd=ROOT,
+                         stdin=subprocess.DEVNULL)  # stdin: as in gate.py
     if run.returncode or "warning" in run.stdout:
         raise SystemExit(run.stdout + run.stderr)
     assert out.stat().st_size == len(data), "the patch changed the size of the executable"

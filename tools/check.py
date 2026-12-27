@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def run(test):
     r = subprocess.run([sys.executable, "-X", "utf8", "-m", "pytest", "-q", test], cwd=ROOT, capture_output=True,
-                       text=True, encoding="utf-8")
+                       stdin=subprocess.DEVNULL, text=True, encoding="utf-8")  # stdin: as in gate.py
     lines = (r.stdout + r.stderr).strip().splitlines() or ["(no output)"]
     print(f"{test}: " + ("\n".join(lines) + f"\nexit {r.returncode}" if r.returncode else lines[-1]), flush=True)
     return r.returncode

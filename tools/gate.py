@@ -15,8 +15,9 @@ STAGES = [[["tools/check.py"], ["tools/batches.py", "check"], ["tools/width_gate
 
 
 def run(step):
-    r = subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-                       text=True, encoding="utf-8", errors="replace")
+    # stdin: the harness starts us with an invalid handle, which a captured run would inherit and crash on
+    r = subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                       stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
     print(f"== {' '.join(step)}: exit {r.returncode}\n{r.stdout}", flush=True)
     return r.returncode
 
