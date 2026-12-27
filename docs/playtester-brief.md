@@ -61,7 +61,12 @@ calls as the command that makes it. Buttons per system: `play.py --help`.
   after the last page is a walk or a menu tap, so batch exactly as many taps as there are pages, or tap the hero.
   Tap-to-walk: short legs (a far tap past an obstacle does nothing), tap an NPC twice (walk there, then talk),
   rooms can scroll past the screen edge, and exits are often marked with arrows.
-- <game-specific: controls, menus, where text hides>
+- PS2 pad: circle confirms, cross cancels, up/down move; in name entry square types and start confirms. Visual
+  novel scenes with free-time map, menus of choices and turn-based dungeon battles. Three lines of dialogue a box.
+- Already accepted as the original's own (don't report): "debag001" in s1508, seven W's over a name plate, pages
+  that end mid-sentence where the Japanese does. More: `docs/visual-qa-brief.md`.
+- Never seen on screen, look for them: "Can't be viewed yet", "Trigger Condition", "Victory Condition",
+  "End training and return to the surface?".
 
 ## Report
 ### Route

@@ -3803,7 +3803,7 @@
    "id": "00773b",
    "kind": "desc",
    "jp": "【武器・近】神座の木から作られた木刀",
-   "en": "Weapon/Near: Wooden[n]sword from a god's tree"
+   "en": "Weapon/Near: Wooden[n]sword from a sacred tree"
   },
   {
    "id": "007760",
@@ -3815,7 +3815,7 @@
    "id": "00777f",
    "kind": "desc",
    "jp": "【武器・近】邪を祓い鎮め、封じる木刀",
-   "en": "Weapon/Near: Wooden[n]sword: purges, seals evil"
+   "en": "Weapon/Near: Exorcises,[n]quells and seals evil"
   },
   {
    "id": "0077a4",
@@ -7259,7 +7259,7 @@
    "id": "00cec0",
    "kind": "desc",
    "jp": "【主人公】ターン終了時に、験力を４５回復する",
-   "en": "Hero: Restores 45 gen at[n]the end of each turn"
+   "en": "Hero: Restores 45 Gen at[n]the end of each turn"
   },
   {
    "id": "00ceed",

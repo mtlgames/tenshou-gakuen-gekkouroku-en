@@ -11725,8 +11725,9 @@
      582,
      77,
      6,
-     21
+     17
     ],
+    "valign": "bottom",
     "style": "chart",
     "size": 15,
     "align": "left",

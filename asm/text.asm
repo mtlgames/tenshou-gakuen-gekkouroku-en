@@ -104,6 +104,16 @@ NICKNAME    equ 0x12
 .org 0x145FFC
     jal     name_draw
 
+; ---- place banner: the string was copied to the 20 bytes at context + 0x211c, the banner's x right behind them --------
+.org 0x1379D8
+    jal     set_place
+.org 0x137A60
+    jal     set_place
+.org 0x137AF8
+    jal     set_place
+.org 0x1441F4
+    jal     place_draw          ; was jal 0x10F358, with s4 = context + 0x211c
+
 ; ---- backlog: 20 entries, the name was the first eight bytes of each ------------------------------------------------
 .org 0x13E2CC
     jal     log_name
@@ -820,6 +830,16 @@ set_name:                       ; a1 = string
     jr      ra
     nop
 
+set_place:                      ; a1 = string
+    la      a0, place
+    j       STRCPY
+    nop
+
+place_draw:
+    la      s4, place
+    j       0x10F358
+    nop
+
 name_width:
     la      a0, speaker
     j       line_width
@@ -1157,5 +1177,7 @@ hero_copies:
     .fill   32, 0
 log_names:
     .fill   20 * 32, 0
+place:                          ; the longest place name is condensed: two bytes a letter
+    .fill   96, 0
     .align  16                  ; the rest, up to cells_room, is free
 .close

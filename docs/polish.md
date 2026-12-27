@@ -267,7 +267,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `omake_000:000376`: reworded, was “Cheeeers! Huh, it's all gone alreadyyy. Date-kun! Another one, pleeease!!”, now “Cheeeers! Huh, it's all gone alreadyyy. Date-kun! Refill!!”
 - [x] `omake_000:000f20`: reworded, was “But we'll manage. Mm-hmm.”, now “But we'll be okay, right? Mm-hmm.”
 - [x] `omake_031:000506`: reworded, was “Slooowly, so you get a good taste of fear and pain, until you can't even scream anymore.”, now “Nice and slooow, so you can savor every bit of fear and pain, until you can't even scream anymore.”
-- [x] `omake_033:001c84`: reworded, was “Only listen to them talk in their sleep”, now “Just listen to them talk in their sleep”
+- [x] `omake_033:001c84`: reworded, was “Only listen to them talk in their sleep”, now “Just listen to their sleep talk”
 - [x] `omake_064:002600`: reworded, was “Yours in haste."”, now “Yours in haste.'”
 - [x] `omake_083:005ee9`: reworded, was “Heard the fortune with Yuuzaki”, now “Saw the fortune teller with Yuuzaki”
 - [x] `omake_083:005f06`: reworded, was “Heard the fortune with Tatewaki”, now “Saw the fortune teller with Tatewaki”
@@ -661,7 +661,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `s0308:00030d`: reworded, was “and I became able to wield them.”, now “That was when I learned to wield them.”
 - [x] `s0308d:0006f9`: reworded, was “But y'know, I'm not so sure about touching places that had nothing to do with it.”, now “But y'know, I'm not so sure about you touching places that had nothing to do with it!”
 - [x] `s0308d:00093c`: reworded, was “I mean, nobody would touch her otherwise. Right, {CALL}?”, now “I mean, without a reason like that, you'd never go touching someone. Right, {CALL}?”
-- [x] `s0308d:000d65`: reworded, was “I'll treat you to something sometime,[n]Ryou-chan♪”, now “Next time, it's my treeeat,[n]Ryou-chan♪”
+- [x] `s0308d:000d65`: reworded, was “I'll treat you to something sometime,[n]Ryou-chan♪”, now “Next time, it's my treeeat, Ryou-chan♪”
 - [x] `s0311:000058`: reworded, was “Next weekend, on Friday! It's the Tsukuyomi Academy Sports Festival!”, now “Friday of next week! It's the Tsukuyomi Academy Sports Festival!”
 - [x] `s0311:0001ce`: reworded, was “The events aaare... first, the relay! It's the final event, and it's worth lots of pointsss.”, now “The events aaare... first, the relay! It's the final event, and it's worth looots of points!”
 - [x] `s0312:0008ee`: reworded, was “Okaaay, has everyone picked their event like good little studentsss?”, now “Okaaay, has everyone picked their event like good little stuuudents?”
@@ -830,7 +830,7 @@ Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` a
 - [x] `s0503a:000478`: reworded, was “Th-That's all very well to say, but...”, now “Th-That's easy for you to say, but...”
 - [x] `s0503a:000636`: reworded, was “It's because I can't do so that I am forever being dragged into things.”, now “It's precisely because I can't that I am forever being dragged into things.”
 - [x] `s0503b:0001b1`: reworded, was “Okay! Then let's all three of us do our best.”, now “Okay! Then let's do our best, all three of us.”
-- [x] `s0503b:000288`: reworded, was “Ooh, that's my best friend! You totally get it![n]♪”, now “Ooh, that's my best friend! You totally get[n]iiit! ♪”
+- [x] `s0503b:000288`: reworded, was “Ooh, that's my best friend! You totally get it![n]♪”, now “Ooh, that's my best friend for you! You totally[n]get iiit! ♪”
 - [x] `s0503b:000534`: reworded, was “Don't get in their way.”, now “Leave the two of them alone.”
 - [x] `s0503c:00035d`: reworded, was “Then you'd be better off getting yourself home and studying.”, now “Then hurry up and go home and study.”
 - [x] `s0503c:0003d8`: reworded, was “If you've got time for that, you'd be better off getting yourself home and studying.”, now “If you've got time for that, hurry up and go home and study.”

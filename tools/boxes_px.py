@@ -64,7 +64,7 @@ BOXES = {
 
 MENU = 255  # a text menu holds that many bytes (0x17FAF8)
 CHARS = {"choice": 38, "card message": MENU, "shop message": MENU, "question": MENU, "description": 159,
-         "config help": 39, "chapter place": 18, "form of address": 31, "phrase": 63, "extras text": 650,
+         "config help": 39, "chapter place": 18, "place name": 95, "form of address": 31, "phrase": 63, "extras text": 650,
          "extras name": 511, "dictionary name": 511, "profile": 511, "album title": 511, "music title": 511}  # buffers of the CSV readers and of the save
 
 FILLS = {"save chapter": "18", "condition": "", "name prompt": "Nickname  ", "squad info": "mmmmm"}  # %s in these is this at its widest, not a name; "": has its own box
