@@ -137,7 +137,7 @@
    "id": "005e6e",
    "kind": "item",
    "jp": "神使　白鳥",
-   "en": "Messenger Shiratori"
+   "en": "Divine Messenger Shiratori"
   },
   {
    "id": "005e79",
@@ -149,7 +149,7 @@
    "id": "005e82",
    "kind": "item",
    "jp": "神使　白鳥",
-   "en": "Messenger Shiratori"
+   "en": "Divine Messenger Shiratori"
   },
   {
    "id": "005e8d",
@@ -161,7 +161,7 @@
    "id": "005e96",
    "kind": "item",
    "jp": "神使　白鳥",
-   "en": "Messenger Shiratori"
+   "en": "Divine Messenger Shiratori"
   },
   {
    "id": "005ea1",
@@ -179,7 +179,7 @@
    "id": "005eb5",
    "kind": "item",
    "jp": "ＦＲＰグローブ",
-   "en": "FRP Gloves"
+   "en": "Fiberglass Gloves"
   },
   {
    "id": "005ec4",
@@ -203,7 +203,7 @@
    "id": "005ee7",
    "kind": "item",
    "jp": "久盛乃手甲",
-   "en": "Kumori Gauntlets"
+   "en": "Hisamori Gauntlets"
   },
   {
    "id": "005ef2",
@@ -665,19 +665,19 @@
    "id": "00628a",
    "kind": "item",
    "jp": "和泉守国貞",
-   "en": "Izumi Kunisada"
+   "en": "Izuminokami Kunisada"
   },
   {
    "id": "006295",
    "kind": "item",
    "jp": "和泉守兼定１１",
-   "en": "Izumi Kanesada XI"
+   "en": "Izuminokami Kanesada XI"
   },
   {
    "id": "0062a4",
    "kind": "item",
    "jp": "和泉守兼定１２",
-   "en": "Izumi Kanesada XII"
+   "en": "Izuminokami Kanesada XII"
   },
   {
    "id": "0062b3",
@@ -869,7 +869,7 @@
    "id": "0063d8",
    "kind": "item",
    "jp": "女舞　橋引",
-   "en": "Maiden Dance: Bridge"
+   "en": "Maiden Dance: Bridge Pull"
   },
   {
    "id": "0063e3",
@@ -905,13 +905,13 @@
    "id": "00640a",
    "kind": "item",
    "jp": "荒舞　榊葉",
-   "en": "Wild Dance: Sakaki"
+   "en": "Wild Dance: Sakaki Leaves"
   },
   {
    "id": "006415",
    "kind": "item",
    "jp": "荒舞　龍天",
-   "en": "Wild Dance: Dragon"
+   "en": "Wild Dance: Sky Dragon"
   },
   {
    "id": "006420",
@@ -1139,37 +1139,37 @@
    "id": "0065d6",
    "kind": "item",
    "jp": "秘節四の節",
-   "en": "Secret Joint Four"
+   "en": "Secret Art: Fourth Joint"
   },
   {
    "id": "0065e1",
    "kind": "item",
    "jp": "秘節五の節",
-   "en": "Secret Joint Five"
+   "en": "Secret Art: Fifth Joint"
   },
   {
    "id": "0065ec",
    "kind": "item",
    "jp": "秘節六の節",
-   "en": "Secret Joint Six"
+   "en": "Secret Art: Sixth Joint"
   },
   {
    "id": "0065f7",
    "kind": "item",
    "jp": "５コンビＳ",
-   "en": "5 Combo S"
+   "en": "5-Ball Combination Shot"
   },
   {
    "id": "006602",
    "kind": "item",
    "jp": "６コンビＳ",
-   "en": "6 Combo S"
+   "en": "6-Ball Combination Shot"
   },
   {
    "id": "00660d",
    "kind": "item",
    "jp": "７コンビＳ",
-   "en": "7 Combo S"
+   "en": "7-Ball Combination Shot"
   },
   {
    "id": "006618",
@@ -1349,7 +1349,7 @@
    "id": "006713",
    "kind": "item",
    "jp": "真守造",
-   "en": "Sanemori Blade"
+   "en": "Sanemori's Blade"
   },
   {
    "id": "00671c",
@@ -1421,7 +1421,7 @@
    "id": "006785",
    "kind": "item",
    "jp": "拂八方　松風",
-   "en": "Eightfold Pine Wind"
+   "en": "Eightfold Sweep: Pinewind"
   },
   {
    "id": "006792",
@@ -1583,13 +1583,13 @@
    "id": "00688a",
    "kind": "item",
    "jp": "必殺搦手印",
-   "en": "Killer Gate Seal"
+   "en": "Deadly Rear Gate Seal"
   },
   {
    "id": "006895",
    "kind": "item",
    "jp": "全開搦手印",
-   "en": "Full Gate Seal"
+   "en": "Full-Power Rear Gate Seal"
   },
   {
    "id": "0068a0",
@@ -1649,7 +1649,7 @@
    "id": "0068fc",
    "kind": "item",
    "jp": "備州長船法光",
-   "en": "Osafune Norimitsu"
+   "en": "Bishuu Osafune Norimitsu"
   },
   {
    "id": "00690a",
@@ -1853,7 +1853,7 @@
    "id": "006a48",
    "kind": "item",
    "jp": "毒瓶割　豪",
-   "en": "Venom Splitter X"
+   "en": "Mighty Venom Splitter"
   },
   {
    "id": "006a53",
@@ -1865,13 +1865,13 @@
    "id": "006a58",
    "kind": "item",
    "jp": "晴眼　恵",
-   "en": "Clear Eye Grace"
+   "en": "Clear Eyes: Grace"
   },
   {
    "id": "006a61",
    "kind": "item",
    "jp": "晴眼　恵　弐",
-   "en": "Clear Eye Grace II"
+   "en": "Clear Eyes: Grace II"
   },
   {
    "id": "006a6e",
@@ -1883,7 +1883,7 @@
    "id": "006a79",
    "kind": "item",
    "jp": "魔狼の一瞥",
-   "en": "Wolf's Glare"
+   "en": "Demon Wolf's Glare"
   },
   {
    "id": "006a88",
@@ -2021,19 +2021,19 @@
    "id": "006b60",
    "kind": "item",
    "jp": "龍痺　抜",
-   "en": "Wyrm Draw"
+   "en": "Numbing Dragon Draw"
   },
   {
    "id": "006b69",
    "kind": "item",
    "jp": "龍痺　薙",
-   "en": "Wyrm Reap"
+   "en": "Numbing Dragon Sweep"
   },
   {
    "id": "006b72",
    "kind": "item",
    "jp": "龍痺　落",
-   "en": "Wyrm Drop"
+   "en": "Numbing Dragon Drop"
   },
   {
    "id": "006b7b",
@@ -2057,19 +2057,19 @@
    "id": "006b92",
    "kind": "item",
    "jp": "心眼印　閉",
-   "en": "Mind's Eye: Shut"
+   "en": "Mind's Eye Seal: Shut"
   },
   {
    "id": "006b9d",
    "kind": "item",
    "jp": "心眼印　寂",
-   "en": "Mind's Eye: Still"
+   "en": "Mind's Eye Seal: Still"
   },
   {
    "id": "006ba8",
    "kind": "item",
    "jp": "心眼印　閃",
-   "en": "Mind's Eye: Flash"
+   "en": "Mind's Eye Seal: Flash"
   },
   {
    "id": "006bb3",
@@ -2093,7 +2093,7 @@
    "id": "006bce",
    "kind": "item",
    "jp": "神犬　風天丸",
-   "en": "Hound Fuutenmaru"
+   "en": "Divine Hound Fuutenmaru"
   },
   {
    "id": "006bdb",
@@ -2651,13 +2651,13 @@
    "id": "006e61",
    "kind": "item",
    "jp": "クロウズドＷ",
-   "en": "Closed W"
+   "en": "Closed World"
   },
   {
    "id": "006e6e",
    "kind": "item",
    "jp": "千葉剣舞",
-   "en": "Thousand Leaf Dance"
+   "en": "Myriad-Leaf Sword Dance"
   },
   {
    "id": "006e77",
@@ -2735,7 +2735,7 @@
    "id": "006ef5",
    "kind": "item",
    "jp": "爪牙陣",
-   "en": "Claw and Fang Form"
+   "en": "Claw and Fang Formation"
   },
   {
    "id": "006efc",
@@ -2747,7 +2747,7 @@
    "id": "006f0b",
    "kind": "item",
    "jp": "日照剣征陣",
-   "en": "Sunlit Sword Form"
+   "en": "Sunlit Sword Formation"
   },
   {
    "id": "006f16",
@@ -2825,7 +2825,7 @@
    "id": "006ff2",
    "kind": "item",
    "jp": "体復超仙丹",
-   "en": "Full Elixir"
+   "en": "Full Healing Elixir"
   },
   {
    "id": "006ffd",
@@ -2843,7 +2843,7 @@
    "id": "00700f",
    "kind": "item",
    "jp": "体復超仙水",
-   "en": "Full Heal Water"
+   "en": "Full Healing Water"
   },
   {
    "id": "00701a",
@@ -2927,7 +2927,7 @@
    "id": "007083",
    "kind": "item",
    "jp": "全昇超香",
-   "en": "Grand Incense"
+   "en": "Grand All-Stat Incense"
   },
   {
    "id": "00708c",
@@ -2939,7 +2939,7 @@
    "id": "007097",
    "kind": "item",
    "jp": "攻退香",
-   "en": "Attack Bane"
+   "en": "Attack Bane Incense"
   },
   {
    "id": "00709e",
@@ -2951,7 +2951,7 @@
    "id": "0070a7",
    "kind": "item",
    "jp": "感退香",
-   "en": "Sense Bane"
+   "en": "Sense Bane Incense"
   },
   {
    "id": "0070ae",
@@ -2963,7 +2963,7 @@
    "id": "0070b7",
    "kind": "item",
    "jp": "防退香",
-   "en": "Defense Bane"
+   "en": "Defense Bane Incense"
   },
   {
    "id": "0070be",
@@ -2975,7 +2975,7 @@
    "id": "0070c7",
    "kind": "item",
    "jp": "瞬退香",
-   "en": "Speed Bane"
+   "en": "Speed Bane Incense"
   },
   {
    "id": "0070ce",
@@ -2987,7 +2987,7 @@
    "id": "0070d7",
    "kind": "item",
    "jp": "全退超香",
-   "en": "Grand Bane"
+   "en": "All-Stat Bane Incense"
   },
   {
    "id": "0070e0",
@@ -2999,7 +2999,7 @@
    "id": "0070eb",
    "kind": "item",
    "jp": "風魔封煙",
-   "en": "Wind Smoke"
+   "en": "Wind Sealing Smoke"
   },
   {
    "id": "0070f4",
@@ -3023,7 +3023,7 @@
    "id": "00710f",
    "kind": "item",
    "jp": "火魔封煙",
-   "en": "Fire Smoke"
+   "en": "Fire Sealing Smoke"
   },
   {
    "id": "007118",
@@ -3047,7 +3047,7 @@
    "id": "007133",
    "kind": "item",
    "jp": "土魔封煙",
-   "en": "Earth Smoke"
+   "en": "Earth Sealing Smoke"
   },
   {
    "id": "00713c",
@@ -3071,7 +3071,7 @@
    "id": "007157",
    "kind": "item",
    "jp": "雷魔封煙",
-   "en": "Bolt Smoke"
+   "en": "Lightning Sealing Smoke"
   },
   {
    "id": "007160",
@@ -3095,7 +3095,7 @@
    "id": "00717b",
    "kind": "item",
    "jp": "水魔封煙",
-   "en": "Water Smoke"
+   "en": "Water Sealing Smoke"
   },
   {
    "id": "007184",
@@ -3119,7 +3119,7 @@
    "id": "00719f",
    "kind": "item",
    "jp": "猛撃粉末",
-   "en": "Virulent Powder"
+   "en": "Fierce Strike Powder"
   },
   {
    "id": "0071a8",
@@ -3233,7 +3233,7 @@
    "id": "007264",
    "kind": "item",
    "jp": "蒼龍玉",
-   "en": "Seiryuu Orb"
+   "en": "Souryuu Orb"
   },
   {
    "id": "00726b",
@@ -3377,19 +3377,19 @@
    "id": "0073fa",
    "kind": "item",
    "jp": "神使　白鳥",
-   "en": "Messenger Shiratori"
+   "en": "Divine Messenger Shiratori"
   },
   {
    "id": "007405",
    "kind": "item",
    "jp": "神使　白鳥",
-   "en": "Messenger Shiratori"
+   "en": "Divine Messenger Shiratori"
   },
   {
    "id": "007410",
    "kind": "item",
    "jp": "神使　白鳥",
-   "en": "Messenger Shiratori"
+   "en": "Divine Messenger Shiratori"
   },
   {
    "id": "00741b",
@@ -3629,19 +3629,19 @@
    "id": "0075ce",
    "kind": "item",
    "jp": "神犬　風天丸",
-   "en": "Hound Fuutenmaru"
+   "en": "Divine Hound Fuutenmaru"
   },
   {
    "id": "0075db",
    "kind": "item",
    "jp": "神犬　風天丸",
-   "en": "Hound Fuutenmaru"
+   "en": "Divine Hound Fuutenmaru"
   },
   {
    "id": "0075e8",
    "kind": "item",
    "jp": "神犬　風天丸",
-   "en": "Hound Fuutenmaru"
+   "en": "Divine Hound Fuutenmaru"
   },
   {
    "id": "0075fa",
@@ -3797,7 +3797,7 @@
    "id": "007735",
    "kind": "item",
    "jp": "応援",
-   "en": "Cheering"
+   "en": "Cheer"
   },
   {
    "id": "00773b",
@@ -3971,7 +3971,7 @@
    "id": "007b93",
    "kind": "desc",
    "jp": "【武器・近】ＦＲＰグローブをはめた拳",
-   "en": "Weapon/Near: Fists in[n]FRP gloves"
+   "en": "Weapon/Near: Fists in[n]fiberglass gloves"
   },
   {
    "id": "007bb8",

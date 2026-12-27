@@ -20,6 +20,7 @@ TEXT, BOXES = "work/text.tsv", "docs/boxes.tsv"
 INSERTS = ((re.compile(r"\[c:600500\]"), "m" * 11), (re.compile(r"\[c:61[0-9a-f]*\]"), "m" * 12), (re.compile(r"\[c:60[0-9a-f]*\]"), "m" * 8))
 RUBY = re.compile(r"\(rubi@[^@]*@\d+\)|\(color@\d+\)")
 COMMAND = re.compile(r"\[[^\]]*\]")
+PLACEHOLDER = re.compile(r"\{[^}]*\}?")  # a translators' marker that tlform.expand could not fill
 # Names the developers typed where the same line of the parallel battle has the code for what the speaker calls the hero.
 SLIPS = {"（★結崎★）": "[c:610100]", "わかったか、草凪。": "わかったか、[c:610400]。"}
 
@@ -55,14 +56,16 @@ def wrapped(text, width):
     return lines
 
 
-CONDENSED = {"speaker name", "character name", "item name", "skill name", "dictionary name", "extras name", "prize name", "map place"}
+CONDENSED = {"speaker name", "character name", "item name", "skill name", "dictionary name", "extras name", "prize name", "map place",
+             "place name", "album title", "music title", "squad menu", "squad info", "result label", "name label", "name menu"}
 
 
 def fitted(stem, e):
-    """The English as the build stores it: a name too wide for its box goes into the condensed letters."""
+    """The English as the build stores it: a name or menu line too wide for its box goes into the condensed letters."""
     box, en = boxes_px.box(stem, e), e["en"]
-    if box and box.group in CONDENSED and en.isascii() and "[" not in en and "%" not in en and font.measure(en) > box.width:
-        return font.condensed(en)
+    lines = en.split("[n]")
+    if box and box.group in CONDENSED and en.isascii() and "%" not in en and not any("[" in line for line in lines):
+        return "[n]".join(font.condensed(line) if font.measure(line) > box.width else line for line in lines)
     return en
 
 
@@ -81,6 +84,8 @@ def problems(stem, e):
     if box is None:
         yield f"{where}: must stay Japanese (tools/boxes_px.py says why)"
         return
+    if left := PLACEHOLDER.findall(en):
+        yield f"{where}: {left} would show as typed: the Japanese of this line has no such command"
     if en.endswith("[n]") != jp.endswith("[n]"):
         yield f"{where}: [n] at the end differs from the Japanese"
     if boxes_px.FORMAT.findall(en) != boxes_px.FORMAT.findall(jp):

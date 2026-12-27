@@ -244,14 +244,14 @@
    "kind": "dlg",
    "speaker": "miz",
    "jp": "でも先生、[n]がんばって[c:611700]と[n]",
-   "en": "But Teacher will do her very best[n]"
+   "en": "But Teacher will do her very[n]best, [c:611700],[n]"
   },
   {
    "id": "000760",
    "kind": "dlg",
    "speaker": "miz",
    "jp": "コミュニケーションしますよー[n]",
-   "en": "to communicate with {CALL}![n]"
+   "en": "to communicate with you![n]"
   },
   {
    "id": "000794",

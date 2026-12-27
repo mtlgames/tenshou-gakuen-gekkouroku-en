@@ -47,13 +47,13 @@
    "id": "00018d",
    "kind": "dlg",
    "jp": "コ：コマンド技　自：自動発動技[n]を表わしています[n]",
-   "en": "Manual: a skill used by command Auto: a skill[n]that triggers by itself[n]"
+   "en": "Manual: a skill used by command[n]Auto: an automatic skill, which triggers[n]by itself[n]"
   },
   {
    "id": "0001cd",
    "kind": "dlg",
    "jp": "ブリーフィング－魂神[n]③自動発動技詳細[n]",
-   "en": "Briefing Screen (Tamagami) 3. Auto[n]Skill Details[n]"
+   "en": "Briefing Screen (Tamagami) 3. Automatic[n]Skill Details[n]"
   },
   {
    "id": "000200",
@@ -71,7 +71,7 @@
    "id": "00026c",
    "kind": "dlg",
    "jp": "自動発動技とは、様々な条件によって[n]自動に発動する技です[n]",
-   "en": "Auto skills trigger by themselves under[n]various conditions.[n]"
+   "en": "Automatic skills trigger by themselves under[n]various conditions.[n]"
   },
   {
    "id": "0002b1",
@@ -89,7 +89,7 @@
    "id": "000316",
    "kind": "dlg",
    "jp": "コ：コマンド技　自：自動発動技[n]を表わしています[n]",
-   "en": "Manual: a skill used by command Auto: a skill[n]that triggers by itself[n]"
+   "en": "Manual: a skill used by command[n]Auto: an automatic skill, which triggers[n]by itself[n]"
   },
   {
    "id": "000375",

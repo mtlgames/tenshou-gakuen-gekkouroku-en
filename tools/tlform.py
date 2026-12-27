@@ -88,9 +88,12 @@ def layout(en, stem, e):
     en = expand((en if stem == "exe" else en.strip()).removesuffix("[n]"), jp)
     if box.group in WRAPPED:
         room = len(boxes_px.budgets(e, box))
-        lines = [line for part in en.split("[n]") for line in fill(part, box.width, box.group)]
-        if len(lines) > room:  # too long as the translator broke it: only the box breaks lines then
-            lines = fill(en.replace("[n]", " "), box.width, box.group)
+        head, _, rest = en.partition("[n][n]")
+        # Too long as the translator broke it: then only the heading of a paragraph stays apart, then only the box breaks lines.
+        for text in (en, f"{head}[n]{rest.replace('[n]', ' ')}" if rest else en, en.replace("[n]", " ")):
+            lines = [line for part in text.split("[n]") for line in fill(part, box.width, box.group)]
+            if len(lines) <= room:
+                break
         en = "[n]".join(lines)
     return en + ("[n]" if jp.endswith("[n]") else "")
 

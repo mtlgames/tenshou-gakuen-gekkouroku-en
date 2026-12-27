@@ -1,0 +1,105 @@
+severity	id	why it stays
+important	exe:0e22f0	The tab holds the glossary of people, places and terms: Key Terms says so, Proper Nouns is a grammar word
+important	exe:0e6988	Stands alone as a name in a table or label, where every entry takes a capital; lowercase inside sentences
+important	exe:0e74a8	Letters and Numbers can't fit the 48 pixels of the name entry's button, even condensed; ABC is what such buttons say
+important	exe:0e7a38	Stands alone as a name in a table or label, where every entry takes a capital; lowercase inside sentences
+important	freebattle:000104	The caption's buffer in the engine holds 18 bytes; the full wording needs more
+important	h_adv_b_status:000294	Explains the labels Psn, Slp, Cnf and Par printed on the status pictures (24 pixels each), with the full words after them
+important	h_slg_b_skill:000438	Names the words the skill descriptions use: One and Area
+important	h_slg_b_tama:000167	Explains the tag Auto of the skill descriptions; Automatic there needs a third line in 18 of 30
+important	h_slg_b_tama:0002ea	Explains the tag Auto of the skill descriptions; Automatic there needs a third line in 18 of 30
+important	map/b1002:0001be	%s can be 160 pixels wide; with three names the line holds 330 pixels only with KO
+important	prm/syschr:00232b	Stands alone as a name in a table or label, where every entry takes a capital; lowercase inside sentences
+important	prm/sysitm:002e38	A description has two lines of 264 pixels; every fuller wording tried needs three
+important	prm/sysitm:00392e	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:00394d	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:00396a	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:00398d	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:003d34	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:003fde	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:004159	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:004612	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:00463b	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:004660	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:00468b	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:0046b6	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:0046df	HP is the label on the status bars and pictures, whose cell is 24 pixels wide; the text names what the screen shows
+important	prm/sysitm:004739	A description has two lines of 264 pixels; every fuller wording tried needs three
+important	prm/sysskl:005ef2	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:005efd	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:005f0a	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:005f17	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:005f22	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:005f31	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:006061	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:00606a	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:00631a	From the Shinsengumi's kusazeme, several swordsmen on one enemy: Swarm is the meaning, not grass
+important	prm/sysskl:00631f	From the Shinsengumi's kusazeme, several swordsmen on one enemy: Swarm is the meaning, not grass
+important	prm/sysskl:00632a	From the Shinsengumi's kusazeme, several swordsmen on one enemy: Swarm is the meaning, not grass
+important	prm/sysskl:0064f4	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:0064ff	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:00650a	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:006a36	Venom Splitter is the first game's name for the same technique (D9)
+important	prm/sysskl:006a3d	Venom Splitter is the first game's name for the same technique (D9)
+important	prm/sysskl:006e61	The Japanese name itself has the bare letter and nothing in the script says what it stands for; an expansion would be invented
+important	prm/sysskl:006ebe	Combination attack: the closing 陣 marks the set, and the literal names don't fit the skill box or the movie's title
+important	prm/sysskl:006ed6	Combination attack: the closing 陣 marks the set, and the literal names don't fit the skill box or the movie's title
+important	prm/sysskl:006f2c	Combination attack: the closing 陣 marks the set, and the literal names don't fit the skill box or the movie's title
+important	s0115:001cf5	This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+important	s0210:003bab	Fixed on its pair 003b9f, which now says Shield her
+important	s0210:0042f4	The caption's buffer in the engine holds 18 bytes; the full wording needs more
+important	s0327:000e2c	The Japanese line itself says MVP, as an English loan word
+important	s0905_01:00196f	The caption's buffer in the engine holds 18 bytes; the full wording needs more
+important	s1001_title:000074	The caption's buffer in the engine holds 18 bytes; the full wording needs more
+important	s1004_01:0018d0	The caption's buffer in the engine holds 18 bytes; the full wording needs more
+important	s1205:000be1	This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+important	s1210:00167c	This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+minor	map/b1703:0001a9	The condition line holds 330 pixels; the retainer wording needs 366
+minor	omake/album_08:00007c	Album captions are titles, in title case like all the others
+minor	omake/album_08:00009b	Album captions are titles, in title case like all the others
+minor	omake/album_10:00004a	Album captions are titles, in title case like all the others
+minor	omake/album_10:000063	Album captions are titles, in title case like all the others
+minor	omake/person_00:0002f8	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_00:000518	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_00:000746	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_00:000934	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_00:000b59	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_00:000d4b	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_00:000f1d	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_00:0017a7	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_01:00080f	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_01:00127c	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_01:001783	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/person_01:00187d	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/term_01:002022	Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+minor	omake/term_02:0009c7	The reviewer confirms the text follows the glossary
+minor	omake_101:0022e0	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_101:002309	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_102:0022e0	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_102:002309	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_104:002311	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_104:00233a	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_104:002363	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:0023ff	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:00242a	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:002453	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:00247e	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:0024a7	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:0024d0	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:0024f9	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:002522	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:00254b	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:002574	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:00259f	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	omake_105:0025c8	A choice quoted in the log keeps the double quotes the style rules give for speech
+minor	prm/sysskl:005df5	Camellia tells an English reader what the staff is named after; Himetsubaki would tell nothing
+minor	prm/sysskl:005dfe	Camellia tells an English reader what the staff is named after; Himetsubaki would tell nothing
+minor	prm/sysskl:005e07	Camellia tells an English reader what the staff is named after; Himetsubaki would tell nothing
+minor	s0305c:000049	This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+minor	s0315:0003f3	This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+minor	s0404d:000652	This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+minor	s0902a:000993	This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+minor	s0903:00046f	This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+minor	s1110:000a3d	Fixed in the line before, which carries the finding
+minor	s1505:0006ff	Fixed in the line before, which carries the finding
+minor	s1803a:0003ee	Fixed in the line before, which carries the finding

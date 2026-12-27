@@ -1,8 +1,9 @@
 """Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
 
     python -X utf8 tools/batches.py split [--size 5000] [--only GLOB]   work/tl/bNNN.tsv and build/terms_bNNN.txt
-    python -X utf8 tools/batches.py check [bNNN ...]      a batch's output; with no batch: phase 6's check (lint, story
-                                                          pass, graphics list)
+                                  [--gaps]                the lines no batch review covers, for tools/review.py
+    python -X utf8 tools/batches.py check [bNNN ...]      a batch's output; with no batch: phase 6's check (lint, batch
+                                                          reviews, story pass, graphics list)
     python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
     python -X utf8 tools/batches.py fix FILE [--dry] [--since PAIRS]   id<TAB>English rows from any batches: check, then
                                                           overwrite (--dry: check only); --since: skip rows whose English
@@ -247,15 +248,28 @@ def existing():
     return sorted(TL.glob("b[0-9][0-9][0-9].tsv"))
 
 
-def split(size, only="*"):
-    """Numbers on from the last batch and leaves out ids already batched. A chapter starts a new batch."""
+def no_batch_review(entries):
+    """Ids no finished batch review covers: work/tl/review/ holds what the reviewer read (.pairs), the report (.md) and the
+    hash of the pairs it is about (.sha1)."""
+    seen = set()
+    for p in (TL / "review").glob("*.pairs"):
+        note = p.with_suffix(".sha1")
+        if p.with_suffix(".md").exists() and note.exists() and note.read_text() == hashlib.sha1(p.read_bytes()).hexdigest():
+            seen |= {line.split(" ", 2)[1] for line in p.read_text(encoding="utf-8").splitlines() if line.startswith(">> ")}
+    return [i for i in entries if i not in seen]
+
+
+def split(size, only="*", gaps=False):
+    """Numbers on from the last batch and leaves out ids already batched. A chapter starts a new batch. gaps: the lines
+    without a batch review instead of those without English."""
     TL.mkdir(parents=True, exist_ok=True)
     (ROOT / "build").mkdir(exist_ok=True)
     taken = {r[0] for p in existing() for r in read_tsv(p)}
     n = max((int(p.stem[1:]) for p in existing()), default=0)
-    batches, chars, chapter = [], 0, None
-    for u in index().values():
-        if not needs_english(u) or u["id"] in taken or not fnmatch.fnmatchcase(u["stem"], only):
+    batches, chars, chapter, entries = [], 0, None, index()
+    wanted = set(no_batch_review(entries)) if gaps else {i for i, u in entries.items() if needs_english(u)} - taken
+    for u in entries.values():
+        if u["id"] not in wanted or not fnmatch.fnmatchcase(u["stem"], only):
             continue
         c = len(TOKEN.sub("", u["jp"]))
         if not batches or story_key(u["stem"])[:2] != chapter or chars + c > size or len(batches[-1]) >= MAX_ENTRIES:
@@ -351,14 +365,18 @@ def unreviewed(manifest, synopsis=ROOT / "docs/synopsis.md"):
 
 
 def phase_check(entries, terms):
-    """Phase 6 is done: lint, an ok/fixed story verdict on every chapter as the script is now, every graphics row redrawn."""
+    """Phase 6 is done: lint, every line in a batch review and its findings settled, an ok/fixed story verdict on every chapter as the script is now,
+    every graphics row redrawn."""
     failed = lint(entries, terms)
+    if gaps := no_batch_review(entries):
+        print(f"{len(gaps)} lines in no batch review (`batches.py split --gaps`, then tools/review.py): {gaps[:8]}")
+        failed = 1
     manifest = ROOT / "work/qa/story/manifest.tsv"
     if changed := unreviewed(manifest):
         print(f"story pass out of date, run `python -X utf8 tools/review.py story`: {', '.join(changed)}")
         failed = 1
     steps = [["tools/skill.py", "qa_gate.py", "check", str(manifest), str(ROOT / "work/qa/story/verdicts")],
-             ["tools/gfx.py", "check"], ["tools/movies.py", "check"]]
+             ["tools/findings.py"], ["tools/gfx.py", "check"],["tools/movies.py", "check"]]
     for step in steps:
         failed |= subprocess.run([sys.executable, "-X", "utf8", *step], cwd=ROOT).returncode != 0
     return int(failed)
@@ -496,7 +514,7 @@ def main(argv):
         return 0
     cmd, args = argv[0], list(argv[1:])
     if cmd == "split":
-        return split(int(opt(args, "--size", 5000)), opt(args, "--only", "*"))
+        return split(int(opt(args, "--size", 5000)), opt(args, "--only", "*"), "--gaps" in args)
     if cmd == "terms":
         return terms_missing()
     if cmd == "find":

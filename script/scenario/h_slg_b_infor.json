@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]①戦闘条件[n]",
-   "en": "Briefing Screen (Info) 1. Battle Conditions[n]"
+   "en": "Briefing Screen (Information) 1.[n]Battle Conditions[n]"
   },
   {
    "id": "00003d",
@@ -29,7 +29,7 @@
    "id": "0000e1",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]②部隊長ステータス[n]",
-   "en": "Briefing Screen (Info) 2. Squad Leader Stats[n]"
+   "en": "Briefing Screen (Information) 2. Squad[n]Leader Statistics[n]"
   },
   {
    "id": "000116",
@@ -41,13 +41,13 @@
    "id": "000131",
    "kind": "dlg",
    "jp": "簡易戦闘マップで選択した敵部隊の、[n]部隊長ステータスを表しています[n]",
-   "en": "Shows the stats of the leader of the enemy[n]squad selected on the simple battle map.[n]"
+   "en": "Shows the statistics of the leader of the[n]enemy squad selected on the simple[n]battle map.[n]"
   },
   {
    "id": "000183",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]③部隊員ステータス[n]",
-   "en": "Briefing Screen (Info) 3. Squad Member Stats[n]"
+   "en": "Briefing Screen (Information) 3. Squad[n]Member Statistics[n]"
   },
   {
    "id": "0001b8",
@@ -59,13 +59,13 @@
    "id": "0001d3",
    "kind": "dlg",
    "jp": "簡易戦闘マップで選択した敵部隊の、[n]部隊員ステータスを表しています[n]",
-   "en": "Shows the stats of the members of the enemy[n]squad selected on the simple battle map.[n]"
+   "en": "Shows the statistics of the members of[n]the enemy squad selected on the simple[n]battle map.[n]"
   },
   {
    "id": "000225",
    "kind": "dlg",
    "jp": "ブリーフィング－情報[n]④簡易戦闘マップ[n]",
-   "en": "Briefing Screen (Info) 4. Simple Battle Map[n]"
+   "en": "Briefing Screen (Information) 4. Simple[n]Battle Map[n]"
   },
   {
    "id": "000258",
@@ -83,7 +83,7 @@
    "id": "0002c6",
    "kind": "dlg",
    "jp": "敵の配置や敵のパラメータを[n]確認することができます[n]",
-   "en": "Here you can check the enemies' positions[n]and stats.[n]"
+   "en": "Here you can check the enemies' positions[n]and statistics.[n]"
   },
   {
    "id": "000327",

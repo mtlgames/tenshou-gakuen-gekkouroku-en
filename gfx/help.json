@@ -283,19 +283,8 @@
     "leading": 28
    },
    {
-    "inpaint": [
-     119,
-     143,
-     168,
-     24
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [116, 68, 172, 120],
+    "picture": "2209"
    },
    {
     "text": "Campus Map",
@@ -309,19 +298,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     295,
-     143,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [292, 68, 172, 120],
+    "picture": "2210"
    },
    {
     "text": "School Store\n(Equip)",
@@ -335,19 +313,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     471,
-     143,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [468, 68, 172, 120],
+    "picture": "2211"
    },
    {
     "text": "School Store\n(Buy)",
@@ -361,19 +328,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     119,
-     270,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [116, 196, 172, 120],
+    "picture": "2212"
    },
    {
     "text": "School Store\n(Sell)",
@@ -387,19 +343,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     471,
-     270,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [468, 196, 172, 120],
+    "picture": "2213"
    },
    {
     "text": "School Store\n(Exchange)",
@@ -413,19 +358,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     119,
-     401,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [116, 324, 172, 120],
+    "picture": "2214"
    },
    {
     "text": "Briefing Screen\n(Status)",
@@ -439,19 +373,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     295,
-     401,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [292, 324, 172, 120],
+    "picture": "2215"
    },
    {
     "text": "Briefing Screen\n(Equip)",
@@ -465,19 +388,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     471,
-     401,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [468, 324, 172, 120],
+    "picture": "2216"
    },
    {
     "text": "Briefing Screen\n(Affinity)",
@@ -499,7 +411,7 @@
     ]
    },
    {
-    "text": "Back to Help Select",
+    "text": "Back to Help Menu",
     "box": [
      304,
      246,
@@ -2250,7 +2162,7 @@
     "column": 425
    },
    {
-    "text": "Attack Bane",
+    "text": "Attack Bane Incense",
     "box": [
      331,
      165,
@@ -2307,7 +2219,7 @@
     "column": 576
    },
    {
-    "text": "Full Elixir",
+    "text": "Full Healing Elixir",
     "box": [
      487,
      140,
@@ -2950,7 +2862,7 @@
     "column": 576
    },
    {
-    "text": "Full Elixir",
+    "text": "Full Healing Elixir",
     "box": [
      487,
      140,
@@ -4826,7 +4738,7 @@
     "column": 577
    },
    {
-    "text": "Copper Ring",
+    "text": "Shakudou Ring",
     "box": [
      489,
      193,
@@ -4845,7 +4757,7 @@
     "column": 577
    },
    {
-    "text": "Drizzle Necklace",
+    "text": "Autumn Shower Necklace",
     "box": [
      489,
      210,
@@ -4883,7 +4795,7 @@
     "column": 582
    },
    {
-    "text": "Copper Ring",
+    "text": "Shakudou Ring",
     "box": [
      488,
      248,
@@ -5641,19 +5553,8 @@
     "leading": 28
    },
    {
-    "inpaint": [
-     119,
-     143,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [116, 68, 172, 120],
+    "picture": "3291"
    },
    {
     "text": "Field Screen\n(Move)",
@@ -5667,19 +5568,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     295,
-     143,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [292, 68, 172, 120],
+    "picture": "3292"
    },
    {
     "text": "Field Screen\n(Attack / Skill / Item)",
@@ -5693,19 +5583,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     471,
-     143,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [468, 68, 172, 120],
+    "picture": "3293"
    },
    {
     "text": "Field Screen\n(Combo Skill)",
@@ -5719,22 +5598,11 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     119,
-     270,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [116, 196, 172, 120],
+    "picture": "3294"
    },
    {
-    "text": "Field Screen\n(MVP)",
+    "text": "Field Screen\n(Top Performer)",
     "box": [
      119,
      270,
@@ -5745,19 +5613,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     471,
-     270,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [468, 196, 172, 120],
+    "picture": "3295"
    },
    {
     "text": "Briefing Screen\n(Setup)",
@@ -5771,22 +5628,11 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     119,
-     401,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [116, 324, 172, 120],
+    "picture": "3296"
    },
    {
-    "text": "Briefing Screen\n(Info)",
+    "text": "Briefing Screen\n(Information)",
     "box": [
      119,
      401,
@@ -5797,19 +5643,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     295,
-     401,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [292, 324, 172, 120],
+    "picture": "3297"
    },
    {
     "text": "Briefing Screen\n(Skill)",
@@ -5823,19 +5658,8 @@
     "leading": 20
    },
    {
-    "inpaint": [
-     471,
-     401,
-     168,
-     42
-    ],
-    "ink": [
-     240,
-     240,
-     240
-    ],
-    "near": 75,
-    "grow": 3
+    "small": [468, 324, 172, 120],
+    "picture": "3298"
    },
    {
     "text": "Briefing Screen\n(Tamagami)",
@@ -5857,7 +5681,7 @@
     ]
    },
    {
-    "text": "Back to Help Select",
+    "text": "Back to Help Menu",
     "box": [
      304,
      246,
@@ -8250,7 +8074,7 @@
     "column": 412
    },
    {
-    "text": "MVP",
+    "text": "Top Performer",
     "box": [
      362,
      224,
@@ -8312,7 +8136,7 @@
     "column": 424
    },
    {
-    "text": "MVP Bonus",
+    "text": "Top Performer Bonus",
     "box": [
      350,
      261,
@@ -8343,7 +8167,7 @@
     "column": 368
    },
    {
-    "text": "Please choose the MVP's bonus.",
+    "text": "Please choose the Top Performer's bonus.",
     "box": [
      371,
      173,
@@ -9543,7 +9367,7 @@
     "grow": 2
    },
    {
-    "text": "Info",
+    "text": "Information",
     "box": [
      312,
      85,
@@ -9777,7 +9601,7 @@
     "column": 364
    },
    {
-    "text": "Squad Info",
+    "text": "Squad Information",
     "box": [
      368,
      213,

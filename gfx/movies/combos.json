@@ -1,0 +1,154 @@
+{
+  "styles": {
+    "sub": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7, "size": 34, "box": [20, 250, 600, 52], "color": [255, 255, 255], "outline": [20, 60, 190, 2], "glow": [40, 120, 255, 5]},
+    "name": {"font": "PT_Serif-Web-Bold.ttf", "narrow": 0.7, "size": 66, "box": [16, 302, 608, 104], "outline": [20, 10, 30, 3], "shadow": [0, 0, 0, 3, 4]}
+  },
+  "sojin02": {
+    "still": 266, "slow": [104, 120],
+    "text": [
+      {"style": "sub", "text": "-Heart of Iron, Will of Stone-", "from": 133, "full": 141},
+      {"style": "name", "text": "Guardian at My Back", "from": 170, "full": 182, "color": [200, 255, 250], "color2": [20, 170, 230], "glow": [60, 220, 130, 9]}
+    ]
+  },
+  "sojin04": {
+    "still": 396, "slow": [227, 247],
+    "text": [
+      {"style": "sub", "text": "-Die to Keep Virtue-", "from": 260, "full": 268},
+      {"style": "name", "text": "Myriad-Leaf Sword Dance", "from": 338, "full": 350, "color": [160, 250, 255], "color2": [110, 90, 255], "glow": [90, 30, 200, 9]}
+    ]
+  },
+  "sojin05": {
+    "still": 360, "slow": [195, 215],
+    "text": [
+      {"style": "sub", "text": "-Calm the Soul, Stir the Soul-", "from": 228, "full": 236},
+      {"style": "name", "text": "Futari Shizuka Duet", "from": 280, "full": 292, "color": [255, 245, 170], "color2": [255, 150, 20], "glow": [120, 200, 255, 9]}
+    ]
+  },
+  "sojin06": {
+    "still": 346, "slow": [193, 213],
+    "text": [
+      {"style": "sub", "text": "-Great Faith Needs No Vows-", "from": 226, "full": 234},
+      {"style": "name", "text": "That Is Love...", "from": 276, "full": 288, "color": [255, 225, 215], "color2": [255, 90, 130], "glow": [255, 255, 255, 9]}
+    ]
+  },
+  "sojin07": {
+    "still": 352, "slow": [211, 231],
+    "text": [
+      {"style": "sub", "text": "-The Two Syllables A and Un-", "from": 244, "full": 252},
+      {"style": "name", "text": "Vajra Ratnakuta", "from": 292, "full": 304, "color": [255, 250, 180], "color2": [255, 120, 20], "glow": [200, 40, 0, 9]}
+    ]
+  },
+  "sojin08": {
+    "still": 316, "slow": [194, 214],
+    "text": [
+      {"style": "sub", "text": "-Sun, Moon and Stars-", "from": 227, "full": 235},
+      {"style": "name", "text": "United Hearts", "from": 280, "full": 292, "color": [255, 250, 170], "color2": [255, 110, 130], "glow": [255, 170, 210, 9]}
+    ]
+  },
+  "sojin09": {
+    "still": 295, "slow": [160, 180],
+    "text": [
+      {"style": "sub", "text": "-Back with Redoubled Force-", "from": 193, "full": 201},
+      {"style": "name", "text": "Dainichi Warding Art", "from": 243, "full": 255, "color": [255, 250, 180], "color2": [255, 140, 20], "glow": [40, 200, 180, 9]}
+    ]
+  },
+  "sojin10": {
+    "still": 376, "slow": [193, 213],
+    "text": [
+      {"style": "sub", "text": "-Spirit Ablaze-", "from": 226, "full": 234},
+      {"style": "name", "text": "Flame Dance Barrage", "from": 305, "full": 317, "color": [255, 200, 180], "color2": [225, 40, 60], "glow": [70, 220, 230, 9]}
+    ]
+  },
+  "sojin11": {
+    "still": 297, "slow": [155, 175],
+    "text": [
+      {"style": "sub", "text": "-Swift and Daring-", "from": 188, "full": 196},
+      {"style": "name", "text": "Warrior's Heart", "from": 232, "full": 244, "color": [255, 235, 150], "color2": [255, 130, 20], "glow": [110, 200, 40, 9]}
+    ]
+  },
+  "sojin12": {
+    "still": 401, "slow": [244, 264],
+    "text": [
+      {"style": "sub", "text": "-Where Life and Death Part-", "from": 277, "full": 285},
+      {"style": "name", "text": "Twin Cross Conquest", "from": 332, "full": 344, "color": [255, 240, 120], "color2": [255, 100, 60], "glow": [220, 40, 180, 9]}
+    ]
+  },
+  "sojin13": {
+    "still": 261, "slow": [119, 139],
+    "text": [
+      {"style": "sub", "text": "-Gods of Heaven and Earth-", "from": 152, "full": 160},
+      {"style": "name", "text": "Flash Twin Strike", "from": 201, "full": 213, "color": [210, 255, 255], "color2": [20, 180, 240], "glow": [20, 90, 160, 9]}
+    ]
+  },
+  "sojin14": {
+    "still": 282, "slow": [150, 170],
+    "text": [
+      {"style": "sub", "text": "-Smite Evil, Reveal the Right-", "from": 183, "full": 191},
+      {"style": "name", "text": "Tree Lightblade", "from": 231, "full": 243, "color": [170, 240, 255], "color2": [40, 110, 255], "glow": [60, 200, 160, 9]}
+    ]
+  },
+  "sojin15": {
+    "still": 374, "slow": [235, 247],
+    "text": [
+      {"style": "sub", "text": "-Dancing Unit-", "from": 260, "full": 268},
+      {"style": "name", "text": "Tsukuyomi Stars", "from": 300, "full": 312, "color": [255, 255, 255], "color2": [120, 190, 255], "glow": [40, 110, 230, 9]}
+    ]
+  },
+  "sojin17": {
+    "still": 347, "slow": [227, 247],
+    "text": [
+      {"style": "sub", "text": "-One Heart, Two Blades-", "from": 260, "full": 268},
+      {"style": "name", "text": "Claw and Fang Formation", "from": 305, "full": 317, "color": [255, 170, 150], "color2": [210, 20, 20], "glow": [190, 230, 60, 9]}
+    ]
+  },
+  "sojin19": {
+    "still": 347, "slow": [205, 225],
+    "text": [
+      {"style": "sub", "text": "-The Rising Sun Ascends-", "from": 238, "full": 246},
+      {"style": "name", "text": "Sunlit Sword Formation", "from": 290, "full": 302, "color": [255, 235, 140], "color2": [255, 120, 20], "glow": [230, 40, 170, 9]}
+    ]
+  },
+  "sojin20": {
+    "still": 348, "slow": [227, 247],
+    "text": [
+      {"style": "sub", "text": "-Calm the Soul, Stir the Soul-", "from": 260, "full": 268},
+      {"style": "name", "text": "Song of Great Peace", "from": 306, "full": 318, "color": [255, 250, 190], "color2": [240, 180, 20], "glow": [90, 150, 90, 9]}
+    ]
+  },
+  "sojin22": {
+    "still": 327, "slow": [181, 201],
+    "text": [
+      {"style": "sub", "text": "-Bound Like Glue and Lacquer-", "from": 214, "full": 222},
+      {"style": "name", "text": "Friends' Life Blade", "from": 258, "full": 270, "color": [230, 200, 255], "color2": [90, 90, 255], "glow": [60, 200, 255, 9]}
+    ]
+  },
+  "sojin26": {
+    "still": 506, "slow": [333, 353],
+    "text": [
+      {"style": "sub", "text": "-Pure Heaven, Mighty Strength-", "from": 366, "full": 374},
+      {"style": "name", "text": "When Heaven Shines", "from": 430, "full": 442, "color": [225, 200, 255], "color2": [140, 80, 220], "glow": [250, 200, 60, 9]}
+    ]
+  },
+  "sojin27": {
+    "still": 447, "slow": [311, 331],
+    "text": [
+      {"style": "sub", "text": "-A Flash of Radiance-", "from": 344, "full": 352},
+      {"style": "name", "text": "Dark Night Rondo", "from": 390, "full": 402, "color": [255, 190, 190], "color2": [230, 20, 50], "glow": [255, 230, 120, 9]}
+    ]
+  },
+  "sojin29": {
+    "still": 326, "slow": [203, 223],
+    "text": [
+      {"style": "sub", "text": "-Heaven Shines in Deep Silence-", "from": 236, "full": 244},
+      {"style": "name", "text": "When Heaven Falls", "from": 280, "full": 292, "color": [255, 245, 150], "color2": [255, 140, 20], "glow": [230, 40, 40, 9]}
+    ]
+  },
+  "sojin30": {
+    "still": 657,
+    "pan": {"base": 592, "above": 30, "rows": [[560, -40, 24], [572, 294, 334], [657, 222, 304]], "free": 230, "from": 520, "full": 546},
+    "text": [
+      {"style": "sub", "box": [20, 278, 600, 52], "text": "-Words Lasting as Heaven and Earth-", "from": 528, "full": 538},
+      {"style": "name", "box": [16, 326, 608, 104], "text": "Sun & Moon Never Fall", "from": 598, "full": 610, "color": [235, 190, 255], "color2": [150, 60, 210], "glow": [250, 190, 90, 9]}
+    ]
+  }
+}

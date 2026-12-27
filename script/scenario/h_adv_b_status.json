@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "情報画面用ステータス[n]①名前[n]",
-   "en": "Briefing Screen (Status) 1. Name[n]"
+   "en": "Information Screen (Status) 1. Name[n]"
   },
   {
    "id": "000039",
@@ -23,7 +23,7 @@
    "id": "0000a6",
    "kind": "dlg",
    "jp": "情報画面用ステータス[n]②基本ステータス①[n]",
-   "en": "Briefing Screen (Status) 2. Basic Stats 1[n]"
+   "en": "Information Screen (Status) 2. Basic[n]Statistics 1[n]"
   },
   {
    "id": "0000db",
@@ -41,7 +41,7 @@
    "id": "00013c",
    "kind": "dlg",
    "jp": "情報画面用ステータス[n]③基本ステータス②[n]",
-   "en": "Briefing Screen (Status) 3. Basic Stats 2[n]"
+   "en": "Information Screen (Status) 3. Basic[n]Statistics 2[n]"
   },
   {
    "id": "000171",
@@ -65,7 +65,7 @@
    "id": "00020f",
    "kind": "dlg",
    "jp": "情報画面用ステータス[n]④ステータス[n]",
-   "en": "Briefing Screen (Status) 4. Stats[n]"
+   "en": "Information Screen (Status) 4. Statistics[n]"
   },
   {
    "id": "00023e",
@@ -77,7 +77,7 @@
    "id": "000259",
    "kind": "dlg",
    "jp": "選択中キャラクターの[n]各種ステータスを表します[n]",
-   "en": "Shows the stats of the selected character.[n]"
+   "en": "Shows the selected character's statistics.[n]"
   },
   {
    "id": "000294",

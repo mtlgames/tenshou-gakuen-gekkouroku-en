@@ -321,14 +321,14 @@
    "kind": "dlg",
    "speaker": "kky",
    "jp": "せっかく、[n][c:610b00]の笑顔が見られると思い、[n]",
-   "en": "I came all the way to Tokyo[n]"
+   "en": "I thought I would at last see you[n]smile, [c:610b00],[n]"
   },
   {
    "id": "000b96",
    "kind": "dlg",
    "speaker": "kky",
    "jp": "東京まで来たというのに・・・[n]",
-   "en": "thinking I would at last see you[n]smile, {CALL}...[n]"
+   "en": "and I came all the way to Tokyo for it...[n]"
   },
   {
    "id": "000bca",

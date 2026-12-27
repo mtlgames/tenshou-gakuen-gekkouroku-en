@@ -405,14 +405,14 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "その中心を守る結界都市として作られ、[n]今も鎮守人たちを輩出する[n]",
-   "en": "Tenshou was built as the barrier-defended[n]city that guards its center. It still produces[n]shizumori today,[n]"
+   "en": "Tenshou was built as a barrier-defended city[n]to guard its center. It still sends out[n]shizumori today,[n]"
   },
   {
    "id": "000fab",
    "kind": "dlg",
    "speaker": "wak",
    "jp": "秘められた郷ですからね。[n]",
-   "en": "as a village kept hidden from the world.[n]"
+   "en": "and it is kept hidden from the world.[n]"
   },
   {
    "id": "000fdb",
@@ -503,7 +503,7 @@
    "kind": "dlg",
    "speaker": "wak",
    "jp": "そうして天照郷に引き取られて[n]天照の新たな血として育てられる制度を[n]",
-   "en": "Those children are taken in by Tenshou[n]Village and raised as its new blood.[n]"
+   "en": "There is a system by which Tenshou Village[n]takes those children in and raises them as its[n]new blood.[n]"
   },
   {
    "id": "001399",

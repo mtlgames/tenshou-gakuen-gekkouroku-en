@@ -755,7 +755,7 @@
    "id": "0df8a8",
    "kind": "menu",
    "jp": "編成[n]情報[n]装備[n]技[n]魂神[n]相性[n]セーブ",
-   "en": "Setup[n]Info[n]Equip[n]Skill[n]Tamagami[n]Affinity[n]Save"
+   "en": "Setup[n]Information[n]Equip[n]Skill[n]Tamagami[n]Affinity[n]Save"
   },
   {
    "id": "0df8d0",
@@ -779,7 +779,7 @@
    "id": "0df908",
    "kind": "menu",
    "jp": "部隊情報",
-   "en": "Squad Info"
+   "en": "Squad Information"
   },
   {
    "id": "0df918",
@@ -803,7 +803,7 @@
    "id": "0df9b0",
    "kind": "menu",
    "jp": "情報[n]技[n]装備[n]魂神",
-   "en": "Info[n]Skill[n]Equip[n]Tamagami"
+   "en": "Information[n]Skill[n]Equip[n]Tamagami"
   },
   {
    "id": "0df9d8",
@@ -1373,13 +1373,13 @@
    "id": "0e1e68",
    "kind": "menu",
    "jp": "功労者特典を選択してください",
-   "en": "Please choose the MVP's bonus."
+   "en": "Please choose the Top Performer's bonus."
   },
   {
    "id": "0e1f30",
    "kind": "menu",
    "jp": "功労者特典",
-   "en": "MVP Bonus"
+   "en": "Top Performer Bonus"
   },
   {
    "id": "0e1f40",
@@ -2123,7 +2123,7 @@
    "id": "0e7268",
    "kind": "menu",
    "jp": "興和苑",
-   "en": "Kouwaen Garden"
+   "en": "Kouwaen"
   },
   {
    "id": "0e7290",
@@ -2381,7 +2381,7 @@
    "id": "0e74a0",
    "kind": "menu",
    "jp": "名　",
-   "en": "Name "
+   "en": "Given Name"
   },
   {
    "id": "0e74a8",
@@ -2405,13 +2405,13 @@
    "id": "0e74c0",
    "kind": "menu",
    "jp": "空欄",
-   "en": "Gap"
+   "en": "Space"
   },
   {
    "id": "0e74c8",
    "kind": "menu",
    "jp": "削除",
-   "en": "Del"
+   "en": "Delete"
   },
   {
    "id": "0e74d0",
@@ -2723,7 +2723,7 @@
    "id": "0e7970",
    "kind": "menu",
    "jp": "報奨金",
-   "en": "Reward"
+   "en": "Reward Money"
   },
   {
    "id": "0e7988",
@@ -2735,7 +2735,7 @@
    "id": "0e7998",
    "kind": "menu",
    "jp": "功労者",
-   "en": "MVP"
+   "en": "Top Performer"
   },
   {
    "id": "0e79a8",

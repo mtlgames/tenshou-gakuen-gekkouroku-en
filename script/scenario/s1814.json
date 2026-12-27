@@ -181,7 +181,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "武器ならおれのを貸してやる。[n]",
-   "en": "I'll lend you one of my weapons.[n]"
+   "en": "If it's a weapon you need, I'll lend you mine.[n]"
   },
   {
    "id": "0005b4",
@@ -209,7 +209,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "行こう、[c:610400]。[n]武器ならおれのを貸してやる。[n]",
-   "en": "Let's go, [c:610400]. I'll lend you[n]one of my weapons.[n]"
+   "en": "Let's go, [c:610400]. If it's a[n]weapon you need, I'll lend you mine.[n]"
   },
   {
    "id": "000696",
@@ -265,7 +265,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "行こう[c:610400]。[n]武器ならおれのを貸してやる。[n]",
-   "en": "Let's go, [c:610400]. I'll lend you[n]one of my weapons.[n]"
+   "en": "Let's go, [c:610400]. If it's a[n]weapon you need, I'll lend you mine.[n]"
   },
   {
    "id": "00085e",
@@ -293,7 +293,7 @@
    "kind": "dlg",
    "speaker": "kos",
    "jp": "武器ならおれのを貸してやる。[n]",
-   "en": "I'll lend you one of my weapons.[n]"
+   "en": "If it's a weapon you need, I'll lend you mine.[n]"
   },
   {
    "id": "00095b",

@@ -3,9 +3,8 @@
     python -X utf8 tools/gfx_staffroll.py                 work/gfx/movies/staffroll.pss (and its .sha1, see below)
     python -X utf8 tools/gfx_staffroll.py still FRAME...  work/gfx/movies/staffroll.png: Japanese | English
 
-tools/movies.py has no scrolling step, so this writes staffroll.sha1 with movies' own stamp of the recipe
-{"script": "gfx_staffroll"} and movies.py then takes the file as up to date. tools/build.py calls fresh() first; a change to this
-file alone needs a run by hand.
+tools/movies.py has no scrolling step: for the recipe {"script": "gfx_staffroll"} its `make` calls main() here when the movie is
+not up to date.
 """
 import json
 import sys
@@ -453,13 +452,6 @@ def main():
         out.write_bytes(pss.replace(data, pss.encode(data, raw, changed)))
     note.write_text(movies.stamp("staffroll", recipe))
     print(f"staffroll: {len(changed)} of {count} frames changed")
-
-
-def fresh():
-    """Makes the staff roll when it isn't up to date; for the build."""
-    out, note = movies.OUT / "staffroll.pss", movies.OUT / "staffroll.sha1"
-    if not (out.exists() and note.exists() and note.read_text() == movies.stamp("staffroll", movies.recipes()["staffroll"])):
-        main()
 
 
 def still(numbers):

@@ -16,6 +16,7 @@ only. Steps, in order; a box is [x, y, w, h]:
                                                   scan lines, 4 rows apart
     {"moon": box, "centre", "radii", "left"}      the title screen's moon without its letters (tools/gfx_moon.py)
     {"copy": box, "picture": "NNNN"}             the same box of another Japanese picture with the same ground
+    {"small": box, "picture": "NNNN"}            the English screen of that help page, small and dark (the help overviews)
     {"erase_alpha": box, "below": 255}            pixels as opaque as the lettering become transparent
     {"stretch": box, "column": x}                 fill the box with the picture column x (for bars with a vertical shading)
     {"text": "..", "box": box, "style": name, ..}  one line, shrunk to fit; options: font, size, color [r, g, b(, a)], color2 (gradient
@@ -179,11 +180,27 @@ def ink_mask(area, step):
     return mask
 
 
+def shrunk(number, area):
+    """The screen shown on the help page `number`, in English, as the small dark picture area of the overview shows it. area stays
+    where the two languages agree, but not under its label (the lower part)."""
+    import cv2
+    h, w = area.shape[:2]
+    jp = original(rows()[number]).convert("RGBA")
+    jp, en = (np.array(p)[79:317, 291:631, :3].astype(np.float32) for p in (jp, draw(jp, *recipes()[number])))
+    red = ((en[:, :, 0] > 190) & (en[:, :, 1:].max(2) < 70)).astype(np.uint8)     # the page's frames round its items
+    clean = cv2.inpaint(en.astype(np.uint8), cv2.dilate(red, np.ones((3, 3), np.uint8)), 3, cv2.INPAINT_TELEA)
+    small = cv2.resize(clean, (w, h), interpolation=cv2.INTER_AREA) * .46 + 5
+    new = cv2.resize((np.abs(en - jp).max(2) > 24).astype(np.float32), (w, h), interpolation=cv2.INTER_AREA) > .02
+    new = cv2.dilate(new.astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+    new[h * 6 // 10:] = True
+    return np.where(new[:, :, None], small, area[:, :, :3])
+
+
 def draw(picture, steps, styles):
     a = np.array(picture.convert("RGBA"))
     whole = [0, 0, a.shape[1], a.shape[0]]
     for step in (s for one in steps for s in ([{"clear": whole}, {"box": whole} | one | {"text": one["replace"]}] if "replace" in one else [one])):
-        kind = next(k for k in ("clear", "fill", "patch", "copy", "inpaint", "moon", "erase_alpha", "stretch", "text", "palette") if k in step)
+        kind = next(k for k in ("clear", "fill", "patch", "copy", "small", "inpaint", "moon", "erase_alpha", "stretch", "text", "palette") if k in step)
         if kind == "palette":
             continue
         x, y, w, h = step["box"] if kind == "text" else step[kind]
@@ -201,6 +218,8 @@ def draw(picture, steps, styles):
             area[:] = np.tile(source, (h // th + 1, w // tw + 1, 1))[:h, :w]
         elif kind == "copy":
             area[:] = np.array(original(rows()[step["picture"]]).convert("RGBA"))[y:y + h, x:x + w]
+        elif kind == "small":
+            area[:, :, :3] = shrunk(step["picture"], area)
         elif kind == "stretch":
             area[:] = a[y:y + h, step["column"]][:, None].copy()
         elif kind == "erase_alpha":

@@ -23,7 +23,7 @@
    "id": "0000a6",
    "kind": "dlg",
    "jp": "ブリーフィング－編成[n]②ステータス[n]",
-   "en": "Briefing Screen (Setup) 2. Stats[n]"
+   "en": "Briefing Screen (Setup) 2. Statistics[n]"
   },
   {
    "id": "0000d5",
@@ -35,7 +35,7 @@
    "id": "00010c",
    "kind": "dlg",
    "jp": "選択しているキャラクターの[n]各種ステータスを表しています[n]",
-   "en": "Shows the stats of the selected character.[n]"
+   "en": "Shows the selected character's statistics.[n]"
   },
   {
    "id": "000151",
@@ -47,7 +47,7 @@
    "id": "0001a0",
    "kind": "dlg",
    "jp": "戦闘時の各種ステータスに[n]様々な影響を与えます[n]",
-   "en": "which has various effects on the stats[n]in battle.[n]"
+   "en": "which has various effects on the statistics[n]in battle.[n]"
   },
   {
    "id": "0001db",

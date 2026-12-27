@@ -191,6 +191,9 @@ Excellency" (Misaki for Ayahito), 結奈はん "Yuina-han" (Mikami), 婆や "Nan
 | 禁錮四神結界 | Four Gods Prison Barrier | | | |
 | 禁魔自在結界 | Tenma-Warding Barrier | | | |
 | 鬼王 | Demon King / Demon Kings | | 八鬼王 "Eight Demon Kings" | |
+| 亜水蛟 | Water Mizuchi | | as in the first game | Water Wyrm |
+| 亜金蛟 | Metal Mizuchi | | as in the first game | Metal Wyrm |
+| 亜木蛟 | Wood Mizuchi | | as in the first game | Wood Wyrm |
 | 十三連座 / １３連座 | Thirteen Linked Seals / Linked Seals | | | |
 | 御封地 | Sealed Ground / Seal Site | | | |
 | 御封石 | Seal Stone | | | |

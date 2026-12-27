@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "情報画面用装備[n]①アイテムカテゴリー[n]",
-   "en": "Briefing Screen (Equip) 1. Item Categories[n]"
+   "en": "Information Screen (Equip) 1. Item Categories[n]"
   },
   {
    "id": "000041",
@@ -59,7 +59,7 @@
    "id": "00023e",
    "kind": "dlg",
    "jp": "情報画面用装備[n]②アイテム一覧[n]",
-   "en": "Briefing Screen (Equip) 2. Item List[n]"
+   "en": "Information Screen (Equip) 2. Item List[n]"
   },
   {
    "id": "000269",
@@ -89,7 +89,7 @@
    "id": "000382",
    "kind": "dlg",
    "jp": "情報画面用装備[n]③アイテム詳細[n]",
-   "en": "Briefing Screen (Equip) 3. Item Details[n]"
+   "en": "Information Screen (Equip) 3. Item Details[n]"
   },
   {
    "id": "0003ad",
@@ -107,7 +107,7 @@
    "id": "000416",
    "kind": "dlg",
    "jp": "情報画面用装備[n]④ステータス[n]",
-   "en": "Briefing Screen (Equip) 4. Stats[n]"
+   "en": "Information Screen (Equip) 4. Statistics[n]"
   },
   {
    "id": "00043f",
@@ -119,7 +119,7 @@
    "id": "000476",
    "kind": "dlg",
    "jp": "選択しているキャラクターの[n]各種ステータスを表しています[n]",
-   "en": "Shows the stats of the selected character.[n]"
+   "en": "Shows the selected character's statistics.[n]"
   },
   {
    "id": "0004dd",

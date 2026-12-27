@@ -5,7 +5,7 @@
    "id": "000010",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]②基本ステータス[n]",
-   "en": "Field Screen (Attack / Skill / Item) 2.[n]Basic Stats[n]"
+   "en": "Field Screen (Attack / Skill / Item) 2.[n]Basic Statistics[n]"
   },
   {
    "id": "000049",
@@ -23,7 +23,7 @@
    "id": "0000ad",
    "kind": "dlg",
    "jp": "基本ステータスが表示されます[n]",
-   "en": "and other basic stats.[n]"
+   "en": "and other basic statistics.[n]"
   },
   {
    "id": "0000da",
@@ -101,7 +101,7 @@
    "id": "00038c",
    "kind": "dlg",
    "jp": "フィールド攻撃・技・道具用[n]④対象基本ステータス[n]",
-   "en": "Field Screen (Attack / Skill / Item) 4. Target's[n]Basic Stats[n]"
+   "en": "Field Screen (Attack / Skill / Item) 4. Target's[n]Basic Statistics[n]"
   },
   {
    "id": "0003c9",
@@ -119,7 +119,7 @@
    "id": "000429",
    "kind": "dlg",
    "jp": "敵の基本ステータスが表示されます[n]",
-   "en": "and the enemy's basic stats are shown.[n]"
+   "en": "and the enemy's basic statistics are shown.[n]"
   },
   {
    "id": "00045a",

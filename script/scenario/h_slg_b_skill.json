@@ -107,7 +107,7 @@
    "id": "0003b8",
    "kind": "dlg",
    "jp": "吹：吹き飛ばし効果（数値が[n]高いほど敵を遠くに吹き飛ばす）[n]",
-   "en": "Blow: knockback (the higher the number, the[n]farther the enemy is blown away)[n]"
+   "en": "Knockback: the higher the number, the[n]farther the enemy is blown away[n]"
   },
   {
    "id": "0003ff",

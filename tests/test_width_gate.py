@@ -8,7 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.append(str(ROOT / "tools"))
 import arc  # noqa: E402
 import boxes_px  # noqa: E402
+import build  # noqa: E402
 import marker  # noqa: E402
+import tlform  # noqa: E402
 import width_gate  # noqa: E402
 
 pytestmark = pytest.mark.skipif(not Path(arc.ISO).exists(), reason="no dump in rom/")
@@ -29,6 +31,15 @@ def test_marker_text_fits_its_boxes():
 def test_lint(en, wrong):
     found = list(width_gate.problems("scenario/s0101", {"id": "000001", "kind": "dlg", "jp": "あ[n]", "en": en}))
     assert any(wrong in f for f in found) if wrong else not found
+
+
+def test_a_marker_the_japanese_has_no_command_for_is_refused(monkeypatch):
+    e = {"id": "000451", "kind": "dlg", "jp": "鍛えてもらうわ。[n]"}
+    e["en"] = tlform.layout("I'll have {CALL} drill you.", "scenario/s1819", e)
+    assert any("{CALL}" in f for f in width_gate.problems("scenario/s1819", e))
+    monkeypatch.setattr(boxes_px, "entries", lambda: [("scenario/s1819", e)])
+    with pytest.raises(ValueError, match="CALL"):
+        build.script_texts()
 
 
 def test_a_wide_name_is_stored_condensed():

@@ -137,7 +137,7 @@
    "id": "0004ee",
    "kind": "dlg",
    "jp": "ショップ画面用装備[n]⑤ステータス[n]",
-   "en": "School Store (Equip) 5. Stats[n]"
+   "en": "School Store (Equip) 5. Statistics[n]"
   },
   {
    "id": "00051b",
@@ -155,13 +155,13 @@
    "id": "000571",
    "kind": "dlg",
    "jp": "それぞれの商品の装備後の[n]ステータス変化を見ることができます[n]",
-   "en": "and you can see how the stats would change[n]with it equipped.[n]"
+   "en": "and you can see how equipping it would[n]change the statistics.[n]"
   },
   {
    "id": "0005ba",
    "kind": "dlg",
    "jp": "ステータス変化は[n]各ステータス数値の下に[n]",
-   "en": "The changes are shown below each[n]stat's number,[n]"
+   "en": "The changes are shown below each statistic,[n]"
   },
   {
    "id": "0005ef",

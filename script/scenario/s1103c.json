@@ -104,14 +104,14 @@
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "[c:610f00]が観たい[n]って言ったら、[n]",
-   "en": "I didn't know what I was going to do[n]"
+   "en": "If you'd said you wanted to see[n]it, [c:610f00],[n]"
   },
   {
    "id": "00037b",
    "kind": "dlg",
    "speaker": "yuk",
    "jp": "どうしようかと思ってた。[n]",
-   "en": "if you said you wanted to see it, {CALL}.[n]"
+   "en": "I don't know what I would have done.[n]"
   },
   {
    "id": "0003ab",

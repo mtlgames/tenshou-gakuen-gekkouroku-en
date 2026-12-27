@@ -2,5 +2,1787 @@
 
 Minor findings of the reviews, ticked when fixed or ruled out. `tools/gate.py` and the release fail on an open box.
 
-- [x] Phase 6 reviews: every Minor was fixed in the round that raised it.
-- [x] Phase 6, third review: copies of one line with different English now fail `batches.py check`.
+- [x] Phase 6 review of d39eeea, Minor 1 (old lettering on the intro's name cards 2203, 2205): fixed on all nine name cards
+  (2190, 2191, 2196-2198, 2200, 2202, 2203, 2205): one mask over the letters and what hangs below the rule, rule redrawn.
+- [x] Phase 6 review of d39eeea, Minor 2 (this list named no ids): fixed, the list below names each.
+- [x] Phase 6 review of d39eeea, Minor 3 (`docs/status.md` contradicted itself): fixed, rewritten.
+
+## Minors of the batch reviews (written by `tools/findings.py polish`)
+
+- [x] `0801a_fake:00001a`: reworded, was “Showing the first free time.”, now “Displaying the first free-time period.”
+- [x] `0801b_fake:00001a`: reworded, was “Showing the second free time.”, now “Displaying the second free-time period.”
+- [x] `aut00_test:000099`: reworded, was “A pleasure to know you.”, now “I look forward to seeing more of you.”
+- [x] `aut00_test:00046e`: reworded, was “That's because the ground beneath this sanctuary leads straight down to Yomi.”, now “That's because beneath this sanctuary, the way leads straight down to Yomi.”
+- [x] `aut00_test:000502`: reworded, was “Go and make sure with your own eyes.”, now “Check for yourself, with your own two eyes.”
+- [x] `battle/s0105v:00017c`: reworded, was “Specifically, these are commands such as Attack, Skill and Item.”, now “That means commands such as Attack, Skill and Item.”
+- [x] `battle/s0105v:0005ef`: reworded, was “Note! Attacks cannot be canceled.”, now “Careful! Attacks cannot be canceled.”
+- [x] `battle/s0108:000066`: reworded, was “His LT value is above average, but there's no sign of a tamagami.”, now “His LT value is average or better, but there's no sign of a tamagami.”
+- [x] `battle/s0110:000292`: reworded, was “Items can only be used in battle if you equip them beforehand, on the briefing screen for example.”, now “You can only use items in battle if you equip them beforehand, on the briefing screen for example.”
+- [x] `battle/s0118v:000173`: reworded, was “This section explains squads, which determine the order of action.”, now “This section explains squads, which determine the turn order.”
+- [x] `battle/s0118v:0001ef`: reworded, was “The units within a squad have no fixed order of action.”, now “The units within a squad have no fixed turn order.”
+- [x] `battle/s0118v:0002dc`: reworded, was “The squad leader unit influences the other units in the squad.”, now “The squad leader influences the other units in the squad.”
+- [x] `battle/s0118v:00039e`: reworded, was “A Leader Effect works on units that enter the aura that appears during movement.”, now “A Leader Effect works on units that enter the aura shown during movement.”
+- [x] `battle/s0204v01:00022c`: reworded, was “Seeing who we're up against, yeah. Don't worry, I asked Rin to handle the cleanup.”, now “Yeah, sounds like this one's no pushover. Don't worry, I asked Rin to handle the cleanup.”
+- [x] `battle/s0204v02:0008e2`: reworded, was “Be careful of tamagami activating automatically.”, now “Watch out for tamagami that activate automatically.”
+- [x] `battle/s0207v01:000212`: reworded, was “Seeing who we're up against, yeah. Don't worry, I asked Rin to handle the cleanup.”, now “Yeah, sounds like this one's no pushover. Don't worry, I asked Rin to handle the cleanup.”
+- [x] `battle/s0211v:0000f8`: reworded, was “All right, let's do thi--”, now “All right! And a one, and a two--”
+- [x] `battle/s0403v01:00001a`: reworded, was “Aaand done! Guess that's the cleaning finished, huh?”, now “Aaand done! Guess that's the trash taken out, huh?”
+- [x] `battle/s0507v01:00001a`: reworded, was “Sounds like the Instructor's side has started.”, now “Sounds like the Instructor's started fighting, too.”
+- [x] `battle/s0510v01:0001ea`: reworded, was “This one's no ordinary enemy. He's bad news.”, now “This one's no ordinary enemy. He's way too dangerous.”
+- [x] `battle/s0510v01:00034f`: reworded, was “Hah. I'm not so rusty that I need a bunch of baby chicks worrying about me.”, now “Hah. I'm not so rusty that I need a bunch of greenhorns worrying about me.”
+- [x] `battle/s0709v:0000b3`: reworded, was “Turning on each other? Pointless struggle.”, now “Turning on each other? It won't save you.”
+- [x] `battle/s0709v:00021e`: reworded, was “What a naughty boy. Would you like a spanking?”, now “What a naughty boy. Are you asking for a little punishment?”
+- [x] `battle/s0906v:000097`: reworded, was “No biggie, we'll just smash our way through! Forget fancy tricks, go right in the front!”, now “No biggie, we'll just smash our way through! Forget fancy tricks, we're going in head-on!”
+- [x] `battle/s0x01_01v:00026e`: reworded, was “Your gen power, your life, your blood... until you're all shriveled and dry,”, now “Your gen power, your life force, your blood... until you're all shriveled and dry,”
+- [x] `battle/s0x01_01v:0007c1`: reworded, was “I'll suck the gen power, the life and the blood right out of you.”, now “I'll suck the gen power, the life force and the blood right out of you.”
+- [x] `battle/s0x01_01v:000804`: reworded, was “Every last bit of you all.”, now “Every last drop of every last one of you.”
+- [x] `battle/s0x01_01v:000aca`: reworded, was “Of all the presumptuous...”, now “What presumptuous nonsense...”
+- [x] `battle/s0x01_01v:000f2d`: reworded, was “You also... You were a tenma too.”, now “So you... were a tenma as well.”
+- [x] `battle/s0x01_01v:00126d`: reworded, was “This is unsightly.”, now “A disgraceful sight.”
+- [x] `battle/s0x01_02v:001a51`: reworded, was “You have obtained the ultimate weapon.”, now “Obtained the ultimate weapon.”
+- [x] `battle/s1003v01:000a3a`: reworded, was “My sword is a sword that brings death.”, now “My sword brings death.”
+- [x] `battle/s1003v01:000ca9`: reworded, was “Aaall right, you guys, time to pay you back for picking on our cute little junior!”, now “Aaall right, you guys, time to pay you back for picking on our sweet little Yuu!”
+- [x] `battle/s1005v01:000190`: reworded, was “We have a thoroughly prepared plan,”, now “Our plan has been worked out to the last detail,”
+- [x] `battle/s1005v01:0001c0`: reworded, was “and thanks to them, we had all the time we needed to make ready.”, now “and thanks to them, we had ample time to prepare.”
+- [x] `battle/s1005v01:000767`: reworded, was “Curse youuu... You can't do this to me... Not to me... Not mere humans...”, now “Nooo... How could I... How could I lose... to a bunch of humans...!?”
+- [x] `battle/s1103v:00001a`: reworded, was “Okay, since we've got the chance, this'll be live-combat style on a tough setting.”, now “Okay, since we've got the chance, I'm cranking up the difficulty. This'll be just like real combat.”
+- [x] `battle/s1103v:0000c9`: reworded, was “Something irregular could always pop up along the way,”, now “A curveball or two could always turn up along the way,”
+- [x] `battle/s1105v01:000230`: reworded, was “Ugh... Everyone, don't move. We're completing the formation as we are!”, now “Ugh... Everyone, hold your positions. We'll complete the formation just like this!”
+- [x] `battle/s1402v:000243`: reworded, was “He was my senpai on Tenshoukan's Committee. He was the President before ours when we were students.”, now “He was my senpai on Tenshoukan's Committee. He was President right before our generation, when we were students.”
+- [x] `battle/s1404v01:0005fd`: reworded, was “when you burned this whole area to the ground? The "cinnabar flame-burst chain"?”, now “when you burned this whole area to the ground? The 'cinnabar flame-burst chain'?”
+- [x] `battle/s1606v:00001a`: reworded, was “Ooooh, there they aaare! That many of them is kinda gross, huh?”, now “Ooooh, there they aaare! So many of them, it's kinda gross, huh?”
+- [x] `battle/s1704v01:000188`: reworded, was “That's true. You do say something good once in a while.”, now “That's true. Even you say something smart once in a while.”
+- [x] `battle/s1704v01:000708`: reworded, was “Worthy indeed of those who felled Rashou... So I would say, and yet I cannot fathom it.”, now “As one would expect of those who felled Rashou... So I would say, and yet I cannot fathom it.”
+- [x] `battle/s1723v01:0002c8`: reworded, was “Go. Cross Yomotsu Hirasaka, you too. The one you love is there.”, now “You go, too. Cross Yomotsu Hirasaka. The one you love is there.”
+- [x] `battle/testtamagamup02:0000a8`: reworded, was “Heavenly Beast Enko's way of attacking has changed.”, now “Heavenly Beast Enko's attacks have changed.”
+- [x] `battle/testtamagamup02:000175`: reworded, was “Magician of the Abyss's way of attacking has changed.”, now “Magician of the Abyss's attacks have changed.”
+- [x] `battle/testtamagamup02:000244`: reworded, was “Vanishing Apostle's way of attacking has changed.”, now “Vanishing Apostle's attacks have changed.”
+- [x] `battle/testtamagamup03:0000a8`: reworded, was “Demon Wolf Ginga's way of attacking has changed.”, now “Demon Wolf Ginga's attacks have changed.”
+- [x] `battle/testtamagamup03:000175`: reworded, was “Kamaitachi Mizukaze's way of attacking has changed.”, now “Kamaitachi Mizukaze's attacks have changed.”
+- [x] `battle/testtamagamup03:000242`: reworded, was “Beast God Nue's way of attacking has changed.”, now “Beast God Nue's attacks have changed.”
+- [x] `battle/testtamagamup04:0000a8`: reworded, was “Secret Butterfly Youki's way of attacking has changed.”, now “Secret Butterfly Youki's attacks have changed.”
+- [x] `battle/testtamagamup04:000175`: reworded, was “Old Tanuki Maru's way of attacking has changed.”, now “Old Tanuki Maru's attacks have changed.”
+- [x] `battle/testtamagamup04:000242`: reworded, was “Spirit Hare Nami's way of attacking has changed.”, now “Spirit Hare Nami's attacks have changed.”
+- [x] `exe:0da5a0`: reworded, was “%s came back to normal.”, now “%s returned to normal.”
+- [x] `exe:0da6a8`: reworded, was “%s gained %d training.”, now “%s gained %d Training points.”
+- [x] `exe:0dc640`: reworded, was “Quit the game and return to the title?”, now “Quit the game and return to the title screen?”
+- [x] `exe:0df420`: reworded, was “You do not meet the conditions to deploy.”, now “The conditions to deploy have not been met.”
+- [x] `exe:0e1e58`: reworded, was “Defeated x %2d”, now “Enemies Defeated x %2d”
+- [x] `exe:0e1f40`: reworded, was “Gained %3d training”, now “Gained %3d Training”
+- [x] `exe:0e2060`: reworded, was “Watch the event scenes you have seen so far.”, now “View the event scenes you have seen so far.”
+- [x] `exe:0e21b0`: reworded, was “Sounds”, now “SE Gallery”
+- [x] `exe:0e7268`: reworded, was “Kouwaen Garden”, now “Kouwaen”
+- [x] `exe:0e74b0`: reworded, was “End”, now “OK”
+- [x] `exe:0e7970`: reworded, was “Reward”, now “Reward Money”
+- [x] `file_a:000008`: reworded, was “Text of file A. Next button: go to the previous script.”, now “Text of file A. Press Next for the previous script.”
+- [x] `file_b:000008`: reworded, was “Text of file B. Next button: go to the previous script.”, now “Text of file B. Press Next for the previous script.”
+- [x] `h_adv_b_aisho:0000e6`: reworded, was “gets along well with at that point in time.”, now “gets along well with at the moment.”
+- [x] `h_adv_b_dress:0000bb`: reworded, was “There are two item categories: Weapons / Gear, and Items.”, now “There are two item categories: Weapons / Gear and Items.”
+- [x] `h_adv_b_dress:0003c8`: reworded, was “Shows the details of the item. The numbers at the top right are the number equipped / the total you own.”, now “Shows the details of the item. The numbers at the top right show how many are equipped / how many you own.”
+- [x] `h_adv_b_status:000070`: reworded, was “Shows the character who is selected now.”, now “Shows the currently selected character.”
+- [x] `h_adv_b_status:0001cb`: reworded, was “When training reaches 100, the character goes up to the next level.”, now “When Training reaches 100, the character goes up to the next level.”
+- [x] `h_adv_map:000431`: reworded, was “who are going around with you now.”, now “who are with you right now.”
+- [x] `h_adv_s_change:000010`: reworded, was “School Store (Exchange) 1. Total and Left”, now “School Store (Trade) 1. Total and Left”
+- [x] `h_adv_s_change:000058`: reworded, was “Total is the total number of Cinnabar Shards you are about to exchange.”, now “Total is the total number of Cinnabar Shards you are about to trade.”
+- [x] `h_adv_s_change:00009d`: reworded, was “Left is the number of Cinnabar Shards you have now.”, now “Left shows how many Cinnabar Shards you have now.”
+- [x] `h_adv_s_change:0000dc`: reworded, was “When you exchange Cinnabar Shards, that number is deducted from it.”, now “When you trade Cinnabar Shards, that number is deducted from it.”
+- [x] `h_adv_s_change:0002ed`: reworded, was “Shows the number of the item in the selected item category and how many there are in total.”, now “Shows the selected item's number and how many items its category has in total.”
+- [x] `h_adv_shopbuy:000058`: reworded, was “Total is the total price of the goods you have selected.”, now “Total shows the combined price of the goods you have selected.”
+- [x] `h_adv_shopbuy:000099`: reworded, was “Funds is the money you have now.”, now “Funds shows how much money you have now.”
+- [x] `h_adv_shopbuy:0000ca`: reworded, was “When you buy goods, their price is deducted from it.”, now “When you buy goods, their price is deducted from your funds.”
+- [x] `h_adv_shopbuy:00029c`: reworded, was “To equip something you bought with Buy,”, now “To equip something you got through Buy,”
+- [x] `h_adv_shopdress:000058`: reworded, was “Total is the total price of the gear you are about to buy and equip.”, now “Total shows the combined price of the gear you are about to buy and equip.”
+- [x] `h_adv_shopsell:000058`: reworded, was “Total is the total price of the items you are about to sell.”, now “Total shows the combined price of the items you are about to sell.”
+- [x] `h_adv_shopsell:00009b`: reworded, was “Funds is the money you have now.”, now “Funds shows how much money you have now.”
+- [x] `h_adv_shopsell:0000ce`: reworded, was “When you sell items, their price is added to it.”, now “When you sell items, their price is added to your funds.”
+- [x] `h_slg_b_hensei:000151`: reworded, was “The Emotion Bonus icon shows the character's emotion at that point in time,”, now “The Emotion Bonus icon shows the character's current emotion,”
+- [x] `h_slg_b_hensei:000224`: reworded, was “that the character on display has when made squad leader.”, now “that the displayed character has when made squad leader.”
+- [x] `h_slg_b_hensei:00070e`: reworded, was “The first space in each Setup Window is the space for the squad leader.”, now “The first slot in each Setup Window is for the squad leader.”
+- [x] `h_slg_b_infor:000291`: reworded, was “The simple battle map is a small version of the battle map.”, now “The simple battle map is a scaled-down view of the battlefield.”
+- [x] `h_slg_b_infor:0002c6`: reworded, was “Here you can check the enemies' positions and parameters.”, now “Here you can check the enemies' positions and statistics.”
+- [x] `h_slg_b_skill:0000aa`: reworded, was “Skill category icons show the kinds of skills.”, now “The icons stand for the skill categories.”
+- [x] `h_slg_b_skill:0000e9`: reworded, was “There are five kinds. From the left of the screen, they are”, now “There are five kinds. From left to right, they are”
+- [x] `h_slg_b_skill:0001a4`: reworded, was “Shows the number of the skill in the selected category and how many there are in total.”, now “Shows the selected skill's number and how many skills its category has in total.”
+- [x] `h_slg_b_skill:0002bb`: reworded, was “Elements: Green: Wood, Red: Fire, Brown: Earth, Yellow: Metal, Blue: Water”, now “Green: Wood / Red: Fire / Brown: Earth / Yellow: Metal / Blue: Water”
+- [x] `h_slg_b_skill:0003b8`: reworded, was “Blow: knockback (the higher the number, the farther the enemy is blown away)”, now “Knockback: the higher the number, the farther the enemy is blown away”
+- [x] `h_slg_b_tama:000076`: reworded, was “Shows the tamagami's name, a description and so on.”, now “Shows the tamagami's name and description.”
+- [x] `h_slg_b_tama:000114`: reworded, was “Shows the details of the tamagami skill that you choose and use yourself with the Skill command.”, now “Shows the details of the tamagami skill that you activate yourself with the Skill command.”
+- [x] `h_slg_f_active:000064`: reworded, was “Move the cursor to a character, and the level, HP, gen power”, now “Move the cursor over a character to see the level, HP, gen power”
+- [x] `h_slg_f_active:0000ad`: reworded, was “and other basic stats are shown.”, now “and other basic statistics.”
+- [x] `h_slg_f_active:0002cb`: reworded, was “If the elements work in your favor and make it an advantage attack,”, now “If the elements give your attack an advantage,”
+- [x] `h_slg_f_active:000340`: reworded, was “To make battles easier, use advantage attacks as much as you can.”, now “To make battles easier, use the elements to your advantage as much as you can.”
+- [x] `h_slg_f_active:000493`: reworded, was “Controls: Up / Down buttons: Select menu”, now “Controls: Up / Down buttons: Select command”
+- [x] `h_slg_f_active:0004ea`: reworded, was “Select a character who can be selected on the field”, now “Choose an available character on the field”
+- [x] `h_slg_f_active:000564`: reworded, was “Select the commands of the field menu to suit the situation”, now “Choose the commands in the field menu that suit the situation”
+- [x] `h_slg_f_active:0005a9`: reworded, was “and fight your way through the battle.”, now “to carry the battle forward.”
+- [x] `h_slg_f_hoka:000187`: reworded, was “so consider the state the character is in and choose carefully.”, now “so think about what the character needs and choose carefully.”
+- [x] `h_slg_f_move:000336`: reworded, was “The mark above the head of each character unit is the squad icon.”, now “The mark above each character's head is the squad icon.”
+- [x] `h_slg_f_move:000514`: reworded, was “In each squad leader's movement range, a light shows the range of the Leader Effect.”, now “Within each squad leader's movement range, a light shows the area of the Leader Effect.”
+- [x] `h_slg_f_move:0005aa`: reworded, was “The moment when it takes effect is different for each effect.”, now “When it takes effect depends on the Leader Effect.”
+- [x] `h_slg_f_sojin:000107`: reworded, was “Press the ○ button there”, now “Then press the ○ button”
+- [x] `h_slg_f_sojin:00012b`: reworded, was “to check the conditions for using that Combo Skill, too.”, now “to check the conditions for using that Combo Skill.”
+- [x] `help:000046`: reworded, was “Which help do you want to see?”, now “Which help topic do you want to see?”
+- [x] `help:000092`: reworded, was “Advantage Help”, now “Elemental Advantage Help”
+- [x] `help:0001b0`: reworded, was “To go back to Help Select, choose Back.”, now “Choose Back to return to the help menu.”
+- [x] `help:000206`: reworded, was “Do you want to go back to Help Select?”, now “Return to the help menu?”
+- [x] `hon:000013`: reworded, was “Came to the library.”, now “Arrived at the library.”
+- [x] `jump_story:00002f`: reworded, was “Jump to a scene of your choice. Please select an episode.”, now “Jumps to a scene of your choice. Please select the episode to start from.”
+- [x] `jump_story:000853`: reworded, was “Episode 3: After the eyecatch 14”, now “Episode 3: After the eyecatch (14)”
+- [x] `jump_story:000873`: reworded, was “Episode 3: After the eyecatch 18”, now “Episode 3: After the eyecatch (18)”
+- [x] `jump_story:0008a3`: reworded, was “Episode 3: After the eyecatch 21”, now “Episode 3: After the eyecatch (21)”
+- [x] `jump_story:000a93`: reworded, was “Episode 3: After the eyecatch 14”, now “Episode 3: After the eyecatch (14)”
+- [x] `jump_story:000ad5`: reworded, was “Episode 3: After the eyecatch 18”, now “Episode 3: After the eyecatch (18)”
+- [x] `jump_story:000b17`: reworded, was “Episode 3: After the eyecatch 21”, now “Episode 3: After the eyecatch (21)”
+- [x] `kyu:000013`: reworded, was “Came to the old school building.”, now “Arrived at the old school building.”
+- [x] `map/b0101:00015f`: reworded, was “Odd Exchange Student (Tsukuyomi Academy, VT Room)”, now “Mysterious Exchange Student (Tsukuyomi, VT Room)”
+- [x] `map/b0301:000184`: reworded, was “Eliminate enemy Squad A's leader”, now “Eliminate enemy Squad A leader”
+- [x] `map/b0401:00015f`: reworded, was “The Committee's Power (Tenshou,Ranpeki Heights)”, now “The Committee's Power (Tenshou, Ranpeki Heights)”
+- [x] `map/b0491:00015f`: reworded, was “An Evil Power (Tenshou,Ranpeki Heights)”, now “An Evil Power (Tenshou, Ranpeki Heights)”
+- [x] `map/b0681:00018b`: reworded, was “%s and Hikaru down”, now “%s and Hikaru fall”
+- [x] `map/b0902:00019f`: reworded, was “Secure entry to Tower of Wind”, now “Secure a way into Tower of Wind”
+- [x] `map/b1001:00015f`: reworded, was “Battle in the Shaft (Aqua-Line, In the Tower of Wind)”, now “Battle in the Shaft (Aqua-Line, Tower of Wind Interior)”
+- [x] `map/b1002:00015f`: reworded, was “Fury (Aqua-Line, In the Tower of Wind)”, now “Fury (Aqua-Line, Tower of Wind Interior)”
+- [x] `map/b1301:000195`: reworded, was “Transport helicopter destroyed”, now “The transport helicopter is lost”
+- [x] `map/b1302:00015f`: reworded, was “Demon King Ootakemaru (Tenshou,Futatsutsukuri Cave)”, now “Demon King Ootakemaru (Tenshou, Futatsutsukuri Cave)”
+- [x] `map/b1303:00015f`: reworded, was “Touchstone (Tenshou,Futatsutsukuri Cave)”, now “Touchstone (Tenshou, Futatsutsukuri Cave)”
+- [x] `map/b1393:00015f`: reworded, was “Clash of Blades (Tenshou,Futatsutsukuri Cave)”, now “Clash of Blades (Tenshou, Futatsutsukuri Cave)”
+- [x] `map/b1402:00015f`: reworded, was “Barrier (Tenshou,Futatsutsukuri Cave)”, now “Barrier (Tenshou, Futatsutsukuri Cave)”
+- [x] `map/b1403:00015f`: reworded, was “A Demon in Battle (Tenshou,Futatsutsukuri Cave)”, now “A Demon in Battle (Tenshou, Futatsutsukuri Cave)”
+- [x] `map/b1601:00015f`: reworded, was “Mist Barrier:Invasion (Tsukuyomi Academy, East Wing)”, now “Mist Barrier: Invasion (Tsukuyomi Academy, East Wing)”
+- [x] `map/b1602:00015f`: reworded, was “Mist Barrier:Struggle (Tsukuyomi Academy, North Gate)”, now “Mist Barrier: Struggle (Tsukuyomi Academy, North Gate)”
+- [x] `map/b1603:00015f`: reworded, was “Mist Barrier:Assault (Tsukuyomi Academy, West Wing)”, now “Mist Barrier: Assault (Tsukuyomi Academy, West Wing)”
+- [x] `map/b1701:00015f`: reworded, was “Mist Barrier:Defense (Tsukuyomi Academy, North Gate)”, now “Mist Barrier: Defense (Tsukuyomi Academy, North Gate)”
+- [x] `map/b1703:0001a9`: kept “Purify Kureha, Demon King's aide”: The condition line holds 330 pixels; the retainer wording needs 366
+- [x] `map_test_1:00016d`: reworded, was “Show person 2 to 1 Done.”, now “Show person 2 to 1. Done.”
+- [x] `mapend:00000d`: reworded, was “This is the end of map mode. It can't go back to the very start, so it ends here.”, now “This is the end of map mode. There is no way back to the very start, so it ends here.”
+- [x] `mini_gg:000117`: reworded, was “Congratulations! You won this prize: {PRIZE}!”, now “Congratulations! You won: {PRIZE}!”
+- [x] `mini_pzl:0000c0`: reworded, was “Sliding puzzle, start!”, now “The sliding puzzle begins!”
+- [x] `mini_pzl:0000e6`: reworded, was “START button: Give up SELECT button: Show the finished picture”, now “START button: Give up SELECT button: Show the picture”
+- [x] `naka:000013`: reworded, was “Came to the courtyard.”, now “Arrived at the courtyard.”
+- [x] `omake/album_02:000065`: reworded, was “Aim for Bread-Eating Master!”, now “Become the Bread-Eating Master!”
+- [x] `omake/album_02:0000ac`: reworded, was “The Class Runner's Fine Dash”, now “The Class Runner at Full Speed”
+- [x] `omake/album_02:0000c0`: reworded, was “we are the champion!”, now “We Are the Champions!”
+- [x] `omake/album_03:00005a`: reworded, was “Crying Love at the Edge of Ranpeki Heights!”, now “Shouting Love from the Edge of Ranpeki Heights!”
+- [x] `omake/album_04:000017`: reworded, was “Heaven and Moon and...”, now “The Heavens and the Moon and...”
+- [x] `omake/album_05:0000be`: reworded, was “Peeping Exposed!”, now “Caught Peeping!”
+- [x] `omake/album_06:00002a`: reworded, was “Thoughts Far Away”, now “Lost in Thought”
+- [x] `omake/album_08:00007c`: kept “A Shizumori Possessed by a Tenma”: Album captions are titles, in title case like all the others
+- [x] `omake/album_08:00009b`: kept “A Shizumori Freed from a Tenma”: Album captions are titles, in title case like all the others
+- [x] `omake/album_10:00004a`: kept “Tatewaki Attacked by a Tenma”: Album captions are titles, in title case like all the others
+- [x] `omake/album_10:000063`: kept “Tatewaki & Hikaru Fight a Tenma”: Album captions are titles, in title case like all the others
+- [x] `omake/album_13:00003d`: reworded, was “The Group at a Loss Before the Barrier”, now “The Group Stands Frozen Before the Barrier”
+- [x] `omake/album_14:000017`: reworded, was “Houzouin in a Loincloth + Extra”, now “Houzouin in a Loincloth... and Then Some”
+- [x] `omake/album_17:000155`: reworded, was “Staff Roll”, now “Staff Credits”
+- [x] `omake/bgm_00:0000f4`: reworded, was “Tsukuyomi Inside the Barrier”, now “Tsukuyomi: Inside the Barrier”
+- [x] `omake/gg:000056`: reworded, was “A boy who meets all with honest feelings”, now “A boy who wears his heart on his sleeve”
+- [x] `omake/gg:0000d1`: reworded, was “A boy whose hatred of tenma is abnormal”, now “A boy who hates tenma beyond all reason”
+- [x] `omake/gg:0000fc`: reworded, was “Sexy dynamite with charm to spare”, now “A sexy bombshell with charm to spare”
+- [x] `omake/gg:0001ba`: reworded, was “The staunch girl who runs the Committee”, now “The steadfast girl who runs the Committee”
+- [x] `omake/gg:0002b8`: reworded, was “The grown-up woman you must protect”, now “The mature woman you must protect”
+- [x] `omake/gg:000366`: reworded, was “Breaker Yuuzaki's Thomas flair”, now “Breaker Yuuzaki's Thomas flare”
+- [x] `omake/gg:0003ce`: reworded, was “A spirit throw, all staked on this card”, now “Spirit throw! Everything rides on this card!”
+- [x] `omake/gg:00064d`: reworded, was “His goal? He who knows no restraint”, now “What is he after? He knows no restraint”
+- [x] `omake/gg:000674`: reworded, was “A hidden heart, true to her own feelings”, now “She hides her heart, yet stays true to it”
+- [x] `omake/gg:000940`: reworded, was “Three speed-shamisen brothers: eldest”, now “Three shredding shamisen brothers: eldest”
+- [x] `omake/gg:000966`: reworded, was “Three speed-shamisen brothers: middle”, now “Three shredding shamisen brothers: middle”
+- [x] `omake/gg:00098c`: reworded, was “Three speed-shamisen brothers: youngest”, now “Three shredding shamisen brothers: youngest”
+- [x] `omake/gg:000a32`: reworded, was “A shoulder of glass”, now “A throwing arm made of glass”
+- [x] `omake/gg:000a4e`: reworded, was “Major league material”, now “Major-league material”
+- [x] `omake/gg:000aa6`: reworded, was “Its face is cracked”, now “Its cover is blown, and its face is cracked”
+- [x] `omake/gg:000ba6`: reworded, was “Has a poor complexion”, now “Looking a bit pale”
+- [x] `omake/gg:000e11`: reworded, was “Moneybags No. 1”, now “Moneybags Number 1”
+- [x] `omake/gg:000e31`: reworded, was “Moneybags No. 2”, now “Moneybags Number 2”
+- [x] `omake/option:000083`: reworded, was “Change playback of character voices.”, now “Adjust character voice playback.”
+- [x] `omake/option:0000b3`: reworded, was “Change the controller vibration.”, now “Adjust the controller vibration.”
+- [x] `omake/option:0000e3`: reworded, was “Change playback of lines in battle.”, now “Adjust voice playback in battle.”
+- [x] `omake/option:00010d`: reworded, was “Change playback of battle effects.”, now “Adjust battle effect playback.”
+- [x] `omake/person_00:0002f8`: kept “Tsukuyomi Academy General Course Class 2-B SG Course[n][n]January 28 Aquarius / Type B”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_00:0003c5`: reworded, was “He used to live in Tenshou Village, but moved to Tokyo. The Yuuzaki are a family of old martial arts, and from early childhood his father put him through harsh training, expecting him to become a shizumori.”, now “He used to live in Tenshou Village, but moved to Tokyo. The Yuuzaki have a long tradition of martial arts, and from early childhood his father put him through harsh training, expecting him to become a shizumori.”
+- [x] `omake/person_00:0004d7`: reworded, was “After the battle, too, his friendship with the hero goes on.”, now “Even after the battle, his friendship with the hero goes on.”
+- [x] `omake/person_00:000518`: kept “Tsukuyomi Academy General Course Class 2-B SG Course[n][n]April 1 Aries / Type A”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_00:000746`: kept “Tsukuyomi Academy General Course Class 2-B SG Course[n][n]April 24 Taurus / Type AB”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_00:00083e`: reworded, was “Her gen power began to show when she was small, and she could sense others' feelings. For a time this made her close her heart.”, now “Her gen power began to show when she was small, and she could sense others' feelings. For a time this made her shut everyone out.”
+- [x] `omake/person_00:0008e0`: reworded, was “But since around the time she met the hero, her smile is often seen.”, now “But since around the time she met the hero, she has been smiling more and more.”
+- [x] `omake/person_00:000934`: kept “Tsukuyomi Academy General Course Class 2-B SG Course[n][n]November 19 Scorpio / Type O”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_00:00097d`: reworded, was “Kousei Kenmochi[n][n]Class 2-B at Tsukuyomi Academy, SG course. He has strong gen power and is a first-rate swordsman, but he tends to act alone and often upsets the teamwork. The first character of his name, normally 'Subaru', is given the irregular reading 'Kou'.”, now “Kousei Kenmochi[n][n]Class 2-B at Tsukuyomi Academy, SG course. He has strong gen power and is a first-rate swordsman, but he tends to act alone and often disrupts the squad's teamwork. The first character of his name, normally 'Subaru', is given the irregular reading 'Kou'.”
+- [x] `omake/person_00:000a6c`: reworded, was “In his past, when he was small, his parents were killed by a tenma.”, now “His parents were killed by a tenma when he was small.”
+- [x] `omake/person_00:000af0`: reworded, was “But in the hero, who fights not for himself but for the sake of someone else, he finds a hope of his own.”, now “But in the hero, who fights not for himself but for the sake of others, he finds hope for himself.”
+- [x] `omake/person_00:000b59`: kept “Tsukuyomi Academy General Course Class 3-C SG Course[n][n]July 7 Cancer / Type B”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_00:000ce9`: reworded, was “Half cut off from her family, but after the battle, it seems, she went home with the hero.”, now “Half cut off from her family, she went home once, it seems, with the hero after the battle.”
+- [x] `omake/person_00:000d4b`: kept “Tsukuyomi Academy General Course Class 2-B SG Course[n][n]December 10 Sagittarius / Type O”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_00:000f1d`: kept “Tsukuyomi Academy General Course Class 1-B SG Course”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_00:001377`: reworded, was “After the battle, she comes to Tokyo once a month to check on the hero, whose time as an exchange student was extended by a year.”, now “After the battle, she comes to Tokyo at least once a month to check on the hero, whose exchange was extended by a year.”
+- [x] `omake/person_00:001426`: reworded, was “Kiichi Nishina[n][n]Class 1-1 at Tenshoukan High School, Student Executive Committee. A son of the Nishina, a family of ninja blood, he has been trained in ninja arts. Friendly, but a little timid.”, now “Kiichi Nishina[n][n]Class 1-1 at Tenshoukan High School, member of the Student Executive Committee. A son of the Nishina, a long line of ninja, he has been trained in the ninja arts. Friendly, but a little timid.”
+- [x] `omake/person_00:001523`: reworded, was “He is aiming to become an exchange student to Tsukuyomi Academy, where the hero's own exchange was extended by a year.”, now “He hopes to come as an exchange student himself to Tsukuyomi Academy, where the hero's stay was extended by a year.”
+- [x] `omake/person_00:0017a7`: kept “Tsukuyomi Academy General Course Class 2-B[n][n][n]February 8 Aquarius / Type A”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_00:00190b`: reworded, was “She was also a mainstay to the hero as he went to the grueling battle with Ootakemaru. Now that he has lost his gen power, she is still where his heart finds rest.”, now “She also gave the hero the strength to go into the grueling battle with Ootakemaru. Even now that he has lost his gen power, she is still the one his heart leans on.”
+- [x] `omake/person_00:001a07`: reworded, was “Makisaburou Date[n][n]Class 3-C at Tsukuyomi Academy. President of the Film Club. He drags the members around with his boundless energy and passion, but at times shows that he is thoughtful in small things.”, now “Makisaburou Date[n][n]Class 3-C at Tsukuyomi Academy. President of the Film Club. He runs the members ragged with his boundless energy and passion, but now and then shows them small kindnesses.”
+- [x] `omake/person_00:001af0`: reworded, was “He is now roaming the world, but drops in on Tsukuyomi Academy's Film Club now and then. After that, the hero goes missing for a while...”, now “He is now roaming the world, but drops in on Tsukuyomi Academy's Film Club now and then. Each time, the hero goes missing for a while afterward...”
+- [x] `omake/person_01:0002f4`: reworded, was “Tenshoukan High School Committee Adviser Class 2-2 Homeroom Teacher May 30 Gemini / Type AB”, now “Tenshoukan High School Executive Committee Adviser, Class 2-2 Homeroom Teacher May 30 Gemini / Type AB”
+- [x] `omake/person_01:0003ca`: reworded, was “He and Misaki Nasuno are a couple, but his shyness often makes her angry.”, now “He and Misaki Nasuno are a couple, but he often angers her, perhaps by being too shy.”
+- [x] `omake/person_01:000412`: reworded, was “He and Misaki still get nowhere, and it keeps those around them on edge.”, now “He and Misaki have made no progress so far, and it keeps those around them on edge.”
+- [x] `omake/person_01:00049e`: reworded, was “Youko Kinoshita[n][n]Works at Tsukuyomi Academy's school store (and underground store). It has another face: it deals in exorcism weapons and items for SG course students, and she also handles the stocking.”, now “Youko Kinoshita[n][n]Works at Tsukuyomi Academy's school store (and underground store). The store has a second face: it deals in exorcism weapons and items for SG course students, and she helps to procure them.”
+- [x] `omake/person_01:00080f`: kept “Takashi Kyouragi Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Now the full-time instructor of the SG course.”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_01:0008fd`: reworded, was “After the battle, too, he drills the members of the Exorcism Squad hard.”, now “Even after the battle, he goes on training the current members of the Exorcism Squad hard.”
+- [x] `omake/person_01:00098b`: reworded, was “Rin Houshou Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Her record made her the Divine Affairs Agency's main link to the academy. Though nearly a newcomer, she holds a post, in part because she has gen power herself.”, now “Rin Houshou Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Her record made her the Divine Affairs Agency's main link to the academy. She already holds a senior post, though nearly a newcomer, in part because she has gen power herself.”
+- [x] `omake/person_01:000b90`: reworded, was “Akasaka Shrine Shrine Maiden[n][n][n][n]December 31 Capricorn / Type B”, now “Shrine Maiden of Akasaka Shrine[n][n][n][n]December 31 Capricorn / Type B”
+- [x] `omake/person_01:000d08`: reworded, was “Tsukuyomi Academy General Course Class 1-B Assistant Homeroom Teacher, SG Course Teacher July 4 Cancer / Type O”, now “Tsukuyomi Academy General Course Class 1-B Assistant Homeroom Teacher SG Course Teacher[n][n]July 4 Cancer / Type O”
+- [x] `omake/person_01:000d59`: reworded, was “Kou Mikami Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. After university he was hired by the academy as a teacher.”, now “Kou Mikami[n][n]Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. After university he was hired by the academy as a teacher.”
+- [x] `omake/person_01:000dff`: reworded, was “The gene manipulation experiment later made his gen power run wild. Since then he avoids fighting himself and mostly works in support.”, now “The gene manipulation experiment later made his gen power run wild. Since then he refrains from fighting in person and mostly works in support.”
+- [x] `omake/person_01:000f49`: reworded, was “Yuina Shinokami[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. She fought beside Inami and the others as Councilor of Tenshoukan's Executive Committee, and after President Ayahito Kujou fell, she took up his will and fought to the end.”, now “Yuina Shinokami[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. She fought beside Inami and the others as Councilor of Tenshoukan's Executive Committee, and after President Ayahito Kujou fell, she carried on his mission and fought to the end.”
+- [x] `omake/person_01:001075`: reworded, was “But she never bent her will. She still waits in Tenshou Village for Kujou, who goes his own way, and there is no sorrow in her face.”, now “But her resolve never wavered. She still waits in Tenshou Village for Kujou, who goes his own way, and there is no sorrow in her face.”
+- [x] `omake/person_01:001214`: reworded, was “Tenshoukan High School Instructor, Aide to the Village Chief August 22 Leo / Type AB”, now “Tenshoukan High School Instructor Aide to the Village Chief[n][n]August 22 Leo / Type AB”
+- [x] `omake/person_01:00127c`: kept “Misaki Nasuno Fought in Tenshoukan's Executive Committee in the previous game, Tenshou Gakuen Gensouroku. Now an instructor at Tenshoukan High School and aide to the Village Chief, she is the contact between Tenshou Village and the Divine Affairs Agency.”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_01:00138f`: reworded, was “She works hard to rebuild the shizumori, who suffered badly in the battle with Ootakemaru. It seems Makoto Wakabayashi's dithering adds to her stress every day.”, now “She works hard to rebuild the shizumori organization, badly hit in the battle with Ootakemaru. It seems Makoto Wakabayashi's dithering adds to her stress every day.”
+- [x] `omake/person_01:001783`: kept “Hayato Iwami Appeared in the previous game, Tenshou Gakuen Gensouroku. Instructor and second-year head at Tenshoukan High School. He was once an active shizumori.”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_01:00187d`: kept “Natsuko Yamabuki Appeared in the previous game, Tenshou Gakuen Gensouroku. Instructor and third-year head at Tenshoukan High School.”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/person_01:0018fa`: reworded, was “Tenshou Village Village Chief”, now “Chief of Tenshou Village”
+- [x] `omake/person_01:001a6f`: reworded, was “Shougo Takatori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. He was President before Ayahito Kujou, who held the office in that game. In those days people spoke of 'Kujou the hard, Takatori the soft'. He has strong gen power.”, now “Shougo Takatori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. He was President before Ayahito Kujou, who held the office in that game. In those days people spoke of 'Kujou for force, Takatori for finesse'. He has strong gen power.”
+- [x] `omake/person_01:001b8f`: reworded, was “He works hard to rebuild the shizumori, who suffered badly in the battle with Ootakemaru. Now he has left Tenshou Village and acts alone. Rumor has it that he is on a secret mission to track down Ayahito Kujou.”, now “He works hard to rebuild the shizumori organization, which was badly hit in the battle with Ootakemaru. Now he has left Tenshou Village and acts alone. Rumor has it that he is on a secret mission to track down Ayahito Kujou.”
+- [x] `omake/person_01:001c68`: reworded, was “Nagi Hikawa Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Now at a biochemical research institute in America.”, now “Nagi Hikawa[n][n]Fought in Penta Fang, Tsukuyomi Academy's Exorcism Squad, in the previous game, Tenshou Gakuen Gensouroku. Now at a biochemical research institute in America.”
+- [x] `omake/person_02:0003d0`: reworded, was “Indra[n][n]Divine being-type tamagami with Kyouragi as its host.”, now “Indra[n][n]Tamagami in the form of a divine being, with Kyouragi as its host.”
+- [x] `omake/person_02:000440`: reworded, was “Secret Butterfly Youki[n][n]Butterfly person-type tamagami with Nanguu as its host.”, now “Secret Butterfly Youki[n][n]Tamagami in the form of a butterfly person, with Nanguu as its host.”
+- [x] `omake/person_03:000061`: reworded, was “Byakumen[n][n]One of the two Demon Kings who revived when the Koushin Tenma Incident, the battle of the previous game, Tenshou Gakuen Gensouroku, weakened the Thirteen Linked Seals. He looks like a child, but he is cruel by nature and kills for fun. It could be said that he best shows what the Demon Kings are as gods of evil.”, now “Byakumen[n][n]In the previous game, Tenshou Gakuen Gensouroku, the Koushin Tenma Incident weakened the Thirteen Linked Seals. He is one of the two Demon Kings who revived as a result. He looks like a child, but he is cruel by nature and kills for fun. It could be said that he best shows what the Demon Kings are as gods of evil.”
+- [x] `omake/person_03:0003fc`: reworded, was “Rashou[n][n]One of the two Demon Kings who revived when the Koushin Tenma Incident, the battle of the previous game, Tenshou Gakuen Gensouroku, weakened the Thirteen Linked Seals.”, now “Rashou[n][n]In the previous game, Tenshou Gakuen Gensouroku, the Koushin Tenma Incident weakened the Thirteen Linked Seals. He is one of the two Demon Kings who revived as a result.”
+- [x] `omake/person_03:000791`: reworded, was “As to why he hesitated to destroy Shizuna, it is thought that he meant to use the hero, with his power as a 'vessel of the gods', and move her into him. Caught in the three-dimensional binding barrier set by Nagi Hikawa, he is broken by the joint efforts of the Exorcism Squad, the Executive Committee, the other shizumori and all who have gen power, and meets his end.”, now “As to why he hesitated to destroy Shizuna, it is thought that he meant to use the hero's power as a 'vessel of the gods' to move her into the hero. Caught in the three-dimensional binding barrier set by Nagi Hikawa, he is broken by the joint efforts of the Exorcism Squad, the Executive Committee, the other shizumori and all who have gen power, and meets his end.”
+- [x] `omake/term_00:000bec`: reworded, was “Neo Genome Project[n][n]A project that aimed to create the ultimate body for quelling, using genes taken from Divine Child candidates born in Tenshou Village. It broke down midway, and turned instead to awakening gen power in existing people through gene manipulation. It was pushed forward by Jun'ichirou Mori, former headmaster of Tsukuyomi Academy.”, now “Neo Genome Project[n][n]A project that aimed to create the ultimate body for quelling, using genes taken from Divine Child candidates born in Tenshou Village. The plan stalled, however, and turned instead to awakening gen power in living people through gene manipulation. It was pushed forward by Jun'ichirou Mori, former headmaster of Tsukuyomi Academy.”
+- [x] `omake/term_00:00130f`: reworded, was “Divine Child[n][n]The name for one destined, in the legends of Tenshou Village, to be a savior. Today it is not only a figure of legend, but also a title for those with exceptionally strong gen power.”, now “Divine Child[n][n]The name for one destined, in the legends of Tenshou Village, to be a savior. Today it is no longer only a word of legend, but also a title for people with exceptionally strong gen power.”
+- [x] `omake/term_00:0017e1`: reworded, was “The Yuuzaki Family[n][n]One of the families of Tenshou Village, and one of the few that left it for Tsukuyomi's side after the Koushin Tenma Incident. They are a family of old martial arts. The movements of their style have a rhythm of their own, and are said to be at times as graceful as a dance.”, now “The Yuuzaki Family[n][n]One of the families of Tenshou Village, and one of the few that left it for Tsukuyomi's side after the Koushin Tenma Incident. They have a long tradition of martial arts. The movements of their style have a rhythm of their own, and are said to be at times as graceful as a dance.”
+- [x] `omake/term_00:001979`: reworded, was “God-Borrowing[n][n]The idea that people are given life in this world by borrowing a part of a god, and return what they borrowed at death. It is not a common belief, but those who awaken to gen power may have memories or visions of people who lived in the past, and this is one theory as to why. The person of the past and that of today are different people, but their souls have something in common, and so memories may be shared. Those with unusual abilities like gen power are thought to have received a part of a mightier god, and the people of the past who shared it often to have left their names in history.”, now “God-Borrowing[n][n]The idea that people are given life in this world by borrowing a part of a god, and return what they borrowed at death. It is not a common belief, but those who awaken to gen power may have memories or visions of people who lived in the past, and this is one theory as to why. The person of the past and that of today are different people, but their souls have something in common, and so memories may be shared. Those with unusual abilities like gen power are thought to have received a part of a mightier god, and many people of the past who shared that part are thought to have made their mark on history.”
+- [x] `omake/term_00:002643`: reworded, was “Ganryuu[n][n]The sword style used by Kikyou Mimatani. Its lineage is unknown, but as it hands down the Five Secret Points, it seems to stem from the Ittou style. Its relation to the Ganryuu that Kojirou Sasaki claimed is unclear, but Jisai Kanemaki, by one account Kojirou's master, also taught Ittousai Itou, the founder of the Ittou style.”, now “Ganryuu[n][n]The sword style used by Kikyou Mimatani. Its lineage is unknown, but as it hands down the Five Secret Points, it seems to stem from the Ittou style. Its relation to the style that Kojirou Sasaki called Ganryuu is unclear, but Jisai Kanemaki, by one account Kojirou's master, also taught Ittousai Itou, the founder of the Ittou style.”
+- [x] `omake/term_01:0005bb`: reworded, was “Palme d'Or[n][n]The name of the top award of the Cannes International Film Festival, a great film event held every year in the town of Cannes in France. The winner is chosen from among films nominated from all over the world.”, now “Palme d'Or[n][n]The name of the top award of the Cannes International Film Festival, a major film event held every year in the town of Cannes in France. The winner is chosen from among films nominated from all over the world.”
+- [x] `omake/term_01:000e31`: reworded, was “Bread-Eating King[n][n]The most honored title of all, even among the masters of the bread-eating race.”, now “Bread-Eating King[n][n]The most honored title of all, even among Bread-Eating Masters.”
+- [x] `omake/term_01:00125b`: reworded, was “Four Gods Prison Barrier[n][n]A secret art against Demon Kings, handed down in Tenshou Village. It takes away the target's gen power. To build it the enemy must be surrounded, and preparing it takes time.”, now “Four Gods Prison Barrier[n][n]A secret art against Demon Kings, handed down in Tenshou Village. It takes away the target's gen power. To build it, the casters must surround their target, and the preparations take time.”
+- [x] `omake/term_01:001538`: reworded, was “Dharma King Formation[n][n]A spell that binds its target and leaves it powerless for a set time. It takes a certain time before it works.”, now “Dharma King Formation[n][n]A spell that binds its target and leaves it powerless for a set time. It needs some time to take effect.”
+- [x] `omake/term_01:0016de`: reworded, was “Invasion of the Whisperer in Holy Darkness[n][n]An independent 8mm film shot by Makisaburou Date for the Tsukuyomi Festival and a contest. It is billed as sci-fi horror, but also has elements of mystery and comedy, and opinions on it are divided. Later it leaked onto the internet, and rumor has it that it won some fanatical fans...”, now “Invasion of the Whisperer in Holy Darkness[n][n]An independent 8mm film shot by Makisaburou Date for the Tsukuyomi Festival and a contest. It is billed as science fiction horror, but also has elements of mystery and comedy, and opinions on it are divided. Later it leaked onto the internet, and rumor has it that it won some fanatical admirers...”
+- [x] `omake/term_01:001a54`: reworded, was “Dragon King Cloth[n][n]Said to be one of the arms of the Dragon King of the Eastern Sea, but its origin is uncertain. It was put up at an underground auction held in Hong Kong, and Headmistress Himemiya won the bidding.”, now “Dragon King Cloth[n][n]Said to be part of the battle gear of the Dragon King of the Eastern Sea, but its origin is uncertain. It was put up at an underground auction held in Hong Kong, and Headmistress Himemiya won the bidding.”
+- [x] `omake/term_01:001c45`: reworded, was “Hokushin Hagun[n][n]One of the treasures handed down by a family that split from Tenshou Village and founded Tsukuyomi. It has immense power, but is said to be a cursed sword that harms people if the heart is warped. The Himemiya kept it sealed.”, now “Hokushin Hagun One of the treasures handed down by a family that split from Tenshou Village and founded Tsukuyomi. It has immense power, but is said to be a cursed sword that harms people if its wielder's heart is warped. The Himemiya kept it sealed.”
+- [x] `omake/term_01:002022`: kept “Book of Hieroglyphic Figures A practical alchemy book, published anonymously in the late 18th century by an alchemist from western France. Its many allegorical pictures make complex methods easy to understand.”: Line breaks after the heading and between the fields restored; the reviewer's view does not show single breaks
+- [x] `omake/term_01:00210a`: reworded, was “Senkawa Shuuko[n][n]A ninjutsu manual compiled in the late 17th century by the founder of Mamiya-style ninjutsu. Historians whisper that it may be a plagiarism of the Iga ninja manual 'Bansenshuukai'.”, now “Senkawa Shuuko A ninjutsu manual compiled in the late 17th century by the founder of Mamiya-style ninjutsu. Its title means 'A Thousand Rivers Fill a Lake'. Historians whisper that it was plagiarized from the Iga manual 'Bansenshuukai', 'Ten Thousand Rivers Fill the Sea'.”
+- [x] `omake/term_01:0025af`: reworded, was “Sure-Kill Second: A Hundred Beheadings in Edo The first film version of 'Sure-Kill Second'. To fit 100 beheadings into a running time of 110 minutes, there is a beheading scene about once a minute.”, now “Sure-Kill Second: A Hundred Beheadings in Edo[n][n]The first film version of 'Sure-Kill Second'. To fit 100 beheadings into a running time of 110 minutes, there is a beheading scene about once a minute.”
+- [x] `omake/term_01:0026a5`: reworded, was “Sure-Kill Second: The Second Blooms in the Northern Land The latest 'Sure-Kill Second'. It was an ambitious work with elements of romance. The fans say that no one can watch the last scene, in which he beheads his lover, without tears.”, now “Sure-Kill Second: The Second Blooms in the Northern Land[n][n]The latest 'Sure-Kill Second'. It was an ambitious work with elements of romance. The fans say that no one can watch the last scene, in which he beheads his lover, without tears.”
+- [x] `omake/term_02:000565`: reworded, was “Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. Former headmaster of Tsukuyomi Academy. He schemed up the Neo Genome Project with the ambition of becoming king of the True Century, but Asuka Inami and his friends put an end to it.”, now “Jun'ichirou Mori[n][n]Appeared in the previous game, Tenshou Gakuen Gensouroku. Former headmaster of Tsukuyomi Academy. He plotted the Neo Genome Project with the ambition of becoming king of the True Century, but Asuka Inami and his friends put an end to it.”
+- [x] `omake/term_02:0009c7`: kept “Okutsu Lane[n][n]Tenshou Village's main street. It is lined with all kinds of shops, and Ajisai stands here, too.”: The reviewer confirms the text follows the glossary
+- [x] `omake/term_02:000c97`: reworded, was “Mt. Souyou[n][n]The mountain climbed in the orienteering at the summer camp.”, now “Mt. Souyou[n][n]The mountain the students climbed when they went orienteering at the summer camp.”
+- [x] `omake_000:000376`: reworded, was “Cheeeers! Huh, it's all gone alreadyyy. Date-kun! Another one, pleeease!!”, now “Cheeeers! Huh, it's all gone alreadyyy. Date-kun! Refill!!”
+- [x] `omake_000:000f20`: reworded, was “But we'll manage. Mm-hmm.”, now “But we'll be okay, right? Mm-hmm.”
+- [x] `omake_031:000506`: reworded, was “Slooowly, so you get a good taste of fear and pain, until you can't even scream anymore.”, now “Nice and slooow, so you can savor every bit of fear and pain, until you can't even scream anymore.”
+- [x] `omake_033:001c84`: reworded, was “Only listen to them talk in their sleep”, now “Just listen to them talk in their sleep”
+- [x] `omake_064:002600`: reworded, was “Yours in haste."”, now “Yours in haste.'”
+- [x] `omake_083:005ee9`: reworded, was “Heard the fortune with Yuuzaki”, now “Saw the fortune teller with Yuuzaki”
+- [x] `omake_083:005f06`: reworded, was “Heard the fortune with Tatewaki”, now “Saw the fortune teller with Tatewaki”
+- [x] `omake_083:005f23`: reworded, was “Heard the fortune with Yuki”, now “Saw the fortune teller with Yuki”
+- [x] `omake_083:005f40`: reworded, was “Heard the fortune with Rio”, now “Saw the fortune teller with Rio”
+- [x] `omake_083:005f5d`: reworded, was “Heard the fortune with Hikaru”, now “Saw the fortune teller with Hikaru”
+- [x] `omake_083:005f78`: reworded, was “Heard the fortune with Kousei”, now “Saw the fortune teller with Kousei”
+- [x] `omake_083:005f95`: reworded, was “Heard the fortune with Yuu”, now “Saw the fortune teller with Yuu”
+- [x] `omake_083:005fb0`: reworded, was “Heard the fortune with Misao”, now “Saw the fortune teller with Misao”
+- [x] `omake_101:0022e0`: kept “Chose "I hear Tatewaki's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_101:002309`: kept “Chose "I hear Hikaru's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_102:0022e0`: kept “Chose "I hear Kousei's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_102:002309`: kept “Chose "I hear Misao's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_104:002311`: kept “Chose "I hear Kyouka's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_104:00233a`: kept “Chose "I hear Nishina's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_104:002363`: kept “Chose "I hear Kikyou's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:0023ff`: kept “Chose "I hear Kyouragi's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:00242a`: kept “Chose "I hear Wakabayashi's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:002453`: kept “Chose "I hear Nasuno's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:00247e`: kept “Chose "I hear Mikami's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:0024a7`: kept “Chose "I hear Himemiya's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:0024d0`: kept “Chose "I hear Houshou's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:0024f9`: kept “Chose "I hear Mizumori's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:002522`: kept “Chose "I hear Takatori's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:00254b`: kept “Chose "I hear Date's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:002574`: kept “Chose "I hear Kinoshita's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:00259f`: kept “Chose "I hear Shinokami's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `omake_105:0025c8`: kept “Chose "I hear Kujou's voice"”: A choice quoted in the log keeps the double quotes the style rules give for speech
+- [x] `prm/syschr:00233a`: reworded, was “Cast Shade”, now “Virtual Shade”
+- [x] `prm/syschr:002407`: reworded, was “Tree Drifter”, now “Wood Drifter”
+- [x] `prm/sysitm:00232f`: reworded, was “Spirit Wood Sword”, now “Spiritwood Sword”
+- [x] `prm/sysitm:00251f`: reworded, was “Sanemori Blade”, now “Sanemori's Blade”
+- [x] `prm/sysitm:00258c`: reworded, was “Dark Kogitsunemaru”, now “Shadow Kogitsunemaru”
+- [x] `prm/sysitm:002619`: reworded, was “Great Sledge Club”, now “Great Sledgehammer”
+- [x] `prm/sysitm:002689`: reworded, was “Heaven Vigor Stone”, now “Heavenly Vigor Stone”
+- [x] `prm/sysitm:0026ab`: reworded, was “Heaven Gen Stone”, now “Heavenly Gen Stone”
+- [x] `prm/sysitm:002714`: reworded, was “Drizzle Necklace”, now “Autumn Shower Necklace”
+- [x] `prm/sysitm:00273b`: reworded, was “Rain Dew Necklace”, now “Rain and Dew Necklace”
+- [x] `prm/sysitm:002748`: reworded, was “Swallow Bracelet”, now “Flying Swallow Bracelet”
+- [x] `prm/sysitm:0028cb`: reworded, was “Thrush Glass Bead”, now “White's Thrush Glass Bead”
+- [x] `prm/sysitm:00297d`: reworded, was “Scope Sight”, now “Telescopic Sight”
+- [x] `prm/sysitm:002a7f`: reworded, was “Bind Ring”, now “Binding Ring”
+- [x] `prm/sysitm:002ad5`: reworded, was “Full Elixir”, now “Full Healing Elixir”
+- [x] `prm/sysitm:002af2`: reworded, was “Full Heal Water”, now “Full Healing Water”
+- [x] `prm/sysitm:002b7a`: reworded, was “Attack Bane”, now “Attack Bane Incense”
+- [x] `prm/sysitm:002b9a`: reworded, was “Defense Bane”, now “Defense Bane Incense”
+- [x] `prm/sysitm:002baa`: reworded, was “Speed Bane”, now “Speed Bane Incense”
+- [x] `prm/sysitm:002f01`: reworded, was “Cloth said to come from a dragon's neck. For Yuuzaki”, now “Cloth said to have bound a dragon's neck. For Yuuzaki”
+- [x] `prm/sysitm:002fcc`: reworded, was “Cruel bullet said to kill without fail. For Tatewaki”, now “Deadly bullet said to kill without fail. For Tatewaki”
+- [x] `prm/sysitm:0030f0`: reworded, was “Said to be the first playing cards. For Amakusa”, now “Said to be where playing cards began. For Amakusa”
+- [x] `prm/sysitm:003117`: reworded, was “Tachi, its maker's name filed off. For Kenmochi”, now “Tachi, maker's signature filed off. For Kenmochi”
+- [x] `prm/sysitm:003371`: reworded, was “Improved cue with joint upon joint. For Kyouragi”, now “Refined cue in many sections. For Kyouragi”
+- [x] `prm/sysitm:0034bf`: reworded, was “Trick shuriken lit by the friction of air. For Nishina”, now “Trick shuriken that ignites by air friction. For Nishina”
+- [x] `prm/sysitm:00377a`: reworded, was “Boldly made twin swords cloaked in a sinister aura”, now “Twin swords of bold make, cloaked in a sinister aura”
+- [x] `prm/sysitm:003840`: reworded, was “Pure white pipe with red rouge on its tip”, now “Pure white pipe with a touch of rouge on its tip”
+- [x] `prm/sysitm:003884`: reworded, was “Sword by Masashige, heir said to surpass Muramasa”, now “By Masashige, the heir said to surpass Muramasa”
+- [x] `prm/sysitm:003903`: reworded, was “Tenma's sword that curses any human who holds it”, now “Tenma sword that curses any human who holds it”
+- [x] `prm/sysitm:0039f8`: reworded, was “True stone. Greatly raises the bearer's starting gen”, now “True stone that greatly raises the starting gen”
+- [x] `prm/sysitm:003a1f`: reworded, was “Heavenly stone that vastly raises one's starting gen”, now “Heavenly stone. Vastly raises the starting gen”
+- [x] `prm/sysitm:003dda`: reworded, was “Sash that heightens focus to aim for critical hits”, now “Sash that heightens focus for critical hits”
+- [x] `prm/sysitm:003dff`: reworded, was “Sash that hones focus to deliver a single strike”, now “Sash that hones focus for one decisive strike”
+- [x] `prm/sysitm:003e28`: reworded, was “Sash that brings spirit to the brink to finish a foe”, now “Sash that builds spirit to its peak to finish a foe”
+- [x] `prm/sysitm:004030`: reworded, was “Rosary: raises starting gen and Sense. For Amakusa”, now “Rosary raising starting gen and Sense. For Amakusa”
+- [x] `prm/sysitm:0041a9`: reworded, was “Raises Luck, resists poison. For Wakabayashi”, now “Bangle: raises Luck, resists poison. For Wakabayashi”
+- [x] `prm/sysitm:0041d0`: reworded, was “Raises Sense, resists paralysis. For Takatori”, now “Glasses: raise Sense, resist paralysis. For Takatori”
+- [x] `prm/sysitm:00449c`: reworded, was “Handmade cloth strap that can only be a bear”, now “Handmade cloth strap that looks exactly like a bear”
+- [x] `prm/sysitm:0044e4`: reworded, was “Platinum tag, unreadable under fresh scratches”, now “Platinum tag, its text lost under fresh scratches”
+- [x] `prm/sysitm:004b51`: reworded, was “Bends wind to deal heavy damage. Target: group”, now “Wields wind for heavy damage. Target: group”
+- [x] `prm/sysitm:004b7e`: reworded, was “Attacks with flames that deal damage. Target: one”, now “Deals damage with flames. Target: one”
+- [x] `prm/sysitm:004cb1`: reworded, was “Bends earth to deal heavy damage. Target: group”, now “Shatters earth for heavy damage. Target: group”
+- [x] `prm/sysitm:004d61`: reworded, was “Bends bolts to deal heavy damage. Target: group”, now “Wields lightning for heavy damage. Target: group”
+- [x] `prm/sysitm:004dbb`: reworded, was “A bog eats at a foe for heavy damage. Target: one”, now “A bog engulfs a foe for heavy damage. Target: one”
+- [x] `prm/sysitm:004fc4`: reworded, was “Elixir that adds extra attacks. Target: one”, now “Elixir that raises attack count. Target: one”
+- [x] `prm/sysitm:005045`: reworded, was “Lucky bag that raises the user's training. Target: one”, now “Lucky bag that raises Training. Target: one”
+- [x] `prm/sysitm:00506e`: reworded, was “Effigy that saves its holder from a knockout, once”, now “Effigy that saves its holder from one knockout”
+- [x] `prm/sysitm:005095`: reworded, was “Spear that thrusts a target far back. Target: one”, now “Spear that knocks a target far back. Target: one”
+- [x] `prm/sysitm:005206`: reworded, was “Changes element to none for a time. Target: one”, now “Changes element to None for a time. Target: one”
+- [x] `prm/sysskl:005dc7`: reworded, was “Spirit Wood Sword”, now “Spiritwood Sword”
+- [x] `prm/sysskl:005df5`: kept “Camellia: Yin”: Camellia tells an English reader what the staff is named after; Himetsubaki would tell nothing
+- [x] `prm/sysskl:005dfe`: kept “Camellia: Yang”: Camellia tells an English reader what the staff is named after; Himetsubaki would tell nothing
+- [x] `prm/sysskl:005e07`: kept “Camellia”: Camellia tells an English reader what the staff is named after; Himetsubaki would tell nothing
+- [x] `prm/sysskl:00604b`: reworded, was “Master Dead”, now “Master Kill”
+- [x] `prm/sysskl:0062eb`: reworded, was “Cloudless Remain”, now “Cloudless Trace”
+- [x] `prm/sysskl:0062f4`: reworded, was “Cloudless Remain Kai”, now “Cloudless Trace II”
+- [x] `prm/sysskl:0063ee`: reworded, was “God Greeting”, now “Welcoming the Gods”
+- [x] `prm/sysskl:0063f5`: reworded, was “God Worship”, now “Honoring the Gods”
+- [x] `prm/sysskl:0063fc`: reworded, was “God Possession”, now “Divine Possession”
+- [x] `prm/sysskl:00651e`: reworded, was “Power x2 Shot”, now “Double Power Shot”
+- [x] `prm/sysskl:006541`: reworded, was “Hand Shot: Two”, now “Hand Shot: 2 Arrows”
+- [x] `prm/sysskl:006550`: reworded, was “Hand Shot: Three”, now “Hand Shot: 3 Arrows”
+- [x] `prm/sysskl:0065d6`: reworded, was “Secret Joint Four”, now “Secret Art: Fourth Joint”
+- [x] `prm/sysskl:0065e1`: reworded, was “Secret Joint Five”, now “Secret Art: Fifth Joint”
+- [x] `prm/sysskl:0065ec`: reworded, was “Secret Joint Six”, now “Secret Art: Sixth Joint”
+- [x] `prm/sysskl:006797`: reworded, was “Still Lull”, now “Still Air”
+- [x] `prm/sysskl:006a58`: reworded, was “Clear Eye Grace”, now “Clear Eyes: Grace”
+- [x] `prm/sysskl:006aab`: reworded, was “Fathom Twin Strike”, now “1-Fathom Twin Strike”
+- [x] `prm/sysskl:006aca`: reworded, was “Fathom Twin Wall”, now “1-Fathom Twin Wall”
+- [x] `prm/sysskl:006da0`: reworded, was “Jealousy”, now “Envy”
+- [x] `prm/sysskl:006dd8`: reworded, was “Great Sledge Club”, now “Great Sledgehammer”
+- [x] `prm/sysskl:006e11`: reworded, was “Grudge Fire Wave”, now “Vengeful Fire Wave”
+- [x] `prm/sysskl:006e1f`: reworded, was “Grudge Cold Wave”, now “Vengeful Frost Wave”
+- [x] `prm/sysskl:006e2d`: reworded, was “Grudge Earth Wave”, now “Vengeful Earth Wave”
+- [x] `prm/sysskl:006ff2`: reworded, was “Full Elixir”, now “Full Healing Elixir”
+- [x] `prm/sysskl:00700f`: reworded, was “Full Heal Water”, now “Full Healing Water”
+- [x] `prm/sysskl:007097`: reworded, was “Attack Bane”, now “Attack Bane Incense”
+- [x] `prm/sysskl:0070a7`: reworded, was “Sense Bane”, now “Sense Bane Incense”
+- [x] `prm/sysskl:0070b7`: reworded, was “Defense Bane”, now “Defense Bane Incense”
+- [x] `prm/sysskl:0070c7`: reworded, was “Speed Bane”, now “Speed Bane Incense”
+- [x] `prm/sysskl:007735`: reworded, was “Cheering”, now “Cheer”
+- [x] `s0101:000933`: reworded, was “Oh, and I vote for Mitchy too.”, now “Oh, and "Mitchy" gets my vote too.”
+- [x] `s0101a:0006af`: reworded, was “Dude, you seriously can't take a hit.”, now “Dude, you really can't take much, huh?”
+- [x] `s0101a:0007a5`: reworded, was “It seems to me that you are the one wasting his... Well, never mind.”, now “It seems to me that you are the one wasting yours... Well, never mind.”
+- [x] `s0101b:00001a`: reworded, was “How's Tokyo? Do you think you like it here?”, now “How's Tokyo? Do you think you'll like it here?”
+- [x] `s0101b:00034e`: reworded, was “I'd be happy if you came to like it one of these days.”, now “I hope you'll get to like it here before long.”
+- [x] `s0102a:00004a`: reworded, was “All the students say so too: "It's so tall, and for no reason!"”, now “It's famous around school for being crazy tall for no reason.”
+- [x] `s0102a:00031b`: reworded, was “It's you who are too carefree.”, now “You are simply far too carefree.”
+- [x] `s0102b:000304`: reworded, was “but nope, no good. I just can't do it, somehow.”, now “but I really can't. Somehow I just can't bring myself to do it.”
+- [x] `s0102b:00040a`: reworded, was “I wonder, a few years from now, when I'm more of a grown-up,”, now “I wonder if, a few years from now, when I'm more of a grown-up,”
+- [x] `s0102b:000447`: reworded, was “will I be over that side of me?”, now “I'll grow out of that side of me.”
+- [x] `s0103b:00011f`: reworded, was “Wow, they weren't kidding, this is huge. ...Okay, let's eat!”, now “Wow, they weren't kidding, this is huge. ...Okay, let's eaaat!”
+- [x] `s0103b:000214`: reworded, was “...Mm, that was filling. That's some pretty strong garlic, huh?”, now “...Thanks for the meal. That's some pretty strong garlic, huh?”
+- [x] `s0104:000aa9`: reworded, was “but that's one thing your Tenshoukan and us don't see eye to eye on.”, now “but that's one thing we don't see eye to eye on with your Tenshoukan.”
+- [x] `s0104:000e91`: reworded, was “For others it's the technique of a martial arts master. It's different for everyone.”, now “For others it's the skill of a master martial artist. It's different for everyone.”
+- [x] `s0104:001060`: reworded, was “...Maybe that was too much of a compliment.”, now “...Maybe I praised you a little too much.”
+- [x] `s0104:001239`: reworded, was “Um, Headmistress Himemiya, you should be the same age as me, so...”, now “Um, Headmistress Himemiya, I believe you and I are the same age, so...”
+- [x] `s0104:001655`: reworded, was “But believe me, I know your type of guy inside out.”, now “But believe me, I know guys like you inside out.”
+- [x] `s0104b:000040`: reworded, was “I guess you'd call it a cinema complex?”, now “I guess you'd call it a multiplex?”
+- [x] `s0105a:0000aa`: reworded, was “Bet he's off having a blast somewhere.”, now “Betcha he's off having a blaaast somewhere.”
+- [x] `s0105b:0001b6`: reworded, was “......Heehee.”, now “...Heehee.”
+- [x] `s0106:00018e`: reworded, was “The elements are Wood, Fire, Earth, Metal and Water, plus None, which belongs to none of these.”, now “The elements are Wood, Fire, Earth, Metal and Water, plus the None element for units that have none of these.”
+- [x] `s0106a:0001d3`: reworded, was “If one were to say such a thing out of the blue to a person one has only just met,”, now “I suppose there may, on occasion, be a person”
+- [x] `s0106a:000212`: reworded, was “there may, on occasion, be those who would be pleased.”, now “who would be delighted to hear words of love from someone they have only just met.”
+- [x] `s0106a:0007cd`: reworded, was “Do you happen to know someone with the same surname as Kinoshita-san?”, now “do you happen to know someone with the same surname as Kinoshita-san?”
+- [x] `s0106a:000810`: reworded, was “Perhaps you share some sorrowful memory with that person...”, now “Perhaps you have some sorrowful memory of that person...”
+- [x] `s0106a:000851`: reworded, was “Yeah, he's probably just covering up. This guy's super shy.”, now “Yeah, he's probably just hiding how embarrassed he is. This guy's super shy.”
+- [x] `s0106a:000b4b`: reworded, was “Aww, I'm so lonely...”, now “Awww, that's coooold!”
+- [x] `s0106a:000e47`: reworded, was “we need somewhere to restock on essentials within our own living space.”, now “we need somewhere close at hand to restock on essentials.”
+- [x] `s0106a:00194f`: reworded, was “Store - Basement”, now “School Store - B1”
+- [x] `s0106b:000133`: reworded, was “But I guess there's no time to play today. Let's all come together sometime when we're free.”, now “But I guess we don't have time to have fun today. Let's all come together sometime when we're free.”
+- [x] `s0107b:000042`: reworded, was “I guess it's the only place around here where you can see some nature.”, now “I guess this is the only place around here where you can enjoy a little nature.”
+- [x] `s0108b:0001de`: reworded, was “I don't really know my way around, but you'll just have to put up with that, okay?”, now “I don't really know my way around, so bear with me on that, okay?”
+- [x] `s0108b:0009d6`: reworded, was “Maybe we'll even go as far as some places I've never been to before.”, now “Maybe we'll even check out some places I've never been to before.”
+- [x] `s0112:0000cf`: reworded, was “He's Tenshou Village's precious shizumori candidate, after all. You can count on me to look after him.”, now “He's an important shizumori candidate from Tenshou Village, after all. You can count on me to look after him.”
+- [x] `s0112:00017b`: reworded, was “Ooh, ooh! Me! I'll do it!”, now “Ooh, ooh! Meee! I'll do it!”
+- [x] `s0112:000b8a`: reworded, was “And in return, you do my homework agai...”, now “And in return, you can do my homework again...”
+- [x] `s0112:0017ff`: reworded, was “I really am! You still don't remember me?”, now “I really am, ma'am! C'mon, man, you still don't remember me?”
+- [x] `s0113:00051a`: reworded, was “On Campus - Day”, now “Campus - Day”
+- [x] `s0114:0003b0`: reworded, was “Let us be going. Class is about to begin.”, now “We should be going. Class is about to begin.”
+- [x] `s0114:000777`: reworded, was “Teacher knew you weren't that kind of boy, {CALL}!”, now “Teacher kneeew you weren't that kind of boy, {CALL}!”
+- [x] `s0114:000e24`: reworded, was “You had better get used to the tempo at which our teacher speaks.”, now “You had better get used to our teacher's rather leisurely way of speaking.”
+- [x] `s0115:000b66`: reworded, was “Not this Yuki-san, though. She can't be fooled!”, now “You won't fool this Yuki-san, thooough!”
+- [x] `s0115:000c26`: reworded, was “so I still don't have that many friends. I'd be happy if you'd be one.”, now “so I still don't have that many friends. I'd love it if you'd be my friend.”
+- [x] `s0115:0014fe`: reworded, was “Besides, who gets lost in a school building he has been attending for over a year?”, now “Besides, who gets lost in a school he has been attending for over a year?”
+- [x] `s0115:001592`: reworded, was “Mm-hmm, I like it. Going by the feel of you...”, now “Mm-hmm, I like it. If I go by the impression I get...”
+- [x] `s0115:001656`: reworded, was “How come!?”, now “How cooome!?”
+- [x] `s0115:001d6a`: reworded, was “I go easy enough that it won't kill you, so no problem.”, now “I'll go easy enough to keep you alive, so no problem.”
+- [x] `s0115:002277`: reworded, was “But sometimes you'll get called out on a "mission".”, now “But sometimes you'll get called out on a 'mission'.”
+- [x] `s0115:002305`: reworded, was “Received the Communicator.”, now “Obtained the Communicator.”
+- [x] `s0115:00265d`: reworded, was “At this hour? Haah... In stamina, if nothing else, you are in a class of your own.”, now “Starting now? Haah... In stamina, if nothing else, you are in a class of your own.”
+- [x] `s0115:00276e`: reworded, was “I shall be stopping by the library as well. Until tomorrow, then, {CALL}.”, now “I have a stop to make at the library myself. Until tomorrow, then, {CALL}.”
+- [x] `s0115:00401e`: reworded, was “Off Campus - Dusk”, now “Town - Evening”
+- [x] `s0116:00010d`: reworded, was “Although, having said that,”, now “Then again,”
+- [x] `s0116:000133`: reworded, was “it sounds like some of the girls do sneak boys in on the quiet.”, now “it sounds like some of the girls do sneak boys in sometimes.”
+- [x] `s0117:000257`: reworded, was “In other words, the peace of Tokyo rests on the shoulders”, now “In other words, the peace of Tokyo rests”
+- [x] `s0117:0002a4`: reworded, was “of you three. Understand?”, now “on you boys' shoulders, all three of you. Understand?”
+- [x] `s0117:0009dd`: reworded, was “If there aren't, we break up right there and go home.”, now “If there aren't, you're dismissed on the spot.”
+- [x] `s0117:000f02`: reworded, was “I always thought the people of Tenshou Village were an odd lot. I wonder if you are one of them.”, now “I always did think there were a lot of eccentrics in Tenshou Village. Are you another, I wonder?”
+- [x] `s0119:0004d2`: reworded, was “I bet the elders of Tenshou Village had the same idea when they sent him to us.”, now “I bet the Elders of Tenshou Village had the same idea when they sent him to us.”
+- [x] `s0201:00006f`: reworded, was “they're gonna slash the club's budget. Yep, it's a real emergency.”, now “I hear they're gonna slash the club's budget. Yep, it's a real emergency.”
+- [x] `s0201:00089f`: reworded, was “W-W-Wait a second, what about what {CALL} wants...?”, now “W-W-Wait a second! Doesn't {CALL} get a say in this...?”
+- [x] `s0201:000912`: reworded, was “{CALL}, there is talent dwelling in you.”, now “{CALL}, within you there lies a talent.”
+- [x] `s0201:000fcc`: reworded, was “Besides, once Date-senpai starts pushing, nobody can beat him.”, now “Besides, nobody can stand up to Date-senpai once he gets goin'.”
+- [x] `s0201:001361`: reworded, was “To see you this delighted delights me as well.”, now “To see you this happy gladdens my heart as well.”
+- [x] `s0201:0015fe`: reworded, was “That film, we then enter in an independent film contest.”, now “Then we shall enter it in an independent film contest.”
+- [x] `s0201:001825`: reworded, was “Very well! To celebrate the launch of the newborn Film Club...”, now “Very well! To celebrate the rebirth of our Film Club...”
+- [x] `s0201a:00017c`: reworded, was “Now then, back to my preparation. Yes, let's both do our best.”, now “Now then, tomorrow's lessons, tomorrow's lessons. Yes, let's both do our best.”
+- [x] `s0201a:0001e9`: reworded, was “I do wish Ryou would follow {CALL}'s example a little...”, now “I do wish Ryou would follow your example a little, {CALL}...”
+- [x] `s0201a:0002f2`: reworded, was “If only Ryou would follow {CALL}'s example a little, though...”, now “If only Ryou would follow your example a little, {CALL}...”
+- [x] `s0201a:000425`: reworded, was “so I'm glad to have someone like {CALL} around.”, now “so I'm glad to have someone like you around, {CALL}.”
+- [x] `s0201a:000650`: reworded, was “Wh-Why, may I ask, that look of utter sorrow...?”, now “Wh-What is it? Why that look of utter sorrow...?”
+- [x] `s0201b:000262`: reworded, was “What's with you guys? Three against one, c'mon!”, now “What's with you guys? Did all three of you have to jump on me for it!?”
+- [x] `s0201b:000583`: reworded, was “Who'd want to get that?”, now “I don't want to get it.”
+- [x] `s0202:00049b`: reworded, was “And so we are left to mind the house.”, now “And so we are left to hold down the fort.”
+- [x] `s0202a:000227`: reworded, was “Why, we could even hold it here and now.”, now “Why, if you wish, we could hold, right here and now,”
+- [x] `s0202a:000300`: reworded, was “Then there's nothing for it. Yes, come again. Farewell.”, now “Then so be it. Yes, come by again. See you!”
+- [x] `s0203:0000c3`: reworded, was “We may have got ourselves into trouble.”, now “We may have gotten ourselves into trouble.”
+- [x] `s0203a:00012b`: reworded, was “Mmmmm, je t'aaaaaime you too, babyyy.”, now “Mmmmm, je t'aaaaaime too, babyyy.”
+- [x] `s0203a:000c2d`: reworded, was “Ugh, what a wet blankeeet.”, now “Ugh, you're no fuuun.”
+- [x] `s0203b:0002d3`: reworded, was “All right, clowns keep quiet. We'll never get anywhere otherwise.”, now “All right, quiet, you clown. We'll never get anywhere otherwise.”
+- [x] `s0204a:00028e`: reworded, was “Teacher's so happy to have you in her classss.”, now “Teacher's sooo happy to have you in her class!”
+- [x] `s0204a:000495`: reworded, was “Please don't get so seriously angryyy.”, now “Please don't get so maaad!”
+- [x] `s0204a:0004d0`: reworded, was “So {CALL} is a Mr. Grumpy... Sniffle, sniffle.”, now “So you're a Mr. Grumpy, {CALL}... Sniffle, sniffle.”
+- [x] `s0205:00021e`: reworded, was “And what is this hand supposed to mean?”, now “And just what is this hand for?”
+- [x] `s0205:0005cb`: reworded, was “By the way, you. You weren't using a tamagami in that fight just now.”, now “By the way, you weren't using a tamagami in that fight just now, were you?”
+- [x] `s0205:000885`: reworded, was “Seems it's only very recently that this guy became able to use his gen power.”, now “Seems it's only just lately that this guy's been able to use his gen power.”
+- [x] `s0205:00141f`: reworded, was “I know. I met him yesterday. Pulling something like that on a first meeting is the absolute lowest.”, now “I know. I met him yesterday. Who does something like that the first time they meet someone? What a jerk.”
+- [x] `s0205:0016bd`: reworded, was “Though knowing Mizumori-sensei, I expect she will turn up five minutes late.”, now “Though knowing Mizumori-sensei, I expect it will be another five minutes before she turns up.”
+- [x] `s0205:001930`: reworded, was “To serve also as the welcome party for {CALL},”, now “By way of a welcome party for {CALL} as well,”
+- [x] `s0205:00195f`: reworded, was “I have decided to hold the Film Club's traditional blossom viewing!”, now “I have decided to hold the Film Club's traditional blossom viewing party!”
+- [x] `s0205:001aa1`: reworded, was “There is no problem whatsoeverrr!”, now “Nooo problem at all!”
+- [x] `s0205:001d13`: reworded, was “Fear not! Upon my name as President of the Tsukuyomi Academy Film Club,”, now “Fear not! On my honor as President of the Tsukuyomi Academy Film Club,”
+- [x] `s0205:001e01`: reworded, was “It's no use, Rio. The man simply does not have ears to listen with.”, now “It's no use, Rio. The man simply has no intention of listening.”
+- [x] `s0205:001e48`: reworded, was “Well then, ladies and gentlemen! You may leave the location and the preparations to me, Date.”, now “Well then, ladies and gentlemen! You may leave the location and the preparations to the great Date!”
+- [x] `s0205:001ea1`: reworded, was “Yuuzaki, Tatewaki, {CALL}. All I ask is that you procure the snacks, with this.”, now “Yuuzaki, Tatewaki, {CALL}. All I ask of you is to procure the snacks. Here, take this.”
+- [x] `s0205a:000324`: reworded, was “Scary, scary, scary! I can't, I can't, I absolutely can't!”, now “Scary, scary, scary! I can't do this! No way, no way!”
+- [x] `s0205a:000369`: reworded, was “{CALL}, you're okay with this!? I don't believe it! I absolutely can't!”, now “{CALL}, you're okay with this!? I don't believe it! There's no way I can do this!”
+- [x] `s0205b:00033f`: reworded, was “Then everybody here is a dorm student.”, now “Then everybody here lives in the dorm, huh.”
+- [x] `s0206:00001a`: reworded, was “H-Hey. I said, hey! That Ryou, charging in without a thought for what comes next.”, now “H-Hey. I said, hey! How like Ryou to charge in without thinking ahead.”
+- [x] `s0206:000113`: reworded, was “And let me make this perfectly clear: do not go home on your own.”, now “And let me make this perfectly clear: do not take it upon yourself to go home.”
+- [x] `s0206a:00060e`: reworded, was “Give me a break. Why do I have to get yelled at by you?”, now “Give me a break. What gives you the right to yell at me?”
+- [x] `s0206a:0006ce`: reworded, was “Yeah, moron's fine by me, but go easy on me.”, now “Yeah, you can be a moron for all I care, but go easy on me.”
+- [x] `s0206a:000964`: reworded, was “Yeah, I can't do comebacks when the gag's that complicated.”, now “Yeah, I can't play straight man when the gag's that complicated.”
+- [x] `s0206a:000c1e`: reworded, was “Oh, the place where Date is.”, now “Oh, the one Date's in.”
+- [x] `s0206b:0004a2`: reworded, was “Hmmm, cooking, huh. I'm not very sure of myself there.”, now “Hmmm, cooking, huh. I don't know if I'm all that good at it.”
+- [x] `s0206b:000a74`: reworded, was “Yes, well, let us refrain from fighting. We have errands to finish, and soon...”, now “Yes, well, no more fighting. We need to finish our errands soon...”
+- [x] `s0206b:000cf9`: reworded, was “Yes, well, let us not fight. We have errands to finish, and soon...”, now “Yes, well, let's stop fighting. We need to finish our errands soon...”
+- [x] `s0208b:00001a`: reworded, was “Nothin' but blossom viewers here too. Man, I wanna hurry up and get rowdy like them.”, now “This place is packed with people here for the blossoms, too. Man, I wanna hurry up and get rowdy like them.”
+- [x] `s0208b:0000aa`: reworded, was “It will help to fill out the snacks.”, now “It will give us a few more snacks, at least.”
+- [x] `s0209_01:0025bc`: reworded, was “Received 5,000 yen from Date.”, now “Entrusted with 5,000 yen by Date.”
+- [x] `s0210:0000fa`: reworded, was “We've already starteddd!”, now “We've alreadyyy started!”
+- [x] `s0210:00022e`: reworded, was “This might be the best day there is for blossom viewing.”, now “This might be the perfect day for blossom viewing.”
+- [x] `s0210:0002ad`: reworded, was “I wonder if he knew they'd be blooming this prettily.”, now “I wonder if he knew the blossoms would be this pretty.”
+- [x] `s0210:00093f`: reworded, was “Uh, yeah, that's okay, sir.”, now “Uh, yeah, never mind, sir.”
+- [x] `s0210:000a61`: reworded, was “Reallyyy? But, but, every day I'm so worrieddd...”, now “Reallyyy? But, but, every day I'm sooo worried...”
+- [x] `s0210:000afd`: reworded, was “If it comes to that, look at me... They call me one half of an Odd Couple...”, now “If it comes to that, look at me... They call me one half of the Odd Couple...”
+- [x] `s0210:000d18`: reworded, was “Hm. A slight miscalculation on my part. The pot is empty. We require reinforcements.”, now “Hm. A slight miscalculation on my part. The ingredients have run out. We require reinforcements.”
+- [x] `s0210:000ee8`: reworded, was “Upsy-daisy. I guess we bought a little too much, huh?”, now “Oof, there we go. I guess we bought a little too much, huh?”
+- [x] `s0210:001377`: reworded, was “Honestly, now. It's not like I was begging you for some.”, now “Honestly, now. It's not like I was asking you to buy me some.”
+- [x] `s0210:001894`: reworded, was “came all the way from the sticks to the great big city of Tokyo, and lordy, did her eyes pop out!”, now “came all the way from the sticks to the great big city of Tokyo, and boy, was there a lot to stare at!”
+- [x] `s0210:00193a`: reworded, was “so maybe I'm glad I came to Tsukuyomi.”, now “so I think I'm glad I came to Tsukuyomi.”
+- [x] `s0210:001fe8`: reworded, was “We'll be fine. Yuki, go and get Yuuzaki and Tatewaki.”, now “We'll be fine. Yuki, go and get Yuuzaki and the others.”
+- [x] `s0210:0021be`: reworded, was “Then I need you to go, Yuki. Get Yuuzaki and Tatewaki.”, now “Then I need you to go, Yuki. Get Yuuzaki and the others.”
+- [x] `s0212:000278`: reworded, was “Go on back to the sticks in Tenshou Village.”, now “Go on back to the sticks, back to Tenshou Village.”
+- [x] `s0212:0003a2`: reworded, was “Ohhh, thank goodnesss! Teacher was so worrieddd! Is everybody all riiight?”, now “Ohhh, thank goodness! Teacher was sooo worried! Is everybody all riiight?”
+- [x] `s0212:0006af`: reworded, was “How do I put it... When stuff like that happens, his body just moves on its own.”, now “How do I put it... When stuff like that happens, he's already movin' before he thinks.”
+- [x] `s0212:00091a`: reworded, was “See? Fit as a fiddle.”, now “See? We're totally fine!”
+- [x] `s0301:0001e2`: reworded, was “I shall call it "A Languid Lunch Break". That's the one.”, now “I'll call it 'A Languid Lunch Break'. That's the one.”
+- [x] `s0301:0002b8`: reworded, was “It's a photographer's nature.”, now “What can I say? It's in a photographer's blood.”
+- [x] `s0301:0006fa`: reworded, was “Psst, lend me an ear... The truth is, that film just now was a dummy.”, now “Psst, c'mere... The truth is, that film just now was a dummy.”
+- [x] `s0301:000799`: reworded, was “Yeah. W-Well, you know... Can't be helped, right? Easy come, easy go, that's film for you.”, now “Yeah. W-Well, you know... Can't be helped, right? The film, I mean. Can't be helped, can't be helped.”
+- [x] `s0301:0009a1`: reworded, was “I may not look it, but I'm aiming to be a news man. So I figured I'd bag myself a scoop.”, now “I may not look it, but I'm gonna be a journalist. So I figured I'd bag myself a scoop.”
+- [x] `s0301:0009fc`: reworded, was “And Nanase-san's and Rio's legs are a scoop, are they?”, now “And a photo of Nanase-san and Rio's legs is a scoop, is it?”
+- [x] `s0301:000a98`: reworded, was “Psst, lend me an ear. That film I threw away just now? It was a dummy.”, now “Psst, c'mere. That film I threw away just now? It was a dummy.”
+- [x] `s0301a:00014b`: reworded, was “Hey, don't you worry. I'm ready to give my life to the news.”, now “Hey, don't you worry. I'm ready to devote my life to journalism.”
+- [x] `s0301b:000186`: reworded, was “What's with you guys, all in a bunch?”, now “What's with you guys? Why the whole crowd?”
+- [x] `s0301d:0001d5`: reworded, was “That day turns into a party, {CALL}!”, now “That's the day we throw a big party, {CALL}!”
+- [x] `s0302:0001e5`: reworded, was “We were supposed to have cleaned that place out completely when we rebuilt five years ago.”, now “I could've sworn we cleared that place out completely when we rebuilt five years ago.”
+- [x] `s0302:000a22`: reworded, was “And before that, what in tarnation's a "phony Osakan"?”, now “And more to the point, what's that "phony Osakan" s'posed to mean?”
+- [x] `s0302:000faf`: reworded, was “C'mon, let's shake on it.”, now “C'mon, put 'er there.”
+- [x] `s0302:0016f2`: reworded, was “Love is something you've gotta take your time and raise, see?”, now “Love is something you've gotta nurture, a little at a time, see?”
+- [x] `s0302:001e03`: reworded, was “It's a souvenir from our trip. It was gonna be Mitchy's, but you can have it.”, now “It's a souvenir from our expedition. It was gonna be Mitchy's, but you can have it.”
+- [x] `s0302:003a92`: reworded, was “No, I'm not.”, now “That's not why.”
+- [x] `s0302a:0000f4`: reworded, was “Before you know it, you won't be able to relax without exhaust fumes, hot asphalt and a cramped little sky.”, now “Before you know it, you won't be able to relax without exhaust fumes, baking pavement and a cramped little sky.”
+- [x] `s0302b:000180`: reworded, was “As I believe you know, Ijichi-kun, the content of the SG course is confidential to outsiders.”, now “As I believe you know, Ijichi-kun, what we study in the SG course is not to be discussed with outsiders.”
+- [x] `s0302b:0002da`: reworded, was “Wanna join the SG course? You get an extra curriculum on top of regular classes.”, now “Wanna join the SG course? You get extra classes on top of the regular ones.”
+- [x] `s0302d:0000aa`: reworded, was “Nope, not even this much interest.”, now “Nope. Not the teeniest bit.”
+- [x] `s0303c:000185`: reworded, was “I'm not very good at this sort of thing... Switching over just won't work for me.”, now “I'm not very good at this sort of thing... I can't quite manage to switch it off.”
+- [x] `s0303d:000411`: reworded, was “..... ........H-Huh?”, now “... ...H-Huh?”
+- [x] `s0303d:0009e9`: reworded, was “Yuki, happily eating this kind of stuff...”, now “And Yuki's actually happy eating this kind of stuff...”
+- [x] `s0304:0001a7`: reworded, was “This here's Kousei Kenmochi. He's one of our SG course bunch.”, now “This here's Kousei Kenmochi. He's in the SG course too.”
+- [x] `s0304:000a47`: reworded, was “All right, let us be off as well.”, now “All right, let's get going too.”
+- [x] `s0304:000dac`: reworded, was “Yeah, yeah. We're childhood friends who grew up together, and then we were apart for two whole weeks,”, now “Uh-huh, uh-huh. We're childhood friends, we've always been together, and then we were apart for two whole weeks,”
+- [x] `s0304b:000048`: reworded, was “Nothing special, sir. We had time to kill, so we're just showing our faces.”, now “Nothing special, sir. We had time to kill, so we just figured we'd drop by.”
+- [x] `s0305:00057a`: reworded, was “N-Never mind that, let us get going.”, now “N-Never mind that. Let's go.”
+- [x] `s0305:000692`: reworded, was “Volare Lemures, Legio, protinus.”, now “Volare Lemures, Legio, Protinus.”
+- [x] `s0305a:00010f`: reworded, was “zzzz...”, now “Zzzz...”
+- [x] `s0305a:000277`: reworded, was “zzzzz...”, now “Zzzzz...”
+- [x] `s0305c:000049`: kept “I'm out here taking landscape photos...”: This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+- [x] `s0305c:000086`: reworded, was “is what it looks like,”, now “is what I'm pretending to do,”
+- [x] `s0306a:000237`: reworded, was “If you are not in proper condition, you may cause an unexpected accident.”, now “If you are not in good shape, you could end up causing an accident.”
+- [x] `s0306a:000368`: reworded, was “Otherwise, you might run into an unexpected accident.”, now “Otherwise, you might end up in an accident.”
+- [x] `s0306a:000889`: reworded, was “but I would rather you didn't go on a mission in less than proper condition...”, now “but I would rather you didn't go on a mission when you're not at your best...”
+- [x] `s0306c:0001fc`: reworded, was “I do not recall asking you for a marriage interview!”, now “I do not recall asking you to arrange a marriage meeting!”
+- [x] `s0306c:000232`: reworded, was “Yeah, um, it's not a marriage interview. It's called a group date.”, now “Yeah, um, it's less of a marriage meeting, more what you'd call a group date.”
+- [x] `s0306c:000616`: reworded, was “Has everyone at Tsukuyomi come down with some frivolity disease!?”, now “Has all of Tsukuyomi come down with an epidemic of frivolity!?”
+- [x] `s0306c:0007db`: reworded, was “You see? You are the one whose sense of things is off.”, now “You see? The one who is out of touch is you.”
+- [x] `s0306d:000489`: reworded, was “I'm flattered by your feelings, dude, but if I had to say, my own feelings are more for girls...”, now “I'm flattered, dude, really, but I'm, uh, kinda more into girls...”
+- [x] `s0306d:00079a`: reworded, was “Good jooob! Ryou-chan, you sure looked like you were having fuuun!”, now “Welcome baaack! Ryou-chan, you sure looked like you were having fuuun!”
+- [x] `s0306d:0008e6`: reworded, was “I'd like to go around all the rides.”, now “I'd love to go on all the rides.”
+- [x] `s0306d:000d01`: reworded, was “Good jooob! I was watching from over here!”, now “Welcome baaack! I was watching from over here!”
+- [x] `s0306d:000dcd`: reworded, was “I'd like to go around all the rides. In these same pairs.”, now “I'd love to go on all the rides. In these same pairs.”
+- [x] `s0306d:001172`: reworded, was “Good jooob!”, now “Welcome baaack!”
+- [x] `s0306d:001669`: reworded, was “There are other attractions as well, so shall we go around them all?”, now “There are other attractions as well, so shall we try them all?”
+- [x] `s0306d:0017e9`: reworded, was “Tatewaki, is something wrong? Your face is all stiff.”, now “Tatewaki, is something wrong? Your face is twitching.”
+- [x] `s0306d:001c45`: reworded, was “There's lots of other attractions. Let's go around them all.”, now “There's lots of other attractions. Let's try them all.”
+- [x] `s0306d:001d64`: reworded, was “I wanna play with the tigers!”, now “I wanna play with the tiiigers!”
+- [x] `s0306d:001f93`: reworded, was “Th-That's a, dude, you know... It's a bonito. A bonito.”, now “Th-That's, uh, c'mon, dude... It's a bonito. A bonito.”
+- [x] `s0307:00017d`: reworded, was “Besides, the one putting his teammates in danger was him.”, now “Besides, he's the one who put his teammates in danger.”
+- [x] `s0307:00096c`: reworded, was “I know it's easy to spot, but c'mon, searching all on your own is...”, now “I get that splitting up makes it easier to find, but c'mon, everybody searching on their own is...”
+- [x] `s0307a:000077`: reworded, was “Huh, me? Nothing. Just spacing out.”, now “Huh, me? Nothing. Just spaaacing out.”
+- [x] `s0307d:000053`: reworded, was “It's pretty, isn't it? This park.”, now “This park's really pretty, isn't it?”
+- [x] `s0308:000267`: reworded, was “Once my gen power awakened, I came to see clearly how to use it,”, now “Once my gen power awakened, I could see clearly how to use it,”
+- [x] `s0308:0002c2`: reworded, was “I came to understand the meaning of these arts, of Western magic,”, now “and the meaning of these arts, of Western magic, became clear to me as well.”
+- [x] `s0308:00030d`: reworded, was “and I became able to wield them.”, now “That was when I learned to wield them.”
+- [x] `s0308d:0006f9`: reworded, was “But y'know, I'm not so sure about touching places that had nothing to do with it.”, now “But y'know, I'm not so sure about you touching places that had nothing to do with it!”
+- [x] `s0308d:00093c`: reworded, was “I mean, nobody would touch her otherwise. Right, {CALL}?”, now “I mean, without a reason like that, you'd never go touching someone. Right, {CALL}?”
+- [x] `s0308d:000d65`: reworded, was “I'll treat you to something sometime,[n]Ryou-chan♪”, now “Next time, it's my treeeat,[n]Ryou-chan♪”
+- [x] `s0311:000058`: reworded, was “Next weekend, on Friday! It's the Tsukuyomi Academy Sports Festival!”, now “Friday of next week! It's the Tsukuyomi Academy Sports Festival!”
+- [x] `s0311:0001ce`: reworded, was “The events aaare... first, the relay! It's the final event, and it's worth lots of pointsss.”, now “The events aaare... first, the relay! It's the final event, and it's worth looots of points!”
+- [x] `s0312:0008ee`: reworded, was “Okaaay, has everyone picked their event like good little studentsss?”, now “Okaaay, has everyone picked their event like good little stuuudents?”
+- [x] `s0312:000947`: reworded, was “Then Teacher's going to collect your formsss.”, now “Then Teacher's going to collect your fooorms.”
+- [x] `s0312:00097d`: reworded, was “Once they're all in, we'll take what you want, and what Teacher wantsss,”, now “Once they're all in, we'll take what you want, and what Teacher waaants,”
+- [x] `s0312:000a4f`: reworded, was “It means the people Teacher wants to see in each eventtt.”, now “It means the people Teacher wants to see in each eveeent.”
+- [x] `s0312:000ac6`: reworded, was “And so, thanks to what you want, what Teacher wants, and Teacher's own one-woman lottery,”, now “And so, thanks to what you want, what Teacher wants, and the ladder lottery Teacher drew all by herself,”
+- [x] `s0312:000b21`: reworded, was “we've safely decided who's in every eventtt!”, now “we've finally got somebody for every single eveeent!”
+- [x] `s0312:000b5d`: reworded, was “Here come the resultsss.”, now “Here come the resuuults.”
+- [x] `s0312:000b83`: reworded, was “A one-woman lottery...”, now “A ladder lottery, all by herself...”
+- [x] `s0312:000e27`: reworded, was “Please take any complaints to the god of lotteriesss.”, now “Please take any complaints to the god of ladder lotterieees.”
+- [x] `s0313:0000aa`: reworded, was “Mitchy! Yuki-chan! {GIVEN}-chan!”, now “Mitchy! Yuki-chaaan! {GIVEN}-chaaan!”
+- [x] `s0313:000421`: reworded, was “What's this, Mitchy? We haven't even gotten to the real practice yettt.”, now “What's this, Mitchy? We haven't even started the real practice yeeet!”
+- [x] `s0313:0008c5`: reworded, was “Now I'm getting a bit nervous. Sorry in advance if I cause you trouble, {CALL}.”, now “Now I'm getting a bit nervous. Sorry if I end up causing you trouble, {CALL}.”
+- [x] `s0313:000dbd`: reworded, was “Hard work can beat a height difference!”, now “Even a height difference is no match for hard work!”
+- [x] `s0313:001414`: reworded, was “Wait, is it me? Do I have bad proportions?”, now “Wait, is it me? Is my figure that bad?”
+- [x] `s0313:0014a5`: reworded, was “Oh, I don't dislike that, you know.”, now “Oh, I kind of like that about you, you know.”
+- [x] `s0314:00022c`: reworded, was “Before we get to that, I suspect the length of our legs does not match...”, now “Before we get to that, I suspect our legs simply aren't the same length...”
+- [x] `s0314:000339`: reworded, was “You're certainly fired up... The practice alone has me worn to a thread.”, now “You're certainly fired up... Practice alone has left me utterly exhausted.”
+- [x] `s0314:000734`: reworded, was “Hmm, so are you one of those "a clever hawk hides its claws" types, {CALL}?”, now “Hmm, so are you hiding your talents, {CALL}? Like they say, "a clever hawk hides its talons"?”
+- [x] `s0315:0001ba`: reworded, was “Welp, time for practice, practice!”, now “All riiight, time to practice!”
+- [x] `s0315:0002a4`: reworded, was “Now that you mention it, so it is... It's finally over.”, now “Now that you mention it, so it is... At last, it's nearly over.”
+- [x] `s0315:0003f3`: kept “Okay, we're not going to lose! Let's give it our best, {CALL}!”: This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+- [x] `s0315:000516`: reworded, was “Let's do our best, {CALL}. In step, perfectly together.”, now “Let's do our best, {CALL}. You and me, perfectly in sync, okay?”
+- [x] `s0315:00055e`: reworded, was “Honestly... Do you even understand what I'm saying...?”, now “Honestly... You do know I only meant the race, right...?”
+- [x] `s0315:000662`: reworded, was “If we win tomorrow too, I'll treat you to ten ice creams.”, now “If we win tomorrow too, I'll treat you to ten ice cream bars.”
+- [x] `s0316:0002b0`: reworded, was “Yaaay! Hikaru's team winsss!”, now “Yaaay! Hikaru's team wiiins!”
+- [x] `s0316:000339`: reworded, was “Yup, yup, it's a victory for Mitchy and Hikaru's teamwork!”, now “Yup, yup, Mitchy and Hikaru's teamwork did it!”
+- [x] `s0316:000382`: reworded, was “Teamwork???”, now “Teamwooork???”
+- [x] `s0316:000462`: reworded, was “But a promise is a promise! Don't forget our ice creammm!”, now “But a promise is a promise! Don't forget our ice creeeam!”
+- [x] `s0317:000903`: reworded, was “C'mon, quit messing around. Practice, start!”, now “C'mon, quit messing around. Let's get practicing!”
+- [x] `s0317:000a70`: reworded, was “So let's practice, so we can both fight with no regrets.”, now “Let's train hard, so that when we face off, neither of us has any regrets.”
+- [x] `s0317:000f85`: reworded, was “Even if it was Kana-chan's lottery that decided it.”, now “Even if it was Kana-chan's ladder lottery that decided it.”
+- [x] `s0318:00010a`: reworded, was “You hear me, {CALL}? Starting today, it's hardcore special training!”, now “You hear me, {CALL}? Starting today, we're training like crazy!”
+- [x] `s0318:000ae2`: reworded, was “Not so much 'cause she's a teacher... It's more like, could you ever keep up with her pace?”, now “Not so much 'cause she's a teacher... It's more like, could you ever keep up with her?”
+- [x] `s0318:000e6b`: reworded, was “Yes. Hikaru would like to know if we might all go somewhere today.”, now “Yes. Hikaru was asking whether we'd all like to go somewhere today.”
+- [x] `s0319:00055a`: reworded, was “We've been through a long, hard road of practice together.”, now “We've come through long, grueling days of practice together.”
+- [x] `s0319:0007eb`: reworded, was “The joy of that moment when you make a gorgeous bread catch!”, now “The joy of that moment when you snatch the bread in style!”
+- [x] `s0321:000806`: reworded, was “I want to be timed. You can handle that much, right?”, now “I want you to time me. You can handle that much, right?”
+- [x] `s0321:000bf6`: reworded, was “Of course, I never had any intention of practicing with you either.”, now “Obviously, I never planned on practicing with you either.”
+- [x] `s0321:000e33`: reworded, was “Heh. I can picture it. It suits you two so well, it's funny.”, now “Heh. I can just picture it. It's so like you two, I have to laugh.”
+- [x] `s0324:000069`: reworded, was “To make absolutely sure the Red Team winsss, let's all do our bessst!”, now “To make absolutely sure the Red Team wiiins, let's all do our veeery best!”
+- [x] `s0324:000a7a`: reworded, was “Nobody can touch us, the golden combo of the bread-eating race!”, now “Nobody can touch us, the golden duo of the bread-eating race!”
+- [x] `s0324:000f22`: reworded, was “Yuuzaki-kun, good for youuu! That's 15 points all at onceee!”, now “Yuuzaki-kun, good for youuu! That's 15 points in one gooo!”
+- [x] `s0324:001419`: reworded, was “Hey, {CALL}. Go call her, will ya?”, now “Hey, {CALL}. Go get her, will ya?”
+- [x] `s0325:0004d2`: reworded, was “There's supposed to be a barrier up, at least to some extent.”, now “There's supposed to be at least some kind of barrier up.”
+- [x] `s0327:0002a3`: reworded, was “Whaaaat? But that would be terribllle!”, now “Whaaaat? Oh no, that won't dooo!”
+- [x] `s0327:0003b5`: reworded, was “Aaah, do your bessst! If you win this one, we're the championsss!”, now “Aaah, do your beeest! If you win this one, we're the chaaampions!”
+- [x] `s0327:000657`: reworded, was “It's possible to catch them!”, now “You can catch up to them!”
+- [x] `s0327:001098`: reworded, was “You merely dislike them yourself.”, now “That is only because you don't like them.”
+- [x] `s0327:0010f2`: reworded, was “{CALL},”, now “{CALL}...”
+- [x] `s0401:0004bb`: reworded, was “O-Oh, I see. Well, yes, you are a Tsukuyomi student for this one year, so having some love for your school”, now “O-Oh, I see. Well, yes, you are a Tsukuyomi student for the year, so having some love for your school”
+- [x] `s0401:0005aa`: reworded, was “I was worried that such an unfamiliar life might have ruined your health.”, now “I was worried you might have made yourself ill, living somewhere so unfamiliar.”
+- [x] `s0401:000a9e`: reworded, was “I'd be glad if you could understand that much, at least.”, now “I'd be glad if you could understand that.”
+- [x] `s0401:000b28`: reworded, was “Oh, don't mind him, Instructor-san. {CALL}'s been like that lately.”, now “Oh, Instructor-san. {CALL}'s just been like that lately.”
+- [x] `s0401:000ef2`: reworded, was “A vast barrier formation spreads all across Japan, known as the "Thirteen Linked Seals."”, now “There's a vast barrier formation that spreads across all of Japan, called the 'Thirteen Linked Seals.'”
+- [x] `s0401:000f56`: reworded, was “Tenshou was built as the barrier-defended city that guards its center. It still produces shizumori today,”, now “Tenshou was built as a barrier-defended city to guard its center. It still sends out shizumori today,”
+- [x] `s0401:000fab`: reworded, was “and it is a hidden village, after all.”, now “and it is kept hidden from the world.”
+- [x] `s0401:001255`: reworded, was “Oh, yes, that's right. {CALL} is a "naeko" too, a "seedling child."”, now “Oh, yes, that's right. {CALL} is a naeko too, a 'seedling child.'”
+- [x] `s0401:001340`: reworded, was “Those children are taken in by Tenshou Village and raised as its new blood.”, now “There is a system by which Tenshou Village takes those children in and raises them as its new blood.”
+- [x] `s0401:001399`: reworded, was “That is what we call the system.”, now “We call that the naeko system.”
+- [x] `s0401:001bb1`: reworded, was “Oh, and Nanguu-senpai gave me a message for when the Instructor and {CALL} got back:”, now “Oh, and Nanguu-senpai asked me to tell you and the Instructor”
+- [x] `s0401:001bf8`: reworded, was “she'd like you both to come to the Committee!”, now “to come by the Committee Room as soon as you got back!”
+- [x] `s0401b:000091`: reworded, was “......Ah. Nope, no good.”, now “...Ah. Nope, no good.”
+- [x] `s0401d:0002ef`: reworded, was “Tenshou Village lives in harmony with the nature around it, you see.”, now “Tenshou Village lives in harmony with the natural world around it, you see.”
+- [x] `s0401e:000adb`: reworded, was “Oh......?”, now “Oh...?”
+- [x] `s0401e:000f9c`: reworded, was “Instructor Mikami does rear support for the shizumori, so he's flying all over Japan.”, now “Instructor Mikami runs backup for the shizumori, so he's flying all over Japan.”
+- [x] `s0401e:001564`: reworded, was “I am sorry for keeping you so long with my talk.”, now “I am sorry to have kept you talking for so long.”
+- [x] `s0401e:00192c`: reworded, was “She lost someone that precious to her, and she still carried on what he'd left behind.”, now “She lost someone that precious to her, and she still took up the cause he left behind.”
+- [x] `s0402:000837`: reworded, was “The SG course... So, the Exorcism Squad. Then you will come along with us, if you would.”, now “The SG course... So, the Exorcism Squad. Then come along with us, if you would.”
+- [x] `s0402:000d53`: reworded, was “And also... who might you be?”, now “And you... Who might you be?”
+- [x] `s0402a:0000ac`: reworded, was “Time passes gently here.”, now “Time moves at a gentler pace here.”
+- [x] `s0402a:0004b9`: reworded, was “{CALL}, you've already turned into a Tokyo person, haven't you?”, now “{CALL}, you've already turned into a real Tokyo boy, haven't you?”
+- [x] `s0402a:00055b`: reworded, was “......Oh. I see.”, now “...Oh. I see.”
+- [x] `s0402a:00060c`: reworded, was “......But I love it here!”, now “...But I love it here!”
+- [x] `s0402a:0006f6`: reworded, was “Yeah, exactly. When I'm in Tokyo, sometimes I really start missing all the nature here.”, now “Yeah, exactly. When I'm in Tokyo, sometimes I really start missing all this greenery myself.”
+- [x] `s0402b:00004c`: reworded, was “......Oh my. Tsukuyomi's boy.”, now “...Oh my. Tsukuyomi's boy.”
+- [x] `s0402c:0003e7`: reworded, was “Roger thaaat!”, now “Roger thaaat, ma'am!”
+- [x] `s0402d:000077`: reworded, was “Out for a walk, just the two of you? Aren't you good friends!”, now “Out for a walk, just the two of you? Aren't you two clooose!”
+- [x] `s0402d:0000a8`: reworded, was “Well, we don't not get along.”, now “Well, we get along okay, ma'am.”
+- [x] `s0402d:000152`: reworded, was “Then here you go, a present from your teacher!”, now “Then here you go, a present from Teacher!”
+- [x] `s0403a:000209`: reworded, was “Please remember her from now on.”, now “I hope you'll get to know her.”
+- [x] `s0404:000104`: reworded, was “Yeah, it's not like you get hurt on the outside, not so you'd really notice,”, now “Yeah, there's hardly a scratch on us to speak of,”
+- [x] `s0404:0002dd`: reworded, was “It would be a help if you could look in at the Committee tomorrow, in the afternoon perhaps.”, now “It would be a help if you could stop by the Committee tomorrow, in the afternoon perhaps.”
+- [x] `s0404:0004cc`: reworded, was “And, more than him, the man who appeared at the very last moment.”, now “But even more than him... that man who appeared at the very last moment.”
+- [x] `s0404:00050a`: reworded, was “So you noticed him. That's just like you, Nanguu-kun.”, now “So you noticed him. Nothing gets past you, Nanguu-kun.”
+- [x] `s0404a:0003dd`: reworded, was “Ah, never mind. It's been a good while, so let's give ye a proper training!”, now “Ah, never mind. It's been a good while, so let's put ye through your paces!”
+- [x] `s0404a:000463`: reworded, was “Hahahahaha! No need to hold back, lads!”, now “Hahahahaha! No need to be shy, lads!”
+- [x] `s0404a:000716`: reworded, was “We'll be glad to have your help again.”, now “I hope we can count on your help again.”
+- [x] `s0404b:000579`: reworded, was “I dunno about good. More like hot and sticky...”, now “I dunno about "good." That was one smothering kinda sweat...”
+- [x] `s0404c:0000c6`: reworded, was “Now that I really look at it, that's awesome!”, now “Now that I really look at it, that's amaaazing!”
+- [x] `s0404d:00001a`: reworded, was “Yo! Back again, huh?”, now “Yooo! Back again, huh?”
+- [x] `s0404d:000349`: reworded, was “I'm Kazuki Ichinose! Acting manager and shop staff here at Kikumiya-dou!”, now “I'm Kazuki Ichinose! Acting manager and clerk here at Kikumiya-dou!”
+- [x] `s0404d:000513`: reworded, was “C'mon, get in here! Get in here! You too, {GIVEN}-kun, and your friend there!”, now “C'mon, get in here! Get in here! {GIVEN}-kun, and you over there too!”
+- [x] `s0404d:000652`: kept “If you'd come just a little sooner,”: This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+- [x] `s0404d:000682`: reworded, was “I had a whole bunch of favors to ask you.”, now “I could've asked you for a whole bunch of favors.”
+- [x] `s0405:0004ff`: reworded, was “It is, so to speak, the proof of a soul's god-borrowing.”, now “It is, so to speak, the proof that a soul is god-borrowing.”
+- [x] `s0405:001291`: reworded, was “Even I think I haven't grown up one bit.”, now “Yeah, I know I haven't grown up much myself.”
+- [x] `s0405a:000117`: reworded, was “I'm Kazuki Ichinose! Acting manager and shop staff at Kikumiya-dou here!”, now “I'm Kazuki Ichinose! Acting manager and clerk here at Kikumiya-dou!”
+- [x] `s0405a:0004a1`: reworded, was “Sure thing! I mean, we'd be super happy to go hang out with her.”, now “Sure thing! Heck, we're the ones who'd be happy to go hang out with her.”
+- [x] `s0405b:00001a`: reworded, was “Heeey, welcome! ......Wait, huh?”, now “Heeey, welcome! ...Wait, huh?”
+- [x] `s0405b:000747`: reworded, was “...Nope, can't say I've heard of him around.”, now “...Nope, can't say I've heard of him, ma'am.”
+- [x] `s0405b:000910`: reworded, was “Wonder what he's doing right about now, that guy...”, now “Wonder what that guy's up to right about now...”
+- [x] `s0405c:000168`: reworded, was “My reporter's soul just won't sit still, see? So I figured I'd use the holidays and...”, now “My nose for news just wouldn't sit still, see? So I figured I'd use the holidays and...”
+- [x] `s0405d:000534`: reworded, was “More than any old scenery!!”, now “More than all of this scenery!!”
+- [x] `s0406:00001a`: reworded, was “Heyyy, afternoon! Is President-san in?”, now “Afternoooon! Is President-san in?”
+- [x] `s0406:000236`: reworded, was “Oh, well... I guess not, yeah. By the way, where's the little guy?”, now “Oh, well... Yeah, guess you don't, ma'am. By the way, where's the little guy?”
+- [x] `s0406:000369`: reworded, was “Oh yeah? Guess I'll go check on him, then.”, now “Gotcha, ma'am. Guess I'll go check on him, then.”
+- [x] `s0406:0009ac`: reworded, was “Do you see the article in this magazine?”, now “Look at this article in the magazine. Do you see?”
+- [x] `s0406:000b5f`: reworded, was “Yes, yes, bringing {CALL} into the Committee was the right decision.”, now “Yes, yes, I was right to bring you into the Committee, {CALL}.”
+- [x] `s0406a:00170a`: reworded, was “Ah, {CALL} has only just met her too, so this will be new to you.”, now “Ah, {CALL}, you've only just met her too, so this will be new to you.”
+- [x] `s0406a:001b71`: reworded, was “And it seems the main house is putting her under pressure over a matter of bloodline.”, now “And over some question of the bloodline, it seems, the main house has her backed into a corner.”
+- [x] `s0406b:000136`: reworded, was “He alone is to succeed to the house of Kujou. Not I.”, now “He alone is the heir to the house of Kujou. I am not.”
+- [x] `s0406b:000799`: reworded, was “Open your eyes. Look at reality.”, now “Open your eyes. Face reality.”
+- [x] `s0406b:000854`: reworded, was “No. It is your wish.”, now “No. It is your wishful thinking.”
+- [x] `s0406b:000d28`: reworded, was “What... What pigheaded obstinacy...”, now “What... What blind obstinacy...”
+- [x] `s0406c:00001a`: reworded, was “Heyyy, afternoon!”, now “Afternoooon!”
+- [x] `s0406c:000879`: reworded, was “Well, y'know, he's at that age where the urges just won't stay down.”, now “Well, y'know, he's at that age where he just can't help blurting out "I love you."”
+- [x] `s0406c:000f9d`: reworded, was “You sure look like you're having fun eating.”, now “You sure know how to enjoy a meal, huh?”
+- [x] `s0406c:00187e`: reworded, was “Are you not toying with words and leading us all a merry dance to hide that you put yourself first?”, now “Are you not playing with words and toying with all of us, to hide that you put yourself first?”
+- [x] `s0406c:001c9a`: reworded, was “Is it not a grotesque thing, something like a solid mass of ego?”, now “Is it not a grotesque thing, a lump of sheer ego?”
+- [x] `s0406c:001de2`: reworded, was “what if His Excellency's death were to be confirmed beyond all doubt?”, now “His Excellency's death were confirmed beyond all doubt. What would you do?”
+- [x] `s0406c:001e82`: reworded, was “I will use this life of mine so that the main house may live on.”, now “I will devote my life to seeing that the main house lives on.”
+- [x] `s0406c:001ee5`: reworded, was “...Thank you for the meal. If you will excuse me, I shall be returning first.”, now “...Thank you for the meal. If you will excuse me, I shall go on ahead.”
+- [x] `s0406c:002eec`: reworded, was “Shinokami Villa - Den”, now “Shinokami Villa - Living Room”
+- [x] `s0406d:000a54`: reworded, was “Hey, hey, Bozo-in, where's Aaal???”, now “Hey, hey, Bozo-in, wheeere's Al???”
+- [x] `s0406d:000a95`: reworded, was “Where is Aaal?”, now “Wheeere's Al?”
+- [x] `s0406d:001418`: reworded, was “Okay, you can have this piping hot one! Eat up, don't be shyyy!”, now “Okay, have some while it's piping hot! Eat up, don't be shyyy!”
+- [x] `s0407:0001fe`: reworded, was “But y'know, yesterday was the first time I ever felt it. How scary fighting is.”, now “But y'know, yesterday was the first time I ever really felt it. How scary a fight can be.”
+- [x] `s0407:0002b5`: reworded, was “didn't it hit you that if we lose,”, now “didn't it hit you that if we lost,”
+- [x] `s0407:0002f4`: reworded, was “we're gonna die?”, now “we were gonna die?”
+- [x] `s0407:000408`: reworded, was “I once told my old man, all high and mighty, that I was "ready to fight."”, now “I once told my old man, all high and mighty, that I was 'ready to fight.'”
+- [x] `s0407:000588`: reworded, was “but there's not a single one to be had. No tourists come here, so I guess that figures.”, now “but they don't have a single one! No tourists come here, so I guess that figures.”
+- [x] `s0407:0006d1`: reworded, was “It was quite a lot of fun.”, now “It was pretty fun!”
+- [x] `s0407b:000206`: reworded, was “And I'm a teacher too, Natsuko Yamabuki!”, now “And I'm Natsuko Yamabuki! I'm a teacher here too!”
+- [x] `s0407b:0002cf`: reworded, was “Are they being good, serious instructors?”, now “Are they taking their jobs as instructors seriously?”
+- [x] `s0407d:0005a7`: reworded, was “I hope he's alive. That guy.”, now “I hope he's still alive, the guy you're waiting for.”
+- [x] `s0407d:000976`: reworded, was “Hee hee, what a cheerful person you are.”, now “Hee hee, you really are a ray of sunshine.”
+- [x] `s0407d:000be6`: reworded, was “Um, that's just his way of being nice...”, now “Um, that's just his way of showing he cares...”
+- [x] `s0407d:000d7d`: reworded, was “Do your best in Tokyo. And come again.”, now “Good luck back in Tokyo. And please come and see me again.”
+- [x] `s0407d:000db6`: reworded, was “Yeah, of course!”, now “Yes, ma'am! Of course!”
+- [x] `s0407d:001013`: reworded, was “Huh? Oh, y-yeah...”, now “Huh? Oh, y-yes, ma'am...”
+- [x] `s0407d:00103b`: reworded, was “Do your best in Tokyo. And come again.”, now “Good luck back in Tokyo. And please come and see me again.”
+- [x] `s0501:0005e5`: reworded, was “I just mean, like, if I do all that and the one-in-a-million happens anyway, y'know?”, now “I just mean, like, just in case I do all that and still flunk, y'know?”
+- [x] `s0501:00065a`: reworded, was “Let's enjoy the fun-filled summer class life together!”, now “C'mon, dude, let's live it up in summer classes together!”
+- [x] `s0501a:00025a`: reworded, was “Ooh, {CALL}, nice backup!”, now “Ooh, {CALL}, thanks for the backup!”
+- [x] `s0501a:0005b6`: reworded, was “Look, you never take things seriously day to day. That's why you're in trouble at the last minute.”, now “Look, you slack off all the time. That's why you end up in trouble at the last minute.”
+- [x] `s0501b:000225`: reworded, was “I really did drop it! Where do you think you're touching!?”, now “I really did drop it! And watch where you're touching, jeez!”
+- [x] `s0501b:000434`: reworded, was “You're pretty useful after all. I take back what I thought about you.”, now “You're pretty useful after all. Guess I underestimated you.”
+- [x] `s0501b:00060f`: reworded, was “It's getting dark, too... I'll give up.”, now “It's getting dark, too... I guess that's it.”
+- [x] `s0501b:00067c`: reworded, was “I hope someone hands it in... This really gets me down.”, now “I hope someone hands it in... ...I can't believe I lost it.”
+- [x] `s0501c:00010f`: reworded, was “Awww. Then {CALL} can teach me!”, now “Awww. Then you teach me, {CALL}!”
+- [x] `s0501c:00016d`: reworded, was “Could it be you're head over heels for Hikaru's charms?”, now “Could it be you just can't resist Hikaru's charms?”
+- [x] `s0501c:00035c`: reworded, was “And Hikaru gets taught by {CALL}, so that makes two happy people!”, now “And Hikaru gets to learn from {CALL}, so that makes two happy people!”
+- [x] `s0501c:000aa0`: reworded, was “...but I thought it was a good way to change.”, now “...but I thought it was a change for the better.”
+- [x] `s0502:0001e0`: reworded, was “We are not going "with" each other.”, now “I wouldn't say we are going together.”
+- [x] `s0502:00027d`: reworded, was “I'll pass. I'm borrowing the study room at the dorm.”, now “I'll pass. I'm using the study room at the dorm.”
+- [x] `s0502a:0001d1`: reworded, was “{CALL}, let's put some pep in our steeep!”, now “{CALL}, let's put some pep in that step, okaaay?”
+- [x] `s0502a:0002b7`: reworded, was “And the weather's so nice, so Teacher and I were getting our pep up together!”, now “And the weather's so nice, so Teacher and I were getting all pepped up together!”
+- [x] `s0502a:000306`: reworded, was “Up, up it weeent! ♪”, now “We sure weeere! ♪”
+- [x] `s0502c:000199`: reworded, was “Whoa, that's dirtyyy!”, now “Whoa, that's cheatiiing!”
+- [x] `s0502c:000348`: reworded, was “Time is to be used effectively!”, now “Time is not to be squandered!”
+- [x] `s0502c:00070e`: reworded, was “He's always been like that, but ever since my gen power woke up...”, now “He's always been like that, but ever since my gen power awakened...”
+- [x] `s0503a:00030f`: reworded, was “I feel as though it's always left vague, and Date-senpai drags me into things regardless.”, now “I feel as though Date-senpai always drags me into things before anything has been properly settled.”
+- [x] `s0503a:000478`: reworded, was “Th-That's all very well to say, but...”, now “Th-That's easy for you to say, but...”
+- [x] `s0503a:000636`: reworded, was “It's because I can't do so that I am forever being dragged into things.”, now “It's precisely because I can't that I am forever being dragged into things.”
+- [x] `s0503b:0001b1`: reworded, was “Okay! Then let's all three of us do our best.”, now “Okay! Then let's do our best, all three of us.”
+- [x] `s0503b:000288`: reworded, was “Ooh, that's my best friend! You totally get it![n]♪”, now “Ooh, that's my best friend! You totally get[n]iiit! ♪”
+- [x] `s0503b:000534`: reworded, was “Don't get in their way.”, now “Leave the two of them alone.”
+- [x] `s0503c:00035d`: reworded, was “Then you'd be better off getting yourself home and studying.”, now “Then hurry up and go home and study.”
+- [x] `s0503c:0003d8`: reworded, was “If you've got time for that, you'd be better off getting yourself home and studying.”, now “If you've got time for that, hurry up and go home and study.”
+- [x] `s0503c:00082c`: reworded, was “I'm here for the sake of what I have to do.”, now “I'm here because there's something I have to do.”
+- [x] `s0504:0001bb`: reworded, was “Then do we get, like, specially excused from exams?”, now “Then do we, like, get to skip exams just this once?”
+- [x] `s0504:000280`: reworded, was “Misao took her exams special, 'fore she headed out.”, now “They let Misao take her exams early, 'fore she headed out.”
+- [x] `s0504:0005df`: reworded, was “In the end, some of the shizumori and a student group broke with the Elders' orders and acted on their own.”, now “In the end, some of the shizumori and a student group defied the Elders' orders and acted on their own.”
+- [x] `s0504:000836`: reworded, was “...and Tsukuyomi hit back that Tenshou Village was an old guard clinging to its old ways.”, now “...and Tsukuyomi wrote Tenshou Village off as an old guard stuck in its ways.”
+- [x] `s0504:000914`: reworded, was “...but among the Elders of Tenshou Village, most of them still think that way.”, now “...but most of the Elders in Tenshou Village still think that way.”
+- [x] `s0504:000ca6`: reworded, was “You'll be guessing, in other words.”, now “In other words, you'll be gambling on what comes up.”
+- [x] `s0504:001343`: reworded, was “One of the Seal Sites has already been broken, so the higher-ups are on edge.”, now “One of the Seal Sites has already been breached, so the higher-ups are on edge.”
+- [x] `s0504c:0002b5`: reworded, was “I'm done here. Excuse me.”, now “That's all. I'm leaving.”
+- [x] `s0504c:000505`: reworded, was “I'm leaving. Excuse me.”, now “That's it. I'm leaving.”
+- [x] `s0511:000044`: reworded, was “Every one of the lookouts has been taken out.”, now “Every lookout is down.”
+- [x] `s0511:000273`: reworded, was “Instructor, you okay? ...Uh, guess you're not, huh, sir?”, now “Instructor, you okay, sir? ...Uh, guess that's a no.”
+- [x] `s0511:00063e`: reworded, was “What are you grinning like that for? You sure you understand?”, now “What's with the big grin? You suuure you get it?”
+- [x] `s0511:000a02`: reworded, was “Yeah. I guess it's not a thing you can answer just like that.”, now “Yeah. Guess there's no easy answer to that one.”
+- [x] `s0599:000089`: reworded, was “It's not another party out of nowhere, is it?”, now “You're not springing another party on us, are you?”
+- [x] `s0599:000128`: reworded, was “Now you're talking! Is it the sea? The mountains?”, now “Now you're talking! So is it the beach? The mountains?”
+- [x] `s0599:0001e9`: reworded, was “Ah, the location has already been decided! For this camp is also a shooting trip!”, now “Ah, I have already settled on the location! What's more, this camp doubles as a film shoot!”
+- [x] `s0599:0002d6`: reworded, was “So the people going are the five of us, plus Mizumori-sensei?”, now “So is it the five of us, plus Mizumori-sensei?”
+- [x] `s0599:00031b`: reworded, was “With that, I fear we would run short of actors.”, now “If that were all, I fear we would run short of actors.”
+- [x] `s0599:000884`: reworded, was “When all he ever talks about is films.”, now “All he ever talks about is films, after all.”
+- [x] `s0599:0009d5`: reworded, was “The ones in my share were all fine, but one of Misao's had been busted open.”, now “All the ones I checked were fine, but one of Misao's had been busted open.”
+- [x] `s0599:000d1a`: reworded, was “Huh? But I was away on business...”, now “Huh? But I was outta town on business...”
+- [x] `s0601:00013f`: reworded, was “In exchange for an hour's walk from the station... Couldn't they at least have picked us up?”, now “And all it took was an hour's walk from the station... Couldn't they at least have picked us up?”
+- [x] `s0601:00031e`: reworded, was “they let us have the place at this time of year, and only then.”, now “they let us have the place just for this time of year.”
+- [x] `s0601:000673`: reworded, was “Hahaha! So {CALL} can't appreciate the beauty of it yet.”, now “Hahaha! So the beauty of it is still lost on you, {CALL}!”
+- [x] `s0601:000951`: reworded, was “I'm the one who knows where the shop is, so the shopping is mine.”, now “I'm the one who knows where the shop is, so I shall handle the shopping!”
+- [x] `s0601:000cc5`: reworded, was “Okay, Hikaru's gonna go get the cleaning stuff! {CALL}, you go fetch some water!”, now “Okay, Hikaru's gonna go get the cleaning stuff! {CALL}, you go fetch some water, okaaay?”
+- [x] `s0601:000d4e`: reworded, was “Dusty-dust-dust, dust the room, dusty-duuust! Flap it with a duster, dusty-dust-duuust!”, now “Dusty-dust-dust, dust the room, dusty-duuust! Flick-flick goes the duster, dusty-dust-duuust!”
+- [x] `s0601:001013`: reworded, was “Show me your good side when it comes to muscle work, at least.”, now “At least show me what those muscles are good for.”
+- [x] `s0601:001586`: reworded, was “With a place like this, though, there might be somewhere outside to chill a watermelon and things, you know?”, now “With a place like this, though, there might be somewhere outside we could chill watermelon and stuff, you know?”
+- [x] `s0601:001b50`: reworded, was “Nothing for it, I'll go buy some.”, now “Oh well. I'll go buy some.”
+- [x] `s0601:002094`: reworded, was “Right, {CALL}?”, now “Um, {CALL}?”
+- [x] `s0601:0022c2`: reworded, was “We clear those out, wash off the grime, and run in the hot water at the end.”, now “We clear those out, wash off the grime, and only then fill the bath with hot water.”
+- [x] `s0601:002f19`: reworded, was “Why must my heart be put through this as well...?”, now “Why must I be a nervous wreck as well...?”
+- [x] `s0601:003065`: reworded, was “What. Exactly. Is cool?”, now “Whaaat exaaactly is cool?”
+- [x] `s0601:0034ba`: reworded, was “It simply goes in one ear of the audience and out the other!”, now “The audience simply lets it go in one ear and out the other!”
+- [x] `s0601:00364e`: reworded, was “I'll give you the full treatment tonight or so. You may look forward to it!”, now “I'll give you the full treatment this evening. You may look forward to it!”
+- [x] `s0601:00369d`: reworded, was “Now then, how far had I got?”, now “Now then, where was I?”
+- [x] `s0602:000522`: reworded, was “Should day five be left over, we will hold a Film Club tradition: the Wish-Making Orienteering!”, now “Should we have day five to spare, we will uphold a Film Club tradition: Wish-Making Orienteering!”
+- [x] `s0602:00060d`: reworded, was “and there's an orienteering course that takes you round them.”, now “and there's an orienteering course that takes you to all three.”
+- [x] `s0603:00037e`: reworded, was “You said there'd be a sea, so I even brought my swimsuit!”, now “You said we'd be by the sea, so I even brought my swimsuit!”
+- [x] `s0603:0005a4`: reworded, was “What do we do if an actor suddenly turns brown halfway through the film?”, now “What do we do if an actor suddenly has a tan halfway through the film?”
+- [x] `s0603:00072f`: reworded, was “So this lot's got energy to burn too.”, now “So these guys have energy to burn too.”
+- [x] `s0604:00001a`: reworded, was “Haaah... Heavy labor since this morning again. I'm beat.”, now “Haaah... Another day of hard labor since morning. I'm beat.”
+- [x] `s0604:0001f6`: reworded, was “That's right. It's time for what we rigged up when we were cleaning the bath to do its job.”, now “That's right! Remember what we rigged up when we cleaned the bath? Now's its time to shine!”
+- [x] `s0604:0005e1`: reworded, was “Uh-oh...”, now “O-Oh, crap...”
+- [x] `s0604:000bb5`: reworded, was “Hmm, and I didn't think you were that kind of person, {CALL}. Or the others.”, now “Hmm, I really didn't think you guys were like that, {CALL}.”
+- [x] `s0604:000c06`: reworded, was “Guys are all that kind of person.”, now “All guys are like that.”
+- [x] `s0604:00132f`: reworded, was “How quiet it is. The summer night breeze feels good on a tired body.”, now “How quiet it is. After a day like this, the summer night breeze feels wonderful.”
+- [x] `s0605:0000fc`: reworded, was “Question! We're going in boy-girl pairs, right?”, now “Questiooon! We're going in boy-girl pairs, right?”
+- [x] `s0605:00017c`: reworded, was “Figured as much, so I made some lots! These are for the guys, and these are for the girls!”, now “Figured as much, so I made us some lots to draw! These are for the guys, and these are for the giiirls!”
+- [x] `s0605:00037a`: reworded, was “Shhh, keep it down. Take a good look at this bit of the lots.”, now “Shhh, keep it down. Take a good look at the lots, right here.”
+- [x] `s0606:00029f`: reworded, was “The Wish-Making Orienteering begins!”, now “Let the Wish-Making Orienteering begin!”
+- [x] `s0606:0005ac`: reworded, was “Hehe, don't worry. The place I was born is the country too.”, now “Hehe, don't worry. I was born out in the country too.”
+- [x] `s0606:000965`: reworded, was “I'm starting to lose confidence that we're going the right way.”, now “I'm starting to wonder if we're really going the right way.”
+- [x] `s0606:0009da`: reworded, was “My intuition's telling me it's the right way, it's okay.”, now “My gut's telling me, "This is the right way, you're fine!"”
+- [x] `s0606:000f81`: reworded, was “Heheeen. I came prepared, didn't I?”, now “Hm-hmmm! I came prepared, didn't I?”
+- [x] `s0606:00164b`: reworded, was “Huh...? Was that just now... {CALL}...”, now “Huh...? What was that just now...? {CALL}...”
+- [x] `s0607:000280`: reworded, was “Let's go. If we're too late, everybody might be worrying about us.”, now “Let's go. If we're too late, everybody might start worrying.”
+- [x] `s0607:0002f7`: reworded, was “Oho, here they come! You two are the last!”, now “Oho, here they come! You two are the last ones baaack!”
+- [x] `s0607:000640`: reworded, was “Jeez, you're so slow when it comes to this stuff.”, now “Jeez, you're always so shy about this kinda stuff.”
+- [x] `s0607:000687`: reworded, was “I go to all that trouble to set it up for you, and you couldn't even grab your chance?”, now “I go to all that trouble to set you two up, and you still blew it?”
+- [x] `s0608:000194`: reworded, was “Nice to have youuu.”, now “Looking forward to iiit!”
+- [x] `s0608:00048b`: reworded, was “What is that, anyway? Are you hiding that you're embarrassed?”, now “What is that, anyway? Is that how you hide it when you're embarrassed?”
+- [x] `s0608:0004c1`: reworded, was “Together with that Yuuzaki, in other words.”, now “With Yuuzaki, of all people.”
+- [x] `s0608:0005d1`: reworded, was “As for me... I wonder. I don't have many good memories, so...”, now “Me...? I don't know. I don't have many good memories, so...”
+- [x] `s0608:0006c7`: reworded, was “Or... do you have some bad memory of it?”, now “Or... does it bring back bad memories?”
+- [x] `s0608:0007a6`: reworded, was “Do you have some bad memory of it?”, now “Does it bring back bad memories or something?”
+- [x] `s0608:00113b`: reworded, was “I knew it... Why didn't I notice there was something here?”, now “I knew it... Why didn't I sense it sooner?”
+- [x] `s0610:00036a`: reworded, was “so we mustn't take it lightly. That's what Date-senpai said!”, now “so you can't let your guard down! That's what Date-senpai said!”
+- [x] `s0610:000664`: reworded, was “I wonder about Hikaru. It doesn't really feel like a hometown to me.”, now “Dunno if Hikaru does, though. It doesn't really feel like a hometown to me.”
+- [x] `s0610:000ad8`: reworded, was “Hmmm, Hikaru walks around like that sometimes too, and then I bump into signs and stuff.”, now “Hmmm, sometimes Hikaru walks around like that too, and ends up bumping into signs and stuff.”
+- [x] `s0610:00120e`: reworded, was “Even if you went and told her "I love you," she'd just go "Teacher loves you tooo!"”, now “Even if you went and told her 'I love you,' she'd just go 'Teacher loves you tooo!'”
+- [x] `s0610:00156c`: reworded, was “Oh, wait, do you maybe have a girlfriend back in Tenshou Villaaage?”, now “Oh, waaait! Do you maybe have a girlfriend back in Tenshou Village?”
+- [x] `s0610:0017eb`: reworded, was “You're hopeless.”, now “Awww, you're hopeless!”
+- [x] `s0611:000259`: reworded, was “Whaaat, the last?? You mean we're in last place??”, now “Whaaat, we're laaast?? You mean, like, dead last??”
+- [x] `s0612:00012e`: reworded, was “Eeeee, I'm with Mitchyyy! Yaaay!”, now “Eeeee, I'm with Mitchy! Yaaay!”
+- [x] `s0612:000312`: reworded, was “Date-kun did say it was "the ultimate location, where you can enjoy both sea and mountains,"”, now “Date-kun did say it was 'the ultimate location, where you can enjoy both sea and mountains,'”
+- [x] `s0612:000697`: reworded, was “Oh, I'm so happyyy! Teacher's a little bit moved!”, now “Oh, I'm so happyyy! Teacher's really touched!”
+- [x] `s0612:00072d`: reworded, was “it makes me a little bit happy too.”, now “it makes me kinda happy tooo.”
+- [x] `s0612:0011f7`: reworded, was “You really are a boy, aren't you? So dependableee.”, now “That's my strong boyyy! So dependableee.”
+- [x] `s0612:0012b7`: reworded, was “What is iiit? Have you started to worry?”, now “What is iiit? Are you getting worried?”
+- [x] `s0613:00001a`: reworded, was “Were you all right, {CALL}?”, now “Are you all right, {CALL}?”
+- [x] `s0614:000585`: reworded, was “Ah... It dropped before the end.”, now “Ah... The ember dropped off too soon.”
+- [x] `s0614:0005b9`: reworded, was “I like that, holding out the whole time till the sparkler goes out by itself.”, now “I like that part, holding perfectly still till the sparkler goes out by itself.”
+- [x] `s0620:000161`: reworded, was “Let us throw ourselves into the shooting at once!”, now “Then, with spirits high, let us begin shooting at once!”
+- [x] `s0620:000334`: reworded, was “Title: Invasion of the Whisperer in Holy Darkness”, now “Title: 'Invasion of the Whisperer in Holy Darkness'”
+- [x] `s0620:0003dc`: reworded, was “Kanizaburou ("kani" as in "crab"), age 17 Youichi's best friend.”, now “Kanizaburou, age 17 Youichi's best friend. 'Kani' as in 'crab.'”
+- [x] `s0620:000412`: reworded, was “Kaniko ("kani" as in "crab"), age 17 Youichi's girlfriend.”, now “Kaniko, age 17 Youichi's girlfriend. Also 'kani' as in 'crab.'”
+- [x] `s0620:00053d`: reworded, was “Script: Scene: A mountain path”, now “Script: A mountain path”
+- [x] `s0620:0005cd`: reworded, was “When it comes to you, I see through everything!”, now “When it comes to you, nothing escapes me!”
+- [x] `s0620:00060c`: reworded, was “For are we two not in love!”, now “For you and I are so deeply in love!”
+- [x] `s0620:001128`: reworded, was “(If anything, I feel the right answer would be to shoot it as a comedy...)”, now “(If anything, I feel it would be better shot as a comedy...)”
+- [x] `s0620:0025b3`: reworded, was “Everyone, give it all the spirit you've got!”, now “Everyone, give it everything you've got!”
+- [x] `s0621:0002f4`: reworded, was “There is no such thing as a Crab Alien that limp!”, now “No Crab Alien was ever that lifeless!”
+- [x] `s0621:0009a4`: reworded, was “It's limp! Put more spirit into it...”, now “There's no life in it! Put more spirit into it...”
+- [x] `s0701:0000df`: reworded, was “Mm-hmm. Tosa Prefecture. Were you born in Tokyo, Tatewaki-kun? A true child of Edo?”, now “Mm-hmm. Tosa Prefecture. Were you born in Tokyo, Tatewaki-kun? A real true-blue Tokyo boy?”
+- [x] `s0701:000128`: reworded, was “I would hardly call myself a child of Edo, but yes, I was born here.”, now “I would hardly call myself true-blue, but yes, I was born here.”
+- [x] `s0701:00042d`: reworded, was “Our curriculum has been rather full of late.”, now “Our schedule has been rather demanding of late.”
+- [x] `s0701a:00019d`: reworded, was “Oh, but if you don't have time, you don't have to force yourself.”, now “Oh, but if you don't have time, don't worry about it, okay?”
+- [x] `s0701a:000200`: reworded, was “Oh, but if you're busy, you don't have to force yourself.”, now “Oh, but if you're busy, don't worry about it, okay?”
+- [x] `s0701a:0002dc`: reworded, was “.......Yeah. I guess you wouldn't have time, would you?”, now “...Yeah. I guess you wouldn't have time, would you?”
+- [x] `s0701a:00045c`: reworded, was “Okay, see you then!”, now “Okay, I'm counting on youuu!”
+- [x] `s0701b:00017c`: reworded, was “You're always welcome here, Misao-san, member or not!”, now “Heck, you're always welcome here, Misao-san, member or not!”
+- [x] `s0701b:00027a`: reworded, was “If there's a guy out there who'd tell you to get out, I'd wanna see his face.”, now “I'd like to meet the guy who'd tell you to get out, ma'am.”
+- [x] `s0701b:00043c`: reworded, was “That's, uh... kind of an iffy scene, ma'am...”, now “That's, uh... kind of an awkward scene, ma'am...”
+- [x] `s0702:00001a`: reworded, was “Oh, I don't believe I know that face.”, now “Oh, there's a face I haven't seen before.”
+- [x] `s0702:000489`: reworded, was “Awww, what a shame.”, now “Awww, that's no fuuun.”
+- [x] `s0702:0004bb`: reworded, was “It looks like I'd have caught something fun if I'd only come back a little sooner.”, now “Sounds like I missed something fun. If only I'd come back a little sooner.”
+- [x] `s0702:000b44`: reworded, was “Nowww, don't make such a scary face.”, now “Oh myyy, don't make such a scary face.”
+- [x] `s0702:000bf2`: reworded, was “Fufu, there's no need to be so tense.”, now “Fufu, relaaax. Don't be so tense.”
+- [x] `s0702a:0004ba`: reworded, was “Yeah, I'll be a good girl and do my job today too.”, now “Yeah, I'll buckle down and do my job today, too.”
+- [x] `s0702b:000096`: reworded, was “It's just, um, well... I wanted to ask somebody, just once.”, now “It's just, um, well... There's something I've been wanting to ask.”
+- [x] `s0702b:00029c`: reworded, was “D-Don't get maaad! I'm asking you seriously, you know?”, now “D-Don't get maaad! I'm being serious here, you know?”
+- [x] `s0702b:0005e5`: reworded, was “Thank you. Let me come to you for advice again, {CALL}.”, now “Thank you. Can I come to you for advice again sometime, {CALL}?”
+- [x] `s0702b:0006bb`: reworded, was “I thought I was speaking standard Japanese, and it turns out I wasn't. That's the shock.”, now “I was so sure I was speaking standard Japanese, and it turns out I wasn't. That's what got me.”
+- [x] `s0702b:000710`: reworded, was “Oh gosh... What do I do? I might not get over this for a while.”, now “Oh gosh... What am I gonna do? I reckon it'll take me a while to get over this.”
+- [x] `s0702b:0007cf`: reworded, was “You've got SG course classes now, right?”, now “You've got the SG course now, right?”
+- [x] `s0703:00012c`: reworded, was “Well, the Divine Affairs Agency's spies and Tsukuyomi's shizumori have been trackin' him together since then.”, now “Well, the Divine Affairs Agency's intelligence folks and Tsukuyomi's shizumori have been trackin' him together since then.”
+- [x] `s0703:0002d3`: reworded, was “But do they even have haunted houses all over the world? I wonder.”, now “But wait, do they even have haunted houses all over the woooorld?”
+- [x] `s0703:00036f`: reworded, was “This tenma nest. Is the information certain?”, now “This tenma nest. Has it been confirmed?”
+- [x] `s0703:000b80`: reworded, was “What're you gonna do, {CALL}? I'm gonna go show my face at dance practice.”, now “What're you gonna do, {CALL}? I'm gonna go drop in on dance practice.”
+- [x] `s0703a:0000fb`: reworded, was “I dunno what it is, but that gag just sucks all the strength outta me.”, now “I dunno what it is, but that gag just takes the wind right outta my sails.”
+- [x] `s0703a:000467`: reworded, was “Aw, man, now I'm starting to feel all down.”, now “Aw, man, now I'm bummin' myself out.”
+- [x] `s0704:000299`: reworded, was “And at times, high-ranking tenma show themselves there as well.”, now “And at times, high tenma show themselves there as well.”
+- [x] `s0704:00033e`: reworded, was “How tenma come to appear is something we still do not understand very well.”, now “We still know very little about how tenma manifest.”
+- [x] `s0704:0006dc`: reworded, was “The tenma are swarming with this as their center.”, now “The tenma are swarming around this nest.”
+- [x] `s0704:000718`: reworded, was “So our job's to hit 'em right in that center and chase the critters out.”, now “So our job's to hit 'em right at the heart and chase the critters out.”
+- [x] `s0704:000a8e`: reworded, was “Yeah. It's not a very good feeling.”, now “Yeah. I don't like the feel of this place.”
+- [x] `s0704a:000207`: reworded, was “...if we could do so without any, er, peculiar motives and the like...”, now “...provided there are no, er, ulterior motives and so forth...”
+- [x] `s0704b:00042d`: reworded, was “The things they were studying...”, now “What they were studying...”
+- [x] `s0704b:000461`: reworded, was “To those of us living today, a good deal of it looks absurd, but...”, now “...may well look absurd, in large part, to those of us living today, but...”
+- [x] `s0704b:0004bf`: reworded, was “...their achievements were the stepping stone...”, now “...it was on the foundation of their achievements...”
+- [x] `s0704b:0004ef`: reworded, was “...from which modern natural science arose. I believe we must not forget that fact either.”, now “...that modern natural science arose. I believe we must not forget that fact, either.”
+- [x] `s0704b:00056e`: reworded, was “If I let my guard down, I end up doing all the talking. It's a bad habit of mine.”, now “If I'm not careful, I end up doing all the talking. It's a bad habit of mine.”
+- [x] `s0704b:000ac0`: reworded, was “Wh-Where do you think you're searching!?”, now “Wh-Where do you think you're looking!?”
+- [x] `s0704b:000c93`: reworded, was “Wh-Where are you searching...? There are no books in a place like that, you know?”, now “Wh-Where are you looking...? There are no books in a place like that, you know.”
+- [x] `s0705a:0003d8`: reworded, was “Rolly-rolllly. Rolly-rolllly.”, now “Rooooll! Rooooll!”
+- [x] `s0705b:00013a`: reworded, was “He's been a weird influence on you. No doubt about it.”, now “Ryou-chan's totally rubbing off on you!”
+- [x] `s0705b:00016c`: reworded, was “Okay, then {CALL} is it!”, now “Okay, {CALL}, you're it!”
+- [x] `s0706:0000f8`: reworded, was “But that's more than I can manage these days.”, now “But that ain't somethin' I can manage these days.”
+- [x] `s0706:00012c`: reworded, was “We've entered the Horror House. We'll start searching the inside now.”, now “We've entered the Horror House. We'll begin our search now.”
+- [x] `s0706:0004d4`: reworded, was “She says that she's all right herself, but...”, now “She insists that she's all right, but...”
+- [x] `s0706:00083d`: reworded, was “......Thank you.”, now “...Thank you.”
+- [x] `s0706:0008ea`: reworded, was “.........Sorry.”, now “...Sorry.”
+- [x] `s0706:000a2a`: reworded, was “I don't know whether that was part of my gen power or not.”, now “I don't know whether that was part of my 'gen power' or not.”
+- [x] `s0706:000b4a`: reworded, was “They aren't words that mean anything.”, now “They aren't actual words, though.”
+- [x] `s0706:000b7c`: reworded, was “It's more like a sound with emotions riding on it... That's the kind of voice I hear...”, now “It's more like sounds filled with emotion... Those are the voices I hear...”
+- [x] `s0706:000c7b`: reworded, was “Only, my ears could hear it. My mother's voice, crushed by the fear of death...”, now “But I could hear it. My mother's voice, almost crushed by the fear of dying...”
+- [x] `s0706:000cc6`: reworded, was “...a voice like a scream.”, now “It was like a scream.”
+- [x] `s0706:000fd9`: reworded, was “So that the voices of joy I can just barely hear don't get drowned out and disappear.”, now “So that those faint voices of joy don't get drowned out.”
+- [x] `s0706:001064`: reworded, was “...there must have been another voice too, besides my mother's voice of fear.”, now “...there must have been some other voice, too. Not only my mother's fear.”
+- [x] `s0706:0010a9`: reworded, was “And so that I can believe that...”, now “I'm fighting so I can believe that, too...”
+- [x] `s0706a:0000de`: reworded, was “......Are you an idiot?”, now “...Are you an idiot?”
+- [x] `s0706a:00010e`: reworded, was “......Good. Then get lost.”, now “...Good. Then get lost.”
+- [x] `s0706a:000147`: reworded, was “......Don't show your feelings so easily.”, now “...Don't show your feelings so easily.”
+- [x] `s0706a:000181`: reworded, was “......Agreed. Less trouble that way.”, now “...Agreed. Less trouble that way.”
+- [x] `s0706a:0001b5`: reworded, was “......You're a nuisance.”, now “...You're a nuisance.”
+- [x] `s0706b:0000b6`: reworded, was “......Not necessary.”, now “...Not necessary.”
+- [x] `s0706b:000134`: reworded, was “......Hmph.”, now “...Hmph.”
+- [x] `s0706b:00017a`: reworded, was “......Spineless.”, now “...Spineless.”
+- [x] `s0706b:000261`: reworded, was “.........Hmph.”, now “...Hmph.”
+- [x] `s0707b:00017f`: reworded, was “Now feast your eyes!! This is my photojournalism!!”, now “Now feast your eyes!! THIS is photojournalism!!”
+- [x] `s0708:0007da`: reworded, was “Let us do so. I would like to take her into protection, if possible.”, now “Let us do so. If possible, I would like to take her into protective custody.”
+- [x] `s0708:000871`: reworded, was “Aw, shoot. Guess I ain't gonna make it back for my movie.”, now “Awww, shoot. Guess I ain't gonna make it back for my movie...”
+- [x] `s0708b:0001a5`: reworded, was “......Now, look, you. ......Sheesh.”, now “...Now, look, you. ...Sheesh.”
+- [x] `s0708b:00020c`: reworded, was “......Sheesh. I wonder if this is Taka's fine teaching too...”, now “...Sheesh. I wonder if this is Taka's fine teaching too...”
+- [x] `s0708b:0006bf`: reworded, was “So with that said, get out there and give it all you've got today too!”, now “And on that note, get out there and give it your best again today!”
+- [x] `s0709b:000123`: reworded, was “Yes. It makes me happy to be able to be of use to you.”, now “Yes. It makes me so very happy to be of use to you.”
+- [x] `s0709b:0001a7`: reworded, was “Yes. I am most happy to be able to be of use to you.”, now “Yes. I am most pleased to be of assistance to you.”
+- [x] `s0710:00042a`: reworded, was “But I don't go swinging my power around just 'cause the other guy's a tenma.”, now “But I don't use my power on somebody just 'cause they're a tenma.”
+- [x] `s0710:000583`: reworded, was “...then I'll use my fists. But that time's not now.”, now “...then I'll let my fists do the talkin'. But not now.”
+- [x] `s0710:0005c8`: reworded, was “.........Move.”, now “...Move.”
+- [x] `s0710:0005fa`: reworded, was “Demon Wolf Ginga!”, now “'Demon Wolf Ginga'!”
+- [x] `s0710:000a6a`: reworded, was “Wild Dance!”, now “'Wild Dance'!”
+- [x] `s0710:000b92`: reworded, was “If the girl truly is a tenma, I will be taking her into protection.”, now “If the girl truly is a tenma, I will be taking her into protective custody.”
+- [x] `s0710:000bf9`: reworded, was “It is a request, made as Commissioner of the Divine Affairs Agency. Is that all right, Instructor Mikami?”, now “It is a request, made as Commissioner of the Divine Affairs Agency. No objections, Instructor Mikami?”
+- [x] `s0710:001585`: reworded, was “I leave her examination to you. I want proof of whether or not she truly is a tenma.”, now “I leave her examination to you. I want it confirmed whether or not she truly is a tenma.”
+- [x] `s0710:001655`: reworded, was “I do not want to see our one precious lead crushed.”, now “At last we have a lead. I do not want to see it ruined.”
+- [x] `s0801:0002d1`: reworded, was “Aww, not Kyoto! We already went there in junior high.”, now “Aww, not Kyoto! I already went there in junior high.”
+- [x] `s0801:000885`: reworded, was “Um... Please take good care of me.”, now “Um... I hope I will not be a bother to you.”
+- [x] `s0801:000ada`: reworded, was “Right! Off you go, and stay in good health! Travel is what makes the man!”, now “Right! Off you go, and in high spirits! Travel is what makes the man!”
+- [x] `s0801:000e83`: reworded, was “And we can't just leave her on her own, now can we? So look after her, okay?”, now “And we can't go leavin' her all on her own, now can we? So look after her, will ya?”
+- [x] `s0801a:00007b`: reworded, was “I've got to go shopping. My family gave me a whole list of souvenirs to get.”, now “I've got to go shopping. My family asked me to bring them back some souvenirs.”
+- [x] `s0801a:0002be`: reworded, was “C'mon, expecting that guy to do stuff as a group is just asking too much.”, now “C'mon, expecting that guy to stick with the group is just asking too much.”
+- [x] `s0801b:00001a`: reworded, was “And so dawns a beautiful day two, dudes!”, now “And so dawns a beautiful second day, dudes!”
+- [x] `s0801b:000531`: reworded, was “Okay, Kousei's your job, {CALL}.”, now “Okay, then I'll leave Kousei to you, {CALL}.”
+- [x] `s0802:000458`: reworded, was “...............Beats me.”, now “...Beats me.”
+- [x] `s0802:00122f`: reworded, was “You know, say what you like, maybe you're a bit alike.”, now “You know, for all your grumbling, maybe you two are a little alike.”
+- [x] `s0802:00130d`: reworded, was “You'd better enjoy it.”, now “So you might as well enjoy it.”
+- [x] `s0802a:0006dd`: reworded, was “Okay, then let's look for some koala goods!”, now “Okay, then let's look for some koala souvenirs!”
+- [x] `s0802a:000787`: reworded, was “Okay, let's go find some koala goods!”, now “Okay, let's go find some koala souvenirs!”
+- [x] `s0802a:000832`: reworded, was “Okay, koala goods it is! Let's go look.”, now “Okay, koala souvenirs it is! Let's go look.”
+- [x] `s0802a:000a6a`: reworded, was “......Fine, then.”, now “...Fine, then.”
+- [x] `s0802b:000172`: reworded, was “So this is a koala!”, now “So thiiis is a koala!”
+- [x] `s0802b:000205`: reworded, was “......Huh? Koalas are scary?”, now “...Huh? You think koalas are scary?”
+- [x] `s0802b:00025a`: reworded, was “Huh? Instructor Mikami taught you? You look at it after you drop all your preconceptions?”, now “Huh? Instructor Mikami taught you that? Forget everything you think you know, then take a look?”
+- [x] `s0802b:000470`: reworded, was “What a thoroughly fruitless thing for Mikami-sensei to teach...”, now “What a spectacularly useless thing for Mikami-sensei to teach...”
+- [x] `s0802b:0004ea`: reworded, was “And they're such slobs about how they live. Just like Yuuzaki.”, now “And they're such slobs. Just like Yuuzaki.”
+- [x] `s0802b:000855`: reworded, was “Huh......?”, now “Huh...?”
+- [x] `s0802b:000b2d`: reworded, was “However I look at him, that is Date-senpai...”, now “That is Date-senpai, whichever way one looks at it...”
+- [x] `s0803:000453`: reworded, was “???? Misao-san?”, now “Huh??? Misao-san?”
+- [x] `s0803:0005da`: reworded, was “How did it come to that!?”, now “Since when is that the plan!?”
+- [x] `s0803a:0000d9`: reworded, was “Think they go to high school around here? Man, what figures. It's just a whole other level.”, now “Think they go to high school around here? Man, they look amazing. It's just a whole other level.”
+- [x] `s0803a:0001cd`: reworded, was “but have you no inclination to do something a little more worthwhile?”, now “but could you not find something a little more worthwhile to do?”
+- [x] `s0803a:000a74`: reworded, was “......I see. Kindly don't fight over it.”, now “...I see. Kindly don't fight over it.”
+- [x] `s0803a:000ab3`: reworded, was “Well, I guess it made for a memory, anyway.”, now “Well, at least we got a memory out of it.”
+- [x] `s0803a:000af0`: reworded, was “......How very nice for you.”, now “...How very nice for you.”
+- [x] `s0803a:000c21`: reworded, was “Oh dear. He actually went.”, now “Oh deeear. He actually went.”
+- [x] `s0803a:000d47`: reworded, was “......I see. Thank you.”, now “...I see. Thank you.”
+- [x] `s0803b:00001a`: reworded, was “Oh myyy? {CALL}, you haven't gone ouuut?”, now “Ohhh? {CALL}, you haven't gone ouuut?”
+- [x] `s0803b:0006a9`: reworded, was “What's with those abandoned-dog eyes!?”, now “What's with the abandoned-puppy eyes!?”
+- [x] `s0803b:000a1f`: reworded, was “I can't wait!”, now “I can't waaait!”
+- [x] `s0803b:000ac3`: reworded, was “Just how far is she gonna go, treatin' this trip like her own private property?”, now “Just how far's she gonna go, treatin' this trip like it's her own personal vacation?”
+- [x] `s0803b:000b40`: reworded, was “And the food's so yummy at this hotellll.”, now “And the food at this hotel is soooo yummy.”
+- [x] `s0804a:00001a`: reworded, was “.....Huh? {CALL}?”, now “...Huh? {CALL}?”
+- [x] `s0804a:000169`: reworded, was “.................. Haah...”, now “... ...Haah...”
+- [x] `s0804a:0003db`: reworded, was “...What's that supposed to mean? ......Hmph.”, now “...What's that supposed to mean? ...Hmph.”
+- [x] `s0804a:000593`: reworded, was “Anyway, I'm going to swim. I mean, I've got a private pool.”, now “Anyway, I'm going to swim. I mean, the pool's all ours.”
+- [x] `s0804a:000780`: reworded, was “......I told you, quit it with those jokes.”, now “...I told you, quit it with those jokes.”
+- [x] `s0804a:0007bd`: reworded, was “......Yeah, I might be in a worse mood than usual.”, now “...Yeah, I might be in a worse mood than usual.”
+- [x] `s0804a:000c34`: reworded, was “Ahahaha! {CALL}, your face looks so funny!”, now “Ahahaha! {CALL}, your face looks so funnyyy!”
+- [x] `s0804a:000f4c`: reworded, was “Okay. Ready, set, go!”, now “Okay. Reaaady, set, go!”
+- [x] `s0804a:000f76`: reworded, was “I'm not going to lose...!”, now “You're not going to beat meee...!”
+- [x] `s0804b:00003e`: reworded, was “...You again. ...You did get rid of that photo, I trust?”, now “...You again. ...You got rid of that photo, right?”
+- [x] `s0804b:0000c6`: reworded, was “.....Damn it.”, now “...Damn it.”
+- [x] `s0804b:0000f0`: reworded, was “A pointless blot on my record. How could I, of all people...”, now “To leave a ridiculous stain like that on my record... Me, of all people...”
+- [x] `s0804b:00013b`: reworded, was “......What do you want?”, now “...What do you want?”
+- [x] `s0804b:000167`: reworded, was “......Hm?”, now “...Hm?”
+- [x] `s0804b:0001fc`: reworded, was “......Date-senpai. You're a third-year... Why are you here?”, now “...Date-senpai. You're a third-year... Why are you here?”
+- [x] `s0804b:0006c6`: reworded, was “.......... ...He's all yours, {CALL}.”, now “... ...I'm leaving this to you, {CALL}.”
+- [x] `s0804b:000744`: reworded, was “........My head hurts.”, now “...My head hurts.”
+- [x] `s0804b:000778`: reworded, was “Hey, cool guy over there. How about you and me settle things with a swim?”, now “Hey, cool guy over there. How about a little swimming race, you and me?”
+- [x] `s0804b:00086c`: reworded, was “......I'm begging you, {CALL}. Keep these two busy.”, now “...I'm begging you, {CALL}. Keep these two busy.”
+- [x] `s0805:00001a`: reworded, was “Hah, hah, hah, hah.......”, now “Hah, hah, hah, hah...”
+- [x] `s0805:0002f2`: reworded, was “Hm? What's the matter, kid? You hurt somewhere?”, now “Hm? What's the matter, boy? You hurt somewhere?”
+- [x] `s0805:00059a`: reworded, was “One heart to another, baby, we're all connected by soul.”, now “People's hearts, baby, are all connected by soul.”
+- [x] `s0805:000b88`: reworded, was “Ooh, I'm not so big on those...”, now “Uhhh, I'm not so big on thooose...”
+- [x] `s0805:000eb9`: reworded, was “Yes. Is that not a familiar idea to you, who come from Japan?”, now “Yes. Is that not a familiar idea to people from Japan?”
+- [x] `s0805:000fdc`: reworded, was “so do a great many spirits live in this land.”, now “so too do many spirits live in this land.”
+- [x] `s0805:0015ac`: reworded, was “What is essential, she says, is not what others hope of you, but to find for yourself what you must do.”, now “She says that what matters is not what others hope of you, but finding for yourself what you must do.”
+- [x] `s0805:001614`: reworded, was “......Huh. Is that right...”, now “...Yeah. I guess so, huh...”
+- [x] `s0805:001760`: reworded, was “It is not a guardian. It is also the source of your own strength.”, now “It is no guardian deity, but the very source of your own strength.”
+- [x] `s0805:0019f5`: reworded, was “And yet to walk it is the path a hero must take.”, now “And yet, she says, that is the path a hero must take.”
+- [x] `s0805:001f8a`: reworded, was “I wonder. One's own self is a difficult thing to understand, after all.”, now “I wonder. It is no easy thing to understand oneself, after all.”
+- [x] `s0805:0020f8`: reworded, was “It is not a guardian. It is also the source of your own strength.”, now “It is no guardian deity, but the very source of your own strength.”
+- [x] `s0805:002614`: reworded, was “Hey, let's have her tell ours, {CALL}!”, now “Hey, let's get our fortunes told, {CALL}!”
+- [x] `s0805:002bc0`: reworded, was “Oh, please go on with the rest for {CALL}.”, now “Oh, please go on with the reading for {CALL}.”
+- [x] `s0805:0030e5`: reworded, was “Hmm.......”, now “Hmm...”
+- [x] `s0805:00316d`: reworded, was “I see. The path you follow is one of protecting many people.”, now “I see. You will walk a path of protecting many people.”
+- [x] `s0805:003873`: reworded, was “Excited, excited, excited!”, now “Ooh, I can't wait, I can't wait!”
+- [x] `s0805:003b6a`: reworded, was “Ooh, it's your turn, {CALL}! Excited, excited, excited!”, now “Ooh, it's your turn, {CALL}! I can't wait, I can't wait!”
+- [x] `s0805:003fee`: reworded, was “That I got to see a sight like this...”, now “To have seen a sight like this...”
+- [x] `s0805:00401e`: reworded, was “For that, I'll thank those two.”, now “I suppose I'll thank those two for it.”
+- [x] `s0805:00441a`: reworded, was “Hmph.... I'll keep it in mind.”, now “Hmph... I'll keep it in mind.”
+- [x] `s0805:0047ea`: reworded, was “U-Um....... If you would like to be alone...”, now “U-Um... If you would like to be alone...”
+- [x] `s0805:0049ed`: reworded, was “Huh? Oh, yes. That would be all right, would it not, {CALL}?”, now “Huh? Oh, yes. That would be all right, wouldn't it, {CALL}?”
+- [x] `s0805:004cc4`: reworded, was “Indeed. I think that is a wonderful way for a heart to be.”, now “Indeed. I think that speaks of a wonderful heart.”
+- [x] `s0805:005413`: reworded, was “And we're not the kind of men whose legs freeze up in fear of the future.”, now “And we're not the kind of men who go weak in the knees at the thought of the future.”
+- [x] `s0805:005896`: reworded, was “Do you come from a Shinto family? She says that yours is a house of traditional religion.”, now “Do you come from a Shinto family? She says that your family keeps a traditional faith.”
+- [x] `s0805:00592f`: reworded, was “She says that you chose freedom over that house.”, now “She says that you chose freedom over that family.”
+- [x] `s0805:005972`: reworded, was “That's right. I'm on a journey of freedom, after all.”, now “That's right. I'm off on my travels, free as a bird.”
+- [x] `s0805:005c41`: reworded, was “That's not quite the same as a tamagami. Those are one's self-image given form.”, now “That's not quite the same as a tamagami. A tamagami is your own self-image given form.”
+- [x] `s0805a:0003b2`: reworded, was “.....Hm?”, now “...Hm?”
+- [x] `s0805a:00048a`: reworded, was “No problem, no problem!”, now “No problem, no probleeem!”
+- [x] `s0805a:0004b0`: reworded, was “Together with koala, I take photo!”, now “Together with koala, I take photooo!”
+- [x] `s0805a:000517`: reworded, was “...A koala? ...It can't be a real one?”, now “...A koala? ...Don't tell me it's real?”
+- [x] `s0805a:0008df`: reworded, was “...What's that photo? ....Show me.”, now “...What's that photo? ...Show me.”
+- [x] `s0805b:0001aa`: reworded, was “For the record, dude, my type is the gorgeous older woman.”, now “For the record, dude, I'm into gorgeous older women.”
+- [x] `s0805b:0006f6`: reworded, was “Ryou, that is what one calls a dirty mind jumping to conclusions.”, now “Ryou, that is what's known as judging others by your own dirty mind.”
+- [x] `s0805b:000849`: reworded, was “....Whoa, ultra-rare.”, now “...Whoa, ultra-rare.”
+- [x] `s0805b:0008c4`: reworded, was “Goodness.... That is a rare one.”, now “Wooow... That is a rare one.”
+- [x] `s0805b:000a2b`: reworded, was “Still, let us say that you made a precious memory.”, now “Still, let us just say it made for a precious memory.”
+- [x] `s0806:000053`: reworded, was “Maaan, it sure is quiet, though.... And I don't mean like there's no sound,”, now “Maaan, it sure is quiet, though... And I don't mean like there's no sound,”
+- [x] `s0806:00054e`: reworded, was “You summed it up too much.”, now “You left way too much out.”
+- [x] `s0806:0005f5`: reworded, was “Er...... Is that all?”, now “Er... Is that all?”
+- [x] `s0806:000717`: reworded, was “So did I....”, now “So did I...”
+- [x] `s0806:00098e`: reworded, was “Here at last... The ground seems to be swaying beneath my feet.”, now “Here at last... I feel rather unsteady on my feet.”
+- [x] `s0806:000ae4`: reworded, was “Yeah.... Wait.........”, now “Yeah... Hey, isn't that...?”
+- [x] `s0806:000bf4`: reworded, was “No waaay......”, now “No waaay...”
+- [x] `s0806a:0005c8`: reworded, was “Staaaaare....”, now “Staaaaare...”
+- [x] `s0806a:0005f2`: reworded, was “Now that you mention it.... It is weird.”, now “Now that you mention it... It is weird.”
+- [x] `s0806a:00062f`: reworded, was “Oh..... It has mean eyes.”, now “Oh... It has mean eyes.”
+- [x] `s0806a:0009a4`: reworded, was “How pointless... As an educational achievement, that's pointless, even for me...”, now “How useless... As lessons go, that's spectacularly useless, if I do say so myself...”
+- [x] `s0901:0001dc`: reworded, was “No, if anything, because of what happened before, they seem to feel that with Tsukuyomi and the Divine Affairs Agency,”, now “No, if anything, what happened before has left them wary of Tsukuyomi and the Divine Affairs Agency.”
+- [x] `s0901:00022b`: reworded, was “we ought not to be too eager to cooperate. That's my impression, at least.”, now “They seem to feel that we ought not to be too eager to cooperate.”
+- [x] `s0901:00034a`: reworded, was “They did have a different leader at the time, but even so...”, now “Granted, Tsukuyomi had a different leader back then, but even so...”
+- [x] `s0901:00069e`: reworded, was “Whew... Give me a break.”, now “Ugh... Give me a break.”
+- [x] `s0901:000edb`: reworded, was “so you two hardly know each other. But she'll be wearing a Tenshoukan uniform, so you'll spot her.”, now “so I gather they've hardly met. But she'll be wearing a Tenshoukan uniform, so you'll spot her.”
+- [x] `s0901a:00016c`: reworded, was “.......I see.”, now “...Good grief.”
+- [x] `s0901b:000396`: reworded, was “Yuu-chan is a girl, senpai.”, now “Um, Yuu-chan is a girl.”
+- [x] `s0901b:0003f2`: reworded, was “There it is. The triple comeback.”, now “There it is. The triple smackdown.”
+- [x] `s0901b:00093d`: reworded, was “It's not that big a deal or anything... But I want to ask you, just once.”, now “It's not that big a deal or anything... But there's something I've been wanting to ask you.”
+- [x] `s0901b:000b4a`: reworded, was “....Mm.”, now “...Mm.”
+- [x] `s0901b:000cfc`: reworded, was “....What's that supposed to mean?”, now “...What do you mean by that?”
+- [x] `s0901b:000da5`: reworded, was “....Sorry. I don't mean to pry.”, now “...Sorry. I don't mean to pry.”
+- [x] `s0901b:000e30`: reworded, was “....Mm, sorry. I guess I was worrying too much.”, now “...Mm, sorry. I guess I was worrying too much.”
+- [x] `s0901b:00104d`: reworded, was “....Mm, sorry.”, now “...Mm, sorry.”
+- [x] `s0901b:00125e`: reworded, was “It's silly, I know, but I think about it all by myself”, now “It's silly, I know, but sometimes I sit there dwelling on it all alone”
+- [x] `s0901b:0012a9`: reworded, was “and end up feeling down...”, now “and get myself all depressed...”
+- [x] `s0901b:001423`: reworded, was “...Nanny... Spit out the rice cake...”, now “...Nanny... Spit out the mochi...”
+- [x] `s0901b:0016e3`: reworded, was “........ ...I don't do magic tricks, you know.”, now “... ...I don't do magic tricks, you know.”
+- [x] `s0901b:001b77`: reworded, was “....Mmnh.”, now “...Mmnh.”
+- [x] `s0902:000f7b`: reworded, was “Whoaaa, wait, wait, wait! There's a story behind Yuu, okay?”, now “Whoaaa, wait, wait, wait! Yuu's a special case, okay?”
+- [x] `s0902:000ffe`: reworded, was “Hm... A story, you say.”, now “Hm... A special case, you say.”
+- [x] `s0902:001239`: reworded, was “many do not approve that the Divine Affairs Agency and Tsukuyomi took the lead in it.”, now “many disapprove of the Divine Affairs Agency and Tsukuyomi having taken the lead.”
+- [x] `s0902a:00061b`: reworded, was “So you can help clean up afterward too, so the dorm manager doesn't find out.”, now “And help clean up afterward too, so the dorm manager doesn't find out.”
+- [x] `s0902a:0008c8`: reworded, was “Um, was that just now what is called a 'confession of love'?”, now “Um, was that what people call a 'confession of love'?”
+- [x] `s0902a:000954`: reworded, was “Somebody might do it to you someday,”, now “Somebody might confess to you like that someday,”
+- [x] `s0902a:000993`: kept “so watch real close and study up.”: This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+- [x] `s0902a:000a7b`: reworded, was “......Honestly...”, now “...Honestly...”
+- [x] `s0902a:000ade`: reworded, was “....Nothing.”, now “...Nothing.”
+- [x] `s0902a:000d3f`: reworded, was “....Who knows?”, now “...Who knows?”
+- [x] `s0902a:000ea1`: reworded, was “Mm-hmm, that's so.”, now “Mm-hmm, that's right.”
+- [x] `s0902b:0000f4`: reworded, was “....Chocolate? Mm, that is it. I remember.”, now “...Chocolate? Mm, that is it. I remember.”
+- [x] `s0902b:000355`: reworded, was “or so the item is called.”, now “or some such confection.”
+- [x] `s0902b:0005fd`: reworded, was “....This is bad. I have completely forgotten.”, now “...This is bad. I have completely forgotten.”
+- [x] `s0902b:00063c`: reworded, was “....You didn't write it down?”, now “...You didn't write it down?”
+- [x] `s0902b:00066a`: reworded, was “Hm. I did not. A grievous blunder......”, now “Hm. I did not. A grievous blunder...”
+- [x] `s0902b:000783`: reworded, was “All right! Leave Shibuya to me. I'll show you the back alleys behind the back alleys.”, now “All right! Leave Shibuya to me. I'll show you every last hidden corner of the place!”
+- [x] `s0903:000424`: reworded, was “Tenshou's shizumori sent a hunting party after the tenma that attacked Tenshou Village,”, now “A hunting party of Tenshou's shizumori was pursuing the tenma that attacked Tenshou Village,”
+- [x] `s0903:00046f`: kept “but it turned upon them, and they were wiped out.”: This half of the sentence already is the suggested text; the fault was in the other half, which was changed
+- [x] `s0903a:00034d`: reworded, was “Aw, who cares!”, now “Aw, let 'em have their fun!”
+- [x] `s0903b:0002e0`: reworded, was “You're such a good boy, dude.”, now “Man, you're such a goody two-shoes.”
+- [x] `s0903b:0004c7`: reworded, was “Looking, looking...”, now “Look left, look right...”
+- [x] `s0903b:0008fa`: reworded, was “Whoa, whoa, what's all this? Is our tea party turnin' into a war party?”, now “Whoa, whoa, what's all this? Is our meet-and-greet turnin' into a meet-and-beat?”
+- [x] `s0903b:000e37`: reworded, was “Thanks to them, I am seeing the sights of Tokyo without mishap.”, now “Quite safely, I thank you. I am even now seeing the sights of Tokyo.”
+- [x] `s0903b:001087`: reworded, was “The water roller coasterrr!”, now “It's the waaater roller coaster!”
+- [x] `s0903b:001263`: reworded, was “If you don't, you'll get sopping weeet!”, now “Otherwise, you'll get soooaking wet!”
+- [x] `s0903b:001a26`: reworded, was “I'm burning that screaming face into my memory, miss!”, now “I'm never gonna forget that screaming face, miss!”
+- [x] `s0903b:001c48`: reworded, was “All right, folks, here comes the climax!”, now “All right, folks, here comes the grand finale!”
+- [x] `s0903b:001d85`: reworded, was “...........I have no idea.”, now “...I have no idea.”
+- [x] `s0903b:002062`: reworded, was “Eh, we'll dry off sooner or later. Refreshing, refreshing!”, now “Eh, we'll dry off sooner or later. Nice and refreshing, right?”
+- [x] `s0903b:0020d5`: reworded, was “........Oh, it's bad.”, now “...Oh, it's bad.”
+- [x] `s0903b:00272d`: reworded, was “.......A mere trifle!”, now “...A mere trifle!”
+- [x] `s0903b:002842`: reworded, was “No, the climax is still to come.”, now “No, the grand finale is still to come.”
+- [x] `s0903b:002a6a`: reworded, was “.......Gulp.”, now “...Gulp.”
+- [x] `s0903b:004135`: reworded, was “Put the sheet on”, now “Pull the sheet over us”
+- [x] `s0903b:004149`: reworded, was “Leave it off”, now “Leave the sheet alone”
+- [x] `s0904a:000112`: reworded, was “From you, it's a secret.”, now “I'm keeping it a secret from you.”
+- [x] `s0904a:000172`: reworded, was “Whoa, what's up with that!?”, now “Aw, c'mooon, what's that about, ma'am?”
+- [x] `s0904a:0002aa`: reworded, was “Be that as it may, I hear there's a party at the dorm tonight.”, now “But never mind that. I hear there's a party at the dorm tonight.”
+- [x] `s0904b:0001b6`: reworded, was “Then I believe I shall have a cold tea.”, now “Then I believe I shall have some chilled tea.”
+- [x] `s0904b:0003ef`: reworded, was “I would have liked a rest myself, but let's put getting back to the dorm first.”, now “I would have liked a rest myself, but I suppose getting back to the dorm comes first.”
+- [x] `s0905:00001a`: reworded, was “Guaaaaaaaaah..........”, now “Guaaaaaaaaah...”
+- [x] `s0905:00041e`: reworded, was “Besides... just as Tsukuyomi has Tsukuyomi's way of doing things,”, now “Besides... just as Tsukuyomi has its own way of doing things,”
+- [x] `s0905:000469`: reworded, was “so do we of Tenshoukan have Tenshoukan's way.”, now “so too do we of Tenshoukan have ours.”
+- [x] `s0905:000907`: reworded, was “Besides... just as Tsukuyomi has Tsukuyomi's way of doing things,”, now “Besides... just as Tsukuyomi has its own way of doing things,”
+- [x] `s0905:000a9c`: reworded, was “Ugoaaaaaaaah.......”, now “Ugoaaaaaaaah...”
+- [x] `s0905:000eab`: reworded, was “Information leaked at the stage of the first report.”, now “Word leaked out as soon as the first report came in.”
+- [x] `s0905:001122`: reworded, was “If this Seal Site is broken,”, now “If this Seal Site is breached,”
+- [x] `s0905:001152`: reworded, was “then four of the thirteen Seal Sites will have been broken.”, now “then four of the thirteen Seal Sites will have been breached.”
+- [x] `s0905:001349`: reworded, was “Urgh.... I still feel ill....”, now “Urgh... I still feel ill...”
+- [x] `s0905a:00001a`: reworded, was “....What do you want?”, now “...What do you want?”
+- [x] `s0905a:000269`: reworded, was “....Good.”, now “...Good.”
+- [x] `s0905a:00062d`: reworded, was “....Coward.”, now “...Coward.”
+- [x] `s0905b:000186`: reworded, was “....That woman... From Tenshoukan?”, now “...That woman... From Tenshoukan?”
+- [x] `s0905b:0001c1`: reworded, was “We meet for the first time. I am called Kikyou Mimatani.”, now “I am honored to make your acquaintance. Kikyou Mimatani is my name.”
+- [x] `s0905b:000410`: reworded, was “It has been long since that last happened.”, now “It has been some time since anyone managed as much.”
+- [x] `s0906b:000391`: reworded, was “I would like seconds.”, now “Seconds for me, please.”
+- [x] `s0907:00001a`: reworded, was “We're inside. Please navigate for us.”, now “We're inside. Please guide us from here.”
+- [x] `s0907:00005d`: reworded, was “There's a central shaft, and a lift that runs down goin' round it.”, now “There's a central shaft, and a lift that winds its way down around it.”
+- [x] `s0907:000144`: reworded, was “There's a power room and some evacuation cages on the way down, but it's basically one straight path.”, now “There's a power room and some evacuation cages on the way down, but there's really just the one way to go.”
+- [x] `s0907a:000433`: reworded, was “...My, my, what masterly technique. Right on the exact spot!”, now “...My, my, what masterly technique. Right on the sweet spot!”
+- [x] `s0907a:0004c7`: reworded, was “There's no use searching for MY spots!”, now “There's no use searching for MY sweet spot!”
+- [x] `s0907a:000504`: reworded, was “Do this seriously, I beg you.”, now “Take this seriously, I beg you!”
+- [x] `s0907a:0005b6`: reworded, was “Is that clear? Then search seriously.”, now “Is that clear? Then search like you MEAN it!”
+- [x] `s0907a:00066c`: reworded, was “And this club's budget is tiny enough already. Ouch.”, now “Ouch, senpai. This club's budget is tiny enough already.”
+- [x] `s0907b:00015a`: reworded, was “....Yes, please.”, now “...Yes, please.”
+- [x] `s0908b:0002be`: reworded, was “Well then, I too shall slip my arms into the latest fashions.”, now “Well then, I too shall try on the latest fashions.”
+- [x] `s0908b:000372`: reworded, was “I will have you know that I pass for the moga of Tenshou Village.”, now “I will have you know that I am famed as the moga of Tenshou Village.”
+- [x] `s0908b:00054c`: reworded, was “This is somehow very fun.”, now “I do not know why, but this is fun.”
+- [x] `s0x02e_aut00:000059`: reworded, was “You seem to have made it quite deep down...”, now “You seem to have come quite a long way down...”
+- [x] `s0x02e_aut00:00055f`: reworded, was “You've come this far. You can have more confidence than that, you know?”, now “You've come this far. You should have more faith in yourself, you know?”
+- [x] `s0x03e_aut00:0004ea`: reworded, was “but in Japan she is worshipped as the mother goddess Kishimojin.”, now “but in Japan she is worshiped as Kishimojin, guardian of mothers and children.”
+- [x] `s0x03e_aut00:000534`: reworded, was “Her true form is a goddess with two faces, destruction and compassion...”, now “Her true nature is twofold: a goddess of both destruction and compassion...”
+- [x] `s0x03e_aut00:0005b8`: reworded, was “What people choose to call me is of no interest to me.”, now “I don't care what people call me, you know.”
+- [x] `s0x03e_aut00:0005ff`: reworded, was “But it is true that I have now awakened to my good side.”, now “But it is true that the good in me has awakened.”
+- [x] `s0x03e_aut00:00067a`: reworded, was “......Yes. I... can believe that.”, now “...Yes. I... think I can believe you.”
+- [x] `s0x04e:0000fe`: reworded, was “Ah, yes. That's me, I'm not in the SG course.”, now “Oh, yes, that's me. I'm not in the SG course.”
+- [x] `s0x04e:000141`: reworded, was “Then I shall show only those of the SG course down to the basement.”, now “Then, if you will permit me, I shall show only the SG course students down to the basement.”
+- [x] `s0x52e:00009a`: reworded, was “But for you, it's s-p-e-c-i-a-l. Here, you can have this.”, now “But for you, I'll make a spe-cial ex-cep-tion. Here, you can have this.”
+- [x] `s1002:000054`: reworded, was “Heh-heeen! Hikaru-chan saves the day! Right? Right, Mitchy?”, now “Heh-hehhh! Hikaru-chan saves the day! Right? Right, Mitchy?”
+- [x] `s1002:0000e0`: reworded, was “Yesss! He praised me!”, now “Yesss! He said good job!”
+- [x] `s1002:0002d4`: reworded, was “Ahaha. Oh, that's right. This body is one, isn't it?”, now “Ahaha. Oh, that's right. In this body, I am, aren't I?”
+- [x] `s1002:0003d7`: reworded, was “It appears one of the Demon Kings has shown himself. The timing is far too early.”, now “It appears one of the Demon Kings has shown himself. And far too soon.”
+- [x] `s1002:0004b5`: reworded, was “I think I'll wring the girls' necks first.”, now “I think I'll strangle the girls first.”
+- [x] `s1002:00085f`: reworded, was “So what is there to forgive? It's all too difficult for me. I just don't get it.”, now “So what's so unforgivable about that? It's all too hard for me. I just don't get it.”
+- [x] `s1002:000eee`: reworded, was “Eat this!! Heavenly Beast Enko!”, now “Eat this!! 'Heavenly Beast Enko'!”
+- [x] `s1002:00100d`: reworded, was “Looks like y'all got blasted off to different spots.”, now “Looks like you folks got blasted off to all different spots.”
+- [x] `s1002:001134`: reworded, was “B-But... But I do not...”, now “B-But... I don't know, either...”
+- [x] `s1002:001349`: reworded, was “And that tenma just now, dressed up as a brat.”, now “And that tenma just now, the one in the shape of a brat.”
+- [x] `s1002:0016fd`: reworded, was “Huuuh. Dead already? You're no fun.”, now “Huuuh. Dead already? How booooring.”
+- [x] `s1002:001740`: reworded, was “Couldn't you have held out a little longer? I haven't played enough yet.”, now “Couldn't you have held out a little looonger? I'm not done playing yet.”
+- [x] `s1002:00184f`: reworded, was “Oh, well. I'll just pull out the liver. This one did have some kind of power, after all.”, now “Oh, well. I'll just pull out the liver. Looks like this one had some kind of power, after aaall.”
+- [x] `s1002:001a48`: reworded, was “Ewww, grooooss! Look at the state of you, and you can still move?”, now “Ewww, grooooss! You're all messed up like that and you can still moooove?”
+- [x] `s1002:001c2d`: reworded, was “Heaven and Earth: Moon Shadow.”, now “'Heaven and Earth: Moon Shadow.'”
+- [x] `s1004:00055b`: reworded, was “Tch. Now you're all making me look like the chicken.”, now “Tch. Now I'm the one who looks like a chicken.”
+- [x] `s1004:0005d4`: reworded, was “*Sigh* I knew it already, but you really are all idiots.”, now “*Sigh* Not that it's news, but you really are all idiots.”
+- [x] `s1004:0006af`: reworded, was “I also... If my power can be of any use...”, now “I will help too... If my power can be of any use...”
+- [x] `s1004:000917`: reworded, was “I'm in favor of running away myself, but the majority has spoken. I suppose I have no choice.”, now “I voted for "running away" myself, but the majority has spoken. I suppose I have no choice.”
+- [x] `s1004:000f34`: reworded, was “I also... If my power can be of any use...”, now “I will help too... If my power can be of any use...”
+- [x] `s1004:001010`: reworded, was “They are exactly like you people in the old days.”, now “They are exactly like all of you used to be.”
+- [x] `s1004:001405`: reworded, was “I... I also... Um, I will do my best...”, now “I... I will fight, too... Um, I will do my best...”
+- [x] `s1008:0000a8`: reworded, was “How do you do, everyone of the Tsukuyomi Academy Exorcism Squad?”, now “How do you do, members of the Tsukuyomi Academy Exorcism Squad.”
+- [x] `s1008:0001f2`: reworded, was “and so it had to be done in the manner it was.”, now “which is why matters unfolded as they did.”
+- [x] `s1008:000322`: reworded, was “Officially, we're here to hunt down the tenma that escaped from Tenshou Village. The matter Mimatani-kun was on.”, now “Officially, we're here to hunt down the tenma that escaped from Tenshou Village. The one Mimatani-kun was after.”
+- [x] `s1008:0004cf`: reworded, was “Well, let's just say there are all sorts of circumstances.”, now “Well, let's just say there's a lot behind it.”
+- [x] `s1008:000507`: reworded, was “All sorts, huh...”, now “A lot, huh...”
+- [x] `s1008:000531`: reworded, was “All sorts, I see.”, now “A lot, I see!”
+- [x] `s1008:0005e8`: reworded, was “Come, let us be on our way. Please allow me to show you the road.”, now “Come, let us be on our way. Please allow me to guide you.”
+- [x] `s1008:00071b`: reworded, was “That leaves us at zero... No, below zero.”, now “So we come out even... No, at a loss.”
+- [x] `s1008:000e22`: reworded, was “Yeah. If we can keep fighting together with this many people, that'd be reassuring.”, now “Yeah. If we could keep fighting together with this many people, I'd feel a lot better about it.”
+- [x] `s1008:000f51`: reworded, was “W-Wait, that would be a problem! If they find out about this time alone, I'll be fired...”, now “W-Wait, that would be a problem! If they so much as find out about this one, I'll be fired...”
+- [x] `s1101:000105`: reworded, was “The same message has already been sent out in every direction, and the units farthest away are on the move.”, now “The same message has been sent out in every direction, and the more distant units are already on the move.”
+- [x] `s1101:000289`: reworded, was “I take it we may consider this appearance of the Demon Kings in the north to be reliable information?”, now “I take it we may consider these reports of Demon Kings appearing in the north to be reliable?”
+- [x] `s1101:0005a5`: reworded, was “I shall arrange to leave some of our forces behind, as far as it is in my power.”, now “I shall arrange, as far as my authority allows, to leave some of our forces behind.”
+- [x] `s1101:00080a`: reworded, was “.....Yes, he might indeed.”, now “...Yes, he might indeed.”
+- [x] `s1101:000904`: reworded, was “Yeahhh, me and this guy were up playing versus games last night. Right, {CALL}?”, now “Yeahhh, me and this guy were up playing each other at video games last night. Right, {CALL}?”
+- [x] `s1101:000b98`: reworded, was “It's probably that, don't you think? Editing the film we're entering in the Tsukuyomi Festival.”, now “I bet it's that. You know, editing the film we're entering in the Tsukuyomi Festival.”
+- [x] `s1101:00102a`: reworded, was “The dudes mostly come for the girls, though. Ours are pretty top-class, y'know.”, now “The dudes mostly come for the girls, though. We've got some real lookers here, y'know.”
+- [x] `s1101a:00010d`: reworded, was “Yes. Rio-san is teaching me, and I was doing my homework here.”, now “Yes. I was doing my homework here, with Rio-san teaching me.”
+- [x] `s1101a:0005dc`: reworded, was “You are right. There are people who do not like studying, too.”, now “You are right. There are also people who do not like studying.”
+- [x] `s1101b:00070e`: reworded, was “...What's that supposed to mean? .....You're weird.”, now “...What's that supposed to mean? ...You're weird.”
+- [x] `s1101c:0001f1`: reworded, was “Yup! Yuu-chan said she wanted to try coming here once.”, now “Yup! Yuu-chan said she wanted to come here at least once.”
+- [x] `s1101c:0004cc`: reworded, was “It's so pretty in here, isn't it?”, now “It's sooo pretty in here, isn't it?”
+- [x] `s1101c:000599`: reworded, was “Ooh, I wanna eat some!”, now “Ooh, I wanna eat sooome!”
+- [x] `s1101c:0006b4`: reworded, was “Hey, hey, there's a flounder! That one looks yummy too!”, now “Hey, heeey, there's a flounder! That one looks yummy tooo!”
+- [x] `s1101c:00076a`: reworded, was “{CALL} says he'll treat you to some sometime.”, now “{CALL} says he'll treat you to some one of these days.”
+- [x] `s1101c:000acc`: reworded, was “you pull the plastic sheet in front of your seat over yourself.”, now “you pull the plastic sheet in front of the seats up over everybody.”
+- [x] `s1101c:000c98`: reworded, was “Uuugh......”, now “Uuugh...”
+- [x] `s1101c:000e4d`: reworded, was “That was so much fun!”, now “That was sooo much fun!”
+- [x] `s1101c:000ed8`: reworded, was “Hmm, me too! Let's go again! ...is what I'd like to say, but”, now “Hmm, me too! I'd love to go one more time, but”
+- [x] `s1101c:000fb6`: reworded, was “{CALL}, we're all going to get wet!”, now “{CALL}, we're all going to get wet, you know!?”
+- [x] `s1102:00036d`: reworded, was “I don't guess convenience store bento would...”, now “Couldn't we, like, just get convenience store bento...?”
+- [x] `s1102:00080b`: reworded, was “Ah, Mitchy, I knew you'd be here! I looked all over for you!”, now “Ah, Mitchy, I knew you'd be heeere! I looked all over for you!”
+- [x] `s1102:000a19`: reworded, was “It's cool, it's cool. Worst case, {CALL} at least will come back.”, now “It's cool, it's cool. Worst case, at least {CALL} will come back.”
+- [x] `s1102:000b9d`: reworded, was “Come to think of it, you. You only came to visit me that one time, didn't you?”, now “Speaking of which, you only came to visit me that one time, didn't you?”
+- [x] `s1102:000d43`: reworded, was “Good idea.”, now “Now you're talkin'.”
+- [x] `s1102a:00007f`: reworded, was “We are on our way to the Film Club's room, by way of a little stroll.”, now “We are on our way to the Film Club's room. Taking the scenic route, as it were.”
+- [x] `s1102a:00047b`: reworded, was “U-Um, I'm really sorry, but the part of the heroine's already been cast...”, now “U-Um, I'm really sorry, but we've already cast the heroine...”
+- [x] `s1102a:000674`: reworded, was “the part of the heroine's already been cast.”, now “we've already cast the heroine.”
+- [x] `s1102b:00003a`: reworded, was “.....I figured you'd be turning up about now.”, now “...I figured you'd be turning up about now.”
+- [x] `s1102b:000229`: reworded, was “Ugh..... It's no use, he's too far gone.....”, now “Ugh... It's no use, he's too far gone...”
+- [x] `s1102b:000264`: reworded, was “This is a serious case.....”, now “This is a serious case...”
+- [x] `s1102b:000296`: reworded, was “Haah.....”, now “Haah...”
+- [x] `s1102b:0002bc`: reworded, was “Haaah......”, now “Haaah...”
+- [x] `s1102b:0002e6`: reworded, was “Haaaaaah......”, now “Haaaaaah...”
+- [x] `s1102b:000566`: reworded, was “Now look here.......”, now “Now look here...”
+- [x] `s1102c:000247`: reworded, was “Next year it's entrance exams. We won't be able to have fun as much as we do now.”, now “Next year it's entrance exams. We won't get to hang out as much as we do now.”
+- [x] `s1102c:000304`: reworded, was “That must be the dance unit everybody's talking about.”, now “That must be the dance group everybody's talking about.”
+- [x] `s1102c:00039d`: reworded, was “Whoa... They're like real pros. So cool!”, now “Whoaaa... They're like real pros. So cool!”
+- [x] `s1102c:000519`: reworded, was “Please... I'm begging you. It sucks all the strength outta me.”, now “Please... I'm begging you, man. You're killing me here.”
+- [x] `s1103a:0000a5`: reworded, was “And he's gone. ...He never makes any progress, does he?”, now “And he's gone. ...He never learns, does he?”
+- [x] `s1104:00003a`: reworded, was “His LT value's holding higher than usual, but still no reaction.”, now “His LT value's staying higher than usual, but still no reaction.”
+- [x] `s1104:0000d2`: reworded, was “Either it takes some special condition,”, now “Either there's some special condition to it,”
+- [x] `s1104a:000754`: reworded, was “Ignores every word he's told and goes straight for a confession of love.”, now “Ignores every word he's told and goes straight to confessin' his love!”
+- [x] `s1104a:0008f5`: reworded, was “What a headache...”, now “Ugh, my head hurts...”
+- [x] `s1104b:00038f`: reworded, was “Yes, well then, see you again.”, now “Well then, see you around.”
+- [x] `s1104b:0004d2`: reworded, was “If you're in a hurry, I suppose there's no helping it. Yes, see you again, then.”, now “If you're in a hurry, I suppose there's no helping it. See you around, then.”
+- [x] `s1104b:000660`: reworded, was “Wait just a moment, I'll get out my string...”, now “Just a moment while I get out my string...”
+- [x] `s1104b:000a4b`: reworded, was “Wait just a moment, I'll get them out...”, now “Just a moment while I get out the cards...”
+- [x] `s1104b:000c8b`: reworded, was “To think that {CALL} had such an embarrassing secret...”, now “To think you had such an embarrassing secret, {CALL}...”
+- [x] `s1104c:0000ac`: reworded, was “It's a coincidence, just a coincidence. We were out shopping for the school festival...”, now “It's a coincidence, just a coincidence. We're on our way back from shopping for the school festival...”
+- [x] `s1104c:00015a`: reworded, was “We all missed out on a proper high school life, ya see.”, now “We all missed out on bein' regular high school kids, ya see.”
+- [x] `s1104c:000269`: reworded, was “{CALL}, you guys go straight home too once your club's done, got it?”, now “{CALL}, you guys head home the minute you're done with your club, got it?”
+- [x] `s1104c:00047c`: reworded, was “Oh......”, now “Oh...”
+- [x] `s1104c:000954`: reworded, was “I wouldn't know. It is good, however, I will say that.”, now “I wouldn't know. It is good, though. I will say that much.”
+- [x] `s1104c:000a87`: reworded, was “Isn't it?”, now “I knooow, right?”
+- [x] `s1105a:0005f4`: reworded, was “She loves being together with all of you!”, now “And she loooves being with all of you!”
+- [x] `s1105b:00036e`: reworded, was “Must be nice, being so easygoing. Me, I've always got something eating at my stomach.”, now “Must be nice, being so easygoing. Me, my stomach's always in knots over something.”
+- [x] `s1105c:000152`: reworded, was “Oh, um, I mean, I'm not asking in a weird way,”, now “Oh, um, n-not that I mean anything weird by it,”
+- [x] `s1105c:000c17`: reworded, was “......Oh.”, now “...Oh.”
+- [x] `s1106:0000c4`: reworded, was “Yeah. Talk about an irregularity.”, now “Yeah. Now that was one heck of a curveball.”
+- [x] `s1106:0002a2`: reworded, was “.......Mitchy, I'm sorry.”, now “...Mitchy, I'm sorry.”
+- [x] `s1106:0005cc`: reworded, was “Huh? Uh... yeah, kinda......”, now “Huh? Uh... yeah, kinda...”
+- [x] `s1106:000706`: reworded, was “......I'm sorry.”, now “...I'm sorry.”
+- [x] `s1106:000861`: reworded, was “Oh, right. Speaking of worried, could you look in on the clubroom too?”, now “Oh, right. That's another thing I'm worried about. Could you look in on the clubroom too?”
+- [x] `s1106:0008b0`: reworded, was “It sounds like Date-senpai shut himself up in there all night again yesterday.”, now “It sounds like Date-senpai shut himself up in there and pulled another all-nighter last night.”
+- [x] `s1106b:00008c`: reworded, was “Let me make this clear. I've no intention of getting chummy.”, now “Let me make this clear. I'm not here to make friends.”
+- [x] `s1106b:0000ff`: reworded, was “I even acknowledge it.”, now “I even respect it.”
+- [x] `s1106b:0001ec`: reworded, was “You... Unbelievable. You're the lowest.”, now “You... Unbelievable. That's low.”
+- [x] `s1106b:00025d`: reworded, was “......Hand over that photo.”, now “...Hand over that photo.”
+- [x] `s1107:0005c5`: reworded, was “To come back without doing what she was sent to do, just because she was "worried"...”, now “To come back without doing what she was sent to do, just because she was 'worried'...”
+- [x] `s1108:00023d`: reworded, was “Yuki-chan... I.....”, now “Yuki-chan... I...”
+- [x] `s1108:000275`: reworded, was “Ah........”, now “Ah...”
+- [x] `s1108:0002e1`: reworded, was “Hikaru.....”, now “Hikaru...”
+- [x] `s1108:0005cc`: reworded, was “Uuu... I'm sorry.”, now “*Sniff*... I'm sorry.”
+- [x] `s1108:0009b0`: reworded, was “Uuu, I hope Mitchy's okay... I've gotta find everybody, quick!”, now “Ohhh, I hope Mitchy's okay... I've gotta find everybody, quick!”
+- [x] `s1109:00007e`: reworded, was “Mm, no, it's not......”, now “Mm, no, it's not...”
+- [x] `s1109:000119`: reworded, was “Nn... ahh...... What a beautiful sky... I have seen him... the God of Cinema...”, now “Nn... ahh... What a beautiful sky... I have seen him... the God of Cinema...”
+- [x] `s1109:00035b`: reworded, was “Ahh, my apologies, but I have an errand for you two.”, now “Ahh, sorry about this, you two, but I need you to run an errand.”
+- [x] `s1109:000397`: reworded, was “Splicing tape, for 8mm film. I'll write you a note with where the shop is.”, now “Splicing tape, for 8mm film. I'll write down where the shop is.”
+- [x] `s1110:00005b`: reworded, was “Their LT values ain't even hittin' half of the usual.”, now “Their LT values ain't even hittin' half of what they usually do.”
+- [x] `s1110:00031f`: reworded, was “I-I'll... go cool my head too.”, now “I-I'll... go cool off, too.”
+- [x] `s1110:00041f`: reworded, was “Hmph. Over something so pointless. I'm going home.”, now “Hmph. All this over nothing. I'm going home.”
+- [x] `s1110:000871`: reworded, was “and afterward I came to join the SG course myself.”, now “and afterward, I joined the SG course myself.”
+- [x] `s1110:000a03`: reworded, was “You see, the form in which one makes use of gen power”, now “You see, the way one puts gen power to use”
+- [x] `s1110:000a3d`: kept “depends largely on the imagination of the person who wields it.”: Fixed in the line before, which carries the finding
+- [x] `s1110:000f61`: reworded, was “Yo, what are you two doing, just a couple of guys all alone?”, now “Yo! What're two guys doing out here all alone together?”
+- [x] `s1110:000fb7`: reworded, was “Huh.....?”, now “Huh...?”
+- [x] `s1110:001108`: reworded, was “That's the kind of guy he is. I know that better than anyone,”, now “That's the kind of guy he is. I know him pretty well myself,”
+- [x] `s1110:001407`: reworded, was “If I had more power, I could have driven off the Demon King that time,”, now “If I'd had more power, I could have driven off the Demon King back then,”
+- [x] `s1110:001448`: reworded, was “and I need not have put everyone, put Hikaru, in danger.”, now “and kept everyone... kept Hikaru out of danger.”
+- [x] `s1110:001af1`: reworded, was “Is this a feeling you can't understand?”, now “You wouldn't understand a feeling like this, would you?”
+- [x] `s1110:002083`: reworded, was “Okay, so {CALL} kinda swooped in and grabbed the best part.”, now “Okay, so {CALL} kinda swooped in and stole the glory.”
+- [x] `s1110:0021e6`: reworded, was “Just as I protect someone else, someone is there to guard my back...”, now “Just as I protect someone else, someone is there to watch my back...”
+- [x] `s1110:002235`: reworded, was “Perhaps that is a fortunate thing.”, now “Perhaps I ought to count myself lucky.”
+- [x] `s1111:0000bc`: reworded, was “That's so weird...”, now “That's sooo weird...”
+- [x] `s1111:00096a`: reworded, was “I happened to have my archery bow with me, 'cause it needed tuning, so I shot the monster.”, now “I happened to have my bow with me, 'cause it needed tuning, so I shot the monster.”
+- [x] `s1111:000d7e`: reworded, was “Teehee, just kidding!”, now “Teehee, just kiddiiing!”
+- [x] `s1111:0012c6`: reworded, was “Awww...”, now “Eep...”
+- [x] `s1111:001675`: reworded, was “That's not true. Hikaru, you're a girl who does understand how everyone feels.”, now “That's not true. You do understand how everyone feels, Hikaru.”
+- [x] `s1111:0017f6`: reworded, was “Not at all. Hikaru, you're a girl who does understand how everyone feels.”, now “Not at all. You do understand how everyone feels, Hikaru.”
+- [x] `s1111:001f05`: reworded, was “you're supposed to say "Absolutely!", brimming with confidence.”, now “you're supposed to put on your most confident face and say 'Absolutely!'”
+- [x] `s1111:0021dd`: reworded, was “It would only have been something vague getting across, like moods and sensations,”, now “Most likely only vague things get across, like moods and sensations,”
+- [x] `s1111:00222e`: reworded, was “but among those, sorrow and resentment are especially apt to draw tenma.”, now “but of those, sorrow and resentment draw tenma all too easily.”
+- [x] `s1112:0000e8`: reworded, was “........Why did you come back?”, now “...Why did you come back?”
+- [x] `s1114:00001a`: reworded, was “Waaah, I'm sorry I went and did my own thing again! Don't be mad, Mitchyyy!”, now “Waaah, I'm sorry I went and did my own thing again! Mitchy, don't be maaad!”
+- [x] `s1114:0001b7`: reworded, was “No way! Mitchy's Mitchy!”, now “No way! Mitchy's Mitchyyy!”
+- [x] `s1114:000527`: reworded, was “At long last, the time has come to unveil the crowning fruit of our Film Club's labors!”, now “At long last, the time has come to unveil the fruits of our Film Club's blood, sweat, and tears!”
+- [x] `s1114:0005c9`: reworded, was “Coming soon to a screen near you! Do not miss.....”, now “Coming soon to a screen near you! Do not miss...”
+- [x] `s1114:000794`: reworded, was “First of all, we've got to get Date-senpai to the restaurant.”, now “First of all, we've got to carry Date-senpai to the restaurant.”
+- [x] `s1201:0002cc`: reworded, was “Dummy, there'll be girls from other schools! Around here, Tsukuyomi's a brand name.”, now “Dummy, there'll be girls from other schools! Tsukuyomi's, like, a big deal around here.”
+- [x] `s1201:0003ff`: reworded, was “I mean, I think I'm a pretty hot catch, but I never get any luck in that department.”, now “I mean, I think I'm a pretty good catch, but I've got zero luck in that department.”
+- [x] `s1201:000a47`: reworded, was “I wonder.”, now “Yeah, right.”
+- [x] `s1201:000e6a`: reworded, was “{CALL}. You promised anyone for tomorrow?”, now “{CALL}. You got plans with anyone tomorrow?”
+- [x] `s1201:0013e6`: reworded, was “I thought... perhaps you could look around together with me.”, now “I thought... perhaps you could look around with me.”
+- [x] `s1201a:000097`: reworded, was “Open the eye of your heart...”, now “Open your mind's eye...”
+- [x] `s1201a:000232`: reworded, was “Hnnngh... Hooooh......”, now “Hnnngh... Hoooh...”
+- [x] `s1201a:00026b`: reworded, was “Hooooooh.........”, now “Hooooooh...”
+- [x] `s1201a:0003de`: reworded, was “By any means necessary. Clown, clown, and clown some more till they drop.”, now “By any means necessary. Keep clowning, and clowning, and clowning, till they're rolling on the floor.”
+- [x] `s1201a:00048c`: reworded, was “There's no point clowning around with me, dude.”, now “Dude, there's no point pulling an 'I love you' gag on ME.”
+- [x] `s1201a:0004c9`: reworded, was “The babes! Do your clowning at the babes!”, now “The babes! Save the clowning for the babes!”
+- [x] `s1201a:000a3d`: reworded, was “...Let's give up on picking up girls.”, now “...Let's call it quits on the babe hunt.”
+- [x] `s1202:0000f8`: reworded, was “...and you're kinda good-looking, so you do the talking to 'em part.”, now “...and you're kinda good-looking, so you're the one who goes up and talks to 'em.”
+- [x] `s1202:000139`: reworded, was “Then this signal here means "give up, on to the next"...”, now “Then this signal here means 'Give up, on to the next'...”
+- [x] `s1202:000524`: reworded, was “It'd be sad if a guy with no luck like you had to go alone, so I'm volunteering.”, now “I'd feel sorry for a dateless guy like you going alone, so call it charity.”
+- [x] `s1202:000571`: reworded, was “Got it? It's volunteer work. Volunteer work.”, now “Got it? It's charity. Charity.”
+- [x] `s1202:0007c1`: reworded, was “Oh, really? You will look around together with me?”, now “Oh, really? You will look around with me?”
+- [x] `s1202a:00022d`: reworded, was “Well, thank you for the meal.”, now “Well then, here goes.”
+- [x] `s1202a:000672`: reworded, was “It's a festival today, so let's do without that sort of thing.”, now “Today is a festival, after all. Shall we leave that sort of thing for another day?”
+- [x] `s1203:000a84`: reworded, was “A haunted house?”, now “A haunted hooouse?”
+- [x] `s1203:000c0b`: reworded, was “Yeah. In first year I was all, "Let's do a haunted house!" too...”, now “Yeah. Back in first year, I told everybody we should do a haunted house too...”
+- [x] `s1203:000d95`: reworded, was “Good grief, Ryou. What a sloppy grin.”, now “Good grief, Ryou. Just look at that silly grin.”
+- [x] `s1203:000e29`: reworded, was “............Hmph.”, now “...Hmph.”
+- [x] `s1203:001484`: reworded, was “Had the President not insisted on that confectioner's in Aoyama...”, now “Had the President not stopped by that confectioner's in Aoyama...”
+- [x] `s1203:001574`: reworded, was “But is this really all right, I wonder?”, now “But is this reeeally all right?”
+- [x] `s1203:001952`: reworded, was “"Clod." One could almost take it for a man's name.”, now “"Dimwit." One could almost take it for a man's name. Dim Witt.”
+- [x] `s1203:002265`: reworded, was “Now then, where are the Committee's young people?”, now “Now then, where are the youngsters of the Committee?”
+- [x] `s1203:0024fe`: reworded, was “Well, it is thanks to that that you and I have found some time together...”, now “Well, it has given you and me some time together...”
+- [x] `s1203:0028c3`: reworded, was “Anybody'd wanna ask 'em, "What's the matter?"”, now “Anybody'd wanna ask 'em, 'What's the matter?'”
+- [x] `s1203:002dec`: reworded, was “Or not. You two aren't exactly the type, are you?”, now “Or not. You two aren't exactly in the mood for it, are you?”
+- [x] `s1203:003952`: reworded, was “N-No, please. I was only the one who asked.”, now “N-No, please. It was only that I asked him to come with me.”
+- [x] `s1203a:00001a`: reworded, was “Students from other schools too, I see. What a bunch of happy fools.”, now “Students from other schools too, I see. Blissful idiots, the lot of them.”
+- [x] `s1203a:0000da`: reworded, was “...A haunted house, it says?”, now “...There's a haunted house?”
+- [x] `s1203a:000338`: reworded, was “DON'T CARRY THAT PHOTO AROUND!!”, now “DON'T CARRY THAT PHOTO AROOOUND!!”
+- [x] `s1203a:0004a8`: reworded, was “You did understand me, didn't you? Hey...”, now “You hear me? Hey...”
+- [x] `s1203a:000869`: reworded, was “What a nuisance of a design. They could at least let us see the route.”, now “What a lousy design. They could at least let us see the route.”
+- [x] `s1203a:0010f4`: reworded, was “...I talk too much when you're around. It's no good.”, now “...Somehow I always end up talking too much when you're around.”
+- [x] `s1204a:00001a`: reworded, was “Wow, it's really going, huh?”, now “Wooow, it's in full swing, huh?”
+- [x] `s1204a:0005ce`: reworded, was “I really, really can't take the mood in here...”, now “I really, really can't handle how creepy it feels in here...”
+- [x] `s1204a:000706`: reworded, was “Oh......”, now “Oh...”
+- [x] `s1204a:0009cc`: reworded, was “I guess the others are having fun too...”, now “I wonder if the others are having fun too...”
+- [x] `s1205:00025f`: reworded, was “Are you going somewhere with a film department, Date-kun?”, now “Date-kun, you're going somewhere with a film department, aren't youuu?”
+- [x] `s1205:000832`: reworded, was “I had no idea the view up here was this great, though!”, now “But wow, I had no idea the view up here was this amazing!”
+- [x] `s1205:000881`: reworded, was “Well, it is needlessly tall. The Headmistress's taste, I should think.”, now “Well, it is needlessly tall. Most likely just the way the Headmistress likes it.”
+- [x] `s1205:000c91`: reworded, was “Dude, we had a nice mood going here. Don't ruin it.”, now “Dude, we were having a moment here. Don't ruin it.”
+- [x] `s1205:000ee8`: reworded, was “Hmph.........”, now “Hmph...”
+- [x] `s1205:0010fe`: reworded, was “...and I feel like I got a little taste of what it is to make something. That made me happy.”, now “...and I feel like I got a little taste of what it is to 'make something.' That made me happy.”
+- [x] `s1205:00154e`: reworded, was “It's not something you can just fill in like that.”, now “It's not something you can bridge just like that.”
+- [x] `s1205:001718`: reworded, was “Well, damn. This is what we get for you jinxing us.”, now “Well, damn. You just had to go and jinx us.”
+- [x] `s1205a:000417`: reworded, was “...This is so stu......”, now “...This is so stu...”
+- [x] `s1205a:00054b`: reworded, was “...C-Come on, let's keep moving. The next people are waiting.”, now “...C-Come on, let's keep moving. There are people waiting behind us.”
+- [x] `s1205a:000946`: reworded, was “Oh......”, now “Oh...”
+- [x] `s1206a:0001fd`: reworded, was “Yup, we're good friends!”, now “Yup, we're great frieeends!”
+- [x] `s1206a:000861`: reworded, was “Hikaru's such a klutz, y'know? Sorry! Forgive me, 'kay?”, now “Hikaru's such a scatterbraaain, y'know? Sorry! Forgive me, 'kay?”
+- [x] `s1206a:000b16`: reworded, was “Nope, I'm good! Once was enough, I'm bored of it now!”, now “Nope, I'm good! One time and I'm bored already!”
+- [x] `s1207a:0006cd`: reworded, was “Well then, shall we go on just like this, hand in hand?”, now “Well then, shall we go on just like this, holding our little handsies?”
+- [x] `s1207a:000d6a`: reworded, was “And that Ijichi-kun is one of them.”, now “Even our Ijichi-kun is one of them.”
+- [x] `s1207a:000e13`: reworded, was “Because without gen power, you see, a person can't see tenma.”, now “After all, only people with gen power can see tenma.”
+- [x] `s1210:000120`: reworded, was “...I give you "Invasion of the Whisperer in Holy Darkness"!”, now “...I give you 'Invasion of the Whisperer in Holy Darkness'!”
+- [x] `s1210:0023a6`: reworded, was “Way to notice, huh!!”, now “Wow, you figured it out!!”
+- [x] `s1299:0001c9`: reworded, was “Sliding Puzzle, start!”, now “Sliding Puzzle, go!”
+- [x] `s1299:0001fb`: reworded, was “START button: Give up SELECT button: Show the finished picture”, now “START button: Give up SELECT button: Show the picture”
+- [x] `s1299:00033e`: reworded, was “You're here anyway, so go have a play! G★G[n]Machine, GO!”, now “While you're at it, give it a try! G★G[n]Machine, GO!”
+- [x] `s1299:000402`: reworded, was “Congratulations! You won this prize: {PRIZE}!”, now “Congratulations! Your prize: {PRIZE}!”
+- [x] `s1301:00035a`: reworded, was “but it did land on the grounds of a supposedly ordinary school in the middle of Tokyo. Those stickers are cold comfort.”, now “but it did land on the grounds of a supposedly ordinary school in the middle of Tokyo. The stickers won't fool anyone.”
+- [x] `s1301:000585`: reworded, was “I am simply not good with vehicles, that's all.”, now “I simply don't travel well, that's all.”
+- [x] `s1301:000884`: reworded, was “I don't want to go calling an emergency muster on a day like this either.”, now “I don't want to be calling you in for an emergency on a day like this either.”
+- [x] `s1301:000a68`: reworded, was “over eighty percent of the shizumori under Tenshou's command are believed to have taken part.”, now “at least eighty percent of the shizumori under Tenshou's command are believed to have taken part.”
+- [x] `s1301:000b45`: reworded, was “The Elders over there still think of us as a "branch family" that up and walked out on them.”, now “The Elders over there still think of us as a 'branch family' that up and walked out on them.”
+- [x] `s1301:000e25`: reworded, was “That call came from the young lady too, mind you. The President of their Executive Committee.”, now “Even that, we only heard from that young lady, the President of their Executive Committee.”
+- [x] `s1301a:000059`: reworded, was “the Ajisai!”, now “Ajisai!”
+- [x] `s1301a:0000af`: reworded, was “Retro, or, like...”, now “Retro? More like...”
+- [x] `s1301a:00037a`: reworded, was “...Don't get too slack.”, now “...Don't get too comfortable.”
+- [x] `s1301b:00024d`: reworded, was “I would only be in the way, so I shall take my leave of you two first.”, now “I would only be in the way, so I shall leave you two alone.”
+- [x] `s1301b:00032d`: reworded, was “A mere situation such as this shall not shake you, it says.”, now “'A trifle such as this shall not shake me,' it says.”
+- [x] `s1301b:000550`: reworded, was “A tragic resolve. Yet not a very desirable one.”, now “A grim and sorrowful resolve. Yet it is not one I can commend.”
+- [x] `s1301b:00073e`: reworded, was “but let us hope that you will have rallied your spirits by the time it counts.”, now “but let us hope that your spirits will have recovered by the time battle is joined.”
+- [x] `s1302:0000f7`: reworded, was “So I want to do everything for you that I possibly can, at the very least.”, now “So the least I can do is give you all the help I possibly can.”
+- [x] `s1302:0002a3`: reworded, was “It cuts down tenma and demons alike. A baleful sword, you might say the very image of Tsukuyomi: "Hokushin Hagun".”, now “It cuts down tenma and demons alike: the baleful blade 'Hokushin Hagun'. You might call it the very image of Tsukuyomi.”
+- [x] `s1302:0003a7`: reworded, was “But if there's anything twisted in that heart, it can turn into a sword that is an enemy to people.”, now “But if there's anything twisted in that heart, the sword can turn against humanity itself.”
+- [x] `s1302:000d8e`: reworded, was “This is... "Uzume".”, now “This is... 'Uzume'.”
+- [x] `s1302b:00011f`: reworded, was “This is an urgent hour.”, now “This is a time of crisis.”
+- [x] `s1302b:0001ac`: reworded, was “We hope to go on working closely with Tsukuyomi from now on as well.”, now “We hope to continue working closely with Tsukuyomi.”
+- [x] `s1302b:0002af`: reworded, was “I believe we must do now what has to be done now.”, now “I believe we must do what this moment demands of us.”
+- [x] `s1303:00013c`: reworded, was “Rio-chan, what's wrong? Are you kinda overdoing the fighting spirit?”, now “Rio-chan, what's wrong? Aren't you getting a liiittle too fired up?”
+- [x] `s1303:0002d2`: reworded, was “Huh? {CALL} seems kinda different from usual too.”, now “Huh? You're kinda different from usual too, {CALL}.”
+- [x] `s1303:000478`: reworded, was “Indeed. If we crashed to our deaths before we even reached Tenshou Village, it would be beyond a joke.”, now “Indeed. Crashing to our deaths before we even reach Tenshou Village would be no joke at all.”
+- [x] `s1303b:000053`: reworded, was “Don't waste your worry on me.”, now “Don't bother worrying about me.”
+- [x] `s1304a:0002ee`: reworded, was “As do I. My name is Hayato Iwami. You all have such fine looks on your faces.”, now “As do I. My name is Hayato Iwami. What fine, determined faces you all have.”
+- [x] `s1304a:000464`: reworded, was “Please, above all, take good care of your lives.”, now “Please, above all else, put your own lives first.”
+- [x] `s1305:0003b8`: reworded, was “So the Elders are still arguing over what to do, it's dragging on, and we're supposed to wait.”, now “So the Elders' talks on what to do are dragging on, and we're supposed to sit tight.”
+- [x] `s1305:0007ee`: reworded, was “It really does look like it'll take a lot longer, so Nanguu-senpai says to have you wait a little.”, now “It really does look like it'll take a lot longer, so Nanguu-senpai asked if you could wait a little more!”
+- [x] `s1305b:000170`: reworded, was “That's a gag, right?”, now “Dude, that 'I love you' was a joke, right?”
+- [x] `s1305b:000196`: reworded, was “I believe it's a gag.”, now “I believe it was a joke, yes.”
+- [x] `s1306:000562`: reworded, was “Meanwhile, we will form two strike teams, mixing our Tenshoukan Executive Committee with Tsukuyomi's Exorcism Squad.”, now “Meanwhile, we will form two joint strike teams from our Tenshoukan Executive Committee and Tsukuyomi's Exorcism Squad.”
+- [x] `s1306:000f7f`: reworded, was “When we face the Demon King, we may need the power of the tamagami that {CALL} has.”, now “When we face the Demon King, we may need the power of the tamagami within {CALL}.”
+- [x] `s1306a:000046`: reworded, was “It's a deeper green than in the city. Like, the color of real nature.”, now “It's a deeper green than in the city. Like, this is what nature's really supposed to look like.”
+- [x] `s1306a:00008f`: reworded, was “The sunlight is clearer as well. And the air tastes good...”, now “The sunlight is clearer as well. And the air is so fresh...”
+- [x] `s1306b:000202`: reworded, was “Whoaaa, it's been ages! You were back in town?”, now “Whoaaa, it's been ages! I didn't know you were back!”
+- [x] `s1307:000594`: reworded, was “This is "Suzuka", a master blade handed down in the Kujou, the main family from which the Shinokami descend.”, now “This is 'Suzuka', a master blade handed down in the Kujou family, the main house from which the Shinokami descend.”
+- [x] `s1307:0005f4`: reworded, was “Its body is carved from red wood. They say that one swing of it brings people a cool, refreshing breeze,”, now “It is carved from red wood. They say that one swing of it brings people a cool, refreshing breeze,”
+- [x] `s1307:00068c`: reworded, was “I am certain that it will be a strength to you.”, now “I am certain that it will lend you strength.”
+- [x] `s1307:00081b`: reworded, was “I sense something in you that is very like those two.”, now “I sense something in you that reminds me very much of those two.”
+- [x] `s1307b:00001a`: reworded, was “Gazing at Mt. Fuji feels like it washes your heart clean, doesn't it?”, now “Looking at Mt. Fuji just washes all your cares away, doesn't it?”
+- [x] `s1307b:0000f4`: reworded, was “...Oh, {CALL}? You were here? What a coincidence.”, now “...Oh, {CALL}? You're here too? What a coincidence.”
+- [x] `s1308:0000c3`: reworded, was “Oh my, so you two went off to the bathroom hand in hand to make sure of your love.”, now “Oh my, so you two went off to the bathroom together to reaffirm your love.”
+- [x] `s1308:000439`: reworded, was “I'm gonna be Misaki's arms and legs. Fillin' in for Waka, see.”, now “I'm gonna be at Misaki's beck and call. Fillin' in for Waka, see.”
+- [x] `s1308:0005e1`: reworded, was “I pray for the fortune in battle and the safety of each and every one of you.”, now “I shall pray for the safety of each and every one of you, and that fortune may favor you in battle.”
+- [x] `s1308:00076c`: reworded, was “With your evil-breaking power, exorcise all that is wicked!”, now “By your power to shatter evil, exorcise all that is wicked!”
+- [x] `s1308:000a55`: reworded, was “Nanguu-senpai! There's nobody to be seen at the main route, but I can sense loads and loads of tenma!”, now “Nanguu-senpai! There's nobody in sight in front of the main route, but I can sense loads and loads of tenma!”
+- [x] `s1308a:000400`: reworded, was “So my concern wasn't needed.”, now “So I should have minded my own business.”
+- [x] `s1308a:00048a`: reworded, was “I am ready in my heart too. I want to be of help to everyone.”, now “I have prepared myself too. I want to be of help to everyone.”
+- [x] `s1308a:00050e`: reworded, was “I am ready in my heart. I want to be of help to everyone.”, now “I have prepared myself. I want to be of help to everyone.”
+- [x] `s1309:0002f5`: reworded, was “female of the humans.”, now “human female.”
+- [x] `s1309a:00009e`: reworded, was “And soon there will be a battle here. It's somehow hard to believe.”, now “It's hard to believe that a battle is about to take place here.”
+- [x] `s1310a:000587`: reworded, was “What the hell, man? A bunch of guys who are old enough to know better, middle-aged men and grandpas,”, now “What the hell, man? A bunch of grown men and old geezers,”
+- [x] `s1310a:0005cc`: reworded, was “all ganging up to bully Shinokami-san...”, now “all ganging up to pick on Shinokami-san...”
+- [x] `s1310a:000962`: reworded, was “We can't spare the strength for a separate matter now.”, now “We can't afford to get sidetracked now.”
+- [x] `s1310a:0009f3`: reworded, was “The battle's coming soon. We've got to get properly ready for it...”, now “The battle's coming soon. We need to make sure we're ready...”
+- [x] `s1310a:001b45`: reworded, was “I accept the sentiment, but I will try not to expect too much.”, now “I appreciate the sentiment, but I will try not to get my hopes up.”
+- [x] `s1311:0005bd`: reworded, was “Now then, it looks like it opens up a little ahead.”, now “Well, it looks like it opens up a little ahead.”
+- [x] `s1313:0000eb`: reworded, was “Had nothing come to pass, I would only have slept on within you, and you”, now “Had nothing come to pass, I would have slept on within you,”
+- [x] `s1313:000148`: reworded, was “would have been able to go on living a life of peace.”, now “and you could have gone on living in peace.”
+- [x] `s1401:000b2e`: reworded, was “It even struck me as worthy of a Divine Child. Or was that my imagination?”, now “It even seemed to me on the level of a Divine Child. Or was that my imagination?”
+- [x] `s1401:000bc6`: reworded, was “We shizumori were properly had up north, you see.”, now “We shizumori were thoroughly taken in up north, you see.”
+- [x] `s1401:000c9e`: reworded, was “About the only ones who got out were myself and my men, as we'd been warned beforehand.”, now “My men and I were about the only ones who got out, as we'd been warned beforehand.”
+- [x] `s1401a:0001fb`: reworded, was “'T-'Tis nothing. I merely thought I would say it.”, now “'T-'Tis nothing. A passing thought, no more.”
+- [x] `s1402a:0003ba`: reworded, was “......Nnh...”, now “...Nnh...”
+- [x] `s1402a:00040e`: reworded, was “How is her condition?”, now “How is she faring?”
+- [x] `s1402a:000787`: reworded, was “...Please keep holding it.”, now “...Please keep holding my hand.”
+- [x] `s1403:0001c3`: reworded, was “The shizumori may all be off afield, but I never thought they'd have to call on the likes of me!”, now “The shizumori may all be away, but I never thought they'd have to call on the likes of me!”
+- [x] `s1403:00059d`: reworded, was “Then kindly stay right where you are. We have business to finish up ahead first.”, now “Then kindly stay right where you are. We have business to attend to first.”
+- [x] `s1403:0006ec`: reworded, was “Oh, she is infuriating.”, now “Oh, that woman gets on my nerves!”
+- [x] `s1403:000837`: reworded, was “Ootakemaru-sama, however, possesses gen power in quantities quite beyond compare with your own.”, now “Ootakemaru-sama, however, possesses gen power far beyond anything you could hope to match.”
+- [x] `s1404a:000486`: reworded, was “Good! I'll show ye to the place. It's this way, come along.”, now “Good! I'll show ye the way. Come along, lad!”
+- [x] `s1404a:0005de`: reworded, was “even making a dog costume I'd never have needed otherwise!!”, now “even making a whole costume I should never have needed!!”
+- [x] `s1404a:00074f`: reworded, was “Oi, what are ye fiddling with me for? Look for Al!”, now “Oi, what are ye poking at me for? Look for Al!”
+- [x] `s1404a:00080a`: reworded, was “Where d'ye think ye're touching!? It's Al ye're to look for! Al!”, now “Where d'ye think ye're putting those hands!? It's Al ye're to look for! Al!”
+- [x] `s1404a:000934`: reworded, was “I beg ye, lad, I'm in earnest here. Do it seriously. Seriously, now...”, now “I beg ye, lad, I'm in earnest here. Take this seriously, will ye? Seriously, now...”
+- [x] `s1405:000127`: reworded, was “But mark my words: though my life run out, I shall not let this barrier fall.”, now “But mark my words: I'll not let this barrier fall, even should it cost me my life.”
+- [x] `s1405:00016c`: reworded, was “Ngh.........”, now “Ngh...”
+- [x] `s1405:00069b`: reworded, was “Moreover, the beauty of this woman... It were a pity to shatter it...”, now “Moreover, the beauty of this woman... A pity it would be to shatter her...”
+- [x] `s1405:001167`: reworded, was “then I can do my best.”, now “then I know I can do it.”
+- [x] `s1405:001b86`: reworded, was “Don't talk anymore, dummy. Listen, I'm gonna save you, right now.”, now “Don't say another word, you idiot. Listen, I'm gonna save you, right now.”
+- [x] `s1405:002120`: reworded, was “There's no time to stand around wondering!”, now “There's no time to think twice!”
+- [x] `s1405:00224a`: reworded, was “Seeing {CALL} look so worried...”, now “Seeing you look so worried, {CALL}...”
+- [x] `s1405:002468`: reworded, was “So you surrender to a moment's passion. Is that the limit of humans?”, now “So you surrender to a moment's passion. Is this where humans reach their limit?”
+- [x] `s1405a:00010f`: reworded, was “That would be the seaweed it is made from.”, now “I see, so it is made from seaweed.”
+- [x] `s1405a:00071a`: reworded, was “I expect we shall come here again. Let us save it for then.”, now “I expect we will be back sometime. Let's save it for then, shall we?”
+- [x] `s1405a:000864`: reworded, was “I expect we shall come here again. I would like to take up the challenge then.”, now “I expect we will be back sometime. I would like to give it a try then.”
+- [x] `s1406a:0000a7`: reworded, was “You went off to Tokyo and never sent word, so I was wondering what'd happened to you!”, now “You went off to Tokyo and I never heard a peep from you! I was wondering what'd happened!”
+- [x] `s1406a:0003ff`: reworded, was “Yo, hey there! Nice work out there!”, now “Heeey! Nice work out there!”
+- [x] `s1406a:000472`: reworded, was “Good for you! Yep, yep. Kinda makes me happy too.”, now “Good for youuu! Yep, yep. Kinda makes me happy too.”
+- [x] `s1406a:0005cc`: reworded, was “Yep, give it your all in Tokyo too! See ya!”, now “Yep, give it your all in Tokyo tooo! See yaaa!”
+- [x] `s1407:000114`: reworded, was “Neither an enemy nor an ally. For the moment, though, I'll be an enemy.”, now “Neither an enemy nor an ally. For the moment, though, I'm your enemy.”
+- [x] `s1407:00018f`: reworded, was “Alone, it would be more than I could handle. But today I'm not alone.”, now “You'd be more than I could handle alone. But today I'm not alone.”
+- [x] `s1407:0003ea`: reworded, was “I've given Yuu the bare minimum of first aid,”, now “I've given Yuu some basic first aid,”
+- [x] `s1407:000610`: reworded, was “Yuina-han went feelin' around for tenma, but there ain't a one left anywhere near.”, now “Yuina-han tried sensin' for tenma, but there ain't a one left anywhere near.”
+- [x] `s1407a:0000fa`: reworded, was “If I get something good, I'll let you have a look. You wanna see my scoop photos, right?”, now “If I get something good, I'll let you have a look. You wanna see my scoops, right?”
+- [x] `s1408:0001c7`: reworded, was “I know it's not fair of me to say this, but, {CALL}, man...”, now “I know it's not fair of me to say this, {CALL}, but...”
+- [x] `s1408:0005f4`: reworded, was “You wanna protect the people you care about.”, now “I wanna protect the people I care about.”
+- [x] `s1408:0006ce`: reworded, was “he'd get this smug look and go, "So you finally understand."”, now “he'd get this smug look and go, 'So you finally get it, huh?'”
+- [x] `s1408a:000133`: reworded, was “I run into {CALL} a lot when I've got nothing to do.”, now “I sure run into you a lot when I've got nothing to do, {CALL}.”
+- [x] `s1408a:000594`: reworded, was “Heheh, you're mad. This is fun.”, now “Heheh, you're mad. This is sooo funny.”
+- [x] `s1408a:000793`: reworded, was “See? There it is already.”, now “See? It's starting already.”
+- [x] `s1501:0000e8`: reworded, was “Hikaru's already got her kotatsu out! It's in my room. Hikaru's own private kotatsu!”, now “Hikaru's already got her kotatsu out! It's right there in her room. Hikaru's very own private kotatsu!”
+- [x] `s1501b:000064`: reworded, was “No dawdling on the way home, now!”, now “No stopping off on the way home, now!”
+- [x] `s1501b:000094`: reworded, was “...is what I ought to say, but Teacher's dawdling too...”, now “...is what I ought to say, but Teacher's stopped off here too...”
+- [x] `s1501b:000185`: reworded, was “Are we dawdling on the way hooome?”, now “Are we making a little stop on the way hooome?”
+- [x] `s1501b:00041d`: reworded, was “The sardines and onions were nice, but I think the mustard greens were one too many.”, now “The sardines and onions were nice, but I think I could have done without the mustard greens.”
+- [x] `s1501b:00067a`: reworded, was “Okay, then just leave the where to Teacher! Ta-daaa!”, now “Okaaay! Then just count on Teacher to pick the place!”
+- [x] `s1501c:0002c9`: reworded, was “There's a book called the Book of Hieroglyphic Figures. I should like that.”, now “I should rather like a copy of the Book of Hieroglyphic Figures.”
+- [x] `s1502:0005f6`: reworded, was “Oh my, didn't you know? I've already been accepted, on a recommendation.”, now “Oh my, didn't you know? I've already gotten in on a recommendation.”
+- [x] `s1502a:0000be`: reworded, was “Mm-hmm. Good luck with your curriculum.”, now “Mm-hmm. Good luck with your SG classes.”
+- [x] `s1502b:00013a`: reworded, was “Kinoshita-san away from work, her true face...”, now “The real Kinoshita-san, off the clock...”
+- [x] `s1502b:000170`: reworded, was “I've just got to get that in my viewfinder... but she's one tough shot to land.”, now “I've just got to get her in my viewfinder... but she's one tough shot to land.”
+- [x] `s1502b:000646`: reworded, was “I have gone and overstepped my place.”, now “It was terribly forward of me.”
+- [x] `s1502b:000c86`: reworded, was “...It would seem we have nothing else to talk about, do we...?”, now “...Somehow, I cannot seem to think of anything else to talk about...”
+- [x] `s1502c:0001fe`: reworded, was “Lately there's a cat that keeps coming by the balcony of my room.”, now “Lately there's a cat that keeps visiting my balcony.”
+- [x] `s1502c:000507`: reworded, was “That's what Rio was wanting, huh?”, now “That's what Rio said she wanted, huh?”
+- [x] `s1503:000bdf`: reworded, was “Your air has changed somewhat in the time we have been apart.”, now “There is something different in your bearing since last we met.”
+- [x] `s1503:000f4e`: reworded, was “Not a day has passed since you left Tenshou Village, {CALL}, that I did not think of you.”, now “Since you left Tenshou Village, {CALL}, not a day has passed that I have not thought of you.”
+- [x] `s1503b:0003b2`: reworded, was “You can't leave food on your plate!!”, now “You can't just leave your food!!”
+- [x] `s1503c:00009f`: reworded, was “It is very delicious.”, now “It is truly delicious.”
+- [x] `s1503c:00010e`: reworded, was “Just for reference, I wanna ask you guys something.”, now “Just outta curiosity, I wanna ask you guys something.”
+- [x] `s1504a:000744`: reworded, was “The hours we spend in this clubroom are always so utterly futile...”, now “The time we spend in this clubroom is always an exercise in futility...”
+- [x] `s1504b:000596`: reworded, was “And the type who gets her juice from a vending machine outside and sneaks it in.”, now “And the type who buys her juice from a vending machine outside and brings it in.”
+- [x] `s1504b:0005df`: reworded, was “All set? Then let's go watch.”, now “All set? Okay, let's watch.”
+- [x] `s1504b:0007b2`: reworded, was “Yeah, so I'll get going for today.”, now “Yeah, I should get going.”
+- [x] `s1505:000297`: reworded, was “Giving form to the self, not of the body but of the spirit, is what sparks the birth of gen power.”, now “Giving shape to your spirit, not your body, is what sparks the birth of gen power.”
+- [x] `s1505:000616`: reworded, was “Might that have been what undid some lock upon his mind that had been there until now?”, now “Might that have been what released some mental block that had been in place until then?”
+- [x] `s1505:00069d`: reworded, was “It seems to me, though, that the soul the lad has by god-borrowing may have been a special one...”, now “It seems to me, though, that the soul the lad received by god-borrowing was perhaps something special...”
+- [x] `s1505:0006ff`: kept “...or so I have come to think.”: Fixed in the line before, which carries the finding
+- [x] `s1505:000aa0`: reworded, was “...then surely it is no such thing as would vanish away in a few short decades.”, now “...then surely it wouldn't simply vanish in a few short decades.”
+- [x] `s1505a:00004d`: reworded, was “I'm having a stroll here myself.”, now “I'm out for a little stroll here myself.”
+- [x] `s1505c:00010d`: reworded, was “Nh, is it a matter of gravity?”, now “Hm. Is it a grave matter?”
+- [x] `s1505c:0004a0`: reworded, was “Hmmm. Okay. I'll keep it in mind, just for reference.”, now “Hmmm. Okay. Just thought I'd ask.”
+- [x] `s1505c:0004e1`: reworded, was “Therefore, that I may enjoy it in Tenshou Village as well, one of those small spatulas...”, now “Thus, that I may enjoy it in Tenshou Village as well...”
+- [x] `s1505c:000530`: reworded, was “...is what I desire.”, now “...I desire one of those small spatulas.”
+- [x] `s1506a:000250`: reworded, was “Here, feast your eyes on it! The portrait of my soul!”, now “Here, feast your eyes on it! The portrait I poured my soul into!”
+- [x] `s1506a:00028f`: reworded, was “.....Hm?”, now “...Hm?”
+- [x] `s1506a:0003c8`: reworded, was “Drink it in, pal! The portrait of my soul!!”, now “Drink it in, pal! The portrait I poured my soul into!!”
+- [x] `s1506c:000081`: reworded, was “So, just for reference, I figured I'd ask what you'd like, too.”, now “So, just outta curiosity, I figured I'd ask what you'd like, too.”
+- [x] `s1507:000338`: reworded, was “Hello, everyone!”, now “Hellooo, everyone!”
+- [x] `s1507:000763`: reworded, was “Ummm, I am included in the count, aren't I?”, now “Ummm, Teacher did get counted too, riiight?”
+- [x] `s1507:000ab1`: reworded, was “Uh......”, now “Uh...”
+- [x] `s1507:000adb`: reworded, was “Well, that's.......”, now “Well, that's...”
+- [x] `s1507a:0008e7`: reworded, was “...Well, but I think so too. Yeah.”, now “...But, well, I guess I think so too. Yeah.”
+- [x] `s1507c:0002b8`: reworded, was “No, sir, it's a regular book, from a publisher for real enthusiasts.”, now “No, sir, it's a regular book! Just from a really niche publisher.”
+- [x] `s1507c:0003ee`: reworded, was “Gotcha. He was after that book of ninja arts, right?”, now “Gotcha. The gentleman desired a book of ninja arts, right?”
+- [x] `s1508:00016d`: reworded, was “So mix men and women wherever you can.”, now “So I want boys and girls in every group, wherever possible!”
+- [x] `s1508:0001f2`: reworded, was “Then I'm in Mitchy's group!”, now “Then I'm in Mitchy's groooup!”
+- [x] `s1508:0004af`: reworded, was “The Kenmochi style is a school of its own, but its thinking is close to the Jigen style.”, now “The Kenmochi style is its own school, but its principles are close to the Jigen style's.”
+- [x] `s1508a:000343`: reworded, was “It feels sooo good up here, no matter how many times I come.”, now “No matter how many times I climb up here, it always feels sooo nice!”
+- [x] `s1508a:0003f4`: reworded, was “So, um, yesterday Hikaru wanted to give {CALL} something...”, now “So, um, {CALL}, there's something Hikaru wanted to give you, so yesterday...”
+- [x] `s1508a:000439`: reworded, was “...and worked super hard to make this. I'd be really happy if you took it.”, now “...Hikaru worked super hard and made this! I'd be really happy if you took it.”
+- [x] `s1508a:0006bc`: reworded, was “I guess I just felt so safe, I went and conked right out.”, now “I guess I just felt so safe, I went and fell fast asleeeep.”
+- [x] `s1508c:000176`: reworded, was “Ohh, a dolphin pin brooch? Hey, that's pretty cute.”, now “Ohh, a dolphin brooch? Hey, that's pretty cute, ma'am.”
+- [x] `s1508c:0002b2`: reworded, was “My inspection here is complete, so if you would excuse me.”, now “My inspection here is complete, so I shall take my leave.”
+- [x] `s1508c:0003e1`: reworded, was “That dolphin pin brooch she was looking at back then.”, now “That dolphin brooch she was looking at back then.”
+- [x] `s1508c:000462`: reworded, was “Obtained the Dolphin Pin Brooch.”, now “Obtained the Dolphin Brooch.”
+- [x] `s1509:000499`: reworded, was “EEEEEEK!! Something weird just went past my neck!!”, now “EEEEEEK!! Something weird just brushed my neck!!”
+- [x] `s1509:0004dc`: reworded, was “Something went past!!”, now “Something brushed me!!”
+- [x] `s1509:000638`: reworded, was “"You have a cute side"? Are you making fun of me?”, now “'You have a cute side'? Are you making fun of me?”
+- [x] `s1509:000796`: reworded, was “I'm just a tiny bit bad with that stuff. I wonder what it was...”, now “That stuff just creeps me out a tiny bit. I wonder what it was...”
+- [x] `s1509:00096b`: reworded, was “Well, excuse me. I'm just a little bad with that stuff, that's all.”, now “Well, excuse me. That stuff just creeps me out a little, that's all.”
+- [x] `s1509c:000283`: reworded, was “Have a heart for the guy who has to tag along with you.”, now “Think about me, dude! I'm the one stuck tagging along!”
+- [x] `s1510:000412`: reworded, was “Then, then, let's go on this Astro Tour thing!”, now “Ooh, then let's go on this Astro Tour thing!”
+- [x] `s1510:00045b`: reworded, was “It's just not a theme park without a roller coaster, you know.”, now “When you're at a theme park, you've just got to ride a roller coaster, you know!”
+- [x] `s1510:000569`: reworded, was “We'll hit it! We'll hit it!”, now “We're going to hit! We're going to hit!”
+- [x] `s1510:000bc5`: reworded, was “Do you not like this sort of thing, {CALL}?”, now “Is that kind of ride a bit much for you, {CALL}?”
+- [x] `s1511:000505`: reworded, was “Feels like we're gonna fall right ou... WAAAH!!”, now “Feels like we're gonna fall right off-- WAAAH!!”
+- [x] `s1511:0008b2`: reworded, was “So I am happy that I could make a fun memory today.”, now “So I am very happy to have made such a fun memory today.”
+- [x] `s1512:0003db`: reworded, was “You are being persistent. Yes, really.”, now “Must you keep asking? Yes, really.”
+- [x] `s1512:0007ee`: reworded, was “S-Somebody, stop it...”, now “S-Somebody make it stooop...”
+- [x] `s1512:0009e6`: reworded, was “H-Help me...”, now “H-Heeelp me...”
+- [x] `s1512:000aad`: reworded, was “Excuse me... {CALL}...”, now “Heeey... {CALL}...”
+- [x] `s1512:000e62`: reworded, was “At this point, maybe we should go for a Guinness record! Right, Mitchy? {CALL}?”, now “At this point, maybe we should go for a Guinness World Record! Right, Mitchy? {CALL}?”
+- [x] `s1513:000552`: reworded, was “There's no time, so do hurry. {CALL}, Kiichi.”, now “We're short on time, so do hurry, {CALL}, Kiichi.”
+- [x] `s1514:0002c3`: reworded, was “At such a size, the view from the top must be splendid indeed.”, now “With a wheel this large, the view from the top must be splendid indeed.”
+- [x] `s1514:000458`: reworded, was “......Forgive me.”, now “...Forgive me.”
+- [x] `s1515:00071d`: reworded, was “Once you've become a man a girl can rely on a bit more.”, now “Once you've grown into a man I can lean on a little.”
+- [x] `s1515:000796`: reworded, was “Fufu, I got a picture of such a cute expression. Shall I treasure it?”, now “Fufu, what a cute face I got on camera. I think I'll treasure this one.”
+- [x] `s1515:00097a`: reworded, was “Oh my, what a disappointed face. I suppose that's cute too, in its way.”, now “Oh my, don't look so disappointed. Though I suppose that's cute too, in its way.”
+- [x] `s1515:000b44`: reworded, was “If you're a boy, that is.”, now “Boys especially.”
+- [x] `s1515:000cea`: reworded, was “They're what we protect.”, now “They're the ones we protect.”
+- [x] `s1515:000d18`: reworded, was “That place is overflowing with things that shine, things worth staking your life on.”, now “There's so much down there that shines, so much that's worth staking your life on.”
+- [x] `s1515:000dde`: reworded, was “Don't tell me he's the one you're after, after all?”, now “Don't tell me he's the one you were after all along?”
+- [x] `s1515:000e1f`: reworded, was “Ho, I have returned! My apologies.”, now “And I'm back! Sorry, sorry!”
+- [x] `s1515:000f02`: reworded, was “Hahaha! Well, the drinks are on me. Forgive me on that account!”, now “Hahaha! Well, the drinks are on me. Let that buy your forgiveness!”
+- [x] `s1515:00110a`: reworded, was “Oh, perhaps it would look better from an angle a little more over here...”, now “Oh, perhaps I'd get a better view from this angle over here...”
+- [x] `s1515:001243`: reworded, was “If you're all right, then kindly take your hand off there.”, now “If you're all right, then kindly move that hand of yours.”
+- [x] `s1516:0005a0`: reworded, was “Oh, there's no helping iiit. Do I have to get them to make a lost child announcemeeent?”, now “Oh, there's no helping iiit. Do I have to have him paged as a lost chiiild?”
+- [x] `s1517:00085d`: reworded, was “Let's see, there's bossa nova, gospel... Can-zoh-neh?”, now “Let's see, there's bossa nova, gospel... Can-tso-neh?”
+- [x] `s1517:000d78`: reworded, was “And aren't they exactly my size, too?”, now “And hey, aren't these exactly my size?”
+- [x] `s1517:000db7`: reworded, was “Well, it's better taste than a haniwa, that's for sure.”, now “Well, sure, better taste than your haniwa, anyway.”
+- [x] `s1517:001075`: reworded, was “A good job! Genius!”, now “Good job, I say!”
+- [x] `s1517:001146`: reworded, was “I'll play with you with this, you know.”, now “I'll use this to play with you, you know.”
+- [x] `s1517:001178`: reworded, was “Are these gloves? My fingertips get so cold. I'm glad.”, now “Are these gloves? My fingertips always get so cold... I love them.”
+- [x] `s1517:001514`: reworded, was “Mm-hmm, thank you. They make me happy.”, now “Mm-hmm, thank you. I'm really happy.”
+- [x] `s1517:001834`: reworded, was “Yeah, so a whole lotta work went into it. {CALL} did it all, though.”, now “Yeah, it was a ton of work, lemme tell you! For {CALL}, that is.”
+- [x] `s1517:0018df`: reworded, was “Whoa, Kousei's being honest for once.”, now “Whoa, Kousei actually said thanks for once.”
+- [x] `s1517:001a50`: reworded, was “This dolphin pin badge, is it from the Marine Park?”, now “This dolphin pin, is it from Marine Park?”
+- [x] `s1518:00009b`: reworded, was “Waaah!”, now “Wooow!”
+- [x] `s1518:000113`: reworded, was “Heh, this is my rematch!”, now “Heh, this is my chance at redemption!”
+- [x] `s1518:0003e2`: reworded, was “That way we go into the new year with our spirits good and braced. That's the plan, folks.”, now “That way we're startin' the new year sharp and on our toes. That's the plan, folks.”
+- [x] `s1518:0004ba`: reworded, was “What is this, the New Year's Eve song contest on TV...?”, now “What is this, the New Year's Eve Red and White Song Contest...?”
+- [x] `s1518:0004ee`: reworded, was “If it's training, I don't care what the idea is.”, now “As long as it's training, any idea will do.”
+- [x] `s1520:0001ff`: reworded, was “Now, now. Victory is all in the luck of the day.”, now “Now, now. Sometimes it just comes down to luck.”
+- [x] `s1520:0009ce`: reworded, was “If need be, you are able to step beyond even your own position.”, now “If need be, you are able to go beyond even the bounds of your office.”
+- [x] `s1520:000c61`: reworded, was “Since ancient times, people have feared whatever did them harm as wild gods, oni and demons.”, now “Since ancient times, people have feared the beings that did them harm, calling them wild gods, oni and demons.”
+- [x] `s1520:000f28`: reworded, was “Besides, you don't strike me as someone who agrees with the Agency's position yourself.”, now “Besides, you yourself don't strike me as someone who agrees with the Agency.”
+- [x] `s1520:00116c`: reworded, was “I would like you to lend us your help as well.”, now “I would like you to lend a hand as well.”
+- [x] `s1601:000304`: reworded, was “Okay, okay, then how about Hikaru teaches you her secret for getting energized?”, now “Okay, okay, then you wanna know Hikaru's secret for getting energized?”
+- [x] `s1601:000385`: reworded, was “Morning. You're all noisy first thing, aren't you?”, now “Morning. Do you have to be this loud first thing?”
+- [x] `s1601:0004dd`: reworded, was “Sooo, I did a little homemade experiment! And it turned out pretty darn good!”, now “Sooo, I did an experiment and tried making some myself! And it turned out pretty darn good!”
+- [x] `s1601:000805`: reworded, was “Ooh? You're awfully game today. That's rare.”, now “Ooh? You're actually up for it? That's rare, dude.”
+- [x] `s1601:0008e5`: reworded, was “Now that's a bad feeling.”, now “Dude, that sounds like a bad omen.”
+- [x] `s1601a:000193`: reworded, was “What is it, I wonder, this feeling...? I can't put it into words very well.”, now “What is this feeling, I wonder...? I can't quite put it into words.”
+- [x] `s1601a:0003d9`: reworded, was “I want the good feelings to come true. Yeah.”, now “It's the good feelings I want to turn out right. Yeah.”
+- [x] `s1601a:0008fe`: reworded, was “I expect it's only one of the jokes {CALL} likes to make... Yes.”, now “I expect {CALL} is only joking... Yes.”
+- [x] `s1602:00028b`: reworded, was “You know, haven't you been growing rather like Date-senpai lately?”, now “You know, haven't you been getting more and more like Date-senpai lately?”
+- [x] `s1602:0008df`: reworded, was “All right, lunch break. This is the decisive battle. See ya!”, now “All right, lunch break. This is it, the final showdown! See ya!”
+- [x] `s1602:000e8a`: reworded, was “To judge by that face, his haul is zero.”, now “Judging by that face, he has come up empty.”
+- [x] `s1602:0015eb`: reworded, was “but this is how I feel. Okay?”, now “but this is how I feel.”
+- [x] `s1602:001c15`: reworded, was “With a size like this, it could hardly be plainer that it's obligation chocolate.”, now “Judging by the size, it could hardly be plainer that this is courtesy chocolate.”
+- [x] `s1602:001fd2`: reworded, was “Hmm. So you were wandering around school for nothing too, hoping for chocolate?”, now “Hmm. So you were wasting your time prowling the halls too, hoping for chocolate?”
+- [x] `s1602:0022cc`: reworded, was “"Greetings. The cold has grown quite severe of late,”, now “'Greetings. The cold has grown quite severe of late,”
+- [x] `s1602:0025f6`: reworded, was “Yours in haste."”, now “Yours in haste.'”
+- [x] `s1602:00265b`: reworded, was “"To {CALL}. Are you well? I am well.”, now “'To {CALL}. Are you well? I am well.”
+- [x] `s1602:0027ec`: reworded, was “A most uncanny custom, methinks, but as the occasion offers, I shall present you some as a trial.”, now “A most uncanny custom, methinks, but as the occasion offers, I shall try sending you some.”
+- [x] `s1602:0028af`: reworded, was “With that, I take my leave."”, now “With that, I take my leave.'”
+- [x] `s1602:003009`: reworded, was “So be a dear and unlock the door for me. On the quiet, mind.”, now “So be a dear and unlock the door for me. Not a word to anyone.”
+- [x] `s1602:003043`: reworded, was “I'm sorry to call on you at such an hour.”, now “Sorry to drop by at this hour.”
+- [x] `s1602:003117`: reworded, was “Still, I do know, you see.”, now “But I know, I know.”
+- [x] `s1602:003437`: reworded, was “I see. To {CALL}, living out a lonely youth with nothing but obligation chocolate,”, now “I see. To poor {CALL}, living out a lonely youth on nothing but courtesy chocolate,”
+- [x] `s1602:00348a`: reworded, was “I bestow this.”, now “I hereby bestow this!”
+- [x] `s1602:0036ca`: reworded, was “Today, I'm the most big-hearted guy in the whole wide world.”, now “Today, I've got the biggest heart of any guy in the whole wide world.”
+- [x] `s1602a:0005ba`: reworded, was “but of late I have been sensing a presence that is not very good.”, now “but of late I have been sensing something that does not bode at all well.”
+- [x] `s1602a:0005ff`: reworded, was “A presence that isn't good, you say...”, now “Something that doesn't bode well, you say...”
+- [x] `s1603:00006d`: reworded, was “When we translate it, it means "the thing that does such-and-such" or "anything that's so-and-so."”, now “When we traaanslate it, it becomes "the thing that does such-and-such" or "anything that is such-and-such."”
+- [x] `s1603:00020a`: reworded, was “Make Kana-chan cry again and the headmistress'll give you the two-hour lecture courrrse!”, now “Make Kana-chan cry again and the headmistress'll give you her two-hour lecture speciaaal!”
+- [x] `s1603:0003b5`: reworded, was “Fwaaaah, Hikaru's head is spinning.”, now “Fwaaaah, my head's spinning.”
+- [x] `s1603:000550`: reworded, was “Don't look like it was no earthquake.”, now “Don't look to me like that was an earthquake.”
+- [x] `s1603:000f6f`: reworded, was “I'm afraid I don't have a very good report. Is that all right?”, now “I'm afraid I don't have very good news. Is that all right?”
+- [x] `s1603:0013b0`: reworded, was “Still, tenma piled up on every single camera... Not a pretty sight.”, now “Still, tenma swarming on every single screen... Not a pretty sight.”
+- [x] `s1603:0018c5`: reworded, was “Team Three heads for the north gate, led by me. That's Yuuzaki and Yuu.”, now “I'll take Team Three to the north gate. Yuuzaki, Yuu, you're with me.”
+- [x] `s1603:00198d`: reworded, was “We should have next to no time left!”, now “We've got next to no time left!”
+- [x] `s1603:001acd`: reworded, was “Ummm, you round your hands, like so,”, now “Ummm, you cup your hands, like so,”
+- [x] `s1603a:000179`: reworded, was “Today's the day of my very first challenge!”, now “Today's the day I finally give it a try!”
+- [x] `s1603a:000269`: reworded, was “It smells just a teeny bit stinky, maybe.”, now “It smells just a teeny bit funny, maybe.”
+- [x] `s1603a:000688`: reworded, was “.......Yes, well. You look happy, Ryou.”, now “...Yes, well. You look happy, Ryou.”
+- [x] `s1604a:000053`: reworded, was “Heya, Misao-san!”, now “Heeey there, Misao-san!”
+- [x] `s1604a:000467`: reworded, was “I-I thought better of you, {CALL}...”, now “M-Man, I thought you were better than that, {CALL}...”
+- [x] `s1605:000459`: reworded, was “but a barrier of that enormous size has now been maintained for three days since it appeared.”, now “but a barrier of that enormous size has now held for three whole days.”
+- [x] `s1606a:00030d`: reworded, was “You do remember, right!”, now “You do remember, riiight!?”
+- [x] `s1606a:0006ad`: reworded, was “Yup! From now on, aaall the time,”, now “Yup! And from now on,”
+- [x] `s1606a:0006db`: reworded, was “we can play together!”, now “we can play together aaall the time!”
+- [x] `s1606a:000e71`: reworded, was “She's on such a different level that I can't find a place to start correcting her...!”, now “She is on such a different level that I don't even know where to begin...!”
+- [x] `s1606a:0012dd`: reworded, was “Oh, so I'm the one who gets dragged along...”, now “Oh. So I'm the escort, huh...”
+- [x] `s1607:00041a`: reworded, was “That fact is itself the hint.”, now “That alone is a hint.”
+- [x] `s1607:0007bd`: reworded, was “That would be a great help. How long will the analysis and the undoing of the spell take?”, now “That would be a great help. How long will it take to analyze it and undo the spell?”
+- [x] `s1607a:0004c8`: reworded, was “Your school record just went waaay up.”, now “Your school record just got a whole lot shinier.”
+- [x] `s1607a:00059c`: reworded, was “However, I want you to apply yourselves to your training and not take that for granted.”, now “However, do not grow complacent. I want you to apply yourselves to your training.”
+- [x] `s1607a:000982`: reworded, was “.......That was a joke, I take it.”, now “...That was a joke, I take it.”
+- [x] `s1607a:0009e7`: reworded, was “....Don't make jokes like that. It's bad for my heart.”, now “...Don't make jokes like that. It's bad for my heart.”
+- [x] `s1609:0000ac`: reworded, was “Mikami, are you really okay with this? If you go berserk again, your life will be...”, now “Mikami, are you really okay with this? If you go berserk again, it could cost you your life...”
+- [x] `s1609:000311`: reworded, was “Say, ain't your temper gotten worse?”, now “Say, ain't you gotten even nastier?”
+- [x] `s1609:0009d5`: reworded, was “Nanguu-kun, what are you doing here? I told you to stand by in the village...”, now “Nanguu-kun, what are you doing here? You were supposed to stand by in the village...”
+- [x] `s1609:000d6f`: reworded, was “With the Tsukuyomi students who must be inside, and {CALL} of their own Committee,”, now “To the Tsukuyomi students who must be inside, and to {CALL}, their fellow Committee member,”
+- [x] `s1609:000dc8`: reworded, was “they should have the strongest ties of anyone.”, now “their ties should be stronger than anyone else's.”
+- [x] `s1609:001086`: reworded, was “My sword is a sword for protecting people.”, now “My sword exists to protect others.”
+- [x] `s1609:001118`: reworded, was “On one condition: I'm coming with you. Up to four people will be fine, won't it, Shinokami-san?”, now “On one condition: I'm coming with you. Up to four people should be fine, shouldn't they, Shinokami-san?”
+- [x] `s1609:001318`: reworded, was “.....Understood.”, now “...Understood.”
+- [x] `s1701a:000219`: reworded, was “...I made it for you. I put my feelings into it.”, now “...I made it for you. I put my whole heart into it.”
+- [x] `s1701b:00035e`: reworded, was “When this is over, let's get together and talk a load of garbage again.”, now “When this is over, let's get together and crack dumb jokes again.”
+- [x] `s1701b:000436`: reworded, was “If you want the truth, I've been thinking we might be done for myself.”, now “If you want the truth, even I've been thinking we might be done for.”
+- [x] `s1701b:0004f4`: reworded, was “The rest of the SG course hasn't thrown in the towel yet, have they?”, now “The others in the SG course haven't thrown in the towel yet, have they?”
+- [x] `s1701b:0006a5`: reworded, was “When this is over, let's talk garbage again, okay?”, now “When this is over, let's crack some dumb jokes again, okay?”
+- [x] `s1701b:000932`: reworded, was “I'll stay here and look after the sleepers.”, now “I'll stay here and look after the ones who're still out cold.”
+- [x] `s1702:0001f8`: reworded, was “They won't stay quiet for long. I don't buy it.”, now “But I can't see them staying quiet for long.”
+- [x] `s1702:0003e4`: reworded, was “Do you suppose it is that wall that has made them lose consciousness?”, now “Do you suppose that wall is what made them lose consciousness?”
+- [x] `s1702:000792`: reworded, was “I only heated up some ready meals, so I can't promise much for the taste...”, now “I only heated up some instant meals, so I can't promise they'll taste all that great...”
+- [x] `s1702:000dec`: reworded, was “Once I have rested, I should like to restock the catalysts for my magic.”, now “Once I have rested, I would like to restock the catalysts for my magic.”
+- [x] `s1702:000e46`: reworded, was “With that many battles in a row, one runs out of tricks in no time.”, now “With that many battles in a row, I run out of tricks in no time.”
+- [x] `s1702:000ebb`: reworded, was “Um, Yuuzaki-kun wolfed down his food at an incredible speed, and now he's already asleep.”, now “Um, Yuuzaki-kun wolfed down his food, and now he's already asleep.”
+- [x] `s1702a:000070`: reworded, was “Teacher's making the rounds, and fetching waterrr!”, now “Teacher's making the rounds, and fetching waaater!”
+- [x] `s1702a:0001af`: reworded, was “Have a niiice long rest and shake off all that tirednesss!”, now “Have a niiice long rest and shake all that tiredness awaaay!”
+- [x] `s1703:000244`: reworded, was “Yeah...??”, now “Yeaaah...??”
+- [x] `s1703a:00005b`: reworded, was “I am so very glad we saw fit to keep a supply facility for necessities on the school grounds.”, now “I am so very glad we saw fit to keep a supply station on the school grounds.”
+- [x] `s1705:000234`: reworded, was “What dwells in him is no such thing as the tamagami you scum possess.”, now “What dwells in him is nothing like the tamagami you scum possess.”
+- [x] `s1705:0002ea`: reworded, was “What dwells in him is a god itself.”, now “What dwells in him is no less than a god.”
+- [x] `s1705:00068b`: reworded, was “Vessel of the gods??? What the heck is that?”, now “A vessel of the gods??? What the heck is that supposed to be?”
+- [x] `s1705:00096d`: reworded, was “He must want that power very badly, and he wants it unharmed.”, now “He must want that power very badly, and want it intact.”
+- [x] `s1705:001632`: reworded, was “Picking a lock, so to speak. Feel out the keyholes and open them one by one.”, now “Picking locks, so to speak. Feel out each keyhole and open the locks one by one.”
+- [x] `s1705:0017cd`: reworded, was “We and the shizumori can supply the force from outside. But it needs a load from inside as well.”, now “We and the shizumori can supply the force from outside. But force has to come from inside as well.”
+- [x] `s1706:000715`: reworded, was “I know we're on lookout, but when there's this much nothing going on, it makes you sleeepy.”, now “I know we're on watch, but when there's this much nothing going on, it makes you sleeepy.”
+- [x] `s1708:000323`: reworded, was “She's always so full of energy, Hikaru. It's kind of nice. Being like that.”, now “Hikaru's always so full of energy. It's kind of nice. Being like that.”
+- [x] `s1708:00040c`: reworded, was “I guess that's what being strong is.”, now “...so I guess she must be strong.”
+- [x] `s1708:00045a`: reworded, was “I've trained my skills all this time because I wanted to save a lot of people.”, now “I've honed my skills all this time because I wanted to save a lot of people.”
+- [x] `s1708:00091e`: reworded, was “But when I see you like this, you look like... "just a normal boy."”, now “But when I see you like this, you look like... 'just a normal boy.'”
+- [x] `s1708:000c98`: reworded, was “Because that's the you I fell for.”, now “Because that's the guy I fell for.”
+- [x] `s1708:000d91`: reworded, was “Like people who like each other... Like a couple would...”, now “The way two people who like each other would... The way a couple would...”
+- [x] `s1709:0003af`: reworded, was “There's something I've wanted to ask you. Do you mind?”, now “There's something I've wanted to ask you. Got a minute?”
+- [x] `s1709:0007d0`: reworded, was “I no longer have "tears and fear."”, now “I have no tears now. No fear, either.”
+- [x] `s1709:000890`: reworded, was “If anything, not feeling fear was comfortable.”, now “If anything, it even felt good. Having no fear.”
+- [x] `s1709:000d41`: reworded, was “You're able to agonize over it like that.”, now “You can still wrestle with a thing like that.”
+- [x] `s1711:000812`: reworded, was “...I'm so anxious and afraid that I could start trembling...”, now “...I'm so anxious and afraid that I could start shaking...”
+- [x] `s1711:000d79`: reworded, was “It's awfully spoiled of me, isn't it?”, now “I'm awfully spoiled, aren't I?”
+- [x] `s1712:00021f`: reworded, was “Um, Hikaru-san. I have come to take over the lookout.”, now “Um, Hikaru-san. I have come to take over the watch.”
+- [x] `s1712:0009cd`: reworded, was “...then I feel sure that I can become like that.”, now “...then I feel sure that I can become that kind of person.”
+- [x] `s1713:00079c`: reworded, was “Well? Have you been able to find a meaning in fighting tenma?”, now “Well? Have you found any meaning in fighting tenma?”
+- [x] `s1713:000d19`: reworded, was “On my name as President of the Executive Committee of Tenshoukan High School.”, now “On my honor as President of the Executive Committee of Tenshoukan High School.”
+- [x] `s1714:0006a8`: reworded, was “Oh, Tenshou Village acts like it's ignoring Tsukuyomi, but...”, now “Oh, Tenshou Village acts like Tsukuyomi's not even there, but...”
+- [x] `s1714:000b62`: reworded, was “It's not love, but, um... I guess you could say it's loving respect?”, now “It's not love love, but, um... I guess I'd say I look up to you with all my heart?”
+- [x] `s1715:0003e1`: reworded, was “You don't have to do your best that hard! See ya!”, now “You don't have to try THAT hard! See ya!”
+- [x] `s1715:00050e`: reworded, was “Watching the setting sun together like this, I am reminded.”, now “Watching the setting sun together like this, I am reminded...”
+- [x] `s1715:000551`: reworded, was “Of the sunset we saw at Ranpeki Heights, where we played together as children.”, now “...of the sunset we saw at Ranpeki Heights, where we played together as children.”
+- [x] `s1715:0008f3`: reworded, was “...you were swept up in battles of life and death, and now a Demon King is after your very being.”, now “...you were swept up in battles of life and death, and now it is you yourself a Demon King is after.”
+- [x] `s1715:000f06`: reworded, was “I had thought that you, {CALL}, might clear away every cloud...”, now “I had thought that you, {CALL}, might sweep away every cloud...”
+- [x] `s1715:000f44`: reworded, was “...the ones over my heart among them.”, now “...along with the one that hangs over my heart.”
+- [x] `s1716:000516`: reworded, was “Fighting tenma. What do you think it means?”, now “Fighting tenma. What does it mean to you?”
+- [x] `s1716:000a7b`: reworded, was “It's a shame, but I don't know what my adorable students look like.”, now “It's a shame, but I don't even know what you lovable kids look like.”
+- [x] `s1717:00053e`: reworded, was “And I went on to use that power to fight, in the Committee of those days.”, now “And I went on to use that power to fight, back when I was on the Committee.”
+- [x] `s1717:000aca`: reworded, was “It's unreasonable. But there is a meaning in it...”, now “It makes no sense, and yet there's meaning in it...”
+- [x] `s1717:000b3a`: reworded, was “Only recently, mind you. Ha ha...”, now “Only recently, mind you.”
+- [x] `s1718:00079c`: reworded, was “...and boy, did we think we were hot stuff.”, now “...and boy, were we hot stuff.”
+- [x] `s1718:000a9e`: reworded, was “Raggy and the others threw up a barrier in the nick of time and got away...”, now “Raggy and the others threw up a defensive barrier in the nick of time and came out okay...”
+- [x] `s1718:000ceb`: reworded, was “Havin' the power to fight, or not havin' it. Which one d'you reckon's the sorrier lot?”, now “Havin' the power to fight, or not havin' it. Which d'you reckon's worse?”
+- [x] `s1718:000e4c`: reworded, was “You're still one of my adorable students, and that ain't gonna change.”, now “You're still one of my kids, and I'm fond of ya. That ain't gonna change.”
+- [x] `s1719:0006c7`: reworded, was “You're out there fighting battles like that, {CALL}, where none of us even know about it...”, now “You're out there fighting battles like that, {CALL}, and we never even know about it...”
+- [x] `s1719:00076c`: reworded, was “But watching you fight like that, {CALL}, I thought something.”, now “But watching you fight like that, {CALL}, I couldn't help thinking...”
+- [x] `s1719:000970`: reworded, was “Well, I guess that comes down to heating up ready meals and things like that, though.”, now “Well, I guess that might just mean heating up instant meals and things like that, though.”
+- [x] `s1720:0002a5`: reworded, was “Indeed! The headmistress took one look at me and said, "You'll manage somehow, won't you?"”, now “Indeed! The headmistress told me, 'You'll manage somehow, won't you?'”
+- [x] `s1720:000649`: reworded, was “When we get back to the real world, maybe I'll shoot a film out of this material!”, now “When we get back to the real world, perhaps I'll turn all this into a film!”
+- [x] `s1720:000938`: reworded, was “Win your battle against those monsters, and I shall answer those feelings!”, now “Win your battle against those monsters, and I shall return your feelings!”
+- [x] `s1721:0005ca`: reworded, was “...is in my very own class, you knowww. So I did know about it, sort ooof.”, now “...is in my very own class, you knooow. So I did know about it, sort of, yeees.”
+- [x] `s1721:000cc4`: reworded, was “She's cheering for you to feel better.”, now “She'll keep cheering until you're all smiles again.”
+- [x] `s1801:0000a9`: reworded, was “By the clock, it's been eighty hours without another tenma attack.”, now “By the clock, it's been a good eighty hours without another tenma attack.”
+- [x] `s1801:00011c`: reworded, was “We took up Tatewaki's idea and shot it from a fixed spot with a digital camera. Next to no change there, too.”, now “Tried Tatewaki's idea of shootin' it from one fixed spot with a digital camera. Next to nothin' there, either.”
+- [x] `s1801:000179`: reworded, was “As for foood, we've cut each meal down to seventy percent, but...”, now “As for food, we've cut each meal down to seventy percent, but...”
+- [x] `s1801:00020d`: reworded, was “And I'm worried about how everyone's feeling inside, too...”, now “And I'm worried about how everyone's holding up emotionally, too...”
+- [x] `s1801:000245`: reworded, was “Nanase-san and the others are taking the lead and thinking up some recreation, but...”, now “Nanase-san and the others are taking the lead and planning some fun activities, but...”
+- [x] `s1801:000830`: reworded, was “So what, you're telling {CALL} to go be a sacrifice!?”, now “So what, you're telling {CALL} to go sacrifice himself!?”
+- [x] `s1801:0008c6`: reworded, was “And I'm telling you, that IS saying it!”, now “And I'm telling you, that's the same damn thing!”
+- [x] `s1801:000a55`: reworded, was “What is the sense in ruining our teamwork over something like this?”, now “What do we gain by ruining our teamwork over something like this?”
+- [x] `s1801a:000130`: reworded, was “But gravest of all is this: the greater part of the students”, now “But gravest of all, most of the students”
+- [x] `s1801a:000169`: reworded, was “are on the verge of being defeated by their own fear.”, now “are on the verge of being crushed by their own fear.”
+- [x] `s1801a:0002df`: reworded, was “Right? I won't give up hope. Nope, never ever.”, now “Right? I'm not giving up hope. Mm-hmm, not ever.”
+- [x] `s1801a:000365`: reworded, was “it feels like all my worries just fly away somewhere.”, now “it feels like all my worries could just fly away.”
+- [x] `s1801a:00053f`: reworded, was “You SG course people are the only ones we can count on right now, you know.”, now “You guys in the SG course are the only ones we can count on right now, you know.”
+- [x] `s1801a:0006f0`: reworded, was “Farewell, {CALL}. I leave the monster slaying to you!”, now “Well, see you, {CALL}. I leave the monster slaying to you!”
+- [x] `s1801a:0007b9`: reworded, was “Farewell, {CALL}. Do pull yourself together!”, now “Well, see you, {CALL}. Get a grip, all right?”
+- [x] `s1802:0007ee`: reworded, was “Everyone's almost stopped talking to each other.”, now “Hardly anyone talks to each other anymore.”
+- [x] `s1802:000937`: reworded, was “This year's work above all was a smash hit.”, now “And this year's film was the biggest hit of all.”
+- [x] `s1802:001072`: reworded, was “Headmistress Himemiya's a pretty hot-blooded type herself, y'know.”, now “Headmistress Himemiya's got some fire in her too, y'know.”
+- [x] `s1802:0010ac`: reworded, was “{CALL},”, now “{CALL}...”
+- [x] `s1803:000539`: reworded, was “That, I had thought, you were shown.”, now “That, I believe, I have already shown you.”
+- [x] `s1803:0007b9`: reworded, was “Then lie down side by side, and let your corpses rot where they fall!”, now “Then let your corpses lie rotting, side by side!”
+- [x] `s1803a:000386`: reworded, was “Because you're one of Teacher's precious students, {CALL},”, now “{CALL}, you're one of Teacher's precious students,”
+- [x] `s1803a:0003ee`: kept “so you mustn't, okaaay?”: Fixed in the line before, which carries the finding
+- [x] `s1805:000185`: reworded, was “Yes. I have been wondering for some time now whether that might be so.”, now “Yes. I have suspected as much for some time now.”
+- [x] `s1805:00031e`: reworded, was “And when the world is ruled by us Demon Kings, by the tenma,”, now “And even once we Demon Kings and the tenma rule this world,”
+- [x] `s1805:0003e3`: reworded, was “How about you save the crazy talk and stop right there?”, now “How about you stop the crazy talk right there?”
+- [x] `s1805:000556`: reworded, was “Your barrier has been broken. Outside, there are shizumori platoons by the dozen,”, now “Your barrier has been broken. Outside, dozens of shizumori platoons,”
+- [x] `s1805:0005a9`: reworded, was “several hundred shizumori in all, who should have been standing by.”, now “several hundred shizumori in all, have been standing by, I believe.”
+- [x] `s1805:00063d`: reworded, was “Curse you... Curse youuu...”, now “Curse you... Curse you all...!”
+- [x] `s1805:000c45`: reworded, was “Ya came all the way from America for us, and here we've been a buncha shut-ins for a spell.”, now “Ya came all the way from America for us, and here we've been shut-ins this whole time.”
+- [x] `s1805:000cb1`: reworded, was “Sorry we're so late sayin' howdy.”, now “Sorry we're so late sayin' hello.”
+- [x] `s1805:000e44`: reworded, was “Yeah. They could give us a run for our money, even back in our day.”, now “Yeah. They're every bit as good as we were back in our day.”
+- [x] `s1807:00001a`: reworded, was “Curse you... Yet I'll not die in vain... You scum... shall come with meee!”, now “Curse you... Yet I shall not die in vain... You scum... I shall drag you all down with me!”
+- [x] `s1807:0001fb`: reworded, was “It is but a thing that came forth because I dwelt within you.”, now “It came forth only because I dwelt within you.”
+- [x] `s1807:000293`: reworded, was “The tamagami and gen power are the signs of it.”, now “Their tamagami and their gen power are its manifestation.”
+- [x] `s1807:000558`: reworded, was “Seems so. It sounds like we've been told to keep quiet about it, though.”, now “Seems so. Sounds like the staff's been told to keep quiet about it, though.”
+- [x] `s1808:0000b5`: reworded, was “Y-You're awake... You're awake, aren't you! {CALL}!!”, now “Y-You're awake... You're really awake! {CALL}!!”
+- [x] `s1808:000549`: reworded, was “...Don't give me that... I won't allow this...”, now “...Don't you dare... I won't allow this...”
+- [x] `s1808:000adb`: reworded, was “Awake at last, I see. That is quite enough out of you, worrying people so.”, now “Awake at last, I see. Really, enough is enough. Do you know how worried I was?”
+- [x] `s1808:001579`: reworded, was “The Knucklehead Trio... We went as far as to defeat the Demon King, and still...”, now “The Knucklehead Trio... Even after we defeated the Demon King, we are still...”
+- [x] `s1808:00182e`: reworded, was “...You mustn'ttt, {CALL}...”, now “...You mustn't do thiiis, {CALL}...”
+- [x] `s1808:001862`: reworded, was “Please open your eyesss, {CALL}!”, now “Pleeease open your eyes, {CALL}!”
+- [x] `s1808:001d74`: reworded, was “You've got kinda a weird look on your face... Did you hit your head or something?”, now “You're making kind of a weird face... Did you hit your head or something?”
+- [x] `s1808:001deb`: reworded, was “...Your eyes...”, now “...Open your...”
+- [x] `s1808:001e1b`: reworded, was “...Please... ...open your eyes...”, now “...Please... open your eyes...”
+- [x] `s1808:0020ba`: reworded, was “...Your eyes... ...{CALL}...!”, now “...Open your eyes... {CALL}...!”
+- [x] `s1808:002162`: reworded, was “Ah, thank goodness... I was so worried, from the very bottom of my heart...”, now “Ah, thank goodness... I was worried from the bottom of my heart...”
+- [x] `s1809:0000ee`: reworded, was “Congratulations!”, now “Congraaats!”
+- [x] `s1809:000112`: reworded, was “Congratulationsss!!”, now “Congratulaaations!!”
+- [x] `s1809:00047c`: reworded, was “Man, but it was rough, {CALL}.”, now “Man, though, you really put us through it, {CALL}.”
+- [x] `s1809:0005c0`: reworded, was “S-Stop! Ow ow ow ow ow, not the ear!”, now “S-Stop! Ow ow ow ow ow, quit pulling my ear!”
+- [x] `s1809:000672`: reworded, was “Well, if we are on that subject, I am the one whose ear was talked off.”, now “Well, by that measure, I am the one who had his ear talked off.”
+- [x] `s1809:000890`: reworded, was “Even so, nobody makes a hundred shrine visits for a prayer in this day and age.”, now “Even so, who makes a hundred visits to a shrine to pray for someone in this day and age?”
+- [x] `s1809:000a0c`: reworded, was “but that light, that day, that wrapped up everything around us...”, now “but that light, that day, which enveloped everything around us...”
+- [x] `s1809:000d8b`: reworded, was “He's going to lead the toast like it's only natural.”, now “And of course he just assumes he's leading the toast.”
+- [x] `s1810:000328`: reworded, was “Oh, when you look so openly happy about it, I get a little embarrassed.”, now “Oh, when you look that happy about it, I get a little embarrassed.”
+- [x] `s1811:00041b`: reworded, was “you never once ask the girl who saved you out on a date. What's that about?”, now “you haven't asked the girl who saved you out on even one date. What's that about?”
+- [x] `s1811:000525`: reworded, was “but there's such a thing as too much of it.”, now “but either way, it's a problem.”
+- [x] `s1812:0002d8`: reworded, was “and best of all, my old man's hellish training might get cut in half!”, now “and best of all, you'd take half of my old man's hellish training off my hands!”
+- [x] `s1813:000085`: reworded, was “Hikaru was lonely, you know, now that you no longer train with us.”, now “Hikaru has been feeling lonely, you know, now that you no longer train with us.”
+- [x] `s1813:0000d6`: reworded, was “As a matter of fact, I have been looking into your power, the 'vessel of the gods,'”, now “As a matter of fact, I have been looking into your power as a 'vessel of the gods,'”
+- [x] `s1813:000184`: reworded, was “In just one place, there was a mention of a "vessel of the gods."”, now “there was just one passage that mentioned a 'vessel of the gods.'”
+- [x] `s1813:00077f`: reworded, was “Tickle, tickle, tickllle!”, now “Tickle, tickle, tickleee!”
+- [x] `s1814:000258`: reworded, was “I don't intend to make any detours.”, now “No detours.”
+- [x] `s1814:000288`: reworded, was “Hey, {CALL}.......”, now “Hey, {CALL}...”
+- [x] `s1814:00041a`: reworded, was “Doesn't it hurt? Your gen power...”, now “Doesn't it hurt? Losing your gen power...”
+- [x] `s1814:000580`: reworded, was “I'll lend you one of my weapons.”, now “If it's a weapon you need, I'll lend you mine.”
+- [x] `s1814:000651`: reworded, was “Let's go, {CALL}. I'll lend you one of my weapons.”, now “Let's go, {CALL}. If it's a weapon you need, I'll lend you mine.”
+- [x] `s1814:00081b`: reworded, was “Let's go, {CALL}. I'll lend you one of my weapons.”, now “Let's go, {CALL}. If it's a weapon you need, I'll lend you mine.”
+- [x] `s1815:000393`: reworded, was “I might go and find myself some other nice man?”, now “I might go and find myself some other handsome man?”
+- [x] `s1815:0003de`: reworded, was “Oh my, straight down the middle.”, now “Oh my, no beating around the bush with you.”
+- [x] `s1815:000602`: reworded, was “but I've started to think I could give the Maisaka family a little consideration.”, now “but lately I've been thinking I could stand to give some thought to the Maisaka family.”
+- [x] `s1815:0007d0`: reworded, was “There's a festival just when I'll be back home, and they hold a shrine maiden dance at it.”, now “There's a festival just when I'll be back home, with a dance by the shrine maidens.”
+- [x] `s1816:000396`: reworded, was “Hmmmmmm......”, now “Hmmmmmm...”
+- [x] `s1817:000608`: reworded, was “But everyone saved this life of mine...”, now “But everyone saved my life...”
+- [x] `s1817:0008ae`: reworded, was “Oh......”, now “Oh...”
+- [x] `s1817:000b3e`: reworded, was “is happiness.”, now “is enough to make me happy.”
+- [x] `s1818:000348`: reworded, was “Come on, hurry! Counting the souvenirs, we still have three more shops to get to.”, now “Come on, hurry! Counting the souvenirs, we still have at least three more shops to get to.”
+- [x] `s1818:00067d`: reworded, was “A girl needs time to prepare her heart, you know.”, now “A girl needs time to prepare herself, you know.”
+- [x] `s1818:0006e6`: reworded, was “We only get to meet once a month. I'm allowed to be a little spoiled, aren't I?”, now “We only get to meet once a month. You can spoil me a little, can't you?”
+- [x] `s1818:00083c`: reworded, was “What, have you forgotten? On the roof... What you said...... to me...”, now “Oh, honestly, have you forgotten? What you said... to me... up on the roof...”
+- [x] `s1818:00092f`: reworded, was “Mission resumed. Objective: the conquest of three sweets shops.”, now “Mission resumed. Objective: conquer three sweets shops.”
+- [x] `s1819:00034c`: reworded, was “A Committee member who fails a test and then fails the makeup test as well? I will not stand for it!”, now “A Committee member who fails a test and then fails the makeup test as well? I will not stand for thaaat!”
+- [x] `s1819:000412`: reworded, was “{CALL} happens to be back as well, after all.”, now “And {CALL} happens to be back at just the right time.”
+- [x] `s1819:00056c`: reworded, was “What nonsense are you two talking? Now come along, we're going!”, now “What are you two playing at? Now come along, we're going!”
+- [x] `s1819:00069a`: reworded, was “Um, wait, why are you holding my arm...?”, now “Um, wait, why are you holding my hand...?”
+- [x] `s1820:00006d`: reworded, was “From the first of the films, "Sure-Kill Second: A Hundred Beheadings in Edo,"”, now “From the first of the films, 'Sure-Kill Second: A Hundred Beheadings in Edo,'”
+- [x] `s1820:0000b2`: reworded, was “to the very last, "Sure-Kill Second: The Second Blooms in the Northern Land,"”, now “to the very last, 'Sure-Kill Second: The Second Blooms in the Northern Land,'”
+- [x] `s1820:0002a6`: reworded, was “Ohh.......”, now “Ohh...”
+- [x] `s1820:00041e`: reworded, was “let us enjoy a dream come true: twenty straight hours of "Sure-Kill Second."”, now “let us enjoy a dream come true: twenty straight hours of 'Sure-Kill Second.'”
+- [x] `s1820:0004c4`: reworded, was “Pray let me see that smile to your heart's content.”, now “Pray let me see that smile to my heart's content.”
+- [x] `s1820:000500`: reworded, was “Come, come, make haste. Why do you make that face again?”, now “Come, come, make haste. Why the long face again?”
+- [x] `s1820:00089f`: reworded, was “A dream come true: twenty straight hours of "Sure-Kill Second."”, now “A dream come true: twenty straight hours of 'Sure-Kill Second.'”
+- [x] `s1820:000982`: reworded, was “Come, come, make haste. Why do you make that face?”, now “Come, come, make haste. Why the long face?”
+- [x] `s1820:000c09`: reworded, was “"Sure-Kill Second" has action, it has tears, and, it goes without saying, laughs aplenty.”, now “'Sure-Kill Second' has action, it has tears, and, it goes without saying, laughs aplenty.”
+- [x] `s1820:000c98`: reworded, was “Now, let us go in. "Twenty straight hours," a dream come true.”, now “Now, let us go in. 'Twenty straight hours,' a dream come true.”
+- [x] `s1820:000ce5`: reworded, was “Now, now, quickly. Now.”, now “Come, come, quickly. Come.”
+- [x] `s1820:000dec`: reworded, was “To resolve that trouble is beyond me. But today, at the least...”, now “To lift that burden from you is beyond me. But today, at the least...”
+- [x] `s1820:000e41`: reworded, was “watch the "Sure-Kill Second" series, the very summit of period drama,”, now “watch the 'Sure-Kill Second' series, the very summit of period drama,”
+- [x] `s1821:00023f`: reworded, was “But look, you haven't really lost your "power," you know.”, now “But look, you haven't really lost your 'power,' you know.”
+- [x] `s1821:000747`: reworded, was “What I'm saying is, there's that way of fighting as well.”, now “What I'm saying is, there's more than one way to fight.”
+- [x] `s1822:000285`: reworded, was “Oh, {CALL}. Were you still here?”, now “Oh, {CALL}. You're still here?”
+- [x] `s1822:000c8f`: reworded, was “I got in touch ahead of time and asked for it.”, now “I got in touch with her ahead of time and asked her to cook.”
+- [x] `s1823:00001a`: reworded, was “Phew.......”, now “Phew...”
+- [x] `s1823:000044`: reworded, was “Haah.......”, now “Haah...”
+- [x] `s1823:00027f`: reworded, was “Date-senpai always had his eye on you, dude.”, now “Date-senpai always thought you had what it takes, dude.”
+- [x] `s1823:00051b`: reworded, was “so I thought I'd go for another spin around.”, now “so I thought I'd take a spin around.”
+- [x] `s1825:000d20`: reworded, was “Because you protected us, everybody in the SG course,”, now “By protecting us, you may well have saved everybody in the SG course,”
+- [x] `s1825:000d61`: reworded, was “and the students of Tsukuyomi... no, maybe even”, now “the students of Tsukuyomi... no, maybe even”
+- [x] `s1825:000da0`: reworded, was “all these people sitting here now, enjoying their tea in peace...”, now “all these people sitting here right now,”
+- [x] `s1825:000de9`: reworded, was “Maybe they were all saved because of you.”, now “enjoying their tea in peace.”
+- [x] `s1826:000618`: reworded, was “Whenever you come around, this kid gets weirdly fired up. Every single time.”, now “Whenever you came around, this kid got weirdly fired up. Every single time.”
+- [x] `s1827:00017e`: reworded, was “Everyone is very grateful to you, {CALL}.”, now “Everyone's very grateful to you, {CALL}, you knooow.”
+- [x] `s1827:000272`: reworded, was “you're my precious student, {CALL}.”, now “you're my precious, precious studeeent, {CALL}.”
+- [x] `s1827:0002e7`: reworded, was “So let's go on having a fun school life together with everyone, okaaay?”, now “So let's keep on having fun at school with everyone, okaaay?”
+- [x] `s1827:00037c`: reworded, was “You're always saying things like that, {CALL}.”, now “You're always telling Teacher you love herrr, {CALL}.”
+- [x] `s1827:000a6f`: reworded, was “You're not supposed to tease your teacherrr!”, now “You're not supposed to tease Teacherrr!”
+- [x] `s1827:000c0b`: reworded, was “You mustn't tease your teacherrr!”, now “You mustn't tease Teacherrr!”
+- [x] `s1828:000098`: reworded, was “Hahaha, what'd you do, flunk a few credits?”, now “Hahaha, what'd you do, flunk a few classes?”
+- [x] `s1828:0001f9`: reworded, was “I've put together a special menu to train ye good and proper.”, now “I've put together a special training regimen to whip ye into shape good and proper.”
+- [x] `s1828:0003a2`: reworded, was “so we didn't get to see it, though.”, now “so we didn't get to see it ourselves, you know.”
+- [x] `s1828:0009ad`: reworded, was “Tenshou Village's mission lies in the peace of this country.”, now “Tenshou Village's mission is to keep this country at peace.”
+- [x] `s1829:0000ff`: reworded, was “Including, of course, that you lost your power after that battle.”, now “I know, of course, that you lost your power after that battle.”
+- [x] `s1830:00004e`: reworded, was “......Oh, {CALL}.”, now “...Oh, {CALL}.”
+- [x] `s1830:00015d`: reworded, was “It was something beyond the measure of human understanding.”, now “It was something beyond human understanding.”
+- [x] `s1831:000c19`: reworded, was “Um, could I ask you to?”, now “Um, might I count on you for that?”
+- [x] `s1832:000439`: reworded, was “You no longer have to set foot in dangerous places of your own accord,”, now “You no longer have to step into danger yourself,”
+- [x] `s1832:000d53`: reworded, was “Um......”, now “Um...”
+- [x] `tokei:000013`: reworded, was “Came to the clock tower.”, now “Arrived at the clock tower.”

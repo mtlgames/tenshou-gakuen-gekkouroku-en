@@ -287,19 +287,19 @@
    "id": "002379",
    "kind": "item",
    "jp": "亜水蛟",
-   "en": "Water Wyrm"
+   "en": "Water Mizuchi"
   },
   {
    "id": "002380",
    "kind": "item",
    "jp": "亜金蛟",
-   "en": "Metal Wyrm"
+   "en": "Metal Mizuchi"
   },
   {
    "id": "002387",
    "kind": "item",
    "jp": "亜木蛟",
-   "en": "Wood Wyrm"
+   "en": "Wood Mizuchi"
   },
   {
    "id": "00238e",
@@ -419,7 +419,7 @@
    "id": "002407",
    "kind": "item",
    "jp": "樹彷落",
-   "en": "Tree Drifter"
+   "en": "Wood Drifter"
   },
   {
    "id": "00240e",
@@ -449,19 +449,19 @@
    "id": "00241e",
    "kind": "item",
    "jp": "曼土羅",
-   "en": "Earth Lotus"
+   "en": "Earth Mandala"
   },
   {
    "id": "002425",
    "kind": "item",
    "jp": "曼樹羅",
-   "en": "Tree Lotus"
+   "en": "Wood Mandala"
   },
   {
    "id": "00242c",
    "kind": "item",
    "jp": "曼水羅",
-   "en": "Water Lotus"
+   "en": "Water Mandala"
   },
   {
    "id": "002433",

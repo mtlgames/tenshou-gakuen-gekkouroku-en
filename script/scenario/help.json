@@ -35,13 +35,13 @@
    "id": "0001b0",
    "kind": "dlg",
    "jp": "ヘルプモード選択に戻る時は[n]「戻る」をクリック[n]",
-   "en": "To go back to Help Select, choose Back.[n]"
+   "en": "Choose Back to return to the help menu.[n]"
   },
   {
    "id": "000206",
    "kind": "dlg",
    "jp": "ヘルプモード選択に戻りますか？[n]",
-   "en": "Do you want to go back to Help Select?[n]"
+   "en": "Return to the help menu?[n]"
   },
   {
    "id": "00022a",
