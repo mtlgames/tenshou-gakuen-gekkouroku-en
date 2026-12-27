@@ -16,6 +16,18 @@
 - [x] extras 0001 - "Michifumi Tatewaki" condensed. waived: full names over abbreviations (D4)
 - [x] battle 0010 - "None/Mid/One:" heads skill descriptions. waived: the original's element/range/targets header
 
+## Redrawn pictures, Japanese beside English (codex, phase 9)
+
+`tools/gfx_sheets.py` round, never judged before. Its verdicts stay in `work/qa/gfx/verdicts`; the manifest is retired:
+the gate is the in-game tour of every redrawn picture (phase 8, re-run after these fixes).
+
+- [x] 3292 - a small 防 left in the battle help shot: now "Def"
+- [x] 1797 - kana on the far stalls. waived: a few pixels of illegible background sign, kept by `docs/re/graphics.md`
+- [x] 2190-2205 - introduction cards: smearing behind redrawn names, long names narrower than the rest. waived: cosmetic; look at them by hand
+- [x] 0194-0201, 0287, 1724, 2208-2216, 2219, 2695, 2685, 3228, 3288, 3299, 0696, 1714, 1967 - scars where Japanese was erased (flat or smeared patches, lost orbit lines on two titles, green patches behind the help logo). waived: cosmetic; passed the in-game review; art polish for a later version
+- [x] 1720, 2852-2892, 3293-3297 - labels touching orb rims, icons or highlight frames. waived: cosmetic, readable in game
+- [x] the rest ("unreadable at sheet scale", cut by the sheet's edge, 2723's grey bars) - waived: artefacts of the review sheet, or a thumbnail too small for text
+
 ## Not reached by any playtester
 
 Shop Sell and Trade, help topic pages, extras Album, SE list, rankings and detail pages, a finished battle, "Can't be viewed yet", "Trigger Condition", "End training and return to the surface?". Every line and menu picture was drawn by the game in phase 8's tour.
