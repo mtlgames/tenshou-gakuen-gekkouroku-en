@@ -21,7 +21,8 @@ ROOT = Path(__file__).resolve().parents[1]
 RUNS, SHEETS = ROOT / "work/qa/tour_run", {"en": ROOT / "work/qa/tour", "jp": ROOT / "work/qa/tour_jp"}
 LONG = {"opening": 60, "staffroll": 240}    # frames between two shots; the others: 15
 SIZE = (1280, 1280)
-TINY = "help", "intro", "scripts", "battle_ui"  # pictures with lettering too small for a reviewer at the game's own size
+CLOSE = {"bt/f001500.png": (140, 340, 310, 460), "eye/f000360.png": (0, 380, 340, 480)}    # small lettering of the menus
+TINY = "help", "intro", "scripts", "battle_ui", "objects", "save"  # pictures with lettering too small for a reviewer at the game's own size
 
 
 def pictures():
@@ -91,6 +92,10 @@ def pack(cells, part, keep):
             x = y = row = 0
         sheets[-1].append((x, y, label, en, jp))
         x, row = x + w, max(row, h)
+    for folder in SHEETS.values():      # an earlier run may have left more sheets than this one makes
+        for old in (folder / part).glob(f"{keep}_[0-9]*.png"):
+            if old.stem[len(keep) + 1:].isdigit():
+                old.unlink()
     for n, sheet in enumerate(s for s in sheets if s):
         size = SIZE[0], max(y + en.height for _, y, _, en, _ in sheet) + 26
         for side, k in (("en", 3), ("jp", 4)):
@@ -152,6 +157,8 @@ def menu_sheets():
             cells.append((f"{run.name} {path.stem}", en.resize((632, 474), Image.LANCZOS),
                           shot(twin).resize((632, 474), Image.LANCZOS) if twin.exists() else Image.new("RGB", (632, 474))))
         pack(cells, "menus", run.name)
+    pack([(f"{name[:-4]} enlarged", *(shot(RUNS / s / name).crop(box).resize(((box[2] - box[0]) * 3, (box[3] - box[1]) * 3), Image.LANCZOS)
+                                      for s in ("en", "jp"))) for name, box in CLOSE.items()], "menus", "close")
 
 
 def choice_sheets():

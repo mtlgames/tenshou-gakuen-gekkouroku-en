@@ -47,7 +47,7 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
   moment before or after the menu: judge the options that show (spelling, centring, fit), an empty screen is `ok`, and
   so is "debag001" (s1508): the original has it, behind a menu that no play gets past;
 - the hero's name, or what a character calls him, alone on the last line (after a comma, or because the player's name may be long);
-- a page of the story that ends in the middle of a sentence where the next page goes on (the original's voice lines are cut so);
+- a page of the story or of the help that ends in the middle of a sentence where the next page goes on (the original's voice lines are cut so);
 - "pictures" sheets show each redrawn picture by itself at the top left of a black screen, cut to its size (enlarged when small): a
   sheet of buttons, labels or icons as the game stores it, so parts lie close together. The original has the same picture in the
   same cell; judge spelling, clipping, leftovers of the Japanese, and lettering that doesn't sit where the original's does;
@@ -65,7 +65,12 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - on the chapter cards ("intro") a stroke of the handwritten name crosses the school's name below, as in the original;
 - WWWWWWW and MMMMMMM are wider than any real name: over the edge of a name plate they are fine, and so
   is their last letter touching the label beside it (Lck, Level); covering a label or a number is not;
-- scribbles drawn as part of a background (the ramen shop's wall menu, the small signs of the toll gate) that spell nothing;
+- scribbles drawn as part of a background (the ramen shop's wall menu, the small signs of the toll gate) that spell nothing, and
+  the blurred Roman line under the toll gate's sign, which the original has;
+- the ramen shop's name in two halves, one on each side of the curtain's slit, as in the original;
+- the element beside Lv and the small logo under the moon on the "bt" and "eye" sheets: they are enlarged on "menus/close_00", judge
+  them there; the caption covers the logo's second line, as in the original (the whole logo: p3282);
+- time cards ("A Few Days / Later..."): centred titles two or three words wide, so one word on the last line is fine;
 - the gauge or list behind an "Episode n" button: its page is on another sheet of the same tour ("album");
 - the tour's hero is Yakumo Kusanagi, "Yakumon"; nearly empty lists, zeros and "???" of a new save;
 - publisher logos, "MISSION START", HP, Lv and other Latin letters the original has;

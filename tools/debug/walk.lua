@@ -89,7 +89,7 @@ L.on_exec(STEP, function()
     if it.kind == "m" then go(stream, p) end
     if TIMES then L.log("took " .. L.frame - moved) end
     if not it.shot then next_item() return end  -- nobody looks at it: on to the next
-    waiting, since = true, L.frame
+    waiting, since = true, L.frame + (k == 1 and 60 or 0)  -- the first line begins late, as the box is still opening
     if it.kind == "c" then pcsx2.write32(stream + 0x20, base + hold) end
   end
 end)

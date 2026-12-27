@@ -2,7 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started.
+- **Phase:** 9. Release: not started.
+- **Phase 8 passed (2026-12-28):** codex passed all 493 contact sheets (menus, stress saves, lines, choices, every redrawn
+  picture, every movie); check: `qa_gate.py check` (command in `docs/status.json`).
+  - Every line was drawn by the game once (`tools/debug/walk.py`, then `textcover.py`): 19811 of 19817; the other 6 with
+    their reason in `docs/text_unshown.tsv`. Lines are shown one by one, not in their scene, and only one in twelve has a
+    picture; the rest is proved by the game's log and the width gate. Playtests are the first real play in English.
+  - After a change to `script/`: build, `audit.py`, walk (only changed scripts run again), `tour.py sheets`, `qa_gate.py init`,
+    `todo`, `vqa.py codex` on the chunks. After one to `gfx/`: `tour.py pics` instead of the walk (~8 min).
+  - What the reviewer is told to accept, with the reason: `docs/visual-qa-brief.md` ("debag001" of the original in s1508, seven
+    W's over a name plate, pages that end mid-sentence as the original's do).
+  - Never seen on screen, only their boxes with other text: "Can't be viewed yet" (0xE26A0), "Trigger Condition" (0xDF8E8), "End
+    training and return to the surface?" (0xDA958), "Victory Condition" (0xDF990). Let a playtester look for them.
 - **Phase 7 passed (2026-12-27):** `tools/gate.py` exits 0 on `build/gekkouroku_en.iso`: tests, phase 6's check, widths, a
   build that reads itself back, every changed byte accounted for, no Japanese in 1095 files, boots. It runs independent
   steps together (about 5 min); don't edit `tools/`, `script/` or `gfx/` while it runs.
@@ -40,17 +51,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
   hour on a loaded machine; `--resume` reuses proven states.
 - **Phase 0, 1 passed (2026-12-26):** tool chain in `tools/`; recon in `docs/re/` (archives and obfuscation, script
   bytecode, encoding, fonts, graphics and movie survey).
-- **Next:** phase 8: every line shown once by `tools/debug/walk.py` (new, untested), menus by `tools/debug/boxes.sh ISO OUT`,
-  the same tour on the original disc, verdicts by codex (`vqa.py`); then phase 9: `tools/release.py`,
-  README's placeholders, playtests.
+- **Next:** phase 9: agent playtests over every chapter (`docs/playtester-brief.md`), their findings fixed or ruled in
+  `docs/bugs.md` (doesn't exist yet), 4 screenshots in `docs/screenshots/`, `tools/release.py --version 1.0`.
 - **Tools:** `tools/arc.py` (extract to `work/arc`), `tools/scr.py` (parse scripts), `tools/extract.py` (text),
   `tools/tim2.py` (graphics sheets), `tools/batches.py` (translation), `tools/review.py` (codex), `tools/gfx.py` and
   `tools/movies.py` (redraws from the recipes in `gfx/`), `tools/audit.py`, `tools/leftover.py`.
 - **Facts for later phases:**
   - Script jumps are s16: `extract.rebuild` stops with an error when English pushes one too far (the marker build caps
     its filler at 14000 bytes a script for that).
-  - Not seen in the marker build: "can't view yet" (0xE26A0), linked-skill conditions (0xDF8E8), retire from a dungeon
-    (0xDA958), 0xDF990. Same boxes as strings that were seen; look at them in phase 8.
   - A map place forced into the prize line runs off the box in its shot; no real line does that.
   - The prequel's repo is still being worked on: read it, don't change it, and check its `glossary.md` again before
     naming anything (empty on 2026-12-26).
