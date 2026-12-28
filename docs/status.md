@@ -2,12 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: passed (2026-12-28). All phases done; nothing published.
+- **Phase:** 9. Release: passed. All phases done; v1.0 published 2026-12-28 (GitHub release, repo public: D14).
 - **Phase 9:** `tools/release.py --version 1.0 --force` -> `release/`: xdelta (236 MB) and zip with
   `docs/zip/README.md`, re-applied to the clean disc and audited. Playtests of all 18 chapters: `docs/bugs.md`.
   - xdelta3 needs `-B` at most 2 GiB on this disc (`release.py`, `tools/patchaudit.py`): above it nothing matches.
-- **Before publishing (owner):** the patch carries 227 MB of re-encoded movie pictures, i.e. the game's footage under the
-  English text (`docs/decisions.md` D13).
+- The patch carries 227 MB of re-encoded movie pictures, i.e. the game's footage under the English text
+  (`docs/decisions.md` D13).
 - **Phase 8 passed (2026-12-28):** codex passed all 493 contact sheets (menus, stress saves, lines, choices, every redrawn
   picture, every movie); check: `qa_gate.py check` (command in `docs/status.json`).
   - Every line was drawn by the game once (`tools/debug/walk.py`, then `textcover.py`): 19811 of 19817; the other 6 with
@@ -56,7 +56,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   hour on a loaded machine; `--resume` reuses proven states.
 - **Phase 0, 1 passed (2026-12-26):** tool chain in `tools/`; recon in `docs/re/` (archives and obfuscation, script
   bytecode, encoding, fonts, graphics and movie survey).
-- **Next:** nothing but the owner's playtest and the decision to publish. What no playtester reached: `docs/bugs.md`.
+- **Next:** player bug reports (GitHub issues). What no playtester reached: `docs/bugs.md`.
 - **Tools:** `tools/arc.py` (extract to `work/arc`), `tools/scr.py` (parse scripts), `tools/extract.py` (text),
   `tools/tim2.py` (graphics sheets), `tools/batches.py` (translation), `tools/review.py` (codex), `tools/gfx.py` and
   `tools/movies.py` (redraws from the recipes in `gfx/`), `tools/audit.py`, `tools/leftover.py`.
