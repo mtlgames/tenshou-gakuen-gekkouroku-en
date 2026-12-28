@@ -56,6 +56,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   hour on a loaded machine; `--resume` reuses proven states.
 - **Phase 0, 1 passed (2026-12-26):** tool chain in `tools/`; recon in `docs/re/` (archives and obfuscation, script
   bytecode, encoding, fonts, graphics and movie survey).
+- **Disk cleaned after v1.0** (the skill's `clean.py`): refetch the emulators and tools (`AGENTS.md`, Paths), then
+  `tools/arc.py x work/movie . movie`, `tools/movies.py make` and `tools/build.py` before new work.
 - **Next:** player bug reports (GitHub issues). What no playtester reached: `docs/bugs.md`.
 - **Tools:** `tools/arc.py` (extract to `work/arc`), `tools/scr.py` (parse scripts), `tools/extract.py` (text),
   `tools/tim2.py` (graphics sheets), `tools/batches.py` (translation), `tools/review.py` (codex), `tools/gfx.py` and
