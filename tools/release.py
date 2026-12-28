@@ -21,7 +21,7 @@ ZIP_README = "docs/zip/README.md"  # the README that goes in the zip (filled in,
                               # {PATCHED} in it become the version and the original's and the build's size, CRC32, SHA-1
 XDELTA = "xdelta3"            # for discs, NDS and images over 16 MiB: path from the repo root, or on PATH;
                               # "xdelta3" also finds fetch_emu.py's tools/xdelta3/xdelta3-<version>.exe
-MAX_CARRY_MB = 16             # what a patch may carry of its own (patchaudit.py); raise it only for content the
+MAX_CARRY_MB = 250            # re-encoded movie pictures, about 227 MB (docs/decisions.md D13); what a patch may carry of its own (patchaudit.py); raise it only for content the
                               # translation made, with the owner's ruling in docs/decisions.md
 # Command lists run from the repo root; "{scripts}" becomes the skill's scripts/ folder. None = not filled in yet
 # (fails); [] = this game has no such step (skipped, and said so).
@@ -148,7 +148,8 @@ def make_patch(scripts, orig, built, out):
         # -W, -I: one big target window and no cap on matches, or blocks the original holds elsewhere go in the patch and
         # patchaudit.py refuses it. -C (coarser index) halves the memory of a disc: 2.6 GB instead of 5.6 GB for 547 MB.
         # -A=: no header, which otherwise names both files with their full local path, user name included
-        size = max(orig.stat().st_size, 1 << 20)
+        # capped at 2 GiB: a larger -B (rounded up to 4 GiB) matched nothing and the patch held the whole disc
+        size = min(max(orig.stat().st_size, 1 << 20), 1 << 31)
         cmd = [xdelta(), "-f", "-e", "-9", "-A=", "-B", str(size), "-W", str(min(size, 1 << 26)), "-I", "0",
                *(["-C", "16,8,4,128,16,64,128"] if size > 400 << 20 else []), "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
@@ -161,7 +162,7 @@ def reapply(scripts, orig, built, patch):
         if patch.suffix == ".bps":
             cmd = PY + [f"{scripts}/bps.py", "apply", str(clean), str(patch), str(out)]
         else:
-            cmd = [xdelta(), "-f", "-d", "-B", str(max(clean.stat().st_size, 1 << 20)), "-s", str(clean), str(patch), str(out)]
+            cmd = [xdelta(), "-f", "-d", "-B", str(min(max(clean.stat().st_size, 1 << 20), 1 << 31)), "-s", str(clean), str(patch), str(out)]
         if subprocess.run(cmd, cwd=ROOT).returncode:
             return "applying the patch failed"
         if not filecmp.cmp(out, ROOT / built, shallow=False):
@@ -170,7 +171,7 @@ def reapply(scripts, orig, built, patch):
 
 def audit(scripts, orig, built, patch):
     """patchaudit.py: no original data in the patch, verbatim or moved and re-encrypted; no plain PSP EBOOT."""
-    cmd = PY + [f"{scripts}/patchaudit.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
+    cmd = PY + ["tools/patchaudit.py", str(ROOT / orig), str(patch), "--built", str(ROOT / built),
                 "--max-carry", str(MAX_CARRY_MB)] + (["--xdelta", xdelta()] if patch.suffix == ".xdelta" else [])
     return subprocess.run(cmd, cwd=ROOT).returncode and "the patch carries original data (patchaudit.py above)"
 
@@ -209,6 +210,8 @@ def main(argv=None):
     sys.path.insert(0, str(ROOT / "tools"))
     from skill import SCRIPTS
     scripts = SCRIPTS.replace("\\", "/")
+    sys.path.append(SCRIPTS)
+    import nostdin  # noqa: F401  the harness starts checks with a dead stdin (WinError 6)
 
     chain = [(n, lambda s, n=n: run(n, s)) for n in ("build", "tests", "smoke", "jp_left")]
     chain += [("qa_gate", tour), ("page_shots", pages)] if not a.skip_tour else []

@@ -21,7 +21,7 @@ The dump must match this:
 
 Apply the `.xdelta` file to it with any xdelta3 program (Delta Patcher, xdeltaUI, or the command line):
 
-    xdelta3 -d -B 3500000000 -s original.iso Tenshou_Gakuen_Gekkouroku_EN_v{VERSION}.xdelta patched.iso
+    xdelta3 -d -B 2147483648 -s original.iso Tenshou_Gakuen_Gekkouroku_EN_v{VERSION}.xdelta patched.iso
 
 The result must be:
 
